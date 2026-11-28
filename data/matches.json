@@ -1,7 +1,7 @@
 {
- "date": "2026-11-28 20:13 UTC",
+ "date": "2026-11-28 20:21 UTC",
  "version": "V17",
- "ts": "2026-11-28T20:13:23.806910+00:00",
+ "ts": "2026-11-28T20:21:40.294433+00:00",
  "stats": {
   "n": 760,
   "n_avant": 375,
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:700~e:401879225\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 4 s"
+  "Durée du run : 3 s"
  ],
  "tickets": [
   {
@@ -2624,7 +2624,7 @@
    "kickoff": "2026-11-28T19:00Z",
    "prio": -1,
    "live_score": "1-1",
-   "minute": "53'"
+   "minute": "61'"
   },
   {
    "league": "La Liga",
@@ -2644,7 +2644,7 @@
    "kickoff": "2026-11-28T20:00Z",
    "prio": 3,
    "live_score": "0-0",
-   "minute": "12'"
+   "minute": "20'"
   },
   {
    "league": "Serie A",
@@ -2663,8 +2663,8 @@
    "day": "2026-11-28",
    "kickoff": "2026-11-28T19:45Z",
    "prio": 3,
-   "live_score": "0-0",
-   "minute": "26'"
+   "live_score": "1-0",
+   "minute": "35'"
   },
   {
    "league": "Ligue 1",
@@ -2684,7 +2684,7 @@
    "kickoff": "2026-11-28T19:45Z",
    "prio": 3,
    "live_score": "0-1",
-   "minute": "24'"
+   "minute": "32'"
   },
   {
    "league": "Ligue 1",
@@ -2704,7 +2704,7 @@
    "kickoff": "2026-11-28T19:45Z",
    "prio": 3,
    "live_score": "0-0",
-   "minute": "28'"
+   "minute": "37'"
   },
   {
    "league": "Ligue 1",
@@ -2723,8 +2723,8 @@
    "day": "2026-11-28",
    "kickoff": "2026-11-28T19:45Z",
    "prio": 3,
-   "live_score": "1-1",
-   "minute": "28'"
+   "live_score": "2-1",
+   "minute": "37'"
   },
   {
    "league": "Ligue 1",
@@ -2743,8 +2743,8 @@
    "day": "2026-11-28",
    "kickoff": "2026-11-28T19:45Z",
    "prio": 3,
-   "live_score": "0-0",
-   "minute": "28'"
+   "live_score": "1-0",
+   "minute": "36'"
   },
   {
    "league": "La Liga 2",
@@ -2764,7 +2764,7 @@
    "kickoff": "2026-11-28T20:00Z",
    "prio": 9,
    "live_score": "0-1",
-   "minute": "13'"
+   "minute": "22'"
   },
   {
    "league": "Serie B",
@@ -2784,7 +2784,7 @@
    "kickoff": "2026-11-28T18:30Z",
    "prio": 9,
    "live_score": "3-0",
-   "minute": "84'"
+   "minute": "90'+2'"
   },
   {
    "league": "2. Bundesliga",
@@ -2804,7 +2804,7 @@
    "kickoff": "2026-11-28T19:30Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "43'"
+   "minute": "HT"
   },
   {
    "league": "Eredivisie",
@@ -2823,8 +2823,8 @@
    "day": "2026-11-28",
    "kickoff": "2026-11-28T20:00Z",
    "prio": 9,
-   "live_score": "0-0",
-   "minute": "11'"
+   "live_score": "1-0",
+   "minute": "19'"
   },
   {
    "league": "Pro League",
@@ -2844,7 +2844,7 @@
    "kickoff": "2026-11-28T19:45Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "28'"
+   "minute": "36'"
   },
   {
    "league": "Pro League",
@@ -2864,7 +2864,7 @@
    "kickoff": "2026-11-28T19:45Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "27'"
+   "minute": "35'"
   },
   {
    "league": "Bundesliga (AUT)",
@@ -2884,7 +2884,7 @@
    "kickoff": "2026-11-28T18:30Z",
    "prio": 9,
    "live_score": "2-3",
-   "minute": "85'"
+   "minute": "90'+3'"
   },
   {
    "league": "MLS",
@@ -2904,7 +2904,7 @@
    "kickoff": "2026-11-28T19:30Z",
    "prio": 9,
    "live_score": "2-0",
-   "minute": "33'"
+   "minute": "41'"
   },
   {
    "league": "Liga Bolivie",
@@ -2924,7 +2924,7 @@
    "kickoff": "2026-11-28T19:00Z",
    "prio": 12,
    "live_score": "2-2",
-   "minute": "54'"
+   "minute": "62'"
   },
   {
    "league": "Liga Equateur",
@@ -2944,7 +2944,7 @@
    "kickoff": "2026-11-28T19:00Z",
    "prio": 12,
    "live_score": "0-1",
-   "minute": "52'"
+   "minute": "60'"
   },
   {
    "league": "Copa Libertadores",
@@ -2964,7 +2964,7 @@
    "kickoff": "2026-11-28T20:00Z",
    "prio": 12,
    "live_score": "0-0",
-   "minute": "10'"
+   "minute": "18'"
   },
   {
    "league": "Liga Portugal",
