@@ -1,7 +1,7 @@
 {
- "date": "2026-11-28 21:11 UTC",
+ "date": "2026-11-28 21:19 UTC",
  "version": "V17",
- "ts": "2026-11-28T21:11:33.069195+00:00",
+ "ts": "2026-11-28T21:19:47.474728+00:00",
  "stats": {
   "n": 764,
   "n_avant": 379,
@@ -25,7 +25,7 @@
  },
  "diag": [
   "Compétitions suivies : 83 dont 7 découvertes automatiquement",
-  "Matchs trouvés aujourd'hui par compétition : gua.1 6, fra.1 4, usa.1 3, fra.coupe_de_france 3, bel.1 2, bol.1 2, chi.1 2, esp.1 1, esp.2 1, ita.1 1, ger.2 1, ned.1 1",
+  "Matchs trouvés aujourd'hui par compétition : gua.1 6, fra.1 4, usa.1 3, bel.1 2, bol.1 2, chi.1 2, fra.coupe_de_france 2, esp.1 1, esp.2 1, ita.1 1, ger.2 1, ned.1 1",
   "Matchs ignorés car illisibles : 0",
   "Matchs sans données masqués (remplacés par d'autres) : 155",
   "Matchs africains affichés (à venir / live) : 0",
@@ -2624,7 +2624,7 @@
    "kickoff": "2026-11-28T20:00Z",
    "prio": 3,
    "live_score": "0-1",
-   "minute": "52'"
+   "minute": "60'"
   },
   {
    "league": "Serie A",
@@ -2644,7 +2644,7 @@
    "kickoff": "2026-11-28T19:45Z",
    "prio": 3,
    "live_score": "4-0",
-   "minute": "65'"
+   "minute": "73'"
   },
   {
    "league": "Ligue 1",
@@ -2664,7 +2664,7 @@
    "kickoff": "2026-11-28T19:45Z",
    "prio": 3,
    "live_score": "0-2",
-   "minute": "60'"
+   "minute": "68'"
   },
   {
    "league": "Ligue 1",
@@ -2684,7 +2684,7 @@
    "kickoff": "2026-11-28T19:45Z",
    "prio": 3,
    "live_score": "1-1",
-   "minute": "68'"
+   "minute": "76'"
   },
   {
    "league": "Ligue 1",
@@ -2703,8 +2703,8 @@
    "day": "2026-11-28",
    "kickoff": "2026-11-28T19:45Z",
    "prio": 3,
-   "live_score": "3-1",
-   "minute": "69'"
+   "live_score": "4-1",
+   "minute": "77'"
   },
   {
    "league": "Ligue 1",
@@ -2724,7 +2724,7 @@
    "kickoff": "2026-11-28T19:45Z",
    "prio": 3,
    "live_score": "2-0",
-   "minute": "69'"
+   "minute": "77'"
   },
   {
    "league": "La Liga 2",
@@ -2744,7 +2744,7 @@
    "kickoff": "2026-11-28T20:00Z",
    "prio": 9,
    "live_score": "2-1",
-   "minute": "50'"
+   "minute": "58'"
   },
   {
    "league": "2. Bundesliga",
@@ -2763,8 +2763,8 @@
    "day": "2026-11-28",
    "kickoff": "2026-11-28T19:30Z",
    "prio": 9,
-   "live_score": "0-1",
-   "minute": "83'"
+   "live_score": "0-2",
+   "minute": "90'+1'"
   },
   {
    "league": "Eredivisie",
@@ -2784,7 +2784,7 @@
    "kickoff": "2026-11-28T20:00Z",
    "prio": 9,
    "live_score": "2-1",
-   "minute": "52'"
+   "minute": "60'"
   },
   {
    "league": "Liga Portugal",
@@ -2803,8 +2803,8 @@
    "day": "2026-11-28",
    "kickoff": "2026-11-28T20:30Z",
    "prio": 9,
-   "live_score": "1-0",
-   "minute": "37'"
+   "live_score": "1-1",
+   "minute": "45'+1'"
   },
   {
    "league": "Pro League",
@@ -2824,7 +2824,7 @@
    "kickoff": "2026-11-28T19:45Z",
    "prio": 9,
    "live_score": "0-1",
-   "minute": "70'"
+   "minute": "78'"
   },
   {
    "league": "Pro League",
@@ -2844,7 +2844,7 @@
    "kickoff": "2026-11-28T19:45Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "68'"
+   "minute": "76'"
   },
   {
    "league": "MLS",
@@ -2864,7 +2864,7 @@
    "kickoff": "2026-11-28T19:30Z",
    "prio": 9,
    "live_score": "2-2",
-   "minute": "71'"
+   "minute": "79'"
   },
   {
    "league": "Salvadoran Primera Division",
@@ -2884,7 +2884,7 @@
    "kickoff": "2026-11-28T21:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "7'"
+   "minute": "15'"
   },
   {
    "league": "Guatemalan Liga Nacional",
@@ -2904,7 +2904,7 @@
    "kickoff": "2026-11-28T21:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "11'"
+   "minute": "19'"
   },
   {
    "league": "Guatemalan Liga Nacional",
@@ -2924,7 +2924,7 @@
    "kickoff": "2026-11-28T21:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "11'"
+   "minute": "19'"
   },
   {
    "league": "Guatemalan Liga Nacional",
@@ -2944,7 +2944,7 @@
    "kickoff": "2026-11-28T21:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "11'"
+   "minute": "19'"
   },
   {
    "league": "Guatemalan Liga Nacional",
@@ -2964,7 +2964,7 @@
    "kickoff": "2026-11-28T21:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "11'"
+   "minute": "19'"
   },
   {
    "league": "Guatemalan Liga Nacional",
@@ -2984,7 +2984,7 @@
    "kickoff": "2026-11-28T21:00Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "11'"
+   "minute": "19'"
   },
   {
    "league": "Guatemalan Liga Nacional",
@@ -3004,7 +3004,27 @@
    "kickoff": "2026-11-28T21:00Z",
    "prio": 9,
    "live_score": "0-1",
-   "minute": "10'"
+   "minute": "18'"
+  },
+  {
+   "league": "Liga Bolivie",
+   "home": "Guabirá",
+   "away": "Universitario de Vinto",
+   "status": "live",
+   "conf": 81,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "2-1 (8%) · 1-2 (8%)",
+   "double_chance": "12 81%",
+   "corner": "N/D",
+   "over": "Over 2.5 69%",
+   "btts": "BTTS OUI 68%",
+   "analyse": "2026-11-28 | Buts attendus Guabirá 2.0 - Universitario de Vinto 1.5 | 1/N/2 : 45/19/36% | base sur 12 et 11 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (8 confrontations) : Guabirá 3V · 1N · Universitario de Vinto 4V (scores : 0-1 x3, 3-1, 4-2)  ||  Guabirá : repos 5 j | prochains : Real Tomayapo (Liga Bolivie, 3 j), ABB (Liga Bolivie, 8 j)  ||  Universitario de Vinto : repos 5 j | prochains : Real Potosí (Liga Bolivie, 3 j), Oriente Petrolero (Liga Bolivie, 7 j)",
+   "day": "2026-11-28",
+   "kickoff": "2026-11-28T21:15Z",
+   "prio": 12,
+   "live_score": "0-0",
+   "minute": "6'"
   },
   {
    "league": "Liga Chili",
@@ -3023,8 +3043,8 @@
    "day": "2026-11-28",
    "kickoff": "2026-11-28T21:00Z",
    "prio": 12,
-   "live_score": "0-0",
-   "minute": "9'"
+   "live_score": "1-0",
+   "minute": "17'"
   },
   {
    "league": "Copa Libertadores",
@@ -3043,8 +3063,8 @@
    "day": "2026-11-28",
    "kickoff": "2026-11-28T20:00Z",
    "prio": 12,
-   "live_score": "0-0",
-   "minute": "HT"
+   "live_score": "1-0",
+   "minute": "53'"
   },
   {
    "league": "MLS",
@@ -3135,24 +3155,6 @@
    "day": "2026-11-28",
    "kickoff": "2026-11-28T23:00Z",
    "prio": 10
-  },
-  {
-   "league": "Liga Bolivie",
-   "home": "Guabirá",
-   "away": "Universitario de Vinto",
-   "status": "today",
-   "conf": 81,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "2-1 (8%) · 1-2 (8%)",
-   "double_chance": "12 81%",
-   "corner": "N/D",
-   "over": "Over 2.5 69%",
-   "btts": "BTTS OUI 68%",
-   "analyse": "2026-11-28 | Buts attendus Guabirá 2.0 - Universitario de Vinto 1.5 | 1/N/2 : 45/19/36% | base sur 12 et 11 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (8 confrontations) : Guabirá 3V · 1N · Universitario de Vinto 4V (scores : 0-1 x3, 3-1, 4-2)  ||  Guabirá : repos 5 j | prochains : Real Tomayapo (Liga Bolivie, 3 j), ABB (Liga Bolivie, 8 j)  ||  Universitario de Vinto : repos 5 j | prochains : Real Potosí (Liga Bolivie, 3 j), Oriente Petrolero (Liga Bolivie, 7 j)",
-   "day": "2026-11-28",
-   "kickoff": "2026-11-28T21:15Z",
-   "prio": 12
   },
   {
    "league": "Liga Equateur",
@@ -3762,6 +3764,24 @@
    "btts": "BTTS OUI 53%",
    "analyse": "2026-11-29 | Buts attendus 1. FC Magdeburg 3.2 - Energie Cottbus 0.8 | 1/N/2 : 84/11/6% | base sur 11 et 11 matchs joues | modele Poisson, aucun aleatoire",
    "contexte": "1. FC Magdeburg : 2e/18 (23 pts en 11 m.) | repos 9 j | prochains : VfL Wolfsburg (2. Bundesliga, 7 j), 1. FC Nürnberg (2. Bundesliga, 12 j)  ||  Energie Cottbus : 18e/18 (8 pts en 11 m.) | repos 7 j | prochains : VfL Osnabruck (2. Bundesliga, 5 j), Dynamo Dresden (2. Bundesliga, 13 j)",
+   "day": "2026-11-29",
+   "kickoff": "2026-11-29T12:30Z",
+   "prio": 9
+  },
+  {
+   "league": "2. Bundesliga",
+   "home": "SpVgg Greuther Fürth",
+   "away": "Arminia Bielefeld",
+   "status": "today",
+   "conf": 76,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "2-1 (10%) · 1-2 (7%)",
+   "double_chance": "12 76%",
+   "corner": "N/D",
+   "over": "Over 2.5 58%",
+   "btts": "BTTS OUI 61%",
+   "analyse": "2026-11-29 | Buts attendus SpVgg Greuther Fürth 1.6 - Arminia Bielefeld 1.4 | 1/N/2 : 47/24/29% | base sur 11 et 11 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (4 confrontations) : SpVgg Greuther Fürth 3V · 1N · Arminia Bielefeld 0V (scores : 1-0, 1-1, 3-1)  ||  SpVgg Greuther Fürth : 14e/18 (11 pts en 11 m.) | repos 8 j | prochains : Kaiserslautern (2. Bundesliga, 6 j)  ||  Arminia Bielefeld : 6e/18 (17 pts en 11 m.) | repos 9 j | prochains : Dynamo Dresden (2. Bundesliga, 5 j), Kaiserslautern (2. Bundesliga, 12 j)",
    "day": "2026-11-29",
    "kickoff": "2026-11-29T12:30Z",
    "prio": 9
