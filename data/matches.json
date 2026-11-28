@@ -1,7 +1,7 @@
 {
- "date": "2026-11-28 22:09 UTC",
+ "date": "2026-11-28 22:18 UTC",
  "version": "V17",
- "ts": "2026-11-28T22:09:43.313969+00:00",
+ "ts": "2026-11-28T22:18:08.639777+00:00",
  "stats": {
   "n": 777,
   "n_avant": 392,
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:700~e:401879225\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 13 s"
+  "Durée du run : 5 s"
  ],
  "tickets": [
   {
@@ -2623,8 +2623,8 @@
    "day": "2026-11-28",
    "kickoff": "2026-11-28T20:30Z",
    "prio": 9,
-   "live_score": "1-1",
-   "minute": "72'"
+   "live_score": "2-1",
+   "minute": "81'"
   },
   {
    "league": "MLS",
@@ -2644,7 +2644,7 @@
    "kickoff": "2026-11-28T21:30Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "29'"
+   "minute": "38'"
   },
   {
    "league": "Salvadoran Primera Division",
@@ -2684,7 +2684,7 @@
    "kickoff": "2026-11-28T21:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "49'"
+   "minute": "57'"
   },
   {
    "league": "Guatemalan Liga Nacional",
@@ -2703,8 +2703,8 @@
    "day": "2026-11-28",
    "kickoff": "2026-11-28T21:00Z",
    "prio": 9,
-   "live_score": "0-0",
-   "minute": "49'"
+   "live_score": "1-0",
+   "minute": "57'"
   },
   {
    "league": "Guatemalan Liga Nacional",
@@ -2724,7 +2724,7 @@
    "kickoff": "2026-11-28T21:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "49'"
+   "minute": "57'"
   },
   {
    "league": "Guatemalan Liga Nacional",
@@ -2744,7 +2744,7 @@
    "kickoff": "2026-11-28T21:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "49'"
+   "minute": "57'"
   },
   {
    "league": "Guatemalan Liga Nacional",
@@ -2763,8 +2763,8 @@
    "day": "2026-11-28",
    "kickoff": "2026-11-28T21:00Z",
    "prio": 9,
-   "live_score": "1-0",
-   "minute": "50'"
+   "live_score": "2-0",
+   "minute": "58'"
   },
   {
    "league": "Guatemalan Liga Nacional",
@@ -2784,7 +2784,7 @@
    "kickoff": "2026-11-28T21:00Z",
    "prio": 9,
    "live_score": "0-2",
-   "minute": "49'"
+   "minute": "57'"
   },
   {
    "league": "Liga Bolivie",
@@ -2804,7 +2804,7 @@
    "kickoff": "2026-11-28T21:15Z",
    "prio": 12,
    "live_score": "0-1",
-   "minute": "HT"
+   "minute": "49'"
   },
   {
    "league": "Liga Equateur",
@@ -2824,7 +2824,7 @@
    "kickoff": "2026-11-28T21:30Z",
    "prio": 12,
    "live_score": "0-0",
-   "minute": "39'"
+   "minute": "HT"
   },
   {
    "league": "Liga Chili",
@@ -2844,7 +2844,7 @@
    "kickoff": "2026-11-28T21:00Z",
    "prio": 12,
    "live_score": "1-1",
-   "minute": "46'"
+   "minute": "54'"
   },
   {
    "league": "Concacaf W Championship",
@@ -2864,7 +2864,7 @@
    "kickoff": "2026-11-28T21:30Z",
    "prio": 13,
    "live_score": "1-1",
-   "minute": "33'"
+   "minute": "41'"
   },
   {
    "league": "Liga Argentina",
