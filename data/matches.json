@@ -1,31 +1,31 @@
 {
- "date": "2026-11-28 20:21 UTC",
+ "date": "2026-11-28 20:30 UTC",
  "version": "V17",
- "ts": "2026-11-28T20:21:40.294433+00:00",
+ "ts": "2026-11-28T20:30:03.548411+00:00",
  "stats": {
-  "n": 760,
-  "n_avant": 375,
-  "dc": 79,
+  "n": 762,
+  "n_avant": 377,
+  "dc": 80,
   "over": 54,
   "btts": 55,
   "score": 18,
   "1x2": 62,
-  "n_fav": 363,
+  "n_fav": 364,
   "serre": 73,
-  "n_serre": 397,
+  "n_serre": 398,
   "base_dom": 47,
   "n_euro": 21,
   "dc_euro": 86,
-  "n_ctx": 226,
-  "brier_ctx": 0.588,
-  "brier_base": 0.59,
-  "n_h2h": 189,
-  "brier_h2h": 0.58,
-  "brier_noh2h": 0.584
+  "n_ctx": 227,
+  "brier_ctx": 0.586,
+  "brier_base": 0.588,
+  "n_h2h": 190,
+  "brier_h2h": 0.578,
+  "brier_noh2h": 0.581
  },
  "diag": [
   "Compétitions suivies : 83 dont 7 découvertes automatiquement",
-  "Matchs trouvés aujourd'hui par compétition : fra.coupe_de_france 7, gua.1 6, fra.1 4, usa.1 3, bol.1 3, bel.1 2, ecu.1 2, chi.1 2, esp.1 1, esp.2 1, ita.1 1, ita.2 1",
+  "Matchs trouvés aujourd'hui par compétition : fra.coupe_de_france 6, gua.1 6, fra.1 4, usa.1 3, bol.1 3, bel.1 2, ecu.1 2, chi.1 2, esp.1 1, esp.2 1, ita.1 1, ger.2 1",
   "Matchs ignorés car illisibles : 0",
   "Matchs sans données masqués (remplacés par d'autres) : 155",
   "Matchs africains affichés (à venir / live) : 1",
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:700~e:401879225\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 3 s"
+  "Durée du run : 4 s"
  ],
  "tickets": [
   {
@@ -2624,7 +2624,7 @@
    "kickoff": "2026-11-28T19:00Z",
    "prio": -1,
    "live_score": "1-1",
-   "minute": "61'"
+   "minute": "69'"
   },
   {
    "league": "La Liga",
@@ -2643,8 +2643,8 @@
    "day": "2026-11-28",
    "kickoff": "2026-11-28T20:00Z",
    "prio": 3,
-   "live_score": "0-0",
-   "minute": "20'"
+   "live_score": "0-1",
+   "minute": "29'"
   },
   {
    "league": "Serie A",
@@ -2663,8 +2663,8 @@
    "day": "2026-11-28",
    "kickoff": "2026-11-28T19:45Z",
    "prio": 3,
-   "live_score": "1-0",
-   "minute": "35'"
+   "live_score": "2-0",
+   "minute": "43'"
   },
   {
    "league": "Ligue 1",
@@ -2684,7 +2684,7 @@
    "kickoff": "2026-11-28T19:45Z",
    "prio": 3,
    "live_score": "0-1",
-   "minute": "32'"
+   "minute": "41'"
   },
   {
    "league": "Ligue 1",
@@ -2704,7 +2704,7 @@
    "kickoff": "2026-11-28T19:45Z",
    "prio": 3,
    "live_score": "0-0",
-   "minute": "37'"
+   "minute": "45'"
   },
   {
    "league": "Ligue 1",
@@ -2724,7 +2724,7 @@
    "kickoff": "2026-11-28T19:45Z",
    "prio": 3,
    "live_score": "2-1",
-   "minute": "37'"
+   "minute": "45'"
   },
   {
    "league": "Ligue 1",
@@ -2744,7 +2744,7 @@
    "kickoff": "2026-11-28T19:45Z",
    "prio": 3,
    "live_score": "1-0",
-   "minute": "36'"
+   "minute": "44'"
   },
   {
    "league": "La Liga 2",
@@ -2763,28 +2763,8 @@
    "day": "2026-11-28",
    "kickoff": "2026-11-28T20:00Z",
    "prio": 9,
-   "live_score": "0-1",
-   "minute": "22'"
-  },
-  {
-   "league": "Serie B",
-   "home": "Palermo",
-   "away": "Benevento",
-   "status": "live",
-   "conf": 78,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "2-1 (9%) · 1-2 (7%)",
-   "double_chance": "12 78%",
-   "corner": "N/D",
-   "over": "Over 2.5 65%",
-   "btts": "BTTS OUI 64%",
-   "analyse": "2026-11-28 | Buts attendus Palermo 1.9 - Benevento 1.4 | 1/N/2 : 50/22/28% | base sur 13 et 13 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (2 confrontations) : Palermo 1V · 1N · Benevento 0V (scores : 1-0, 1-1) - trop peu pour influer  ||  Palermo : 1e/20 (30 pts en 13 m.) | repos 4 j | prochains : Hellas Verona (Serie B, 8 j), Cremonese (Serie B, 11 j), Cesena (Serie B, 14 j)  ||  Benevento : 8e/20 (19 pts en 13 m.) | repos 4 j | prochains : Juve Stabia (Serie B, 7 j), Padova (Serie B, 10 j), Mantova (Serie B, 14 j)",
-   "day": "2026-11-28",
-   "kickoff": "2026-11-28T18:30Z",
-   "prio": 9,
-   "live_score": "3-0",
-   "minute": "90'+2'"
+   "live_score": "1-1",
+   "minute": "30'"
   },
   {
    "league": "2. Bundesliga",
@@ -2824,7 +2804,7 @@
    "kickoff": "2026-11-28T20:00Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "19'"
+   "minute": "27'"
   },
   {
    "league": "Pro League",
@@ -2844,7 +2824,7 @@
    "kickoff": "2026-11-28T19:45Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "36'"
+   "minute": "44'"
   },
   {
    "league": "Pro League",
@@ -2864,27 +2844,7 @@
    "kickoff": "2026-11-28T19:45Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "35'"
-  },
-  {
-   "league": "Bundesliga (AUT)",
-   "home": "Austria Lustenau",
-   "away": "Rapid Vienna",
-   "status": "live",
-   "conf": 70,
-   "victoire": "Victoire Rapid Vienna",
-   "score_exact": "1-3 (7%) · 1-2 (7%)",
-   "double_chance": "X2 92%",
-   "corner": "N/D",
-   "over": "Over 2.5 76%",
-   "btts": "BTTS OUI 66%",
-   "analyse": "2026-11-28 | Buts attendus Austria Lustenau 1.1 - Rapid Vienna 3.1 | 1/N/2 : 8/22/70% | base sur 11 et 11 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (5 confrontations) : Austria Lustenau 0V · 3N · Rapid Vienna 2V (scores : 1-1 x2, 3-3, 0-5)  ||  Austria Lustenau : 9e/12 (13 pts en 11 m.) | repos 7 j | prochains : Wolfsberger (Bundesliga (AUT), 8 j), TSV Hartberg (Bundesliga (AUT), 13 j)  ||  Rapid Vienna : 1e/12 (30 pts en 11 m.) | repos 7 j | prochains : LASK Linz (Bundesliga (AUT), 7 j), SV Josko Ried (Bundesliga (AUT), 14 j)",
-   "day": "2026-11-28",
-   "kickoff": "2026-11-28T18:30Z",
-   "prio": 9,
-   "live_score": "2-3",
-   "minute": "90'+3'"
+   "minute": "43'"
   },
   {
    "league": "MLS",
@@ -2904,7 +2864,7 @@
    "kickoff": "2026-11-28T19:30Z",
    "prio": 9,
    "live_score": "2-0",
-   "minute": "41'"
+   "minute": "HT"
   },
   {
    "league": "Liga Bolivie",
@@ -2923,8 +2883,8 @@
    "day": "2026-11-28",
    "kickoff": "2026-11-28T19:00Z",
    "prio": 12,
-   "live_score": "2-2",
-   "minute": "62'"
+   "live_score": "2-3",
+   "minute": "71'"
   },
   {
    "league": "Liga Equateur",
@@ -2944,7 +2904,7 @@
    "kickoff": "2026-11-28T19:00Z",
    "prio": 12,
    "live_score": "0-1",
-   "minute": "60'"
+   "minute": "69'"
   },
   {
    "league": "Copa Libertadores",
@@ -2964,7 +2924,7 @@
    "kickoff": "2026-11-28T20:00Z",
    "prio": 12,
    "live_score": "0-0",
-   "minute": "18'"
+   "minute": "26'"
   },
   {
    "league": "Liga Portugal",
@@ -3685,6 +3645,46 @@
    "day": "2026-11-29",
    "kickoff": "2026-11-29T20:00Z",
    "prio": 3
+  },
+  {
+   "league": "Serie B",
+   "home": "Palermo",
+   "away": "Benevento",
+   "status": "finished",
+   "conf": 78,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "2-1 (9%) · 1-2 (7%)",
+   "double_chance": "12 78%",
+   "corner": "N/D",
+   "over": "Over 2.5 65%",
+   "btts": "BTTS OUI 64%",
+   "analyse": "Resultat 3-0 | 1X2 OK | DC OK | O/U OK | BTTS RATE | Score RATE | pronostic fige avant match",
+   "contexte": "Face-à-face (2 confrontations) : Palermo 1V · 1N · Benevento 0V (scores : 1-0, 1-1) - trop peu pour influer  ||  Palermo : 1e/20 (30 pts en 13 m.) | repos 4 j | prochains : Hellas Verona (Serie B, 8 j), Cremonese (Serie B, 11 j), Cesena (Serie B, 14 j)  ||  Benevento : 8e/20 (19 pts en 13 m.) | repos 4 j | prochains : Juve Stabia (Serie B, 7 j), Padova (Serie B, 10 j), Mantova (Serie B, 14 j)",
+   "day": "2026-11-28",
+   "kickoff": "2026-11-28T18:30Z",
+   "prio": 9,
+   "live_score": "3-0",
+   "minute": "FT"
+  },
+  {
+   "league": "Bundesliga (AUT)",
+   "home": "Austria Lustenau",
+   "away": "Rapid Vienna",
+   "status": "finished",
+   "conf": 70,
+   "victoire": "Victoire Rapid Vienna",
+   "score_exact": "1-3 (7%) · 1-2 (7%)",
+   "double_chance": "X2 92%",
+   "corner": "N/D",
+   "over": "Over 2.5 76%",
+   "btts": "BTTS OUI 66%",
+   "analyse": "Resultat 2-3 | 1X2 OK | DC OK | O/U OK | BTTS OK | Score RATE | pronostic fige avant match",
+   "contexte": "Face-à-face (5 confrontations) : Austria Lustenau 0V · 3N · Rapid Vienna 2V (scores : 1-1 x2, 3-3, 0-5)  ||  Austria Lustenau : 9e/12 (13 pts en 11 m.) | repos 7 j | prochains : Wolfsberger (Bundesliga (AUT), 8 j), TSV Hartberg (Bundesliga (AUT), 13 j)  ||  Rapid Vienna : 1e/12 (30 pts en 11 m.) | repos 7 j | prochains : LASK Linz (Bundesliga (AUT), 7 j), SV Josko Ried (Bundesliga (AUT), 14 j)",
+   "day": "2026-11-28",
+   "kickoff": "2026-11-28T18:30Z",
+   "prio": 9,
+   "live_score": "2-3",
+   "minute": "FT"
   },
   {
    "league": "Liga Portugal",
@@ -4444,46 +4444,6 @@
    "kickoff": "2026-11-28T15:00Z",
    "prio": 9,
    "live_score": "0-3",
-   "minute": "FT"
-  },
-  {
-   "league": "League One",
-   "home": "Leicester City",
-   "away": "Mansfield Town",
-   "status": "finished",
-   "conf": 76,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "2-1 (9%) · 1-2 (7%)",
-   "double_chance": "12 76%",
-   "corner": "N/D",
-   "over": "Over 2.5 57%",
-   "btts": "BTTS OUI 59%",
-   "analyse": "Resultat 1-0 | 1X2 OK | DC OK | O/U RATE | BTTS RATE | Score RATE | pronostic fige avant match",
-   "contexte": "Leicester City : 9e/24 (23 pts en 15 m.) | repos 4 j | prochains : Cambridge United (League One, 3 j), Dover Athletic (FA Cup, 7 j), Sheffield Wednesday (League One, 12 j)  ||  Mansfield Town : 14e/24 (20 pts en 14 m.) | repos 7 j | prochains : Stockport County (League One, 3 j), Colchester United (FA Cup, 7 j), Wycombe Wanderers (League One, 14 j)",
-   "day": "2026-11-28",
-   "kickoff": "2026-11-28T15:00Z",
-   "prio": 9,
-   "live_score": "1-0",
-   "minute": "FT"
-  },
-  {
-   "league": "League One",
-   "home": "Luton Town",
-   "away": "Oxford United",
-   "status": "finished",
-   "conf": 77,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "2-1 (9%) · 1-2 (8%)",
-   "double_chance": "12 77%",
-   "corner": "N/D",
-   "over": "Over 2.5 63%",
-   "btts": "BTTS OUI 64%",
-   "analyse": "Resultat 2-2 | 1X2 RATE | DC RATE | O/U OK | BTTS OK | Score RATE | pronostic fige avant match",
-   "contexte": "Luton Town : 5e/24 (27 pts en 15 m.) | enjeu fort (proche d'une zone cle) | repos 7 j | prochains : Blackpool (League One, 3 j), AFC Fylde (FA Cup, 8 j), Wigan Athletic (League One, 14 j)  ||  Oxford United : 3e/24 (29 pts en 14 m.) | repos 7 j | prochains : Sheffield Wednesday (League One, 3 j), Peterborough United (League One, 7 j), Blackpool (League One, 14 j)",
-   "day": "2026-11-28",
-   "kickoff": "2026-11-28T15:00Z",
-   "prio": 9,
-   "live_score": "2-2",
    "minute": "FT"
   }
  ]
