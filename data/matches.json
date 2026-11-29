@@ -1,7 +1,7 @@
 {
- "date": "2026-11-29 10:14 UTC",
+ "date": "2026-11-29 10:22 UTC",
  "version": "V17",
- "ts": "2026-11-29T10:14:20.517662+00:00",
+ "ts": "2026-11-29T10:22:37.923595+00:00",
  "stats": {
   "n": 725,
   "n_avant": 376,
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:700~e:401879227\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 4 s"
+  "Durée du run : 17 s"
  ],
  "tickets": [
   {
@@ -2619,7 +2619,7 @@
    "over": "Over 2.5 69%",
    "btts": "BTTS OUI 68%",
    "analyse": "2026-11-29 | Buts attendus Udinese 1.8 - Fiorentina 1.7 | 1/N/2 : 39/19/41% | base sur 12 et 12 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (8 confrontations) : Udinese 3V · 1N · Fiorentina 4V (scores : 0-2 x2, 1-0, 2-2)  ||  Udinese : 20e/20 (6 pts en 12 m.) | repos 7 j | prochains : Juventus (Serie A, 7 j), Frosinone (Serie A, 12 j)  ||  Fiorentina : 16e/20 (9 pts en 12 m.) | repos 6 j | prochains : Cagliari (Serie A, 8 j)",
+   "contexte": "Face-à-face (8 confrontations) : Udinese 3V · 1N · Fiorentina 4V (scores : 0-2 x2, 1-0, 2-2)  ||  Udinese : 20e/20 (6 pts en 12 m.) | repos 7 j | prochains : Juventus (Serie A, 7 j), Frosinone (Serie A, 12 j)  ||  Fiorentina : 16e/20 (9 pts en 12 m.) | repos 6 j | prochains : Cagliari (Serie A, 8 j), Parma (Serie A, 14 j)",
    "day": "2026-11-29",
    "kickoff": "2026-11-29T11:30Z",
    "prio": 3
@@ -2637,7 +2637,7 @@
    "over": "Under 2.5 64%",
    "btts": "BTTS NON 58%",
    "analyse": "2026-11-29 | Buts attendus Everton 0.9 - Liverpool 1.2 | 1/N/2 : 24/28/48% | base sur 11 et 11 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (8 confrontations) : Everton 1V · 2N · Liverpool 5V (scores : 0-2 x2, 1-2 x2, 0-0)  ||  Everton : 9e/20 (16 pts en 11 m.) | repos 6 j | prochains : Aston Villa (Premier League, 3 j), Fulham (Premier League, 7 j)  ||  Liverpool : repos 2 j | prochains : Sunderland (Premier League, 3 j), Peñarol (Liga Uruguay, 4 j), Chelsea (Premier League, 6 j)",
+   "contexte": "Face-à-face (8 confrontations) : Everton 1V · 2N · Liverpool 5V (scores : 0-2 x2, 1-2 x2, 0-0)  ||  Everton : 9e/20 (16 pts en 11 m.) | repos 6 j | prochains : Aston Villa (Premier League, 3 j), Fulham (Premier League, 7 j), Brighton & Hove Albion (Premier League, 14 j)  ||  Liverpool : repos 2 j | prochains : Sunderland (Premier League, 3 j), Peñarol (Liga Uruguay, 4 j), Chelsea (Premier League, 6 j)",
    "day": "2026-11-29",
    "kickoff": "2026-11-29T12:00Z",
    "prio": 3
@@ -2655,7 +2655,7 @@
    "over": "Under 2.5 61%",
    "btts": "BTTS NON 55%",
    "analyse": "2026-11-29 | Buts attendus Valencia 1.2 - Osasuna 1.0 | 1/N/2 : 44/28/29% | base sur 13 et 13 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (8 confrontations) : Valencia 4V · 2N · Osasuna 2V (scores : 1-0 x3, 2-1, 1-2)  ||  Valencia : 18e/20 (12 pts en 13 m.) | repos 8 j | prochains : Real Jaen CF (Coupe du Roi, 4 j), Getafe (La Liga, 7 j)  ||  Osasuna : 14e/20 (15 pts en 13 m.) | repos 7 j | prochains : Amorebieta (Coupe du Roi, 4 j), Elche (La Liga, 7 j)",
+   "contexte": "Face-à-face (8 confrontations) : Valencia 4V · 2N · Osasuna 2V (scores : 1-0 x3, 2-1, 1-2)  ||  Valencia : 18e/20 (12 pts en 13 m.) | repos 8 j | prochains : Real Jaen CF (Coupe du Roi, 4 j), Getafe (La Liga, 7 j), Atlético Madrid (La Liga, 14 j)  ||  Osasuna : 14e/20 (15 pts en 13 m.) | repos 7 j | prochains : Amorebieta (Coupe du Roi, 4 j), Elche (La Liga, 7 j), Real Madrid (La Liga, 14 j)",
    "day": "2026-11-29",
    "kickoff": "2026-11-29T13:00Z",
    "prio": 3
@@ -2673,7 +2673,7 @@
    "over": "Over 2.5 67%",
    "btts": "BTTS OUI 61%",
    "analyse": "2026-11-29 | Buts attendus Sassuolo 1.2 - Napoli 2.1 | 1/N/2 : 17/16/67% | base sur 12 et 12 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (6 confrontations) : Sassuolo 0V · 0N · Napoli 6V (scores : 0-2 x3, 0-4, 1-6)  ||  Sassuolo : 18e/20 (8 pts en 12 m.) | repos 7 j | prochains : Juventus (Coupe d'Italie, 4 j), Venezia (Serie A, 8 j), Lecce (Serie A, 13 j)  ||  Napoli : 9e/20 (18 pts en 12 m.) | repos 5 j | prochains : Lecce (Serie A, 6 j), Club Brugge (Ligue des champions, 9 j)",
+   "contexte": "Face-à-face (6 confrontations) : Sassuolo 0V · 0N · Napoli 6V (scores : 0-2 x3, 0-4, 1-6)  ||  Sassuolo : 18e/20 (8 pts en 12 m.) | repos 7 j | prochains : Juventus (Coupe d'Italie, 4 j), Venezia (Serie A, 8 j), Lecce (Serie A, 13 j)  ||  Napoli : 9e/20 (18 pts en 12 m.) | repos 5 j | prochains : Lecce (Serie A, 6 j), Club Brugge (Ligue des champions, 9 j), AC Milan (Serie A, 14 j)",
    "day": "2026-11-29",
    "kickoff": "2026-11-29T14:00Z",
    "prio": 3
@@ -2691,7 +2691,7 @@
    "over": "Over 2.5 73%",
    "btts": "BTTS OUI 68%",
    "analyse": "2026-11-29 | Buts attendus AJ Auxerre 1.5 - Marseille 2.2 | 1/N/2 : 27/16/57% | base sur 11 et 11 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (6 confrontations) : AJ Auxerre 2V · 0N · Marseille 4V (scores : 0-1 x2, 0-2, 1-2)  ||  AJ Auxerre : 15e/18 (11 pts en 11 m.) | repos 8 j | prochains : Lille (Ligue 1, 6 j), Toulouse (Ligue 1, 12 j)  ||  Marseille : 7e/18 (18 pts en 11 m.) | repos 3 j | prochains : Nice (Ligue 1, 7 j), Celta Vigo (Ligue Europa, 11 j)",
+   "contexte": "Face-à-face (6 confrontations) : AJ Auxerre 2V · 0N · Marseille 4V (scores : 0-1 x2, 0-2, 1-2)  ||  AJ Auxerre : 15e/18 (11 pts en 11 m.) | repos 8 j | prochains : Lille (Ligue 1, 6 j), Toulouse (Ligue 1, 12 j)  ||  Marseille : 7e/18 (18 pts en 11 m.) | repos 3 j | prochains : Nice (Ligue 1, 7 j), Celta Vigo (Ligue Europa, 11 j), Lyon (Ligue 1, 14 j)",
    "day": "2026-11-29",
    "kickoff": "2026-11-29T14:00Z",
    "prio": 3
@@ -2799,7 +2799,7 @@
    "over": "Over 2.5 78%",
    "btts": "BTTS OUI 66%",
    "analyse": "2026-11-29 | Buts attendus Deportivo 1.2 - Barcelona 3.0 | 1/N/2 : 12/15/73% | base sur 13 et 13 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Deportivo : 12e/20 (15 pts en 13 m.) | repos 8 j | prochains : Portugalete (Coupe du Roi, 3 j), Racing Santander (La Liga, 6 j)  ||  Barcelona : 1e/20 (36 pts en 13 m.) | repos 4 j | prochains : Atlético Madrid (La Liga, 3 j), Celta Vigo (La Liga, 6 j), Manchester City (Ligue des champions, 9 j)",
+   "contexte": "Deportivo : 12e/20 (15 pts en 13 m.) | repos 8 j | prochains : Portugalete (Coupe du Roi, 3 j), Racing Santander (La Liga, 6 j), Athletic Club (La Liga, 14 j)  ||  Barcelona : 1e/20 (36 pts en 13 m.) | repos 4 j | prochains : Atlético Madrid (La Liga, 3 j), Celta Vigo (La Liga, 6 j), Manchester City (Ligue des champions, 9 j)",
    "day": "2026-11-29",
    "kickoff": "2026-11-29T15:15Z",
    "prio": 3
@@ -2817,7 +2817,7 @@
    "over": "Over 2.5 71%",
    "btts": "BTTS OUI 70%",
    "analyse": "2026-11-29 | Buts attendus Toulouse 2.1 - Stade Rennais 1.6 | 1/N/2 : 49/22/29% | base sur 11 et 11 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (8 confrontations) : Toulouse 4V · 2N · Stade Rennais 2V (scores : 2-1 x2, 1-2, 3-1)  ||  Toulouse : 12e/18 (14 pts en 11 m.) | repos 8 j | prochains : Paris Saint-Germain (Ligue 1, 5 j), AJ Auxerre (Ligue 1, 12 j)  ||  Stade Rennais : 10e/18 (17 pts en 11 m.) | repos 3 j | prochains : Brest (Ligue 1, 7 j), Dinamo Zagreb (Ligue Europa, 11 j)",
+   "contexte": "Face-à-face (8 confrontations) : Toulouse 4V · 2N · Stade Rennais 2V (scores : 2-1 x2, 1-2, 3-1)  ||  Toulouse : 12e/18 (14 pts en 11 m.) | repos 8 j | prochains : Paris Saint-Germain (Ligue 1, 5 j), AJ Auxerre (Ligue 1, 12 j)  ||  Stade Rennais : 10e/18 (17 pts en 11 m.) | repos 3 j | prochains : Brest (Ligue 1, 7 j), Dinamo Zagreb (Ligue Europa, 11 j), AS Monaco (Ligue 1, 14 j)",
    "day": "2026-11-29",
    "kickoff": "2026-11-29T16:15Z",
    "prio": 3
@@ -2853,7 +2853,7 @@
    "over": "Over 2.5 74%",
    "btts": "BTTS OUI 75%",
    "analyse": "2026-11-29 | Buts attendus TSG Hoffenheim 2.3 - FC Augsburg 1.7 | 1/N/2 : 48/28/24% | base sur 10 et 10 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (8 confrontations) : TSG Hoffenheim 3V · 4N · FC Augsburg 1V (scores : 1-1 x2, 1-0, 0-1)  ||  TSG Hoffenheim : 15e/18 (12 pts en 10 m.) | repos 3 j | prochains : SC Freiburg (Bundesliga, 6 j), Anderlecht (Ligue Europa, 11 j)  ||  FC Augsburg : 14e/18 (12 pts en 10 m.) | repos 7 j | prochains : VfL Bochum (Coupe d'Allemagne, 3 j), FC Cologne (Bundesliga, 6 j), Borussia Dortmund (Bundesliga, 13 j)",
+   "contexte": "Face-à-face (8 confrontations) : TSG Hoffenheim 3V · 4N · FC Augsburg 1V (scores : 1-1 x2, 1-0, 0-1)  ||  TSG Hoffenheim : 15e/18 (12 pts en 10 m.) | repos 3 j | prochains : SC Freiburg (Bundesliga, 6 j), Anderlecht (Ligue Europa, 11 j), Bayern Munich (Bundesliga, 14 j)  ||  FC Augsburg : 14e/18 (12 pts en 10 m.) | repos 7 j | prochains : VfL Bochum (Coupe d'Allemagne, 3 j), FC Cologne (Bundesliga, 6 j), Borussia Dortmund (Bundesliga, 13 j)",
    "day": "2026-11-29",
    "kickoff": "2026-11-29T16:30Z",
    "prio": 3
@@ -2871,7 +2871,7 @@
    "over": "Over 2.5 81%",
    "btts": "BTTS OUI 66%",
    "analyse": "2026-11-29 | Buts attendus AS Roma 3.4 - Monza 1.1 | 1/N/2 : 77/17/7% | base sur 12 et 12 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (6 confrontations) : AS Roma 4V · 2N · Monza 0V (scores : 1-1 x2, 3-0, 1-0)  ||  AS Roma : 3e/20 (30 pts en 12 m.) | repos 4 j | prochains : Bologna (Serie A, 5 j), Sporting CP (Ligue des champions, 9 j)  ||  Monza : 14e/20 (10 pts en 12 m.) | repos 6 j | prochains : Como (Serie A, 6 j)",
+   "contexte": "Face-à-face (6 confrontations) : AS Roma 4V · 2N · Monza 0V (scores : 1-1 x2, 3-0, 1-0)  ||  AS Roma : 3e/20 (30 pts en 12 m.) | repos 4 j | prochains : Bologna (Serie A, 5 j), Sporting CP (Ligue des champions, 9 j), Lazio (Serie A, 14 j)  ||  Monza : 14e/20 (10 pts en 12 m.) | repos 6 j | prochains : Como (Serie A, 6 j)",
    "day": "2026-11-29",
    "kickoff": "2026-11-29T17:00Z",
    "prio": 3
@@ -2943,7 +2943,7 @@
    "over": "Under 2.5 64%",
    "btts": "BTTS NON 63%",
    "analyse": "2026-11-29 | Buts attendus Lyon 1.2 - AS Monaco 0.8 | 1/N/2 : 48/21/31% | base sur 11 et 11 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (8 confrontations) : Lyon 4V · 0N · AS Monaco 4V (scores : 1-2 x2, 3-1 x2, 0-2 x2)  ||  Lyon : 5e/18 (20 pts en 11 m.) | repos 3 j | prochains : Troyes (Ligue 1, 7 j), Union St.-Gilloise (Ligue Europa, 11 j)  ||  AS Monaco : 9e/18 (17 pts en 11 m.) | repos 3 j | prochains : Angers (Ligue 1, 6 j), Brighton & Hove Albion (Conference League, 11 j)",
+   "contexte": "Face-à-face (8 confrontations) : Lyon 4V · 0N · AS Monaco 4V (scores : 1-2 x2, 3-1 x2, 0-2 x2)  ||  Lyon : 5e/18 (20 pts en 11 m.) | repos 3 j | prochains : Troyes (Ligue 1, 7 j), Union St.-Gilloise (Ligue Europa, 11 j), Marseille (Ligue 1, 14 j)  ||  AS Monaco : 9e/18 (17 pts en 11 m.) | repos 3 j | prochains : Angers (Ligue 1, 6 j), Brighton & Hove Albion (Conference League, 11 j), Stade Rennais (Ligue 1, 14 j)",
    "day": "2026-11-29",
    "kickoff": "2026-11-29T19:45Z",
    "prio": 3
@@ -2979,7 +2979,7 @@
    "over": "Over 2.5 55%",
    "btts": "BTTS OUI 58%",
    "analyse": "2026-11-29 | Buts attendus Çorum FK 1.4 - Kocaelispor 1.5 | 1/N/2 : 35/25/40% | base sur 11 et 12 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Çorum FK : 11e/18 (15 pts en 11 m.) | repos 6 j | prochains : Trabzonspor (Super Lig, 7 j), Amed SFK (Super Lig, 12 j)  ||  Kocaelispor : 8e/18 (20 pts en 12 m.) | repos 8 j | prochains : Erzurum BB (Super Lig, 7 j)",
+   "contexte": "Çorum FK : 11e/18 (15 pts en 11 m.) | repos 6 j | prochains : Trabzonspor (Super Lig, 7 j), Amed SFK (Super Lig, 12 j)  ||  Kocaelispor : 8e/18 (20 pts en 12 m.) | repos 8 j | prochains : Erzurum BB (Super Lig, 7 j), Genclerbirligi (Super Lig, 14 j)",
    "day": "2026-11-29",
    "kickoff": "2026-11-29T10:30Z",
    "prio": 9
@@ -2997,7 +2997,7 @@
    "over": "Over 2.5 76%",
    "btts": "BTTS OUI 75%",
    "analyse": "2026-11-29 | Buts attendus ADO Den Haag 2.0 - FC Utrecht 2.0 | 1/N/2 : 39/21/40% | base sur 12 et 11 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "ADO Den Haag : 16e/18 (9 pts en 12 m.) | repos 7 j | prochains : Excelsior (Eredivisie, 7 j)  ||  FC Utrecht : 13e/18 (12 pts en 11 m.) | repos 8 j | prochains : Ajax Amsterdam (Eredivisie, 7 j), Fortuna Sittard (Eredivisie, 13 j)",
+   "contexte": "ADO Den Haag : 16e/18 (9 pts en 12 m.) | repos 7 j | prochains : Excelsior (Eredivisie, 7 j), Willem II (Eredivisie, 14 j)  ||  FC Utrecht : 13e/18 (12 pts en 11 m.) | repos 8 j | prochains : Ajax Amsterdam (Eredivisie, 7 j), Fortuna Sittard (Eredivisie, 13 j)",
    "day": "2026-11-29",
    "kickoff": "2026-11-29T11:15Z",
    "prio": 9
@@ -3051,7 +3051,7 @@
    "over": "Over 2.5 56%",
    "btts": "BTTS OUI 58%",
    "analyse": "2026-11-29 | Buts attendus SpVgg Greuther Fürth 1.6 - Arminia Bielefeld 1.3 | 1/N/2 : 51/24/24% | base sur 10 et 11 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (4 confrontations) : SpVgg Greuther Fürth 3V · 1N · Arminia Bielefeld 0V (scores : 1-0, 1-1, 3-1)  ||  SpVgg Greuther Fürth : 13e/18 (11 pts en 10 m.) | repos 8 j | prochains : Kaiserslautern (2. Bundesliga, 6 j)  ||  Arminia Bielefeld : 7e/18 (17 pts en 11 m.) | repos 9 j | prochains : Dynamo Dresden (2. Bundesliga, 5 j), Kaiserslautern (2. Bundesliga, 12 j)",
+   "contexte": "Face-à-face (4 confrontations) : SpVgg Greuther Fürth 3V · 1N · Arminia Bielefeld 0V (scores : 1-0, 1-1, 3-1)  ||  SpVgg Greuther Fürth : 13e/18 (11 pts en 10 m.) | repos 8 j | prochains : Kaiserslautern (2. Bundesliga, 6 j), VfL Wolfsburg (2. Bundesliga, 14 j)  ||  Arminia Bielefeld : 7e/18 (17 pts en 11 m.) | repos 9 j | prochains : Dynamo Dresden (2. Bundesliga, 5 j), Kaiserslautern (2. Bundesliga, 12 j)",
    "day": "2026-11-29",
    "kickoff": "2026-11-29T12:30Z",
    "prio": 9
@@ -3069,7 +3069,7 @@
    "over": "Over 2.5 70%",
    "btts": "BTTS OUI 70%",
    "analyse": "2026-11-29 | Buts attendus TSV Eintracht Braunschweig 1.7 - VfL Wolfsburg 2.0 | 1/N/2 : 33/22/45% | base sur 10 et 11 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "TSV Eintracht Braunschweig : 14e/18 (11 pts en 10 m.) | repos 8 j | prochains : SV Darmstadt 98 (2. Bundesliga, 7 j), Karlsruher SC (2. Bundesliga, 13 j)  ||  VfL Wolfsburg : 2e/18 (21 pts en 11 m.) | repos 8 j | prochains : 1. FC Magdeburg (2. Bundesliga, 7 j)",
+   "contexte": "TSV Eintracht Braunschweig : 14e/18 (11 pts en 10 m.) | repos 8 j | prochains : SV Darmstadt 98 (2. Bundesliga, 7 j), Karlsruher SC (2. Bundesliga, 13 j)  ||  VfL Wolfsburg : 2e/18 (21 pts en 11 m.) | repos 8 j | prochains : 1. FC Magdeburg (2. Bundesliga, 7 j), SpVgg Greuther Fürth (2. Bundesliga, 14 j)",
    "day": "2026-11-29",
    "kickoff": "2026-11-29T12:30Z",
    "prio": 9
@@ -3087,7 +3087,7 @@
    "over": "Over 2.5 59%",
    "btts": "BTTS OUI 67%",
    "analyse": "2026-11-29 | Buts attendus Sint-Truidense 1.6 - Racing Genk 1.6 | 1/N/2 : 28/34/38% | base sur 10 et 10 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (8 confrontations) : Sint-Truidense 0V · 5N · Racing Genk 3V (scores : 2-2 x2, 0-0, 3-3)  ||  Sint-Truidense : 15e/18 (10 pts en 10 m.) | repos 3 j | prochains : Ajax Amsterdam (Conference League, 11 j)  ||  Racing Genk : 7e/18 (15 pts en 10 m.) | repos 8 j | prochains : OH Leuven (Pro League, 12 j)",
+   "contexte": "Face-à-face (8 confrontations) : Sint-Truidense 0V · 5N · Racing Genk 3V (scores : 2-2 x2, 0-0, 3-3)  ||  Sint-Truidense : 15e/18 (10 pts en 10 m.) | repos 3 j | prochains : Ajax Amsterdam (Conference League, 11 j), KAA Gent (Pro League, 14 j)  ||  Racing Genk : 7e/18 (15 pts en 10 m.) | repos 8 j | prochains : OH Leuven (Pro League, 12 j)",
    "day": "2026-11-29",
    "kickoff": "2026-11-29T12:30Z",
    "prio": 9
@@ -3123,7 +3123,7 @@
    "over": "Over 2.5 55%",
    "btts": "BTTS NON 52%",
    "analyse": "2026-11-29 | Buts attendus Eyupspor 0.7 - Istanbul Basaksehir 2.3 | 1/N/2 : 9/23/69% | base sur 12 et 12 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (4 confrontations) : Eyupspor 0V · 2N · Istanbul Basaksehir 2V (scores : 1-1, 1-3, 0-0)  ||  Eyupspor : 18e/18 (3 pts en 12 m.) | repos 7 j | prochains : Genclerbirligi (Super Lig, 7 j), Galatasaray (Super Lig, 13 j)  ||  Istanbul Basaksehir : 7e/18 (20 pts en 12 m.) | repos 6 j | prochains : Fenerbahce (Super Lig, 6 j)",
+   "contexte": "Face-à-face (4 confrontations) : Eyupspor 0V · 2N · Istanbul Basaksehir 2V (scores : 1-1, 1-3, 0-0)  ||  Eyupspor : 18e/18 (3 pts en 12 m.) | repos 7 j | prochains : Genclerbirligi (Super Lig, 7 j), Galatasaray (Super Lig, 13 j)  ||  Istanbul Basaksehir : 7e/18 (20 pts en 12 m.) | repos 6 j | prochains : Fenerbahce (Super Lig, 6 j), Caykur Rizespor (Super Lig, 14 j)",
    "day": "2026-11-29",
    "kickoff": "2026-11-29T13:00Z",
    "prio": 9
@@ -3177,7 +3177,7 @@
    "over": "Over 2.5 82%",
    "btts": "BTTS OUI 80%",
    "analyse": "2026-11-29 | Buts attendus Feyenoord Rotterdam 2.0 - Ajax Amsterdam 2.5 | 1/N/2 : 34/21/45% | base sur 12 et 12 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (8 confrontations) : Feyenoord Rotterdam 3V · 2N · Ajax Amsterdam 3V (scores : 1-1 x2, 0-2 x2, 3-2)  ||  Feyenoord Rotterdam : 4e/18 (22 pts en 12 m.) | repos 5 j | prochains : Willem II (Eredivisie, 6 j), Viking FK (Ligue des champions, 9 j)  ||  Ajax Amsterdam : 3e/18 (25 pts en 12 m.) | repos 3 j | prochains : FC Utrecht (Eredivisie, 7 j), Sint-Truidense (Conference League, 11 j)",
+   "contexte": "Face-à-face (8 confrontations) : Feyenoord Rotterdam 3V · 2N · Ajax Amsterdam 3V (scores : 1-1 x2, 0-2 x2, 3-2)  ||  Feyenoord Rotterdam : 4e/18 (22 pts en 12 m.) | repos 5 j | prochains : Willem II (Eredivisie, 6 j), Viking FK (Ligue des champions, 9 j), FC Groningen (Eredivisie, 14 j)  ||  Ajax Amsterdam : 3e/18 (25 pts en 12 m.) | repos 3 j | prochains : FC Utrecht (Eredivisie, 7 j), Sint-Truidense (Conference League, 11 j), SC Cambuur (Eredivisie, 14 j)",
    "day": "2026-11-29",
    "kickoff": "2026-11-29T13:30Z",
    "prio": 9
@@ -3213,7 +3213,7 @@
    "over": "Over 2.5 55%",
    "btts": "BTTS OUI 54%",
    "analyse": "2026-11-29 | Buts attendus SK Sturm Graz 1.7 - WSG Swarovski Tirol 1.1 | 1/N/2 : 55/21/24% | base sur 10 et 11 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (8 confrontations) : SK Sturm Graz 5V · 1N · WSG Swarovski Tirol 2V (scores : 2-0 x2, 1-0, 4-2)  ||  SK Sturm Graz : 8e/12 (12 pts en 10 m.) | repos 3 j | prochains : Austria Vienna (Bundesliga (AUT), 7 j), AZ Alkmaar (Ligue Europa, 11 j)  ||  WSG Swarovski Tirol : 9e/12 (12 pts en 11 m.) | repos 8 j | prochains : SV Josko Ried (Bundesliga (AUT), 7 j), SC Rheindorf Altach (Bundesliga (AUT), 13 j)",
+   "contexte": "Face-à-face (8 confrontations) : SK Sturm Graz 5V · 1N · WSG Swarovski Tirol 2V (scores : 2-0 x2, 1-0, 4-2)  ||  SK Sturm Graz : 8e/12 (12 pts en 10 m.) | repos 3 j | prochains : Austria Vienna (Bundesliga (AUT), 7 j), AZ Alkmaar (Ligue Europa, 11 j), Grazer AK (Bundesliga (AUT), 14 j)  ||  WSG Swarovski Tirol : 9e/12 (12 pts en 11 m.) | repos 8 j | prochains : SV Josko Ried (Bundesliga (AUT), 7 j), SC Rheindorf Altach (Bundesliga (AUT), 13 j)",
    "day": "2026-11-29",
    "kickoff": "2026-11-29T13:30Z",
    "prio": 9
@@ -3249,7 +3249,7 @@
    "over": "Under 2.5 54%",
    "btts": "BTTS NON 56%",
    "analyse": "2026-11-29 | Buts attendus Modena 1.7 - Padova 0.8 | 1/N/2 : 60/23/16% | base sur 13 et 13 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (2 confrontations) : Modena 0V · 0N · Padova 2V (scores : 0-2, 1-2) - trop peu pour influer  ||  Modena : 2e/20 (27 pts en 13 m.) | repos 4 j | prochains : Arezzo (Serie B, 6 j), Sampdoria (Serie B, 9 j)  ||  Padova : 13e/20 (16 pts en 13 m.) | repos 4 j | prochains : Vicenza (Serie B, 6 j), Benevento (Serie B, 9 j), Juve Stabia (Serie B, 13 j)",
+   "contexte": "Face-à-face (2 confrontations) : Modena 0V · 0N · Padova 2V (scores : 0-2, 1-2) - trop peu pour influer  ||  Modena : 2e/20 (27 pts en 13 m.) | repos 4 j | prochains : Arezzo (Serie B, 6 j), Sampdoria (Serie B, 9 j), Catanzaro (Serie B, 14 j)  ||  Padova : 13e/20 (16 pts en 13 m.) | repos 4 j | prochains : Vicenza (Serie B, 6 j), Benevento (Serie B, 9 j), Juve Stabia (Serie B, 13 j)",
    "day": "2026-11-29",
    "kickoff": "2026-11-29T14:00Z",
    "prio": 9
@@ -3267,7 +3267,7 @@
    "over": "Under 2.5 59%",
    "btts": "BTTS NON 51%",
    "analyse": "2026-11-29 | Buts attendus Sudtirol 1.2 - Mantova 1.2 | 1/N/2 : 30/32/38% | base sur 13 et 13 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (4 confrontations) : Sudtirol 0V · 2N · Mantova 2V (scores : 2-2, 0-2, 1-1)  ||  Sudtirol : 10e/20 (18 pts en 13 m.) | repos 5 j | prochains : US Avellino (Serie B, 7 j), Empoli (Serie B, 10 j)  ||  Mantova : 6e/20 (22 pts en 13 m.) | repos 4 j | prochains : Ascoli (Serie B, 6 j), Vicenza (Serie B, 9 j), Benevento (Serie B, 13 j)",
+   "contexte": "Face-à-face (4 confrontations) : Sudtirol 0V · 2N · Mantova 2V (scores : 2-2, 0-2, 1-1)  ||  Sudtirol : 10e/20 (18 pts en 13 m.) | repos 5 j | prochains : US Avellino (Serie B, 7 j), Empoli (Serie B, 10 j), Hellas Verona (Serie B, 14 j)  ||  Mantova : 6e/20 (22 pts en 13 m.) | repos 4 j | prochains : Ascoli (Serie B, 6 j), Vicenza (Serie B, 9 j), Benevento (Serie B, 13 j)",
    "day": "2026-11-29",
    "kickoff": "2026-11-29T14:00Z",
    "prio": 9
@@ -3285,7 +3285,7 @@
    "over": "Over 2.5 52%",
    "btts": "BTTS OUI 57%",
    "analyse": "2026-11-29 | Buts attendus Antwerp 1.3 - Anderlecht 1.4 | 1/N/2 : 29/29/43% | base sur 10 et 11 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (8 confrontations) : Antwerp 1V · 3N · Anderlecht 4V (scores : 0-0 x2, 0-1, 3-1)  ||  Antwerp : 17e/18 (6 pts en 10 m.) | repos 8 j | prochains : RAAL La Louvière (Pro League, 13 j)  ||  Anderlecht : 5e/18 (20 pts en 11 m.) | repos 3 j | prochains : TSG Hoffenheim (Ligue Europa, 11 j)",
+   "contexte": "Face-à-face (8 confrontations) : Antwerp 1V · 3N · Anderlecht 4V (scores : 0-0 x2, 0-1, 3-1)  ||  Antwerp : 17e/18 (6 pts en 10 m.) | repos 8 j | prochains : RAAL La Louvière (Pro League, 13 j)  ||  Anderlecht : 5e/18 (20 pts en 11 m.) | repos 3 j | prochains : TSG Hoffenheim (Ligue Europa, 11 j), Royal Charleroi SC (Pro League, 14 j)",
    "day": "2026-11-29",
    "kickoff": "2026-11-29T15:00Z",
    "prio": 9
@@ -3321,7 +3321,7 @@
    "over": "Under 2.5 65%",
    "btts": "BTTS NON 59%",
    "analyse": "2026-11-29 | Buts attendus Atromitos 0.8 - Panathinaikos 1.3 | 1/N/2 : 20/31/49% | base sur 10 et 11 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (8 confrontations) : Atromitos 1V · 3N · Panathinaikos 4V (scores : 0-2 x2, 1-1 x2, 0-5)  ||  Atromitos : 12e/14 (7 pts en 10 m.) | repos 7 j | prochains : Panetolikos (Super League (GRE), 8 j)  ||  Panathinaikos : 1e/14 (30 pts en 11 m.) | repos 3 j | prochains : Aris (Super League (GRE), 7 j), SC Freiburg (Conference League, 11 j)",
+   "contexte": "Face-à-face (8 confrontations) : Atromitos 1V · 3N · Panathinaikos 4V (scores : 0-2 x2, 1-1 x2, 0-5)  ||  Atromitos : 12e/14 (7 pts en 10 m.) | repos 7 j | prochains : Panetolikos (Super League (GRE), 8 j), Olympiacos (Super League (GRE), 14 j)  ||  Panathinaikos : 1e/14 (30 pts en 11 m.) | repos 3 j | prochains : Aris (Super League (GRE), 7 j), SC Freiburg (Conference League, 11 j), PAOK (Super League (GRE), 14 j)",
    "day": "2026-11-29",
    "kickoff": "2026-11-29T15:00Z",
    "prio": 9
