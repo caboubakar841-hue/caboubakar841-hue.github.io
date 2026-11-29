@@ -1,10 +1,10 @@
 {
- "date": "2026-11-29 13:09 UTC",
+ "date": "2026-11-29 13:17 UTC",
  "version": "V17",
- "ts": "2026-11-29T13:09:08.220598+00:00",
+ "ts": "2026-11-29T13:17:33.203704+00:00",
  "stats": {
-  "n": 726,
-  "n_avant": 377,
+  "n": 727,
+  "n_avant": 378,
   "dc": 79,
   "over": 54,
   "btts": 55,
@@ -12,7 +12,7 @@
   "1x2": 61,
   "n_fav": 343,
   "serre": 72,
-  "n_serre": 383,
+  "n_serre": 384,
   "base_dom": 47,
   "n_euro": 21,
   "dc_euro": 86,
@@ -25,7 +25,7 @@
  },
  "diag": [
   "Compétitions suivies : 83 dont 7 découvertes automatiquement",
-  "Matchs trouvés aujourd'hui par compétition : fra.coupe_de_france 11, eng.1 6, bra.1 6, chi.1 6, ned.1 5, esp.1 4, esp.2 4, ita.1 4, ita.2 4, bel.1 4, gre.1 4, den.1 4",
+  "Matchs trouvés aujourd'hui par compétition : fra.coupe_de_france 11, eng.1 6, bra.1 6, chi.1 6, esp.1 4, esp.2 4, ita.1 4, ita.2 4, ned.1 4, bel.1 4, gre.1 4, den.1 4",
   "Matchs ignorés car illisibles : 0",
   "Matchs sans données masqués (remplacés par d'autres) : 137",
   "Matchs africains affichés (à venir / live) : 0",
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:700~e:401879227\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 3 s"
+  "Durée du run : 5 s"
  ],
  "tickets": [
   {
@@ -67,8 +67,8 @@
        "pick": "BTTS OUI",
        "code": "BY",
        "p": 75,
-       "ok": null,
-       "score": null
+       "ok": true,
+       "score": "3-4"
       },
       {
        "id": "401874725",
@@ -2624,7 +2624,7 @@
    "kickoff": "2026-11-29T12:00Z",
    "prio": 3,
    "live_score": "1-1",
-   "minute": "51'"
+   "minute": "59'"
   },
   {
    "league": "La Liga",
@@ -2644,7 +2644,7 @@
    "kickoff": "2026-11-29T13:00Z",
    "prio": 3,
    "live_score": "0-0",
-   "minute": "8'"
+   "minute": "16'"
   },
   {
    "league": "Serie A",
@@ -2664,7 +2664,7 @@
    "kickoff": "2026-11-29T11:30Z",
    "prio": 3,
    "live_score": "1-0",
-   "minute": "79'"
+   "minute": "88'"
   },
   {
    "league": "Championship",
@@ -2684,7 +2684,7 @@
    "kickoff": "2026-11-29T12:00Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "50'"
+   "minute": "58'"
   },
   {
    "league": "La Liga 2",
@@ -2704,7 +2704,7 @@
    "kickoff": "2026-11-29T13:00Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "9'"
+   "minute": "17'"
   },
   {
    "league": "2. Bundesliga",
@@ -2724,7 +2724,7 @@
    "kickoff": "2026-11-29T12:30Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "39'"
+   "minute": "45'+2'"
   },
   {
    "league": "2. Bundesliga",
@@ -2744,7 +2744,7 @@
    "kickoff": "2026-11-29T12:30Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "38'"
+   "minute": "HT"
   },
   {
    "league": "2. Bundesliga",
@@ -2764,27 +2764,7 @@
    "kickoff": "2026-11-29T12:30Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "39'"
-  },
-  {
-   "league": "Eredivisie",
-   "home": "ADO Den Haag",
-   "away": "FC Utrecht",
-   "status": "live",
-   "conf": 79,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "1-2 (7%) · 2-1 (7%)",
-   "double_chance": "12 79%",
-   "corner": "N/D",
-   "over": "Over 2.5 76%",
-   "btts": "BTTS OUI 75%",
-   "analyse": "2026-11-29 | Buts attendus ADO Den Haag 2.0 - FC Utrecht 2.0 | 1/N/2 : 39/21/40% | base sur 12 et 11 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "ADO Den Haag : 16e/18 (9 pts en 12 m.) | repos 7 j | prochains : Excelsior (Eredivisie, 7 j), Willem II (Eredivisie, 14 j)  ||  FC Utrecht : 13e/18 (12 pts en 11 m.) | repos 8 j | prochains : Ajax Amsterdam (Eredivisie, 7 j), Fortuna Sittard (Eredivisie, 13 j)",
-   "day": "2026-11-29",
-   "kickoff": "2026-11-29T11:15Z",
-   "prio": 9,
-   "live_score": "3-4",
-   "minute": "90'+3'"
+   "minute": "HT"
   },
   {
    "league": "Pro League",
@@ -2804,7 +2784,7 @@
    "kickoff": "2026-11-29T12:30Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "39'"
+   "minute": "45'+2'"
   },
   {
    "league": "Super Lig",
@@ -2823,8 +2803,8 @@
    "day": "2026-11-29",
    "kickoff": "2026-11-29T13:00Z",
    "prio": 9,
-   "live_score": "0-0",
-   "minute": "9'"
+   "live_score": "0-1",
+   "minute": "18'"
   },
   {
    "league": "Superliga (DEN)",
@@ -2844,7 +2824,7 @@
    "kickoff": "2026-11-29T13:00Z",
    "prio": 9,
    "live_score": "1-1",
-   "minute": "8'"
+   "minute": "17'"
   },
   {
    "league": "Superliga (DEN)",
@@ -2864,7 +2844,7 @@
    "kickoff": "2026-11-29T13:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "9'"
+   "minute": "17'"
   },
   {
    "league": "Indian Football League",
@@ -2884,7 +2864,7 @@
    "kickoff": "2026-11-29T13:00Z",
    "prio": 10,
    "live_score": "0-0",
-   "minute": "9'"
+   "minute": "17'"
   },
   {
    "league": "Serie A",
@@ -3605,6 +3585,26 @@
    "day": "2026-11-29",
    "kickoff": "2026-11-29T18:30Z",
    "prio": 9
+  },
+  {
+   "league": "Eredivisie",
+   "home": "ADO Den Haag",
+   "away": "FC Utrecht",
+   "status": "finished",
+   "conf": 79,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "1-2 (7%) · 2-1 (7%)",
+   "double_chance": "12 79%",
+   "corner": "N/D",
+   "over": "Over 2.5 76%",
+   "btts": "BTTS OUI 75%",
+   "analyse": "Resultat 3-4 | 1X2 OK | DC OK | O/U OK | BTTS OK | Score RATE | pronostic fige avant match",
+   "contexte": "ADO Den Haag : 16e/18 (9 pts en 12 m.) | repos 7 j | prochains : Excelsior (Eredivisie, 7 j), Willem II (Eredivisie, 14 j)  ||  FC Utrecht : 13e/18 (12 pts en 11 m.) | repos 8 j | prochains : Ajax Amsterdam (Eredivisie, 7 j), Fortuna Sittard (Eredivisie, 13 j)",
+   "day": "2026-11-29",
+   "kickoff": "2026-11-29T11:15Z",
+   "prio": 9,
+   "live_score": "3-4",
+   "minute": "FT"
   },
   {
    "league": "Super Lig",
@@ -4384,26 +4384,6 @@
    "kickoff": "2026-11-28T20:00Z",
    "prio": 3,
    "live_score": "1-2",
-   "minute": "FT"
-  },
-  {
-   "league": "La Liga 2",
-   "home": "Real Valladolid",
-   "away": "Real Sociedad II",
-   "status": "finished",
-   "conf": 61,
-   "victoire": "Victoire Real Valladolid",
-   "score_exact": "2-1 (10%) · 3-1 (7%)",
-   "double_chance": "1X 81%",
-   "corner": "N/D",
-   "over": "Over 2.5 66%",
-   "btts": "BTTS OUI 62%",
-   "analyse": "Resultat 3-1 | 1X2 OK | DC OK | O/U OK | BTTS OK | Score OK | pronostic fige avant match",
-   "contexte": "Face-à-face (2 confrontations) : Real Valladolid 1V · 0N · Real Sociedad II 1V (scores : 0-1, 1-0) - trop peu pour influer  ||  Real Valladolid : 14e/22 (19 pts en 15 m.) | repos 6 j | prochains : Zamora CF (Coupe du Roi, 4 j), Girona (La Liga 2, 8 j)  ||  Real Sociedad II : 20e/22 (13 pts en 14 m.) | repos 7 j | prochains : Leganés (La Liga 2, 7 j), Real Oviedo (La Liga 2, 14 j)",
-   "day": "2026-11-28",
-   "kickoff": "2026-11-28T20:00Z",
-   "prio": 9,
-   "live_score": "3-1",
    "minute": "FT"
   }
  ]
