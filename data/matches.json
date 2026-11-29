@@ -1,31 +1,31 @@
 {
- "date": "2026-11-29 17:35 UTC",
+ "date": "2026-11-29 17:43 UTC",
  "version": "V17",
- "ts": "2026-11-29T17:35:07.215928+00:00",
+ "ts": "2026-11-29T17:43:24.595249+00:00",
  "stats": {
-  "n": 760,
-  "n_avant": 411,
+  "n": 762,
+  "n_avant": 413,
   "dc": 78,
   "over": 54,
   "btts": 55,
   "score": 18,
   "1x2": 61,
-  "n_fav": 357,
+  "n_fav": 358,
   "serre": 72,
-  "n_serre": 403,
+  "n_serre": 404,
   "base_dom": 46,
   "n_euro": 21,
   "dc_euro": 86,
-  "n_ctx": 250,
-  "brier_ctx": 0.609,
-  "brier_base": 0.612,
-  "n_h2h": 218,
-  "brier_h2h": 0.604,
-  "brier_noh2h": 0.608
+  "n_ctx": 252,
+  "brier_ctx": 0.611,
+  "brier_base": 0.615,
+  "n_h2h": 220,
+  "brier_h2h": 0.606,
+  "brier_noh2h": 0.612
  },
  "diag": [
   "Compétitions suivies : 83 dont 7 découvertes automatiquement",
-  "Matchs trouvés aujourd'hui par compétition : bra.1 6, chi.1 6, par.1 3, bol.1 3, esp.1 2, esp.2 2, ita.1 2, ita.2 2, ger.1 2, fra.1 2, ned.1 2, por.1 2",
+  "Matchs trouvés aujourd'hui par compétition : bra.1 6, chi.1 6, par.1 3, bol.1 3, esp.1 2, esp.2 2, ita.1 2, ita.2 2, ger.1 2, fra.1 2, por.1 2, bel.1 2",
   "Matchs ignorés car illisibles : 0",
   "Matchs sans données masqués (remplacés par d'autres) : 138",
   "Matchs africains affichés (à venir / live) : 1",
@@ -2623,8 +2623,8 @@
    "day": "2026-11-29",
    "kickoff": "2026-11-29T16:30Z",
    "prio": 3,
-   "live_score": "1-1",
-   "minute": "HT"
+   "live_score": "1-2",
+   "minute": "54'"
   },
   {
    "league": "La Liga",
@@ -2643,8 +2643,8 @@
    "day": "2026-11-29",
    "kickoff": "2026-11-29T17:30Z",
    "prio": 3,
-   "live_score": "0-0",
-   "minute": "3'"
+   "live_score": "0-1",
+   "minute": "11'"
   },
   {
    "league": "Serie A",
@@ -2663,8 +2663,8 @@
    "day": "2026-11-29",
    "kickoff": "2026-11-29T17:00Z",
    "prio": 3,
-   "live_score": "2-0",
-   "minute": "35'"
+   "live_score": "3-0",
+   "minute": "43'"
   },
   {
    "league": "Bundesliga",
@@ -2684,7 +2684,7 @@
    "kickoff": "2026-11-29T16:30Z",
    "prio": 3,
    "live_score": "0-4",
-   "minute": "HT"
+   "minute": "47'"
   },
   {
    "league": "Ligue 1",
@@ -2703,8 +2703,8 @@
    "day": "2026-11-29",
    "kickoff": "2026-11-29T16:15Z",
    "prio": 3,
-   "live_score": "2-0",
-   "minute": "59'"
+   "live_score": "3-0",
+   "minute": "68'"
   },
   {
    "league": "La Liga 2",
@@ -2724,7 +2724,7 @@
    "kickoff": "2026-11-29T17:30Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "4'"
+   "minute": "13'"
   },
   {
    "league": "Serie B",
@@ -2744,27 +2744,27 @@
    "kickoff": "2026-11-29T16:15Z",
    "prio": 9,
    "live_score": "0-1",
-   "minute": "60'"
+   "minute": "68'"
   },
   {
-   "league": "Eredivisie",
-   "home": "PEC Zwolle",
-   "away": "AZ Alkmaar",
+   "league": "Pro League",
+   "home": "Standard Liege",
+   "away": "Club Brugge",
    "status": "live",
-   "conf": 58,
-   "victoire": "Victoire AZ Alkmaar",
-   "score_exact": "1-2 (9%) · 1-3 (7%)",
-   "double_chance": "X2 81%",
+   "conf": 83,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "1-2 (9%) · 2-1 (9%)",
+   "double_chance": "12 83%",
    "corner": "N/D",
-   "over": "Over 2.5 62%",
-   "btts": "BTTS OUI 60%",
-   "analyse": "2026-11-29 | Buts attendus PEC Zwolle 1.1 - AZ Alkmaar 2.1 | 1/N/2 : 19/23/58% | base sur 12 et 11 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (6 confrontations) : PEC Zwolle 1V · 2N · AZ Alkmaar 3V (scores : 2-2 x2, 0-3, 1-2)  ||  PEC Zwolle : 9e/18 (15 pts en 12 m.) | repos 8 j | prochains : Fortuna Sittard (Eredivisie, 6 j), Excelsior (Eredivisie, 13 j)  ||  AZ Alkmaar : 6e/18 (20 pts en 11 m.) | repos 3 j | prochains : PSV Eindhoven (Eredivisie, 6 j), SK Sturm Graz (Ligue Europa, 11 j), NEC Nijmegen (Eredivisie, 14 j)",
+   "over": "Over 2.5 64%",
+   "btts": "BTTS OUI 62%",
+   "analyse": "2026-11-29 | Buts attendus Standard Liege 1.4 - Club Brugge 1.8 | 1/N/2 : 37/17/46% | base sur 11 et 10 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (8 confrontations) : Standard Liege 4V · 0N · Club Brugge 4V (scores : 0-2 x2, 2-1 x2, 3-0)  ||  Standard Liege : 6e/18 (17 pts en 11 m.) | repos 7 j | prochains : Zulte-Waregem (Pro League, 13 j)  ||  Club Brugge : 3e/18 (25 pts en 10 m.) | repos 4 j | prochains : Napoli (Ligue des champions, 9 j), KVC Westerlo (Pro League, 14 j)",
    "day": "2026-11-29",
-   "kickoff": "2026-11-29T15:45Z",
+   "kickoff": "2026-11-29T17:30Z",
    "prio": 9,
-   "live_score": "1-1",
-   "minute": "90'+1'"
+   "live_score": "0-0",
+   "minute": "3'"
   },
   {
    "league": "Super Lig",
@@ -2784,7 +2784,7 @@
    "kickoff": "2026-11-29T16:00Z",
    "prio": 9,
    "live_score": "2-0",
-   "minute": "71'"
+   "minute": "80'"
   },
   {
    "league": "Super League (GRE)",
@@ -2804,7 +2804,7 @@
    "kickoff": "2026-11-29T17:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "30'"
+   "minute": "38'"
   },
   {
    "league": "Bundesliga (AUT)",
@@ -2824,7 +2824,7 @@
    "kickoff": "2026-11-29T16:00Z",
    "prio": 9,
    "live_score": "1-1",
-   "minute": "76'"
+   "minute": "84'"
   },
   {
    "league": "Superliga (DEN)",
@@ -2844,27 +2844,7 @@
    "kickoff": "2026-11-29T17:00Z",
    "prio": 9,
    "live_score": "0-1",
-   "minute": "35'"
-  },
-  {
-   "league": "Dutch Keuken Kampioen Divisie",
-   "home": "Roda JC Kerkrade",
-   "away": "De Graafschap",
-   "status": "live",
-   "conf": 76,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "2-1 (9%) · 1-2 (7%)",
-   "double_chance": "12 76%",
-   "corner": "N/D",
-   "over": "Under 2.5 51%",
-   "btts": "BTTS OUI 51%",
-   "analyse": "2026-11-29 | Buts attendus Roda JC Kerkrade 1.7 - De Graafschap 1.0 | 1/N/2 : 49/24/27% | base sur 14 et 15 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (8 confrontations) : Roda JC Kerkrade 3V · 2N · De Graafschap 3V (scores : 3-2 x2, 0-2 x2, 0-0)  ||  Roda JC Kerkrade : repos 9 j | prochains : FC Eindhoven (Dutch Keuken Kampioen Divisie, 7 j), FC Den Bosch (Dutch Keuken Kampioen Divisie, 12 j)  ||  De Graafschap : repos 6 j | prochains : Jong PSV (Dutch Keuken Kampioen Divisie, 8 j), FC Dordrecht (Dutch Keuken Kampioen Divisie, 12 j)",
-   "day": "2026-11-29",
-   "kickoff": "2026-11-29T15:45Z",
-   "prio": 10,
-   "live_score": "1-2",
-   "minute": "90'+1'"
+   "minute": "43'"
   },
   {
    "league": "Bundesliga",
@@ -2937,24 +2917,6 @@
    "day": "2026-11-29",
    "kickoff": "2026-11-29T20:00Z",
    "prio": 3
-  },
-  {
-   "league": "Pro League",
-   "home": "Standard Liege",
-   "away": "Club Brugge",
-   "status": "today",
-   "conf": 83,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "1-2 (9%) · 2-1 (9%)",
-   "double_chance": "12 83%",
-   "corner": "N/D",
-   "over": "Over 2.5 64%",
-   "btts": "BTTS OUI 62%",
-   "analyse": "2026-11-29 | Buts attendus Standard Liege 1.4 - Club Brugge 1.8 | 1/N/2 : 37/17/46% | base sur 11 et 10 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (8 confrontations) : Standard Liege 4V · 0N · Club Brugge 4V (scores : 0-2 x2, 2-1 x2, 3-0)  ||  Standard Liege : 6e/18 (17 pts en 11 m.) | repos 7 j | prochains : Zulte-Waregem (Pro League, 13 j)  ||  Club Brugge : 3e/18 (25 pts en 10 m.) | repos 4 j | prochains : Napoli (Ligue des champions, 9 j), KVC Westerlo (Pro League, 14 j)",
-   "day": "2026-11-29",
-   "kickoff": "2026-11-29T17:30Z",
-   "prio": 9
   },
   {
    "league": "Liga Portugal",
@@ -3585,6 +3547,64 @@
    "day": "2026-11-30",
    "kickoff": "2026-11-30T17:30Z",
    "prio": 3
+  },
+  {
+   "league": "Serie A",
+   "home": "Cagliari",
+   "away": "AC Milan",
+   "status": "today",
+   "conf": 53,
+   "victoire": "Victoire AC Milan",
+   "score_exact": "1-2 (9%) · 0-1 (12%)",
+   "double_chance": "X2 80%",
+   "corner": "N/D",
+   "over": "Under 2.5 51%",
+   "btts": "BTTS OUI 51%",
+   "analyse": "2026-11-30 | Buts attendus Cagliari 1.0 - AC Milan 1.7 | 1/N/2 : 20/26/53% | base sur 12 et 12 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (6 confrontations) : Cagliari 1V · 2N · AC Milan 3V (scores : 1-3, 1-5, 3-3)  ||  Cagliari : 10e/20 (16 pts en 12 m.) | repos 9 j | prochains : Fiorentina (Serie A, 7 j), Venezia (Serie A, 12 j)  ||  AC Milan : 4e/20 (27 pts en 12 m.) | repos 4 j | prochains : Parma (Serie A, 6 j), Sunderland (Ligue Europa, 10 j), Napoli (Serie A, 13 j)",
+   "day": "2026-11-30",
+   "kickoff": "2026-11-30T19:45Z",
+   "prio": 3
+  },
+  {
+   "league": "Eredivisie",
+   "home": "PEC Zwolle",
+   "away": "AZ Alkmaar",
+   "status": "finished",
+   "conf": 58,
+   "victoire": "Victoire AZ Alkmaar",
+   "score_exact": "1-2 (9%) · 1-3 (7%)",
+   "double_chance": "X2 81%",
+   "corner": "N/D",
+   "over": "Over 2.5 62%",
+   "btts": "BTTS OUI 60%",
+   "analyse": "Resultat 1-1 | 1X2 RATE | DC OK | O/U RATE | BTTS OK | Score RATE | pronostic fige avant match",
+   "contexte": "Face-à-face (6 confrontations) : PEC Zwolle 1V · 2N · AZ Alkmaar 3V (scores : 2-2 x2, 0-3, 1-2)  ||  PEC Zwolle : 9e/18 (15 pts en 12 m.) | repos 8 j | prochains : Fortuna Sittard (Eredivisie, 6 j), Excelsior (Eredivisie, 13 j)  ||  AZ Alkmaar : 6e/18 (20 pts en 11 m.) | repos 3 j | prochains : PSV Eindhoven (Eredivisie, 6 j), SK Sturm Graz (Ligue Europa, 11 j), NEC Nijmegen (Eredivisie, 14 j)",
+   "day": "2026-11-29",
+   "kickoff": "2026-11-29T15:45Z",
+   "prio": 9,
+   "live_score": "1-1",
+   "minute": "FT"
+  },
+  {
+   "league": "Dutch Keuken Kampioen Divisie",
+   "home": "Roda JC Kerkrade",
+   "away": "De Graafschap",
+   "status": "finished",
+   "conf": 76,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "2-1 (9%) · 1-2 (7%)",
+   "double_chance": "12 76%",
+   "corner": "N/D",
+   "over": "Under 2.5 51%",
+   "btts": "BTTS OUI 51%",
+   "analyse": "Resultat 1-2 | 1X2 OK | DC OK | O/U RATE | BTTS OK | Score OK | pronostic fige avant match",
+   "contexte": "Face-à-face (8 confrontations) : Roda JC Kerkrade 3V · 2N · De Graafschap 3V (scores : 3-2 x2, 0-2 x2, 0-0)  ||  Roda JC Kerkrade : repos 9 j | prochains : FC Eindhoven (Dutch Keuken Kampioen Divisie, 7 j), FC Den Bosch (Dutch Keuken Kampioen Divisie, 12 j)  ||  De Graafschap : repos 6 j | prochains : Jong PSV (Dutch Keuken Kampioen Divisie, 8 j), FC Dordrecht (Dutch Keuken Kampioen Divisie, 12 j)",
+   "day": "2026-11-29",
+   "kickoff": "2026-11-29T15:45Z",
+   "prio": 10,
+   "live_score": "1-2",
+   "minute": "FT"
   },
   {
    "league": "Super League (GRE)",
@@ -4344,46 +4364,6 @@
    "kickoff": "2026-11-29T07:00Z",
    "prio": 12,
    "live_score": "4-1",
-   "minute": "FT"
-  },
-  {
-   "league": "J1 League",
-   "home": "Kawasaki Frontale",
-   "away": "Gamba Osaka",
-   "status": "finished",
-   "conf": 51,
-   "victoire": "Victoire Kawasaki Frontale",
-   "score_exact": "2-1 (8%) · 3-1 (6%)",
-   "double_chance": "12 76%",
-   "corner": "N/D",
-   "over": "Over 2.5 60%",
-   "btts": "BTTS OUI 59%",
-   "analyse": "Resultat 1-2 | 1X2 RATE | DC OK | O/U OK | BTTS OK | Score RATE | pronostic fige avant match",
-   "contexte": "Face-à-face (8 confrontations) : Kawasaki Frontale 1V · 3N · Gamba Osaka 4V (scores : 2-2 x2, 4-0, 0-2)  ||  Kawasaki Frontale : repos 4 j | prochains : FC Tokyo (J1 League, 5 j)  ||  Gamba Osaka : repos 4 j | prochains : Jeonbuk Hyundai Motors (AFC Champions League, 3 j), Yokohama F. Marinos (J1 League, 7 j), Tokyo Verdy 1969 (J1 League, 13 j)",
-   "day": "2026-11-29",
-   "kickoff": "2026-11-29T06:00Z",
-   "prio": 12,
-   "live_score": "1-2",
-   "minute": "FT"
-  },
-  {
-   "league": "J1 League",
-   "home": "Nagoya Grampus",
-   "away": "Avispa Fukuoka",
-   "status": "finished",
-   "conf": 54,
-   "victoire": "Victoire Nagoya Grampus",
-   "score_exact": "2-1 (9%) · 1-0 (11%)",
-   "double_chance": "1X 81%",
-   "corner": "N/D",
-   "over": "Under 2.5 50%",
-   "btts": "BTTS OUI 51%",
-   "analyse": "Resultat 1-0 | 1X2 OK | DC OK | O/U OK | BTTS RATE | Score OK | pronostic fige avant match",
-   "contexte": "Face-à-face (8 confrontations) : Nagoya Grampus 3V · 3N · Avispa Fukuoka 2V (scores : 0-1 x2, 2-1, 0-0)  ||  Nagoya Grampus : repos 4 j | prochains : Urawa Red Diamonds (J1 League, 6 j)  ||  Avispa Fukuoka : repos 4 j | prochains : Kashiwa Reysol (J1 League, 7 j)",
-   "day": "2026-11-29",
-   "kickoff": "2026-11-29T06:00Z",
-   "prio": 12,
-   "live_score": "1-0",
    "minute": "FT"
   }
  ]
