@@ -1,31 +1,31 @@
 {
- "date": "2026-11-29 14:23 UTC",
+ "date": "2026-11-29 14:32 UTC",
  "version": "V17",
- "ts": "2026-11-29T14:23:52.792812+00:00",
+ "ts": "2026-11-29T14:32:09.408912+00:00",
  "stats": {
-  "n": 732,
-  "n_avant": 383,
+  "n": 734,
+  "n_avant": 385,
   "dc": 79,
   "over": 54,
   "btts": 55,
   "score": 18,
   "1x2": 61,
-  "n_fav": 345,
+  "n_fav": 346,
   "serre": 72,
-  "n_serre": 387,
+  "n_serre": 388,
   "base_dom": 47,
   "n_euro": 21,
   "dc_euro": 86,
-  "n_ctx": 229,
+  "n_ctx": 230,
   "brier_ctx": 0.6,
-  "brier_base": 0.603,
-  "n_h2h": 197,
-  "brier_h2h": 0.593,
-  "brier_noh2h": 0.597
+  "brier_base": 0.605,
+  "n_h2h": 198,
+  "brier_h2h": 0.594,
+  "brier_noh2h": 0.599
  },
  "diag": [
   "Compétitions suivies : 83 dont 7 découvertes automatiquement",
-  "Matchs trouvés aujourd'hui par compétition : fra.coupe_de_france 11, bra.1 6, chi.1 6, eng.1 5, esp.1 4, esp.2 4, ita.2 4, ned.1 4, bel.1 4, gre.1 4, den.1 4, ita.1 3",
+  "Matchs trouvés aujourd'hui par compétition : fra.coupe_de_france 11, bra.1 6, chi.1 6, eng.1 5, esp.1 4, esp.2 4, ita.2 4, ned.1 4, gre.1 4, den.1 4, ita.1 3, ger.1 3",
   "Matchs ignorés car illisibles : 0",
   "Matchs sans données masqués (remplacés par d'autres) : 137",
   "Matchs africains affichés (à venir / live) : 0",
@@ -176,8 +176,8 @@
        "pick": "Double chance 1X (1. FC Magdeburg ou nul)",
        "code": "1X",
        "p": 94,
-       "ok": null,
-       "score": null
+       "ok": true,
+       "score": "2-1"
       },
       {
        "id": "401875535",
@@ -2624,7 +2624,7 @@
    "kickoff": "2026-11-29T14:05Z",
    "prio": 3,
    "live_score": "0-1",
-   "minute": "19'"
+   "minute": "27'"
   },
   {
    "league": "Premier League",
@@ -2644,7 +2644,7 @@
    "kickoff": "2026-11-29T14:05Z",
    "prio": 3,
    "live_score": "0-0",
-   "minute": "18'"
+   "minute": "27'"
   },
   {
    "league": "Premier League",
@@ -2663,8 +2663,8 @@
    "day": "2026-11-29",
    "kickoff": "2026-11-29T14:05Z",
    "prio": 3,
-   "live_score": "0-0",
-   "minute": "18'"
+   "live_score": "0-1",
+   "minute": "26'"
   },
   {
    "league": "Premier League",
@@ -2684,7 +2684,7 @@
    "kickoff": "2026-11-29T14:05Z",
    "prio": 3,
    "live_score": "0-0",
-   "minute": "19'"
+   "minute": "27'"
   },
   {
    "league": "La Liga",
@@ -2703,8 +2703,8 @@
    "day": "2026-11-29",
    "kickoff": "2026-11-29T13:00Z",
    "prio": 3,
-   "live_score": "0-1",
-   "minute": "67'"
+   "live_score": "1-1",
+   "minute": "75'"
   },
   {
    "league": "Serie A",
@@ -2724,7 +2724,27 @@
    "kickoff": "2026-11-29T14:00Z",
    "prio": 3,
    "live_score": "0-0",
-   "minute": "23'"
+   "minute": "32'"
+  },
+  {
+   "league": "Bundesliga",
+   "home": "SC Freiburg",
+   "away": "RB Leipzig",
+   "status": "live",
+   "conf": 81,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "1-2 (10%) · 2-1 (7%)",
+   "double_chance": "12 81%",
+   "corner": "N/D",
+   "over": "Over 2.5 67%",
+   "btts": "BTTS OUI 65%",
+   "analyse": "2026-11-29 | Buts attendus SC Freiburg 2.1 - RB Leipzig 1.4 | 1/N/2 : 42/19/39% | base sur 10 et 10 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (8 confrontations) : SC Freiburg 1V · 1N · RB Leipzig 6V (scores : 1-3 x3, 0-1, 1-4)  ||  SC Freiburg : 3e/18 (22 pts en 10 m.) | repos 3 j | prochains : Kaiserslautern (Coupe d'Allemagne, 3 j), TSG Hoffenheim (Bundesliga, 6 j), Panathinaikos (Conference League, 11 j)  ||  RB Leipzig : 4e/18 (21 pts en 10 m.) | repos 5 j | prochains : Bayer Leverkusen (Coupe d'Allemagne, 3 j), Mainz (Bundesliga, 6 j), Manchester United (Ligue des champions, 9 j)",
+   "day": "2026-11-29",
+   "kickoff": "2026-11-29T14:30Z",
+   "prio": 3,
+   "live_score": "0-0",
+   "minute": "2'"
   },
   {
    "league": "Ligue 1",
@@ -2744,7 +2764,7 @@
    "kickoff": "2026-11-29T14:00Z",
    "prio": 3,
    "live_score": "0-1",
-   "minute": "22'"
+   "minute": "30'"
   },
   {
    "league": "La Liga 2",
@@ -2763,8 +2783,8 @@
    "day": "2026-11-29",
    "kickoff": "2026-11-29T13:00Z",
    "prio": 9,
-   "live_score": "2-0",
-   "minute": "65'"
+   "live_score": "2-1",
+   "minute": "74'"
   },
   {
    "league": "Serie B",
@@ -2784,7 +2804,7 @@
    "kickoff": "2026-11-29T14:00Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "22'"
+   "minute": "30'"
   },
   {
    "league": "Serie B",
@@ -2804,27 +2824,7 @@
    "kickoff": "2026-11-29T14:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "22'"
-  },
-  {
-   "league": "2. Bundesliga",
-   "home": "1. FC Magdeburg",
-   "away": "Energie Cottbus",
-   "status": "live",
-   "conf": 82,
-   "victoire": "Victoire 1. FC Magdeburg",
-   "score_exact": "3-1 (8%) · 2-1 (8%)",
-   "double_chance": "1X 94%",
-   "corner": "N/D",
-   "over": "Over 2.5 75%",
-   "btts": "BTTS OUI 53%",
-   "analyse": "2026-11-29 | Buts attendus 1. FC Magdeburg 3.1 - Energie Cottbus 0.8 | 1/N/2 : 82/11/6% | base sur 10 et 11 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "1. FC Magdeburg : 3e/18 (20 pts en 10 m.) | repos 9 j | prochains : VfL Wolfsburg (2. Bundesliga, 7 j), 1. FC Nürnberg (2. Bundesliga, 12 j)  ||  Energie Cottbus : 17e/18 (8 pts en 11 m.) | repos 7 j | prochains : VfL Osnabruck (2. Bundesliga, 5 j), Dynamo Dresden (2. Bundesliga, 13 j)",
-   "day": "2026-11-29",
-   "kickoff": "2026-11-29T12:30Z",
-   "prio": 9,
-   "live_score": "2-0",
-   "minute": "87'"
+   "minute": "30'"
   },
   {
    "league": "Eredivisie",
@@ -2844,7 +2844,7 @@
    "kickoff": "2026-11-29T13:30Z",
    "prio": 9,
    "live_score": "1-1",
-   "minute": "44'"
+   "minute": "HT"
   },
   {
    "league": "Eredivisie",
@@ -2867,26 +2867,6 @@
    "minute": "HT"
   },
   {
-   "league": "Pro League",
-   "home": "Sint-Truidense",
-   "away": "Racing Genk",
-   "status": "live",
-   "conf": 72,
-   "victoire": "Serré : Nul ou Racing Genk",
-   "score_exact": "2-2 (10%) · 1-2 (8%)",
-   "double_chance": "X2 72%",
-   "corner": "N/D",
-   "over": "Over 2.5 59%",
-   "btts": "BTTS OUI 67%",
-   "analyse": "2026-11-29 | Buts attendus Sint-Truidense 1.6 - Racing Genk 1.6 | 1/N/2 : 28/34/38% | base sur 10 et 10 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (8 confrontations) : Sint-Truidense 0V · 5N · Racing Genk 3V (scores : 2-2 x2, 0-0, 3-3)  ||  Sint-Truidense : 15e/18 (10 pts en 10 m.) | repos 3 j | prochains : Ajax Amsterdam (Conference League, 11 j), KAA Gent (Pro League, 14 j)  ||  Racing Genk : 7e/18 (15 pts en 10 m.) | repos 8 j | prochains : OH Leuven (Pro League, 12 j)",
-   "day": "2026-11-29",
-   "kickoff": "2026-11-29T12:30Z",
-   "prio": 9,
-   "live_score": "3-3",
-   "minute": "90'+6'"
-  },
-  {
    "league": "Super Lig",
    "home": "Eyupspor",
    "away": "Istanbul Basaksehir",
@@ -2903,8 +2883,8 @@
    "day": "2026-11-29",
    "kickoff": "2026-11-29T13:00Z",
    "prio": 9,
-   "live_score": "1-3",
-   "minute": "67'"
+   "live_score": "1-4",
+   "minute": "75'"
   },
   {
    "league": "Bundesliga (AUT)",
@@ -2963,8 +2943,8 @@
    "day": "2026-11-29",
    "kickoff": "2026-11-29T13:00Z",
    "prio": 9,
-   "live_score": "1-2",
-   "minute": "65'"
+   "live_score": "1-3",
+   "minute": "73'"
   },
   {
    "league": "Superliga (DEN)",
@@ -2984,7 +2964,7 @@
    "kickoff": "2026-11-29T13:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "60'"
+   "minute": "69'"
   },
   {
    "league": "Indian Football League",
@@ -3004,7 +2984,7 @@
    "kickoff": "2026-11-29T13:00Z",
    "prio": 10,
    "live_score": "1-1",
-   "minute": "66'"
+   "minute": "74'"
   },
   {
    "league": "Indian Super League",
@@ -3024,25 +3004,7 @@
    "kickoff": "2026-11-29T14:00Z",
    "prio": 13,
    "live_score": "0-0",
-   "minute": "23'"
-  },
-  {
-   "league": "Bundesliga",
-   "home": "SC Freiburg",
-   "away": "RB Leipzig",
-   "status": "today",
-   "conf": 81,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "1-2 (10%) · 2-1 (7%)",
-   "double_chance": "12 81%",
-   "corner": "N/D",
-   "over": "Over 2.5 67%",
-   "btts": "BTTS OUI 65%",
-   "analyse": "2026-11-29 | Buts attendus SC Freiburg 2.1 - RB Leipzig 1.4 | 1/N/2 : 42/19/39% | base sur 10 et 10 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (8 confrontations) : SC Freiburg 1V · 1N · RB Leipzig 6V (scores : 1-3 x3, 0-1, 1-4)  ||  SC Freiburg : 3e/18 (22 pts en 10 m.) | repos 3 j | prochains : Kaiserslautern (Coupe d'Allemagne, 3 j), TSG Hoffenheim (Bundesliga, 6 j), Panathinaikos (Conference League, 11 j)  ||  RB Leipzig : 4e/18 (21 pts en 10 m.) | repos 5 j | prochains : Bayer Leverkusen (Coupe d'Allemagne, 3 j), Mainz (Bundesliga, 6 j), Manchester United (Ligue des champions, 9 j)",
-   "day": "2026-11-29",
-   "kickoff": "2026-11-29T14:30Z",
-   "prio": 3
+   "minute": "31'"
   },
   {
    "league": "La Liga",
@@ -3747,6 +3709,44 @@
    "prio": 9
   },
   {
+   "league": "Dutch Keuken Kampioen Divisie",
+   "home": "Roda JC Kerkrade",
+   "away": "De Graafschap",
+   "status": "today",
+   "conf": 76,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "2-1 (9%) · 1-2 (7%)",
+   "double_chance": "12 76%",
+   "corner": "N/D",
+   "over": "Under 2.5 51%",
+   "btts": "BTTS OUI 51%",
+   "analyse": "2026-11-29 | Buts attendus Roda JC Kerkrade 1.7 - De Graafschap 1.0 | 1/N/2 : 49/24/27% | base sur 14 et 15 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (8 confrontations) : Roda JC Kerkrade 3V · 2N · De Graafschap 3V (scores : 3-2 x2, 0-2 x2, 0-0)  ||  Roda JC Kerkrade : repos 9 j | prochains : FC Eindhoven (Dutch Keuken Kampioen Divisie, 7 j), FC Den Bosch (Dutch Keuken Kampioen Divisie, 12 j)  ||  De Graafschap : repos 6 j | prochains : Jong PSV (Dutch Keuken Kampioen Divisie, 8 j), FC Dordrecht (Dutch Keuken Kampioen Divisie, 12 j)",
+   "day": "2026-11-29",
+   "kickoff": "2026-11-29T15:45Z",
+   "prio": 10
+  },
+  {
+   "league": "2. Bundesliga",
+   "home": "1. FC Magdeburg",
+   "away": "Energie Cottbus",
+   "status": "finished",
+   "conf": 82,
+   "victoire": "Victoire 1. FC Magdeburg",
+   "score_exact": "3-1 (8%) · 2-1 (8%)",
+   "double_chance": "1X 94%",
+   "corner": "N/D",
+   "over": "Over 2.5 75%",
+   "btts": "BTTS OUI 53%",
+   "analyse": "Resultat 2-1 | 1X2 OK | DC OK | O/U OK | BTTS OK | Score OK | pronostic fige avant match",
+   "contexte": "1. FC Magdeburg : 3e/18 (20 pts en 10 m.) | repos 9 j | prochains : VfL Wolfsburg (2. Bundesliga, 7 j), 1. FC Nürnberg (2. Bundesliga, 12 j)  ||  Energie Cottbus : 17e/18 (8 pts en 11 m.) | repos 7 j | prochains : VfL Osnabruck (2. Bundesliga, 5 j), Dynamo Dresden (2. Bundesliga, 13 j)",
+   "day": "2026-11-29",
+   "kickoff": "2026-11-29T12:30Z",
+   "prio": 9,
+   "live_score": "2-1",
+   "minute": "FT"
+  },
+  {
    "league": "2. Bundesliga",
    "home": "SpVgg Greuther Fürth",
    "away": "Arminia Bielefeld",
@@ -3784,6 +3784,26 @@
    "kickoff": "2026-11-29T12:30Z",
    "prio": 9,
    "live_score": "1-1",
+   "minute": "FT"
+  },
+  {
+   "league": "Pro League",
+   "home": "Sint-Truidense",
+   "away": "Racing Genk",
+   "status": "finished",
+   "conf": 72,
+   "victoire": "Serré : Nul ou Racing Genk",
+   "score_exact": "2-2 (10%) · 1-2 (8%)",
+   "double_chance": "X2 72%",
+   "corner": "N/D",
+   "over": "Over 2.5 59%",
+   "btts": "BTTS OUI 67%",
+   "analyse": "Resultat 3-3 | 1X2 OK | DC OK | O/U OK | BTTS OK | Score RATE | pronostic fige avant match",
+   "contexte": "Face-à-face (8 confrontations) : Sint-Truidense 0V · 5N · Racing Genk 3V (scores : 2-2 x2, 0-0, 3-3)  ||  Sint-Truidense : 15e/18 (10 pts en 10 m.) | repos 3 j | prochains : Ajax Amsterdam (Conference League, 11 j), KAA Gent (Pro League, 14 j)  ||  Racing Genk : 7e/18 (15 pts en 10 m.) | repos 8 j | prochains : OH Leuven (Pro League, 12 j)",
+   "day": "2026-11-29",
+   "kickoff": "2026-11-29T12:30Z",
+   "prio": 9,
+   "live_score": "3-3",
    "minute": "FT"
   },
   {
@@ -4504,46 +4524,6 @@
    "kickoff": "2026-11-28T21:00Z",
    "prio": 9,
    "live_score": "1-1",
-   "minute": "FT"
-  },
-  {
-   "league": "Guatemalan Liga Nacional",
-   "home": "Aurora FC",
-   "away": "Cobán Imperial",
-   "status": "finished",
-   "conf": 51,
-   "victoire": "Victoire Aurora FC",
-   "score_exact": "2-1 (9%) · 3-1 (6%)",
-   "double_chance": "1X 75%",
-   "corner": "N/D",
-   "over": "Over 2.5 61%",
-   "btts": "BTTS OUI 61%",
-   "analyse": "Resultat 1-1 | 1X2 RATE | DC OK | O/U RATE | BTTS OK | Score RATE | pronostic fige avant match",
-   "contexte": "Face-à-face (5 confrontations) : Aurora FC 1V · 2N · Cobán Imperial 2V (scores : 1-1, 0-2, 1-0)  ||  Aurora FC : repos 3 j  ||  Cobán Imperial : repos 6 j",
-   "day": "2026-11-28",
-   "kickoff": "2026-11-28T21:00Z",
-   "prio": 9,
-   "live_score": "1-1",
-   "minute": "FT"
-  },
-  {
-   "league": "Guatemalan Liga Nacional",
-   "home": "CD Malacateco",
-   "away": "Marquense",
-   "status": "finished",
-   "conf": 77,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "1-0 (19%) · 0-1 (15%)",
-   "double_chance": "12 77%",
-   "corner": "N/D",
-   "over": "Under 2.5 70%",
-   "btts": "BTTS NON 68%",
-   "analyse": "Resultat 0-0 | 1X2 RATE | DC RATE | O/U OK | BTTS OK | Score RATE | pronostic fige avant match",
-   "contexte": "Face-à-face (8 confrontations) : CD Malacateco 4V · 0N · Marquense 4V (scores : 2-1 x2, 0-1 x2, 4-0)  ||  CD Malacateco : repos 7 j  ||  Marquense : repos 6 j",
-   "day": "2026-11-28",
-   "kickoff": "2026-11-28T21:00Z",
-   "prio": 9,
-   "live_score": "0-0",
    "minute": "FT"
   }
  ]
