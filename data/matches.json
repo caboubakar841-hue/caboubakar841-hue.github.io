@@ -1,10 +1,10 @@
 {
- "date": "2026-11-29 01:54 UTC",
+ "date": "2026-11-29 02:03 UTC",
  "version": "V17",
- "ts": "2026-11-29T01:54:49.500845+00:00",
+ "ts": "2026-11-29T02:03:05.594106+00:00",
  "stats": {
-  "n": 710,
-  "n_avant": 363,
+  "n": 711,
+  "n_avant": 364,
   "dc": 79,
   "over": 54,
   "btts": 55,
@@ -12,20 +12,20 @@
   "1x2": 61,
   "n_fav": 337,
   "serre": 72,
-  "n_serre": 373,
+  "n_serre": 374,
   "base_dom": 47,
   "n_euro": 21,
   "dc_euro": 86,
-  "n_ctx": 213,
+  "n_ctx": 214,
   "brier_ctx": 0.598,
-  "brier_base": 0.6,
-  "n_h2h": 181,
-  "brier_h2h": 0.591,
+  "brier_base": 0.599,
+  "n_h2h": 182,
+  "brier_h2h": 0.59,
   "brier_noh2h": 0.592
  },
  "diag": [
   "Compétitions suivies : 83 dont 7 découvertes automatiquement",
-  "Matchs trouvés aujourd'hui par compétition : fra.coupe_de_france 11, bra.1 7, eng.1 6, chi.1 6, ned.1 5, jpn.1 5, esp.1 4, esp.2 4, ita.1 4, ita.2 4, bel.1 4, gre.1 4",
+  "Matchs trouvés aujourd'hui par compétition : fra.coupe_de_france 11, eng.1 6, bra.1 6, chi.1 6, ned.1 5, jpn.1 5, esp.1 4, esp.2 4, ita.1 4, ita.2 4, bel.1 4, gre.1 4",
   "Matchs ignorés car illisibles : 0",
   "Matchs sans données masqués (remplacés par d'autres) : 138",
   "Matchs africains affichés (à venir / live) : 0",
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:700~e:401879227\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 3 s"
+  "Durée du run : 14 s"
  ],
  "tickets": [
   {
@@ -2623,28 +2623,8 @@
    "day": "2026-11-29",
    "kickoff": "2026-11-29T01:30Z",
    "prio": 9,
-   "live_score": "1-0",
-   "minute": "15'"
-  },
-  {
-   "league": "Brasileirao",
-   "home": "Botafogo",
-   "away": "Bahia",
-   "status": "live",
-   "conf": 77,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "1-2 (9%) · 2-1 (8%)",
-   "double_chance": "12 77%",
-   "corner": "N/D",
-   "over": "Under 2.5 51%",
-   "btts": "BTTS OUI 51%",
-   "analyse": "2026-11-29 | Buts attendus Botafogo 1.1 - Bahia 1.5 | 1/N/2 : 32/23/45% | base sur 15 et 14 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (7 confrontations) : Botafogo 3V · 1N · Bahia 3V (scores : 2-1 x2, 1-2 x2, 3-0)  ||  Botafogo : repos 5 j | prochains : Santos (Brasileirao, 4 j)  ||  Bahia : repos 7 j | prochains : Atlético-MG (Brasileirao, 4 j)",
-   "day": "2026-11-29",
-   "kickoff": "2026-11-29T00:00Z",
-   "prio": 9,
-   "live_score": "1-2",
-   "minute": "90'+5'"
+   "live_score": "3-0",
+   "minute": "23'"
   },
   {
    "league": "Liga Argentina",
@@ -2684,7 +2664,7 @@
    "kickoff": "2026-11-29T01:30Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "23'"
+   "minute": "31'"
   },
   {
    "league": "Liga MX",
@@ -2724,7 +2704,27 @@
    "kickoff": "2026-11-29T00:30Z",
    "prio": 12,
    "live_score": "1-1",
-   "minute": "63'"
+   "minute": "72'"
+  },
+  {
+   "league": "Honduran Liga Nacional",
+   "home": "CA Independiente Siguatepeque",
+   "away": "Platense",
+   "status": "live",
+   "conf": 76,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "1-2 (8%) · 2-1 (8%)",
+   "double_chance": "12 76%",
+   "corner": "N/D",
+   "over": "Over 2.5 60%",
+   "btts": "BTTS OUI 62%",
+   "analyse": "2026-11-29 | Buts attendus CA Independiente Siguatepeque 1.6 - Platense 1.6 | 1/N/2 : 38/24/38% | base sur 0 et 3 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "⚠️ Peu ou pas de données pour : CA Independiente Siguatepeque (estimation neutre, très incertaine). CA Independiente Siguatepeque  ||  Platense : repos 22 j",
+   "day": "2026-11-29",
+   "kickoff": "2026-11-29T02:00Z",
+   "prio": 13,
+   "live_score": "0-0",
+   "minute": "1'"
   },
   {
    "league": "Serie A",
@@ -3445,6 +3445,26 @@
    "day": "2026-11-29",
    "kickoff": "2026-11-29T15:00Z",
    "prio": 9
+  },
+  {
+   "league": "Brasileirao",
+   "home": "Botafogo",
+   "away": "Bahia",
+   "status": "finished",
+   "conf": 77,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "1-2 (9%) · 2-1 (8%)",
+   "double_chance": "12 77%",
+   "corner": "N/D",
+   "over": "Under 2.5 51%",
+   "btts": "BTTS OUI 51%",
+   "analyse": "Resultat 1-2 | 1X2 OK | DC OK | O/U RATE | BTTS OK | Score OK | pronostic fige avant match",
+   "contexte": "Face-à-face (7 confrontations) : Botafogo 3V · 1N · Bahia 3V (scores : 2-1 x2, 1-2 x2, 3-0)  ||  Botafogo : repos 5 j | prochains : Santos (Brasileirao, 4 j)  ||  Bahia : repos 7 j | prochains : Atlético-MG (Brasileirao, 4 j)",
+   "day": "2026-11-29",
+   "kickoff": "2026-11-29T00:00Z",
+   "prio": 9,
+   "live_score": "1-2",
+   "minute": "FT"
   },
   {
    "league": "MLS",
@@ -4224,26 +4244,6 @@
    "kickoff": "2026-11-28T18:00Z",
    "prio": 9,
    "live_score": "1-2",
-   "minute": "FT"
-  },
-  {
-   "league": "Super League (GRE)",
-   "home": "Kifisia",
-   "away": "Kalamata",
-   "status": "finished",
-   "conf": 63,
-   "victoire": "Victoire Kifisia",
-   "score_exact": "2-1 (10%) · 3-1 (7%)",
-   "double_chance": "1X 82%",
-   "corner": "N/D",
-   "over": "Over 2.5 67%",
-   "btts": "BTTS OUI 62%",
-   "analyse": "Resultat 2-2 | 1X2 RATE | DC OK | O/U OK | BTTS OK | Score RATE | pronostic fige avant match",
-   "contexte": "Kifisia : 7e/14 (14 pts en 11 m.) | repos 6 j | prochains : Asteras Tripoli (Super League (GRE), 8 j)  ||  Kalamata : 9e/14 (12 pts en 11 m.) | repos 7 j | prochains : Levadiakos (Super League (GRE), 8 j), Panetolikos (Super League (GRE), 14 j)",
-   "day": "2026-11-28",
-   "kickoff": "2026-11-28T18:00Z",
-   "prio": 9,
-   "live_score": "2-2",
    "minute": "FT"
   }
  ]
