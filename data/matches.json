@@ -1,7 +1,7 @@
 {
- "date": "2026-11-29 11:12 UTC",
+ "date": "2026-11-29 11:21 UTC",
  "version": "V17",
- "ts": "2026-11-29T11:12:41.424734+00:00",
+ "ts": "2026-11-29T11:21:04.163850+00:00",
  "stats": {
   "n": 725,
   "n_avant": 376,
@@ -2607,6 +2607,26 @@
  ],
  "matches": [
   {
+   "league": "Eredivisie",
+   "home": "ADO Den Haag",
+   "away": "FC Utrecht",
+   "status": "live",
+   "conf": 79,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "1-2 (7%) · 2-1 (7%)",
+   "double_chance": "12 79%",
+   "corner": "N/D",
+   "over": "Over 2.5 76%",
+   "btts": "BTTS OUI 75%",
+   "analyse": "2026-11-29 | Buts attendus ADO Den Haag 2.0 - FC Utrecht 2.0 | 1/N/2 : 39/21/40% | base sur 12 et 11 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "ADO Den Haag : 16e/18 (9 pts en 12 m.) | repos 7 j | prochains : Excelsior (Eredivisie, 7 j), Willem II (Eredivisie, 14 j)  ||  FC Utrecht : 13e/18 (12 pts en 11 m.) | repos 8 j | prochains : Ajax Amsterdam (Eredivisie, 7 j), Fortuna Sittard (Eredivisie, 13 j)",
+   "day": "2026-11-29",
+   "kickoff": "2026-11-29T11:15Z",
+   "prio": 9,
+   "live_score": "0-0",
+   "minute": "3'"
+  },
+  {
    "league": "Super Lig",
    "home": "Çorum FK",
    "away": "Kocaelispor",
@@ -2624,7 +2644,7 @@
    "kickoff": "2026-11-29T10:30Z",
    "prio": 9,
    "live_score": "0-1",
-   "minute": "42'"
+   "minute": "45'+5'"
   },
   {
    "league": "Serie A",
@@ -2987,24 +3007,6 @@
    "prio": 3
   },
   {
-   "league": "Eredivisie",
-   "home": "ADO Den Haag",
-   "away": "FC Utrecht",
-   "status": "today",
-   "conf": 79,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "1-2 (7%) · 2-1 (7%)",
-   "double_chance": "12 79%",
-   "corner": "N/D",
-   "over": "Over 2.5 76%",
-   "btts": "BTTS OUI 75%",
-   "analyse": "2026-11-29 | Buts attendus ADO Den Haag 2.0 - FC Utrecht 2.0 | 1/N/2 : 39/21/40% | base sur 12 et 11 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "ADO Den Haag : 16e/18 (9 pts en 12 m.) | repos 7 j | prochains : Excelsior (Eredivisie, 7 j), Willem II (Eredivisie, 14 j)  ||  FC Utrecht : 13e/18 (12 pts en 11 m.) | repos 8 j | prochains : Ajax Amsterdam (Eredivisie, 7 j), Fortuna Sittard (Eredivisie, 13 j)",
-   "day": "2026-11-29",
-   "kickoff": "2026-11-29T11:15Z",
-   "prio": 9
-  },
-  {
    "league": "Championship",
    "home": "Swansea City",
    "away": "Cardiff City",
@@ -3344,6 +3346,24 @@
    "contexte": "Face-à-face (8 confrontations) : F.C. København 1V · 2N · FC Midtjylland 5V (scores : 1-2 x4, 1-1 x2, 1-0)  ||  F.C. København : 2e/12 (26 pts en 13 m.) | repos 3 j | prochains : AC Horsens (Superliga (DEN), 7 j), FC Lugano (Conference League, 11 j)  ||  FC Midtjylland : 1e/12 (29 pts en 13 m.) | repos 3 j | prochains : Silkeborg IF (Superliga (DEN), 7 j), Lincoln Red Imps (Conference League, 11 j)",
    "day": "2026-11-29",
    "kickoff": "2026-11-29T15:00Z",
+   "prio": 9
+  },
+  {
+   "league": "La Liga 2",
+   "home": "Mallorca",
+   "away": "Castellón",
+   "status": "today",
+   "conf": 74,
+   "victoire": "Serré : Nul ou Castellón",
+   "score_exact": "0-0 (18%) · 0-1 (18%)",
+   "double_chance": "X2 74%",
+   "corner": "N/D",
+   "over": "Under 2.5 75%",
+   "btts": "BTTS NON 68%",
+   "analyse": "2026-11-29 | Buts attendus Mallorca 0.7 - Castellón 1.0 | 1/N/2 : 26/34/40% | base sur 13 et 13 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Mallorca : 11e/22 (21 pts en 13 m.) | repos 8 j | prochains : Rayo Majadahonda (Coupe du Roi, 3 j), RC Celta Fortuna (La Liga 2, 7 j), FC Andorra (La Liga 2, 10 j)  ||  Castellón : 2e/22 (30 pts en 13 m.) | repos 8 j | prochains : Cultural Leonesa (Coupe du Roi, 3 j), Almería (La Liga 2, 7 j), Eibar (La Liga 2, 10 j)",
+   "day": "2026-11-29",
+   "kickoff": "2026-11-29T15:15Z",
    "prio": 9
   },
   {
