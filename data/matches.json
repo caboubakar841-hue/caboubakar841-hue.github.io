@@ -1,10 +1,10 @@
 {
- "date": "2026-11-29 18:16 UTC",
+ "date": "2026-11-29 18:24 UTC",
  "version": "V17",
- "ts": "2026-11-29T18:16:43.333496+00:00",
+ "ts": "2026-11-29T18:24:59.631017+00:00",
  "stats": {
-  "n": 766,
-  "n_avant": 416,
+  "n": 767,
+  "n_avant": 417,
   "dc": 78,
   "over": 54,
   "btts": 55,
@@ -12,20 +12,20 @@
   "1x2": 61,
   "n_fav": 360,
   "serre": 72,
-  "n_serre": 406,
+  "n_serre": 407,
   "base_dom": 46,
   "n_euro": 21,
   "dc_euro": 86,
-  "n_ctx": 254,
-  "brier_ctx": 0.614,
-  "brier_base": 0.618,
-  "n_h2h": 222,
-  "brier_h2h": 0.61,
-  "brier_noh2h": 0.614
+  "n_ctx": 255,
+  "brier_ctx": 0.613,
+  "brier_base": 0.617,
+  "n_h2h": 223,
+  "brier_h2h": 0.609,
+  "brier_noh2h": 0.613
  },
  "diag": [
   "Compétitions suivies : 83 dont 7 découvertes automatiquement",
-  "Matchs trouvés aujourd'hui par compétition : bra.1 6, chi.1 6, par.1 3, bol.1 3, esp.1 2, esp.2 2, ita.1 2, ger.1 2, fra.1 2, por.1 2, bel.1 2, gre.1 2",
+  "Matchs trouvés aujourd'hui par compétition : bra.1 6, chi.1 6, par.1 3, bol.1 3, esp.1 2, esp.2 2, ita.1 2, ger.1 2, por.1 2, bel.1 2, gre.1 2, arg.1 2",
   "Matchs ignorés car illisibles : 0",
   "Matchs sans données masqués (remplacés par d'autres) : 138",
   "Matchs africains affichés (à venir / live) : 1",
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:700~e:401879227\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 3 s"
+  "Durée du run : 4 s"
  ],
  "tickets": [
   {
@@ -2624,7 +2624,7 @@
    "kickoff": "2026-11-29T16:30Z",
    "prio": 3,
    "live_score": "2-2",
-   "minute": "87'"
+   "minute": "90'+5'"
   },
   {
    "league": "La Liga",
@@ -2644,7 +2644,7 @@
    "kickoff": "2026-11-29T17:30Z",
    "prio": 3,
    "live_score": "1-1",
-   "minute": "45'"
+   "minute": "HT"
   },
   {
    "league": "Serie A",
@@ -2664,7 +2664,7 @@
    "kickoff": "2026-11-29T17:00Z",
    "prio": 3,
    "live_score": "3-0",
-   "minute": "55'"
+   "minute": "64'"
   },
   {
    "league": "Bundesliga",
@@ -2684,27 +2684,7 @@
    "kickoff": "2026-11-29T16:30Z",
    "prio": 3,
    "live_score": "0-4",
-   "minute": "80'"
-  },
-  {
-   "league": "Ligue 1",
-   "home": "Toulouse",
-   "away": "Stade Rennais",
-   "status": "live",
-   "conf": 78,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "2-1 (9%) · 1-2 (6%)",
-   "double_chance": "12 78%",
-   "corner": "N/D",
-   "over": "Over 2.5 71%",
-   "btts": "BTTS OUI 70%",
-   "analyse": "2026-11-29 | Buts attendus Toulouse 2.1 - Stade Rennais 1.6 | 1/N/2 : 49/22/29% | base sur 11 et 11 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (8 confrontations) : Toulouse 4V · 2N · Stade Rennais 2V (scores : 2-1 x2, 1-2, 3-1)  ||  Toulouse : 12e/18 (14 pts en 11 m.) | repos 8 j | prochains : Paris Saint-Germain (Ligue 1, 5 j), AJ Auxerre (Ligue 1, 12 j)  ||  Stade Rennais : 10e/18 (17 pts en 11 m.) | repos 3 j | prochains : Brest (Ligue 1, 7 j), Dinamo Zagreb (Ligue Europa, 11 j), AS Monaco (Ligue 1, 14 j)",
-   "day": "2026-11-29",
-   "kickoff": "2026-11-29T16:15Z",
-   "prio": 3,
-   "live_score": "3-1",
-   "minute": "90'+11'"
+   "minute": "88'"
   },
   {
    "league": "La Liga 2",
@@ -2723,8 +2703,8 @@
    "day": "2026-11-29",
    "kickoff": "2026-11-29T17:30Z",
    "prio": 9,
-   "live_score": "1-0",
-   "minute": "45'+1'"
+   "live_score": "1-1",
+   "minute": "HT"
   },
   {
    "league": "Liga Portugal",
@@ -2744,7 +2724,7 @@
    "kickoff": "2026-11-29T18:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "15'"
+   "minute": "23'"
   },
   {
    "league": "Pro League",
@@ -2763,8 +2743,28 @@
    "day": "2026-11-29",
    "kickoff": "2026-11-29T17:30Z",
    "prio": 9,
+   "live_score": "1-0",
+   "minute": "45'"
+  },
+  {
+   "league": "Pro League",
+   "home": "Union St.-Gilloise",
+   "away": "KAA Gent",
+   "status": "live",
+   "conf": 55,
+   "victoire": "Victoire Union St.-Gilloise",
+   "score_exact": "1-0 (13%) · 2-0 (11%)",
+   "double_chance": "1X 86%",
+   "corner": "N/D",
+   "over": "Under 2.5 55%",
+   "btts": "BTTS NON 51%",
+   "analyse": "2026-11-29 | Buts attendus Union St.-Gilloise 1.7 - KAA Gent 0.9 | 1/N/2 : 55/31/14% | base sur 10 et 11 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (8 confrontations) : Union St.-Gilloise 4V · 4N · KAA Gent 0V (scores : 0-0 x3, 3-1 x2, 3-0)  ||  Union St.-Gilloise : 1e/18 (28 pts en 10 m.) | repos 3 j | prochains : Lyon (Ligue Europa, 11 j), KV Mechelen (Pro League, 14 j)  ||  KAA Gent : 4e/18 (25 pts en 11 m.) | repos 3 j | prochains : FC Thun (Conference League, 11 j), Sint-Truidense (Pro League, 14 j)",
+   "day": "2026-11-29",
+   "kickoff": "2026-11-29T18:15Z",
+   "prio": 9,
    "live_score": "0-0",
-   "minute": "36'"
+   "minute": "7'"
   },
   {
    "league": "Super League (GRE)",
@@ -2784,7 +2784,7 @@
    "kickoff": "2026-11-29T17:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "48'"
+   "minute": "56'"
   },
   {
    "league": "Superliga (DEN)",
@@ -2804,7 +2804,7 @@
    "kickoff": "2026-11-29T17:00Z",
    "prio": 9,
    "live_score": "0-2",
-   "minute": "59'"
+   "minute": "67'"
   },
   {
    "league": "Bundesliga",
@@ -2877,24 +2877,6 @@
    "day": "2026-11-29",
    "kickoff": "2026-11-29T20:00Z",
    "prio": 3
-  },
-  {
-   "league": "Pro League",
-   "home": "Union St.-Gilloise",
-   "away": "KAA Gent",
-   "status": "today",
-   "conf": 55,
-   "victoire": "Victoire Union St.-Gilloise",
-   "score_exact": "1-0 (13%) · 2-0 (11%)",
-   "double_chance": "1X 86%",
-   "corner": "N/D",
-   "over": "Under 2.5 55%",
-   "btts": "BTTS NON 51%",
-   "analyse": "2026-11-29 | Buts attendus Union St.-Gilloise 1.7 - KAA Gent 0.9 | 1/N/2 : 55/31/14% | base sur 10 et 11 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (8 confrontations) : Union St.-Gilloise 4V · 4N · KAA Gent 0V (scores : 0-0 x3, 3-1 x2, 3-0)  ||  Union St.-Gilloise : 1e/18 (28 pts en 10 m.) | repos 3 j | prochains : Lyon (Ligue Europa, 11 j), KV Mechelen (Pro League, 14 j)  ||  KAA Gent : 4e/18 (25 pts en 11 m.) | repos 3 j | prochains : FC Thun (Conference League, 11 j), Sint-Truidense (Pro League, 14 j)",
-   "day": "2026-11-29",
-   "kickoff": "2026-11-29T18:15Z",
-   "prio": 9
   },
   {
    "league": "Serie B",
@@ -3527,6 +3509,24 @@
    "prio": 9
   },
   {
+   "league": "Super Lig",
+   "home": "Besiktas",
+   "away": "Galatasaray",
+   "status": "today",
+   "conf": 81,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "1-2 (9%) · 2-1 (7%)",
+   "double_chance": "12 81%",
+   "corner": "N/D",
+   "over": "Over 2.5 72%",
+   "btts": "BTTS OUI 70%",
+   "analyse": "2026-11-30 | Buts attendus Besiktas 2.0 - Galatasaray 1.7 | 1/N/2 : 40/19/41% | base sur 12 et 11 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (8 confrontations) : Besiktas 2V · 1N · Galatasaray 5V (scores : 1-2 x3, 0-1 x2, 3-1)  ||  Besiktas : 4e/18 (25 pts en 12 m.) | repos 4 j | prochains : Samsunspor (Super Lig, 6 j), Bayer Leverkusen (Ligue Europa, 10 j)  ||  Galatasaray : 1e/18 (30 pts en 11 m.) | repos 6 j | prochains : Caykur Rizespor (Super Lig, 4 j), AEK Athens (Ligue des champions, 8 j), Eyupspor (Super Lig, 12 j)",
+   "day": "2026-11-30",
+   "kickoff": "2026-11-30T18:00Z",
+   "prio": 9
+  },
+  {
    "league": "Serie B",
    "home": "Sampdoria",
    "away": "Cremonese",
@@ -3544,6 +3544,26 @@
    "kickoff": "2026-11-29T16:15Z",
    "prio": 9,
    "live_score": "1-2",
+   "minute": "FT"
+  },
+  {
+   "league": "Ligue 1",
+   "home": "Toulouse",
+   "away": "Stade Rennais",
+   "status": "finished",
+   "conf": 78,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "2-1 (9%) · 1-2 (6%)",
+   "double_chance": "12 78%",
+   "corner": "N/D",
+   "over": "Over 2.5 71%",
+   "btts": "BTTS OUI 70%",
+   "analyse": "Resultat 3-2 | 1X2 OK | DC OK | O/U OK | BTTS OK | Score RATE | pronostic fige avant match",
+   "contexte": "Face-à-face (8 confrontations) : Toulouse 4V · 2N · Stade Rennais 2V (scores : 2-1 x2, 1-2, 3-1)  ||  Toulouse : 12e/18 (14 pts en 11 m.) | repos 8 j | prochains : Paris Saint-Germain (Ligue 1, 5 j), AJ Auxerre (Ligue 1, 12 j)  ||  Stade Rennais : 10e/18 (17 pts en 11 m.) | repos 3 j | prochains : Brest (Ligue 1, 7 j), Dinamo Zagreb (Ligue Europa, 11 j), AS Monaco (Ligue 1, 14 j)",
+   "day": "2026-11-29",
+   "kickoff": "2026-11-29T16:15Z",
+   "prio": 3,
+   "live_score": "3-2",
    "minute": "FT"
   },
   {
@@ -4304,26 +4324,6 @@
    "kickoff": "2026-11-29T12:00Z",
    "prio": 3,
    "live_score": "1-1",
-   "minute": "FT"
-  },
-  {
-   "league": "Championship",
-   "home": "Swansea City",
-   "away": "Cardiff City",
-   "status": "finished",
-   "conf": 53,
-   "victoire": "Victoire Swansea City",
-   "score_exact": "2-1 (9%) · 3-1 (6%)",
-   "double_chance": "12 80%",
-   "corner": "N/D",
-   "over": "Over 2.5 66%",
-   "btts": "BTTS OUI 64%",
-   "analyse": "Resultat 3-0 | 1X2 OK | DC OK | O/U OK | BTTS RATE | Score RATE | pronostic fige avant match",
-   "contexte": "Face-à-face (6 confrontations) : Swansea City 3V · 1N · Cardiff City 2V (scores : 2-0 x2, 3-2, 0-2)  ||  Swansea City : 14e/24 (24 pts en 16 m.) | repos 5 j | prochains : Bristol City (Championship, 6 j), Bolton Wanderers (Championship, 9 j), Charlton Athletic (Championship, 13 j)  ||  Cardiff City : 16e/24 (18 pts en 17 m.) | enjeu fort (proche d'une zone cle) | repos 5 j | prochains : Lincoln City (Championship, 6 j), West Bromwich Albion (Championship, 9 j), Southampton (Championship, 13 j)",
-   "day": "2026-11-29",
-   "kickoff": "2026-11-29T12:00Z",
-   "prio": 9,
-   "live_score": "3-0",
    "minute": "FT"
   }
  ]
