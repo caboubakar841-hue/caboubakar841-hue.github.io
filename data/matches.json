@@ -1,10 +1,10 @@
 {
- "date": "2026-11-29 13:25 UTC",
+ "date": "2026-11-29 13:34 UTC",
  "version": "V17",
- "ts": "2026-11-29T13:25:53.615175+00:00",
+ "ts": "2026-11-29T13:34:09.810555+00:00",
  "stats": {
-  "n": 727,
-  "n_avant": 378,
+  "n": 728,
+  "n_avant": 379,
   "dc": 79,
   "over": 54,
   "btts": 55,
@@ -12,20 +12,20 @@
   "1x2": 61,
   "n_fav": 343,
   "serre": 72,
-  "n_serre": 384,
+  "n_serre": 385,
   "base_dom": 47,
   "n_euro": 21,
   "dc_euro": 86,
-  "n_ctx": 225,
+  "n_ctx": 226,
   "brier_ctx": 0.599,
   "brier_base": 0.603,
-  "n_h2h": 193,
+  "n_h2h": 194,
   "brier_h2h": 0.592,
   "brier_noh2h": 0.597
  },
  "diag": [
   "Compétitions suivies : 83 dont 7 découvertes automatiquement",
-  "Matchs trouvés aujourd'hui par compétition : fra.coupe_de_france 11, eng.1 6, bra.1 6, chi.1 6, esp.1 4, esp.2 4, ita.1 4, ita.2 4, ned.1 4, bel.1 4, gre.1 4, den.1 4",
+  "Matchs trouvés aujourd'hui par compétition : fra.coupe_de_france 11, eng.1 6, bra.1 6, chi.1 6, esp.1 4, esp.2 4, ita.2 4, ned.1 4, bel.1 4, gre.1 4, den.1 4, ita.1 3",
   "Matchs ignorés car illisibles : 0",
   "Matchs sans données masqués (remplacés par d'autres) : 137",
   "Matchs africains affichés (à venir / live) : 0",
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:700~e:401879227\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 3 s"
+  "Durée du run : 4 s"
  ],
  "tickets": [
   {
@@ -2624,7 +2624,7 @@
    "kickoff": "2026-11-29T12:00Z",
    "prio": 3,
    "live_score": "1-1",
-   "minute": "68'"
+   "minute": "76'"
   },
   {
    "league": "La Liga",
@@ -2644,27 +2644,7 @@
    "kickoff": "2026-11-29T13:00Z",
    "prio": 3,
    "live_score": "0-0",
-   "minute": "24'"
-  },
-  {
-   "league": "Serie A",
-   "home": "Udinese",
-   "away": "Fiorentina",
-   "status": "live",
-   "conf": 81,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "1-2 (9%) · 2-1 (8%)",
-   "double_chance": "12 81%",
-   "corner": "N/D",
-   "over": "Over 2.5 69%",
-   "btts": "BTTS OUI 68%",
-   "analyse": "2026-11-29 | Buts attendus Udinese 1.8 - Fiorentina 1.7 | 1/N/2 : 39/19/41% | base sur 12 et 12 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (8 confrontations) : Udinese 3V · 1N · Fiorentina 4V (scores : 0-2 x2, 1-0, 2-2)  ||  Udinese : 20e/20 (6 pts en 12 m.) | repos 7 j | prochains : Juventus (Serie A, 7 j), Frosinone (Serie A, 12 j)  ||  Fiorentina : 16e/20 (9 pts en 12 m.) | repos 6 j | prochains : Cagliari (Serie A, 8 j), Parma (Serie A, 14 j)",
-   "day": "2026-11-29",
-   "kickoff": "2026-11-29T11:30Z",
-   "prio": 3,
-   "live_score": "1-0",
-   "minute": "90'+6'"
+   "minute": "33'"
   },
   {
    "league": "Championship",
@@ -2683,8 +2663,8 @@
    "day": "2026-11-29",
    "kickoff": "2026-11-29T12:00Z",
    "prio": 9,
-   "live_score": "2-0",
-   "minute": "67'"
+   "live_score": "3-0",
+   "minute": "75'"
   },
   {
    "league": "La Liga 2",
@@ -2704,7 +2684,7 @@
    "kickoff": "2026-11-29T13:00Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "26'"
+   "minute": "34'"
   },
   {
    "league": "2. Bundesliga",
@@ -2764,7 +2744,27 @@
    "kickoff": "2026-11-29T12:30Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "HT"
+   "minute": "46'"
+  },
+  {
+   "league": "Eredivisie",
+   "home": "Fortuna Sittard",
+   "away": "Heerenveen",
+   "status": "live",
+   "conf": 77,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "1-2 (9%) · 2-1 (7%)",
+   "double_chance": "12 77%",
+   "corner": "N/D",
+   "over": "Over 2.5 60%",
+   "btts": "BTTS OUI 61%",
+   "analyse": "2026-11-29 | Buts attendus Fortuna Sittard 1.2 - Heerenveen 1.9 | 1/N/2 : 29/23/48% | base sur 11 et 12 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (8 confrontations) : Fortuna Sittard 3V · 2N · Heerenveen 3V (scores : 1-2 x2, 2-0 x2, 0-3)  ||  Fortuna Sittard : 8e/18 (19 pts en 11 m.) | repos 7 j | prochains : PEC Zwolle (Eredivisie, 6 j), FC Utrecht (Eredivisie, 13 j)  ||  Heerenveen : 5e/18 (21 pts en 12 m.) | repos 8 j | prochains : SC Cambuur (Eredivisie, 7 j), Go Ahead Eagles (Eredivisie, 13 j)",
+   "day": "2026-11-29",
+   "kickoff": "2026-11-29T13:30Z",
+   "prio": 9,
+   "live_score": "0-0",
+   "minute": "2'"
   },
   {
    "league": "Pro League",
@@ -2784,7 +2784,7 @@
    "kickoff": "2026-11-29T12:30Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "HT"
+   "minute": "46'"
   },
   {
    "league": "Super Lig",
@@ -2803,8 +2803,48 @@
    "day": "2026-11-29",
    "kickoff": "2026-11-29T13:00Z",
    "prio": 9,
-   "live_score": "0-2",
-   "minute": "26'"
+   "live_score": "0-3",
+   "minute": "34'"
+  },
+  {
+   "league": "Bundesliga (AUT)",
+   "home": "SK Sturm Graz",
+   "away": "WSG Swarovski Tirol",
+   "status": "live",
+   "conf": 55,
+   "victoire": "Victoire SK Sturm Graz",
+   "score_exact": "2-1 (10%) · 3-1 (6%)",
+   "double_chance": "12 79%",
+   "corner": "N/D",
+   "over": "Over 2.5 55%",
+   "btts": "BTTS OUI 54%",
+   "analyse": "2026-11-29 | Buts attendus SK Sturm Graz 1.7 - WSG Swarovski Tirol 1.1 | 1/N/2 : 55/21/24% | base sur 10 et 11 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (8 confrontations) : SK Sturm Graz 5V · 1N · WSG Swarovski Tirol 2V (scores : 2-0 x2, 1-0, 4-2)  ||  SK Sturm Graz : 8e/12 (12 pts en 10 m.) | repos 3 j | prochains : Austria Vienna (Bundesliga (AUT), 7 j), AZ Alkmaar (Ligue Europa, 11 j), Grazer AK (Bundesliga (AUT), 14 j)  ||  WSG Swarovski Tirol : 9e/12 (12 pts en 11 m.) | repos 8 j | prochains : SV Josko Ried (Bundesliga (AUT), 7 j), SC Rheindorf Altach (Bundesliga (AUT), 13 j)",
+   "day": "2026-11-29",
+   "kickoff": "2026-11-29T13:30Z",
+   "prio": 9,
+   "live_score": "0-0",
+   "minute": "4'"
+  },
+  {
+   "league": "Bundesliga (AUT)",
+   "home": "SV Josko Ried",
+   "away": "TSV Hartberg",
+   "status": "live",
+   "conf": 85,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "1-2 (10%) · 2-1 (6%)",
+   "double_chance": "12 85%",
+   "corner": "N/D",
+   "over": "Over 2.5 76%",
+   "btts": "BTTS OUI 73%",
+   "analyse": "2026-11-29 | Buts attendus SV Josko Ried 2.2 - TSV Hartberg 1.8 | 1/N/2 : 35/15/50% | base sur 10 et 11 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (7 confrontations) : SV Josko Ried 0V · 0N · TSV Hartberg 7V (scores : 0-2 x4, 0-1, 1-3)  ||  SV Josko Ried : 5e/12 (18 pts en 10 m.) | repos 7 j | prochains : WSG Swarovski Tirol (Bundesliga (AUT), 7 j), Rapid Vienna (Bundesliga (AUT), 13 j)  ||  TSV Hartberg : 3e/12 (20 pts en 11 m.) | repos 8 j | prochains : Grazer AK (Bundesliga (AUT), 6 j), Austria Lustenau (Bundesliga (AUT), 12 j)",
+   "day": "2026-11-29",
+   "kickoff": "2026-11-29T13:30Z",
+   "prio": 9,
+   "live_score": "0-0",
+   "minute": "47'"
   },
   {
    "league": "Superliga (DEN)",
@@ -2824,7 +2864,7 @@
    "kickoff": "2026-11-29T13:00Z",
    "prio": 9,
    "live_score": "1-1",
-   "minute": "25'"
+   "minute": "33'"
   },
   {
    "league": "Superliga (DEN)",
@@ -2844,7 +2884,7 @@
    "kickoff": "2026-11-29T13:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "25'"
+   "minute": "34'"
   },
   {
    "league": "Indian Football League",
@@ -2863,8 +2903,8 @@
    "day": "2026-11-29",
    "kickoff": "2026-11-29T13:00Z",
    "prio": 10,
-   "live_score": "0-0",
-   "minute": "26'"
+   "live_score": "1-0",
+   "minute": "34'"
   },
   {
    "league": "Serie A",
@@ -2879,7 +2919,7 @@
    "over": "Over 2.5 67%",
    "btts": "BTTS OUI 61%",
    "analyse": "2026-11-29 | Buts attendus Sassuolo 1.2 - Napoli 2.1 | 1/N/2 : 17/16/67% | base sur 12 et 12 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (6 confrontations) : Sassuolo 0V · 0N · Napoli 6V (scores : 0-2 x3, 0-4, 1-6)  ||  Sassuolo : 18e/20 (8 pts en 12 m.) | repos 7 j | prochains : Juventus (Coupe d'Italie, 4 j), Venezia (Serie A, 8 j), Lecce (Serie A, 13 j)  ||  Napoli : 9e/20 (18 pts en 12 m.) | repos 5 j | prochains : Lecce (Serie A, 6 j), Club Brugge (Ligue des champions, 9 j), AC Milan (Serie A, 14 j)",
+   "contexte": "Face-à-face (6 confrontations) : Sassuolo 0V · 0N · Napoli 6V (scores : 0-2 x3, 0-4, 1-6)  ||  Sassuolo : 19e/20 (8 pts en 12 m.) | repos 7 j | prochains : Juventus (Coupe d'Italie, 4 j), Venezia (Serie A, 8 j), Lecce (Serie A, 13 j)  ||  Napoli : 9e/20 (18 pts en 12 m.) | repos 5 j | prochains : Lecce (Serie A, 6 j), Club Brugge (Ligue des champions, 9 j), AC Milan (Serie A, 14 j)",
    "day": "2026-11-29",
    "kickoff": "2026-11-29T14:00Z",
    "prio": 3
@@ -3186,60 +3226,6 @@
    "btts": "BTTS OUI 80%",
    "analyse": "2026-11-29 | Buts attendus Feyenoord Rotterdam 2.0 - Ajax Amsterdam 2.5 | 1/N/2 : 34/21/45% | base sur 12 et 12 matchs joues | modele Poisson, aucun aleatoire",
    "contexte": "Face-à-face (8 confrontations) : Feyenoord Rotterdam 3V · 2N · Ajax Amsterdam 3V (scores : 1-1 x2, 0-2 x2, 3-2)  ||  Feyenoord Rotterdam : 4e/18 (22 pts en 12 m.) | repos 5 j | prochains : Willem II (Eredivisie, 6 j), Viking FK (Ligue des champions, 9 j), FC Groningen (Eredivisie, 14 j)  ||  Ajax Amsterdam : 3e/18 (25 pts en 12 m.) | repos 3 j | prochains : FC Utrecht (Eredivisie, 7 j), Sint-Truidense (Conference League, 11 j), SC Cambuur (Eredivisie, 14 j)",
-   "day": "2026-11-29",
-   "kickoff": "2026-11-29T13:30Z",
-   "prio": 9
-  },
-  {
-   "league": "Eredivisie",
-   "home": "Fortuna Sittard",
-   "away": "Heerenveen",
-   "status": "today",
-   "conf": 77,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "1-2 (9%) · 2-1 (7%)",
-   "double_chance": "12 77%",
-   "corner": "N/D",
-   "over": "Over 2.5 60%",
-   "btts": "BTTS OUI 61%",
-   "analyse": "2026-11-29 | Buts attendus Fortuna Sittard 1.2 - Heerenveen 1.9 | 1/N/2 : 29/23/48% | base sur 11 et 12 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (8 confrontations) : Fortuna Sittard 3V · 2N · Heerenveen 3V (scores : 1-2 x2, 2-0 x2, 0-3)  ||  Fortuna Sittard : 8e/18 (19 pts en 11 m.) | repos 7 j | prochains : PEC Zwolle (Eredivisie, 6 j), FC Utrecht (Eredivisie, 13 j)  ||  Heerenveen : 5e/18 (21 pts en 12 m.) | repos 8 j | prochains : SC Cambuur (Eredivisie, 7 j), Go Ahead Eagles (Eredivisie, 13 j)",
-   "day": "2026-11-29",
-   "kickoff": "2026-11-29T13:30Z",
-   "prio": 9
-  },
-  {
-   "league": "Bundesliga (AUT)",
-   "home": "SK Sturm Graz",
-   "away": "WSG Swarovski Tirol",
-   "status": "today",
-   "conf": 55,
-   "victoire": "Victoire SK Sturm Graz",
-   "score_exact": "2-1 (10%) · 3-1 (6%)",
-   "double_chance": "12 79%",
-   "corner": "N/D",
-   "over": "Over 2.5 55%",
-   "btts": "BTTS OUI 54%",
-   "analyse": "2026-11-29 | Buts attendus SK Sturm Graz 1.7 - WSG Swarovski Tirol 1.1 | 1/N/2 : 55/21/24% | base sur 10 et 11 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (8 confrontations) : SK Sturm Graz 5V · 1N · WSG Swarovski Tirol 2V (scores : 2-0 x2, 1-0, 4-2)  ||  SK Sturm Graz : 8e/12 (12 pts en 10 m.) | repos 3 j | prochains : Austria Vienna (Bundesliga (AUT), 7 j), AZ Alkmaar (Ligue Europa, 11 j), Grazer AK (Bundesliga (AUT), 14 j)  ||  WSG Swarovski Tirol : 9e/12 (12 pts en 11 m.) | repos 8 j | prochains : SV Josko Ried (Bundesliga (AUT), 7 j), SC Rheindorf Altach (Bundesliga (AUT), 13 j)",
-   "day": "2026-11-29",
-   "kickoff": "2026-11-29T13:30Z",
-   "prio": 9
-  },
-  {
-   "league": "Bundesliga (AUT)",
-   "home": "SV Josko Ried",
-   "away": "TSV Hartberg",
-   "status": "today",
-   "conf": 85,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "1-2 (10%) · 2-1 (6%)",
-   "double_chance": "12 85%",
-   "corner": "N/D",
-   "over": "Over 2.5 76%",
-   "btts": "BTTS OUI 73%",
-   "analyse": "2026-11-29 | Buts attendus SV Josko Ried 2.2 - TSV Hartberg 1.8 | 1/N/2 : 35/15/50% | base sur 10 et 11 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (7 confrontations) : SV Josko Ried 0V · 0N · TSV Hartberg 7V (scores : 0-2 x4, 0-1, 1-3)  ||  SV Josko Ried : 5e/12 (18 pts en 10 m.) | repos 7 j | prochains : WSG Swarovski Tirol (Bundesliga (AUT), 7 j), Rapid Vienna (Bundesliga (AUT), 13 j)  ||  TSV Hartberg : 3e/12 (20 pts en 11 m.) | repos 8 j | prochains : Grazer AK (Bundesliga (AUT), 6 j), Austria Lustenau (Bundesliga (AUT), 12 j)",
    "day": "2026-11-29",
    "kickoff": "2026-11-29T13:30Z",
    "prio": 9
@@ -3585,6 +3571,80 @@
    "day": "2026-11-29",
    "kickoff": "2026-11-29T18:30Z",
    "prio": 9
+  },
+  {
+   "league": "Eredivisie",
+   "home": "NEC Nijmegen",
+   "away": "FC Twente",
+   "status": "today",
+   "conf": 63,
+   "victoire": "Victoire FC Twente",
+   "score_exact": "1-2 (9%) · 1-3 (7%)",
+   "double_chance": "X2 86%",
+   "corner": "N/D",
+   "over": "Over 2.5 66%",
+   "btts": "BTTS OUI 61%",
+   "analyse": "2026-11-29 | Buts attendus NEC Nijmegen 1.0 - FC Twente 2.5 | 1/N/2 : 14/23/63% | base sur 11 et 12 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (8 confrontations) : NEC Nijmegen 1V · 3N · FC Twente 4V (scores : 3-3 x2, 0-4, 1-0)  ||  NEC Nijmegen : 14e/18 (11 pts en 11 m.) | repos 3 j | prochains : Sparta Rotterdam (Eredivisie, 6 j), Ararat-Armenia (Ligue Europa, 11 j), AZ Alkmaar (Eredivisie, 14 j)  ||  FC Twente : 2e/18 (27 pts en 12 m.) | repos 3 j | prochains : Go Ahead Eagles (Eredivisie, 7 j), AGF (Conference League, 11 j)",
+   "day": "2026-11-29",
+   "kickoff": "2026-11-29T19:00Z",
+   "prio": 9
+  },
+  {
+   "league": "Super League (GRE)",
+   "home": "AEK Athens",
+   "away": "PAOK",
+   "status": "today",
+   "conf": 58,
+   "victoire": "Victoire AEK Athens",
+   "score_exact": "2-1 (8%) · 3-1 (6%)",
+   "double_chance": "1X 81%",
+   "corner": "N/D",
+   "over": "Over 2.5 59%",
+   "btts": "BTTS OUI 54%",
+   "analyse": "2026-11-29 | Buts attendus AEK Athens 2.4 - PAOK 0.8 | 1/N/2 : 58/23/19% | base sur 10 et 11 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (8 confrontations) : AEK Athens 2V · 3N · PAOK 3V (scores : 1-1 x2, 2-1, 2-3)  ||  AEK Athens : 3e/14 (23 pts en 10 m.) | repos 5 j | prochains : Olympiacos (Super League (GRE), 6 j), Galatasaray (Ligue des champions, 9 j), Volos NFC (Super League (GRE), 14 j)  ||  PAOK : 4e/14 (22 pts en 11 m.) | repos 7 j | prochains : Volos NFC (Super League (GRE), 7 j), Panathinaikos (Super League (GRE), 14 j)",
+   "day": "2026-11-29",
+   "kickoff": "2026-11-29T19:00Z",
+   "prio": 9
+  },
+  {
+   "league": "Brasileirao",
+   "home": "Coritiba",
+   "away": "Flamengo",
+   "status": "today",
+   "conf": 68,
+   "victoire": "Victoire Flamengo",
+   "score_exact": "1-2 (10%) · 1-3 (7%)",
+   "double_chance": "12 84%",
+   "corner": "N/D",
+   "over": "Over 2.5 59%",
+   "btts": "BTTS OUI 51%",
+   "analyse": "2026-11-29 | Buts attendus Coritiba 0.9 - Flamengo 2.1 | 1/N/2 : 16/16/68% | base sur 14 et 15 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (5 confrontations) : Coritiba 1V · 0N · Flamengo 4V (scores : 0-3 x2, 0-2, 1-0)  ||  Coritiba : repos 8 j | prochains : Palmeiras (Brasileirao, 3 j)  ||  Flamengo : repos 8 j | prochains : Chapecoense (Brasileirao, 3 j)",
+   "day": "2026-11-29",
+   "kickoff": "2026-11-29T19:00Z",
+   "prio": 9
+  },
+  {
+   "league": "Serie A",
+   "home": "Udinese",
+   "away": "Fiorentina",
+   "status": "finished",
+   "conf": 81,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "1-2 (9%) · 2-1 (8%)",
+   "double_chance": "12 81%",
+   "corner": "N/D",
+   "over": "Over 2.5 69%",
+   "btts": "BTTS OUI 68%",
+   "analyse": "Resultat 1-0 | 1X2 OK | DC OK | O/U RATE | BTTS RATE | Score RATE | pronostic fige avant match",
+   "contexte": "Face-à-face (8 confrontations) : Udinese 3V · 1N · Fiorentina 4V (scores : 0-2 x2, 1-0, 2-2)  ||  Udinese : 20e/20 (6 pts en 12 m.) | repos 7 j | prochains : Juventus (Serie A, 7 j), Frosinone (Serie A, 12 j)  ||  Fiorentina : 16e/20 (9 pts en 12 m.) | repos 6 j | prochains : Cagliari (Serie A, 8 j), Parma (Serie A, 14 j)",
+   "day": "2026-11-29",
+   "kickoff": "2026-11-29T11:30Z",
+   "prio": 3,
+   "live_score": "1-0",
+   "minute": "FT"
   },
   {
    "league": "Eredivisie",
@@ -4364,26 +4424,6 @@
    "kickoff": "2026-11-28T20:30Z",
    "prio": 9,
    "live_score": "1-1",
-   "minute": "FT"
-  },
-  {
-   "league": "La Liga",
-   "home": "Real Madrid",
-   "away": "Alavés",
-   "status": "finished",
-   "conf": 79,
-   "victoire": "Victoire Real Madrid",
-   "score_exact": "2-1 (10%) · 3-1 (8%)",
-   "double_chance": "1X 92%",
-   "corner": "N/D",
-   "over": "Over 2.5 65%",
-   "btts": "BTTS OUI 50%",
-   "analyse": "Resultat 1-2 | 1X2 RATE | DC RATE | O/U OK | BTTS OK | Score RATE | pronostic fige avant match",
-   "contexte": "Face-à-face (6 confrontations) : Real Madrid 6V · 0N · Alavés 0V (scores : 1-0 x2, 2-1 x2, 5-0)  ||  Real Madrid : 3e/20 (33 pts en 13 m.) | repos 4 j | prochains : Real Sociedad (La Liga, 4 j), Athletic Club (La Liga, 8 j), Arsenal (Ligue des champions, 11 j)  ||  Alavés : 9e/20 (16 pts en 13 m.) | repos 7 j | prochains : Gimnástica Torrelavega (Coupe du Roi, 3 j), Espanyol (La Liga, 6 j), Levante (La Liga, 14 j)",
-   "day": "2026-11-28",
-   "kickoff": "2026-11-28T20:00Z",
-   "prio": 3,
-   "live_score": "1-2",
    "minute": "FT"
   }
  ]
