@@ -1,31 +1,31 @@
 {
- "date": "2026-11-29 22:52 UTC",
+ "date": "2026-11-29 23:00 UTC",
  "version": "V17",
- "ts": "2026-11-29T22:52:14.641851+00:00",
+ "ts": "2026-11-29T23:00:35.315306+00:00",
  "stats": {
-  "n": 793,
-  "n_avant": 442,
+  "n": 795,
+  "n_avant": 444,
   "dc": 79,
   "over": 54,
   "btts": 55,
   "score": 17,
   "1x2": 60,
-  "n_fav": 372,
+  "n_fav": 373,
   "serre": 73,
-  "n_serre": 421,
+  "n_serre": 422,
   "base_dom": 45,
   "n_euro": 21,
   "dc_euro": 86,
-  "n_ctx": 279,
-  "brier_ctx": 0.612,
-  "brier_base": 0.615,
-  "n_h2h": 247,
-  "brier_h2h": 0.608,
-  "brier_noh2h": 0.612
+  "n_ctx": 280,
+  "brier_ctx": 0.611,
+  "brier_base": 0.614,
+  "n_h2h": 248,
+  "brier_h2h": 0.606,
+  "brier_noh2h": 0.611
  },
  "diag": [
   "Compétitions suivies : 90 dont 14 découvertes automatiquement",
-  "Matchs trouvés aujourd'hui par compétition : chi.1 6, bra.1 4, par.1 2, bol.1 2, arg.1 1, col.1 1, ven.1 1",
+  "Matchs trouvés aujourd'hui par compétition : bra.1 4, chi.1 4, par.1 2, bol.1 2, arg.1 1, col.1 1, ven.1 1",
   "Matchs ignorés car illisibles : 0",
   "Matchs sans données masqués (remplacés par d'autres) : 103",
   "Matchs africains affichés (à venir / live) : 7",
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:700~e:401879227\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 7 s"
+  "Durée du run : 5 s"
  ],
  "tickets": [
   {
@@ -2624,7 +2624,7 @@
    "kickoff": "2026-11-29T21:30Z",
    "prio": 9,
    "live_score": "3-1",
-   "minute": "54'"
+   "minute": "62'"
   },
   {
    "league": "Brasileirao",
@@ -2644,7 +2644,7 @@
    "kickoff": "2026-11-29T21:30Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "57'"
+   "minute": "65'"
   },
   {
    "league": "Brasileirao",
@@ -2663,8 +2663,8 @@
    "day": "2026-11-29",
    "kickoff": "2026-11-29T21:30Z",
    "prio": 9,
-   "live_score": "2-0",
-   "minute": "62'"
+   "live_score": "3-0",
+   "minute": "70'"
   },
   {
    "league": "Brasileirao",
@@ -2683,8 +2683,8 @@
    "day": "2026-11-29",
    "kickoff": "2026-11-29T22:30Z",
    "prio": 9,
-   "live_score": "0-0",
-   "minute": "22'"
+   "live_score": "0-1",
+   "minute": "30'"
   },
   {
    "league": "Liga Bolivie",
@@ -2703,8 +2703,8 @@
    "day": "2026-11-29",
    "kickoff": "2026-11-29T21:15Z",
    "prio": 12,
-   "live_score": "2-1",
-   "minute": "79'"
+   "live_score": "2-2",
+   "minute": "87'"
   },
   {
    "league": "Liga Venezuela",
@@ -2724,47 +2724,7 @@
    "kickoff": "2026-11-29T22:30Z",
    "prio": 12,
    "live_score": "0-0",
-   "minute": "19'"
-  },
-  {
-   "league": "Liga Chili",
-   "home": "Deportes Concepcion",
-   "away": "Universidad de Chile",
-   "status": "live",
-   "conf": 70,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "1-0 (13%) · 0-1 (12%)",
-   "double_chance": "12 70%",
-   "corner": "N/D",
-   "over": "Under 2.5 65%",
-   "btts": "BTTS NON 58%",
-   "analyse": "2026-11-29 | Buts attendus Deportes Concepcion 1.1 - Universidad de Chile 1.0 | 1/N/2 : 37/30/33% | base sur 10 et 9 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (1 confrontation) : Deportes Concepcion 0V · 0N · Universidad de Chile 1V (scores : 1-2) - trop peu pour influer  ||  Deportes Concepcion : repos 7 j | prochains : Deportes Limache (Liga Chili, 6 j)  ||  Universidad de Chile : repos 8 j | prochains : Unión La Calera (Liga Chili, 7 j)",
-   "day": "2026-11-29",
-   "kickoff": "2026-11-29T21:00Z",
-   "prio": 12,
-   "live_score": "1-4",
-   "minute": "89'"
-  },
-  {
-   "league": "Liga Chili",
-   "home": "Universidad Católica",
-   "away": "Huachipato",
-   "status": "live",
-   "conf": 53,
-   "victoire": "Victoire Universidad Católica",
-   "score_exact": "1-0 (14%) · 2-0 (11%)",
-   "double_chance": "1X 82%",
-   "corner": "N/D",
-   "over": "Under 2.5 60%",
-   "btts": "BTTS NON 56%",
-   "analyse": "2026-11-29 | Buts attendus Universidad Católica 1.5 - Huachipato 0.8 | 1/N/2 : 53/29/18% | base sur 10 et 10 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (8 confrontations) : Universidad Católica 4V · 3N · Huachipato 1V (scores : 1-0 x2, 0-0 x2, 1-2)  ||  Universidad Católica : repos 7 j | prochains : Universidad de Concepción (Liga Chili, 7 j)  ||  Huachipato : repos 7 j | prochains : Ñublense (Liga Chili, 6 j)",
-   "day": "2026-11-29",
-   "kickoff": "2026-11-29T21:00Z",
-   "prio": 12,
-   "live_score": "2-1",
-   "minute": "90'"
+   "minute": "28'"
   },
   {
    "league": "Liga Argentina",
@@ -3485,6 +3445,46 @@
    "day": "2026-12-01",
    "kickoff": "2026-12-01T19:45Z",
    "prio": 9
+  },
+  {
+   "league": "Liga Chili",
+   "home": "Deportes Concepcion",
+   "away": "Universidad de Chile",
+   "status": "finished",
+   "conf": 70,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "1-0 (13%) · 0-1 (12%)",
+   "double_chance": "12 70%",
+   "corner": "N/D",
+   "over": "Under 2.5 65%",
+   "btts": "BTTS NON 58%",
+   "analyse": "Resultat 1-5 | 1X2 OK | DC OK | O/U RATE | BTTS RATE | Score RATE | pronostic fige avant match",
+   "contexte": "Face-à-face (1 confrontation) : Deportes Concepcion 0V · 0N · Universidad de Chile 1V (scores : 1-2) - trop peu pour influer  ||  Deportes Concepcion : repos 7 j | prochains : Deportes Limache (Liga Chili, 6 j)  ||  Universidad de Chile : repos 8 j | prochains : Unión La Calera (Liga Chili, 7 j)",
+   "day": "2026-11-29",
+   "kickoff": "2026-11-29T21:00Z",
+   "prio": 12,
+   "live_score": "1-5",
+   "minute": "FT"
+  },
+  {
+   "league": "Liga Chili",
+   "home": "Universidad Católica",
+   "away": "Huachipato",
+   "status": "finished",
+   "conf": 53,
+   "victoire": "Victoire Universidad Católica",
+   "score_exact": "1-0 (14%) · 2-0 (11%)",
+   "double_chance": "1X 82%",
+   "corner": "N/D",
+   "over": "Under 2.5 60%",
+   "btts": "BTTS NON 56%",
+   "analyse": "Resultat 2-1 | 1X2 OK | DC OK | O/U RATE | BTTS RATE | Score RATE | pronostic fige avant match",
+   "contexte": "Face-à-face (8 confrontations) : Universidad Católica 4V · 3N · Huachipato 1V (scores : 1-0 x2, 0-0 x2, 1-2)  ||  Universidad Católica : repos 7 j | prochains : Universidad de Concepción (Liga Chili, 7 j)  ||  Huachipato : repos 7 j | prochains : Ñublense (Liga Chili, 6 j)",
+   "day": "2026-11-29",
+   "kickoff": "2026-11-29T21:00Z",
+   "prio": 12,
+   "live_score": "2-1",
+   "minute": "FT"
   },
   {
    "league": "Primera Paraguay",
@@ -4244,46 +4244,6 @@
    "kickoff": "2026-11-29T15:00Z",
    "prio": 9,
    "live_score": "3-1",
-   "minute": "FT"
-  },
-  {
-   "league": "Super League (GRE)",
-   "home": "Atromitos",
-   "away": "Panathinaikos",
-   "status": "finished",
-   "conf": 80,
-   "victoire": "Serré : Nul ou Panathinaikos",
-   "score_exact": "0-1 (16%) · 0-0 (13%)",
-   "double_chance": "X2 80%",
-   "corner": "N/D",
-   "over": "Under 2.5 65%",
-   "btts": "BTTS NON 59%",
-   "analyse": "Resultat 0-4 | 1X2 OK | DC OK | O/U RATE | BTTS OK | Score RATE | pronostic fige avant match",
-   "contexte": "Face-à-face (8 confrontations) : Atromitos 1V · 3N · Panathinaikos 4V (scores : 0-2 x2, 1-1 x2, 0-5)  ||  Atromitos : 12e/14 (7 pts en 10 m.) | repos 7 j | prochains : Panetolikos (Super League (GRE), 8 j), Olympiacos (Super League (GRE), 14 j)  ||  Panathinaikos : 1e/14 (30 pts en 11 m.) | repos 3 j | prochains : Aris (Super League (GRE), 7 j), SC Freiburg (Conference League, 11 j), PAOK (Super League (GRE), 14 j)",
-   "day": "2026-11-29",
-   "kickoff": "2026-11-29T15:00Z",
-   "prio": 9,
-   "live_score": "0-4",
-   "minute": "FT"
-  },
-  {
-   "league": "Superliga (DEN)",
-   "home": "F.C. København",
-   "away": "FC Midtjylland",
-   "status": "finished",
-   "conf": 74,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "1-2 (10%) · 2-1 (7%)",
-   "double_chance": "12 74%",
-   "corner": "N/D",
-   "over": "Over 2.5 50%",
-   "btts": "BTTS OUI 55%",
-   "analyse": "Resultat 0-0 | 1X2 RATE | DC RATE | O/U RATE | BTTS RATE | Score RATE | pronostic fige avant match",
-   "contexte": "Face-à-face (8 confrontations) : F.C. København 1V · 2N · FC Midtjylland 5V (scores : 1-2 x4, 1-1 x2, 1-0)  ||  F.C. København : 2e/12 (26 pts en 13 m.) | repos 3 j | prochains : AC Horsens (Superliga (DEN), 7 j), FC Lugano (Conference League, 11 j)  ||  FC Midtjylland : 1e/12 (29 pts en 13 m.) | repos 3 j | prochains : Silkeborg IF (Superliga (DEN), 7 j), Lincoln Red Imps (Conference League, 11 j)",
-   "day": "2026-11-29",
-   "kickoff": "2026-11-29T15:00Z",
-   "prio": 9,
-   "live_score": "0-0",
    "minute": "FT"
   }
  ]
