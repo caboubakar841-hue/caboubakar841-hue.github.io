@@ -1,10 +1,10 @@
 {
- "date": "2026-11-29 23:33 UTC",
+ "date": "2026-11-29 23:42 UTC",
  "version": "V17",
- "ts": "2026-11-29T23:33:54.261776+00:00",
+ "ts": "2026-11-29T23:42:17.822148+00:00",
  "stats": {
-  "n": 798,
-  "n_avant": 447,
+  "n": 799,
+  "n_avant": 448,
   "dc": 79,
   "over": 54,
   "btts": 55,
@@ -12,20 +12,20 @@
   "1x2": 60,
   "n_fav": 373,
   "serre": 73,
-  "n_serre": 425,
-  "base_dom": 45,
+  "n_serre": 426,
+  "base_dom": 46,
   "n_euro": 21,
   "dc_euro": 86,
-  "n_ctx": 282,
-  "brier_ctx": 0.611,
+  "n_ctx": 283,
+  "brier_ctx": 0.61,
   "brier_base": 0.615,
-  "n_h2h": 250,
-  "brier_h2h": 0.607,
-  "brier_noh2h": 0.612
+  "n_h2h": 251,
+  "brier_h2h": 0.606,
+  "brier_noh2h": 0.611
  },
  "diag": [
   "Compétitions suivies : 90 dont 14 découvertes automatiquement",
-  "Matchs trouvés aujourd'hui par compétition : chi.1 4, bra.1 2, par.1 2, arg.1 1, col.1 1, bol.1 1, ven.1 1",
+  "Matchs trouvés aujourd'hui par compétition : chi.1 4, par.1 2, bra.1 1, arg.1 1, col.1 1, bol.1 1, ven.1 1",
   "Matchs ignorés car illisibles : 0",
   "Matchs sans données masqués (remplacés par d'autres) : 103",
   "Matchs africains affichés (à venir / live) : 7",
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:700~e:401879227\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 8 s"
+  "Durée du run : 4 s"
  ],
  "tickets": [
   {
@@ -2608,26 +2608,6 @@
  "matches": [
   {
    "league": "Brasileirao",
-   "home": "Corinthians",
-   "away": "Grêmio",
-   "status": "live",
-   "conf": 79,
-   "victoire": "Serré : Nul ou Corinthians",
-   "score_exact": "1-1 (15%) · 1-0 (13%)",
-   "double_chance": "1X 79%",
-   "corner": "N/D",
-   "over": "Under 2.5 56%",
-   "btts": "BTTS OUI 51%",
-   "analyse": "2026-11-29 | Buts attendus Corinthians 1.4 - Grêmio 1.1 | 1/N/2 : 48/31/21% | base sur 14 et 15 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (7 confrontations) : Corinthians 4V · 3N · Grêmio 0V (scores : 4-4, 1-0, 2-2)  ||  Corinthians : repos 4 j | prochains : Remo (Brasileirao, 3 j)  ||  Grêmio : repos 6 j | prochains : Mirassol (Brasileirao, 3 j)",
-   "day": "2026-11-29",
-   "kickoff": "2026-11-29T21:30Z",
-   "prio": 9,
-   "live_score": "3-1",
-   "minute": "90'+6'"
-  },
-  {
-   "league": "Brasileirao",
    "home": "Atlético-MG",
    "away": "Vasco da Gama",
    "status": "live",
@@ -2644,7 +2624,7 @@
    "kickoff": "2026-11-29T22:30Z",
    "prio": 9,
    "live_score": "0-1",
-   "minute": "HT"
+   "minute": "51'"
   },
   {
    "league": "Liga Argentina",
@@ -2664,7 +2644,7 @@
    "kickoff": "2026-11-29T23:30Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "4'"
+   "minute": "12'"
   },
   {
    "league": "Primera Paraguay",
@@ -2684,7 +2664,7 @@
    "kickoff": "2026-11-29T23:00Z",
    "prio": 12,
    "live_score": "0-1",
-   "minute": "30'"
+   "minute": "39'"
   },
   {
    "league": "Primera Paraguay",
@@ -2704,7 +2684,7 @@
    "kickoff": "2026-11-29T23:00Z",
    "prio": 12,
    "live_score": "2-0",
-   "minute": "31'"
+   "minute": "39'"
   },
   {
    "league": "Liga Colombia",
@@ -2724,7 +2704,7 @@
    "kickoff": "2026-11-29T23:30Z",
    "prio": 12,
    "live_score": "0-0",
-   "minute": "4'"
+   "minute": "12'"
   },
   {
    "league": "Liga Bolivie",
@@ -2744,7 +2724,7 @@
    "kickoff": "2026-11-29T23:30Z",
    "prio": 12,
    "live_score": "0-0",
-   "minute": "4'"
+   "minute": "11'"
   },
   {
    "league": "Liga Venezuela",
@@ -2764,7 +2744,7 @@
    "kickoff": "2026-11-29T22:30Z",
    "prio": 12,
    "live_score": "1-0",
-   "minute": "HT"
+   "minute": "49'"
   },
   {
    "league": "Liga Chili",
@@ -2783,8 +2763,8 @@
    "day": "2026-11-29",
    "kickoff": "2026-11-29T23:30Z",
    "prio": 12,
-   "live_score": "0-0",
-   "minute": "2'"
+   "live_score": "1-0",
+   "minute": "10'"
   },
   {
    "league": "Liga Chili",
@@ -2804,7 +2784,7 @@
    "kickoff": "2026-11-29T23:30Z",
    "prio": 12,
    "live_score": "0-0",
-   "minute": "2'"
+   "minute": "10'"
   },
   {
    "league": "Liga Chili",
@@ -2824,7 +2804,7 @@
    "kickoff": "2026-11-29T23:30Z",
    "prio": 12,
    "live_score": "0-0",
-   "minute": "2'"
+   "minute": "10'"
   },
   {
    "league": "Liga Chili",
@@ -2844,7 +2824,7 @@
    "kickoff": "2026-11-29T23:30Z",
    "prio": 12,
    "live_score": "0-0",
-   "minute": "1'"
+   "minute": "9'"
   },
   {
    "league": "Women's International Friendly",
@@ -2864,7 +2844,7 @@
    "kickoff": "2026-11-29T23:15Z",
    "prio": 13,
    "live_score": "0-0",
-   "minute": "18'"
+   "minute": "26'"
   },
   {
    "league": "Women's International Friendly",
@@ -3585,6 +3565,26 @@
    "day": "2026-12-01",
    "kickoff": "2026-12-01T19:45Z",
    "prio": 9
+  },
+  {
+   "league": "Brasileirao",
+   "home": "Corinthians",
+   "away": "Grêmio",
+   "status": "finished",
+   "conf": 79,
+   "victoire": "Serré : Nul ou Corinthians",
+   "score_exact": "1-1 (15%) · 1-0 (13%)",
+   "double_chance": "1X 79%",
+   "corner": "N/D",
+   "over": "Under 2.5 56%",
+   "btts": "BTTS OUI 51%",
+   "analyse": "Resultat 3-1 | 1X2 OK | DC OK | O/U RATE | BTTS OK | Score RATE | pronostic fige avant match",
+   "contexte": "Face-à-face (7 confrontations) : Corinthians 4V · 3N · Grêmio 0V (scores : 4-4, 1-0, 2-2)  ||  Corinthians : repos 4 j | prochains : Remo (Brasileirao, 3 j)  ||  Grêmio : repos 6 j | prochains : Mirassol (Brasileirao, 3 j)",
+   "day": "2026-11-29",
+   "kickoff": "2026-11-29T21:30Z",
+   "prio": 9,
+   "live_score": "3-1",
+   "minute": "FT"
   },
   {
    "league": "Brasileirao",
@@ -4364,26 +4364,6 @@
    "kickoff": "2026-11-29T15:30Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "FT"
-  },
-  {
-   "league": "La Liga",
-   "home": "Deportivo",
-   "away": "Barcelona",
-   "status": "finished",
-   "conf": 73,
-   "victoire": "Victoire Barcelona",
-   "score_exact": "1-2 (8%) · 1-3 (8%)",
-   "double_chance": "X2 88%",
-   "corner": "N/D",
-   "over": "Over 2.5 78%",
-   "btts": "BTTS OUI 66%",
-   "analyse": "Resultat 1-5 | 1X2 OK | DC OK | O/U OK | BTTS OK | Score RATE | pronostic fige avant match",
-   "contexte": "Deportivo : 13e/20 (15 pts en 13 m.) | repos 8 j | prochains : Portugalete (Coupe du Roi, 3 j), Racing Santander (La Liga, 6 j), Athletic Club (La Liga, 14 j)  ||  Barcelona : 1e/20 (36 pts en 13 m.) | repos 4 j | prochains : Atlético Madrid (La Liga, 3 j), Celta Vigo (La Liga, 6 j), Manchester City (Ligue des champions, 9 j)",
-   "day": "2026-11-29",
-   "kickoff": "2026-11-29T15:15Z",
-   "prio": 3,
-   "live_score": "1-5",
    "minute": "FT"
   }
  ]
