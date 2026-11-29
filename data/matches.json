@@ -1,7 +1,7 @@
 {
- "date": "2026-11-29 00:31 UTC",
+ "date": "2026-11-29 00:39 UTC",
  "version": "V17",
- "ts": "2026-11-29T00:31:09.875209+00:00",
+ "ts": "2026-11-29T00:39:29.096920+00:00",
  "stats": {
   "n": 703,
   "n_avant": 356,
@@ -2644,7 +2644,7 @@
    "kickoff": "2026-11-29T00:00Z",
    "prio": 9,
    "live_score": "0-1",
-   "minute": "30'"
+   "minute": "38'"
   },
   {
    "league": "Liga Argentina",
@@ -2664,7 +2664,7 @@
    "kickoff": "2026-11-28T23:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "72'"
+   "minute": "81'"
   },
   {
    "league": "Brazilian Serie B",
@@ -2684,7 +2684,7 @@
    "kickoff": "2026-11-28T23:00Z",
    "prio": 10,
    "live_score": "2-0",
-   "minute": "69'"
+   "minute": "77'"
   },
   {
    "league": "Argentine Nacional B",
@@ -2703,8 +2703,8 @@
    "day": "2026-11-28",
    "kickoff": "2026-11-28T23:00Z",
    "prio": 10,
-   "live_score": "1-0",
-   "minute": "65'"
+   "live_score": "2-0",
+   "minute": "74'"
   },
   {
    "league": "Primera Paraguay",
@@ -2724,7 +2724,27 @@
    "kickoff": "2026-11-28T23:00Z",
    "prio": 12,
    "live_score": "0-1",
-   "minute": "73'"
+   "minute": "81'"
+  },
+  {
+   "league": "Liga Colombia",
+   "home": "Independiente Santa Fe",
+   "away": "Atlético Nacional",
+   "status": "live",
+   "conf": 74,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "1-2 (9%) · 2-1 (7%)",
+   "double_chance": "12 74%",
+   "corner": "N/D",
+   "over": "Under 2.5 51%",
+   "btts": "BTTS OUI 53%",
+   "analyse": "2026-11-29 | Buts attendus Independiente Santa Fe 1.4 - Atlético Nacional 1.2 | 1/N/2 : 34/26/40% | base sur 18 et 19 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (8 confrontations) : Independiente Santa Fe 1V · 2N · Atlético Nacional 5V (scores : 1-2 x2, 0-5, 0-3)  ||  Independiente Santa Fe : repos 3 j | prochains : Atlético Nacional (Liga Colombia, 4 j)  ||  Atlético Nacional : repos 3 j | prochains : Independiente Santa Fe (Liga Colombia, 4 j)",
+   "day": "2026-11-29",
+   "kickoff": "2026-11-29T00:30Z",
+   "prio": 12,
+   "live_score": "0-0",
+   "minute": "8'"
   },
   {
    "league": "Liga Bolivie",
@@ -2744,7 +2764,7 @@
    "kickoff": "2026-11-28T23:30Z",
    "prio": 12,
    "live_score": "1-0",
-   "minute": "HT"
+   "minute": "52'"
   },
   {
    "league": "Liga Chili",
