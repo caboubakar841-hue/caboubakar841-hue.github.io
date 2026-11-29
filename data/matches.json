@@ -1,7 +1,7 @@
 {
- "date": "2026-11-29 13:00 UTC",
+ "date": "2026-11-29 13:09 UTC",
  "version": "V17",
- "ts": "2026-11-29T13:00:51.496542+00:00",
+ "ts": "2026-11-29T13:09:08.220598+00:00",
  "stats": {
   "n": 726,
   "n_avant": 377,
@@ -2624,7 +2624,27 @@
    "kickoff": "2026-11-29T12:00Z",
    "prio": 3,
    "live_score": "1-1",
-   "minute": "HT"
+   "minute": "51'"
+  },
+  {
+   "league": "La Liga",
+   "home": "Valencia",
+   "away": "Osasuna",
+   "status": "live",
+   "conf": 72,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "1-0 (14%) · 0-1 (10%)",
+   "double_chance": "12 72%",
+   "corner": "N/D",
+   "over": "Under 2.5 61%",
+   "btts": "BTTS NON 55%",
+   "analyse": "2026-11-29 | Buts attendus Valencia 1.2 - Osasuna 1.0 | 1/N/2 : 44/28/29% | base sur 13 et 13 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (8 confrontations) : Valencia 4V · 2N · Osasuna 2V (scores : 1-0 x3, 2-1, 1-2)  ||  Valencia : 18e/20 (12 pts en 13 m.) | repos 8 j | prochains : Real Jaen CF (Coupe du Roi, 4 j), Getafe (La Liga, 7 j), Atlético Madrid (La Liga, 14 j)  ||  Osasuna : 14e/20 (15 pts en 13 m.) | repos 7 j | prochains : Amorebieta (Coupe du Roi, 4 j), Elche (La Liga, 7 j), Real Madrid (La Liga, 14 j)",
+   "day": "2026-11-29",
+   "kickoff": "2026-11-29T13:00Z",
+   "prio": 3,
+   "live_score": "0-0",
+   "minute": "8'"
   },
   {
    "league": "Serie A",
@@ -2644,7 +2664,7 @@
    "kickoff": "2026-11-29T11:30Z",
    "prio": 3,
    "live_score": "1-0",
-   "minute": "70'"
+   "minute": "79'"
   },
   {
    "league": "Championship",
@@ -2664,7 +2684,27 @@
    "kickoff": "2026-11-29T12:00Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "HT"
+   "minute": "50'"
+  },
+  {
+   "league": "La Liga 2",
+   "home": "Granada",
+   "away": "Ceuta",
+   "status": "live",
+   "conf": 78,
+   "victoire": "Victoire Granada",
+   "score_exact": "3-0 (11%) · 4-0 (7%)",
+   "double_chance": "1X 92%",
+   "corner": "N/D",
+   "over": "Over 2.5 64%",
+   "btts": "BTTS NON 53%",
+   "analyse": "2026-11-29 | Buts attendus Granada 2.6 - Ceuta 0.7 | 1/N/2 : 78/14/8% | base sur 13 et 14 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (2 confrontations) : Granada 0V · 1N · Ceuta 1V (scores : 1-1, 1-2) - trop peu pour influer  ||  Granada : 6e/22 (26 pts en 13 m.) | repos 8 j | prochains : Almería (Coupe du Roi, 3 j), Sporting Gijón (La Liga 2, 7 j), Tenerife (La Liga 2, 10 j)  ||  Ceuta : 22e/22 (5 pts en 14 m.) | repos 6 j | prochains : Cádiz (Coupe du Roi, 3 j), Albacete (La Liga 2, 7 j), Leganés (La Liga 2, 13 j)",
+   "day": "2026-11-29",
+   "kickoff": "2026-11-29T13:00Z",
+   "prio": 9,
+   "live_score": "1-0",
+   "minute": "9'"
   },
   {
    "league": "2. Bundesliga",
@@ -2684,7 +2724,7 @@
    "kickoff": "2026-11-29T12:30Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "31'"
+   "minute": "39'"
   },
   {
    "league": "2. Bundesliga",
@@ -2704,7 +2744,7 @@
    "kickoff": "2026-11-29T12:30Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "30'"
+   "minute": "38'"
   },
   {
    "league": "2. Bundesliga",
@@ -2724,7 +2764,7 @@
    "kickoff": "2026-11-29T12:30Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "30'"
+   "minute": "39'"
   },
   {
    "league": "Eredivisie",
@@ -2744,7 +2784,7 @@
    "kickoff": "2026-11-29T11:15Z",
    "prio": 9,
    "live_score": "3-4",
-   "minute": "84'"
+   "minute": "90'+3'"
   },
   {
    "league": "Pro League",
@@ -2763,8 +2803,8 @@
    "day": "2026-11-29",
    "kickoff": "2026-11-29T12:30Z",
    "prio": 9,
-   "live_score": "0-0",
-   "minute": "30'"
+   "live_score": "1-0",
+   "minute": "39'"
   },
   {
    "league": "Super Lig",
@@ -2784,7 +2824,47 @@
    "kickoff": "2026-11-29T13:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "1'"
+   "minute": "9'"
+  },
+  {
+   "league": "Superliga (DEN)",
+   "home": "Lyngby Boldklub",
+   "away": "Viborg FF",
+   "status": "live",
+   "conf": 73,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "1-2 (8%) · 2-1 (7%)",
+   "double_chance": "12 73%",
+   "corner": "N/D",
+   "over": "Over 2.5 55%",
+   "btts": "BTTS OUI 58%",
+   "analyse": "2026-11-29 | Buts attendus Lyngby Boldklub 1.2 - Viborg FF 1.8 | 1/N/2 : 28/27/45% | base sur 12 et 11 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (8 confrontations) : Lyngby Boldklub 3V · 3N · Viborg FF 2V (scores : 2-0 x2, 0-0 x2, 1-2)  ||  Lyngby Boldklub : 10e/12 (10 pts en 12 m.) | repos 9 j | prochains : FC Nordsjælland (Superliga (DEN), 7 j)  ||  Viborg FF : 4e/12 (20 pts en 11 m.) | repos 7 j | prochains : Sønderjyske Fodbold (Superliga (DEN), 8 j)",
+   "day": "2026-11-29",
+   "kickoff": "2026-11-29T13:00Z",
+   "prio": 9,
+   "live_score": "1-1",
+   "minute": "8'"
+  },
+  {
+   "league": "Superliga (DEN)",
+   "home": "Randers FC",
+   "away": "AC Horsens",
+   "status": "live",
+   "conf": 51,
+   "victoire": "Victoire AC Horsens",
+   "score_exact": "1-2 (9%) · 1-3 (6%)",
+   "double_chance": "12 77%",
+   "corner": "N/D",
+   "over": "Over 2.5 64%",
+   "btts": "BTTS OUI 63%",
+   "analyse": "2026-11-29 | Buts attendus Randers FC 1.3 - AC Horsens 2.0 | 1/N/2 : 26/23/51% | base sur 12 et 12 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (3 confrontations) : Randers FC 1V · 1N · AC Horsens 1V (scores : 1-0, 1-5, 0-0)  ||  Randers FC : 12e/12 (8 pts en 12 m.) | repos 7 j | prochains : AGF (Superliga (DEN), 6 j)  ||  AC Horsens : 5e/12 (18 pts en 12 m.) | repos 7 j | prochains : F.C. København (Superliga (DEN), 7 j)",
+   "day": "2026-11-29",
+   "kickoff": "2026-11-29T13:00Z",
+   "prio": 9,
+   "live_score": "0-0",
+   "minute": "9'"
   },
   {
    "league": "Indian Football League",
@@ -2804,25 +2884,7 @@
    "kickoff": "2026-11-29T13:00Z",
    "prio": 10,
    "live_score": "0-0",
-   "minute": "1'"
-  },
-  {
-   "league": "La Liga",
-   "home": "Valencia",
-   "away": "Osasuna",
-   "status": "today",
-   "conf": 72,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "1-0 (14%) · 0-1 (10%)",
-   "double_chance": "12 72%",
-   "corner": "N/D",
-   "over": "Under 2.5 61%",
-   "btts": "BTTS NON 55%",
-   "analyse": "2026-11-29 | Buts attendus Valencia 1.2 - Osasuna 1.0 | 1/N/2 : 44/28/29% | base sur 13 et 13 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (8 confrontations) : Valencia 4V · 2N · Osasuna 2V (scores : 1-0 x3, 2-1, 1-2)  ||  Valencia : 18e/20 (12 pts en 13 m.) | repos 8 j | prochains : Real Jaen CF (Coupe du Roi, 4 j), Getafe (La Liga, 7 j), Atlético Madrid (La Liga, 14 j)  ||  Osasuna : 14e/20 (15 pts en 13 m.) | repos 7 j | prochains : Amorebieta (Coupe du Roi, 4 j), Elche (La Liga, 7 j), Real Madrid (La Liga, 14 j)",
-   "day": "2026-11-29",
-   "kickoff": "2026-11-29T13:00Z",
-   "prio": 3
+   "minute": "9'"
   },
   {
    "league": "Serie A",
@@ -3129,60 +3191,6 @@
    "day": "2026-11-29",
    "kickoff": "2026-11-29T20:00Z",
    "prio": 3
-  },
-  {
-   "league": "La Liga 2",
-   "home": "Granada",
-   "away": "Ceuta",
-   "status": "today",
-   "conf": 78,
-   "victoire": "Victoire Granada",
-   "score_exact": "3-0 (11%) · 4-0 (7%)",
-   "double_chance": "1X 92%",
-   "corner": "N/D",
-   "over": "Over 2.5 64%",
-   "btts": "BTTS NON 53%",
-   "analyse": "2026-11-29 | Buts attendus Granada 2.6 - Ceuta 0.7 | 1/N/2 : 78/14/8% | base sur 13 et 14 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (2 confrontations) : Granada 0V · 1N · Ceuta 1V (scores : 1-1, 1-2) - trop peu pour influer  ||  Granada : 6e/22 (26 pts en 13 m.) | repos 8 j | prochains : Almería (Coupe du Roi, 3 j), Sporting Gijón (La Liga 2, 7 j), Tenerife (La Liga 2, 10 j)  ||  Ceuta : 22e/22 (5 pts en 14 m.) | repos 6 j | prochains : Cádiz (Coupe du Roi, 3 j), Albacete (La Liga 2, 7 j), Leganés (La Liga 2, 13 j)",
-   "day": "2026-11-29",
-   "kickoff": "2026-11-29T13:00Z",
-   "prio": 9
-  },
-  {
-   "league": "Superliga (DEN)",
-   "home": "Lyngby Boldklub",
-   "away": "Viborg FF",
-   "status": "today",
-   "conf": 73,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "1-2 (8%) · 2-1 (7%)",
-   "double_chance": "12 73%",
-   "corner": "N/D",
-   "over": "Over 2.5 55%",
-   "btts": "BTTS OUI 58%",
-   "analyse": "2026-11-29 | Buts attendus Lyngby Boldklub 1.2 - Viborg FF 1.8 | 1/N/2 : 28/27/45% | base sur 12 et 11 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (8 confrontations) : Lyngby Boldklub 3V · 3N · Viborg FF 2V (scores : 2-0 x2, 0-0 x2, 1-2)  ||  Lyngby Boldklub : 10e/12 (10 pts en 12 m.) | repos 9 j | prochains : FC Nordsjælland (Superliga (DEN), 7 j)  ||  Viborg FF : 4e/12 (20 pts en 11 m.) | repos 7 j | prochains : Sønderjyske Fodbold (Superliga (DEN), 8 j)",
-   "day": "2026-11-29",
-   "kickoff": "2026-11-29T13:00Z",
-   "prio": 9
-  },
-  {
-   "league": "Superliga (DEN)",
-   "home": "Randers FC",
-   "away": "AC Horsens",
-   "status": "today",
-   "conf": 51,
-   "victoire": "Victoire AC Horsens",
-   "score_exact": "1-2 (9%) · 1-3 (6%)",
-   "double_chance": "12 77%",
-   "corner": "N/D",
-   "over": "Over 2.5 64%",
-   "btts": "BTTS OUI 63%",
-   "analyse": "2026-11-29 | Buts attendus Randers FC 1.3 - AC Horsens 2.0 | 1/N/2 : 26/23/51% | base sur 12 et 12 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (3 confrontations) : Randers FC 1V · 1N · AC Horsens 1V (scores : 1-0, 1-5, 0-0)  ||  Randers FC : 12e/12 (8 pts en 12 m.) | repos 7 j | prochains : AGF (Superliga (DEN), 6 j)  ||  AC Horsens : 5e/12 (18 pts en 12 m.) | repos 7 j | prochains : F.C. København (Superliga (DEN), 7 j)",
-   "day": "2026-11-29",
-   "kickoff": "2026-11-29T13:00Z",
-   "prio": 9
   },
   {
    "league": "Eredivisie",
@@ -3524,6 +3532,78 @@
    "contexte": "Face-à-face (4 confrontations) : Cádiz 2V · 0N · Córdoba 2V (scores : 2-0, 2-4, 2-1)  ||  Cádiz : 18e/22 (13 pts en 14 m.) | repos 8 j | prochains : Ceuta (Coupe du Roi, 3 j), Burgos (La Liga 2, 8 j), CD Sabadell (La Liga 2, 13 j)  ||  Córdoba : 8e/22 (23 pts en 15 m.) | repos 7 j | prochains : Las Palmas (La Liga 2, 8 j), Castellón (La Liga 2, 14 j)",
    "day": "2026-11-29",
    "kickoff": "2026-11-29T17:30Z",
+   "prio": 9
+  },
+  {
+   "league": "Pro League",
+   "home": "Standard Liege",
+   "away": "Club Brugge",
+   "status": "today",
+   "conf": 83,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "1-2 (9%) · 2-1 (9%)",
+   "double_chance": "12 83%",
+   "corner": "N/D",
+   "over": "Over 2.5 64%",
+   "btts": "BTTS OUI 62%",
+   "analyse": "2026-11-29 | Buts attendus Standard Liege 1.4 - Club Brugge 1.8 | 1/N/2 : 37/17/46% | base sur 11 et 10 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (8 confrontations) : Standard Liege 4V · 0N · Club Brugge 4V (scores : 0-2 x2, 2-1 x2, 3-0)  ||  Standard Liege : 6e/18 (17 pts en 11 m.) | repos 7 j | prochains : Zulte-Waregem (Pro League, 13 j)  ||  Club Brugge : 3e/18 (25 pts en 10 m.) | repos 4 j | prochains : Napoli (Ligue des champions, 9 j), KVC Westerlo (Pro League, 14 j)",
+   "day": "2026-11-29",
+   "kickoff": "2026-11-29T17:30Z",
+   "prio": 9
+  },
+  {
+   "league": "Liga Portugal",
+   "home": "Gil Vicente",
+   "away": "Estoril",
+   "status": "today",
+   "conf": 51,
+   "victoire": "Victoire Gil Vicente",
+   "score_exact": "1-0 (18%) · 2-0 (12%)",
+   "double_chance": "12 76%",
+   "corner": "N/D",
+   "over": "Under 2.5 69%",
+   "btts": "BTTS NON 68%",
+   "analyse": "2026-11-29 | Buts attendus Gil Vicente 1.3 - Estoril 0.6 | 1/N/2 : 51/24/26% | base sur 10 et 9 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (8 confrontations) : Gil Vicente 3V · 1N · Estoril 4V (scores : 0-1 x2, 5-3, 3-1)  ||  Gil Vicente : 8e/18 (15 pts en 10 m.) | repos 21 j | prochains : Estrela (Liga Portugal, 7 j), Sporting CP (Liga Portugal, 13 j)  ||  Estoril : 18e/18 (1 pts en 9 m.) | repos 29 j | prochains : Vitória de Guimaraes (Liga Portugal, 7 j), Santa Clara (Liga Portugal, 13 j)",
+   "day": "2026-11-29",
+   "kickoff": "2026-11-29T18:00Z",
+   "prio": 9
+  },
+  {
+   "league": "Pro League",
+   "home": "Union St.-Gilloise",
+   "away": "KAA Gent",
+   "status": "today",
+   "conf": 55,
+   "victoire": "Victoire Union St.-Gilloise",
+   "score_exact": "1-0 (13%) · 2-0 (11%)",
+   "double_chance": "1X 86%",
+   "corner": "N/D",
+   "over": "Under 2.5 55%",
+   "btts": "BTTS NON 51%",
+   "analyse": "2026-11-29 | Buts attendus Union St.-Gilloise 1.7 - KAA Gent 0.9 | 1/N/2 : 55/31/14% | base sur 10 et 11 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (8 confrontations) : Union St.-Gilloise 4V · 4N · KAA Gent 0V (scores : 0-0 x3, 3-1 x2, 3-0)  ||  Union St.-Gilloise : 1e/18 (28 pts en 10 m.) | repos 3 j | prochains : Lyon (Ligue Europa, 11 j), KV Mechelen (Pro League, 14 j)  ||  KAA Gent : 4e/18 (25 pts en 11 m.) | repos 3 j | prochains : FC Thun (Conference League, 11 j), Sint-Truidense (Pro League, 14 j)",
+   "day": "2026-11-29",
+   "kickoff": "2026-11-29T18:15Z",
+   "prio": 9
+  },
+  {
+   "league": "Serie B",
+   "home": "Arezzo",
+   "away": "Pisa",
+   "status": "today",
+   "conf": 55,
+   "victoire": "Victoire Pisa",
+   "score_exact": "1-2 (10%) · 1-3 (6%)",
+   "double_chance": "X2 78%",
+   "corner": "N/D",
+   "over": "Over 2.5 56%",
+   "btts": "BTTS OUI 56%",
+   "analyse": "2026-11-29 | Buts attendus Arezzo 1.1 - Pisa 1.8 | 1/N/2 : 22/23/55% | base sur 13 et 13 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Arezzo : 18e/20 (12 pts en 13 m.) | repos 4 j | prochains : Modena (Serie B, 6 j), Cesena (Serie B, 10 j), Virtus Entella (Serie B, 14 j)  ||  Pisa : 7e/20 (20 pts en 13 m.) | repos 4 j | prochains : Sampdoria (Serie B, 5 j), Carrarese (Serie B, 9 j), Ascoli (Serie B, 13 j)",
+   "day": "2026-11-29",
+   "kickoff": "2026-11-29T18:30Z",
    "prio": 9
   },
   {
