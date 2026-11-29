@@ -1,7 +1,7 @@
 {
- "date": "2026-11-29 17:26 UTC",
+ "date": "2026-11-29 17:35 UTC",
  "version": "V17",
- "ts": "2026-11-29T17:26:41.517913+00:00",
+ "ts": "2026-11-29T17:35:07.215928+00:00",
  "stats": {
   "n": 760,
   "n_avant": 411,
@@ -28,7 +28,7 @@
   "Matchs trouvés aujourd'hui par compétition : bra.1 6, chi.1 6, par.1 3, bol.1 3, esp.1 2, esp.2 2, ita.1 2, ita.2 2, ger.1 2, fra.1 2, ned.1 2, por.1 2",
   "Matchs ignorés car illisibles : 0",
   "Matchs sans données masqués (remplacés par d'autres) : 138",
-  "Matchs africains affichés (à venir / live) : 0",
+  "Matchs africains affichés (à venir / live) : 1",
   "Matchs ajoutés par le filet « tous les matchs ESPN » : 85",
   "Cartes à venir affichées : 40 (jours : 2026-11-29, 2026-11-30, 2026-12-01)",
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:700~e:401879227\"}",
@@ -2627,6 +2627,26 @@
    "minute": "HT"
   },
   {
+   "league": "La Liga",
+   "home": "Celta Vigo",
+   "away": "Villarreal",
+   "status": "live",
+   "conf": 71,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "0-1 (15%) · 1-0 (12%)",
+   "double_chance": "12 71%",
+   "corner": "N/D",
+   "over": "Under 2.5 67%",
+   "btts": "BTTS NON 60%",
+   "analyse": "2026-11-29 | Buts attendus Celta Vigo 1.0 - Villarreal 1.1 | 1/N/2 : 30/29/41% | base sur 13 et 13 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (8 confrontations) : Celta Vigo 2V · 2N · Villarreal 4V (scores : 1-1 x2, 1-3, 2-3)  ||  Celta Vigo : 15e/20 (13 pts en 13 m.) | repos 3 j | prochains : Arosa (Coupe du Roi, 3 j), Barcelona (La Liga, 6 j), Marseille (Ligue Europa, 11 j)  ||  Villarreal : 11e/20 (15 pts en 13 m.) | repos 4 j | prochains : Sestao (Coupe du Roi, 3 j), Real Sociedad (La Liga, 6 j), Sabah FK (Ligue des champions, 9 j)",
+   "day": "2026-11-29",
+   "kickoff": "2026-11-29T17:30Z",
+   "prio": 3,
+   "live_score": "0-0",
+   "minute": "3'"
+  },
+  {
    "league": "Serie A",
    "home": "AS Roma",
    "away": "Monza",
@@ -2644,7 +2664,7 @@
    "kickoff": "2026-11-29T17:00Z",
    "prio": 3,
    "live_score": "2-0",
-   "minute": "26'"
+   "minute": "35'"
   },
   {
    "league": "Bundesliga",
@@ -2684,7 +2704,27 @@
    "kickoff": "2026-11-29T16:15Z",
    "prio": 3,
    "live_score": "2-0",
-   "minute": "51'"
+   "minute": "59'"
+  },
+  {
+   "league": "La Liga 2",
+   "home": "Cádiz",
+   "away": "Córdoba",
+   "status": "live",
+   "conf": 82,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "2-1 (9%) · 1-2 (8%)",
+   "double_chance": "12 82%",
+   "corner": "N/D",
+   "over": "Over 2.5 67%",
+   "btts": "BTTS OUI 65%",
+   "analyse": "2026-11-29 | Buts attendus Cádiz 1.9 - Córdoba 1.5 | 1/N/2 : 48/18/34% | base sur 14 et 15 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (4 confrontations) : Cádiz 2V · 0N · Córdoba 2V (scores : 2-0, 2-4, 2-1)  ||  Cádiz : 18e/22 (13 pts en 14 m.) | repos 8 j | prochains : Ceuta (Coupe du Roi, 3 j), Burgos (La Liga 2, 8 j), CD Sabadell (La Liga 2, 13 j)  ||  Córdoba : 8e/22 (23 pts en 15 m.) | repos 7 j | prochains : Las Palmas (La Liga 2, 8 j), Castellón (La Liga 2, 14 j)",
+   "day": "2026-11-29",
+   "kickoff": "2026-11-29T17:30Z",
+   "prio": 9,
+   "live_score": "0-0",
+   "minute": "4'"
   },
   {
    "league": "Serie B",
@@ -2704,7 +2744,7 @@
    "kickoff": "2026-11-29T16:15Z",
    "prio": 9,
    "live_score": "0-1",
-   "minute": "51'"
+   "minute": "60'"
   },
   {
    "league": "Eredivisie",
@@ -2724,7 +2764,7 @@
    "kickoff": "2026-11-29T15:45Z",
    "prio": 9,
    "live_score": "1-1",
-   "minute": "83'"
+   "minute": "90'+1'"
   },
   {
    "league": "Super Lig",
@@ -2744,7 +2784,7 @@
    "kickoff": "2026-11-29T16:00Z",
    "prio": 9,
    "live_score": "2-0",
-   "minute": "62'"
+   "minute": "71'"
   },
   {
    "league": "Super League (GRE)",
@@ -2764,7 +2804,7 @@
    "kickoff": "2026-11-29T17:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "21'"
+   "minute": "30'"
   },
   {
    "league": "Bundesliga (AUT)",
@@ -2783,8 +2823,8 @@
    "day": "2026-11-29",
    "kickoff": "2026-11-29T16:00Z",
    "prio": 9,
-   "live_score": "0-0",
-   "minute": "68'"
+   "live_score": "1-1",
+   "minute": "76'"
   },
   {
    "league": "Superliga (DEN)",
@@ -2803,8 +2843,8 @@
    "day": "2026-11-29",
    "kickoff": "2026-11-29T17:00Z",
    "prio": 9,
-   "live_score": "0-0",
-   "minute": "27'"
+   "live_score": "0-1",
+   "minute": "35'"
   },
   {
    "league": "Dutch Keuken Kampioen Divisie",
@@ -2824,25 +2864,7 @@
    "kickoff": "2026-11-29T15:45Z",
    "prio": 10,
    "live_score": "1-2",
-   "minute": "83'"
-  },
-  {
-   "league": "La Liga",
-   "home": "Celta Vigo",
-   "away": "Villarreal",
-   "status": "today",
-   "conf": 71,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "0-1 (15%) · 1-0 (12%)",
-   "double_chance": "12 71%",
-   "corner": "N/D",
-   "over": "Under 2.5 67%",
-   "btts": "BTTS NON 60%",
-   "analyse": "2026-11-29 | Buts attendus Celta Vigo 1.0 - Villarreal 1.1 | 1/N/2 : 30/29/41% | base sur 13 et 13 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (8 confrontations) : Celta Vigo 2V · 2N · Villarreal 4V (scores : 1-1 x2, 1-3, 2-3)  ||  Celta Vigo : 15e/20 (13 pts en 13 m.) | repos 3 j | prochains : Arosa (Coupe du Roi, 3 j), Barcelona (La Liga, 6 j), Marseille (Ligue Europa, 11 j)  ||  Villarreal : 11e/20 (15 pts en 13 m.) | repos 4 j | prochains : Sestao (Coupe du Roi, 3 j), Real Sociedad (La Liga, 6 j), Sabah FK (Ligue des champions, 9 j)",
-   "day": "2026-11-29",
-   "kickoff": "2026-11-29T17:30Z",
-   "prio": 3
+   "minute": "90'+1'"
   },
   {
    "league": "Bundesliga",
@@ -2915,24 +2937,6 @@
    "day": "2026-11-29",
    "kickoff": "2026-11-29T20:00Z",
    "prio": 3
-  },
-  {
-   "league": "La Liga 2",
-   "home": "Cádiz",
-   "away": "Córdoba",
-   "status": "today",
-   "conf": 82,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "2-1 (9%) · 1-2 (8%)",
-   "double_chance": "12 82%",
-   "corner": "N/D",
-   "over": "Over 2.5 67%",
-   "btts": "BTTS OUI 65%",
-   "analyse": "2026-11-29 | Buts attendus Cádiz 1.9 - Córdoba 1.5 | 1/N/2 : 48/18/34% | base sur 14 et 15 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (4 confrontations) : Cádiz 2V · 0N · Córdoba 2V (scores : 2-0, 2-4, 2-1)  ||  Cádiz : 18e/22 (13 pts en 14 m.) | repos 8 j | prochains : Ceuta (Coupe du Roi, 3 j), Burgos (La Liga 2, 8 j), CD Sabadell (La Liga 2, 13 j)  ||  Córdoba : 8e/22 (23 pts en 15 m.) | repos 7 j | prochains : Las Palmas (La Liga 2, 8 j), Castellón (La Liga 2, 14 j)",
-   "day": "2026-11-29",
-   "kickoff": "2026-11-29T17:30Z",
-   "prio": 9
   },
   {
    "league": "Pro League",
@@ -3545,6 +3549,42 @@
    "day": "2026-11-29",
    "kickoff": "2026-11-29T23:15Z",
    "prio": 13
+  },
+  {
+   "league": "Women's International Friendly",
+   "home": "Algeria",
+   "away": "Nigeria",
+   "status": "today",
+   "conf": 78,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "2-1 (8%) · 1-2 (7%)",
+   "double_chance": "12 78%",
+   "corner": "N/D",
+   "over": "Over 2.5 70%",
+   "btts": "BTTS OUI 70%",
+   "analyse": "2026-11-30 | Buts attendus Algeria 1.9 - Nigeria 1.7 | 1/N/2 : 44/22/35% | base sur 1 et 1 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Algeria : repos 55 j  ||  Nigeria : repos 55 j",
+   "day": "2026-11-30",
+   "kickoff": "2026-11-30T17:00Z",
+   "prio": -1
+  },
+  {
+   "league": "Serie A",
+   "home": "Lecce",
+   "away": "Atalanta",
+   "status": "today",
+   "conf": 51,
+   "victoire": "Victoire Atalanta",
+   "score_exact": "1-2 (10%) · 1-3 (6%)",
+   "double_chance": "12 81%",
+   "corner": "N/D",
+   "over": "Over 2.5 67%",
+   "btts": "BTTS OUI 66%",
+   "analyse": "2026-11-30 | Buts attendus Lecce 1.5 - Atalanta 1.9 | 1/N/2 : 30/19/51% | base sur 12 et 12 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (8 confrontations) : Lecce 2V · 1N · Atalanta 5V (scores : 2-1 x2, 0-1, 0-2)  ||  Lecce : 15e/20 (10 pts en 12 m.) | repos 9 j | prochains : Napoli (Serie A, 5 j), Sassuolo (Serie A, 12 j)  ||  Atalanta : 12e/20 (15 pts en 12 m.) | repos 4 j | prochains : Lazio (Serie A, 6 j), Riga FC (Conference League, 10 j)",
+   "day": "2026-11-30",
+   "kickoff": "2026-11-30T17:30Z",
+   "prio": 3
   },
   {
    "league": "Super League (GRE)",
