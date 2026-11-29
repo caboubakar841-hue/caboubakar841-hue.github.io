@@ -1,18 +1,18 @@
 {
- "date": "2026-11-29 04:16 UTC",
+ "date": "2026-11-29 04:25 UTC",
  "version": "V17",
- "ts": "2026-11-29T04:16:44.997807+00:00",
+ "ts": "2026-11-29T04:25:10.874198+00:00",
  "stats": {
-  "n": 711,
+  "n": 716,
   "n_avant": 368,
   "dc": 79,
   "over": 54,
-  "btts": 56,
+  "btts": 55,
   "score": 18,
   "1x2": 61,
-  "n_fav": 337,
+  "n_fav": 339,
   "serre": 72,
-  "n_serre": 374,
+  "n_serre": 377,
   "base_dom": 47,
   "n_euro": 21,
   "dc_euro": 86,
@@ -27,14 +27,14 @@
   "Compétitions suivies : 83 dont 7 découvertes automatiquement",
   "Matchs trouvés aujourd'hui par compétition : fra.coupe_de_france 11, eng.1 6, bra.1 6, chi.1 6, ned.1 5, jpn.1 5, esp.1 4, esp.2 4, ita.1 4, ita.2 4, bel.1 4, gre.1 4",
   "Matchs ignorés car illisibles : 0",
-  "Matchs sans données masqués (remplacés par d'autres) : 5",
+  "Matchs sans données masqués (remplacés par d'autres) : 137",
   "Matchs africains affichés (à venir / live) : 0",
-  "Matchs ajoutés par le filet « tous les matchs ESPN » : 0",
+  "Matchs ajoutés par le filet « tous les matchs ESPN » : 106",
   "Cartes à venir affichées : 40 (jours : 2026-11-29, 2026-11-30, 2026-12-01)",
-  "Filet ESPN - format reçu : {}",
+  "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:700~e:401879227\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 13 s"
+  "Durée du run : 3 s"
  ],
  "tickets": [
   {
@@ -2624,7 +2624,7 @@
    "kickoff": "2026-11-29T04:00Z",
    "prio": 9,
    "live_score": "0-1",
-   "minute": "21'"
+   "minute": "29'"
   },
   {
    "league": "Mexican Liga de Expansión MX",
@@ -2644,7 +2644,7 @@
    "kickoff": "2026-11-29T03:00Z",
    "prio": 10,
    "live_score": "3-0",
-   "minute": "51'"
+   "minute": "60'"
   },
   {
    "league": "Liga MX",
@@ -2664,7 +2664,27 @@
    "kickoff": "2026-11-29T03:10Z",
    "prio": 12,
    "live_score": "0-0",
-   "minute": "HT"
+   "minute": "50'"
+  },
+  {
+   "league": "Women's International Friendly",
+   "home": "New Zealand",
+   "away": "Philippines",
+   "status": "live",
+   "conf": 92,
+   "victoire": "Victoire New Zealand",
+   "score_exact": "3-0 (11%) · 4-0 (10%)",
+   "double_chance": "1X 98%",
+   "corner": "N/D",
+   "over": "Over 2.5 84%",
+   "btts": "BTTS NON 53%",
+   "analyse": "2026-11-29 | Buts attendus New Zealand 4.0 - Philippines 0.6 | 1/N/2 : 92/6/2% | base sur 4 et 0 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "⚠️ Peu ou pas de données pour : Philippines (estimation neutre, très incertaine). New Zealand : repos 14 j  ||  Philippines",
+   "day": "2026-11-29",
+   "kickoff": "2026-11-29T03:00Z",
+   "prio": 13,
+   "live_score": "3-0",
+   "minute": "55'"
   },
   {
    "league": "Serie A",
@@ -3402,7 +3422,7 @@
    "contexte": "⚠️ Peu ou pas de données pour : CA Independiente Siguatepeque (estimation neutre, très incertaine). CA Independiente Siguatepeque  ||  Platense : repos 22 j",
    "day": "2026-11-29",
    "kickoff": "2026-11-29T02:00Z",
-   "prio": 9,
+   "prio": 13,
    "live_score": "2-2",
    "minute": "FT"
   },
@@ -3722,7 +3742,7 @@
    "contexte": "Mexico : repos 11 j  ||  Haiti : repos 11 j",
    "day": "2026-11-28",
    "kickoff": "2026-11-28T21:30Z",
-   "prio": 9,
+   "prio": 13,
    "live_score": "4-2",
    "minute": "FT"
   },
