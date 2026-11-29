@@ -1,7 +1,7 @@
 {
- "date": "2026-11-29 21:11 UTC",
+ "date": "2026-11-29 21:20 UTC",
  "version": "V17",
- "ts": "2026-11-29T21:11:40.107420+00:00",
+ "ts": "2026-11-29T21:20:00.683913+00:00",
  "stats": {
   "n": 785,
   "n_avant": 434,
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:700~e:401879227\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 7 s"
+  "Durée du run : 5 s"
  ],
  "tickets": [
   {
@@ -2624,7 +2624,7 @@
    "kickoff": "2026-11-29T20:00Z",
    "prio": 3,
    "live_score": "1-2",
-   "minute": "50'"
+   "minute": "58'"
   },
   {
    "league": "Serie A",
@@ -2644,7 +2644,7 @@
    "kickoff": "2026-11-29T19:45Z",
    "prio": 3,
    "live_score": "2-0",
-   "minute": "68'"
+   "minute": "76'"
   },
   {
    "league": "Ligue 1",
@@ -2663,8 +2663,8 @@
    "day": "2026-11-29",
    "kickoff": "2026-11-29T19:45Z",
    "prio": 3,
-   "live_score": "1-1",
-   "minute": "66'"
+   "live_score": "1-2",
+   "minute": "75'"
   },
   {
    "league": "La Liga 2",
@@ -2684,7 +2684,7 @@
    "kickoff": "2026-11-29T20:00Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "53'"
+   "minute": "62'"
   },
   {
    "league": "Liga Portugal",
@@ -2704,7 +2704,7 @@
    "kickoff": "2026-11-29T20:30Z",
    "prio": 9,
    "live_score": "2-0",
-   "minute": "39'"
+   "minute": "45'+3'"
   },
   {
    "league": "Liga Argentina",
@@ -2724,7 +2724,7 @@
    "kickoff": "2026-11-29T20:00Z",
    "prio": 9,
    "live_score": "1-1",
-   "minute": "49'"
+   "minute": "58'"
   },
   {
    "league": "Primera Paraguay",
@@ -2744,7 +2744,27 @@
    "kickoff": "2026-11-29T20:30Z",
    "prio": 12,
    "live_score": "0-1",
-   "minute": "41'"
+   "minute": "HT"
+  },
+  {
+   "league": "Liga Bolivie",
+   "home": "Bolívar",
+   "away": "Always Ready",
+   "status": "live",
+   "conf": 74,
+   "victoire": "Serré : Nul ou Bolívar",
+   "score_exact": "2-1 (9%) · 2-2 (8%)",
+   "double_chance": "1X 74%",
+   "corner": "N/D",
+   "over": "Over 2.5 57%",
+   "btts": "BTTS OUI 63%",
+   "analyse": "2026-11-29 | Buts attendus Bolívar 1.7 - Always Ready 1.4 | 1/N/2 : 43/31/26% | base sur 11 et 12 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (8 confrontations) : Bolívar 3V · 4N · Always Ready 1V (scores : 2-2 x2, 3-0, 5-0)  ||  Bolívar : repos 7 j | prochains : Oriente Petrolero (Liga Bolivie, 3 j), Aurora (Liga Bolivie, 7 j)  ||  Always Ready : repos 7 j | prochains : Blooming (Liga Bolivie, 3 j), GV San José (Liga Bolivie, 7 j)",
+   "day": "2026-11-29",
+   "kickoff": "2026-11-29T21:15Z",
+   "prio": 12,
+   "live_score": "0-0",
+   "minute": "3'"
   },
   {
    "league": "Liga Perou",
@@ -2764,7 +2784,7 @@
    "kickoff": "2026-11-29T20:00Z",
    "prio": 12,
    "live_score": "0-0",
-   "minute": "HT"
+   "minute": "53'"
   },
   {
    "league": "Liga Chili",
@@ -2784,7 +2804,7 @@
    "kickoff": "2026-11-29T21:00Z",
    "prio": 12,
    "live_score": "0-0",
-   "minute": "9'"
+   "minute": "17'"
   },
   {
    "league": "Liga Chili",
@@ -2804,7 +2824,7 @@
    "kickoff": "2026-11-29T21:00Z",
    "prio": 12,
    "live_score": "0-0",
-   "minute": "10'"
+   "minute": "19'"
   },
   {
    "league": "Brasileirao",
@@ -2895,24 +2915,6 @@
    "day": "2026-11-29",
    "kickoff": "2026-11-29T23:30Z",
    "prio": 9
-  },
-  {
-   "league": "Liga Bolivie",
-   "home": "Bolívar",
-   "away": "Always Ready",
-   "status": "today",
-   "conf": 74,
-   "victoire": "Serré : Nul ou Bolívar",
-   "score_exact": "2-1 (9%) · 2-2 (8%)",
-   "double_chance": "1X 74%",
-   "corner": "N/D",
-   "over": "Over 2.5 57%",
-   "btts": "BTTS OUI 63%",
-   "analyse": "2026-11-29 | Buts attendus Bolívar 1.7 - Always Ready 1.4 | 1/N/2 : 43/31/26% | base sur 11 et 12 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (8 confrontations) : Bolívar 3V · 4N · Always Ready 1V (scores : 2-2 x2, 3-0, 5-0)  ||  Bolívar : repos 7 j | prochains : Oriente Petrolero (Liga Bolivie, 3 j), Aurora (Liga Bolivie, 7 j)  ||  Always Ready : repos 7 j | prochains : Blooming (Liga Bolivie, 3 j), GV San José (Liga Bolivie, 7 j)",
-   "day": "2026-11-29",
-   "kickoff": "2026-11-29T21:15Z",
-   "prio": 12
   },
   {
    "league": "Liga Venezuela",
@@ -3525,6 +3527,24 @@
    "day": "2026-12-01",
    "kickoff": "2026-12-01T20:00Z",
    "prio": -1
+  },
+  {
+   "league": "Premier League",
+   "home": "Coventry City",
+   "away": "Ipswich Town",
+   "status": "today",
+   "conf": 78,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "2-1 (9%) · 1-2 (7%)",
+   "double_chance": "12 78%",
+   "corner": "N/D",
+   "over": "Over 2.5 70%",
+   "btts": "BTTS OUI 70%",
+   "analyse": "2026-12-01 | Buts attendus Coventry City 2.0 - Ipswich Town 1.7 | 1/N/2 : 46/22/33% | base sur 12 et 12 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Coventry City : 16e/20 (12 pts en 12 m.) | repos 3 j | prochains : Manchester United (Premier League, 4 j), Aston Villa (Premier League, 12 j)  ||  Ipswich Town : 15e/20 (12 pts en 12 m.) | repos 3 j | prochains : Leeds United (Premier League, 4 j), Newcastle United (Premier League, 11 j)",
+   "day": "2026-12-01",
+   "kickoff": "2026-12-01T20:00Z",
+   "prio": 3
   },
   {
    "league": "Eredivisie",
