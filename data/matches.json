@@ -1,40 +1,40 @@
 {
- "date": "2026-11-29 15:21 UTC",
+ "date": "2026-11-29 15:30 UTC",
  "version": "V17",
- "ts": "2026-11-29T15:21:56.680097+00:00",
+ "ts": "2026-11-29T15:30:11.077742+00:00",
  "stats": {
-  "n": 740,
-  "n_avant": 391,
+  "n": 743,
+  "n_avant": 394,
   "dc": 79,
   "over": 55,
   "btts": 55,
   "score": 18,
   "1x2": 61,
-  "n_fav": 349,
+  "n_fav": 350,
   "serre": 72,
-  "n_serre": 391,
+  "n_serre": 393,
   "base_dom": 46,
   "n_euro": 21,
   "dc_euro": 86,
-  "n_ctx": 235,
-  "brier_ctx": 0.6,
-  "brier_base": 0.604,
-  "n_h2h": 203,
-  "brier_h2h": 0.594,
-  "brier_noh2h": 0.599
+  "n_ctx": 238,
+  "brier_ctx": 0.603,
+  "brier_base": 0.606,
+  "n_h2h": 206,
+  "brier_h2h": 0.597,
+  "brier_noh2h": 0.601
  },
  "diag": [
   "Compétitions suivies : 83 dont 7 découvertes automatiquement",
-  "Matchs trouvés aujourd'hui par compétition : fra.coupe_de_france 8, bra.1 6, chi.1 6, eng.1 5, ita.2 4, ned.1 4, gre.1 4, esp.1 3, esp.2 3, ita.1 3, ger.1 3, fra.1 3",
+  "Matchs trouvés aujourd'hui par compétition : fra.coupe_de_france 7, bra.1 6, chi.1 6, eng.1 5, ita.2 4, gre.1 4, esp.1 3, esp.2 3, ita.1 3, ger.1 3, fra.1 3, ned.1 3",
   "Matchs ignorés car illisibles : 0",
   "Matchs sans données masqués (remplacés par d'autres) : 137",
   "Matchs africains affichés (à venir / live) : 0",
-  "Matchs ajoutés par le filet « tous les matchs ESPN » : 98",
+  "Matchs ajoutés par le filet « tous les matchs ESPN » : 95",
   "Cartes à venir affichées : 40 (jours : 2026-11-29, 2026-11-30, 2026-12-01)",
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:700~e:401879227\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 3 s"
+  "Durée du run : 2 s"
  ],
  "tickets": [
   {
@@ -89,8 +89,8 @@
        "pick": "BTTS OUI",
        "code": "BY",
        "p": 73,
-       "ok": null,
-       "score": null
+       "ok": false,
+       "score": "0-0"
       },
       {
        "id": "401879230",
@@ -2624,7 +2624,7 @@
    "kickoff": "2026-11-29T14:05Z",
    "prio": 3,
    "live_score": "0-1",
-   "minute": "58'"
+   "minute": "66'"
   },
   {
    "league": "Premier League",
@@ -2644,7 +2644,7 @@
    "kickoff": "2026-11-29T14:05Z",
    "prio": 3,
    "live_score": "0-2",
-   "minute": "57'"
+   "minute": "66'"
   },
   {
    "league": "Premier League",
@@ -2663,8 +2663,8 @@
    "day": "2026-11-29",
    "kickoff": "2026-11-29T14:05Z",
    "prio": 3,
-   "live_score": "1-1",
-   "minute": "56'"
+   "live_score": "1-2",
+   "minute": "64'"
   },
   {
    "league": "Premier League",
@@ -2684,7 +2684,7 @@
    "kickoff": "2026-11-29T14:05Z",
    "prio": 3,
    "live_score": "0-1",
-   "minute": "57'"
+   "minute": "66'"
   },
   {
    "league": "La Liga",
@@ -2703,8 +2703,8 @@
    "day": "2026-11-29",
    "kickoff": "2026-11-29T15:15Z",
    "prio": 3,
-   "live_score": "0-1",
-   "minute": "5'"
+   "live_score": "1-1",
+   "minute": "14'"
   },
   {
    "league": "Serie A",
@@ -2724,7 +2724,7 @@
    "kickoff": "2026-11-29T14:00Z",
    "prio": 3,
    "live_score": "0-0",
-   "minute": "66'"
+   "minute": "74'"
   },
   {
    "league": "Bundesliga",
@@ -2764,7 +2764,7 @@
    "kickoff": "2026-11-29T14:00Z",
    "prio": 3,
    "live_score": "0-2",
-   "minute": "59'"
+   "minute": "67'"
   },
   {
    "league": "La Liga 2",
@@ -2784,7 +2784,7 @@
    "kickoff": "2026-11-29T15:15Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "5'"
+   "minute": "13'"
   },
   {
    "league": "Serie B",
@@ -2803,8 +2803,8 @@
    "day": "2026-11-29",
    "kickoff": "2026-11-29T14:00Z",
    "prio": 9,
-   "live_score": "2-0",
-   "minute": "60'"
+   "live_score": "3-0",
+   "minute": "69'"
   },
   {
    "league": "Serie B",
@@ -2824,7 +2824,7 @@
    "kickoff": "2026-11-29T14:00Z",
    "prio": 9,
    "live_score": "0-1",
-   "minute": "60'"
+   "minute": "68'"
   },
   {
    "league": "Eredivisie",
@@ -2844,27 +2844,7 @@
    "kickoff": "2026-11-29T13:30Z",
    "prio": 9,
    "live_score": "1-1",
-   "minute": "80'"
-  },
-  {
-   "league": "Eredivisie",
-   "home": "Fortuna Sittard",
-   "away": "Heerenveen",
-   "status": "live",
-   "conf": 77,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "1-2 (9%) · 2-1 (7%)",
-   "double_chance": "12 77%",
-   "corner": "N/D",
-   "over": "Over 2.5 60%",
-   "btts": "BTTS OUI 61%",
-   "analyse": "2026-11-29 | Buts attendus Fortuna Sittard 1.2 - Heerenveen 1.9 | 1/N/2 : 29/23/48% | base sur 11 et 12 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (8 confrontations) : Fortuna Sittard 3V · 2N · Heerenveen 3V (scores : 1-2 x2, 2-0 x2, 0-3)  ||  Fortuna Sittard : 8e/18 (19 pts en 11 m.) | repos 7 j | prochains : PEC Zwolle (Eredivisie, 6 j), FC Utrecht (Eredivisie, 13 j)  ||  Heerenveen : 5e/18 (21 pts en 12 m.) | repos 8 j | prochains : SC Cambuur (Eredivisie, 7 j), Go Ahead Eagles (Eredivisie, 13 j)",
-   "day": "2026-11-29",
-   "kickoff": "2026-11-29T13:30Z",
-   "prio": 9,
-   "live_score": "1-1",
-   "minute": "90'+1'"
+   "minute": "88'"
   },
   {
    "league": "Pro League",
@@ -2884,7 +2864,7 @@
    "kickoff": "2026-11-29T15:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "20'"
+   "minute": "28'"
   },
   {
    "league": "Scottish Premiership",
@@ -2904,7 +2884,7 @@
    "kickoff": "2026-11-29T15:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "22'"
+   "minute": "30'"
   },
   {
    "league": "Super League (GRE)",
@@ -2924,47 +2904,7 @@
    "kickoff": "2026-11-29T15:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "19'"
-  },
-  {
-   "league": "Bundesliga (AUT)",
-   "home": "SK Sturm Graz",
-   "away": "WSG Swarovski Tirol",
-   "status": "live",
-   "conf": 55,
-   "victoire": "Victoire SK Sturm Graz",
-   "score_exact": "2-1 (10%) · 3-1 (6%)",
-   "double_chance": "12 79%",
-   "corner": "N/D",
-   "over": "Over 2.5 55%",
-   "btts": "BTTS OUI 54%",
-   "analyse": "2026-11-29 | Buts attendus SK Sturm Graz 1.7 - WSG Swarovski Tirol 1.1 | 1/N/2 : 55/21/24% | base sur 10 et 11 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (8 confrontations) : SK Sturm Graz 5V · 1N · WSG Swarovski Tirol 2V (scores : 2-0 x2, 1-0, 4-2)  ||  SK Sturm Graz : 8e/12 (12 pts en 10 m.) | repos 3 j | prochains : Austria Vienna (Bundesliga (AUT), 7 j), AZ Alkmaar (Ligue Europa, 11 j), Grazer AK (Bundesliga (AUT), 14 j)  ||  WSG Swarovski Tirol : 9e/12 (12 pts en 11 m.) | repos 8 j | prochains : SV Josko Ried (Bundesliga (AUT), 7 j), SC Rheindorf Altach (Bundesliga (AUT), 13 j)",
-   "day": "2026-11-29",
-   "kickoff": "2026-11-29T13:30Z",
-   "prio": 9,
-   "live_score": "1-2",
-   "minute": "90'+3'"
-  },
-  {
-   "league": "Bundesliga (AUT)",
-   "home": "SV Josko Ried",
-   "away": "TSV Hartberg",
-   "status": "live",
-   "conf": 85,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "1-2 (10%) · 2-1 (6%)",
-   "double_chance": "12 85%",
-   "corner": "N/D",
-   "over": "Over 2.5 76%",
-   "btts": "BTTS OUI 73%",
-   "analyse": "2026-11-29 | Buts attendus SV Josko Ried 2.2 - TSV Hartberg 1.8 | 1/N/2 : 35/15/50% | base sur 10 et 11 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (7 confrontations) : SV Josko Ried 0V · 0N · TSV Hartberg 7V (scores : 0-2 x4, 0-1, 1-3)  ||  SV Josko Ried : 5e/12 (18 pts en 10 m.) | repos 7 j | prochains : WSG Swarovski Tirol (Bundesliga (AUT), 7 j), Rapid Vienna (Bundesliga (AUT), 13 j)  ||  TSV Hartberg : 3e/12 (20 pts en 11 m.) | repos 8 j | prochains : Grazer AK (Bundesliga (AUT), 6 j), Austria Lustenau (Bundesliga (AUT), 12 j)",
-   "day": "2026-11-29",
-   "kickoff": "2026-11-29T13:30Z",
-   "prio": 9,
-   "live_score": "0-0",
-   "minute": "90'+3'"
+   "minute": "28'"
   },
   {
    "league": "Superliga (DEN)",
@@ -2984,7 +2924,7 @@
    "kickoff": "2026-11-29T15:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "21'"
+   "minute": "28'"
   },
   {
    "league": "Indian Super League",
@@ -3003,8 +2943,8 @@
    "day": "2026-11-29",
    "kickoff": "2026-11-29T14:00Z",
    "prio": 13,
-   "live_score": "0-0",
-   "minute": "64'"
+   "live_score": "0-1",
+   "minute": "72'"
   },
   {
    "league": "Ligue 1",
@@ -3727,6 +3667,66 @@
    "prio": 12
   },
   {
+   "league": "Eredivisie",
+   "home": "Fortuna Sittard",
+   "away": "Heerenveen",
+   "status": "finished",
+   "conf": 77,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "1-2 (9%) · 2-1 (7%)",
+   "double_chance": "12 77%",
+   "corner": "N/D",
+   "over": "Over 2.5 60%",
+   "btts": "BTTS OUI 61%",
+   "analyse": "Resultat 1-2 | 1X2 OK | DC OK | O/U OK | BTTS OK | Score OK | pronostic fige avant match",
+   "contexte": "Face-à-face (8 confrontations) : Fortuna Sittard 3V · 2N · Heerenveen 3V (scores : 1-2 x2, 2-0 x2, 0-3)  ||  Fortuna Sittard : 8e/18 (19 pts en 11 m.) | repos 7 j | prochains : PEC Zwolle (Eredivisie, 6 j), FC Utrecht (Eredivisie, 13 j)  ||  Heerenveen : 5e/18 (21 pts en 12 m.) | repos 8 j | prochains : SC Cambuur (Eredivisie, 7 j), Go Ahead Eagles (Eredivisie, 13 j)",
+   "day": "2026-11-29",
+   "kickoff": "2026-11-29T13:30Z",
+   "prio": 9,
+   "live_score": "1-2",
+   "minute": "FT"
+  },
+  {
+   "league": "Bundesliga (AUT)",
+   "home": "SK Sturm Graz",
+   "away": "WSG Swarovski Tirol",
+   "status": "finished",
+   "conf": 55,
+   "victoire": "Victoire SK Sturm Graz",
+   "score_exact": "2-1 (10%) · 3-1 (6%)",
+   "double_chance": "12 79%",
+   "corner": "N/D",
+   "over": "Over 2.5 55%",
+   "btts": "BTTS OUI 54%",
+   "analyse": "Resultat 1-2 | 1X2 RATE | DC OK | O/U OK | BTTS OK | Score RATE | pronostic fige avant match",
+   "contexte": "Face-à-face (8 confrontations) : SK Sturm Graz 5V · 1N · WSG Swarovski Tirol 2V (scores : 2-0 x2, 1-0, 4-2)  ||  SK Sturm Graz : 8e/12 (12 pts en 10 m.) | repos 3 j | prochains : Austria Vienna (Bundesliga (AUT), 7 j), AZ Alkmaar (Ligue Europa, 11 j), Grazer AK (Bundesliga (AUT), 14 j)  ||  WSG Swarovski Tirol : 9e/12 (12 pts en 11 m.) | repos 8 j | prochains : SV Josko Ried (Bundesliga (AUT), 7 j), SC Rheindorf Altach (Bundesliga (AUT), 13 j)",
+   "day": "2026-11-29",
+   "kickoff": "2026-11-29T13:30Z",
+   "prio": 9,
+   "live_score": "1-2",
+   "minute": "FT"
+  },
+  {
+   "league": "Bundesliga (AUT)",
+   "home": "SV Josko Ried",
+   "away": "TSV Hartberg",
+   "status": "finished",
+   "conf": 85,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "1-2 (10%) · 2-1 (6%)",
+   "double_chance": "12 85%",
+   "corner": "N/D",
+   "over": "Over 2.5 76%",
+   "btts": "BTTS OUI 73%",
+   "analyse": "Resultat 0-0 | 1X2 RATE | DC RATE | O/U RATE | BTTS RATE | Score RATE | pronostic fige avant match",
+   "contexte": "Face-à-face (7 confrontations) : SV Josko Ried 0V · 0N · TSV Hartberg 7V (scores : 0-2 x4, 0-1, 1-3)  ||  SV Josko Ried : 5e/12 (18 pts en 10 m.) | repos 7 j | prochains : WSG Swarovski Tirol (Bundesliga (AUT), 7 j), Rapid Vienna (Bundesliga (AUT), 13 j)  ||  TSV Hartberg : 3e/12 (20 pts en 11 m.) | repos 8 j | prochains : Grazer AK (Bundesliga (AUT), 6 j), Austria Lustenau (Bundesliga (AUT), 12 j)",
+   "day": "2026-11-29",
+   "kickoff": "2026-11-29T13:30Z",
+   "prio": 9,
+   "live_score": "0-0",
+   "minute": "FT"
+  },
+  {
    "league": "La Liga",
    "home": "Valencia",
    "away": "Osasuna",
@@ -3844,6 +3844,26 @@
    "kickoff": "2026-11-29T13:00Z",
    "prio": 10,
    "live_score": "1-1",
+   "minute": "FT"
+  },
+  {
+   "league": "English Women's FA Cup",
+   "home": "Peterborough United",
+   "away": "Rugby Borough",
+   "status": "finished",
+   "conf": 76,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "2-1 (9%) · 1-2 (8%)",
+   "double_chance": "12 76%",
+   "corner": "N/D",
+   "over": "Over 2.5 57%",
+   "btts": "BTTS OUI 60%",
+   "analyse": "Resultat 0-3 | 1X2 OK | DC OK | O/U OK | BTTS RATE | Score RATE | calcule apres coup, sans voir le match",
+   "contexte": "⚠️ Peu ou pas de données pour : Rugby Borough (estimation neutre, très incertaine). ",
+   "day": "2026-11-29",
+   "kickoff": "2026-11-29T13:00Z",
+   "prio": 13,
+   "live_score": "0-3",
    "minute": "FT"
   },
   {
@@ -4444,86 +4464,6 @@
    "kickoff": "2026-11-28T23:00Z",
    "prio": 12,
    "live_score": "1-2",
-   "minute": "FT"
-  },
-  {
-   "league": "Brazilian Serie B",
-   "home": "Fortaleza",
-   "away": "Criciúma",
-   "status": "finished",
-   "conf": 51,
-   "victoire": "Victoire Fortaleza",
-   "score_exact": "1-0 (20%) · 2-0 (12%)",
-   "double_chance": "1X 82%",
-   "corner": "N/D",
-   "over": "Under 2.5 74%",
-   "btts": "BTTS NON 69%",
-   "analyse": "Resultat 2-0 | 1X2 OK | DC OK | O/U OK | BTTS OK | Score OK | pronostic fige avant match",
-   "contexte": "Face-à-face (2 confrontations) : Fortaleza 2V · 0N · Criciúma 0V (scores : 3-2, 2-0) - trop peu pour influer  ||  Fortaleza : repos 6 j  ||  Criciúma : repos 6 j",
-   "day": "2026-11-28",
-   "kickoff": "2026-11-28T23:00Z",
-   "prio": 10,
-   "live_score": "2-0",
-   "minute": "FT"
-  },
-  {
-   "league": "Argentine Nacional B",
-   "home": "Deportivo Madryn",
-   "away": "Gimnasia y Esgrima (Jujuy)",
-   "status": "finished",
-   "conf": 66,
-   "victoire": "Victoire Deportivo Madryn",
-   "score_exact": "3-0 (8%) · 4-0 (5%)",
-   "double_chance": "1X 85%",
-   "corner": "N/D",
-   "over": "Over 2.5 57%",
-   "btts": "BTTS NON 50%",
-   "analyse": "Resultat 2-1 | 1X2 OK | DC OK | O/U OK | BTTS RATE | Score RATE | pronostic fige avant match",
-   "contexte": "Face-à-face (4 confrontations) : Deportivo Madryn 2V · 1N · Gimnasia y Esgrima (Jujuy) 1V (scores : 0-0, 3-1, 0-1)  ||  Deportivo Madryn : repos 7 j  ||  Gimnasia y Esgrima (Jujuy) : repos 7 j",
-   "day": "2026-11-28",
-   "kickoff": "2026-11-28T23:00Z",
-   "prio": 10,
-   "live_score": "2-1",
-   "minute": "FT"
-  },
-  {
-   "league": "Liga Argentina",
-   "home": "Vélez Sarsfield",
-   "away": "Independiente",
-   "status": "finished",
-   "conf": 77,
-   "victoire": "Serré : Nul ou Vélez Sarsfield",
-   "score_exact": "1-1 (16%) · 1-0 (9%)",
-   "double_chance": "1X 77%",
-   "corner": "N/D",
-   "over": "Under 2.5 51%",
-   "btts": "BTTS OUI 57%",
-   "analyse": "Resultat 1-1 | 1X2 OK | DC OK | O/U OK | BTTS OK | Score OK | pronostic fige avant match",
-   "contexte": "Face-à-face (7 confrontations) : Vélez Sarsfield 2V · 4N · Independiente 1V (scores : 1-1 x3, 0-0, 0-3)  ||  Vélez Sarsfield : repos 8 j  ||  Independiente : repos 7 j",
-   "day": "2026-11-28",
-   "kickoff": "2026-11-28T23:00Z",
-   "prio": 9,
-   "live_score": "1-1",
-   "minute": "FT"
-  },
-  {
-   "league": "MLS",
-   "home": "Philadelphia Union",
-   "away": "New England Revolution",
-   "status": "finished",
-   "conf": 59,
-   "victoire": "Victoire Philadelphia Union",
-   "score_exact": "2-1 (10%) · 3-1 (7%)",
-   "double_chance": "12 85%",
-   "corner": "N/D",
-   "over": "Over 2.5 67%",
-   "btts": "BTTS OUI 61%",
-   "analyse": "Resultat 1-0 | 1X2 OK | DC OK | O/U RATE | BTTS RATE | Score RATE | pronostic fige avant match",
-   "contexte": "Face-à-face (8 confrontations) : Philadelphia Union 5V · 0N · New England Revolution 3V (scores : 1-0 x2, 1-2 x2, 3-0)  ||  Philadelphia Union : repos 7 j | prochains : New England Revolution (MLS, 4 j)  ||  New England Revolution : repos 7 j | prochains : Philadelphia Union (MLS, 4 j)",
-   "day": "2026-11-28",
-   "kickoff": "2026-11-28T21:30Z",
-   "prio": 9,
-   "live_score": "1-0",
    "minute": "FT"
   }
  ]
