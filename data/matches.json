@@ -1,40 +1,40 @@
 {
- "date": "2026-11-29 21:03 UTC",
+ "date": "2026-11-29 21:11 UTC",
  "version": "V17",
- "ts": "2026-11-29T21:03:19.404187+00:00",
+ "ts": "2026-11-29T21:11:40.107420+00:00",
  "stats": {
-  "n": 784,
-  "n_avant": 433,
-  "dc": 79,
+  "n": 785,
+  "n_avant": 434,
+  "dc": 78,
   "over": 54,
   "btts": 55,
   "score": 17,
-  "1x2": 61,
-  "n_fav": 368,
+  "1x2": 60,
+  "n_fav": 369,
   "serre": 73,
   "n_serre": 416,
-  "base_dom": 46,
+  "base_dom": 45,
   "n_euro": 21,
   "dc_euro": 86,
-  "n_ctx": 270,
-  "brier_ctx": 0.608,
-  "brier_base": 0.613,
-  "n_h2h": 238,
-  "brier_h2h": 0.604,
-  "brier_noh2h": 0.609
+  "n_ctx": 271,
+  "brier_ctx": 0.61,
+  "brier_base": 0.614,
+  "n_h2h": 239,
+  "brier_h2h": 0.606,
+  "brier_noh2h": 0.611
  },
  "diag": [
   "Compétitions suivies : 83 dont 7 découvertes automatiquement",
-  "Matchs trouvés aujourd'hui par compétition : chi.1 6, bra.1 5, par.1 3, arg.1 2, bol.1 2, esp.1 1, esp.2 1, ita.1 1, fra.1 1, por.1 1, col.1 1, per.1 1",
+  "Matchs trouvés aujourd'hui par compétition : chi.1 6, bra.1 4, par.1 3, arg.1 2, bol.1 2, esp.1 1, esp.2 1, ita.1 1, fra.1 1, por.1 1, col.1 1, per.1 1",
   "Matchs ignorés car illisibles : 0",
   "Matchs sans données masqués (remplacés par d'autres) : 138",
-  "Matchs africains affichés (à venir / live) : 6",
+  "Matchs africains affichés (à venir / live) : 7",
   "Matchs ajoutés par le filet « tous les matchs ESPN » : 72",
   "Cartes à venir affichées : 40 (jours : 2026-11-29, 2026-11-30, 2026-12-01)",
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:700~e:401879227\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 3 s"
+  "Durée du run : 7 s"
  ],
  "tickets": [
   {
@@ -2623,8 +2623,8 @@
    "day": "2026-11-29",
    "kickoff": "2026-11-29T20:00Z",
    "prio": 3,
-   "live_score": "0-2",
-   "minute": "HT"
+   "live_score": "1-2",
+   "minute": "50'"
   },
   {
    "league": "Serie A",
@@ -2643,8 +2643,8 @@
    "day": "2026-11-29",
    "kickoff": "2026-11-29T19:45Z",
    "prio": 3,
-   "live_score": "1-0",
-   "minute": "59'"
+   "live_score": "2-0",
+   "minute": "68'"
   },
   {
    "league": "Ligue 1",
@@ -2664,7 +2664,7 @@
    "kickoff": "2026-11-29T19:45Z",
    "prio": 3,
    "live_score": "1-1",
-   "minute": "58'"
+   "minute": "66'"
   },
   {
    "league": "La Liga 2",
@@ -2684,7 +2684,7 @@
    "kickoff": "2026-11-29T20:00Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "HT"
+   "minute": "53'"
   },
   {
    "league": "Liga Portugal",
@@ -2704,27 +2704,7 @@
    "kickoff": "2026-11-29T20:30Z",
    "prio": 9,
    "live_score": "2-0",
-   "minute": "31'"
-  },
-  {
-   "league": "Brasileirao",
-   "home": "Coritiba",
-   "away": "Flamengo",
-   "status": "live",
-   "conf": 68,
-   "victoire": "Victoire Flamengo",
-   "score_exact": "1-2 (10%) · 1-3 (7%)",
-   "double_chance": "12 84%",
-   "corner": "N/D",
-   "over": "Over 2.5 59%",
-   "btts": "BTTS OUI 51%",
-   "analyse": "2026-11-29 | Buts attendus Coritiba 0.9 - Flamengo 2.1 | 1/N/2 : 16/16/68% | base sur 14 et 15 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (5 confrontations) : Coritiba 1V · 0N · Flamengo 4V (scores : 0-3 x2, 0-2, 1-0)  ||  Coritiba : repos 8 j | prochains : Palmeiras (Brasileirao, 3 j)  ||  Flamengo : repos 8 j | prochains : Chapecoense (Brasileirao, 3 j)",
-   "day": "2026-11-29",
-   "kickoff": "2026-11-29T19:00Z",
-   "prio": 9,
-   "live_score": "2-2",
-   "minute": "90'+5'"
+   "minute": "39'"
   },
   {
    "league": "Liga Argentina",
@@ -2744,7 +2724,7 @@
    "kickoff": "2026-11-29T20:00Z",
    "prio": 9,
    "live_score": "1-1",
-   "minute": "HT"
+   "minute": "49'"
   },
   {
    "league": "Primera Paraguay",
@@ -2764,7 +2744,7 @@
    "kickoff": "2026-11-29T20:30Z",
    "prio": 12,
    "live_score": "0-1",
-   "minute": "32'"
+   "minute": "41'"
   },
   {
    "league": "Liga Perou",
@@ -2788,6 +2768,26 @@
   },
   {
    "league": "Liga Chili",
+   "home": "Deportes Concepcion",
+   "away": "Universidad de Chile",
+   "status": "live",
+   "conf": 70,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "1-0 (13%) · 0-1 (12%)",
+   "double_chance": "12 70%",
+   "corner": "N/D",
+   "over": "Under 2.5 65%",
+   "btts": "BTTS NON 58%",
+   "analyse": "2026-11-29 | Buts attendus Deportes Concepcion 1.1 - Universidad de Chile 1.0 | 1/N/2 : 37/30/33% | base sur 10 et 9 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (1 confrontation) : Deportes Concepcion 0V · 0N · Universidad de Chile 1V (scores : 1-2) - trop peu pour influer  ||  Deportes Concepcion : repos 7 j | prochains : Deportes Limache (Liga Chili, 6 j)  ||  Universidad de Chile : repos 8 j | prochains : Unión La Calera (Liga Chili, 7 j)",
+   "day": "2026-11-29",
+   "kickoff": "2026-11-29T21:00Z",
+   "prio": 12,
+   "live_score": "0-0",
+   "minute": "9'"
+  },
+  {
+   "league": "Liga Chili",
    "home": "Universidad Católica",
    "away": "Huachipato",
    "status": "live",
@@ -2804,7 +2804,7 @@
    "kickoff": "2026-11-29T21:00Z",
    "prio": 12,
    "live_score": "0-0",
-   "minute": "2'"
+   "minute": "10'"
   },
   {
    "league": "Brasileirao",
@@ -2895,24 +2895,6 @@
    "day": "2026-11-29",
    "kickoff": "2026-11-29T23:30Z",
    "prio": 9
-  },
-  {
-   "league": "Liga Chili",
-   "home": "Deportes Concepcion",
-   "away": "Universidad de Chile",
-   "status": "today",
-   "conf": 70,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "1-0 (13%) · 0-1 (12%)",
-   "double_chance": "12 70%",
-   "corner": "N/D",
-   "over": "Under 2.5 65%",
-   "btts": "BTTS NON 58%",
-   "analyse": "2026-11-29 | Buts attendus Deportes Concepcion 1.1 - Universidad de Chile 1.0 | 1/N/2 : 37/30/33% | base sur 10 et 9 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (1 confrontation) : Deportes Concepcion 0V · 0N · Universidad de Chile 1V (scores : 1-2) - trop peu pour influer  ||  Deportes Concepcion : repos 7 j | prochains : Deportes Limache (Liga Chili, 6 j)  ||  Universidad de Chile : repos 8 j | prochains : Unión La Calera (Liga Chili, 7 j)",
-   "day": "2026-11-29",
-   "kickoff": "2026-11-29T21:00Z",
-   "prio": 12
   },
   {
    "league": "Liga Bolivie",
@@ -3527,6 +3509,24 @@
    "prio": -1
   },
   {
+   "league": "Women's International Friendly",
+   "home": "Tanzania",
+   "away": "Kenya",
+   "status": "today",
+   "conf": 65,
+   "victoire": "Victoire Kenya",
+   "score_exact": "1-2 (10%) · 1-3 (7%)",
+   "double_chance": "X2 85%",
+   "corner": "N/D",
+   "over": "Over 2.5 57%",
+   "btts": "BTTS OUI 52%",
+   "analyse": "2026-12-01 | Buts attendus Tanzania 0.9 - Kenya 2.1 | 1/N/2 : 15/20/65% | base sur 0 et 1 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "⚠️ Peu ou pas de données pour : Tanzania (estimation neutre, très incertaine). Tanzania  ||  Kenya : repos 57 j",
+   "day": "2026-12-01",
+   "kickoff": "2026-12-01T20:00Z",
+   "prio": -1
+  },
+  {
    "league": "Eredivisie",
    "home": "NEC Nijmegen",
    "away": "FC Twente",
@@ -3564,6 +3564,26 @@
    "kickoff": "2026-11-29T19:00Z",
    "prio": 9,
    "live_score": "3-2",
+   "minute": "FT"
+  },
+  {
+   "league": "Brasileirao",
+   "home": "Coritiba",
+   "away": "Flamengo",
+   "status": "finished",
+   "conf": 68,
+   "victoire": "Victoire Flamengo",
+   "score_exact": "1-2 (10%) · 1-3 (7%)",
+   "double_chance": "12 84%",
+   "corner": "N/D",
+   "over": "Over 2.5 59%",
+   "btts": "BTTS OUI 51%",
+   "analyse": "Resultat 2-2 | 1X2 RATE | DC RATE | O/U OK | BTTS OK | Score RATE | pronostic fige avant match",
+   "contexte": "Face-à-face (5 confrontations) : Coritiba 1V · 0N · Flamengo 4V (scores : 0-3 x2, 0-2, 1-0)  ||  Coritiba : repos 8 j | prochains : Palmeiras (Brasileirao, 3 j)  ||  Flamengo : repos 8 j | prochains : Chapecoense (Brasileirao, 3 j)",
+   "day": "2026-11-29",
+   "kickoff": "2026-11-29T19:00Z",
+   "prio": 9,
+   "live_score": "2-2",
    "minute": "FT"
   },
   {
@@ -4303,26 +4323,6 @@
    "day": "2026-11-29",
    "kickoff": "2026-11-29T14:00Z",
    "prio": 9,
-   "live_score": "0-2",
-   "minute": "FT"
-  },
-  {
-   "league": "Ligue 1",
-   "home": "AJ Auxerre",
-   "away": "Marseille",
-   "status": "finished",
-   "conf": 57,
-   "victoire": "Victoire Marseille",
-   "score_exact": "1-2 (9%) · 1-3 (7%)",
-   "double_chance": "12 84%",
-   "corner": "N/D",
-   "over": "Over 2.5 73%",
-   "btts": "BTTS OUI 68%",
-   "analyse": "Resultat 0-2 | 1X2 OK | DC OK | O/U RATE | BTTS RATE | Score RATE | pronostic fige avant match",
-   "contexte": "Face-à-face (6 confrontations) : AJ Auxerre 2V · 0N · Marseille 4V (scores : 0-1 x2, 0-2, 1-2)  ||  AJ Auxerre : 15e/18 (11 pts en 11 m.) | repos 8 j | prochains : Lille (Ligue 1, 6 j), Toulouse (Ligue 1, 12 j)  ||  Marseille : 7e/18 (18 pts en 11 m.) | repos 3 j | prochains : Nice (Ligue 1, 7 j), Celta Vigo (Ligue Europa, 11 j), Lyon (Ligue 1, 14 j)",
-   "day": "2026-11-29",
-   "kickoff": "2026-11-29T14:00Z",
-   "prio": 3,
    "live_score": "0-2",
    "minute": "FT"
   }
