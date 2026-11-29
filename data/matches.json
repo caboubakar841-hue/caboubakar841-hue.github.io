@@ -1,10 +1,10 @@
 {
- "date": "2026-11-29 16:03 UTC",
+ "date": "2026-11-29 16:11 UTC",
  "version": "V17",
- "ts": "2026-11-29T16:03:23.058368+00:00",
+ "ts": "2026-11-29T16:11:46.732550+00:00",
  "stats": {
-  "n": 751,
-  "n_avant": 402,
+  "n": 752,
+  "n_avant": 403,
   "dc": 78,
   "over": 54,
   "btts": 55,
@@ -12,20 +12,20 @@
   "1x2": 61,
   "n_fav": 354,
   "serre": 72,
-  "n_serre": 397,
+  "n_serre": 398,
   "base_dom": 46,
   "n_euro": 21,
   "dc_euro": 86,
-  "n_ctx": 243,
-  "brier_ctx": 0.608,
+  "n_ctx": 244,
+  "brier_ctx": 0.607,
   "brier_base": 0.612,
-  "n_h2h": 211,
-  "brier_h2h": 0.603,
+  "n_h2h": 212,
+  "brier_h2h": 0.602,
   "brier_noh2h": 0.607
  },
  "diag": [
   "Compétitions suivies : 83 dont 7 découvertes automatiquement",
-  "Matchs trouvés aujourd'hui par compétition : bra.1 6, chi.1 6, fra.coupe_de_france 5, gre.1 4, esp.1 3, esp.2 3, ger.1 3, bel.1 3, par.1 3, bol.1 3, eng.1 2, ita.1 2",
+  "Matchs trouvés aujourd'hui par compétition : bra.1 6, chi.1 6, gre.1 4, fra.coupe_de_france 4, esp.1 3, esp.2 3, ger.1 3, bel.1 3, par.1 3, bol.1 3, ita.1 2, ita.2 2",
   "Matchs ignorés car illisibles : 0",
   "Matchs sans données masqués (remplacés par d'autres) : 137",
   "Matchs africains affichés (à venir / live) : 0",
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:700~e:401879227\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 6 s"
+  "Durée du run : 4 s"
  ],
  "tickets": [
   {
@@ -111,8 +111,8 @@
        "pick": "Double chance X2 (nul ou AFC Bournemouth)",
        "code": "X2",
        "p": 72,
-       "ok": null,
-       "score": null
+       "ok": true,
+       "score": "1-2"
       },
       {
        "id": "401882787",
@@ -2607,26 +2607,6 @@
  ],
  "matches": [
   {
-   "league": "Premier League",
-   "home": "Fulham",
-   "away": "AFC Bournemouth",
-   "status": "live",
-   "conf": 73,
-   "victoire": "Serré : Nul ou AFC Bournemouth",
-   "score_exact": "0-1 (15%) · 0-0 (10%)",
-   "double_chance": "X2 73%",
-   "corner": "N/D",
-   "over": "Under 2.5 60%",
-   "btts": "BTTS NON 55%",
-   "analyse": "2026-11-29 | Buts attendus Fulham 1.1 - AFC Bournemouth 1.2 | 1/N/2 : 27/28/45% | base sur 11 et 11 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (8 confrontations) : Fulham 1V · 2N · AFC Bournemouth 5V (scores : 2-2 x2, 0-1 x2, 1-2)  ||  Fulham : 17e/20 (11 pts en 11 m.) | repos 8 j | prochains : Tottenham Hotspur (Premier League, 4 j), Everton (Premier League, 7 j), Brentford (Premier League, 13 j)  ||  AFC Bournemouth : 7e/20 (18 pts en 11 m.) | repos 3 j | prochains : Brighton & Hove Albion (Premier League, 3 j), Hull City (Premier League, 6 j), Viktoria Plzen (Ligue Europa, 11 j)",
-   "day": "2026-11-29",
-   "kickoff": "2026-11-29T14:05Z",
-   "prio": 3,
-   "live_score": "1-2",
-   "minute": "90'+7'"
-  },
-  {
    "league": "La Liga",
    "home": "Deportivo",
    "away": "Barcelona",
@@ -2644,7 +2624,7 @@
    "kickoff": "2026-11-29T15:15Z",
    "prio": 3,
    "live_score": "1-2",
-   "minute": "45'+2'"
+   "minute": "HT"
   },
   {
    "league": "Bundesliga",
@@ -2664,7 +2644,7 @@
    "kickoff": "2026-11-29T14:30Z",
    "prio": 3,
    "live_score": "2-1",
-   "minute": "73'"
+   "minute": "81'"
   },
   {
    "league": "La Liga 2",
@@ -2684,7 +2664,7 @@
    "kickoff": "2026-11-29T15:15Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "45'+1'"
+   "minute": "HT"
   },
   {
    "league": "Eredivisie",
@@ -2704,7 +2684,7 @@
    "kickoff": "2026-11-29T15:45Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "17'"
+   "minute": "26'"
   },
   {
    "league": "Pro League",
@@ -2724,7 +2704,7 @@
    "kickoff": "2026-11-29T15:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "HT"
+   "minute": "52'"
   },
   {
    "league": "Super Lig",
@@ -2744,7 +2724,7 @@
    "kickoff": "2026-11-29T16:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "1'"
+   "minute": "10'"
   },
   {
    "league": "Scottish Premiership",
@@ -2764,7 +2744,7 @@
    "kickoff": "2026-11-29T15:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "47'"
+   "minute": "55'"
   },
   {
    "league": "Super League (GRE)",
@@ -2784,7 +2764,7 @@
    "kickoff": "2026-11-29T15:00Z",
    "prio": 9,
    "live_score": "0-1",
-   "minute": "HT"
+   "minute": "48'"
   },
   {
    "league": "Super League (GRE)",
@@ -2804,7 +2784,7 @@
    "kickoff": "2026-11-29T15:30Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "32'"
+   "minute": "40'"
   },
   {
    "league": "Bundesliga (AUT)",
@@ -2824,7 +2804,7 @@
    "kickoff": "2026-11-29T16:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "2'"
+   "minute": "11'"
   },
   {
    "league": "Superliga (DEN)",
@@ -2844,7 +2824,7 @@
    "kickoff": "2026-11-29T15:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "HT"
+   "minute": "52'"
   },
   {
    "league": "Dutch Keuken Kampioen Divisie",
@@ -2864,7 +2844,7 @@
    "kickoff": "2026-11-29T15:45Z",
    "prio": 10,
    "live_score": "0-1",
-   "minute": "17'"
+   "minute": "25'"
   },
   {
    "league": "Ligue 1",
@@ -3628,6 +3608,26 @@
   },
   {
    "league": "Premier League",
+   "home": "Fulham",
+   "away": "AFC Bournemouth",
+   "status": "finished",
+   "conf": 73,
+   "victoire": "Serré : Nul ou AFC Bournemouth",
+   "score_exact": "0-1 (15%) · 0-0 (10%)",
+   "double_chance": "X2 73%",
+   "corner": "N/D",
+   "over": "Under 2.5 60%",
+   "btts": "BTTS NON 55%",
+   "analyse": "Resultat 1-2 | 1X2 OK | DC OK | O/U RATE | BTTS RATE | Score RATE | pronostic fige avant match",
+   "contexte": "Face-à-face (8 confrontations) : Fulham 1V · 2N · AFC Bournemouth 5V (scores : 2-2 x2, 0-1 x2, 1-2)  ||  Fulham : 17e/20 (11 pts en 11 m.) | repos 8 j | prochains : Tottenham Hotspur (Premier League, 4 j), Everton (Premier League, 7 j), Brentford (Premier League, 13 j)  ||  AFC Bournemouth : 7e/20 (18 pts en 11 m.) | repos 3 j | prochains : Brighton & Hove Albion (Premier League, 3 j), Hull City (Premier League, 6 j), Viktoria Plzen (Ligue Europa, 11 j)",
+   "day": "2026-11-29",
+   "kickoff": "2026-11-29T14:05Z",
+   "prio": 3,
+   "live_score": "1-2",
+   "minute": "FT"
+  },
+  {
+   "league": "Premier League",
    "home": "Sunderland",
    "away": "Tottenham Hotspur",
    "status": "finished",
@@ -4364,26 +4364,6 @@
    "kickoff": "2026-11-29T02:00Z",
    "prio": 13,
    "live_score": "2-2",
-   "minute": "FT"
-  },
-  {
-   "league": "MLS",
-   "home": "LAFC",
-   "away": "St. Louis CITY SC",
-   "status": "finished",
-   "conf": 76,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "2-1 (9%) · 1-2 (7%)",
-   "double_chance": "12 76%",
-   "corner": "N/D",
-   "over": "Over 2.5 60%",
-   "btts": "BTTS OUI 62%",
-   "analyse": "Resultat 4-1 | 1X2 OK | DC OK | O/U OK | BTTS OK | Score RATE | pronostic fige avant match",
-   "contexte": "Face-à-face (8 confrontations) : LAFC 5V · 2N · St. Louis CITY SC 1V (scores : 3-0 x2, 2-0 x2, 0-0)  ||  LAFC : repos 5 j | prochains : St. Louis CITY SC (MLS, 4 j)  ||  St. Louis CITY SC : repos 5 j | prochains : LAFC (MLS, 4 j)",
-   "day": "2026-11-29",
-   "kickoff": "2026-11-29T01:30Z",
-   "prio": 9,
-   "live_score": "4-1",
    "minute": "FT"
   }
  ]
