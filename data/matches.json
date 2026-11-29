@@ -1,7 +1,7 @@
 {
- "date": "2026-11-29 07:19 UTC",
+ "date": "2026-11-29 07:27 UTC",
  "version": "V17",
- "ts": "2026-11-29T07:19:25.329851+00:00",
+ "ts": "2026-11-29T07:27:44.676317+00:00",
  "stats": {
   "n": 722,
   "n_avant": 373,
@@ -2624,7 +2624,7 @@
    "kickoff": "2026-11-29T06:00Z",
    "prio": 12,
    "live_score": "1-1",
-   "minute": "56'"
+   "minute": "64'"
   },
   {
    "league": "J1 League",
@@ -2644,7 +2644,7 @@
    "kickoff": "2026-11-29T06:00Z",
    "prio": 12,
    "live_score": "1-0",
-   "minute": "59'"
+   "minute": "67'"
   },
   {
    "league": "J1 League",
@@ -2664,7 +2664,7 @@
    "kickoff": "2026-11-29T07:00Z",
    "prio": 12,
    "live_score": "2-0",
-   "minute": "17'"
+   "minute": "25'"
   },
   {
    "league": "Serie A",
