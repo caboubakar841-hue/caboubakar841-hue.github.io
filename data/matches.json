@@ -1,10 +1,10 @@
 {
- "date": "2026-11-29 01:21 UTC",
+ "date": "2026-11-29 01:29 UTC",
  "version": "V17",
- "ts": "2026-11-29T01:21:17.244937+00:00",
+ "ts": "2026-11-29T01:29:40.856533+00:00",
  "stats": {
-  "n": 706,
-  "n_avant": 359,
+  "n": 707,
+  "n_avant": 360,
   "dc": 79,
   "over": 54,
   "btts": 55,
@@ -12,16 +12,16 @@
   "1x2": 61,
   "n_fav": 335,
   "serre": 72,
-  "n_serre": 371,
+  "n_serre": 372,
   "base_dom": 47,
   "n_euro": 21,
   "dc_euro": 86,
-  "n_ctx": 209,
-  "brier_ctx": 0.595,
-  "brier_base": 0.595,
-  "n_h2h": 177,
-  "brier_h2h": 0.587,
-  "brier_noh2h": 0.587
+  "n_ctx": 210,
+  "brier_ctx": 0.594,
+  "brier_base": 0.594,
+  "n_h2h": 178,
+  "brier_h2h": 0.586,
+  "brier_noh2h": 0.586
  },
  "diag": [
   "Compétitions suivies : 83 dont 7 découvertes automatiquement",
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:700~e:401879227\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 6 s"
+  "Durée du run : 7 s"
  ],
  "tickets": [
   {
@@ -2623,8 +2623,8 @@
    "day": "2026-11-28",
    "kickoff": "2026-11-28T23:30Z",
    "prio": 9,
-   "live_score": "0-0",
-   "minute": "81'"
+   "live_score": "1-0",
+   "minute": "90'"
   },
   {
    "league": "Brasileirao",
@@ -2643,8 +2643,8 @@
    "day": "2026-11-29",
    "kickoff": "2026-11-29T00:00Z",
    "prio": 9,
-   "live_score": "0-1",
-   "minute": "61'"
+   "live_score": "1-1",
+   "minute": "69'"
   },
   {
    "league": "Liga Argentina",
@@ -2664,7 +2664,7 @@
    "kickoff": "2026-11-28T23:00Z",
    "prio": 9,
    "live_score": "1-1",
-   "minute": "110'"
+   "minute": "118'"
   },
   {
    "league": "Liga Argentina",
@@ -2684,7 +2684,7 @@
    "kickoff": "2026-11-29T01:00Z",
    "prio": 9,
    "live_score": "0-1",
-   "minute": "21'"
+   "minute": "30'"
   },
   {
    "league": "Liga MX",
@@ -2704,7 +2704,7 @@
    "kickoff": "2026-11-29T01:00Z",
    "prio": 12,
    "live_score": "1-0",
-   "minute": "20'"
+   "minute": "29'"
   },
   {
    "league": "Liga Colombia",
@@ -2727,26 +2727,6 @@
    "minute": "HT"
   },
   {
-   "league": "Liga Bolivie",
-   "home": "Nacional Potosí",
-   "away": "Oriente Petrolero",
-   "status": "live",
-   "conf": 76,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "2-1 (9%) · 1-2 (7%)",
-   "double_chance": "12 76%",
-   "corner": "N/D",
-   "over": "Over 2.5 55%",
-   "btts": "BTTS OUI 57%",
-   "analyse": "2026-11-28 | Buts attendus Nacional Potosí 1.7 - Oriente Petrolero 1.2 | 1/N/2 : 47/24/29% | base sur 12 et 12 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (8 confrontations) : Nacional Potosí 3V · 2N · Oriente Petrolero 3V (scores : 2-2 x2, 4-1 x2, 0-4)  ||  Nacional Potosí : repos 7 j | prochains : The Strongest (Liga Bolivie, 4 j), San Antonio Bulo Bulo (Liga Bolivie, 9 j)  ||  Oriente Petrolero : repos 7 j | prochains : Bolívar (Liga Bolivie, 4 j), Universitario de Vinto (Liga Bolivie, 7 j)",
-   "day": "2026-11-28",
-   "kickoff": "2026-11-28T23:30Z",
-   "prio": 12,
-   "live_score": "5-0",
-   "minute": "90'+2'"
-  },
-  {
    "league": "Liga Chili",
    "home": "Colo Colo",
    "away": "La Serena",
@@ -2764,7 +2744,7 @@
    "kickoff": "2026-11-28T23:30Z",
    "prio": 12,
    "live_score": "2-2",
-   "minute": "87'"
+   "minute": "90'+5'"
   },
   {
    "league": "Serie A",
@@ -3485,6 +3465,26 @@
    "day": "2026-11-29",
    "kickoff": "2026-11-29T14:00Z",
    "prio": 9
+  },
+  {
+   "league": "Liga Bolivie",
+   "home": "Nacional Potosí",
+   "away": "Oriente Petrolero",
+   "status": "finished",
+   "conf": 76,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "2-1 (9%) · 1-2 (7%)",
+   "double_chance": "12 76%",
+   "corner": "N/D",
+   "over": "Over 2.5 55%",
+   "btts": "BTTS OUI 57%",
+   "analyse": "Resultat 5-0 | 1X2 OK | DC OK | O/U OK | BTTS RATE | Score RATE | pronostic fige avant match",
+   "contexte": "Face-à-face (8 confrontations) : Nacional Potosí 3V · 2N · Oriente Petrolero 3V (scores : 2-2 x2, 4-1 x2, 0-4)  ||  Nacional Potosí : repos 7 j | prochains : The Strongest (Liga Bolivie, 4 j), San Antonio Bulo Bulo (Liga Bolivie, 9 j)  ||  Oriente Petrolero : repos 7 j | prochains : Bolívar (Liga Bolivie, 4 j), Universitario de Vinto (Liga Bolivie, 7 j)",
+   "day": "2026-11-28",
+   "kickoff": "2026-11-28T23:30Z",
+   "prio": 12,
+   "live_score": "5-0",
+   "minute": "FT"
   },
   {
    "league": "Primera Paraguay",
@@ -4264,26 +4264,6 @@
    "kickoff": "2026-11-28T17:45Z",
    "prio": 9,
    "live_score": "3-0",
-   "minute": "FT"
-  },
-  {
-   "league": "Premier League",
-   "home": "Ipswich Town",
-   "away": "Aston Villa",
-   "status": "finished",
-   "conf": 77,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "2-1 (9%) · 1-2 (8%)",
-   "double_chance": "12 77%",
-   "corner": "N/D",
-   "over": "Over 2.5 66%",
-   "btts": "BTTS OUI 66%",
-   "analyse": "Resultat 2-2 | 1X2 RATE | DC RATE | O/U OK | BTTS OK | Score RATE | pronostic fige avant match",
-   "contexte": "Face-à-face (2 confrontations) : Ipswich Town 0V · 2N · Aston Villa 0V (scores : 2-2, 1-1) - trop peu pour influer  ||  Ipswich Town : 17e/20 (11 pts en 11 m.) | repos 7 j | prochains : Coventry City (Premier League, 3 j), Leeds United (Premier League, 7 j), Newcastle United (Premier League, 14 j)  ||  Aston Villa : 12e/20 (14 pts en 11 m.) | repos 4 j | prochains : Everton (Premier League, 4 j), Crystal Palace (Premier League, 7 j), Paris Saint-Germain (Ligue des champions, 10 j)",
-   "day": "2026-11-28",
-   "kickoff": "2026-11-28T17:30Z",
-   "prio": 3,
-   "live_score": "2-2",
    "minute": "FT"
   }
  ]
