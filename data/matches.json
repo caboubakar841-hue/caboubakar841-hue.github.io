@@ -1,7 +1,7 @@
 {
- "date": "2026-11-29 02:11 UTC",
+ "date": "2026-11-29 02:19 UTC",
  "version": "V17",
- "ts": "2026-11-29T02:11:32.261328+00:00",
+ "ts": "2026-11-29T02:19:48.881683+00:00",
  "stats": {
   "n": 711,
   "n_avant": 364,
@@ -29,7 +29,7 @@
   "Matchs ignorés car illisibles : 0",
   "Matchs sans données masqués (remplacés par d'autres) : 138",
   "Matchs africains affichés (à venir / live) : 0",
-  "Matchs ajoutés par le filet « tous les matchs ESPN » : 118",
+  "Matchs ajoutés par le filet « tous les matchs ESPN » : 117",
   "Cartes à venir affichées : 40 (jours : 2026-11-29, 2026-11-30, 2026-12-01)",
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:700~e:401879227\"}",
   "Compétitions sans nom : aucune",
@@ -2624,7 +2624,7 @@
    "kickoff": "2026-11-29T01:30Z",
    "prio": 9,
    "live_score": "3-0",
-   "minute": "31'"
+   "minute": "39'"
   },
   {
    "league": "Liga Argentina",
@@ -2644,7 +2644,7 @@
    "kickoff": "2026-11-29T01:00Z",
    "prio": 9,
    "live_score": "0-1",
-   "minute": "54'"
+   "minute": "62'"
   },
   {
    "league": "Salvadoran Primera Division",
@@ -2664,7 +2664,7 @@
    "kickoff": "2026-11-29T01:30Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "39'"
+   "minute": "45'+2'"
   },
   {
    "league": "Liga MX",
@@ -2684,7 +2684,7 @@
    "kickoff": "2026-11-29T01:00Z",
    "prio": 12,
    "live_score": "2-0",
-   "minute": "48'"
+   "minute": "56'"
   },
   {
    "league": "Liga Colombia",
@@ -2704,7 +2704,7 @@
    "kickoff": "2026-11-29T00:30Z",
    "prio": 12,
    "live_score": "1-1",
-   "minute": "80'"
+   "minute": "88'"
   },
   {
    "league": "Honduran Liga Nacional",
@@ -2724,7 +2724,7 @@
    "kickoff": "2026-11-29T02:00Z",
    "prio": 13,
    "live_score": "0-0",
-   "minute": "9'"
+   "minute": "17'"
   },
   {
    "league": "Serie A",
