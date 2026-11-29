@@ -1,10 +1,10 @@
 {
- "date": "2026-11-29 21:36 UTC",
+ "date": "2026-11-29 21:44 UTC",
  "version": "V17",
- "ts": "2026-11-29T21:36:35.237656+00:00",
+ "ts": "2026-11-29T21:44:55.848996+00:00",
  "stats": {
-  "n": 785,
-  "n_avant": 434,
+  "n": 786,
+  "n_avant": 435,
   "dc": 78,
   "over": 54,
   "btts": 55,
@@ -12,29 +12,29 @@
   "1x2": 60,
   "n_fav": 369,
   "serre": 73,
-  "n_serre": 416,
-  "base_dom": 45,
+  "n_serre": 417,
+  "base_dom": 46,
   "n_euro": 21,
   "dc_euro": 86,
-  "n_ctx": 271,
+  "n_ctx": 272,
   "brier_ctx": 0.61,
   "brier_base": 0.614,
-  "n_h2h": 239,
-  "brier_h2h": 0.606,
-  "brier_noh2h": 0.611
+  "n_h2h": 240,
+  "brier_h2h": 0.605,
+  "brier_noh2h": 0.61
  },
  "diag": [
-  "Compétitions suivies : 83 dont 7 découvertes automatiquement",
-  "Matchs trouvés aujourd'hui par compétition : chi.1 6, bra.1 4, par.1 3, arg.1 2, bol.1 2, esp.1 1, esp.2 1, ita.1 1, fra.1 1, por.1 1, col.1 1, per.1 1",
+  "Compétitions suivies : 90 dont 14 découvertes automatiquement",
+  "Matchs trouvés aujourd'hui par compétition : chi.1 6, bra.1 4, par.1 3, arg.1 2, bol.1 2, arg.3 2, esp.1 1, esp.2 1, fra.1 1, por.1 1, col.1 1, per.1 1",
   "Matchs ignorés car illisibles : 0",
-  "Matchs sans données masqués (remplacés par d'autres) : 138",
+  "Matchs sans données masqués (remplacés par d'autres) : 118",
   "Matchs africains affichés (à venir / live) : 7",
-  "Matchs ajoutés par le filet « tous les matchs ESPN » : 72",
+  "Matchs ajoutés par le filet « tous les matchs ESPN » : 67",
   "Cartes à venir affichées : 40 (jours : 2026-11-29, 2026-11-30, 2026-12-01)",
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:700~e:401879227\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 6 s"
+  "Durée du run : 19 s"
  ],
  "tickets": [
   {
@@ -2624,27 +2624,7 @@
    "kickoff": "2026-11-29T20:00Z",
    "prio": 3,
    "live_score": "1-2",
-   "minute": "74'"
-  },
-  {
-   "league": "Serie A",
-   "home": "Como",
-   "away": "Juventus",
-   "status": "live",
-   "conf": 77,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "1-0 (14%) · 0-1 (11%)",
-   "double_chance": "12 77%",
-   "corner": "N/D",
-   "over": "Under 2.5 58%",
-   "btts": "BTTS NON 55%",
-   "analyse": "2026-11-29 | Buts attendus Como 1.3 - Juventus 1.0 | 1/N/2 : 46/23/31% | base sur 12 et 12 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (4 confrontations) : Como 2V · 0N · Juventus 2V (scores : 2-0 x2, 0-3, 1-2)  ||  Como : 5e/20 (26 pts en 12 m.) | repos 5 j | prochains : Cremonese (Coupe d'Italie, 3 j), Monza (Serie A, 6 j), Real Betis (Ligue des champions, 10 j)  ||  Juventus : 7e/20 (21 pts en 12 m.) | repos 3 j | prochains : Sassuolo (Coupe d'Italie, 4 j), Udinese (Serie A, 7 j), Hapoel Be'er (Ligue Europa, 11 j)",
-   "day": "2026-11-29",
-   "kickoff": "2026-11-29T19:45Z",
-   "prio": 3,
-   "live_score": "3-0",
-   "minute": "90'+2'"
+   "minute": "83'"
   },
   {
    "league": "Ligue 1",
@@ -2664,7 +2644,7 @@
    "kickoff": "2026-11-29T19:45Z",
    "prio": 3,
    "live_score": "1-2",
-   "minute": "90'+1'"
+   "minute": "90'+10'"
   },
   {
    "league": "La Liga 2",
@@ -2684,7 +2664,7 @@
    "kickoff": "2026-11-29T20:00Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "79'"
+   "minute": "87'"
   },
   {
    "league": "Liga Portugal",
@@ -2704,7 +2684,7 @@
    "kickoff": "2026-11-29T20:30Z",
    "prio": 9,
    "live_score": "2-0",
-   "minute": "HT"
+   "minute": "49'"
   },
   {
    "league": "Brasileirao",
@@ -2723,8 +2703,8 @@
    "day": "2026-11-29",
    "kickoff": "2026-11-29T21:30Z",
    "prio": 9,
-   "live_score": "0-0",
-   "minute": "4'"
+   "live_score": "1-0",
+   "minute": "11'"
   },
   {
    "league": "Brasileirao",
@@ -2743,8 +2723,8 @@
    "day": "2026-11-29",
    "kickoff": "2026-11-29T21:30Z",
    "prio": 9,
-   "live_score": "0-0",
-   "minute": "5'"
+   "live_score": "1-0",
+   "minute": "13'"
   },
   {
    "league": "Brasileirao",
@@ -2764,7 +2744,7 @@
    "kickoff": "2026-11-29T21:30Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "6'"
+   "minute": "14'"
   },
   {
    "league": "Liga Argentina",
@@ -2784,7 +2764,7 @@
    "kickoff": "2026-11-29T20:00Z",
    "prio": 9,
    "live_score": "2-1",
-   "minute": "74'"
+   "minute": "82'"
   },
   {
    "league": "Primera Paraguay",
@@ -2804,7 +2784,7 @@
    "kickoff": "2026-11-29T20:30Z",
    "prio": 12,
    "live_score": "0-1",
-   "minute": "47'"
+   "minute": "56'"
   },
   {
    "league": "Liga Bolivie",
@@ -2823,8 +2803,8 @@
    "day": "2026-11-29",
    "kickoff": "2026-11-29T21:15Z",
    "prio": 12,
-   "live_score": "0-0",
-   "minute": "20'"
+   "live_score": "1-0",
+   "minute": "27'"
   },
   {
    "league": "Liga Perou",
@@ -2844,7 +2824,7 @@
    "kickoff": "2026-11-29T20:00Z",
    "prio": 12,
    "live_score": "0-0",
-   "minute": "70'"
+   "minute": "78'"
   },
   {
    "league": "Liga Chili",
@@ -2863,8 +2843,8 @@
    "day": "2026-11-29",
    "kickoff": "2026-11-29T21:00Z",
    "prio": 12,
-   "live_score": "0-2",
-   "minute": "34'"
+   "live_score": "0-3",
+   "minute": "42'"
   },
   {
    "league": "Liga Chili",
@@ -2884,7 +2864,7 @@
    "kickoff": "2026-11-29T21:00Z",
    "prio": 12,
    "live_score": "1-0",
-   "minute": "35'"
+   "minute": "43'"
   },
   {
    "league": "Brasileirao",
@@ -3151,7 +3131,7 @@
    "over": "Under 2.5 51%",
    "btts": "BTTS OUI 51%",
    "analyse": "2026-11-30 | Buts attendus Cagliari 1.0 - AC Milan 1.7 | 1/N/2 : 20/26/53% | base sur 12 et 12 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (6 confrontations) : Cagliari 1V · 2N · AC Milan 3V (scores : 1-3, 1-5, 3-3)  ||  Cagliari : 10e/20 (16 pts en 12 m.) | repos 9 j | prochains : Fiorentina (Serie A, 7 j), Venezia (Serie A, 12 j)  ||  AC Milan : 4e/20 (27 pts en 12 m.) | repos 4 j | prochains : Parma (Serie A, 6 j), Sunderland (Ligue Europa, 10 j), Napoli (Serie A, 13 j)",
+   "contexte": "Face-à-face (6 confrontations) : Cagliari 1V · 2N · AC Milan 3V (scores : 1-3, 1-5, 3-3)  ||  Cagliari : 10e/20 (16 pts en 12 m.) | repos 9 j | prochains : Fiorentina (Serie A, 7 j), Venezia (Serie A, 12 j)  ||  AC Milan : 5e/20 (27 pts en 12 m.) | repos 4 j | prochains : Parma (Serie A, 6 j), Sunderland (Ligue Europa, 10 j), Napoli (Serie A, 13 j)",
    "day": "2026-11-30",
    "kickoff": "2026-11-30T19:45Z",
    "prio": 3
@@ -3605,6 +3585,26 @@
    "day": "2026-12-01",
    "kickoff": "2026-12-01T19:45Z",
    "prio": 9
+  },
+  {
+   "league": "Serie A",
+   "home": "Como",
+   "away": "Juventus",
+   "status": "finished",
+   "conf": 77,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "1-0 (14%) · 0-1 (11%)",
+   "double_chance": "12 77%",
+   "corner": "N/D",
+   "over": "Under 2.5 58%",
+   "btts": "BTTS NON 55%",
+   "analyse": "Resultat 3-0 | 1X2 OK | DC OK | O/U RATE | BTTS OK | Score RATE | pronostic fige avant match",
+   "contexte": "Face-à-face (4 confrontations) : Como 2V · 0N · Juventus 2V (scores : 2-0 x2, 0-3, 1-2)  ||  Como : 5e/20 (26 pts en 12 m.) | repos 5 j | prochains : Cremonese (Coupe d'Italie, 3 j), Monza (Serie A, 6 j), Real Betis (Ligue des champions, 10 j)  ||  Juventus : 7e/20 (21 pts en 12 m.) | repos 3 j | prochains : Sassuolo (Coupe d'Italie, 4 j), Udinese (Serie A, 7 j), Hapoel Be'er (Ligue Europa, 11 j)",
+   "day": "2026-11-29",
+   "kickoff": "2026-11-29T19:45Z",
+   "prio": 3,
+   "live_score": "3-0",
+   "minute": "FT"
   },
   {
    "league": "Eredivisie",
@@ -4384,26 +4384,6 @@
    "kickoff": "2026-11-29T14:00Z",
    "prio": 9,
    "live_score": "3-0",
-   "minute": "FT"
-  },
-  {
-   "league": "Serie B",
-   "home": "Sudtirol",
-   "away": "Mantova",
-   "status": "finished",
-   "conf": 70,
-   "victoire": "Serré : Nul ou Mantova",
-   "score_exact": "0-1 (12%) · 0-0 (11%)",
-   "double_chance": "X2 70%",
-   "corner": "N/D",
-   "over": "Under 2.5 59%",
-   "btts": "BTTS NON 51%",
-   "analyse": "Resultat 0-2 | 1X2 OK | DC OK | O/U OK | BTTS OK | Score RATE | pronostic fige avant match",
-   "contexte": "Face-à-face (4 confrontations) : Sudtirol 0V · 2N · Mantova 2V (scores : 2-2, 0-2, 1-1)  ||  Sudtirol : 10e/20 (18 pts en 13 m.) | repos 5 j | prochains : US Avellino (Serie B, 7 j), Empoli (Serie B, 10 j), Hellas Verona (Serie B, 14 j)  ||  Mantova : 6e/20 (22 pts en 13 m.) | repos 4 j | prochains : Ascoli (Serie B, 6 j), Vicenza (Serie B, 9 j), Benevento (Serie B, 13 j)",
-   "day": "2026-11-29",
-   "kickoff": "2026-11-29T14:00Z",
-   "prio": 9,
-   "live_score": "0-2",
    "minute": "FT"
   }
  ]
