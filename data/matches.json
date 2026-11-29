@@ -1,10 +1,10 @@
 {
- "date": "2026-11-29 16:53 UTC",
+ "date": "2026-11-29 17:01 UTC",
  "version": "V17",
- "ts": "2026-11-29T16:53:31.235398+00:00",
+ "ts": "2026-11-29T17:01:48.708613+00:00",
  "stats": {
-  "n": 755,
-  "n_avant": 406,
+  "n": 757,
+  "n_avant": 408,
   "dc": 78,
   "over": 54,
   "btts": 55,
@@ -12,20 +12,20 @@
   "1x2": 61,
   "n_fav": 355,
   "serre": 72,
-  "n_serre": 400,
+  "n_serre": 402,
   "base_dom": 46,
   "n_euro": 21,
   "dc_euro": 86,
-  "n_ctx": 247,
-  "brier_ctx": 0.611,
-  "brier_base": 0.615,
-  "n_h2h": 215,
-  "brier_h2h": 0.606,
-  "brier_noh2h": 0.611
+  "n_ctx": 249,
+  "brier_ctx": 0.61,
+  "brier_base": 0.614,
+  "n_h2h": 217,
+  "brier_h2h": 0.605,
+  "brier_noh2h": 0.61
  },
  "diag": [
   "Compétitions suivies : 83 dont 7 découvertes automatiquement",
-  "Matchs trouvés aujourd'hui par compétition : bra.1 6, chi.1 6, gre.1 4, esp.1 3, esp.2 3, bel.1 3, par.1 3, bol.1 3, ita.1 2, ita.2 2, ger.1 2, fra.1 2",
+  "Matchs trouvés aujourd'hui par compétition : bra.1 6, chi.1 6, esp.1 3, esp.2 3, gre.1 3, par.1 3, bol.1 3, ita.1 2, ita.2 2, ger.1 2, fra.1 2, ned.1 2",
   "Matchs ignorés car illisibles : 0",
   "Matchs sans données masqués (remplacés par d'autres) : 138",
   "Matchs africains affichés (à venir / live) : 0",
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:700~e:401879227\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 5 s"
+  "Durée du run : 3 s"
  ],
  "tickets": [
   {
@@ -2624,7 +2624,7 @@
    "kickoff": "2026-11-29T16:30Z",
    "prio": 3,
    "live_score": "0-0",
-   "minute": "23'"
+   "minute": "31'"
   },
   {
    "league": "La Liga",
@@ -2643,8 +2643,28 @@
    "day": "2026-11-29",
    "kickoff": "2026-11-29T15:15Z",
    "prio": 3,
-   "live_score": "1-3",
-   "minute": "76'"
+   "live_score": "1-4",
+   "minute": "84'"
+  },
+  {
+   "league": "Serie A",
+   "home": "AS Roma",
+   "away": "Monza",
+   "status": "live",
+   "conf": 77,
+   "victoire": "Victoire AS Roma",
+   "score_exact": "3-1 (8%) · 2-1 (7%)",
+   "double_chance": "1X 93%",
+   "corner": "N/D",
+   "over": "Over 2.5 81%",
+   "btts": "BTTS OUI 66%",
+   "analyse": "2026-11-29 | Buts attendus AS Roma 3.4 - Monza 1.1 | 1/N/2 : 77/17/7% | base sur 12 et 12 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (6 confrontations) : AS Roma 4V · 2N · Monza 0V (scores : 1-1 x2, 3-0, 1-0)  ||  AS Roma : 3e/20 (30 pts en 12 m.) | repos 4 j | prochains : Bologna (Serie A, 5 j), Sporting CP (Ligue des champions, 9 j), Lazio (Serie A, 14 j)  ||  Monza : 14e/20 (10 pts en 12 m.) | repos 6 j | prochains : Como (Serie A, 6 j)",
+   "day": "2026-11-29",
+   "kickoff": "2026-11-29T17:00Z",
+   "prio": 3,
+   "live_score": "0-0",
+   "minute": "1'"
   },
   {
    "league": "Bundesliga",
@@ -2663,8 +2683,8 @@
    "day": "2026-11-29",
    "kickoff": "2026-11-29T16:30Z",
    "prio": 3,
-   "live_score": "0-1",
-   "minute": "23'"
+   "live_score": "0-2",
+   "minute": "32'"
   },
   {
    "league": "Ligue 1",
@@ -2684,7 +2704,7 @@
    "kickoff": "2026-11-29T16:15Z",
    "prio": 3,
    "live_score": "2-0",
-   "minute": "38'"
+   "minute": "45'+2'"
   },
   {
    "league": "La Liga 2",
@@ -2704,7 +2724,7 @@
    "kickoff": "2026-11-29T15:15Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "77'"
+   "minute": "86'"
   },
   {
    "league": "Serie B",
@@ -2724,7 +2744,7 @@
    "kickoff": "2026-11-29T16:15Z",
    "prio": 9,
    "live_score": "0-1",
-   "minute": "36'"
+   "minute": "45'"
   },
   {
    "league": "Eredivisie",
@@ -2744,27 +2764,7 @@
    "kickoff": "2026-11-29T15:45Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "50'"
-  },
-  {
-   "league": "Pro League",
-   "home": "Antwerp",
-   "away": "Anderlecht",
-   "status": "live",
-   "conf": 71,
-   "victoire": "Serré : Nul ou Anderlecht",
-   "score_exact": "1-2 (9%) · 2-2 (7%)",
-   "double_chance": "X2 71%",
-   "corner": "N/D",
-   "over": "Over 2.5 52%",
-   "btts": "BTTS OUI 57%",
-   "analyse": "2026-11-29 | Buts attendus Antwerp 1.3 - Anderlecht 1.4 | 1/N/2 : 29/29/43% | base sur 10 et 11 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (8 confrontations) : Antwerp 1V · 3N · Anderlecht 4V (scores : 0-0 x2, 0-1, 3-1)  ||  Antwerp : 17e/18 (6 pts en 10 m.) | repos 8 j | prochains : RAAL La Louvière (Pro League, 13 j)  ||  Anderlecht : 5e/18 (20 pts en 11 m.) | repos 3 j | prochains : TSG Hoffenheim (Ligue Europa, 11 j), Royal Charleroi SC (Pro League, 14 j)",
-   "day": "2026-11-29",
-   "kickoff": "2026-11-29T15:00Z",
-   "prio": 9,
-   "live_score": "0-1",
-   "minute": "90'+3'"
+   "minute": "58'"
   },
   {
    "league": "Super Lig",
@@ -2788,26 +2788,6 @@
   },
   {
    "league": "Super League (GRE)",
-   "home": "Atromitos",
-   "away": "Panathinaikos",
-   "status": "live",
-   "conf": 80,
-   "victoire": "Serré : Nul ou Panathinaikos",
-   "score_exact": "0-1 (16%) · 0-0 (13%)",
-   "double_chance": "X2 80%",
-   "corner": "N/D",
-   "over": "Under 2.5 65%",
-   "btts": "BTTS NON 59%",
-   "analyse": "2026-11-29 | Buts attendus Atromitos 0.8 - Panathinaikos 1.3 | 1/N/2 : 20/31/49% | base sur 10 et 11 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (8 confrontations) : Atromitos 1V · 3N · Panathinaikos 4V (scores : 0-2 x2, 1-1 x2, 0-5)  ||  Atromitos : 12e/14 (7 pts en 10 m.) | repos 7 j | prochains : Panetolikos (Super League (GRE), 8 j), Olympiacos (Super League (GRE), 14 j)  ||  Panathinaikos : 1e/14 (30 pts en 11 m.) | repos 3 j | prochains : Aris (Super League (GRE), 7 j), SC Freiburg (Conference League, 11 j), PAOK (Super League (GRE), 14 j)",
-   "day": "2026-11-29",
-   "kickoff": "2026-11-29T15:00Z",
-   "prio": 9,
-   "live_score": "0-4",
-   "minute": "90'"
-  },
-  {
-   "league": "Super League (GRE)",
    "home": "OFI Crete",
    "away": "Levadiakos",
    "status": "live",
@@ -2824,7 +2804,7 @@
    "kickoff": "2026-11-29T15:30Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "64'"
+   "minute": "72'"
   },
   {
    "league": "Bundesliga (AUT)",
@@ -2847,6 +2827,26 @@
    "minute": "HT"
   },
   {
+   "league": "Superliga (DEN)",
+   "home": "Silkeborg IF",
+   "away": "AGF",
+   "status": "live",
+   "conf": 70,
+   "victoire": "Serré : Nul ou AGF",
+   "score_exact": "1-2 (8%) · 2-2 (8%)",
+   "double_chance": "X2 70%",
+   "corner": "N/D",
+   "over": "Over 2.5 52%",
+   "btts": "BTTS OUI 60%",
+   "analyse": "2026-11-29 | Buts attendus Silkeborg IF 1.4 - AGF 1.4 | 1/N/2 : 30/32/38% | base sur 12 et 12 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (8 confrontations) : Silkeborg IF 1V · 4N · AGF 3V (scores : 2-2 x2, 1-1 x2, 0-1)  ||  Silkeborg IF : 9e/12 (11 pts en 12 m.) | repos 7 j | prochains : FC Midtjylland (Superliga (DEN), 7 j)  ||  AGF : 7e/12 (16 pts en 12 m.) | repos 3 j | prochains : Randers FC (Superliga (DEN), 6 j), FC Twente (Conference League, 11 j)",
+   "day": "2026-11-29",
+   "kickoff": "2026-11-29T17:00Z",
+   "prio": 9,
+   "live_score": "0-0",
+   "minute": "2'"
+  },
+  {
    "league": "Dutch Keuken Kampioen Divisie",
    "home": "Roda JC Kerkrade",
    "away": "De Graafschap",
@@ -2864,25 +2864,7 @@
    "kickoff": "2026-11-29T15:45Z",
    "prio": 10,
    "live_score": "0-1",
-   "minute": "50'"
-  },
-  {
-   "league": "Serie A",
-   "home": "AS Roma",
-   "away": "Monza",
-   "status": "today",
-   "conf": 77,
-   "victoire": "Victoire AS Roma",
-   "score_exact": "3-1 (8%) · 2-1 (7%)",
-   "double_chance": "1X 93%",
-   "corner": "N/D",
-   "over": "Over 2.5 81%",
-   "btts": "BTTS OUI 66%",
-   "analyse": "2026-11-29 | Buts attendus AS Roma 3.4 - Monza 1.1 | 1/N/2 : 77/17/7% | base sur 12 et 12 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (6 confrontations) : AS Roma 4V · 2N · Monza 0V (scores : 1-1 x2, 3-0, 1-0)  ||  AS Roma : 3e/20 (30 pts en 12 m.) | repos 4 j | prochains : Bologna (Serie A, 5 j), Sporting CP (Ligue des champions, 9 j), Lazio (Serie A, 14 j)  ||  Monza : 14e/20 (10 pts en 12 m.) | repos 6 j | prochains : Como (Serie A, 6 j)",
-   "day": "2026-11-29",
-   "kickoff": "2026-11-29T17:00Z",
-   "prio": 3
+   "minute": "58'"
   },
   {
    "league": "La Liga",
@@ -2988,24 +2970,6 @@
    "btts": "BTTS OUI 55%",
    "analyse": "2026-11-29 | Buts attendus Aris 1.3 - Olympiacos 1.4 | 1/N/2 : 29/25/46% | base sur 11 et 11 matchs joues | modele Poisson, aucun aleatoire",
    "contexte": "Face-à-face (8 confrontations) : Aris 1V · 2N · Olympiacos 5V (scores : 1-2 x3, 1-4, 0-3)  ||  Aris : 5e/14 (22 pts en 11 m.) | repos 6 j | prochains : Panathinaikos (Super League (GRE), 7 j), Iraklis (Super League (GRE), 13 j)  ||  Olympiacos : 2e/14 (26 pts en 11 m.) | repos 3 j | prochains : AEK Athens (Super League (GRE), 6 j), NK Celje (Ligue Europa, 11 j), Atromitos (Super League (GRE), 14 j)",
-   "day": "2026-11-29",
-   "kickoff": "2026-11-29T17:00Z",
-   "prio": 9
-  },
-  {
-   "league": "Superliga (DEN)",
-   "home": "Silkeborg IF",
-   "away": "AGF",
-   "status": "today",
-   "conf": 70,
-   "victoire": "Serré : Nul ou AGF",
-   "score_exact": "1-2 (8%) · 2-2 (8%)",
-   "double_chance": "X2 70%",
-   "corner": "N/D",
-   "over": "Over 2.5 52%",
-   "btts": "BTTS OUI 60%",
-   "analyse": "2026-11-29 | Buts attendus Silkeborg IF 1.4 - AGF 1.4 | 1/N/2 : 30/32/38% | base sur 12 et 12 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (8 confrontations) : Silkeborg IF 1V · 4N · AGF 3V (scores : 2-2 x2, 1-1 x2, 0-1)  ||  Silkeborg IF : 9e/12 (11 pts en 12 m.) | repos 7 j | prochains : FC Midtjylland (Superliga (DEN), 7 j)  ||  AGF : 7e/12 (16 pts en 12 m.) | repos 3 j | prochains : Randers FC (Superliga (DEN), 6 j), FC Twente (Conference League, 11 j)",
    "day": "2026-11-29",
    "kickoff": "2026-11-29T17:00Z",
    "prio": 9
@@ -3587,6 +3551,62 @@
    "prio": 12
   },
   {
+   "league": "Women's International Friendly",
+   "home": "Peru",
+   "away": "Dominican Republic",
+   "status": "today",
+   "conf": 78,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "2-1 (9%) · 1-2 (7%)",
+   "double_chance": "12 78%",
+   "corner": "N/D",
+   "over": "Over 2.5 67%",
+   "btts": "BTTS OUI 67%",
+   "analyse": "2026-11-29 | Buts attendus Peru 1.9 - Dominican Republic 1.5 | 1/N/2 : 48/22/30% | base sur 5 et 5 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Peru : repos 16 j | prochains : Panama (Matchs amicaux internationaux, 10 j)  ||  Dominican Republic : repos 12 j",
+   "day": "2026-11-29",
+   "kickoff": "2026-11-29T16:00Z",
+   "prio": 13
+  },
+  {
+   "league": "Women's International Friendly",
+   "home": "Malta",
+   "away": "Kosovo",
+   "status": "today",
+   "conf": 53,
+   "victoire": "Victoire Malta",
+   "score_exact": "1-0 (15%) · 2-0 (11%)",
+   "double_chance": "1X 80%",
+   "corner": "N/D",
+   "over": "Under 2.5 60%",
+   "btts": "BTTS NON 58%",
+   "analyse": "2026-11-29 | Buts attendus Malta 1.5 - Kosovo 0.8 | 1/N/2 : 53/27/20% | base sur 6 et 6 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Malta : repos 13 j  ||  Kosovo : repos 12 j",
+   "day": "2026-11-29",
+   "kickoff": "2026-11-29T18:00Z",
+   "prio": 13
+  },
+  {
+   "league": "Pro League",
+   "home": "Antwerp",
+   "away": "Anderlecht",
+   "status": "finished",
+   "conf": 71,
+   "victoire": "Serré : Nul ou Anderlecht",
+   "score_exact": "1-2 (9%) · 2-2 (7%)",
+   "double_chance": "X2 71%",
+   "corner": "N/D",
+   "over": "Over 2.5 52%",
+   "btts": "BTTS OUI 57%",
+   "analyse": "Resultat 0-1 | 1X2 OK | DC OK | O/U RATE | BTTS RATE | Score RATE | pronostic fige avant match",
+   "contexte": "Face-à-face (8 confrontations) : Antwerp 1V · 3N · Anderlecht 4V (scores : 0-0 x2, 0-1, 3-1)  ||  Antwerp : 17e/18 (6 pts en 10 m.) | repos 8 j | prochains : RAAL La Louvière (Pro League, 13 j)  ||  Anderlecht : 5e/18 (20 pts en 11 m.) | repos 3 j | prochains : TSG Hoffenheim (Ligue Europa, 11 j), Royal Charleroi SC (Pro League, 14 j)",
+   "day": "2026-11-29",
+   "kickoff": "2026-11-29T15:00Z",
+   "prio": 9,
+   "live_score": "0-1",
+   "minute": "FT"
+  },
+  {
    "league": "Scottish Premiership",
    "home": "Heart of Midlothian",
    "away": "Celtic",
@@ -3604,6 +3624,26 @@
    "kickoff": "2026-11-29T15:00Z",
    "prio": 9,
    "live_score": "3-1",
+   "minute": "FT"
+  },
+  {
+   "league": "Super League (GRE)",
+   "home": "Atromitos",
+   "away": "Panathinaikos",
+   "status": "finished",
+   "conf": 80,
+   "victoire": "Serré : Nul ou Panathinaikos",
+   "score_exact": "0-1 (16%) · 0-0 (13%)",
+   "double_chance": "X2 80%",
+   "corner": "N/D",
+   "over": "Under 2.5 65%",
+   "btts": "BTTS NON 59%",
+   "analyse": "Resultat 0-4 | 1X2 OK | DC OK | O/U RATE | BTTS OK | Score RATE | pronostic fige avant match",
+   "contexte": "Face-à-face (8 confrontations) : Atromitos 1V · 3N · Panathinaikos 4V (scores : 0-2 x2, 1-1 x2, 0-5)  ||  Atromitos : 12e/14 (7 pts en 10 m.) | repos 7 j | prochains : Panetolikos (Super League (GRE), 8 j), Olympiacos (Super League (GRE), 14 j)  ||  Panathinaikos : 1e/14 (30 pts en 11 m.) | repos 3 j | prochains : Aris (Super League (GRE), 7 j), SC Freiburg (Conference League, 11 j), PAOK (Super League (GRE), 14 j)",
+   "day": "2026-11-29",
+   "kickoff": "2026-11-29T15:00Z",
+   "prio": 9,
+   "live_score": "0-4",
    "minute": "FT"
   },
   {
@@ -4344,46 +4384,6 @@
    "kickoff": "2026-11-29T04:55Z",
    "prio": 13,
    "live_score": "2-2",
-   "minute": "FT"
-  },
-  {
-   "league": "MLS",
-   "home": "Portland Timbers",
-   "away": "FC Dallas",
-   "status": "finished",
-   "conf": 73,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "1-2 (9%) · 2-1 (6%)",
-   "double_chance": "12 73%",
-   "corner": "N/D",
-   "over": "Over 2.5 67%",
-   "btts": "BTTS OUI 70%",
-   "analyse": "Resultat 2-2 | 1X2 RATE | DC RATE | O/U OK | BTTS OK | Score RATE | pronostic fige avant match",
-   "contexte": "Face-à-face (8 confrontations) : Portland Timbers 1V · 3N · FC Dallas 4V (scores : 2-2 x2, 1-0, 2-3)  ||  Portland Timbers : repos 7 j | prochains : FC Dallas (MLS, 4 j)  ||  FC Dallas : repos 7 j | prochains : Portland Timbers (MLS, 4 j)",
-   "day": "2026-11-29",
-   "kickoff": "2026-11-29T04:00Z",
-   "prio": 9,
-   "live_score": "2-2",
-   "minute": "FT"
-  },
-  {
-   "league": "Liga MX",
-   "home": "América",
-   "away": "Monterrey",
-   "status": "finished",
-   "conf": 74,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "2-1 (8%) · 1-2 (6%)",
-   "double_chance": "12 74%",
-   "corner": "N/D",
-   "over": "Over 2.5 66%",
-   "btts": "BTTS OUI 68%",
-   "analyse": "Resultat 0-2 | 1X2 OK | DC OK | O/U RATE | BTTS RATE | Score RATE | pronostic fige avant match",
-   "contexte": "Face-à-face (8 confrontations) : América 3V · 3N · Monterrey 2V (scores : 2-1 x2, 1-1 x2, 0-1)  ||  América : repos 3 j  ||  Monterrey : repos 3 j",
-   "day": "2026-11-29",
-   "kickoff": "2026-11-29T03:10Z",
-   "prio": 12,
-   "live_score": "0-2",
    "minute": "FT"
   }
  ]
