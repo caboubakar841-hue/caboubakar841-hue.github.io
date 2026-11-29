@@ -1,7 +1,7 @@
 {
- "date": "2026-11-29 05:56 UTC",
+ "date": "2026-11-29 06:04 UTC",
  "version": "V17",
- "ts": "2026-11-29T05:56:13.969298+00:00",
+ "ts": "2026-11-29T06:04:31.115420+00:00",
  "stats": {
   "n": 718,
   "n_avant": 370,
@@ -2624,7 +2624,7 @@
    "kickoff": "2026-11-29T04:00Z",
    "prio": 9,
    "live_score": "2-2",
-   "minute": "90'+10'"
+   "minute": "Pens"
   },
   {
    "league": "J1 League",
@@ -2665,6 +2665,46 @@
    "prio": 12,
    "live_score": "1-1",
    "minute": "HT"
+  },
+  {
+   "league": "J1 League",
+   "home": "Kawasaki Frontale",
+   "away": "Gamba Osaka",
+   "status": "live",
+   "conf": 51,
+   "victoire": "Victoire Kawasaki Frontale",
+   "score_exact": "2-1 (8%) · 3-1 (6%)",
+   "double_chance": "12 76%",
+   "corner": "N/D",
+   "over": "Over 2.5 60%",
+   "btts": "BTTS OUI 59%",
+   "analyse": "2026-11-29 | Buts attendus Kawasaki Frontale 2.3 - Gamba Osaka 1.0 | 1/N/2 : 51/24/25% | base sur 14 et 13 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (8 confrontations) : Kawasaki Frontale 1V · 3N · Gamba Osaka 4V (scores : 2-2 x2, 4-0, 0-2)  ||  Kawasaki Frontale : repos 4 j | prochains : FC Tokyo (J1 League, 5 j)  ||  Gamba Osaka : repos 4 j | prochains : Jeonbuk Hyundai Motors (AFC Champions League, 3 j), Yokohama F. Marinos (J1 League, 7 j), Tokyo Verdy 1969 (J1 League, 13 j)",
+   "day": "2026-11-29",
+   "kickoff": "2026-11-29T06:00Z",
+   "prio": 12,
+   "live_score": "0-0",
+   "minute": "2'"
+  },
+  {
+   "league": "J1 League",
+   "home": "Nagoya Grampus",
+   "away": "Avispa Fukuoka",
+   "status": "live",
+   "conf": 54,
+   "victoire": "Victoire Nagoya Grampus",
+   "score_exact": "2-1 (9%) · 1-0 (11%)",
+   "double_chance": "1X 81%",
+   "corner": "N/D",
+   "over": "Under 2.5 50%",
+   "btts": "BTTS OUI 51%",
+   "analyse": "2026-11-29 | Buts attendus Nagoya Grampus 1.9 - Avispa Fukuoka 0.9 | 1/N/2 : 54/26/19% | base sur 14 et 14 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (8 confrontations) : Nagoya Grampus 3V · 3N · Avispa Fukuoka 2V (scores : 0-1 x2, 2-1, 0-0)  ||  Nagoya Grampus : repos 4 j | prochains : Urawa Red Diamonds (J1 League, 6 j)  ||  Avispa Fukuoka : repos 4 j | prochains : Kashiwa Reysol (J1 League, 7 j)",
+   "day": "2026-11-29",
+   "kickoff": "2026-11-29T06:00Z",
+   "prio": 12,
+   "live_score": "0-0",
+   "minute": "1'"
   },
   {
    "league": "Women's International Friendly",
