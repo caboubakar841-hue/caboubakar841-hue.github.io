@@ -1,7 +1,7 @@
 {
- "date": "2026-11-29 17:43 UTC",
+ "date": "2026-11-29 17:51 UTC",
  "version": "V17",
- "ts": "2026-11-29T17:43:24.595249+00:00",
+ "ts": "2026-11-29T17:51:42.299124+00:00",
  "stats": {
   "n": 762,
   "n_avant": 413,
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:700~e:401879227\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 5 s"
+  "Durée du run : 4 s"
  ],
  "tickets": [
   {
@@ -2624,7 +2624,7 @@
    "kickoff": "2026-11-29T16:30Z",
    "prio": 3,
    "live_score": "1-2",
-   "minute": "54'"
+   "minute": "62'"
   },
   {
    "league": "La Liga",
@@ -2644,7 +2644,7 @@
    "kickoff": "2026-11-29T17:30Z",
    "prio": 3,
    "live_score": "0-1",
-   "minute": "11'"
+   "minute": "20'"
   },
   {
    "league": "Serie A",
@@ -2664,7 +2664,7 @@
    "kickoff": "2026-11-29T17:00Z",
    "prio": 3,
    "live_score": "3-0",
-   "minute": "43'"
+   "minute": "HT"
   },
   {
    "league": "Bundesliga",
@@ -2684,7 +2684,7 @@
    "kickoff": "2026-11-29T16:30Z",
    "prio": 3,
    "live_score": "0-4",
-   "minute": "47'"
+   "minute": "55'"
   },
   {
    "league": "Ligue 1",
@@ -2704,7 +2704,7 @@
    "kickoff": "2026-11-29T16:15Z",
    "prio": 3,
    "live_score": "3-0",
-   "minute": "68'"
+   "minute": "76'"
   },
   {
    "league": "La Liga 2",
@@ -2724,7 +2724,7 @@
    "kickoff": "2026-11-29T17:30Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "13'"
+   "minute": "21'"
   },
   {
    "league": "Serie B",
@@ -2744,7 +2744,7 @@
    "kickoff": "2026-11-29T16:15Z",
    "prio": 9,
    "live_score": "0-1",
-   "minute": "68'"
+   "minute": "76'"
   },
   {
    "league": "Pro League",
@@ -2764,7 +2764,7 @@
    "kickoff": "2026-11-29T17:30Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "3'"
+   "minute": "11'"
   },
   {
    "league": "Super Lig",
@@ -2784,7 +2784,7 @@
    "kickoff": "2026-11-29T16:00Z",
    "prio": 9,
    "live_score": "2-0",
-   "minute": "80'"
+   "minute": "88'"
   },
   {
    "league": "Super League (GRE)",
@@ -2804,7 +2804,7 @@
    "kickoff": "2026-11-29T17:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "38'"
+   "minute": "45'+2'"
   },
   {
    "league": "Bundesliga (AUT)",
@@ -2824,7 +2824,7 @@
    "kickoff": "2026-11-29T16:00Z",
    "prio": 9,
    "live_score": "1-1",
-   "minute": "84'"
+   "minute": "90'+2'"
   },
   {
    "league": "Superliga (DEN)",
@@ -2844,7 +2844,7 @@
    "kickoff": "2026-11-29T17:00Z",
    "prio": 9,
    "live_score": "0-1",
-   "minute": "43'"
+   "minute": "HT"
   },
   {
    "league": "Bundesliga",
