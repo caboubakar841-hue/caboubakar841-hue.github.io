@@ -1,7 +1,7 @@
 {
- "date": "2026-11-29 03:51 UTC",
+ "date": "2026-11-29 04:00 UTC",
  "version": "V17",
- "ts": "2026-11-29T03:51:38.073062+00:00",
+ "ts": "2026-11-29T04:00:03.900582+00:00",
  "stats": {
   "n": 716,
   "n_avant": 368,
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:700~e:401879227\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 5 s"
+  "Durée du run : 6 s"
  ],
  "tickets": [
   {
@@ -2607,6 +2607,26 @@
  ],
  "matches": [
   {
+   "league": "MLS",
+   "home": "Portland Timbers",
+   "away": "FC Dallas",
+   "status": "live",
+   "conf": 73,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "1-2 (9%) · 2-1 (6%)",
+   "double_chance": "12 73%",
+   "corner": "N/D",
+   "over": "Over 2.5 67%",
+   "btts": "BTTS OUI 70%",
+   "analyse": "2026-11-29 | Buts attendus Portland Timbers 1.8 - FC Dallas 1.8 | 1/N/2 : 31/27/43% | base sur 17 et 17 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (8 confrontations) : Portland Timbers 1V · 3N · FC Dallas 4V (scores : 2-2 x2, 1-0, 2-3)  ||  Portland Timbers : repos 7 j | prochains : FC Dallas (MLS, 4 j)  ||  FC Dallas : repos 7 j | prochains : Portland Timbers (MLS, 4 j)",
+   "day": "2026-11-29",
+   "kickoff": "2026-11-29T04:00Z",
+   "prio": 9,
+   "live_score": "0-0",
+   "minute": "4'"
+  },
+  {
    "league": "Mexican Liga de Expansión MX",
    "home": "Club Atlético La Paz",
    "away": "Club Atlético Morelia",
@@ -2624,7 +2644,7 @@
    "kickoff": "2026-11-29T03:00Z",
    "prio": 10,
    "live_score": "3-0",
-   "minute": "45'+2'"
+   "minute": "HT"
   },
   {
    "league": "Liga MX",
@@ -2644,7 +2664,7 @@
    "kickoff": "2026-11-29T03:10Z",
    "prio": 12,
    "live_score": "0-0",
-   "minute": "39'"
+   "minute": "45'+3'"
   },
   {
    "league": "Women's International Friendly",
@@ -2664,7 +2684,7 @@
    "kickoff": "2026-11-29T03:00Z",
    "prio": 13,
    "live_score": "2-0",
-   "minute": "40'"
+   "minute": "HT"
   },
   {
    "league": "Serie A",
@@ -3027,24 +3047,6 @@
    "prio": 3
   },
   {
-   "league": "MLS",
-   "home": "Portland Timbers",
-   "away": "FC Dallas",
-   "status": "today",
-   "conf": 73,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "1-2 (9%) · 2-1 (6%)",
-   "double_chance": "12 73%",
-   "corner": "N/D",
-   "over": "Over 2.5 67%",
-   "btts": "BTTS OUI 70%",
-   "analyse": "2026-11-29 | Buts attendus Portland Timbers 1.8 - FC Dallas 1.8 | 1/N/2 : 31/27/43% | base sur 17 et 17 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (8 confrontations) : Portland Timbers 1V · 3N · FC Dallas 4V (scores : 2-2 x2, 1-0, 2-3)  ||  Portland Timbers : repos 7 j | prochains : FC Dallas (MLS, 4 j)  ||  FC Dallas : repos 7 j | prochains : Portland Timbers (MLS, 4 j)",
-   "day": "2026-11-29",
-   "kickoff": "2026-11-29T04:00Z",
-   "prio": 9
-  },
-  {
    "league": "Super Lig",
    "home": "Çorum FK",
    "away": "Kocaelispor",
@@ -3385,6 +3387,44 @@
    "day": "2026-11-29",
    "kickoff": "2026-11-29T15:00Z",
    "prio": 9
+  },
+  {
+   "league": "Super League (GRE)",
+   "home": "Atromitos",
+   "away": "Panathinaikos",
+   "status": "today",
+   "conf": 80,
+   "victoire": "Serré : Nul ou Panathinaikos",
+   "score_exact": "0-1 (16%) · 0-0 (13%)",
+   "double_chance": "X2 80%",
+   "corner": "N/D",
+   "over": "Under 2.5 65%",
+   "btts": "BTTS NON 59%",
+   "analyse": "2026-11-29 | Buts attendus Atromitos 0.8 - Panathinaikos 1.3 | 1/N/2 : 20/31/49% | base sur 10 et 11 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (8 confrontations) : Atromitos 1V · 3N · Panathinaikos 4V (scores : 0-2 x2, 1-1 x2, 0-5)  ||  Atromitos : 12e/14 (7 pts en 10 m.) | repos 7 j | prochains : Panetolikos (Super League (GRE), 8 j)  ||  Panathinaikos : 1e/14 (30 pts en 11 m.) | repos 3 j | prochains : Aris (Super League (GRE), 7 j), SC Freiburg (Conference League, 11 j)",
+   "day": "2026-11-29",
+   "kickoff": "2026-11-29T15:00Z",
+   "prio": 9
+  },
+  {
+   "league": "Honduran Liga Nacional",
+   "home": "CA Independiente Siguatepeque",
+   "away": "Platense",
+   "status": "finished",
+   "conf": 76,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "1-2 (8%) · 2-1 (8%)",
+   "double_chance": "12 76%",
+   "corner": "N/D",
+   "over": "Over 2.5 60%",
+   "btts": "BTTS OUI 62%",
+   "analyse": "Resultat 2-2 | 1X2 RATE | DC RATE | O/U OK | BTTS OK | Score RATE | pronostic fige avant match",
+   "contexte": "⚠️ Peu ou pas de données pour : CA Independiente Siguatepeque (estimation neutre, très incertaine). CA Independiente Siguatepeque  ||  Platense : repos 22 j",
+   "day": "2026-11-29",
+   "kickoff": "2026-11-29T02:00Z",
+   "prio": 13,
+   "live_score": "2-2",
+   "minute": "FT"
   },
   {
    "league": "MLS",
@@ -4164,26 +4204,6 @@
    "kickoff": "2026-11-28T19:30Z",
    "prio": 9,
    "live_score": "3-2",
-   "minute": "FT"
-  },
-  {
-   "league": "Liga Bolivie",
-   "home": "GV San José",
-   "away": "Real Potosí",
-   "status": "finished",
-   "conf": 73,
-   "victoire": "Serré : Nul ou Real Potosí",
-   "score_exact": "0-1 (13%) · 0-0 (10%)",
-   "double_chance": "X2 73%",
-   "corner": "N/D",
-   "over": "Under 2.5 59%",
-   "btts": "BTTS NON 54%",
-   "analyse": "Resultat 2-3 | 1X2 OK | DC OK | O/U RATE | BTTS RATE | Score RATE | pronostic fige avant match",
-   "contexte": "Face-à-face (1 confrontation) : GV San José 0V · 1N · Real Potosí 0V (scores : 0-0) - trop peu pour influer  ||  GV San José : repos 5 j | prochains : San Antonio Bulo Bulo (Liga Bolivie, 5 j), Always Ready (Liga Bolivie, 8 j)  ||  Real Potosí : repos 6 j | prochains : Universitario de Vinto (Liga Bolivie, 3 j), Blooming (Liga Bolivie, 9 j)",
-   "day": "2026-11-28",
-   "kickoff": "2026-11-28T19:00Z",
-   "prio": 12,
-   "live_score": "2-3",
    "minute": "FT"
   }
  ]
