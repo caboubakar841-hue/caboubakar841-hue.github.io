@@ -1,31 +1,31 @@
 {
- "date": "2026-11-29 18:49 UTC",
+ "date": "2026-11-29 18:58 UTC",
  "version": "V17",
- "ts": "2026-11-29T18:49:58.586227+00:00",
+ "ts": "2026-11-29T18:58:26.771627+00:00",
  "stats": {
-  "n": 769,
-  "n_avant": 419,
+  "n": 771,
+  "n_avant": 421,
   "dc": 78,
   "over": 54,
   "btts": 55,
   "score": 18,
   "1x2": 61,
-  "n_fav": 360,
+  "n_fav": 361,
   "serre": 72,
-  "n_serre": 409,
+  "n_serre": 410,
   "base_dom": 46,
   "n_euro": 21,
   "dc_euro": 86,
-  "n_ctx": 257,
-  "brier_ctx": 0.615,
-  "brier_base": 0.619,
-  "n_h2h": 225,
-  "brier_h2h": 0.611,
-  "brier_noh2h": 0.616
+  "n_ctx": 259,
+  "brier_ctx": 0.613,
+  "brier_base": 0.617,
+  "n_h2h": 227,
+  "brier_h2h": 0.608,
+  "brier_noh2h": 0.613
  },
  "diag": [
   "Compétitions suivies : 83 dont 7 découvertes automatiquement",
-  "Matchs trouvés aujourd'hui par compétition : bra.1 6, chi.1 6, par.1 3, bol.1 3, esp.1 2, esp.2 2, ita.1 2, por.1 2, bel.1 2, gre.1 2, arg.1 2, ita.2 1",
+  "Matchs trouvés aujourd'hui par compétition : bra.1 6, chi.1 6, par.1 3, bol.1 3, esp.1 2, esp.2 2, por.1 2, bel.1 2, gre.1 2, arg.1 2, ita.1 1, ita.2 1",
   "Matchs ignorés car illisibles : 0",
   "Matchs sans données masqués (remplacés par d'autres) : 138",
   "Matchs africains affichés (à venir / live) : 1",
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:700~e:401879227\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 4 s"
+  "Durée du run : 15 s"
  ],
  "tickets": [
   {
@@ -198,8 +198,8 @@
        "pick": "Over 1.5 buts",
        "code": "O15",
        "p": 94,
-       "ok": null,
-       "score": null
+       "ok": true,
+       "score": "4-0"
       },
       {
        "id": "401883103",
@@ -225,7 +225,7 @@
       }
      ],
      "combined": 70.0,
-     "status": "en cours"
+     "status": "gagné"
     }
    ]
   },
@@ -2624,27 +2624,7 @@
    "kickoff": "2026-11-29T17:30Z",
    "prio": 3,
    "live_score": "1-2",
-   "minute": "59'"
-  },
-  {
-   "league": "Serie A",
-   "home": "AS Roma",
-   "away": "Monza",
-   "status": "live",
-   "conf": 77,
-   "victoire": "Victoire AS Roma",
-   "score_exact": "3-1 (8%) · 2-1 (7%)",
-   "double_chance": "1X 93%",
-   "corner": "N/D",
-   "over": "Over 2.5 81%",
-   "btts": "BTTS OUI 66%",
-   "analyse": "2026-11-29 | Buts attendus AS Roma 3.4 - Monza 1.1 | 1/N/2 : 77/17/7% | base sur 12 et 12 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (6 confrontations) : AS Roma 4V · 2N · Monza 0V (scores : 1-1 x2, 3-0, 1-0)  ||  AS Roma : 3e/20 (30 pts en 12 m.) | repos 4 j | prochains : Bologna (Serie A, 5 j), Sporting CP (Ligue des champions, 9 j), Lazio (Serie A, 14 j)  ||  Monza : 14e/20 (10 pts en 12 m.) | repos 6 j | prochains : Como (Serie A, 6 j)",
-   "day": "2026-11-29",
-   "kickoff": "2026-11-29T17:00Z",
-   "prio": 3,
-   "live_score": "3-0",
-   "minute": "89'"
+   "minute": "68'"
   },
   {
    "league": "Bundesliga",
@@ -2664,7 +2644,7 @@
    "kickoff": "2026-11-29T18:30Z",
    "prio": 3,
    "live_score": "1-0",
-   "minute": "20'"
+   "minute": "28'"
   },
   {
    "league": "La Liga 2",
@@ -2684,7 +2664,7 @@
    "kickoff": "2026-11-29T17:30Z",
    "prio": 9,
    "live_score": "1-2",
-   "minute": "58'"
+   "minute": "67'"
   },
   {
    "league": "Serie B",
@@ -2704,7 +2684,7 @@
    "kickoff": "2026-11-29T18:30Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "16'"
+   "minute": "25'"
   },
   {
    "league": "Liga Portugal",
@@ -2743,8 +2723,8 @@
    "day": "2026-11-29",
    "kickoff": "2026-11-29T17:30Z",
    "prio": 9,
-   "live_score": "1-0",
-   "minute": "HT"
+   "live_score": "2-0",
+   "minute": "50'"
   },
   {
    "league": "Pro League",
@@ -2764,7 +2744,7 @@
    "kickoff": "2026-11-29T18:15Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "32'"
+   "minute": "41'"
   },
   {
    "league": "Super League (GRE)",
@@ -2784,27 +2764,7 @@
    "kickoff": "2026-11-29T17:00Z",
    "prio": 9,
    "live_score": "0-2",
-   "minute": "81'"
-  },
-  {
-   "league": "Superliga (DEN)",
-   "home": "Silkeborg IF",
-   "away": "AGF",
-   "status": "live",
-   "conf": 70,
-   "victoire": "Serré : Nul ou AGF",
-   "score_exact": "1-2 (8%) · 2-2 (8%)",
-   "double_chance": "X2 70%",
-   "corner": "N/D",
-   "over": "Over 2.5 52%",
-   "btts": "BTTS OUI 60%",
-   "analyse": "2026-11-29 | Buts attendus Silkeborg IF 1.4 - AGF 1.4 | 1/N/2 : 30/32/38% | base sur 12 et 12 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (8 confrontations) : Silkeborg IF 1V · 4N · AGF 3V (scores : 2-2 x2, 1-1 x2, 0-1)  ||  Silkeborg IF : 9e/12 (11 pts en 12 m.) | repos 7 j | prochains : FC Midtjylland (Superliga (DEN), 7 j)  ||  AGF : 7e/12 (16 pts en 12 m.) | repos 3 j | prochains : Randers FC (Superliga (DEN), 6 j), FC Twente (Conference League, 11 j)",
-   "day": "2026-11-29",
-   "kickoff": "2026-11-29T17:00Z",
-   "prio": 9,
-   "live_score": "0-3",
-   "minute": "90'+3'"
+   "minute": "90'"
   },
   {
    "league": "Serie A",
@@ -3503,7 +3463,7 @@
    "over": "Over 2.5 63%",
    "btts": "BTTS OUI 64%",
    "analyse": "2026-11-30 | Buts attendus Odense Boldklub 1.4 - FC Nordsjælland 1.8 | 1/N/2 : 30/24/46% | base sur 12 et 13 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (7 confrontations) : Odense Boldklub 2V · 2N · FC Nordsjælland 3V (scores : 0-2, 2-4, 1-0)  ||  Odense Boldklub : 6e/12 (17 pts en 12 m.) | repos 8 j | prochains : Brøndby IF (Superliga (DEN), 6 j)  ||  FC Nordsjælland : 4e/12 (22 pts en 13 m.) | repos 4 j | prochains : Lyngby Boldklub (Superliga (DEN), 6 j), Hajduk Split (Conference League, 10 j)",
+   "contexte": "Face-à-face (7 confrontations) : Odense Boldklub 2V · 2N · FC Nordsjælland 3V (scores : 0-2, 2-4, 1-0)  ||  Odense Boldklub : 7e/12 (17 pts en 12 m.) | repos 8 j | prochains : Brøndby IF (Superliga (DEN), 6 j)  ||  FC Nordsjælland : 4e/12 (22 pts en 13 m.) | repos 4 j | prochains : Lyngby Boldklub (Superliga (DEN), 6 j), Hajduk Split (Conference League, 10 j)",
    "day": "2026-11-30",
    "kickoff": "2026-11-30T18:00Z",
    "prio": 9
@@ -3525,6 +3485,46 @@
    "day": "2026-11-30",
    "kickoff": "2026-11-30T19:30Z",
    "prio": 9
+  },
+  {
+   "league": "Serie A",
+   "home": "AS Roma",
+   "away": "Monza",
+   "status": "finished",
+   "conf": 77,
+   "victoire": "Victoire AS Roma",
+   "score_exact": "3-1 (8%) · 2-1 (7%)",
+   "double_chance": "1X 93%",
+   "corner": "N/D",
+   "over": "Over 2.5 81%",
+   "btts": "BTTS OUI 66%",
+   "analyse": "Resultat 4-0 | 1X2 OK | DC OK | O/U OK | BTTS RATE | Score RATE | pronostic fige avant match",
+   "contexte": "Face-à-face (6 confrontations) : AS Roma 4V · 2N · Monza 0V (scores : 1-1 x2, 3-0, 1-0)  ||  AS Roma : 3e/20 (30 pts en 12 m.) | repos 4 j | prochains : Bologna (Serie A, 5 j), Sporting CP (Ligue des champions, 9 j), Lazio (Serie A, 14 j)  ||  Monza : 14e/20 (10 pts en 12 m.) | repos 6 j | prochains : Como (Serie A, 6 j)",
+   "day": "2026-11-29",
+   "kickoff": "2026-11-29T17:00Z",
+   "prio": 3,
+   "live_score": "4-0",
+   "minute": "FT"
+  },
+  {
+   "league": "Superliga (DEN)",
+   "home": "Silkeborg IF",
+   "away": "AGF",
+   "status": "finished",
+   "conf": 70,
+   "victoire": "Serré : Nul ou AGF",
+   "score_exact": "1-2 (8%) · 2-2 (8%)",
+   "double_chance": "X2 70%",
+   "corner": "N/D",
+   "over": "Over 2.5 52%",
+   "btts": "BTTS OUI 60%",
+   "analyse": "Resultat 0-3 | 1X2 OK | DC OK | O/U OK | BTTS RATE | Score RATE | pronostic fige avant match",
+   "contexte": "Face-à-face (8 confrontations) : Silkeborg IF 1V · 4N · AGF 3V (scores : 2-2 x2, 1-1 x2, 0-1)  ||  Silkeborg IF : 9e/12 (11 pts en 12 m.) | repos 7 j | prochains : FC Midtjylland (Superliga (DEN), 7 j)  ||  AGF : 7e/12 (16 pts en 12 m.) | repos 3 j | prochains : Randers FC (Superliga (DEN), 6 j), FC Twente (Conference League, 11 j)",
+   "day": "2026-11-29",
+   "kickoff": "2026-11-29T17:00Z",
+   "prio": 9,
+   "live_score": "0-3",
+   "minute": "FT"
   },
   {
    "league": "Premier League",
@@ -4284,46 +4284,6 @@
    "kickoff": "2026-11-29T12:30Z",
    "prio": 9,
    "live_score": "2-1",
-   "minute": "FT"
-  },
-  {
-   "league": "2. Bundesliga",
-   "home": "SpVgg Greuther Fürth",
-   "away": "Arminia Bielefeld",
-   "status": "finished",
-   "conf": 51,
-   "victoire": "Victoire SpVgg Greuther Fürth",
-   "score_exact": "2-1 (10%) · 3-1 (6%)",
-   "double_chance": "12 76%",
-   "corner": "N/D",
-   "over": "Over 2.5 56%",
-   "btts": "BTTS OUI 58%",
-   "analyse": "Resultat 0-0 | 1X2 RATE | DC RATE | O/U RATE | BTTS RATE | Score RATE | pronostic fige avant match",
-   "contexte": "Face-à-face (4 confrontations) : SpVgg Greuther Fürth 3V · 1N · Arminia Bielefeld 0V (scores : 1-0, 1-1, 3-1)  ||  SpVgg Greuther Fürth : 13e/18 (11 pts en 10 m.) | repos 8 j | prochains : Kaiserslautern (2. Bundesliga, 6 j), VfL Wolfsburg (2. Bundesliga, 14 j)  ||  Arminia Bielefeld : 7e/18 (17 pts en 11 m.) | repos 9 j | prochains : Dynamo Dresden (2. Bundesliga, 5 j), Kaiserslautern (2. Bundesliga, 12 j)",
-   "day": "2026-11-29",
-   "kickoff": "2026-11-29T12:30Z",
-   "prio": 9,
-   "live_score": "0-0",
-   "minute": "FT"
-  },
-  {
-   "league": "2. Bundesliga",
-   "home": "TSV Eintracht Braunschweig",
-   "away": "VfL Wolfsburg",
-   "status": "finished",
-   "conf": 78,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "1-2 (9%) · 2-1 (7%)",
-   "double_chance": "12 78%",
-   "corner": "N/D",
-   "over": "Over 2.5 70%",
-   "btts": "BTTS OUI 70%",
-   "analyse": "Resultat 1-1 | 1X2 RATE | DC RATE | O/U RATE | BTTS OK | Score RATE | pronostic fige avant match",
-   "contexte": "TSV Eintracht Braunschweig : 14e/18 (11 pts en 10 m.) | repos 8 j | prochains : SV Darmstadt 98 (2. Bundesliga, 7 j), Karlsruher SC (2. Bundesliga, 13 j)  ||  VfL Wolfsburg : 2e/18 (21 pts en 11 m.) | repos 8 j | prochains : 1. FC Magdeburg (2. Bundesliga, 7 j), SpVgg Greuther Fürth (2. Bundesliga, 14 j)",
-   "day": "2026-11-29",
-   "kickoff": "2026-11-29T12:30Z",
-   "prio": 9,
-   "live_score": "1-1",
    "minute": "FT"
   }
  ]
