@@ -1,40 +1,40 @@
 {
- "date": "2026-11-29 20:05 UTC",
+ "date": "2026-11-29 20:13 UTC",
  "version": "V17",
- "ts": "2026-11-29T20:05:06.744812+00:00",
+ "ts": "2026-11-29T20:13:25.266741+00:00",
  "stats": {
-  "n": 776,
-  "n_avant": 426,
+  "n": 778,
+  "n_avant": 427,
   "dc": 79,
   "over": 54,
   "btts": 55,
-  "score": 18,
+  "score": 17,
   "1x2": 61,
-  "n_fav": 362,
+  "n_fav": 364,
   "serre": 73,
   "n_serre": 414,
-  "base_dom": 45,
+  "base_dom": 46,
   "n_euro": 21,
   "dc_euro": 86,
-  "n_ctx": 264,
-  "brier_ctx": 0.611,
-  "brier_base": 0.616,
-  "n_h2h": 232,
-  "brier_h2h": 0.607,
-  "brier_noh2h": 0.613
+  "n_ctx": 265,
+  "brier_ctx": 0.61,
+  "brier_base": 0.615,
+  "n_h2h": 233,
+  "brier_h2h": 0.606,
+  "brier_noh2h": 0.611
  },
  "diag": [
   "Compétitions suivies : 83 dont 7 découvertes automatiquement",
   "Matchs trouvés aujourd'hui par compétition : bra.1 6, chi.1 6, par.1 3, bol.1 3, arg.1 2, esp.1 1, esp.2 1, ita.1 1, ita.2 1, ger.1 1, fra.1 1, ned.1 1",
   "Matchs ignorés car illisibles : 0",
   "Matchs sans données masqués (remplacés par d'autres) : 138",
-  "Matchs africains affichés (à venir / live) : 2",
-  "Matchs ajoutés par le filet « tous les matchs ESPN » : 76",
+  "Matchs africains affichés (à venir / live) : 3",
+  "Matchs ajoutés par le filet « tous les matchs ESPN » : 74",
   "Cartes à venir affichées : 40 (jours : 2026-11-29, 2026-11-30, 2026-12-01)",
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:700~e:401879227\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 3 s"
+  "Durée du run : 6 s"
  ],
  "tickets": [
   {
@@ -2623,8 +2623,8 @@
    "day": "2026-11-29",
    "kickoff": "2026-11-29T20:00Z",
    "prio": 3,
-   "live_score": "0-0",
-   "minute": "1'"
+   "live_score": "0-1",
+   "minute": "9'"
   },
   {
    "league": "Serie A",
@@ -2644,7 +2644,7 @@
    "kickoff": "2026-11-29T19:45Z",
    "prio": 3,
    "live_score": "0-0",
-   "minute": "18'"
+   "minute": "26'"
   },
   {
    "league": "Bundesliga",
@@ -2663,8 +2663,8 @@
    "day": "2026-11-29",
    "kickoff": "2026-11-29T18:30Z",
    "prio": 3,
-   "live_score": "1-1",
-   "minute": "74'"
+   "live_score": "1-2",
+   "minute": "83'"
   },
   {
    "league": "Ligue 1",
@@ -2683,8 +2683,8 @@
    "day": "2026-11-29",
    "kickoff": "2026-11-29T19:45Z",
    "prio": 3,
-   "live_score": "1-0",
-   "minute": "20'"
+   "live_score": "1-1",
+   "minute": "28'"
   },
   {
    "league": "La Liga 2",
@@ -2704,7 +2704,7 @@
    "kickoff": "2026-11-29T20:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "4'"
+   "minute": "12'"
   },
   {
    "league": "Serie B",
@@ -2724,7 +2724,7 @@
    "kickoff": "2026-11-29T18:30Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "73'"
+   "minute": "82'"
   },
   {
    "league": "Eredivisie",
@@ -2744,27 +2744,7 @@
    "kickoff": "2026-11-29T19:00Z",
    "prio": 9,
    "live_score": "0-1",
-   "minute": "HT"
-  },
-  {
-   "league": "Pro League",
-   "home": "Union St.-Gilloise",
-   "away": "KAA Gent",
-   "status": "live",
-   "conf": 55,
-   "victoire": "Victoire Union St.-Gilloise",
-   "score_exact": "1-0 (13%) · 2-0 (11%)",
-   "double_chance": "1X 86%",
-   "corner": "N/D",
-   "over": "Under 2.5 55%",
-   "btts": "BTTS NON 51%",
-   "analyse": "2026-11-29 | Buts attendus Union St.-Gilloise 1.7 - KAA Gent 0.9 | 1/N/2 : 55/31/14% | base sur 10 et 11 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (8 confrontations) : Union St.-Gilloise 4V · 4N · KAA Gent 0V (scores : 0-0 x3, 3-1 x2, 3-0)  ||  Union St.-Gilloise : 1e/18 (28 pts en 10 m.) | repos 3 j | prochains : Lyon (Ligue Europa, 11 j), KV Mechelen (Pro League, 14 j)  ||  KAA Gent : 4e/18 (25 pts en 11 m.) | repos 3 j | prochains : FC Thun (Conference League, 11 j), Sint-Truidense (Pro League, 14 j)",
-   "day": "2026-11-29",
-   "kickoff": "2026-11-29T18:15Z",
-   "prio": 9,
-   "live_score": "3-1",
-   "minute": "87'"
+   "minute": "52'"
   },
   {
    "league": "Super League (GRE)",
@@ -2784,7 +2764,7 @@
    "kickoff": "2026-11-29T19:00Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "HT"
+   "minute": "53'"
   },
   {
    "league": "Brasileirao",
@@ -2824,7 +2804,7 @@
    "kickoff": "2026-11-29T19:00Z",
    "prio": 9,
    "live_score": "1-1",
-   "minute": "HT"
+   "minute": "49'"
   },
   {
    "league": "Liga Argentina",
@@ -2844,7 +2824,7 @@
    "kickoff": "2026-11-29T20:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "4'"
+   "minute": "12'"
   },
   {
    "league": "Liga Bolivie",
@@ -2863,8 +2843,8 @@
    "day": "2026-11-29",
    "kickoff": "2026-11-29T19:00Z",
    "prio": 12,
-   "live_score": "0-1",
-   "minute": "46'"
+   "live_score": "1-1",
+   "minute": "54'"
   },
   {
    "league": "Liga Perou",
@@ -2884,7 +2864,7 @@
    "kickoff": "2026-11-29T20:00Z",
    "prio": 12,
    "live_score": "0-0",
-   "minute": "3'"
+   "minute": "11'"
   },
   {
    "league": "Liga Portugal",
@@ -3227,24 +3207,6 @@
    "day": "2026-11-29",
    "kickoff": "2026-11-29T23:30Z",
    "prio": 12
-  },
-  {
-   "league": "Women's International Friendly",
-   "home": "Malta",
-   "away": "Kosovo",
-   "status": "today",
-   "conf": 53,
-   "victoire": "Victoire Malta",
-   "score_exact": "1-0 (15%) · 2-0 (11%)",
-   "double_chance": "1X 80%",
-   "corner": "N/D",
-   "over": "Under 2.5 60%",
-   "btts": "BTTS NON 58%",
-   "analyse": "2026-11-29 | Buts attendus Malta 1.5 - Kosovo 0.8 | 1/N/2 : 53/27/20% | base sur 6 et 6 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Malta : repos 13 j  ||  Kosovo : repos 12 j",
-   "day": "2026-11-29",
-   "kickoff": "2026-11-29T18:00Z",
-   "prio": 13
   },
   {
    "league": "Women's International Friendly",
@@ -3607,6 +3569,44 @@
    "prio": -1
   },
   {
+   "league": "Women's International Friendly",
+   "home": "Ivory Coast",
+   "away": "Senegal",
+   "status": "today",
+   "conf": 74,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "1-2 (8%) · 2-1 (8%)",
+   "double_chance": "12 74%",
+   "corner": "N/D",
+   "over": "Under 2.5 52%",
+   "btts": "BTTS OUI 53%",
+   "analyse": "2026-12-01 | Buts attendus Ivory Coast 1.3 - Senegal 1.4 | 1/N/2 : 35/26/39% | base sur 1 et 1 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Ivory Coast : repos 59 j  ||  Senegal : repos 58 j",
+   "day": "2026-12-01",
+   "kickoff": "2026-12-01T16:00Z",
+   "prio": -1
+  },
+  {
+   "league": "Pro League",
+   "home": "Union St.-Gilloise",
+   "away": "KAA Gent",
+   "status": "finished",
+   "conf": 55,
+   "victoire": "Victoire Union St.-Gilloise",
+   "score_exact": "1-0 (13%) · 2-0 (11%)",
+   "double_chance": "1X 86%",
+   "corner": "N/D",
+   "over": "Under 2.5 55%",
+   "btts": "BTTS NON 51%",
+   "analyse": "Resultat 3-1 | 1X2 OK | DC OK | O/U RATE | BTTS RATE | Score RATE | pronostic fige avant match",
+   "contexte": "Face-à-face (8 confrontations) : Union St.-Gilloise 4V · 4N · KAA Gent 0V (scores : 0-0 x3, 3-1 x2, 3-0)  ||  Union St.-Gilloise : 1e/18 (28 pts en 10 m.) | repos 3 j | prochains : Lyon (Ligue Europa, 11 j), KV Mechelen (Pro League, 14 j)  ||  KAA Gent : 4e/18 (25 pts en 11 m.) | repos 3 j | prochains : FC Thun (Conference League, 11 j), Sint-Truidense (Pro League, 14 j)",
+   "day": "2026-11-29",
+   "kickoff": "2026-11-29T18:15Z",
+   "prio": 9,
+   "live_score": "3-1",
+   "minute": "FT"
+  },
+  {
    "league": "Liga Portugal",
    "home": "Gil Vicente",
    "away": "Estoril",
@@ -3624,6 +3624,26 @@
    "kickoff": "2026-11-29T18:00Z",
    "prio": 9,
    "live_score": "4-1",
+   "minute": "FT"
+  },
+  {
+   "league": "Women's International Friendly",
+   "home": "Malta",
+   "away": "Kosovo",
+   "status": "finished",
+   "conf": 53,
+   "victoire": "Victoire Malta",
+   "score_exact": "1-0 (15%) · 2-0 (11%)",
+   "double_chance": "1X 80%",
+   "corner": "N/D",
+   "over": "Under 2.5 60%",
+   "btts": "BTTS NON 58%",
+   "analyse": "Resultat 2-2 | 1X2 RATE | DC OK | O/U RATE | BTTS RATE | Score RATE | calcule apres coup, sans voir le match",
+   "contexte": "",
+   "day": "2026-11-29",
+   "kickoff": "2026-11-29T18:00Z",
+   "prio": 13,
+   "live_score": "2-2",
    "minute": "FT"
   },
   {
@@ -4364,46 +4384,6 @@
    "kickoff": "2026-11-29T13:00Z",
    "prio": 3,
    "live_score": "1-1",
-   "minute": "FT"
-  },
-  {
-   "league": "La Liga 2",
-   "home": "Granada",
-   "away": "Ceuta",
-   "status": "finished",
-   "conf": 78,
-   "victoire": "Victoire Granada",
-   "score_exact": "3-0 (11%) · 4-0 (7%)",
-   "double_chance": "1X 92%",
-   "corner": "N/D",
-   "over": "Over 2.5 64%",
-   "btts": "BTTS NON 53%",
-   "analyse": "Resultat 3-1 | 1X2 OK | DC OK | O/U OK | BTTS RATE | Score RATE | pronostic fige avant match",
-   "contexte": "Face-à-face (2 confrontations) : Granada 0V · 1N · Ceuta 1V (scores : 1-1, 1-2) - trop peu pour influer  ||  Granada : 6e/22 (26 pts en 13 m.) | repos 8 j | prochains : Almería (Coupe du Roi, 3 j), Sporting Gijón (La Liga 2, 7 j), Tenerife (La Liga 2, 10 j)  ||  Ceuta : 22e/22 (5 pts en 14 m.) | repos 6 j | prochains : Cádiz (Coupe du Roi, 3 j), Albacete (La Liga 2, 7 j), Leganés (La Liga 2, 13 j)",
-   "day": "2026-11-29",
-   "kickoff": "2026-11-29T13:00Z",
-   "prio": 9,
-   "live_score": "3-1",
-   "minute": "FT"
-  },
-  {
-   "league": "Super Lig",
-   "home": "Eyupspor",
-   "away": "Istanbul Basaksehir",
-   "status": "finished",
-   "conf": 69,
-   "victoire": "Victoire Istanbul Basaksehir",
-   "score_exact": "0-3 (9%) · 0-4 (5%)",
-   "double_chance": "X2 91%",
-   "corner": "N/D",
-   "over": "Over 2.5 55%",
-   "btts": "BTTS NON 52%",
-   "analyse": "Resultat 1-5 | 1X2 OK | DC OK | O/U OK | BTTS RATE | Score RATE | pronostic fige avant match",
-   "contexte": "Face-à-face (4 confrontations) : Eyupspor 0V · 2N · Istanbul Basaksehir 2V (scores : 1-1, 1-3, 0-0)  ||  Eyupspor : 18e/18 (3 pts en 12 m.) | repos 7 j | prochains : Genclerbirligi (Super Lig, 7 j), Galatasaray (Super Lig, 13 j)  ||  Istanbul Basaksehir : 8e/18 (20 pts en 12 m.) | repos 6 j | prochains : Fenerbahce (Super Lig, 6 j), Caykur Rizespor (Super Lig, 14 j)",
-   "day": "2026-11-29",
-   "kickoff": "2026-11-29T13:00Z",
-   "prio": 9,
-   "live_score": "1-5",
    "minute": "FT"
   }
  ]
