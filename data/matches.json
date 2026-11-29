@@ -1,7 +1,7 @@
 {
- "date": "2026-11-29 19:31 UTC",
+ "date": "2026-11-29 19:40 UTC",
  "version": "V17",
- "ts": "2026-11-29T19:31:49.292206+00:00",
+ "ts": "2026-11-29T19:40:06.161022+00:00",
  "stats": {
   "n": 774,
   "n_avant": 424,
@@ -2624,7 +2624,7 @@
    "kickoff": "2026-11-29T18:30Z",
    "prio": 3,
    "live_score": "1-0",
-   "minute": "HT"
+   "minute": "49'"
   },
   {
    "league": "Serie B",
@@ -2644,7 +2644,7 @@
    "kickoff": "2026-11-29T18:30Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "HT"
+   "minute": "48'"
   },
   {
    "league": "Eredivisie",
@@ -2664,7 +2664,7 @@
    "kickoff": "2026-11-29T19:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "28'"
+   "minute": "37'"
   },
   {
    "league": "Liga Portugal",
@@ -2683,8 +2683,8 @@
    "day": "2026-11-29",
    "kickoff": "2026-11-29T18:00Z",
    "prio": 9,
-   "live_score": "3-1",
-   "minute": "74'"
+   "live_score": "4-1",
+   "minute": "82'"
   },
   {
    "league": "Pro League",
@@ -2704,7 +2704,7 @@
    "kickoff": "2026-11-29T17:30Z",
    "prio": 9,
    "live_score": "3-1",
-   "minute": "84'"
+   "minute": "90'+2'"
   },
   {
    "league": "Pro League",
@@ -2724,7 +2724,7 @@
    "kickoff": "2026-11-29T18:15Z",
    "prio": 9,
    "live_score": "2-0",
-   "minute": "54'"
+   "minute": "62'"
   },
   {
    "league": "Super League (GRE)",
@@ -2744,7 +2744,7 @@
    "kickoff": "2026-11-29T19:00Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "31'"
+   "minute": "39'"
   },
   {
    "league": "Brasileirao",
@@ -2764,7 +2764,7 @@
    "kickoff": "2026-11-29T19:00Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "29'"
+   "minute": "37'"
   },
   {
    "league": "Brasileirao",
@@ -2784,7 +2784,7 @@
    "kickoff": "2026-11-29T19:00Z",
    "prio": 9,
    "live_score": "0-1",
-   "minute": "30'"
+   "minute": "39'"
   },
   {
    "league": "Liga Bolivie",
@@ -2803,8 +2803,8 @@
    "day": "2026-11-29",
    "kickoff": "2026-11-29T19:00Z",
    "prio": 12,
-   "live_score": "0-0",
-   "minute": "31'"
+   "live_score": "0-1",
+   "minute": "40'"
   },
   {
    "league": "Serie A",
