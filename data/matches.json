@@ -1,40 +1,40 @@
 {
- "date": "2026-11-29 20:46 UTC",
+ "date": "2026-11-29 20:55 UTC",
  "version": "V17",
- "ts": "2026-11-29T20:46:43.047998+00:00",
+ "ts": "2026-11-29T20:55:01.736015+00:00",
  "stats": {
-  "n": 780,
-  "n_avant": 429,
+  "n": 781,
+  "n_avant": 430,
   "dc": 78,
   "over": 54,
   "btts": 55,
   "score": 17,
   "1x2": 60,
-  "n_fav": 366,
+  "n_fav": 367,
   "serre": 73,
   "n_serre": 414,
-  "base_dom": 46,
+  "base_dom": 45,
   "n_euro": 21,
   "dc_euro": 86,
-  "n_ctx": 266,
-  "brier_ctx": 0.612,
-  "brier_base": 0.616,
-  "n_h2h": 234,
-  "brier_h2h": 0.607,
-  "brier_noh2h": 0.613
+  "n_ctx": 267,
+  "brier_ctx": 0.61,
+  "brier_base": 0.615,
+  "n_h2h": 235,
+  "brier_h2h": 0.606,
+  "brier_noh2h": 0.611
  },
  "diag": [
   "Compétitions suivies : 83 dont 7 découvertes automatiquement",
-  "Matchs trouvés aujourd'hui par compétition : bra.1 6, chi.1 6, par.1 3, bol.1 3, arg.1 2, esp.1 1, esp.2 1, ita.1 1, fra.1 1, ned.1 1, por.1 1, gre.1 1",
+  "Matchs trouvés aujourd'hui par compétition : bra.1 6, chi.1 6, par.1 3, bol.1 3, arg.1 2, esp.1 1, esp.2 1, ita.1 1, fra.1 1, por.1 1, gre.1 1, col.1 1",
   "Matchs ignorés car illisibles : 0",
   "Matchs sans données masqués (remplacés par d'autres) : 138",
   "Matchs africains affichés (à venir / live) : 5",
-  "Matchs ajoutés par le filet « tous les matchs ESPN » : 74",
+  "Matchs ajoutés par le filet « tous les matchs ESPN » : 73",
   "Cartes à venir affichées : 40 (jours : 2026-11-29, 2026-11-30, 2026-12-01)",
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:700~e:401879227\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 6 s"
+  "Durée du run : 5 s"
  ],
  "tickets": [
   {
@@ -2624,7 +2624,7 @@
    "kickoff": "2026-11-29T20:00Z",
    "prio": 3,
    "live_score": "0-2",
-   "minute": "43'"
+   "minute": "HT"
   },
   {
    "league": "Serie A",
@@ -2644,7 +2644,7 @@
    "kickoff": "2026-11-29T19:45Z",
    "prio": 3,
    "live_score": "1-0",
-   "minute": "HT"
+   "minute": "51'"
   },
   {
    "league": "Ligue 1",
@@ -2664,7 +2664,7 @@
    "kickoff": "2026-11-29T19:45Z",
    "prio": 3,
    "live_score": "1-1",
-   "minute": "HT"
+   "minute": "50'"
   },
   {
    "league": "La Liga 2",
@@ -2684,27 +2684,7 @@
    "kickoff": "2026-11-29T20:00Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "45'+1'"
-  },
-  {
-   "league": "Eredivisie",
-   "home": "NEC Nijmegen",
-   "away": "FC Twente",
-   "status": "live",
-   "conf": 63,
-   "victoire": "Victoire FC Twente",
-   "score_exact": "1-2 (9%) · 1-3 (7%)",
-   "double_chance": "X2 86%",
-   "corner": "N/D",
-   "over": "Over 2.5 66%",
-   "btts": "BTTS OUI 61%",
-   "analyse": "2026-11-29 | Buts attendus NEC Nijmegen 1.0 - FC Twente 2.5 | 1/N/2 : 14/23/63% | base sur 11 et 12 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (8 confrontations) : NEC Nijmegen 1V · 3N · FC Twente 4V (scores : 3-3 x2, 0-4, 1-0)  ||  NEC Nijmegen : 14e/18 (11 pts en 11 m.) | repos 3 j | prochains : Sparta Rotterdam (Eredivisie, 6 j), Ararat-Armenia (Ligue Europa, 11 j), AZ Alkmaar (Eredivisie, 14 j)  ||  FC Twente : 2e/18 (27 pts en 12 m.) | repos 3 j | prochains : Go Ahead Eagles (Eredivisie, 7 j), AGF (Conference League, 11 j)",
-   "day": "2026-11-29",
-   "kickoff": "2026-11-29T19:00Z",
-   "prio": 9,
-   "live_score": "0-1",
-   "minute": "86'"
+   "minute": "HT"
   },
   {
    "league": "Liga Portugal",
@@ -2723,8 +2703,8 @@
    "day": "2026-11-29",
    "kickoff": "2026-11-29T20:30Z",
    "prio": 9,
-   "live_score": "1-0",
-   "minute": "14'"
+   "live_score": "2-0",
+   "minute": "23'"
   },
   {
    "league": "Super League (GRE)",
@@ -2744,7 +2724,7 @@
    "kickoff": "2026-11-29T19:00Z",
    "prio": 9,
    "live_score": "2-2",
-   "minute": "86'"
+   "minute": "90'+4'"
   },
   {
    "league": "Brasileirao",
@@ -2764,7 +2744,7 @@
    "kickoff": "2026-11-29T19:00Z",
    "prio": 9,
    "live_score": "2-2",
-   "minute": "79'"
+   "minute": "87'"
   },
   {
    "league": "Brasileirao",
@@ -2783,8 +2763,8 @@
    "day": "2026-11-29",
    "kickoff": "2026-11-29T19:00Z",
    "prio": 9,
-   "live_score": "1-2",
-   "minute": "81'"
+   "live_score": "1-3",
+   "minute": "90'"
   },
   {
    "league": "Liga Argentina",
@@ -2804,7 +2784,7 @@
    "kickoff": "2026-11-29T20:00Z",
    "prio": 9,
    "live_score": "1-1",
-   "minute": "45'"
+   "minute": "HT"
   },
   {
    "league": "Primera Paraguay",
@@ -2823,8 +2803,8 @@
    "day": "2026-11-29",
    "kickoff": "2026-11-29T20:30Z",
    "prio": 12,
-   "live_score": "0-0",
-   "minute": "16'"
+   "live_score": "0-1",
+   "minute": "24'"
   },
   {
    "league": "Liga Bolivie",
@@ -2844,7 +2824,7 @@
    "kickoff": "2026-11-29T19:00Z",
    "prio": 12,
    "live_score": "2-1",
-   "minute": "88'"
+   "minute": "90'+6'"
   },
   {
    "league": "Liga Perou",
@@ -2864,7 +2844,7 @@
    "kickoff": "2026-11-29T20:00Z",
    "prio": 12,
    "live_score": "0-0",
-   "minute": "44'"
+   "minute": "45'+8'"
   },
   {
    "league": "Brasileirao",
@@ -3585,6 +3565,26 @@
    "day": "2026-12-01",
    "kickoff": "2026-12-01T19:00Z",
    "prio": -1
+  },
+  {
+   "league": "Eredivisie",
+   "home": "NEC Nijmegen",
+   "away": "FC Twente",
+   "status": "finished",
+   "conf": 63,
+   "victoire": "Victoire FC Twente",
+   "score_exact": "1-2 (9%) · 1-3 (7%)",
+   "double_chance": "X2 86%",
+   "corner": "N/D",
+   "over": "Over 2.5 66%",
+   "btts": "BTTS OUI 61%",
+   "analyse": "Resultat 0-1 | 1X2 OK | DC OK | O/U RATE | BTTS RATE | Score RATE | pronostic fige avant match",
+   "contexte": "Face-à-face (8 confrontations) : NEC Nijmegen 1V · 3N · FC Twente 4V (scores : 3-3 x2, 0-4, 1-0)  ||  NEC Nijmegen : 14e/18 (11 pts en 11 m.) | repos 3 j | prochains : Sparta Rotterdam (Eredivisie, 6 j), Ararat-Armenia (Ligue Europa, 11 j), AZ Alkmaar (Eredivisie, 14 j)  ||  FC Twente : 2e/18 (27 pts en 12 m.) | repos 3 j | prochains : Go Ahead Eagles (Eredivisie, 7 j), AGF (Conference League, 11 j)",
+   "day": "2026-11-29",
+   "kickoff": "2026-11-29T19:00Z",
+   "prio": 9,
+   "live_score": "0-1",
+   "minute": "FT"
   },
   {
    "league": "Serie B",
@@ -4360,26 +4360,6 @@
    "btts": "BTTS OUI 61%",
    "analyse": "Resultat 1-2 | 1X2 OK | DC OK | O/U OK | BTTS OK | Score OK | pronostic fige avant match",
    "contexte": "Face-à-face (8 confrontations) : Fortuna Sittard 3V · 2N · Heerenveen 3V (scores : 1-2 x2, 2-0 x2, 0-3)  ||  Fortuna Sittard : 8e/18 (19 pts en 11 m.) | repos 7 j | prochains : PEC Zwolle (Eredivisie, 6 j), FC Utrecht (Eredivisie, 13 j)  ||  Heerenveen : 5e/18 (21 pts en 12 m.) | repos 8 j | prochains : SC Cambuur (Eredivisie, 7 j), Go Ahead Eagles (Eredivisie, 13 j)",
-   "day": "2026-11-29",
-   "kickoff": "2026-11-29T13:30Z",
-   "prio": 9,
-   "live_score": "1-2",
-   "minute": "FT"
-  },
-  {
-   "league": "Bundesliga (AUT)",
-   "home": "SK Sturm Graz",
-   "away": "WSG Swarovski Tirol",
-   "status": "finished",
-   "conf": 55,
-   "victoire": "Victoire SK Sturm Graz",
-   "score_exact": "2-1 (10%) · 3-1 (6%)",
-   "double_chance": "12 79%",
-   "corner": "N/D",
-   "over": "Over 2.5 55%",
-   "btts": "BTTS OUI 54%",
-   "analyse": "Resultat 1-2 | 1X2 RATE | DC OK | O/U OK | BTTS OK | Score RATE | pronostic fige avant match",
-   "contexte": "Face-à-face (8 confrontations) : SK Sturm Graz 5V · 1N · WSG Swarovski Tirol 2V (scores : 2-0 x2, 1-0, 4-2)  ||  SK Sturm Graz : 8e/12 (12 pts en 10 m.) | repos 3 j | prochains : Austria Vienna (Bundesliga (AUT), 7 j), AZ Alkmaar (Ligue Europa, 11 j), Grazer AK (Bundesliga (AUT), 14 j)  ||  WSG Swarovski Tirol : 9e/12 (12 pts en 11 m.) | repos 8 j | prochains : SV Josko Ried (Bundesliga (AUT), 7 j), SC Rheindorf Altach (Bundesliga (AUT), 13 j)",
    "day": "2026-11-29",
    "kickoff": "2026-11-29T13:30Z",
    "prio": 9,
