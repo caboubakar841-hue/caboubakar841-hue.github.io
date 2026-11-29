@@ -1,7 +1,7 @@
 {
- "date": "2026-11-29 21:28 UTC",
+ "date": "2026-11-29 21:36 UTC",
  "version": "V17",
- "ts": "2026-11-29T21:28:17.261644+00:00",
+ "ts": "2026-11-29T21:36:35.237656+00:00",
  "stats": {
   "n": 785,
   "n_avant": 434,
@@ -2623,8 +2623,8 @@
    "day": "2026-11-29",
    "kickoff": "2026-11-29T20:00Z",
    "prio": 3,
-   "live_score": "1-3",
-   "minute": "66'"
+   "live_score": "1-2",
+   "minute": "74'"
   },
   {
    "league": "Serie A",
@@ -2644,7 +2644,7 @@
    "kickoff": "2026-11-29T19:45Z",
    "prio": 3,
    "live_score": "3-0",
-   "minute": "84'"
+   "minute": "90'+2'"
   },
   {
    "league": "Ligue 1",
@@ -2664,7 +2664,7 @@
    "kickoff": "2026-11-29T19:45Z",
    "prio": 3,
    "live_score": "1-2",
-   "minute": "83'"
+   "minute": "90'+1'"
   },
   {
    "league": "La Liga 2",
@@ -2684,7 +2684,7 @@
    "kickoff": "2026-11-29T20:00Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "70'"
+   "minute": "79'"
   },
   {
    "league": "Liga Portugal",
@@ -2707,6 +2707,66 @@
    "minute": "HT"
   },
   {
+   "league": "Brasileirao",
+   "home": "Corinthians",
+   "away": "Grêmio",
+   "status": "live",
+   "conf": 79,
+   "victoire": "Serré : Nul ou Corinthians",
+   "score_exact": "1-1 (15%) · 1-0 (13%)",
+   "double_chance": "1X 79%",
+   "corner": "N/D",
+   "over": "Under 2.5 56%",
+   "btts": "BTTS OUI 51%",
+   "analyse": "2026-11-29 | Buts attendus Corinthians 1.4 - Grêmio 1.1 | 1/N/2 : 48/31/21% | base sur 14 et 15 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (7 confrontations) : Corinthians 4V · 3N · Grêmio 0V (scores : 4-4, 1-0, 2-2)  ||  Corinthians : repos 4 j | prochains : Remo (Brasileirao, 3 j)  ||  Grêmio : repos 6 j | prochains : Mirassol (Brasileirao, 3 j)",
+   "day": "2026-11-29",
+   "kickoff": "2026-11-29T21:30Z",
+   "prio": 9,
+   "live_score": "0-0",
+   "minute": "4'"
+  },
+  {
+   "league": "Brasileirao",
+   "home": "Internacional",
+   "away": "Red Bull Bragantino",
+   "status": "live",
+   "conf": 71,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "2-1 (9%) · 1-2 (7%)",
+   "double_chance": "12 71%",
+   "corner": "N/D",
+   "over": "Over 2.5 52%",
+   "btts": "BTTS OUI 58%",
+   "analyse": "2026-11-29 | Buts attendus Internacional 1.4 - Red Bull Bragantino 1.4 | 1/N/2 : 42/29/30% | base sur 14 et 14 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (8 confrontations) : Internacional 4V · 3N · Red Bull Bragantino 1V (scores : 0-0 x2, 3-1 x2, 1-0)  ||  Internacional : repos 6 j | prochains : Cruzeiro (Brasileirao, 3 j)  ||  Red Bull Bragantino : repos 7 j | prochains : Fluminense (Brasileirao, 3 j)",
+   "day": "2026-11-29",
+   "kickoff": "2026-11-29T21:30Z",
+   "prio": 9,
+   "live_score": "0-0",
+   "minute": "5'"
+  },
+  {
+   "league": "Brasileirao",
+   "home": "Mirassol",
+   "away": "Athletico-PR",
+   "status": "live",
+   "conf": 77,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "2-1 (9%) · 1-2 (7%)",
+   "double_chance": "12 77%",
+   "corner": "N/D",
+   "over": "Over 2.5 61%",
+   "btts": "BTTS OUI 62%",
+   "analyse": "2026-11-29 | Buts attendus Mirassol 1.8 - Athletico-PR 1.4 | 1/N/2 : 47/23/30% | base sur 15 et 13 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (1 confrontation) : Mirassol 0V · 0N · Athletico-PR 1V (scores : 0-1) - trop peu pour influer  ||  Mirassol : repos 7 j | prochains : Grêmio (Brasileirao, 3 j)  ||  Athletico-PR : repos 7 j | prochains : São Paulo (Brasileirao, 3 j)",
+   "day": "2026-11-29",
+   "kickoff": "2026-11-29T21:30Z",
+   "prio": 9,
+   "live_score": "0-0",
+   "minute": "6'"
+  },
+  {
    "league": "Liga Argentina",
    "home": "Rosario Central",
    "away": "Barracas Central",
@@ -2723,8 +2783,8 @@
    "day": "2026-11-29",
    "kickoff": "2026-11-29T20:00Z",
    "prio": 9,
-   "live_score": "1-1",
-   "minute": "66'"
+   "live_score": "2-1",
+   "minute": "74'"
   },
   {
    "league": "Primera Paraguay",
@@ -2744,7 +2804,7 @@
    "kickoff": "2026-11-29T20:30Z",
    "prio": 12,
    "live_score": "0-1",
-   "minute": "HT"
+   "minute": "47'"
   },
   {
    "league": "Liga Bolivie",
@@ -2764,7 +2824,7 @@
    "kickoff": "2026-11-29T21:15Z",
    "prio": 12,
    "live_score": "0-0",
-   "minute": "11'"
+   "minute": "20'"
   },
   {
    "league": "Liga Perou",
@@ -2784,7 +2844,7 @@
    "kickoff": "2026-11-29T20:00Z",
    "prio": 12,
    "live_score": "0-0",
-   "minute": "61'"
+   "minute": "70'"
   },
   {
    "league": "Liga Chili",
@@ -2804,7 +2864,7 @@
    "kickoff": "2026-11-29T21:00Z",
    "prio": 12,
    "live_score": "0-2",
-   "minute": "25'"
+   "minute": "34'"
   },
   {
    "league": "Liga Chili",
@@ -2824,61 +2884,7 @@
    "kickoff": "2026-11-29T21:00Z",
    "prio": 12,
    "live_score": "1-0",
-   "minute": "27'"
-  },
-  {
-   "league": "Brasileirao",
-   "home": "Corinthians",
-   "away": "Grêmio",
-   "status": "today",
-   "conf": 79,
-   "victoire": "Serré : Nul ou Corinthians",
-   "score_exact": "1-1 (15%) · 1-0 (13%)",
-   "double_chance": "1X 79%",
-   "corner": "N/D",
-   "over": "Under 2.5 56%",
-   "btts": "BTTS OUI 51%",
-   "analyse": "2026-11-29 | Buts attendus Corinthians 1.4 - Grêmio 1.1 | 1/N/2 : 48/31/21% | base sur 14 et 15 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (7 confrontations) : Corinthians 4V · 3N · Grêmio 0V (scores : 4-4, 1-0, 2-2)  ||  Corinthians : repos 4 j | prochains : Remo (Brasileirao, 3 j)  ||  Grêmio : repos 6 j | prochains : Mirassol (Brasileirao, 3 j)",
-   "day": "2026-11-29",
-   "kickoff": "2026-11-29T21:30Z",
-   "prio": 9
-  },
-  {
-   "league": "Brasileirao",
-   "home": "Internacional",
-   "away": "Red Bull Bragantino",
-   "status": "today",
-   "conf": 71,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "2-1 (9%) · 1-2 (7%)",
-   "double_chance": "12 71%",
-   "corner": "N/D",
-   "over": "Over 2.5 52%",
-   "btts": "BTTS OUI 58%",
-   "analyse": "2026-11-29 | Buts attendus Internacional 1.4 - Red Bull Bragantino 1.4 | 1/N/2 : 42/29/30% | base sur 14 et 14 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (8 confrontations) : Internacional 4V · 3N · Red Bull Bragantino 1V (scores : 0-0 x2, 3-1 x2, 1-0)  ||  Internacional : repos 6 j | prochains : Cruzeiro (Brasileirao, 3 j)  ||  Red Bull Bragantino : repos 7 j | prochains : Fluminense (Brasileirao, 3 j)",
-   "day": "2026-11-29",
-   "kickoff": "2026-11-29T21:30Z",
-   "prio": 9
-  },
-  {
-   "league": "Brasileirao",
-   "home": "Mirassol",
-   "away": "Athletico-PR",
-   "status": "today",
-   "conf": 77,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "2-1 (9%) · 1-2 (7%)",
-   "double_chance": "12 77%",
-   "corner": "N/D",
-   "over": "Over 2.5 61%",
-   "btts": "BTTS OUI 62%",
-   "analyse": "2026-11-29 | Buts attendus Mirassol 1.8 - Athletico-PR 1.4 | 1/N/2 : 47/23/30% | base sur 15 et 13 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (1 confrontation) : Mirassol 0V · 0N · Athletico-PR 1V (scores : 0-1) - trop peu pour influer  ||  Mirassol : repos 7 j | prochains : Grêmio (Brasileirao, 3 j)  ||  Athletico-PR : repos 7 j | prochains : São Paulo (Brasileirao, 3 j)",
-   "day": "2026-11-29",
-   "kickoff": "2026-11-29T21:30Z",
-   "prio": 9
+   "minute": "35'"
   },
   {
    "league": "Brasileirao",
@@ -3545,6 +3551,60 @@
    "day": "2026-12-01",
    "kickoff": "2026-12-01T20:00Z",
    "prio": 3
+  },
+  {
+   "league": "League One",
+   "home": "Leyton Orient",
+   "away": "Peterborough United",
+   "status": "today",
+   "conf": 52,
+   "victoire": "Victoire Leyton Orient",
+   "score_exact": "1-0 (11%) · 2-0 (10%)",
+   "double_chance": "1X 80%",
+   "corner": "N/D",
+   "over": "Under 2.5 53%",
+   "btts": "BTTS NON 51%",
+   "analyse": "2026-12-01 | Buts attendus Leyton Orient 1.9 - Peterborough United 0.8 | 1/N/2 : 52/28/20% | base sur 14 et 14 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (6 confrontations) : Leyton Orient 1V · 3N · Peterborough United 2V (scores : 1-1, 1-2, 2-2)  ||  Leyton Orient : 10e/24 (23 pts en 14 m.) | repos 3 j | prochains : Port Vale (FA Cup, 4 j), Huddersfield Town (League One, 11 j)  ||  Peterborough United : 22e/24 (13 pts en 14 m.) | repos 3 j | prochains : Oxford United (League One, 4 j), Barnsley (League One, 11 j)",
+   "day": "2026-12-01",
+   "kickoff": "2026-12-01T19:00Z",
+   "prio": 9
+  },
+  {
+   "league": "League One",
+   "home": "Barnsley",
+   "away": "Wycombe Wanderers",
+   "status": "today",
+   "conf": 78,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "1-2 (8%) · 2-1 (7%)",
+   "double_chance": "12 78%",
+   "corner": "N/D",
+   "over": "Over 2.5 70%",
+   "btts": "BTTS OUI 69%",
+   "analyse": "2026-12-01 | Buts attendus Barnsley 1.6 - Wycombe Wanderers 2.0 | 1/N/2 : 32/22/45% | base sur 15 et 15 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (8 confrontations) : Barnsley 3V · 2N · Wycombe Wanderers 3V (scores : 1-0 x2, 2-2 x2, 0-3)  ||  Barnsley : 24e/24 (9 pts en 15 m.) | repos 3 j | prochains : Wigan Athletic (FA Cup, 4 j), Peterborough United (League One, 11 j)  ||  Wycombe Wanderers : 14e/24 (19 pts en 15 m.) | repos 3 j | prochains : Milton Keynes Dons (FA Cup, 3 j), Mansfield Town (League One, 11 j)",
+   "day": "2026-12-01",
+   "kickoff": "2026-12-01T19:45Z",
+   "prio": 9
+  },
+  {
+   "league": "League One",
+   "home": "Blackpool",
+   "away": "Luton Town",
+   "status": "today",
+   "conf": 77,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "1-2 (9%) · 2-1 (7%)",
+   "double_chance": "12 77%",
+   "corner": "N/D",
+   "over": "Over 2.5 61%",
+   "btts": "BTTS OUI 61%",
+   "analyse": "2026-12-01 | Buts attendus Blackpool 1.3 - Luton Town 1.8 | 1/N/2 : 28/23/49% | base sur 15 et 15 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (2 confrontations) : Blackpool 0V · 1N · Luton Town 1V (scores : 2-2, 0-1) - trop peu pour influer  ||  Blackpool : 20e/24 (13 pts en 15 m.) | enjeu fort (proche d'une zone cle) | repos 3 j | prochains : Salisbury FC (FA Cup, 5 j), Oxford United (League One, 11 j)  ||  Luton Town : 5e/24 (25 pts en 15 m.) | enjeu fort (proche d'une zone cle) | repos 3 j | prochains : AFC Fylde (FA Cup, 5 j), Wigan Athletic (League One, 11 j)",
+   "day": "2026-12-01",
+   "kickoff": "2026-12-01T19:45Z",
+   "prio": 9
   },
   {
    "league": "Eredivisie",
