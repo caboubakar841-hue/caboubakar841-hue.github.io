@@ -1,31 +1,31 @@
 {
- "date": "2026-11-29 19:23 UTC",
+ "date": "2026-11-29 19:31 UTC",
  "version": "V17",
- "ts": "2026-11-29T19:23:30.676106+00:00",
+ "ts": "2026-11-29T19:31:49.292206+00:00",
  "stats": {
-  "n": 772,
-  "n_avant": 422,
-  "dc": 78,
+  "n": 774,
+  "n_avant": 424,
+  "dc": 79,
   "over": 54,
   "btts": 55,
   "score": 18,
   "1x2": 61,
   "n_fav": 361,
   "serre": 73,
-  "n_serre": 411,
+  "n_serre": 413,
   "base_dom": 45,
   "n_euro": 21,
   "dc_euro": 86,
-  "n_ctx": 260,
+  "n_ctx": 262,
   "brier_ctx": 0.612,
-  "brier_base": 0.616,
-  "n_h2h": 228,
+  "brier_base": 0.617,
+  "n_h2h": 230,
   "brier_h2h": 0.608,
-  "brier_noh2h": 0.613
+  "brier_noh2h": 0.614
  },
  "diag": [
   "Compétitions suivies : 83 dont 7 découvertes automatiquement",
-  "Matchs trouvés aujourd'hui par compétition : bra.1 6, chi.1 6, par.1 3, bol.1 3, esp.1 2, esp.2 2, por.1 2, bel.1 2, arg.1 2, ita.1 1, ita.2 1, ger.1 1",
+  "Matchs trouvés aujourd'hui par compétition : bra.1 6, chi.1 6, par.1 3, bol.1 3, por.1 2, bel.1 2, arg.1 2, esp.1 1, esp.2 1, ita.1 1, ita.2 1, ger.1 1",
   "Matchs ignorés car illisibles : 0",
   "Matchs sans données masqués (remplacés par d'autres) : 138",
   "Matchs africains affichés (à venir / live) : 1",
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:700~e:401879227\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 6 s"
+  "Durée du run : 4 s"
  ],
  "tickets": [
   {
@@ -2607,26 +2607,6 @@
  ],
  "matches": [
   {
-   "league": "La Liga",
-   "home": "Celta Vigo",
-   "away": "Villarreal",
-   "status": "live",
-   "conf": 71,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "0-1 (15%) · 1-0 (12%)",
-   "double_chance": "12 71%",
-   "corner": "N/D",
-   "over": "Under 2.5 67%",
-   "btts": "BTTS NON 60%",
-   "analyse": "2026-11-29 | Buts attendus Celta Vigo 1.0 - Villarreal 1.1 | 1/N/2 : 30/29/41% | base sur 13 et 13 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (8 confrontations) : Celta Vigo 2V · 2N · Villarreal 4V (scores : 1-1 x2, 1-3, 2-3)  ||  Celta Vigo : 15e/20 (13 pts en 13 m.) | repos 3 j | prochains : Arosa (Coupe du Roi, 3 j), Barcelona (La Liga, 6 j), Marseille (Ligue Europa, 11 j)  ||  Villarreal : 11e/20 (15 pts en 13 m.) | repos 4 j | prochains : Sestao (Coupe du Roi, 3 j), Real Sociedad (La Liga, 6 j), Sabah FK (Ligue des champions, 9 j)",
-   "day": "2026-11-29",
-   "kickoff": "2026-11-29T17:30Z",
-   "prio": 3,
-   "live_score": "1-2",
-   "minute": "90'+3'"
-  },
-  {
    "league": "Bundesliga",
    "home": "Borussia Dortmund",
    "away": "Bayer Leverkusen",
@@ -2645,26 +2625,6 @@
    "prio": 3,
    "live_score": "1-0",
    "minute": "HT"
-  },
-  {
-   "league": "La Liga 2",
-   "home": "Cádiz",
-   "away": "Córdoba",
-   "status": "live",
-   "conf": 82,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "2-1 (9%) · 1-2 (8%)",
-   "double_chance": "12 82%",
-   "corner": "N/D",
-   "over": "Over 2.5 67%",
-   "btts": "BTTS OUI 65%",
-   "analyse": "2026-11-29 | Buts attendus Cádiz 1.9 - Córdoba 1.5 | 1/N/2 : 48/18/34% | base sur 14 et 15 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (4 confrontations) : Cádiz 2V · 0N · Córdoba 2V (scores : 2-0, 2-4, 2-1)  ||  Cádiz : 18e/22 (13 pts en 14 m.) | repos 8 j | prochains : Ceuta (Coupe du Roi, 3 j), Burgos (La Liga 2, 8 j), CD Sabadell (La Liga 2, 13 j)  ||  Córdoba : 8e/22 (23 pts en 15 m.) | repos 7 j | prochains : Las Palmas (La Liga 2, 8 j), Castellón (La Liga 2, 14 j)",
-   "day": "2026-11-29",
-   "kickoff": "2026-11-29T17:30Z",
-   "prio": 9,
-   "live_score": "1-3",
-   "minute": "90'+2'"
   },
   {
    "league": "Serie B",
@@ -2704,7 +2664,7 @@
    "kickoff": "2026-11-29T19:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "20'"
+   "minute": "28'"
   },
   {
    "league": "Liga Portugal",
@@ -2723,8 +2683,8 @@
    "day": "2026-11-29",
    "kickoff": "2026-11-29T18:00Z",
    "prio": 9,
-   "live_score": "2-1",
-   "minute": "66'"
+   "live_score": "3-1",
+   "minute": "74'"
   },
   {
    "league": "Pro League",
@@ -2744,7 +2704,7 @@
    "kickoff": "2026-11-29T17:30Z",
    "prio": 9,
    "live_score": "3-1",
-   "minute": "75'"
+   "minute": "84'"
   },
   {
    "league": "Pro League",
@@ -2763,8 +2723,8 @@
    "day": "2026-11-29",
    "kickoff": "2026-11-29T18:15Z",
    "prio": 9,
-   "live_score": "1-0",
-   "minute": "46'"
+   "live_score": "2-0",
+   "minute": "54'"
   },
   {
    "league": "Super League (GRE)",
@@ -2783,8 +2743,8 @@
    "day": "2026-11-29",
    "kickoff": "2026-11-29T19:00Z",
    "prio": 9,
-   "live_score": "0-0",
-   "minute": "22'"
+   "live_score": "1-0",
+   "minute": "31'"
   },
   {
    "league": "Brasileirao",
@@ -2804,7 +2764,7 @@
    "kickoff": "2026-11-29T19:00Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "20'"
+   "minute": "29'"
   },
   {
    "league": "Brasileirao",
@@ -2823,8 +2783,8 @@
    "day": "2026-11-29",
    "kickoff": "2026-11-29T19:00Z",
    "prio": 9,
-   "live_score": "0-0",
-   "minute": "22'"
+   "live_score": "0-1",
+   "minute": "30'"
   },
   {
    "league": "Liga Bolivie",
@@ -2844,7 +2804,7 @@
    "kickoff": "2026-11-29T19:00Z",
    "prio": 12,
    "live_score": "0-0",
-   "minute": "23'"
+   "minute": "31'"
   },
   {
    "league": "Serie A",
@@ -2895,7 +2855,7 @@
    "over": "Over 2.5 70%",
    "btts": "BTTS OUI 66%",
    "analyse": "2026-11-29 | Buts attendus Real Sociedad 1.9 - Sevilla 1.6 | 1/N/2 : 51/16/34% | base sur 13 et 12 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (8 confrontations) : Real Sociedad 5V · 0N · Sevilla 3V (scores : 2-1 x4, 0-1 x2, 2-3)  ||  Real Sociedad : 5e/20 (22 pts en 13 m.) | repos 3 j | prochains : Real Madrid (La Liga, 3 j), Villarreal (La Liga, 6 j), Torreense (Ligue Europa, 11 j)  ||  Sevilla : 9e/20 (16 pts en 12 m.) | repos 8 j | prochains : Atlético Paso (Coupe du Roi, 4 j), Málaga (La Liga, 8 j), Elche (La Liga, 12 j)",
+   "contexte": "Face-à-face (8 confrontations) : Real Sociedad 5V · 0N · Sevilla 3V (scores : 2-1 x4, 0-1 x2, 2-3)  ||  Real Sociedad : 5e/20 (22 pts en 13 m.) | repos 3 j | prochains : Real Madrid (La Liga, 3 j), Villarreal (La Liga, 6 j), Torreense (Ligue Europa, 11 j)  ||  Sevilla : 10e/20 (16 pts en 12 m.) | repos 8 j | prochains : Atlético Paso (Coupe du Roi, 4 j), Málaga (La Liga, 8 j), Elche (La Liga, 12 j)",
    "day": "2026-11-29",
    "kickoff": "2026-11-29T20:00Z",
    "prio": 3
@@ -3565,6 +3525,46 @@
    "day": "2026-11-30",
    "kickoff": "2026-11-30T13:00Z",
    "prio": 10
+  },
+  {
+   "league": "La Liga",
+   "home": "Celta Vigo",
+   "away": "Villarreal",
+   "status": "finished",
+   "conf": 71,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "0-1 (15%) · 1-0 (12%)",
+   "double_chance": "12 71%",
+   "corner": "N/D",
+   "over": "Under 2.5 67%",
+   "btts": "BTTS NON 60%",
+   "analyse": "Resultat 1-2 | 1X2 OK | DC OK | O/U RATE | BTTS RATE | Score RATE | pronostic fige avant match",
+   "contexte": "Face-à-face (8 confrontations) : Celta Vigo 2V · 2N · Villarreal 4V (scores : 1-1 x2, 1-3, 2-3)  ||  Celta Vigo : 15e/20 (13 pts en 13 m.) | repos 3 j | prochains : Arosa (Coupe du Roi, 3 j), Barcelona (La Liga, 6 j), Marseille (Ligue Europa, 11 j)  ||  Villarreal : 11e/20 (15 pts en 13 m.) | repos 4 j | prochains : Sestao (Coupe du Roi, 3 j), Real Sociedad (La Liga, 6 j), Sabah FK (Ligue des champions, 9 j)",
+   "day": "2026-11-29",
+   "kickoff": "2026-11-29T17:30Z",
+   "prio": 3,
+   "live_score": "1-2",
+   "minute": "FT"
+  },
+  {
+   "league": "La Liga 2",
+   "home": "Cádiz",
+   "away": "Córdoba",
+   "status": "finished",
+   "conf": 82,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "2-1 (9%) · 1-2 (8%)",
+   "double_chance": "12 82%",
+   "corner": "N/D",
+   "over": "Over 2.5 67%",
+   "btts": "BTTS OUI 65%",
+   "analyse": "Resultat 1-3 | 1X2 OK | DC OK | O/U OK | BTTS OK | Score RATE | pronostic fige avant match",
+   "contexte": "Face-à-face (4 confrontations) : Cádiz 2V · 0N · Córdoba 2V (scores : 2-0, 2-4, 2-1)  ||  Cádiz : 18e/22 (13 pts en 14 m.) | repos 8 j | prochains : Ceuta (Coupe du Roi, 3 j), Burgos (La Liga 2, 8 j), CD Sabadell (La Liga 2, 13 j)  ||  Córdoba : 8e/22 (23 pts en 15 m.) | repos 7 j | prochains : Las Palmas (La Liga 2, 8 j), Castellón (La Liga 2, 14 j)",
+   "day": "2026-11-29",
+   "kickoff": "2026-11-29T17:30Z",
+   "prio": 9,
+   "live_score": "1-3",
+   "minute": "FT"
   },
   {
    "league": "Serie A",
@@ -4324,46 +4324,6 @@
    "kickoff": "2026-11-29T13:00Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "FT"
-  },
-  {
-   "league": "Indian Football League",
-   "home": "Shillong Lajong FC",
-   "away": "Rajasthan United FC",
-   "status": "finished",
-   "conf": 74,
-   "victoire": "Serré : Nul ou Rajasthan United FC",
-   "score_exact": "0-1 (11%) · 0-0 (10%)",
-   "double_chance": "X2 74%",
-   "corner": "N/D",
-   "over": "Under 2.5 57%",
-   "btts": "BTTS NON 50%",
-   "analyse": "Resultat 1-1 | 1X2 OK | DC OK | O/U OK | BTTS RATE | Score RATE | pronostic fige avant match",
-   "contexte": "Face-à-face (6 confrontations) : Shillong Lajong FC 2V · 3N · Rajasthan United FC 1V (scores : 1-1 x2, 4-4, 8-0)  ||  Shillong Lajong FC : repos 4 j | prochains : Bengaluru United FC (Indian Football League, 10 j), Samaleswari SC (Indian Football League, 14 j)  ||  Rajasthan United FC : repos 4 j | prochains : Dempo Sports Club (Indian Football League, 9 j)",
-   "day": "2026-11-29",
-   "kickoff": "2026-11-29T13:00Z",
-   "prio": 10,
-   "live_score": "1-1",
-   "minute": "FT"
-  },
-  {
-   "league": "English Women's FA Cup",
-   "home": "Peterborough United",
-   "away": "Rugby Borough",
-   "status": "finished",
-   "conf": 76,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "2-1 (9%) · 1-2 (8%)",
-   "double_chance": "12 76%",
-   "corner": "N/D",
-   "over": "Over 2.5 57%",
-   "btts": "BTTS OUI 60%",
-   "analyse": "Resultat 0-3 | 1X2 OK | DC OK | O/U OK | BTTS RATE | Score RATE | calcule apres coup, sans voir le match",
-   "contexte": "⚠️ Peu ou pas de données pour : Rugby Borough (estimation neutre, très incertaine). ",
-   "day": "2026-11-29",
-   "kickoff": "2026-11-29T13:00Z",
-   "prio": 13,
-   "live_score": "0-3",
    "minute": "FT"
   }
  ]
