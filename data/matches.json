@@ -1,31 +1,31 @@
 {
- "date": "2026-11-29 22:18 UTC",
+ "date": "2026-11-29 22:26 UTC",
  "version": "V17",
- "ts": "2026-11-29T22:18:34.978661+00:00",
+ "ts": "2026-11-29T22:26:58.487297+00:00",
  "stats": {
-  "n": 790,
-  "n_avant": 439,
-  "dc": 78,
+  "n": 791,
+  "n_avant": 440,
+  "dc": 79,
   "over": 54,
   "btts": 55,
   "score": 17,
   "1x2": 60,
   "n_fav": 371,
   "serre": 73,
-  "n_serre": 419,
+  "n_serre": 420,
   "base_dom": 45,
   "n_euro": 21,
   "dc_euro": 86,
-  "n_ctx": 276,
-  "brier_ctx": 0.61,
+  "n_ctx": 277,
+  "brier_ctx": 0.611,
   "brier_base": 0.615,
-  "n_h2h": 244,
-  "brier_h2h": 0.606,
+  "n_h2h": 245,
+  "brier_h2h": 0.607,
   "brier_noh2h": 0.612
  },
  "diag": [
   "Compétitions suivies : 90 dont 14 découvertes automatiquement",
-  "Matchs trouvés aujourd'hui par compétition : chi.1 6, bra.1 4, par.1 3, arg.1 2, bol.1 2, por.1 1, col.1 1, ven.1 1",
+  "Matchs trouvés aujourd'hui par compétition : chi.1 6, bra.1 4, arg.1 2, par.1 2, bol.1 2, por.1 1, col.1 1, ven.1 1",
   "Matchs ignorés car illisibles : 0",
   "Matchs sans données masqués (remplacés par d'autres) : 103",
   "Matchs africains affichés (à venir / live) : 7",
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:700~e:401879227\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 8 s"
+  "Durée du run : 4 s"
  ],
  "tickets": [
   {
@@ -2624,7 +2624,7 @@
    "kickoff": "2026-11-29T20:30Z",
    "prio": 9,
    "live_score": "2-0",
-   "minute": "83'"
+   "minute": "90'+1'"
   },
   {
    "league": "Brasileirao",
@@ -2643,8 +2643,8 @@
    "day": "2026-11-29",
    "kickoff": "2026-11-29T21:30Z",
    "prio": 9,
-   "live_score": "3-0",
-   "minute": "45'+1'"
+   "live_score": "3-1",
+   "minute": "HT"
   },
   {
    "league": "Brasileirao",
@@ -2664,7 +2664,7 @@
    "kickoff": "2026-11-29T21:30Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "45'+2'"
+   "minute": "HT"
   },
   {
    "league": "Brasileirao",
@@ -2704,27 +2704,7 @@
    "kickoff": "2026-11-29T20:00Z",
    "prio": 9,
    "live_score": "2-2",
-   "minute": "ET-HT"
-  },
-  {
-   "league": "Primera Paraguay",
-   "home": "Cerro Porteño",
-   "away": "Guaraní",
-   "status": "live",
-   "conf": 71,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "1-0 (15%) · 0-1 (13%)",
-   "double_chance": "12 71%",
-   "corner": "N/D",
-   "over": "Under 2.5 68%",
-   "btts": "BTTS NON 61%",
-   "analyse": "2026-11-29 | Buts attendus Cerro Porteño 1.0 - Guaraní 1.0 | 1/N/2 : 39/29/32% | base sur 16 et 15 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (8 confrontations) : Cerro Porteño 4V · 2N · Guaraní 2V (scores : 2-0 x2, 1-2, 0-1)  ||  Cerro Porteño : repos 6 j | prochains : Rubio Ñú (Primera Paraguay, 3 j)  ||  Guaraní : repos 9 j | prochains : Sportivo Trinidense (Primera Paraguay, 3 j)",
-   "day": "2026-11-29",
-   "kickoff": "2026-11-29T20:30Z",
-   "prio": 12,
-   "live_score": "0-2",
-   "minute": "89'"
+   "minute": "112'"
   },
   {
    "league": "Liga Bolivie",
@@ -2744,7 +2724,7 @@
    "kickoff": "2026-11-29T21:15Z",
    "prio": 12,
    "live_score": "1-1",
-   "minute": "HT"
+   "minute": "54'"
   },
   {
    "league": "Liga Chili",
@@ -2764,7 +2744,7 @@
    "kickoff": "2026-11-29T21:00Z",
    "prio": 12,
    "live_score": "0-4",
-   "minute": "55'"
+   "minute": "64'"
   },
   {
    "league": "Liga Chili",
@@ -2783,8 +2763,8 @@
    "day": "2026-11-29",
    "kickoff": "2026-11-29T21:00Z",
    "prio": 12,
-   "live_score": "1-0",
-   "minute": "57'"
+   "live_score": "2-0",
+   "minute": "66'"
   },
   {
    "league": "Brasileirao",
@@ -3505,6 +3485,26 @@
    "day": "2026-12-01",
    "kickoff": "2026-12-01T19:45Z",
    "prio": 9
+  },
+  {
+   "league": "Primera Paraguay",
+   "home": "Cerro Porteño",
+   "away": "Guaraní",
+   "status": "finished",
+   "conf": 71,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "1-0 (15%) · 0-1 (13%)",
+   "double_chance": "12 71%",
+   "corner": "N/D",
+   "over": "Under 2.5 68%",
+   "btts": "BTTS NON 61%",
+   "analyse": "Resultat 0-2 | 1X2 OK | DC OK | O/U OK | BTTS OK | Score RATE | pronostic fige avant match",
+   "contexte": "Face-à-face (8 confrontations) : Cerro Porteño 4V · 2N · Guaraní 2V (scores : 2-0 x2, 1-2, 0-1)  ||  Cerro Porteño : repos 6 j | prochains : Rubio Ñú (Primera Paraguay, 3 j)  ||  Guaraní : repos 9 j | prochains : Sportivo Trinidense (Primera Paraguay, 3 j)",
+   "day": "2026-11-29",
+   "kickoff": "2026-11-29T20:30Z",
+   "prio": 12,
+   "live_score": "0-2",
+   "minute": "FT"
   },
   {
    "league": "La Liga",
@@ -4284,26 +4284,6 @@
    "kickoff": "2026-11-29T14:05Z",
    "prio": 3,
    "live_score": "0-1",
-   "minute": "FT"
-  },
-  {
-   "league": "Premier League",
-   "home": "Crystal Palace",
-   "away": "Hull City",
-   "status": "finished",
-   "conf": 75,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "1-2 (9%) · 2-1 (7%)",
-   "double_chance": "12 75%",
-   "corner": "N/D",
-   "over": "Under 2.5 50%",
-   "btts": "BTTS OUI 52%",
-   "analyse": "Resultat 2-3 | 1X2 OK | DC OK | O/U RATE | BTTS OK | Score RATE | pronostic fige avant match",
-   "contexte": "Crystal Palace : 20e/20 (7 pts en 11 m.) | repos 3 j | prochains : Chelsea (Premier League, 3 j), Aston Villa (Premier League, 6 j), Jagiellonia Bialystok (Ligue Europa, 11 j)  ||  Hull City : 12e/20 (14 pts en 11 m.) | repos 7 j | prochains : Nottingham Forest (Premier League, 3 j), AFC Bournemouth (Premier League, 6 j)",
-   "day": "2026-11-29",
-   "kickoff": "2026-11-29T14:05Z",
-   "prio": 3,
-   "live_score": "2-3",
    "minute": "FT"
   }
  ]
