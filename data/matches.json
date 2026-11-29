@@ -1,27 +1,27 @@
 {
- "date": "2026-11-29 01:29 UTC",
+ "date": "2026-11-29 01:38 UTC",
  "version": "V17",
- "ts": "2026-11-29T01:29:40.856533+00:00",
+ "ts": "2026-11-29T01:38:00.003895+00:00",
  "stats": {
-  "n": 707,
-  "n_avant": 360,
+  "n": 708,
+  "n_avant": 361,
   "dc": 79,
   "over": 54,
   "btts": 55,
   "score": 18,
   "1x2": 61,
-  "n_fav": 335,
+  "n_fav": 336,
   "serre": 72,
   "n_serre": 372,
   "base_dom": 47,
   "n_euro": 21,
   "dc_euro": 86,
-  "n_ctx": 210,
-  "brier_ctx": 0.594,
-  "brier_base": 0.594,
-  "n_h2h": 178,
-  "brier_h2h": 0.586,
-  "brier_noh2h": 0.586
+  "n_ctx": 211,
+  "brier_ctx": 0.597,
+  "brier_base": 0.596,
+  "n_h2h": 179,
+  "brier_h2h": 0.589,
+  "brier_noh2h": 0.588
  },
  "diag": [
   "Compétitions suivies : 83 dont 7 découvertes automatiquement",
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:700~e:401879227\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 7 s"
+  "Durée du run : 6 s"
  ],
  "tickets": [
   {
@@ -2624,7 +2624,7 @@
    "kickoff": "2026-11-28T23:30Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "90'"
+   "minute": "90'+8'"
   },
   {
    "league": "Brasileirao",
@@ -2644,7 +2644,7 @@
    "kickoff": "2026-11-29T00:00Z",
    "prio": 9,
    "live_score": "1-1",
-   "minute": "69'"
+   "minute": "78'"
   },
   {
    "league": "Liga Argentina",
@@ -2664,7 +2664,7 @@
    "kickoff": "2026-11-28T23:00Z",
    "prio": 9,
    "live_score": "1-1",
-   "minute": "118'"
+   "minute": "AET-pens"
   },
   {
    "league": "Liga Argentina",
@@ -2684,7 +2684,27 @@
    "kickoff": "2026-11-29T01:00Z",
    "prio": 9,
    "live_score": "0-1",
-   "minute": "30'"
+   "minute": "38'"
+  },
+  {
+   "league": "Salvadoran Primera Division",
+   "home": "CD FAS",
+   "away": "C.D. Platense",
+   "status": "live",
+   "conf": 53,
+   "victoire": "Victoire CD FAS",
+   "score_exact": "1-0 (13%) · 2-0 (10%)",
+   "double_chance": "1X 78%",
+   "corner": "N/D",
+   "over": "Under 2.5 54%",
+   "btts": "BTTS NON 52%",
+   "analyse": "2026-11-29 | Buts attendus CD FAS 1.6 - C.D. Platense 0.9 | 1/N/2 : 53/25/22% | base sur 19 et 20 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (8 confrontations) : CD FAS 4V · 2N · C.D. Platense 2V (scores : 4-1 x2, 0-0, 3-3)  ||  CD FAS : repos 3 j  ||  C.D. Platense : repos 3 j",
+   "day": "2026-11-29",
+   "kickoff": "2026-11-29T01:30Z",
+   "prio": 9,
+   "live_score": "0-0",
+   "minute": "6'"
   },
   {
    "league": "Liga MX",
@@ -2704,7 +2724,7 @@
    "kickoff": "2026-11-29T01:00Z",
    "prio": 12,
    "live_score": "1-0",
-   "minute": "29'"
+   "minute": "37'"
   },
   {
    "league": "Liga Colombia",
@@ -2724,27 +2744,7 @@
    "kickoff": "2026-11-29T00:30Z",
    "prio": 12,
    "live_score": "0-1",
-   "minute": "HT"
-  },
-  {
-   "league": "Liga Chili",
-   "home": "Colo Colo",
-   "away": "La Serena",
-   "status": "live",
-   "conf": 67,
-   "victoire": "Victoire Colo Colo",
-   "score_exact": "2-1 (10%) · 3-1 (8%)",
-   "double_chance": "1X 85%",
-   "corner": "N/D",
-   "over": "Over 2.5 71%",
-   "btts": "BTTS OUI 65%",
-   "analyse": "2026-11-28 | Buts attendus Colo Colo 2.4 - La Serena 1.3 | 1/N/2 : 67/19/15% | base sur 10 et 9 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (5 confrontations) : Colo Colo 4V · 1N · La Serena 0V (scores : 1-1, 3-0, 3-1)  ||  Colo Colo : repos 6 j | prochains : Cobresal (Liga Chili, 8 j)  ||  La Serena : repos 6 j | prochains : Audax Italiano (Liga Chili, 8 j)",
-   "day": "2026-11-28",
-   "kickoff": "2026-11-28T23:30Z",
-   "prio": 12,
-   "live_score": "2-2",
-   "minute": "90'+5'"
+   "minute": "47'"
   },
   {
    "league": "Serie A",
@@ -3125,24 +3125,6 @@
    "prio": 9
   },
   {
-   "league": "Salvadoran Primera Division",
-   "home": "CD FAS",
-   "away": "C.D. Platense",
-   "status": "today",
-   "conf": 53,
-   "victoire": "Victoire CD FAS",
-   "score_exact": "1-0 (13%) · 2-0 (10%)",
-   "double_chance": "1X 78%",
-   "corner": "N/D",
-   "over": "Under 2.5 54%",
-   "btts": "BTTS NON 52%",
-   "analyse": "2026-11-29 | Buts attendus CD FAS 1.6 - C.D. Platense 0.9 | 1/N/2 : 53/25/22% | base sur 19 et 20 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (8 confrontations) : CD FAS 4V · 2N · C.D. Platense 2V (scores : 4-1 x2, 0-0, 3-3)  ||  CD FAS : repos 3 j  ||  C.D. Platense : repos 3 j",
-   "day": "2026-11-29",
-   "kickoff": "2026-11-29T01:30Z",
-   "prio": 9
-  },
-  {
    "league": "MLS",
    "home": "Portland Timbers",
    "away": "FC Dallas",
@@ -3467,6 +3449,24 @@
    "prio": 9
   },
   {
+   "league": "Pro League",
+   "home": "Antwerp",
+   "away": "Anderlecht",
+   "status": "today",
+   "conf": 71,
+   "victoire": "Serré : Nul ou Anderlecht",
+   "score_exact": "1-2 (9%) · 2-2 (7%)",
+   "double_chance": "X2 71%",
+   "corner": "N/D",
+   "over": "Over 2.5 52%",
+   "btts": "BTTS OUI 57%",
+   "analyse": "2026-11-29 | Buts attendus Antwerp 1.3 - Anderlecht 1.4 | 1/N/2 : 29/29/43% | base sur 10 et 11 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (8 confrontations) : Antwerp 1V · 3N · Anderlecht 4V (scores : 0-0 x2, 0-1, 3-1)  ||  Antwerp : 17e/18 (6 pts en 10 m.) | repos 8 j | prochains : RAAL La Louvière (Pro League, 13 j)  ||  Anderlecht : 5e/18 (20 pts en 11 m.) | repos 3 j | prochains : TSG Hoffenheim (Ligue Europa, 11 j)",
+   "day": "2026-11-29",
+   "kickoff": "2026-11-29T15:00Z",
+   "prio": 9
+  },
+  {
    "league": "Liga Bolivie",
    "home": "Nacional Potosí",
    "away": "Oriente Petrolero",
@@ -3484,6 +3484,26 @@
    "kickoff": "2026-11-28T23:30Z",
    "prio": 12,
    "live_score": "5-0",
+   "minute": "FT"
+  },
+  {
+   "league": "Liga Chili",
+   "home": "Colo Colo",
+   "away": "La Serena",
+   "status": "finished",
+   "conf": 67,
+   "victoire": "Victoire Colo Colo",
+   "score_exact": "2-1 (10%) · 3-1 (8%)",
+   "double_chance": "1X 85%",
+   "corner": "N/D",
+   "over": "Over 2.5 71%",
+   "btts": "BTTS OUI 65%",
+   "analyse": "Resultat 2-2 | 1X2 RATE | DC OK | O/U OK | BTTS OK | Score RATE | pronostic fige avant match",
+   "contexte": "Face-à-face (5 confrontations) : Colo Colo 4V · 1N · La Serena 0V (scores : 1-1, 3-0, 3-1)  ||  Colo Colo : repos 6 j | prochains : Cobresal (Liga Chili, 8 j)  ||  La Serena : repos 6 j | prochains : Audax Italiano (Liga Chili, 8 j)",
+   "day": "2026-11-28",
+   "kickoff": "2026-11-28T23:30Z",
+   "prio": 12,
+   "live_score": "2-2",
    "minute": "FT"
   },
   {
@@ -4244,26 +4264,6 @@
    "kickoff": "2026-11-28T17:45Z",
    "prio": 9,
    "live_score": "4-0",
-   "minute": "FT"
-  },
-  {
-   "league": "Scottish Premiership",
-   "home": "Motherwell",
-   "away": "Hibernian",
-   "status": "finished",
-   "conf": 74,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "2-1 (9%) · 1-2 (8%)",
-   "double_chance": "12 74%",
-   "corner": "N/D",
-   "over": "Over 2.5 51%",
-   "btts": "BTTS OUI 55%",
-   "analyse": "Resultat 3-0 | 1X2 OK | DC OK | O/U OK | BTTS RATE | Score RATE | pronostic fige avant match",
-   "contexte": "Face-à-face (8 confrontations) : Motherwell 4V · 2N · Hibernian 2V (scores : 2-1 x2, 0-3, 1-3)  ||  Motherwell : 11e/12 (9 pts en 12 m.) | repos 7 j | prochains : Falkirk (Scottish Premiership, 4 j), Kilmarnock (Scottish Premiership, 7 j)  ||  Hibernian : 10e/12 (11 pts en 12 m.) | repos 4 j | prochains : Kilmarnock (Scottish Premiership, 4 j), Rangers (Scottish Premiership, 9 j)",
-   "day": "2026-11-28",
-   "kickoff": "2026-11-28T17:45Z",
-   "prio": 9,
-   "live_score": "3-0",
    "minute": "FT"
   }
  ]
