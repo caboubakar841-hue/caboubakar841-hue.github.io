@@ -1,27 +1,27 @@
 {
- "date": "2026-11-29 00:06 UTC",
+ "date": "2026-11-29 00:14 UTC",
  "version": "V17",
- "ts": "2026-11-29T00:06:13.155628+00:00",
+ "ts": "2026-11-29T00:14:32.931378+00:00",
  "stats": {
-  "n": 704,
-  "n_avant": 405,
+  "n": 703,
+  "n_avant": 356,
   "dc": 79,
   "over": 54,
-  "btts": 56,
+  "btts": 55,
   "score": 18,
   "1x2": 61,
-  "n_fav": 336,
+  "n_fav": 332,
   "serre": 72,
-  "n_serre": 368,
+  "n_serre": 371,
   "base_dom": 47,
   "n_euro": 21,
   "dc_euro": 86,
-  "n_ctx": 243,
-  "brier_ctx": 0.593,
+  "n_ctx": 207,
+  "brier_ctx": 0.595,
   "brier_base": 0.595,
-  "n_h2h": 206,
-  "brier_h2h": 0.587,
-  "brier_noh2h": 0.59
+  "n_h2h": 175,
+  "brier_h2h": 0.586,
+  "brier_noh2h": 0.587
  },
  "diag": [
   "Compétitions suivies : 83 dont 7 découvertes automatiquement",
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:700~e:401879227\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 9 s"
+  "Durée du run : 4 s"
  ],
  "tickets": [
   {
@@ -2624,7 +2624,7 @@
    "kickoff": "2026-11-28T23:30Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "25'"
+   "minute": "33'"
   },
   {
    "league": "Brasileirao",
@@ -2643,8 +2643,8 @@
    "day": "2026-11-29",
    "kickoff": "2026-11-29T00:00Z",
    "prio": 9,
-   "live_score": "0-0",
-   "minute": "5'"
+   "live_score": "0-1",
+   "minute": "14'"
   },
   {
    "league": "Liga Argentina",
@@ -2664,7 +2664,7 @@
    "kickoff": "2026-11-28T23:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "47'"
+   "minute": "56'"
   },
   {
    "league": "Brazilian Serie B",
@@ -2684,7 +2684,7 @@
    "kickoff": "2026-11-28T23:00Z",
    "prio": 10,
    "live_score": "2-0",
-   "minute": "HT"
+   "minute": "52'"
   },
   {
    "league": "Argentine Nacional B",
@@ -2704,7 +2704,7 @@
    "kickoff": "2026-11-28T23:00Z",
    "prio": 10,
    "live_score": "1-0",
-   "minute": "HT"
+   "minute": "48'"
   },
   {
    "league": "Primera Paraguay",
@@ -2724,7 +2724,7 @@
    "kickoff": "2026-11-28T23:00Z",
    "prio": 12,
    "live_score": "0-0",
-   "minute": "48'"
+   "minute": "56'"
   },
   {
    "league": "Liga Bolivie",
@@ -2744,7 +2744,7 @@
    "kickoff": "2026-11-28T23:30Z",
    "prio": 12,
    "live_score": "1-0",
-   "minute": "36'"
+   "minute": "44'"
   },
   {
    "league": "Liga Chili",
@@ -2764,7 +2764,7 @@
    "kickoff": "2026-11-28T23:30Z",
    "prio": 12,
    "live_score": "0-1",
-   "minute": "34'"
+   "minute": "42'"
   },
   {
    "league": "Serie A",
