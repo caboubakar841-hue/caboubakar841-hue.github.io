@@ -1,7 +1,7 @@
 {
- "date": "2026-11-29 11:54 UTC",
+ "date": "2026-11-29 12:02 UTC",
  "version": "V17",
- "ts": "2026-11-29T11:54:32.659321+00:00",
+ "ts": "2026-11-29T12:02:55.151675+00:00",
  "stats": {
   "n": 725,
   "n_avant": 376,
@@ -29,12 +29,12 @@
   "Matchs ignorés car illisibles : 0",
   "Matchs sans données masqués (remplacés par d'autres) : 137",
   "Matchs africains affichés (à venir / live) : 0",
-  "Matchs ajoutés par le filet « tous les matchs ESPN » : 104",
+  "Matchs ajoutés par le filet « tous les matchs ESPN » : 103",
   "Cartes à venir affichées : 40 (jours : 2026-11-29, 2026-11-30, 2026-12-01)",
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:700~e:401879227\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 5 s"
+  "Durée du run : 3 s"
  ],
  "tickets": [
   {
@@ -2607,6 +2607,26 @@
  ],
  "matches": [
   {
+   "league": "Premier League",
+   "home": "Everton",
+   "away": "Liverpool",
+   "status": "live",
+   "conf": 76,
+   "victoire": "Serré : Nul ou Liverpool",
+   "score_exact": "0-1 (16%) · 0-0 (12%)",
+   "double_chance": "X2 76%",
+   "corner": "N/D",
+   "over": "Under 2.5 64%",
+   "btts": "BTTS NON 58%",
+   "analyse": "2026-11-29 | Buts attendus Everton 0.9 - Liverpool 1.2 | 1/N/2 : 24/28/48% | base sur 11 et 11 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (8 confrontations) : Everton 1V · 2N · Liverpool 5V (scores : 0-2 x2, 1-2 x2, 0-0)  ||  Everton : 9e/20 (16 pts en 11 m.) | repos 6 j | prochains : Aston Villa (Premier League, 3 j), Fulham (Premier League, 7 j), Brighton & Hove Albion (Premier League, 14 j)  ||  Liverpool : repos 2 j | prochains : Sunderland (Premier League, 3 j), Peñarol (Liga Uruguay, 4 j), Chelsea (Premier League, 6 j)",
+   "day": "2026-11-29",
+   "kickoff": "2026-11-29T12:00Z",
+   "prio": 3,
+   "live_score": "0-0",
+   "minute": "2'"
+  },
+  {
    "league": "Serie A",
    "home": "Udinese",
    "away": "Fiorentina",
@@ -2624,7 +2644,27 @@
    "kickoff": "2026-11-29T11:30Z",
    "prio": 3,
    "live_score": "1-0",
-   "minute": "24'"
+   "minute": "32'"
+  },
+  {
+   "league": "Championship",
+   "home": "Swansea City",
+   "away": "Cardiff City",
+   "status": "live",
+   "conf": 53,
+   "victoire": "Victoire Swansea City",
+   "score_exact": "2-1 (9%) · 3-1 (6%)",
+   "double_chance": "12 80%",
+   "corner": "N/D",
+   "over": "Over 2.5 66%",
+   "btts": "BTTS OUI 64%",
+   "analyse": "2026-11-29 | Buts attendus Swansea City 2.1 - Cardiff City 1.3 | 1/N/2 : 53/20/27% | base sur 16 et 17 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (6 confrontations) : Swansea City 3V · 1N · Cardiff City 2V (scores : 2-0 x2, 3-2, 0-2)  ||  Swansea City : 14e/24 (24 pts en 16 m.) | repos 5 j | prochains : Bristol City (Championship, 6 j), Bolton Wanderers (Championship, 9 j), Charlton Athletic (Championship, 13 j)  ||  Cardiff City : 16e/24 (18 pts en 17 m.) | enjeu fort (proche d'une zone cle) | repos 5 j | prochains : Lincoln City (Championship, 6 j), West Bromwich Albion (Championship, 9 j), Southampton (Championship, 13 j)",
+   "day": "2026-11-29",
+   "kickoff": "2026-11-29T12:00Z",
+   "prio": 9,
+   "live_score": "0-0",
+   "minute": "2'"
   },
   {
    "league": "Eredivisie",
@@ -2643,8 +2683,8 @@
    "day": "2026-11-29",
    "kickoff": "2026-11-29T11:15Z",
    "prio": 9,
-   "live_score": "1-1",
-   "minute": "36'"
+   "live_score": "1-2",
+   "minute": "44'"
   },
   {
    "league": "Super Lig",
@@ -2664,25 +2704,7 @@
    "kickoff": "2026-11-29T10:30Z",
    "prio": 9,
    "live_score": "0-1",
-   "minute": "62'"
-  },
-  {
-   "league": "Premier League",
-   "home": "Everton",
-   "away": "Liverpool",
-   "status": "today",
-   "conf": 76,
-   "victoire": "Serré : Nul ou Liverpool",
-   "score_exact": "0-1 (16%) · 0-0 (12%)",
-   "double_chance": "X2 76%",
-   "corner": "N/D",
-   "over": "Under 2.5 64%",
-   "btts": "BTTS NON 58%",
-   "analyse": "2026-11-29 | Buts attendus Everton 0.9 - Liverpool 1.2 | 1/N/2 : 24/28/48% | base sur 11 et 11 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (8 confrontations) : Everton 1V · 2N · Liverpool 5V (scores : 0-2 x2, 1-2 x2, 0-0)  ||  Everton : 9e/20 (16 pts en 11 m.) | repos 6 j | prochains : Aston Villa (Premier League, 3 j), Fulham (Premier League, 7 j), Brighton & Hove Albion (Premier League, 14 j)  ||  Liverpool : repos 2 j | prochains : Sunderland (Premier League, 3 j), Peñarol (Liga Uruguay, 4 j), Chelsea (Premier League, 6 j)",
-   "day": "2026-11-29",
-   "kickoff": "2026-11-29T12:00Z",
-   "prio": 3
+   "minute": "71'"
   },
   {
    "league": "La Liga",
@@ -3007,24 +3029,6 @@
    "day": "2026-11-29",
    "kickoff": "2026-11-29T20:00Z",
    "prio": 3
-  },
-  {
-   "league": "Championship",
-   "home": "Swansea City",
-   "away": "Cardiff City",
-   "status": "today",
-   "conf": 53,
-   "victoire": "Victoire Swansea City",
-   "score_exact": "2-1 (9%) · 3-1 (6%)",
-   "double_chance": "12 80%",
-   "corner": "N/D",
-   "over": "Over 2.5 66%",
-   "btts": "BTTS OUI 64%",
-   "analyse": "2026-11-29 | Buts attendus Swansea City 2.1 - Cardiff City 1.3 | 1/N/2 : 53/20/27% | base sur 16 et 17 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (6 confrontations) : Swansea City 3V · 1N · Cardiff City 2V (scores : 2-0 x2, 3-2, 0-2)  ||  Swansea City : 14e/24 (24 pts en 16 m.) | repos 5 j | prochains : Bristol City (Championship, 6 j), Bolton Wanderers (Championship, 9 j), Charlton Athletic (Championship, 13 j)  ||  Cardiff City : 16e/24 (18 pts en 17 m.) | enjeu fort (proche d'une zone cle) | repos 5 j | prochains : Lincoln City (Championship, 6 j), West Bromwich Albion (Championship, 9 j), Southampton (Championship, 13 j)",
-   "day": "2026-11-29",
-   "kickoff": "2026-11-29T12:00Z",
-   "prio": 9
   },
   {
    "league": "2. Bundesliga",
@@ -3384,6 +3388,42 @@
    "contexte": "Face-à-face (8 confrontations) : OFI Crete 2V · 3N · Levadiakos 3V (scores : 1-1 x2, 0-2, 0-0)  ||  OFI Crete : 6e/14 (17 pts en 11 m.) | repos 3 j | prochains : Iraklis (Super League (GRE), 7 j), Benfica (Ligue Europa, 11 j)  ||  Levadiakos : 13e/14 (7 pts en 11 m.) | repos 7 j | prochains : Kalamata (Super League (GRE), 7 j), Asteras Tripoli (Super League (GRE), 13 j)",
    "day": "2026-11-29",
    "kickoff": "2026-11-29T15:30Z",
+   "prio": 9
+  },
+  {
+   "league": "Eredivisie",
+   "home": "PEC Zwolle",
+   "away": "AZ Alkmaar",
+   "status": "today",
+   "conf": 58,
+   "victoire": "Victoire AZ Alkmaar",
+   "score_exact": "1-2 (9%) · 1-3 (7%)",
+   "double_chance": "X2 81%",
+   "corner": "N/D",
+   "over": "Over 2.5 62%",
+   "btts": "BTTS OUI 60%",
+   "analyse": "2026-11-29 | Buts attendus PEC Zwolle 1.1 - AZ Alkmaar 2.1 | 1/N/2 : 19/23/58% | base sur 12 et 11 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (6 confrontations) : PEC Zwolle 1V · 2N · AZ Alkmaar 3V (scores : 2-2 x2, 0-3, 1-2)  ||  PEC Zwolle : 9e/18 (15 pts en 12 m.) | repos 8 j | prochains : Fortuna Sittard (Eredivisie, 6 j), Excelsior (Eredivisie, 13 j)  ||  AZ Alkmaar : 6e/18 (20 pts en 11 m.) | repos 3 j | prochains : PSV Eindhoven (Eredivisie, 6 j), SK Sturm Graz (Ligue Europa, 11 j), NEC Nijmegen (Eredivisie, 14 j)",
+   "day": "2026-11-29",
+   "kickoff": "2026-11-29T15:45Z",
+   "prio": 9
+  },
+  {
+   "league": "Super Lig",
+   "home": "Fenerbahce",
+   "away": "Erzurum BB",
+   "status": "today",
+   "conf": 79,
+   "victoire": "Victoire Fenerbahce",
+   "score_exact": "3-0 (11%) · 4-0 (7%)",
+   "double_chance": "1X 93%",
+   "corner": "N/D",
+   "over": "Over 2.5 62%",
+   "btts": "BTTS NON 56%",
+   "analyse": "2026-11-29 | Buts attendus Fenerbahce 2.6 - Erzurum BB 0.6 | 1/N/2 : 79/14/7% | base sur 11 et 12 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Fenerbahce : 6e/18 (20 pts en 11 m.) | repos 4 j | prochains : Istanbul Basaksehir (Super Lig, 6 j), LASK Linz (Ligue des champions, 10 j), Trabzonspor (Super Lig, 14 j)  ||  Erzurum BB : 12e/18 (14 pts en 12 m.) | repos 7 j | prochains : Kocaelispor (Super Lig, 7 j), Kasimpasa (Super Lig, 13 j)",
+   "day": "2026-11-29",
+   "kickoff": "2026-11-29T16:00Z",
    "prio": 9
   },
   {
