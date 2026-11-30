@@ -1,7 +1,7 @@
 {
- "date": "2026-11-30 10:25 UTC",
+ "date": "2026-11-30 10:33 UTC",
  "version": "V17",
- "ts": "2026-11-30T10:25:01.563676+00:00",
+ "ts": "2026-11-30T10:33:20.346595+00:00",
  "stats": {
   "n": 761,
   "n_avant": 429,
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:700~e:401879229\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 2 s"
+  "Durée du run : 3 s"
  ],
  "tickets": [
   {
@@ -2607,6 +2607,26 @@
  ],
  "matches": [
   {
+   "league": "Indian Football League",
+   "home": "Sreenidi Deccan FC",
+   "away": "Gokulam Kerala FC",
+   "status": "live",
+   "conf": 59,
+   "victoire": "Victoire Gokulam Kerala FC",
+   "score_exact": "1-2 (10%) · 1-3 (7%)",
+   "double_chance": "12 84%",
+   "corner": "N/D",
+   "over": "Over 2.5 61%",
+   "btts": "BTTS OUI 55%",
+   "analyse": "2026-11-30 | Buts attendus Sreenidi Deccan FC 1.0 - Gokulam Kerala FC 2.0 | 1/N/2 : 25/16/59% | base sur 5 et 4 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (7 confrontations) : Sreenidi Deccan FC 3V · 0N · Gokulam Kerala FC 4V (scores : 1-0 x2, 0-1 x2, 1-4)  ||  Sreenidi Deccan FC : repos 6 j  ||  Gokulam Kerala FC : repos 10 j | prochains : Real Kashmir (Indian Football League, 8 j)",
+   "day": "2026-11-30",
+   "kickoff": "2026-11-30T10:30Z",
+   "prio": 10,
+   "live_score": "0-0",
+   "minute": "3'"
+  },
+  {
    "league": "Women's International Friendly",
    "home": "Algeria",
    "away": "Nigeria",
@@ -2803,24 +2823,6 @@
    "day": "2026-11-30",
    "kickoff": "2026-11-30T20:15Z",
    "prio": 9
-  },
-  {
-   "league": "Indian Football League",
-   "home": "Sreenidi Deccan FC",
-   "away": "Gokulam Kerala FC",
-   "status": "today",
-   "conf": 59,
-   "victoire": "Victoire Gokulam Kerala FC",
-   "score_exact": "1-2 (10%) · 1-3 (7%)",
-   "double_chance": "12 84%",
-   "corner": "N/D",
-   "over": "Over 2.5 61%",
-   "btts": "BTTS OUI 55%",
-   "analyse": "2026-11-30 | Buts attendus Sreenidi Deccan FC 1.0 - Gokulam Kerala FC 2.0 | 1/N/2 : 25/16/59% | base sur 5 et 4 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (7 confrontations) : Sreenidi Deccan FC 3V · 0N · Gokulam Kerala FC 4V (scores : 1-0 x2, 0-1 x2, 1-4)  ||  Sreenidi Deccan FC : repos 6 j  ||  Gokulam Kerala FC : repos 10 j | prochains : Real Kashmir (Indian Football League, 8 j)",
-   "day": "2026-11-30",
-   "kickoff": "2026-11-30T10:30Z",
-   "prio": 10
   },
   {
    "league": "Indian Football League",
@@ -3322,6 +3324,24 @@
    "btts": "BTTS OUI 53%",
    "analyse": "2026-12-01 | Buts attendus Gillingham 1.9 - Swindon Town 0.9 | 1/N/2 : 48/33/19% | base sur 16 et 16 matchs joues | modele Poisson, aucun aleatoire",
    "contexte": "Face-à-face (8 confrontations) : Gillingham 1V · 5N · Swindon Town 2V (scores : 1-1 x2, 0-2 x2, 0-0)  ||  Gillingham : 6e/24 (24 pts en 16 m.) | enjeu fort (proche d'une zone cle) | repos 3 j | prochains : Oldham Athletic (League Two, 11 j)  ||  Swindon Town : 20e/24 (18 pts en 16 m.) | enjeu fort (proche d'une zone cle) | repos 3 j | prochains : Fleetwood Town (League Two, 11 j)",
+   "day": "2026-12-01",
+   "kickoff": "2026-12-01T19:45Z",
+   "prio": 9
+  },
+  {
+   "league": "League Two",
+   "home": "Grimsby Town",
+   "away": "Colchester United",
+   "status": "today",
+   "conf": 57,
+   "victoire": "Victoire Grimsby Town",
+   "score_exact": "3-0 (7%) · 4-0 (3%)",
+   "double_chance": "12 85%",
+   "corner": "N/D",
+   "over": "Over 2.5 56%",
+   "btts": "BTTS NON 50%",
+   "analyse": "2026-12-01 | Buts attendus Grimsby Town 2.0 - Colchester United 0.9 | 1/N/2 : 57/15/29% | base sur 16 et 15 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (8 confrontations) : Grimsby Town 3V · 0N · Colchester United 5V (scores : 1-0 x2, 0-1 x2, 2-3)  ||  Grimsby Town : 4e/24 (24 pts en 16 m.) | enjeu fort (proche d'une zone cle) | repos 3 j | prochains : Oldham Athletic (FA Cup, 4 j), Chesterfield (League Two, 11 j)  ||  Colchester United : 21e/24 (17 pts en 15 m.) | enjeu fort (proche d'une zone cle) | repos 3 j | prochains : Mansfield Town (FA Cup, 4 j), Salford City (League Two, 11 j)",
    "day": "2026-12-01",
    "kickoff": "2026-12-01T19:45Z",
    "prio": 9
