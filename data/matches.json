@@ -1,27 +1,27 @@
 {
- "date": "2026-11-30 00:07 UTC",
+ "date": "2026-11-30 00:15 UTC",
  "version": "V17",
- "ts": "2026-11-30T00:07:12.247146+00:00",
+ "ts": "2026-11-30T00:15:33.775616+00:00",
  "stats": {
-  "n": 751,
-  "n_avant": 448,
-  "dc": 79,
+  "n": 747,
+  "n_avant": 416,
+  "dc": 78,
   "over": 54,
   "btts": 55,
   "score": 17,
   "1x2": 60,
-  "n_fav": 355,
-  "serre": 74,
-  "n_serre": 396,
+  "n_fav": 357,
+  "serre": 73,
+  "n_serre": 390,
   "base_dom": 46,
   "n_euro": 21,
   "dc_euro": 86,
-  "n_ctx": 283,
-  "brier_ctx": 0.61,
-  "brier_base": 0.615,
-  "n_h2h": 251,
-  "brier_h2h": 0.606,
-  "brier_noh2h": 0.611
+  "n_ctx": 262,
+  "brier_ctx": 0.618,
+  "brier_base": 0.626,
+  "n_h2h": 237,
+  "brier_h2h": 0.613,
+  "brier_noh2h": 0.621
  },
  "diag": [
   "Compétitions suivies : 90 dont 14 découvertes automatiquement",
@@ -29,7 +29,7 @@
   "Matchs ignorés car illisibles : 0",
   "Matchs sans données masqués (remplacés par d'autres) : 55",
   "Matchs africains affichés (à venir / live) : 7",
-  "Matchs ajoutés par le filet « tous les matchs ESPN » : 80",
+  "Matchs ajoutés par le filet « tous les matchs ESPN » : 79",
   "Cartes à venir affichées : 40 (jours : 2026-11-30, 2026-12-01, 2026-12-02)",
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:700~e:401879229\"}",
   "Compétitions sans nom : aucune",
@@ -2623,8 +2623,8 @@
    "day": "2026-11-29",
    "kickoff": "2026-11-29T22:30Z",
    "prio": 9,
-   "live_score": "0-1",
-   "minute": "76'"
+   "live_score": "0-2",
+   "minute": "84'"
   },
   {
    "league": "Liga Argentina",
@@ -2644,7 +2644,7 @@
    "kickoff": "2026-11-29T23:30Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "37'"
+   "minute": "45'+1'"
   },
   {
    "league": "Primera Paraguay",
@@ -2663,8 +2663,8 @@
    "day": "2026-11-29",
    "kickoff": "2026-11-29T23:00Z",
    "prio": 12,
-   "live_score": "0-1",
-   "minute": "HT"
+   "live_score": "1-1",
+   "minute": "52'"
   },
   {
    "league": "Primera Paraguay",
@@ -2684,7 +2684,7 @@
    "kickoff": "2026-11-29T23:00Z",
    "prio": 12,
    "live_score": "2-1",
-   "minute": "HT"
+   "minute": "52'"
   },
   {
    "league": "Liga Colombia",
@@ -2704,7 +2704,7 @@
    "kickoff": "2026-11-29T23:30Z",
    "prio": 12,
    "live_score": "0-0",
-   "minute": "37'"
+   "minute": "45'+1'"
   },
   {
    "league": "Liga Bolivie",
@@ -2724,7 +2724,7 @@
    "kickoff": "2026-11-29T23:30Z",
    "prio": 12,
    "live_score": "0-0",
-   "minute": "36'"
+   "minute": "45'"
   },
   {
    "league": "Liga Venezuela",
@@ -2744,7 +2744,7 @@
    "kickoff": "2026-11-29T22:30Z",
    "prio": 12,
    "live_score": "2-0",
-   "minute": "74'"
+   "minute": "82'"
   },
   {
    "league": "Liga Chili",
@@ -2763,8 +2763,8 @@
    "day": "2026-11-29",
    "kickoff": "2026-11-29T23:30Z",
    "prio": 12,
-   "live_score": "1-0",
-   "minute": "35'"
+   "live_score": "2-0",
+   "minute": "43'"
   },
   {
    "league": "Liga Chili",
@@ -2783,8 +2783,8 @@
    "day": "2026-11-29",
    "kickoff": "2026-11-29T23:30Z",
    "prio": 12,
-   "live_score": "0-0",
-   "minute": "35'"
+   "live_score": "0-1",
+   "minute": "43'"
   },
   {
    "league": "Liga Chili",
@@ -2804,7 +2804,7 @@
    "kickoff": "2026-11-29T23:30Z",
    "prio": 12,
    "live_score": "1-0",
-   "minute": "35'"
+   "minute": "43'"
   },
   {
    "league": "Liga Chili",
@@ -2823,8 +2823,8 @@
    "day": "2026-11-29",
    "kickoff": "2026-11-29T23:30Z",
    "prio": 12,
-   "live_score": "1-0",
-   "minute": "35'"
+   "live_score": "1-1",
+   "minute": "43'"
   },
   {
    "league": "Women's International Friendly",
