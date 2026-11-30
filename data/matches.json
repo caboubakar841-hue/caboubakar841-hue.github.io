@@ -1,7 +1,7 @@
 {
- "date": "2026-11-30 20:09 UTC",
+ "date": "2026-11-30 20:17 UTC",
  "version": "V17",
- "ts": "2026-11-30T20:09:23.351643+00:00",
+ "ts": "2026-11-30T20:17:40.737509+00:00",
  "stats": {
   "n": 769,
   "n_avant": 432,
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:700~e:401879229\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 3 s"
+  "Durée du run : 6 s"
  ],
  "tickets": [
   {
@@ -2624,7 +2624,7 @@
    "kickoff": "2026-11-30T20:00Z",
    "prio": 3,
    "live_score": "0-0",
-   "minute": "7'"
+   "minute": "16'"
   },
   {
    "league": "Serie A",
@@ -2644,7 +2644,7 @@
    "kickoff": "2026-11-30T19:45Z",
    "prio": 3,
    "live_score": "0-1",
-   "minute": "24'"
+   "minute": "32'"
   },
   {
    "league": "La Liga 2",
@@ -2664,7 +2664,7 @@
    "kickoff": "2026-11-30T19:30Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "38'"
+   "minute": "45'+2'"
   },
   {
    "league": "Serie B",
@@ -2683,14 +2683,14 @@
    "day": "2026-11-30",
    "kickoff": "2026-11-30T19:30Z",
    "prio": 9,
-   "live_score": "1-0",
-   "minute": "37'"
+   "live_score": "2-0",
+   "minute": "45'+1'"
   },
   {
    "league": "Liga Portugal",
    "home": "Benfica",
    "away": "FC Famalicao",
-   "status": "today",
+   "status": "live",
    "conf": 60,
    "victoire": "Victoire Benfica",
    "score_exact": "2-1 (10%) · 3-1 (7%)",
@@ -2702,13 +2702,15 @@
    "contexte": "Face-à-face (8 confrontations) : Benfica 5V · 1N · FC Famalicao 2V (scores : 1-0 x2, 0-2 x2, 2-0)  ||  Benfica : 2e/18 (27 pts en 10 m.) | repos 4 j | prochains : C.D. Nacional (Liga Portugal, 5 j), OFI Crete (Ligue Europa, 10 j), Braga (Liga Portugal, 14 j)  ||  FC Famalicao : 11e/18 (12 pts en 9 m.) | repos 24 j | prochains : Académico de Viseu (Liga Portugal, 6 j), Moreirense (Liga Portugal, 13 j)",
    "day": "2026-11-30",
    "kickoff": "2026-11-30T20:15Z",
-   "prio": 9
+   "prio": 9,
+   "live_score": "0-0",
+   "minute": "2'"
   },
   {
    "league": "Liga Portugal",
    "home": "Casa Pia",
    "away": "Braga",
-   "status": "today",
+   "status": "live",
    "conf": 58,
    "victoire": "Victoire Braga",
    "score_exact": "0-1 (18%) · 0-2 (13%)",
@@ -2720,7 +2722,9 @@
    "contexte": "Face-à-face (8 confrontations) : Casa Pia 3V · 0N · Braga 5V (scores : 0-1 x2, 2-1 x2, 1-0)  ||  Casa Pia : 16e/18 (8 pts en 10 m.) | repos 23 j | prochains : Rio Ave (Liga Portugal, 6 j), C.D. Nacional (Liga Portugal, 13 j)  ||  Braga : 7e/18 (16 pts en 10 m.) | repos 4 j | prochains : Arouca (Liga Portugal, 5 j), SK Brann (Conference League, 10 j), Benfica (Liga Portugal, 14 j)",
    "day": "2026-11-30",
    "kickoff": "2026-11-30T20:15Z",
-   "prio": 9
+   "prio": 9,
+   "live_score": "0-0",
+   "minute": "3'"
   },
   {
    "league": "Liga Equateur",
@@ -3402,6 +3406,42 @@
    "btts": "BTTS OUI 79%",
    "analyse": "2026-12-01 | Buts attendus Beijing Guoan 2.7 - Ratchaburi FC 1.9 | 1/N/2 : 54/18/28% | base sur 5 et 5 matchs joues | modele Poisson, aucun aleatoire",
    "contexte": "Beijing Guoan : repos 7 j  ||  Ratchaburi FC : repos 7 j",
+   "day": "2026-12-01",
+   "kickoff": "2026-12-01T12:15Z",
+   "prio": 12
+  },
+  {
+   "league": "AFC Champions League",
+   "home": "Buriram United",
+   "away": "Kyoto Sanga",
+   "status": "today",
+   "conf": 68,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "1-0 (14%) · 0-1 (14%)",
+   "double_chance": "12 68%",
+   "corner": "N/D",
+   "over": "Under 2.5 71%",
+   "btts": "BTTS NON 63%",
+   "analyse": "2026-12-01 | Buts attendus Buriram United 0.9 - Kyoto Sanga 0.9 | 1/N/2 : 34/32/34% | base sur 5 et 5 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Buriram United : repos 7 j  ||  Kyoto Sanga : repos 3 j | prochains : Tokyo Verdy 1969 (J1 League, 4 j), JEF United Ichihara-Chiba (J1 League, 12 j)",
+   "day": "2026-12-01",
+   "kickoff": "2026-12-01T12:15Z",
+   "prio": 12
+  },
+  {
+   "league": "AFC Champions League",
+   "home": "Johor Darul Ta'zim",
+   "away": "Daejeon Hana Citizen FC",
+   "status": "today",
+   "conf": 76,
+   "victoire": "Serré : Nul ou Johor Darul Ta'zim",
+   "score_exact": "1-0 (14%) · 0-0 (10%)",
+   "double_chance": "1X 76%",
+   "corner": "N/D",
+   "over": "Under 2.5 61%",
+   "btts": "BTTS NON 56%",
+   "analyse": "2026-12-01 | Buts attendus Johor Darul Ta'zim 1.4 - Daejeon Hana Citizen FC 0.9 | 1/N/2 : 48/28/24% | base sur 5 et 5 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Johor Darul Ta'zim : repos 7 j  ||  Daejeon Hana Citizen FC : repos 7 j",
    "day": "2026-12-01",
    "kickoff": "2026-12-01T12:15Z",
    "prio": 12
