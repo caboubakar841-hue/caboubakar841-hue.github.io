@@ -1,31 +1,31 @@
 {
- "date": "2026-11-30 21:32 UTC",
+ "date": "2026-11-30 21:41 UTC",
  "version": "V17",
- "ts": "2026-11-30T21:32:43.224483+00:00",
+ "ts": "2026-11-30T21:41:11.973204+00:00",
  "stats": {
-  "n": 771,
-  "n_avant": 434,
+  "n": 772,
+  "n_avant": 435,
   "dc": 78,
   "over": 54,
   "btts": 55,
   "score": 17,
   "1x2": 60,
-  "n_fav": 366,
+  "n_fav": 367,
   "serre": 74,
   "n_serre": 405,
   "base_dom": 47,
   "n_euro": 21,
   "dc_euro": 86,
-  "n_ctx": 277,
-  "brier_ctx": 0.615,
-  "brier_base": 0.623,
-  "n_h2h": 253,
-  "brier_h2h": 0.611,
-  "brier_noh2h": 0.62
+  "n_ctx": 278,
+  "brier_ctx": 0.614,
+  "brier_base": 0.622,
+  "n_h2h": 254,
+  "brier_h2h": 0.61,
+  "brier_noh2h": 0.619
  },
  "diag": [
   "Compétitions suivies : 90 dont 14 découvertes automatiquement",
-  "Matchs trouvés aujourd'hui par compétition : por.1 2, esp.1 1, ita.1 1, ecu.1 1",
+  "Matchs trouvés aujourd'hui par compétition : por.1 2, esp.1 1, ecu.1 1",
   "Matchs ignorés car illisibles : 0",
   "Matchs sans données masqués (remplacés par d'autres) : 52",
   "Matchs africains affichés (à venir / live) : 6",
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:700~e:401879229\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 6 s"
+  "Durée du run : 3 s"
  ],
  "tickets": [
   {
@@ -78,8 +78,8 @@
        "pick": "Under 3.5 buts",
        "code": "U35",
        "p": 73,
-       "ok": null,
-       "score": null
+       "ok": true,
+       "score": "0-1"
       },
       {
        "id": "401874578",
@@ -2624,27 +2624,7 @@
    "kickoff": "2026-11-30T20:00Z",
    "prio": 3,
    "live_score": "0-0",
-   "minute": "74'"
-  },
-  {
-   "league": "Serie A",
-   "home": "Cagliari",
-   "away": "AC Milan",
-   "status": "live",
-   "conf": 52,
-   "victoire": "Victoire AC Milan",
-   "score_exact": "1-2 (9%) · 0-1 (12%)",
-   "double_chance": "X2 79%",
-   "corner": "N/D",
-   "over": "Under 2.5 52%",
-   "btts": "BTTS OUI 51%",
-   "analyse": "2026-11-30 | Buts attendus Cagliari 1.0 - AC Milan 1.6 | 1/N/2 : 21/27/52% | base sur 12 et 12 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (6 confrontations) : Cagliari 1V · 2N · AC Milan 3V (scores : 1-3, 1-5, 3-3)  ||  Cagliari : 11e/20 (16 pts en 12 m.) | repos 9 j | prochains : Fiorentina (Serie A, 7 j), Venezia (Serie A, 12 j)  ||  AC Milan : 5e/20 (27 pts en 12 m.) | repos 4 j | prochains : Parma (Serie A, 6 j), Sunderland (Ligue Europa, 10 j), Napoli (Serie A, 13 j)",
-   "day": "2026-11-30",
-   "kickoff": "2026-11-30T19:45Z",
-   "prio": 3,
-   "live_score": "0-1",
-   "minute": "89'"
+   "minute": "82'"
   },
   {
    "league": "Liga Portugal",
@@ -2664,7 +2644,7 @@
    "kickoff": "2026-11-30T20:15Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "59'"
+   "minute": "68'"
   },
   {
    "league": "Liga Portugal",
@@ -2684,7 +2664,7 @@
    "kickoff": "2026-11-30T20:15Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "56'"
+   "minute": "64'"
   },
   {
    "league": "Liga Equateur",
@@ -2703,8 +2683,8 @@
    "day": "2026-11-30",
    "kickoff": "2026-11-30T20:30Z",
    "prio": 12,
-   "live_score": "0-1",
-   "minute": "HT"
+   "live_score": "0-3",
+   "minute": "52'"
   },
   {
    "league": "Women's International Friendly",
@@ -3425,6 +3405,26 @@
    "day": "2026-12-01",
    "kickoff": "2026-12-01T19:00Z",
    "prio": 12
+  },
+  {
+   "league": "Serie A",
+   "home": "Cagliari",
+   "away": "AC Milan",
+   "status": "finished",
+   "conf": 52,
+   "victoire": "Victoire AC Milan",
+   "score_exact": "1-2 (9%) · 0-1 (12%)",
+   "double_chance": "X2 79%",
+   "corner": "N/D",
+   "over": "Under 2.5 52%",
+   "btts": "BTTS OUI 51%",
+   "analyse": "Resultat 0-1 | 1X2 OK | DC OK | O/U OK | BTTS RATE | Score OK | pronostic fige avant match",
+   "contexte": "Face-à-face (6 confrontations) : Cagliari 1V · 2N · AC Milan 3V (scores : 1-3, 1-5, 3-3)  ||  Cagliari : 11e/20 (16 pts en 12 m.) | repos 9 j | prochains : Fiorentina (Serie A, 7 j), Venezia (Serie A, 12 j)  ||  AC Milan : 5e/20 (27 pts en 12 m.) | repos 4 j | prochains : Parma (Serie A, 6 j), Sunderland (Ligue Europa, 10 j), Napoli (Serie A, 13 j)",
+   "day": "2026-11-30",
+   "kickoff": "2026-11-30T19:45Z",
+   "prio": 3,
+   "live_score": "0-1",
+   "minute": "FT"
   },
   {
    "league": "La Liga 2",
@@ -4204,26 +4204,6 @@
    "kickoff": "2026-11-29T19:00Z",
    "prio": 9,
    "live_score": "0-1",
-   "minute": "FT"
-  },
-  {
-   "league": "Super League (GRE)",
-   "home": "AEK Athens",
-   "away": "PAOK",
-   "status": "finished",
-   "conf": 58,
-   "victoire": "Victoire AEK Athens",
-   "score_exact": "2-1 (8%) · 3-1 (6%)",
-   "double_chance": "1X 81%",
-   "corner": "N/D",
-   "over": "Over 2.5 59%",
-   "btts": "BTTS OUI 54%",
-   "analyse": "Resultat 3-2 | 1X2 OK | DC OK | O/U OK | BTTS OK | Score RATE | pronostic fige avant match",
-   "contexte": "Face-à-face (8 confrontations) : AEK Athens 2V · 3N · PAOK 3V (scores : 1-1 x2, 2-1, 2-3)  ||  AEK Athens : 3e/14 (23 pts en 10 m.) | repos 5 j | prochains : Olympiacos (Super League (GRE), 6 j), Galatasaray (Ligue des champions, 9 j), Volos NFC (Super League (GRE), 14 j)  ||  PAOK : 4e/14 (22 pts en 11 m.) | repos 7 j | prochains : Volos NFC (Super League (GRE), 7 j), Panathinaikos (Super League (GRE), 14 j)",
-   "day": "2026-11-29",
-   "kickoff": "2026-11-29T19:00Z",
-   "prio": 9,
-   "live_score": "3-2",
    "minute": "FT"
   }
  ]
