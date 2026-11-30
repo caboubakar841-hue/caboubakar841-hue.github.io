@@ -1,7 +1,7 @@
 {
- "date": "2026-11-30 20:34 UTC",
+ "date": "2026-11-30 20:42 UTC",
  "version": "V17",
- "ts": "2026-11-30T20:34:20.295001+00:00",
+ "ts": "2026-11-30T20:42:38.578191+00:00",
  "stats": {
   "n": 769,
   "n_avant": 432,
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:700~e:401879229\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 5 s"
+  "Durée du run : 3 s"
  ],
  "tickets": [
   {
@@ -2624,7 +2624,7 @@
    "kickoff": "2026-11-30T20:00Z",
    "prio": 3,
    "live_score": "0-0",
-   "minute": "33'"
+   "minute": "41'"
   },
   {
    "league": "Serie A",
@@ -2664,7 +2664,7 @@
    "kickoff": "2026-11-30T19:30Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "HT"
+   "minute": "54'"
   },
   {
    "league": "Serie B",
@@ -2684,7 +2684,7 @@
    "kickoff": "2026-11-30T19:30Z",
    "prio": 9,
    "live_score": "2-0",
-   "minute": "HT"
+   "minute": "54'"
   },
   {
    "league": "Liga Portugal",
@@ -2704,7 +2704,7 @@
    "kickoff": "2026-11-30T20:15Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "19'"
+   "minute": "27'"
   },
   {
    "league": "Liga Portugal",
@@ -2724,7 +2724,7 @@
    "kickoff": "2026-11-30T20:15Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "19'"
+   "minute": "28'"
   },
   {
    "league": "Liga Equateur",
@@ -2744,7 +2744,7 @@
    "kickoff": "2026-11-30T20:30Z",
    "prio": 12,
    "live_score": "0-0",
-   "minute": "4'"
+   "minute": "12'"
   },
   {
    "league": "Women's International Friendly",
