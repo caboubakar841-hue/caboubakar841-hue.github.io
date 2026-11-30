@@ -1,10 +1,10 @@
 {
- "date": "2026-11-30 14:52 UTC",
+ "date": "2026-11-30 15:01 UTC",
  "version": "V17",
- "ts": "2026-11-30T14:52:50.173673+00:00",
+ "ts": "2026-11-30T15:01:16.374953+00:00",
  "stats": {
-  "n": 763,
-  "n_avant": 427,
+  "n": 764,
+  "n_avant": 428,
   "dc": 78,
   "over": 54,
   "btts": 55,
@@ -12,7 +12,7 @@
   "1x2": 60,
   "n_fav": 365,
   "serre": 73,
-  "n_serre": 398,
+  "n_serre": 399,
   "base_dom": 47,
   "n_euro": 21,
   "dc_euro": 86,
@@ -25,7 +25,7 @@
  },
  "diag": [
   "Compétitions suivies : 90 dont 14 découvertes automatiquement",
-  "Matchs trouvés aujourd'hui par compétition : ita.1 2, por.1 2, tur.1 2, esp.1 1, esp.2 1, ita.2 1, den.1 1, ecu.1 1, ind.2 1, rus.1 1, ind.1 1, nor.1 1",
+  "Matchs trouvés aujourd'hui par compétition : ita.1 2, por.1 2, tur.1 2, esp.1 1, esp.2 1, ita.2 1, den.1 1, ecu.1 1, rus.1 1, ind.1 1, nor.1 1",
   "Matchs ignorés car illisibles : 0",
   "Matchs sans données masqués (remplacés par d'autres) : 55",
   "Matchs africains affichés (à venir / live) : 7",
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:700~e:401879229\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 4 s"
+  "Durée du run : 3 s"
  ],
  "tickets": [
   {
@@ -155,8 +155,8 @@
        "pick": "Under 3.5 buts",
        "code": "U35",
        "p": 69,
-       "ok": null,
-       "score": null
+       "ok": false,
+       "score": "3-1"
       }
      ],
      "combined": 3.2,
@@ -2607,26 +2607,6 @@
  ],
  "matches": [
   {
-   "league": "Indian Football League",
-   "home": "Nagaland United SC",
-   "away": "Dempo Sports Club",
-   "status": "live",
-   "conf": 75,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "1-2 (9%) · 2-1 (8%)",
-   "double_chance": "12 75%",
-   "corner": "N/D",
-   "over": "Over 2.5 53%",
-   "btts": "BTTS OUI 56%",
-   "analyse": "2026-11-30 | Buts attendus Nagaland United SC 1.3 - Dempo Sports Club 1.5 | 1/N/2 : 32/25/43% | base sur 4 et 5 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Nagaland United SC : repos 5 j | prochains : Chanmari FC (Indian Football League, 7 j)  ||  Dempo Sports Club : repos 7 j | prochains : Rajasthan United FC (Indian Football League, 8 j)",
-   "day": "2026-11-30",
-   "kickoff": "2026-11-30T13:00Z",
-   "prio": 10,
-   "live_score": "3-1",
-   "minute": "90'+3'"
-  },
-  {
    "league": "Women's International Friendly",
    "home": "Algeria",
    "away": "Nigeria",
@@ -3345,6 +3325,26 @@
    "day": "2026-12-01",
    "kickoff": "2026-12-01T19:45Z",
    "prio": 9
+  },
+  {
+   "league": "Indian Football League",
+   "home": "Nagaland United SC",
+   "away": "Dempo Sports Club",
+   "status": "finished",
+   "conf": 75,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "1-2 (9%) · 2-1 (8%)",
+   "double_chance": "12 75%",
+   "corner": "N/D",
+   "over": "Over 2.5 53%",
+   "btts": "BTTS OUI 56%",
+   "analyse": "Resultat 3-1 | 1X2 OK | DC OK | O/U OK | BTTS OK | Score RATE | pronostic fige avant match",
+   "contexte": "Nagaland United SC : repos 5 j | prochains : Chanmari FC (Indian Football League, 7 j)  ||  Dempo Sports Club : repos 7 j | prochains : Rajasthan United FC (Indian Football League, 8 j)",
+   "day": "2026-11-30",
+   "kickoff": "2026-11-30T13:00Z",
+   "prio": 10,
+   "live_score": "3-1",
+   "minute": "FT"
   },
   {
    "league": "Indian Football League",
@@ -4124,26 +4124,6 @@
    "kickoff": "2026-11-29T18:00Z",
    "prio": 9,
    "live_score": "4-1",
-   "minute": "FT"
-  },
-  {
-   "league": "Women's International Friendly",
-   "home": "Malta",
-   "away": "Kosovo",
-   "status": "finished",
-   "conf": 53,
-   "victoire": "Victoire Malta",
-   "score_exact": "1-0 (15%) · 2-0 (11%)",
-   "double_chance": "1X 80%",
-   "corner": "N/D",
-   "over": "Under 2.5 60%",
-   "btts": "BTTS NON 58%",
-   "analyse": "Resultat 2-2 | 1X2 RATE | DC OK | O/U RATE | BTTS RATE | Score RATE | calcule apres coup, sans voir le match",
-   "contexte": "",
-   "day": "2026-11-29",
-   "kickoff": "2026-11-29T18:00Z",
-   "prio": 13,
-   "live_score": "2-2",
    "minute": "FT"
   }
  ]
