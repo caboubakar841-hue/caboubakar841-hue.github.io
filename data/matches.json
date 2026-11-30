@@ -1,10 +1,10 @@
 {
- "date": "2026-11-30 14:36 UTC",
+ "date": "2026-11-30 14:44 UTC",
  "version": "V17",
- "ts": "2026-11-30T14:36:04.435899+00:00",
+ "ts": "2026-11-30T14:44:32.860667+00:00",
  "stats": {
   "n": 763,
-  "n_avant": 429,
+  "n_avant": 427,
   "dc": 78,
   "over": 54,
   "btts": 55,
@@ -16,12 +16,12 @@
   "base_dom": 47,
   "n_euro": 21,
   "dc_euro": 86,
-  "n_ctx": 274,
-  "brier_ctx": 0.618,
-  "brier_base": 0.625,
-  "n_h2h": 249,
-  "brier_h2h": 0.612,
-  "brier_noh2h": 0.621
+  "n_ctx": 272,
+  "brier_ctx": 0.614,
+  "brier_base": 0.622,
+  "n_h2h": 248,
+  "brier_h2h": 0.61,
+  "brier_noh2h": 0.619
  },
  "diag": [
   "Compétitions suivies : 90 dont 14 découvertes automatiquement",
@@ -29,12 +29,12 @@
   "Matchs ignorés car illisibles : 0",
   "Matchs sans données masqués (remplacés par d'autres) : 55",
   "Matchs africains affichés (à venir / live) : 7",
-  "Matchs ajoutés par le filet « tous les matchs ESPN » : 73",
+  "Matchs ajoutés par le filet « tous les matchs ESPN » : 72",
   "Cartes à venir affichées : 40 (jours : 2026-11-30, 2026-12-01, 2026-12-02)",
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:700~e:401879229\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 4 s"
+  "Durée du run : 3 s"
  ],
  "tickets": [
   {
@@ -2624,7 +2624,7 @@
    "kickoff": "2026-11-30T13:00Z",
    "prio": 10,
    "live_score": "3-1",
-   "minute": "76'"
+   "minute": "85'"
   },
   {
    "league": "Women's International Friendly",
