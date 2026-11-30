@@ -1,40 +1,40 @@
 {
- "date": "2026-11-30 22:14 UTC",
+ "date": "2026-11-30 22:22 UTC",
  "version": "V17",
- "ts": "2026-11-30T22:14:32.897185+00:00",
+ "ts": "2026-11-30T22:22:50.785828+00:00",
  "stats": {
-  "n": 774,
-  "n_avant": 437,
+  "n": 775,
+  "n_avant": 438,
   "dc": 78,
   "over": 55,
   "btts": 55,
   "score": 17,
   "1x2": 60,
-  "n_fav": 368,
+  "n_fav": 369,
   "serre": 73,
   "n_serre": 406,
   "base_dom": 47,
   "n_euro": 21,
   "dc_euro": 86,
-  "n_ctx": 280,
-  "brier_ctx": 0.613,
+  "n_ctx": 281,
+  "brier_ctx": 0.615,
   "brier_base": 0.621,
-  "n_h2h": 256,
-  "brier_h2h": 0.609,
-  "brier_noh2h": 0.618
+  "n_h2h": 257,
+  "brier_h2h": 0.611,
+  "brier_noh2h": 0.619
  },
  "diag": [
   "Compétitions suivies : 90 dont 14 découvertes automatiquement",
-  "Matchs trouvés aujourd'hui par compétition : por.1 1, ecu.1 1",
+  "Matchs trouvés aujourd'hui par compétition : ecu.1 1",
   "Matchs ignorés car illisibles : 0",
   "Matchs sans données masqués (remplacés par d'autres) : 52",
   "Matchs africains affichés (à venir / live) : 6",
-  "Matchs ajoutés par le filet « tous les matchs ESPN » : 64",
+  "Matchs ajoutés par le filet « tous les matchs ESPN » : 63",
   "Cartes à venir affichées : 40 (jours : 2026-11-30, 2026-12-01, 2026-12-02)",
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:700~e:401879229\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 4 s"
+  "Durée du run : 6 s"
  ],
  "tickets": [
   {
@@ -2607,26 +2607,6 @@
  ],
  "matches": [
   {
-   "league": "Liga Portugal",
-   "home": "Casa Pia",
-   "away": "Braga",
-   "status": "live",
-   "conf": 58,
-   "victoire": "Victoire Braga",
-   "score_exact": "0-1 (18%) · 0-2 (13%)",
-   "double_chance": "12 81%",
-   "corner": "N/D",
-   "over": "Under 2.5 63%",
-   "btts": "BTTS NON 65%",
-   "analyse": "2026-11-30 | Buts attendus Casa Pia 0.7 - Braga 1.4 | 1/N/2 : 23/19/58% | base sur 10 et 10 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (8 confrontations) : Casa Pia 3V · 0N · Braga 5V (scores : 0-1 x2, 2-1 x2, 1-0)  ||  Casa Pia : 16e/18 (8 pts en 10 m.) | repos 23 j | prochains : Rio Ave (Liga Portugal, 6 j), C.D. Nacional (Liga Portugal, 13 j)  ||  Braga : 7e/18 (16 pts en 10 m.) | repos 4 j | prochains : Arouca (Liga Portugal, 5 j), SK Brann (Conference League, 10 j), Benfica (Liga Portugal, 14 j)",
-   "day": "2026-11-30",
-   "kickoff": "2026-11-30T20:15Z",
-   "prio": 9,
-   "live_score": "1-1",
-   "minute": "90'+7'"
-  },
-  {
    "league": "Liga Equateur",
    "home": "Mushuc Runa",
    "away": "Técnico Universitario",
@@ -2644,7 +2624,7 @@
    "kickoff": "2026-11-30T20:30Z",
    "prio": 12,
    "live_score": "1-3",
-   "minute": "85'"
+   "minute": "90'+4'"
   },
   {
    "league": "Women's International Friendly",
@@ -3384,6 +3364,26 @@
    "kickoff": "2026-11-30T20:15Z",
    "prio": 9,
    "live_score": "4-0",
+   "minute": "FT"
+  },
+  {
+   "league": "Liga Portugal",
+   "home": "Casa Pia",
+   "away": "Braga",
+   "status": "finished",
+   "conf": 58,
+   "victoire": "Victoire Braga",
+   "score_exact": "0-1 (18%) · 0-2 (13%)",
+   "double_chance": "12 81%",
+   "corner": "N/D",
+   "over": "Under 2.5 63%",
+   "btts": "BTTS NON 65%",
+   "analyse": "Resultat 1-1 | 1X2 RATE | DC RATE | O/U OK | BTTS RATE | Score RATE | pronostic fige avant match",
+   "contexte": "Face-à-face (8 confrontations) : Casa Pia 3V · 0N · Braga 5V (scores : 0-1 x2, 2-1 x2, 1-0)  ||  Casa Pia : 16e/18 (8 pts en 10 m.) | repos 23 j | prochains : Rio Ave (Liga Portugal, 6 j), C.D. Nacional (Liga Portugal, 13 j)  ||  Braga : 7e/18 (16 pts en 10 m.) | repos 4 j | prochains : Arouca (Liga Portugal, 5 j), SK Brann (Conference League, 10 j), Benfica (Liga Portugal, 14 j)",
+   "day": "2026-11-30",
+   "kickoff": "2026-11-30T20:15Z",
+   "prio": 9,
+   "live_score": "1-1",
    "minute": "FT"
   },
   {
@@ -4144,26 +4144,6 @@
    "kickoff": "2026-11-29T20:00Z",
    "prio": 12,
    "live_score": "0-0",
-   "minute": "FT"
-  },
-  {
-   "league": "Serie A",
-   "home": "Como",
-   "away": "Juventus",
-   "status": "finished",
-   "conf": 77,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "1-0 (14%) · 0-1 (11%)",
-   "double_chance": "12 77%",
-   "corner": "N/D",
-   "over": "Under 2.5 58%",
-   "btts": "BTTS NON 55%",
-   "analyse": "Resultat 3-0 | 1X2 OK | DC OK | O/U RATE | BTTS OK | Score RATE | pronostic fige avant match",
-   "contexte": "Face-à-face (4 confrontations) : Como 2V · 0N · Juventus 2V (scores : 2-0 x2, 0-3, 1-2)  ||  Como : 5e/20 (26 pts en 12 m.) | repos 5 j | prochains : Cremonese (Coupe d'Italie, 3 j), Monza (Serie A, 6 j), Real Betis (Ligue des champions, 10 j)  ||  Juventus : 7e/20 (21 pts en 12 m.) | repos 3 j | prochains : Sassuolo (Coupe d'Italie, 4 j), Udinese (Serie A, 7 j), Hapoel Be'er (Ligue Europa, 11 j)",
-   "day": "2026-11-29",
-   "kickoff": "2026-11-29T19:45Z",
-   "prio": 3,
-   "live_score": "3-0",
    "minute": "FT"
   }
  ]
