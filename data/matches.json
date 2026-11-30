@@ -1,31 +1,31 @@
 {
- "date": "2026-11-30 21:49 UTC",
+ "date": "2026-11-30 21:57 UTC",
  "version": "V17",
- "ts": "2026-11-30T21:49:35.250056+00:00",
+ "ts": "2026-11-30T21:57:52.021364+00:00",
  "stats": {
-  "n": 772,
-  "n_avant": 435,
+  "n": 773,
+  "n_avant": 436,
   "dc": 78,
   "over": 54,
   "btts": 55,
   "score": 17,
   "1x2": 60,
   "n_fav": 367,
-  "serre": 74,
-  "n_serre": 405,
+  "serre": 73,
+  "n_serre": 406,
   "base_dom": 47,
   "n_euro": 21,
   "dc_euro": 86,
-  "n_ctx": 278,
-  "brier_ctx": 0.614,
+  "n_ctx": 279,
+  "brier_ctx": 0.615,
   "brier_base": 0.622,
-  "n_h2h": 254,
-  "brier_h2h": 0.61,
+  "n_h2h": 255,
+  "brier_h2h": 0.611,
   "brier_noh2h": 0.619
  },
  "diag": [
   "Compétitions suivies : 90 dont 14 découvertes automatiquement",
-  "Matchs trouvés aujourd'hui par compétition : por.1 2, esp.1 1, ecu.1 1",
+  "Matchs trouvés aujourd'hui par compétition : por.1 2, ecu.1 1",
   "Matchs ignorés car illisibles : 0",
   "Matchs sans données masqués (remplacés par d'autres) : 52",
   "Matchs africains affichés (à venir / live) : 6",
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:700~e:401879229\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 4 s"
+  "Durée du run : 6 s"
  ],
  "tickets": [
   {
@@ -209,8 +209,8 @@
        "pick": "Under 3.5 buts",
        "code": "U35",
        "p": 88,
-       "ok": null,
-       "score": null
+       "ok": true,
+       "score": "0-0"
       },
       {
        "id": "401932000",
@@ -2607,26 +2607,6 @@
  ],
  "matches": [
   {
-   "league": "La Liga",
-   "home": "Espanyol",
-   "away": "Getafe",
-   "status": "live",
-   "conf": 75,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "1-0 (20%) · 0-1 (13%)",
-   "double_chance": "12 75%",
-   "corner": "N/D",
-   "over": "Under 2.5 71%",
-   "btts": "BTTS NON 68%",
-   "analyse": "2026-11-30 | Buts attendus Espanyol 1.1 - Getafe 0.7 | 1/N/2 : 49/25/26% | base sur 12 et 12 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (6 confrontations) : Espanyol 4V · 0N · Getafe 2V (scores : 1-0 x3, 2-1, 0-1)  ||  Espanyol : 16e/20 (12 pts en 12 m.) | repos 10 j | prochains : Alavés (La Liga, 4 j), Celta Vigo (La Liga, 14 j)  ||  Getafe : 18e/20 (12 pts en 12 m.) | repos 4 j | prochains : Real Ávila (Coupe du Roi, 3 j), Valencia (La Liga, 6 j), Inter D'Escaldes (Conference League, 10 j)",
-   "day": "2026-11-30",
-   "kickoff": "2026-11-30T20:00Z",
-   "prio": 3,
-   "live_score": "0-0",
-   "minute": "90'+1'"
-  },
-  {
    "league": "Liga Portugal",
    "home": "Benfica",
    "away": "FC Famalicao",
@@ -2643,8 +2623,8 @@
    "day": "2026-11-30",
    "kickoff": "2026-11-30T20:15Z",
    "prio": 9,
-   "live_score": "3-0",
-   "minute": "76'"
+   "live_score": "4-0",
+   "minute": "85'"
   },
   {
    "league": "Liga Portugal",
@@ -2664,7 +2644,7 @@
    "kickoff": "2026-11-30T20:15Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "72'"
+   "minute": "81'"
   },
   {
    "league": "Liga Equateur",
@@ -2684,7 +2664,7 @@
    "kickoff": "2026-11-30T20:30Z",
    "prio": 12,
    "live_score": "1-3",
-   "minute": "60'"
+   "minute": "69'"
   },
   {
    "league": "Women's International Friendly",
@@ -3405,6 +3385,26 @@
    "day": "2026-12-01",
    "kickoff": "2026-12-01T19:00Z",
    "prio": 12
+  },
+  {
+   "league": "La Liga",
+   "home": "Espanyol",
+   "away": "Getafe",
+   "status": "finished",
+   "conf": 75,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "1-0 (20%) · 0-1 (13%)",
+   "double_chance": "12 75%",
+   "corner": "N/D",
+   "over": "Under 2.5 71%",
+   "btts": "BTTS NON 68%",
+   "analyse": "Resultat 0-0 | 1X2 RATE | DC RATE | O/U OK | BTTS OK | Score RATE | pronostic fige avant match",
+   "contexte": "Face-à-face (6 confrontations) : Espanyol 4V · 0N · Getafe 2V (scores : 1-0 x3, 2-1, 0-1)  ||  Espanyol : 16e/20 (12 pts en 12 m.) | repos 10 j | prochains : Alavés (La Liga, 4 j), Celta Vigo (La Liga, 14 j)  ||  Getafe : 18e/20 (12 pts en 12 m.) | repos 4 j | prochains : Real Ávila (Coupe du Roi, 3 j), Valencia (La Liga, 6 j), Inter D'Escaldes (Conference League, 10 j)",
+   "day": "2026-11-30",
+   "kickoff": "2026-11-30T20:00Z",
+   "prio": 3,
+   "live_score": "0-0",
+   "minute": "FT"
   },
   {
    "league": "Serie A",
@@ -4184,26 +4184,6 @@
    "kickoff": "2026-11-29T19:45Z",
    "prio": 3,
    "live_score": "1-3",
-   "minute": "FT"
-  },
-  {
-   "league": "Eredivisie",
-   "home": "NEC Nijmegen",
-   "away": "FC Twente",
-   "status": "finished",
-   "conf": 63,
-   "victoire": "Victoire FC Twente",
-   "score_exact": "1-2 (9%) · 1-3 (7%)",
-   "double_chance": "X2 86%",
-   "corner": "N/D",
-   "over": "Over 2.5 66%",
-   "btts": "BTTS OUI 61%",
-   "analyse": "Resultat 0-1 | 1X2 OK | DC OK | O/U RATE | BTTS RATE | Score RATE | pronostic fige avant match",
-   "contexte": "Face-à-face (8 confrontations) : NEC Nijmegen 1V · 3N · FC Twente 4V (scores : 3-3 x2, 0-4, 1-0)  ||  NEC Nijmegen : 14e/18 (11 pts en 11 m.) | repos 3 j | prochains : Sparta Rotterdam (Eredivisie, 6 j), Ararat-Armenia (Ligue Europa, 11 j), AZ Alkmaar (Eredivisie, 14 j)  ||  FC Twente : 2e/18 (27 pts en 12 m.) | repos 3 j | prochains : Go Ahead Eagles (Eredivisie, 7 j), AGF (Conference League, 11 j)",
-   "day": "2026-11-29",
-   "kickoff": "2026-11-29T19:00Z",
-   "prio": 9,
-   "live_score": "0-1",
    "minute": "FT"
   }
  ]
