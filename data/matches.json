@@ -1,9 +1,9 @@
 {
- "date": "2026-11-30 19:19 UTC",
+ "date": "2026-11-30 19:27 UTC",
  "version": "V17",
- "ts": "2026-11-30T19:19:27.109113+00:00",
+ "ts": "2026-11-30T19:27:43.391273+00:00",
  "stats": {
-  "n": 765,
+  "n": 766,
   "n_avant": 429,
   "dc": 78,
   "over": 54,
@@ -12,7 +12,7 @@
   "1x2": 60,
   "n_fav": 365,
   "serre": 74,
-  "n_serre": 400,
+  "n_serre": 401,
   "base_dom": 47,
   "n_euro": 21,
   "dc_euro": 86,
@@ -28,13 +28,13 @@
   "Matchs trouvés aujourd'hui par compétition : ita.1 2, por.1 2, esp.1 1, esp.2 1, ita.2 1, tur.1 1, den.1 1, ecu.1 1, nor.1 1",
   "Matchs ignorés car illisibles : 0",
   "Matchs sans données masqués (remplacés par d'autres) : 53",
-  "Matchs africains affichés (à venir / live) : 7",
-  "Matchs ajoutés par le filet « tous les matchs ESPN » : 65",
+  "Matchs africains affichés (à venir / live) : 6",
+  "Matchs ajoutés par le filet « tous les matchs ESPN » : 64",
   "Cartes à venir affichées : 40 (jours : 2026-11-30, 2026-12-01, 2026-12-02)",
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:700~e:401879229\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 3 s"
+  "Durée du run : 6 s"
  ],
  "tickets": [
   {
@@ -2624,7 +2624,7 @@
    "kickoff": "2026-11-30T17:30Z",
    "prio": 3,
    "live_score": "1-2",
-   "minute": "88'"
+   "minute": "90'+6'"
   },
   {
    "league": "Super Lig",
@@ -2644,7 +2644,7 @@
    "kickoff": "2026-11-30T18:00Z",
    "prio": 9,
    "live_score": "1-1",
-   "minute": "60'"
+   "minute": "69'"
   },
   {
    "league": "Superliga (DEN)",
@@ -2664,25 +2664,7 @@
    "kickoff": "2026-11-30T18:00Z",
    "prio": 9,
    "live_score": "2-1",
-   "minute": "61'"
-  },
-  {
-   "league": "Women's International Friendly",
-   "home": "Algeria",
-   "away": "Nigeria",
-   "status": "today",
-   "conf": 78,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "2-1 (8%) · 1-2 (7%)",
-   "double_chance": "12 78%",
-   "corner": "N/D",
-   "over": "Over 2.5 70%",
-   "btts": "BTTS OUI 70%",
-   "analyse": "2026-11-30 | Buts attendus Algeria 1.9 - Nigeria 1.7 | 1/N/2 : 44/22/35% | base sur 1 et 1 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Algeria : repos 55 j  ||  Nigeria : repos 55 j",
-   "day": "2026-11-30",
-   "kickoff": "2026-11-30T17:00Z",
-   "prio": -1
+   "minute": "70'"
   },
   {
    "league": "Serie A",
@@ -3385,6 +3367,44 @@
    "day": "2026-12-01",
    "kickoff": "2026-12-01T10:30Z",
    "prio": 10
+  },
+  {
+   "league": "Indian Football League",
+   "home": "Chanmari FC",
+   "away": "Mohammedan SC",
+   "status": "today",
+   "conf": 78,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "2-1 (8%) · 1-2 (7%)",
+   "double_chance": "12 78%",
+   "corner": "N/D",
+   "over": "Over 2.5 71%",
+   "btts": "BTTS OUI 70%",
+   "analyse": "2026-12-01 | Buts attendus Chanmari FC 2.0 - Mohammedan SC 1.7 | 1/N/2 : 45/22/34% | base sur 4 et 4 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Chanmari FC : repos 7 j | prochains : Nagaland United SC (Indian Football League, 6 j)  ||  Mohammedan SC : repos 6 j | prochains : Samaleswari SC (Indian Football League, 8 j), Real Kashmir (Indian Football League, 13 j)",
+   "day": "2026-12-01",
+   "kickoff": "2026-12-01T13:00Z",
+   "prio": 10
+  },
+  {
+   "league": "Women's International Friendly",
+   "home": "Algeria",
+   "away": "Nigeria",
+   "status": "finished",
+   "conf": 78,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "2-1 (8%) · 1-2 (7%)",
+   "double_chance": "12 78%",
+   "corner": "N/D",
+   "over": "Over 2.5 70%",
+   "btts": "BTTS OUI 70%",
+   "analyse": "Resultat 0-2 | 1X2 OK | DC OK | O/U RATE | BTTS RATE | Score RATE | calcule apres coup, sans voir le match",
+   "contexte": "",
+   "day": "2026-11-30",
+   "kickoff": "2026-11-30T17:00Z",
+   "prio": -1,
+   "live_score": "0-2",
+   "minute": "FT"
   },
   {
    "league": "Super Lig",
@@ -4164,26 +4184,6 @@
    "kickoff": "2026-11-29T18:30Z",
    "prio": 3,
    "live_score": "1-2",
-   "minute": "FT"
-  },
-  {
-   "league": "Pro League",
-   "home": "Union St.-Gilloise",
-   "away": "KAA Gent",
-   "status": "finished",
-   "conf": 55,
-   "victoire": "Victoire Union St.-Gilloise",
-   "score_exact": "1-0 (13%) · 2-0 (11%)",
-   "double_chance": "1X 86%",
-   "corner": "N/D",
-   "over": "Under 2.5 55%",
-   "btts": "BTTS NON 51%",
-   "analyse": "Resultat 3-1 | 1X2 OK | DC OK | O/U RATE | BTTS RATE | Score RATE | pronostic fige avant match",
-   "contexte": "Face-à-face (8 confrontations) : Union St.-Gilloise 4V · 4N · KAA Gent 0V (scores : 0-0 x3, 3-1 x2, 3-0)  ||  Union St.-Gilloise : 1e/18 (28 pts en 10 m.) | repos 3 j | prochains : Lyon (Ligue Europa, 11 j), KV Mechelen (Pro League, 14 j)  ||  KAA Gent : 4e/18 (25 pts en 11 m.) | repos 3 j | prochains : FC Thun (Conference League, 11 j), Sint-Truidense (Pro League, 14 j)",
-   "day": "2026-11-29",
-   "kickoff": "2026-11-29T18:15Z",
-   "prio": 9,
-   "live_score": "3-1",
    "minute": "FT"
   }
  ]
