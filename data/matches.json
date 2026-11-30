@@ -1,7 +1,7 @@
 {
- "date": "2026-11-30 20:26 UTC",
+ "date": "2026-11-30 20:34 UTC",
  "version": "V17",
- "ts": "2026-11-30T20:26:00.553823+00:00",
+ "ts": "2026-11-30T20:34:20.295001+00:00",
  "stats": {
   "n": 769,
   "n_avant": 432,
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:700~e:401879229\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 6 s"
+  "Durée du run : 5 s"
  ],
  "tickets": [
   {
@@ -2624,7 +2624,7 @@
    "kickoff": "2026-11-30T20:00Z",
    "prio": 3,
    "live_score": "0-0",
-   "minute": "25'"
+   "minute": "33'"
   },
   {
    "league": "Serie A",
@@ -2644,7 +2644,7 @@
    "kickoff": "2026-11-30T19:45Z",
    "prio": 3,
    "live_score": "0-1",
-   "minute": "40'"
+   "minute": "HT"
   },
   {
    "league": "La Liga 2",
@@ -2704,7 +2704,7 @@
    "kickoff": "2026-11-30T20:15Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "10'"
+   "minute": "19'"
   },
   {
    "league": "Liga Portugal",
@@ -2724,13 +2724,13 @@
    "kickoff": "2026-11-30T20:15Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "11'"
+   "minute": "19'"
   },
   {
    "league": "Liga Equateur",
    "home": "Mushuc Runa",
    "away": "Técnico Universitario",
-   "status": "today",
+   "status": "live",
    "conf": 70,
    "victoire": "Serré : pas de nul (12)",
    "score_exact": "2-1 (8%) · 1-2 (7%)",
@@ -2742,7 +2742,9 @@
    "contexte": "Face-à-face (8 confrontations) : Mushuc Runa 3V · 3N · Técnico Universitario 2V (scores : 1-0 x2, 2-2, 1-1)  ||  Mushuc Runa : repos 8 j | prochains : Manta F.C. (Liga Equateur, 5 j), Deportivo Cuenca (Liga Equateur, 13 j)  ||  Técnico Universitario : repos 9 j | prochains : Orense (Liga Equateur, 6 j), Delfín (Liga Equateur, 13 j)",
    "day": "2026-11-30",
    "kickoff": "2026-11-30T20:30Z",
-   "prio": 12
+   "prio": 12,
+   "live_score": "0-0",
+   "minute": "4'"
   },
   {
    "league": "Women's International Friendly",
@@ -3444,6 +3446,24 @@
    "contexte": "Johor Darul Ta'zim : repos 7 j  ||  Daejeon Hana Citizen FC : repos 7 j",
    "day": "2026-12-01",
    "kickoff": "2026-12-01T12:15Z",
+   "prio": 12
+  },
+  {
+   "league": "Liga Bolivie",
+   "home": "Real Oruro",
+   "away": "ABB",
+   "status": "today",
+   "conf": 52,
+   "victoire": "Victoire Real Oruro",
+   "score_exact": "2-1 (9%) · 3-1 (6%)",
+   "double_chance": "12 82%",
+   "corner": "N/D",
+   "over": "Over 2.5 71%",
+   "btts": "BTTS OUI 68%",
+   "analyse": "2026-12-01 | Buts attendus Real Oruro 2.2 - ABB 1.5 | 1/N/2 : 52/18/31% | base sur 12 et 12 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (3 confrontations) : Real Oruro 1V · 0N · ABB 2V (scores : 0-1, 2-1, 1-4)  ||  Real Oruro : repos 4 j | prochains : Real Tomayapo (Liga Bolivie, 4 j)  ||  ABB : repos 4 j | prochains : Guabirá (Liga Bolivie, 5 j)",
+   "day": "2026-12-01",
+   "kickoff": "2026-12-01T19:00Z",
    "prio": 12
   },
   {
