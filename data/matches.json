@@ -1,27 +1,27 @@
 {
- "date": "2026-11-30 04:51 UTC",
+ "date": "2026-11-30 05:00 UTC",
  "version": "V17",
- "ts": "2026-11-30T04:51:59.578388+00:00",
+ "ts": "2026-11-30T05:00:21.762057+00:00",
  "stats": {
-  "n": 760,
-  "n_avant": 428,
+  "n": 761,
+  "n_avant": 429,
   "dc": 78,
   "over": 54,
   "btts": 55,
   "score": 17,
   "1x2": 60,
-  "n_fav": 361,
+  "n_fav": 362,
   "serre": 73,
   "n_serre": 399,
   "base_dom": 47,
   "n_euro": 21,
   "dc_euro": 86,
-  "n_ctx": 273,
-  "brier_ctx": 0.615,
-  "brier_base": 0.623,
-  "n_h2h": 248,
-  "brier_h2h": 0.61,
-  "brier_noh2h": 0.618
+  "n_ctx": 274,
+  "brier_ctx": 0.617,
+  "brier_base": 0.624,
+  "n_h2h": 249,
+  "brier_h2h": 0.612,
+  "brier_noh2h": 0.62
  },
  "diag": [
   "Compétitions suivies : 90 dont 14 découvertes automatiquement",
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:700~e:401879229\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 3 s"
+  "Durée du run : 5 s"
  ],
  "tickets": [
   {
@@ -220,8 +220,8 @@
        "pick": "Over 1.5 buts",
        "code": "O15",
        "p": 87,
-       "ok": null,
-       "score": null
+       "ok": true,
+       "score": "2-2"
       }
      ],
      "combined": 53.7,
@@ -2607,26 +2607,6 @@
  ],
  "matches": [
   {
-   "league": "Liga MX",
-   "home": "Cruz Azul",
-   "away": "León",
-   "status": "live",
-   "conf": 64,
-   "victoire": "Victoire Cruz Azul",
-   "score_exact": "2-1 (11%) · 3-1 (8%)",
-   "double_chance": "12 85%",
-   "corner": "N/D",
-   "over": "Over 2.5 70%",
-   "btts": "BTTS OUI 64%",
-   "analyse": "2026-11-30 | Buts attendus Cruz Azul 2.1 - León 1.4 | 1/N/2 : 64/15/21% | base sur 15 et 15 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (8 confrontations) : Cruz Azul 7V · 0N · León 1V (scores : 2-1 x4, 3-2 x2, 4-1)  ||  Cruz Azul : repos 3 j  ||  León : repos 3 j",
-   "day": "2026-11-30",
-   "kickoff": "2026-11-30T03:00Z",
-   "prio": 12,
-   "live_score": "2-2",
-   "minute": "90'+1'"
-  },
-  {
    "league": "Women's International Friendly",
    "home": "Algeria",
    "away": "Nigeria",
@@ -3345,6 +3325,26 @@
    "day": "2026-12-01",
    "kickoff": "2026-12-01T19:45Z",
    "prio": 9
+  },
+  {
+   "league": "Liga MX",
+   "home": "Cruz Azul",
+   "away": "León",
+   "status": "finished",
+   "conf": 64,
+   "victoire": "Victoire Cruz Azul",
+   "score_exact": "2-1 (11%) · 3-1 (8%)",
+   "double_chance": "12 85%",
+   "corner": "N/D",
+   "over": "Over 2.5 70%",
+   "btts": "BTTS OUI 64%",
+   "analyse": "Resultat 2-2 | 1X2 RATE | DC RATE | O/U OK | BTTS OK | Score RATE | pronostic fige avant match",
+   "contexte": "Face-à-face (8 confrontations) : Cruz Azul 7V · 0N · León 1V (scores : 2-1 x4, 3-2 x2, 4-1)  ||  Cruz Azul : repos 3 j  ||  León : repos 3 j",
+   "day": "2026-11-30",
+   "kickoff": "2026-11-30T03:00Z",
+   "prio": 12,
+   "live_score": "2-2",
+   "minute": "FT"
   },
   {
    "league": "Liga MX",
@@ -4124,26 +4124,6 @@
    "kickoff": "2026-11-29T17:30Z",
    "prio": 9,
    "live_score": "1-3",
-   "minute": "FT"
-  },
-  {
-   "league": "Pro League",
-   "home": "Standard Liege",
-   "away": "Club Brugge",
-   "status": "finished",
-   "conf": 83,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "1-2 (9%) · 2-1 (9%)",
-   "double_chance": "12 83%",
-   "corner": "N/D",
-   "over": "Over 2.5 64%",
-   "btts": "BTTS OUI 62%",
-   "analyse": "Resultat 3-1 | 1X2 OK | DC OK | O/U OK | BTTS OK | Score RATE | pronostic fige avant match",
-   "contexte": "Face-à-face (8 confrontations) : Standard Liege 4V · 0N · Club Brugge 4V (scores : 0-2 x2, 2-1 x2, 3-0)  ||  Standard Liege : 6e/18 (17 pts en 11 m.) | repos 7 j | prochains : Zulte-Waregem (Pro League, 13 j)  ||  Club Brugge : 3e/18 (25 pts en 10 m.) | repos 4 j | prochains : Napoli (Ligue des champions, 9 j), KVC Westerlo (Pro League, 14 j)",
-   "day": "2026-11-29",
-   "kickoff": "2026-11-29T17:30Z",
-   "prio": 9,
-   "live_score": "3-1",
    "minute": "FT"
   }
  ]
