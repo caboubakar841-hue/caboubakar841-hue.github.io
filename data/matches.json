@@ -1,7 +1,7 @@
 {
- "date": "2026-12-01 16:27 UTC",
+ "date": "2026-12-01 16:36 UTC",
  "version": "V17",
- "ts": "2026-12-01T16:27:37.644283+00:00",
+ "ts": "2026-12-01T16:36:03.163684+00:00",
  "stats": {
   "n": 766,
   "n_avant": 419,
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:740~e:401882792\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 4 s"
+  "Durée du run : 6 s"
  ],
  "tickets": [
   {
@@ -2607,6 +2607,26 @@
  ],
  "matches": [
   {
+   "league": "FIFA Women's World Cup Qualifying - Playoff Tournament",
+   "home": "Uzbekistan",
+   "away": "Ghana",
+   "status": "live",
+   "conf": 86,
+   "victoire": "Victoire Uzbekistan",
+   "score_exact": "3-1 (8%) · 4-1 (7%)",
+   "double_chance": "1X 95%",
+   "corner": "N/D",
+   "over": "Over 2.5 82%",
+   "btts": "BTTS OUI 57%",
+   "analyse": "2026-12-01 | Buts attendus Uzbekistan 3.6 - Ghana 0.9 | 1/N/2 : 86/9/5% | base sur 5 et 0 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "⚠️ Peu ou pas de données pour : Ghana (estimation neutre, très incertaine). Uzbekistan : repos 14 j  ||  Ghana",
+   "day": "2026-12-01",
+   "kickoff": "2026-12-01T16:30Z",
+   "prio": -1,
+   "live_score": "0-0",
+   "minute": "5'"
+  },
+  {
    "league": "FIFA Women's World Cup Qualifying - UEFA",
    "home": "Slovenia",
    "away": "Netherlands",
@@ -2624,7 +2644,27 @@
    "kickoff": "2026-12-01T16:00Z",
    "prio": 13,
    "live_score": "0-1",
-   "minute": "27'"
+   "minute": "36'"
+  },
+  {
+   "league": "FIFA Women's World Cup Qualifying - UEFA",
+   "home": "Finland",
+   "away": "Italy",
+   "status": "live",
+   "conf": 62,
+   "victoire": "Victoire Finland",
+   "score_exact": "2-1 (8%) · 3-1 (7%)",
+   "double_chance": "12 82%",
+   "corner": "N/D",
+   "over": "Over 2.5 78%",
+   "btts": "BTTS OUI 72%",
+   "analyse": "2026-12-01 | Buts attendus Finland 2.6 - Italy 1.5 | 1/N/2 : 62/18/20% | base sur 6 et 6 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Finland : repos 16 j  ||  Italy : repos 16 j",
+   "day": "2026-12-01",
+   "kickoff": "2026-12-01T16:30Z",
+   "prio": 13,
+   "live_score": "0-0",
+   "minute": "6'"
   },
   {
    "league": "Women's International Friendly",
@@ -2644,7 +2684,7 @@
    "kickoff": "2026-12-01T15:00Z",
    "prio": 13,
    "live_score": "1-2",
-   "minute": "67'"
+   "minute": "75'"
   },
   {
    "league": "Women's International Friendly",
@@ -2664,7 +2704,7 @@
    "kickoff": "2026-12-01T16:00Z",
    "prio": 13,
    "live_score": "2-0",
-   "minute": "27'"
+   "minute": "36'"
   },
   {
    "league": "Women's International Friendly",
@@ -2718,24 +2758,6 @@
    "contexte": "South Africa : repos 58 j  ||  Ecuador : repos 14 j",
    "day": "2026-12-01",
    "kickoff": "2026-12-01T19:00Z",
-   "prio": -1
-  },
-  {
-   "league": "FIFA Women's World Cup Qualifying - Playoff Tournament",
-   "home": "Uzbekistan",
-   "away": "Ghana",
-   "status": "today",
-   "conf": 86,
-   "victoire": "Victoire Uzbekistan",
-   "score_exact": "3-1 (8%) · 4-1 (7%)",
-   "double_chance": "1X 95%",
-   "corner": "N/D",
-   "over": "Over 2.5 82%",
-   "btts": "BTTS OUI 57%",
-   "analyse": "2026-12-01 | Buts attendus Uzbekistan 3.6 - Ghana 0.9 | 1/N/2 : 86/9/5% | base sur 5 et 0 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "⚠️ Peu ou pas de données pour : Ghana (estimation neutre, très incertaine). Uzbekistan : repos 14 j  ||  Ghana",
-   "day": "2026-12-01",
-   "kickoff": "2026-12-01T16:30Z",
    "prio": -1
   },
   {
@@ -3244,24 +3266,6 @@
   },
   {
    "league": "FIFA Women's World Cup Qualifying - UEFA",
-   "home": "Finland",
-   "away": "Italy",
-   "status": "today",
-   "conf": 62,
-   "victoire": "Victoire Finland",
-   "score_exact": "2-1 (8%) · 3-1 (7%)",
-   "double_chance": "12 82%",
-   "corner": "N/D",
-   "over": "Over 2.5 78%",
-   "btts": "BTTS OUI 72%",
-   "analyse": "2026-12-01 | Buts attendus Finland 2.6 - Italy 1.5 | 1/N/2 : 62/18/20% | base sur 6 et 6 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Finland : repos 16 j  ||  Italy : repos 16 j",
-   "day": "2026-12-01",
-   "kickoff": "2026-12-01T16:30Z",
-   "prio": 13
-  },
-  {
-   "league": "FIFA Women's World Cup Qualifying - UEFA",
    "home": "Poland",
    "away": "Republic of Ireland",
    "status": "today",
@@ -3384,6 +3388,42 @@
    "contexte": "Wales : repos 14 j  ||  Norway : repos 14 j",
    "day": "2026-12-01",
    "kickoff": "2026-12-01T19:15Z",
+   "prio": 13
+  },
+  {
+   "league": "FIFA Women's World Cup Qualifying - UEFA",
+   "home": "Scotland",
+   "away": "Sweden",
+   "status": "today",
+   "conf": 76,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "1-2 (10%) · 2-1 (7%)",
+   "double_chance": "12 76%",
+   "corner": "N/D",
+   "over": "Over 2.5 56%",
+   "btts": "BTTS OUI 58%",
+   "analyse": "2026-12-01 | Buts attendus Scotland 1.2 - Sweden 1.7 | 1/N/2 : 27/24/50% | base sur 6 et 6 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Scotland : repos 15 j  ||  Sweden : repos 14 j",
+   "day": "2026-12-01",
+   "kickoff": "2026-12-01T19:25Z",
+   "prio": 13
+  },
+  {
+   "league": "Dutch KNVB Beker",
+   "home": "Go Ahead Eagles",
+   "away": "TOP Oss",
+   "status": "today",
+   "conf": 75,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "2-1 (9%) · 1-2 (8%)",
+   "double_chance": "12 75%",
+   "corner": "N/D",
+   "over": "Over 2.5 53%",
+   "btts": "BTTS OUI 57%",
+   "analyse": "2026-12-01 | Buts attendus Go Ahead Eagles 1.5 - TOP Oss 1.3 | 1/N/2 : 41/25/34% | base sur 12 et 14 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Go Ahead Eagles : 12e/18 (13 pts en 12 m.) | repos 3 j | prochains : FC Twente (Eredivisie, 5 j), Heerenveen (Eredivisie, 11 j)  ||  TOP Oss : repos 11 j | prochains : Almere City (Dutch Keuken Kampioen Divisie, 3 j), Jong AZ (Dutch Keuken Kampioen Divisie, 6 j), FC Eindhoven (Dutch Keuken Kampioen Divisie, 10 j)",
+   "day": "2026-12-01",
+   "kickoff": "2026-12-01T20:00Z",
    "prio": 13
   },
   {
