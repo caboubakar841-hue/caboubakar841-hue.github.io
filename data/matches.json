@@ -1,16 +1,16 @@
 {
- "date": "2026-12-01 13:23 UTC",
+ "date": "2026-12-01 13:32 UTC",
  "version": "V17",
- "ts": "2026-12-01T13:23:54.234850+00:00",
+ "ts": "2026-12-01T13:32:14.080598+00:00",
  "stats": {
-  "n": 759,
+  "n": 760,
   "n_avant": 417,
   "dc": 78,
   "over": 55,
   "btts": 56,
   "score": 18,
   "1x2": 59,
-  "n_fav": 363,
+  "n_fav": 364,
   "serre": 73,
   "n_serre": 396,
   "base_dom": 46,
@@ -25,9 +25,9 @@
  },
  "diag": [
   "Compétitions suivies : 90 dont 14 découvertes automatiquement",
-  "Matchs trouvés aujourd'hui par compétition : eng.3 12, eng.4 11, esp.copa_del_rey 10, ger.dfb_pokal 4, bol.1 3, afc.champions 3, eng.1 1, col.1 1, ita.coppa_italia 1, ind.2 1",
+  "Matchs trouvés aujourd'hui par compétition : eng.3 12, eng.4 11, esp.copa_del_rey 10, ger.dfb_pokal 4, bol.1 3, afc.champions 3, eng.1 1, col.1 1, ita.coppa_italia 1",
   "Matchs ignorés car illisibles : 0",
-  "Matchs sans données masqués (remplacés par d'autres) : 46",
+  "Matchs sans données masqués (remplacés par d'autres) : 45",
   "Matchs africains affichés (à venir / live) : 6",
   "Matchs ajoutés par le filet « tous les matchs ESPN » : 66",
   "Cartes à venir affichées : 40 (jours : 2026-12-01, 2026-12-02, 2026-12-03)",
@@ -2624,7 +2624,7 @@
    "kickoff": "2026-12-01T12:15Z",
    "prio": 12,
    "live_score": "0-1",
-   "minute": "50'"
+   "minute": "58'"
   },
   {
    "league": "AFC Champions League",
@@ -2644,7 +2644,7 @@
    "kickoff": "2026-12-01T12:15Z",
    "prio": 12,
    "live_score": "0-0",
-   "minute": "51'"
+   "minute": "59'"
   },
   {
    "league": "AFC Champions League",
@@ -2664,27 +2664,7 @@
    "kickoff": "2026-12-01T12:15Z",
    "prio": 12,
    "live_score": "1-1",
-   "minute": "49'"
-  },
-  {
-   "league": "Women's International Friendly",
-   "home": "China",
-   "away": "Albania",
-   "status": "live",
-   "conf": 59,
-   "victoire": "Victoire Albania",
-   "score_exact": "1-2 (10%) · 1-3 (6%)",
-   "double_chance": "X2 82%",
-   "corner": "N/D",
-   "over": "Over 2.5 52%",
-   "btts": "BTTS OUI 51%",
-   "analyse": "2026-12-01 | Buts attendus China 0.9 - Albania 1.8 | 1/N/2 : 18/22/59% | base sur 6 et 6 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "China : repos 14 j  ||  Albania : repos 16 j",
-   "day": "2026-12-01",
-   "kickoff": "2026-12-01T11:35Z",
-   "prio": 13,
-   "live_score": "1-0",
-   "minute": "90'+1'"
+   "minute": "57'"
   },
   {
    "league": "Women's International Friendly",
@@ -3227,24 +3207,6 @@
    "prio": 9
   },
   {
-   "league": "Indian Football League",
-   "home": "Chanmari FC",
-   "away": "Mohammedan SC",
-   "status": "today",
-   "conf": 51,
-   "victoire": "Victoire Chanmari FC",
-   "score_exact": "2-1 (9%) · 3-1 (6%)",
-   "double_chance": "12 79%",
-   "corner": "N/D",
-   "over": "Over 2.5 72%",
-   "btts": "BTTS OUI 70%",
-   "analyse": "2026-12-01 | Buts attendus Chanmari FC 2.2 - Mohammedan SC 1.6 | 1/N/2 : 51/21/28% | base sur 4 et 4 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Chanmari FC : repos 7 j | prochains : Nagaland United SC (Indian Football League, 6 j), Gokulam Kerala FC (Indian Football League, 14 j)  ||  Mohammedan SC : repos 6 j | prochains : Samaleswari SC (Indian Football League, 8 j), Real Kashmir (Indian Football League, 13 j)",
-   "day": "2026-12-01",
-   "kickoff": "2026-12-01T13:00Z",
-   "prio": 10
-  },
-  {
    "league": "Liga Bolivie",
    "home": "Real Oruro",
    "away": "ABB",
@@ -3315,6 +3277,24 @@
    "day": "2026-12-01",
    "kickoff": "2026-12-01T23:30Z",
    "prio": 12
+  },
+  {
+   "league": "Women's International Friendly",
+   "home": "Singapore",
+   "away": "Lebanon",
+   "status": "today",
+   "conf": 68,
+   "victoire": "Victoire Lebanon",
+   "score_exact": "1-2 (9%) · 1-3 (8%)",
+   "double_chance": "X2 85%",
+   "corner": "N/D",
+   "over": "Over 2.5 71%",
+   "btts": "BTTS OUI 62%",
+   "analyse": "2026-12-01 | Buts attendus Singapore 1.1 - Lebanon 2.6 | 1/N/2 : 15/17/68% | base sur 2 et 4 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Singapore : repos 14 j  ||  Lebanon : repos 14 j",
+   "day": "2026-12-01",
+   "kickoff": "2026-12-01T11:30Z",
+   "prio": 13
   },
   {
    "league": "Women's International Friendly",
@@ -3405,6 +3385,26 @@
    "day": "2026-12-01",
    "kickoff": "2026-12-01T16:00Z",
    "prio": 13
+  },
+  {
+   "league": "Women's International Friendly",
+   "home": "China",
+   "away": "Albania",
+   "status": "finished",
+   "conf": 59,
+   "victoire": "Victoire Albania",
+   "score_exact": "1-2 (10%) · 1-3 (6%)",
+   "double_chance": "X2 82%",
+   "corner": "N/D",
+   "over": "Over 2.5 52%",
+   "btts": "BTTS OUI 51%",
+   "analyse": "Resultat 1-0 | 1X2 RATE | DC RATE | O/U RATE | BTTS RATE | Score RATE | calcule apres coup, sans voir le match",
+   "contexte": "",
+   "day": "2026-12-01",
+   "kickoff": "2026-12-01T11:35Z",
+   "prio": 13,
+   "live_score": "1-0",
+   "minute": "FT"
   },
   {
    "league": "Indian Football League",
@@ -4184,26 +4184,6 @@
    "kickoff": "2026-11-29T21:00Z",
    "prio": 12,
    "live_score": "2-1",
-   "minute": "FT"
-  },
-  {
-   "league": "Primera Paraguay",
-   "home": "Cerro Porteño",
-   "away": "Guaraní",
-   "status": "finished",
-   "conf": 71,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "1-0 (15%) · 0-1 (13%)",
-   "double_chance": "12 71%",
-   "corner": "N/D",
-   "over": "Under 2.5 68%",
-   "btts": "BTTS NON 61%",
-   "analyse": "Resultat 0-2 | 1X2 OK | DC OK | O/U OK | BTTS OK | Score RATE | pronostic fige avant match",
-   "contexte": "Face-à-face (8 confrontations) : Cerro Porteño 4V · 2N · Guaraní 2V (scores : 2-0 x2, 1-2, 0-1)  ||  Cerro Porteño : repos 6 j | prochains : Rubio Ñú (Primera Paraguay, 3 j)  ||  Guaraní : repos 9 j | prochains : Sportivo Trinidense (Primera Paraguay, 3 j)",
-   "day": "2026-11-29",
-   "kickoff": "2026-11-29T20:30Z",
-   "prio": 12,
-   "live_score": "0-2",
    "minute": "FT"
   }
  ]
