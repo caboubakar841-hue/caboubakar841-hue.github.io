@@ -1,9 +1,9 @@
 {
- "date": "2026-12-01 21:04 UTC",
+ "date": "2026-12-01 21:12 UTC",
  "version": "V17",
- "ts": "2026-12-01T21:04:14.337966+00:00",
+ "ts": "2026-12-01T21:12:33.594174+00:00",
  "stats": {
-  "n": 780,
+  "n": 781,
   "n_avant": 422,
   "dc": 78,
   "over": 55,
@@ -12,7 +12,7 @@
   "1x2": 59,
   "n_fav": 376,
   "serre": 74,
-  "n_serre": 404,
+  "n_serre": 405,
   "base_dom": 46,
   "n_euro": 21,
   "dc_euro": 86,
@@ -29,12 +29,12 @@
   "Matchs ignorés car illisibles : 0",
   "Matchs sans données masqués (remplacés par d'autres) : 45",
   "Matchs africains affichés (à venir / live) : 0",
-  "Matchs ajoutés par le filet « tous les matchs ESPN » : 36",
+  "Matchs ajoutés par le filet « tous les matchs ESPN » : 34",
   "Cartes à venir affichées : 40 (jours : 2026-12-01, 2026-12-02, 2026-12-03)",
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:740~e:401882792\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 2 s"
+  "Durée du run : 3 s"
  ],
  "tickets": [
   {
@@ -2624,7 +2624,7 @@
    "kickoff": "2026-12-01T20:00Z",
    "prio": 3,
    "live_score": "1-0",
-   "minute": "HT"
+   "minute": "53'"
   },
   {
    "league": "League One",
@@ -2643,8 +2643,8 @@
    "day": "2026-12-01",
    "kickoff": "2026-12-01T19:45Z",
    "prio": 9,
-   "live_score": "1-1",
-   "minute": "59'"
+   "live_score": "1-2",
+   "minute": "68'"
   },
   {
    "league": "League One",
@@ -2664,7 +2664,7 @@
    "kickoff": "2026-12-01T19:45Z",
    "prio": 9,
    "live_score": "0-2",
-   "minute": "62'"
+   "minute": "70'"
   },
   {
    "league": "League One",
@@ -2684,7 +2684,7 @@
    "kickoff": "2026-12-01T19:45Z",
    "prio": 9,
    "live_score": "1-1",
-   "minute": "49'"
+   "minute": "58'"
   },
   {
    "league": "League One",
@@ -2704,7 +2704,7 @@
    "kickoff": "2026-12-01T19:45Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "62'"
+   "minute": "70'"
   },
   {
    "league": "League One",
@@ -2724,7 +2724,7 @@
    "kickoff": "2026-12-01T19:45Z",
    "prio": 9,
    "live_score": "2-0",
-   "minute": "61'"
+   "minute": "69'"
   },
   {
    "league": "League One",
@@ -2744,7 +2744,7 @@
    "kickoff": "2026-12-01T19:45Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "62'"
+   "minute": "71'"
   },
   {
    "league": "League One",
@@ -2763,8 +2763,8 @@
    "day": "2026-12-01",
    "kickoff": "2026-12-01T19:45Z",
    "prio": 9,
-   "live_score": "0-0",
-   "minute": "62'"
+   "live_score": "0-1",
+   "minute": "71'"
   },
   {
    "league": "League One",
@@ -2784,7 +2784,7 @@
    "kickoff": "2026-12-01T19:45Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "61'"
+   "minute": "70'"
   },
   {
    "league": "League One",
@@ -2804,7 +2804,7 @@
    "kickoff": "2026-12-01T19:45Z",
    "prio": 9,
    "live_score": "2-1",
-   "minute": "60'"
+   "minute": "69'"
   },
   {
    "league": "League One",
@@ -2823,8 +2823,8 @@
    "day": "2026-12-01",
    "kickoff": "2026-12-01T19:45Z",
    "prio": 9,
-   "live_score": "2-0",
-   "minute": "61'"
+   "live_score": "2-1",
+   "minute": "69'"
   },
   {
    "league": "League One",
@@ -2844,7 +2844,7 @@
    "kickoff": "2026-12-01T20:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "47'"
+   "minute": "55'"
   },
   {
    "league": "League Two",
@@ -2864,7 +2864,7 @@
    "kickoff": "2026-12-01T19:45Z",
    "prio": 9,
    "live_score": "0-1",
-   "minute": "62'"
+   "minute": "70'"
   },
   {
    "league": "League Two",
@@ -2884,7 +2884,7 @@
    "kickoff": "2026-12-01T19:45Z",
    "prio": 9,
    "live_score": "2-0",
-   "minute": "62'"
+   "minute": "70'"
   },
   {
    "league": "League Two",
@@ -2904,7 +2904,7 @@
    "kickoff": "2026-12-01T19:45Z",
    "prio": 9,
    "live_score": "1-2",
-   "minute": "60'"
+   "minute": "68'"
   },
   {
    "league": "League Two",
@@ -2924,7 +2924,7 @@
    "kickoff": "2026-12-01T19:45Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "61'"
+   "minute": "69'"
   },
   {
    "league": "League Two",
@@ -2944,7 +2944,7 @@
    "kickoff": "2026-12-01T19:45Z",
    "prio": 9,
    "live_score": "0-2",
-   "minute": "60'"
+   "minute": "68'"
   },
   {
    "league": "League Two",
@@ -2964,7 +2964,7 @@
    "kickoff": "2026-12-01T19:45Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "63'"
+   "minute": "71'"
   },
   {
    "league": "League Two",
@@ -2984,7 +2984,7 @@
    "kickoff": "2026-12-01T19:45Z",
    "prio": 9,
    "live_score": "0-1",
-   "minute": "55'"
+   "minute": "63'"
   },
   {
    "league": "League Two",
@@ -3003,8 +3003,8 @@
    "day": "2026-12-01",
    "kickoff": "2026-12-01T19:45Z",
    "prio": 9,
-   "live_score": "2-0",
-   "minute": "60'"
+   "live_score": "2-1",
+   "minute": "69'"
   },
   {
    "league": "League Two",
@@ -3024,7 +3024,7 @@
    "kickoff": "2026-12-01T19:45Z",
    "prio": 9,
    "live_score": "0-1",
-   "minute": "61'"
+   "minute": "69'"
   },
   {
    "league": "League Two",
@@ -3044,7 +3044,7 @@
    "kickoff": "2026-12-01T19:45Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "63'"
+   "minute": "71'"
   },
   {
    "league": "League Two",
@@ -3063,28 +3063,8 @@
    "day": "2026-12-01",
    "kickoff": "2026-12-01T19:45Z",
    "prio": 9,
-   "live_score": "2-0",
-   "minute": "62'"
-  },
-  {
-   "league": "FIFA Women's World Cup Qualifying - UEFA",
-   "home": "Wales",
-   "away": "Norway",
-   "status": "live",
-   "conf": 76,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "1-2 (9%) · 2-1 (8%)",
-   "double_chance": "12 76%",
-   "corner": "N/D",
-   "over": "Over 2.5 60%",
-   "btts": "BTTS OUI 62%",
-   "analyse": "2026-12-01 | Buts attendus Wales 1.4 - Norway 1.7 | 1/N/2 : 32/24/45% | base sur 6 et 6 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Wales : repos 14 j  ||  Norway : repos 14 j",
-   "day": "2026-12-01",
-   "kickoff": "2026-12-01T19:15Z",
-   "prio": 13,
-   "live_score": "1-2",
-   "minute": "89'"
+   "live_score": "3-0",
+   "minute": "71'"
   },
   {
    "league": "FIFA Women's World Cup Qualifying - UEFA",
@@ -3103,8 +3083,8 @@
    "day": "2026-12-01",
    "kickoff": "2026-12-01T19:25Z",
    "prio": 13,
-   "live_score": "0-1",
-   "minute": "81'"
+   "live_score": "0-2",
+   "minute": "90'"
   },
   {
    "league": "Dutch KNVB Beker",
@@ -3124,7 +3104,7 @@
    "kickoff": "2026-12-01T19:00Z",
    "prio": 13,
    "live_score": "1-1",
-   "minute": "95'"
+   "minute": "104'"
   },
   {
    "league": "Dutch KNVB Beker",
@@ -3143,8 +3123,8 @@
    "day": "2026-12-01",
    "kickoff": "2026-12-01T20:00Z",
    "prio": 13,
-   "live_score": "1-0",
-   "minute": "47'"
+   "live_score": "2-0",
+   "minute": "55'"
   },
   {
    "league": "Liga Bolivie",
@@ -3865,6 +3845,26 @@
    "day": "2026-12-02",
    "kickoff": "2026-12-02T22:00Z",
    "prio": 13
+  },
+  {
+   "league": "FIFA Women's World Cup Qualifying - UEFA",
+   "home": "Wales",
+   "away": "Norway",
+   "status": "finished",
+   "conf": 76,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "1-2 (9%) · 2-1 (8%)",
+   "double_chance": "12 76%",
+   "corner": "N/D",
+   "over": "Over 2.5 60%",
+   "btts": "BTTS OUI 62%",
+   "analyse": "Resultat 1-2 | 1X2 OK | DC OK | O/U OK | BTTS OK | Score OK | calcule apres coup, sans voir le match",
+   "contexte": "",
+   "day": "2026-12-01",
+   "kickoff": "2026-12-01T19:15Z",
+   "prio": 13,
+   "live_score": "1-2",
+   "minute": "FT"
   },
   {
    "league": "League One",
@@ -4644,26 +4644,6 @@
    "kickoff": "2026-11-30T18:00Z",
    "prio": 9,
    "live_score": "1-1",
-   "minute": "FT"
-  },
-  {
-   "league": "Superliga (DEN)",
-   "home": "Odense Boldklub",
-   "away": "FC Nordsjælland",
-   "status": "finished",
-   "conf": 76,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "1-2 (9%) · 2-1 (7%)",
-   "double_chance": "12 76%",
-   "corner": "N/D",
-   "over": "Over 2.5 67%",
-   "btts": "BTTS OUI 67%",
-   "analyse": "Resultat 2-1 | 1X2 OK | DC OK | O/U OK | BTTS OK | Score OK | pronostic fige avant match",
-   "contexte": "Face-à-face (7 confrontations) : Odense Boldklub 2V · 2N · FC Nordsjælland 3V (scores : 0-2, 2-4, 1-0)  ||  Odense Boldklub : 6e/12 (17 pts en 11 m.) | repos 8 j | prochains : Brøndby IF (Superliga (DEN), 6 j)  ||  FC Nordsjælland : 4e/12 (19 pts en 12 m.) | repos 4 j | prochains : Lyngby Boldklub (Superliga (DEN), 6 j), Hajduk Split (Conference League, 10 j)",
-   "day": "2026-11-30",
-   "kickoff": "2026-11-30T18:00Z",
-   "prio": 9,
-   "live_score": "2-1",
    "minute": "FT"
   }
  ]
