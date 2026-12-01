@@ -1,7 +1,7 @@
 {
- "date": "2026-12-01 17:01 UTC",
+ "date": "2026-12-01 17:09 UTC",
  "version": "V17",
- "ts": "2026-12-01T17:01:18.956407+00:00",
+ "ts": "2026-12-01T17:09:45.825666+00:00",
  "stats": {
   "n": 767,
   "n_avant": 419,
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:740~e:401882792\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 3 s"
+  "Durée du run : 4 s"
  ],
  "tickets": [
   {
@@ -2624,7 +2624,7 @@
    "kickoff": "2026-12-01T16:30Z",
    "prio": -1,
    "live_score": "0-2",
-   "minute": "30'"
+   "minute": "38'"
   },
   {
    "league": "FIFA Women's World Cup Qualifying - UEFA",
@@ -2644,7 +2644,7 @@
    "kickoff": "2026-12-01T16:00Z",
    "prio": 13,
    "live_score": "0-2",
-   "minute": "HT"
+   "minute": "47'"
   },
   {
    "league": "FIFA Women's World Cup Qualifying - UEFA",
@@ -2664,7 +2664,67 @@
    "kickoff": "2026-12-01T16:30Z",
    "prio": 13,
    "live_score": "0-1",
-   "minute": "31'"
+   "minute": "40'"
+  },
+  {
+   "league": "FIFA Women's World Cup Qualifying - UEFA",
+   "home": "Poland",
+   "away": "Republic of Ireland",
+   "status": "live",
+   "conf": 75,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "2-1 (9%) · 1-2 (8%)",
+   "double_chance": "12 75%",
+   "corner": "N/D",
+   "over": "Over 2.5 52%",
+   "btts": "BTTS OUI 56%",
+   "analyse": "2026-12-01 | Buts attendus Poland 1.4 - Republic of Ireland 1.3 | 1/N/2 : 39/25/35% | base sur 6 et 6 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Poland : repos 14 j  ||  Republic of Ireland : repos 14 j",
+   "day": "2026-12-01",
+   "kickoff": "2026-12-01T17:00Z",
+   "prio": 13,
+   "live_score": "0-0",
+   "minute": "9'"
+  },
+  {
+   "league": "FIFA Women's World Cup Qualifying - UEFA",
+   "home": "Portugal",
+   "away": "Iceland",
+   "status": "live",
+   "conf": 56,
+   "victoire": "Victoire Iceland",
+   "score_exact": "1-2 (10%) · 1-3 (7%)",
+   "double_chance": "12 79%",
+   "corner": "N/D",
+   "over": "Over 2.5 65%",
+   "btts": "BTTS OUI 63%",
+   "analyse": "2026-12-01 | Buts attendus Portugal 1.3 - Iceland 2.1 | 1/N/2 : 23/21/56% | base sur 6 et 6 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Portugal : repos 14 j  ||  Iceland : repos 15 j",
+   "day": "2026-12-01",
+   "kickoff": "2026-12-01T17:00Z",
+   "prio": 13,
+   "live_score": "0-0",
+   "minute": "8'"
+  },
+  {
+   "league": "FIFA Women's World Cup Qualifying - UEFA",
+   "home": "Ukraine",
+   "away": "England",
+   "status": "live",
+   "conf": 58,
+   "victoire": "Victoire England",
+   "score_exact": "1-2 (10%) · 1-3 (7%)",
+   "double_chance": "X2 79%",
+   "corner": "N/D",
+   "over": "Over 2.5 60%",
+   "btts": "BTTS OUI 58%",
+   "analyse": "2026-12-01 | Buts attendus Ukraine 1.1 - England 2.0 | 1/N/2 : 21/21/58% | base sur 6 et 6 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Ukraine : repos 14 j | prochains : England (Matchs amicaux internationaux, 4 j)  ||  England : repos 16 j | prochains : Ukraine (Matchs amicaux internationaux, 4 j)",
+   "day": "2026-12-01",
+   "kickoff": "2026-12-01T17:00Z",
+   "prio": 13,
+   "live_score": "0-0",
+   "minute": "9'"
   },
   {
    "league": "Women's International Friendly",
@@ -2684,7 +2744,7 @@
    "kickoff": "2026-12-01T16:00Z",
    "prio": 13,
    "live_score": "3-1",
-   "minute": "HT"
+   "minute": "47'"
   },
   {
    "league": "Women's International Friendly",
@@ -3245,60 +3305,6 @@
    "prio": 12
   },
   {
-   "league": "FIFA Women's World Cup Qualifying - UEFA",
-   "home": "Poland",
-   "away": "Republic of Ireland",
-   "status": "today",
-   "conf": 75,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "2-1 (9%) · 1-2 (8%)",
-   "double_chance": "12 75%",
-   "corner": "N/D",
-   "over": "Over 2.5 52%",
-   "btts": "BTTS OUI 56%",
-   "analyse": "2026-12-01 | Buts attendus Poland 1.4 - Republic of Ireland 1.3 | 1/N/2 : 39/25/35% | base sur 6 et 6 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Poland : repos 14 j  ||  Republic of Ireland : repos 14 j",
-   "day": "2026-12-01",
-   "kickoff": "2026-12-01T17:00Z",
-   "prio": 13
-  },
-  {
-   "league": "FIFA Women's World Cup Qualifying - UEFA",
-   "home": "Portugal",
-   "away": "Iceland",
-   "status": "today",
-   "conf": 56,
-   "victoire": "Victoire Iceland",
-   "score_exact": "1-2 (10%) · 1-3 (7%)",
-   "double_chance": "12 79%",
-   "corner": "N/D",
-   "over": "Over 2.5 65%",
-   "btts": "BTTS OUI 63%",
-   "analyse": "2026-12-01 | Buts attendus Portugal 1.3 - Iceland 2.1 | 1/N/2 : 23/21/56% | base sur 6 et 6 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Portugal : repos 14 j  ||  Iceland : repos 15 j",
-   "day": "2026-12-01",
-   "kickoff": "2026-12-01T17:00Z",
-   "prio": 13
-  },
-  {
-   "league": "FIFA Women's World Cup Qualifying - UEFA",
-   "home": "Ukraine",
-   "away": "England",
-   "status": "today",
-   "conf": 58,
-   "victoire": "Victoire England",
-   "score_exact": "1-2 (10%) · 1-3 (7%)",
-   "double_chance": "X2 79%",
-   "corner": "N/D",
-   "over": "Over 2.5 60%",
-   "btts": "BTTS OUI 58%",
-   "analyse": "2026-12-01 | Buts attendus Ukraine 1.1 - England 2.0 | 1/N/2 : 21/21/58% | base sur 6 et 6 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Ukraine : repos 14 j | prochains : England (Matchs amicaux internationaux, 4 j)  ||  England : repos 16 j | prochains : Ukraine (Matchs amicaux internationaux, 4 j)",
-   "day": "2026-12-01",
-   "kickoff": "2026-12-01T17:00Z",
-   "prio": 13
-  },
-  {
    "league": "Dutch KNVB Beker",
    "home": "RKC Waalwijk",
    "away": "SC Cambuur",
@@ -3404,6 +3410,60 @@
    "contexte": "Go Ahead Eagles : 12e/18 (13 pts en 12 m.) | repos 3 j | prochains : FC Twente (Eredivisie, 5 j), Heerenveen (Eredivisie, 11 j)  ||  TOP Oss : repos 11 j | prochains : Almere City (Dutch Keuken Kampioen Divisie, 3 j), Jong AZ (Dutch Keuken Kampioen Divisie, 6 j), FC Eindhoven (Dutch Keuken Kampioen Divisie, 10 j)",
    "day": "2026-12-01",
    "kickoff": "2026-12-01T20:00Z",
+   "prio": 13
+  },
+  {
+   "league": "Concacaf W Championship",
+   "home": "Canada",
+   "away": "Mexico",
+   "status": "today",
+   "conf": 69,
+   "victoire": "Victoire Canada",
+   "score_exact": "2-1 (10%) · 3-1 (7%)",
+   "double_chance": "1X 88%",
+   "corner": "N/D",
+   "over": "Over 2.5 59%",
+   "btts": "BTTS OUI 50%",
+   "analyse": "2026-12-01 | Buts attendus Canada 2.2 - Mexico 0.8 | 1/N/2 : 69/18/12% | base sur 5 et 6 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Canada : repos 15 j  ||  Mexico : repos 14 j",
+   "day": "2026-12-01",
+   "kickoff": "2026-12-01T22:00Z",
+   "prio": 13
+  },
+  {
+   "league": "Dutch KNVB Beker",
+   "home": "Almere City",
+   "away": "VVSB",
+   "status": "today",
+   "conf": 71,
+   "victoire": "Victoire Almere City",
+   "score_exact": "2-1 (9%) · 3-1 (8%)",
+   "double_chance": "1X 88%",
+   "corner": "N/D",
+   "over": "Over 2.5 68%",
+   "btts": "BTTS OUI 57%",
+   "analyse": "2026-12-01 | Buts attendus Almere City 2.5 - VVSB 1.0 | 1/N/2 : 71/16/12% | base sur 14 et 0 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "⚠️ Peu ou pas de données pour : VVSB (estimation neutre, très incertaine). Almere City : repos 11 j | prochains : TOP Oss (Dutch Keuken Kampioen Divisie, 3 j), Jong FC Utrecht (Dutch Keuken Kampioen Divisie, 6 j), VVV-Venlo (Dutch Keuken Kampioen Divisie, 10 j)  ||  VVSB",
+   "day": "2026-12-01",
+   "kickoff": "2026-12-01T19:00Z",
+   "prio": 13
+  },
+  {
+   "league": "Dutch KNVB Beker",
+   "home": "NAC Breda",
+   "away": "SC Genemuiden",
+   "status": "today",
+   "conf": 70,
+   "victoire": "Victoire NAC Breda",
+   "score_exact": "2-1 (9%) · 3-1 (8%)",
+   "double_chance": "1X 86%",
+   "corner": "N/D",
+   "over": "Over 2.5 73%",
+   "btts": "BTTS OUI 63%",
+   "analyse": "2026-12-01 | Buts attendus NAC Breda 2.7 - SC Genemuiden 1.1 | 1/N/2 : 70/16/14% | base sur 15 et 0 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "⚠️ Peu ou pas de données pour : SC Genemuiden (estimation neutre, très incertaine). NAC Breda : repos 4 j | prochains : FC Volendam (Dutch Keuken Kampioen Divisie, 5 j), Jong AZ (Dutch Keuken Kampioen Divisie, 10 j)  ||  SC Genemuiden",
+   "day": "2026-12-01",
+   "kickoff": "2026-12-01T19:00Z",
    "prio": 13
   },
   {
