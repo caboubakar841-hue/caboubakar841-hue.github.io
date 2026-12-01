@@ -1,16 +1,16 @@
 {
- "date": "2026-12-01 18:16 UTC",
+ "date": "2026-12-01 18:25 UTC",
  "version": "V17",
- "ts": "2026-12-01T18:16:59.628694+00:00",
+ "ts": "2026-12-01T18:25:21.423318+00:00",
  "stats": {
-  "n": 770,
+  "n": 771,
   "n_avant": 419,
   "dc": 78,
   "over": 55,
   "btts": 55,
   "score": 18,
-  "1x2": 59,
-  "n_fav": 370,
+  "1x2": 58,
+  "n_fav": 371,
   "serre": 74,
   "n_serre": 400,
   "base_dom": 46,
@@ -29,7 +29,7 @@
   "Matchs ignorés car illisibles : 0",
   "Matchs sans données masqués (remplacés par d'autres) : 45",
   "Matchs africains affichés (à venir / live) : 3",
-  "Matchs ajoutés par le filet « tous les matchs ESPN » : 47",
+  "Matchs ajoutés par le filet « tous les matchs ESPN » : 46",
   "Cartes à venir affichées : 40 (jours : 2026-12-01, 2026-12-02, 2026-12-03)",
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:740~e:401882792\"}",
   "Compétitions sans nom : aucune",
@@ -2624,27 +2624,7 @@
    "kickoff": "2026-12-01T16:30Z",
    "prio": -1,
    "live_score": "0-3",
-   "minute": "87'"
-  },
-  {
-   "league": "FIFA Women's World Cup Qualifying - UEFA",
-   "home": "Finland",
-   "away": "Italy",
-   "status": "live",
-   "conf": 62,
-   "victoire": "Victoire Finland",
-   "score_exact": "2-1 (8%) · 3-1 (7%)",
-   "double_chance": "12 82%",
-   "corner": "N/D",
-   "over": "Over 2.5 78%",
-   "btts": "BTTS OUI 72%",
-   "analyse": "2026-12-01 | Buts attendus Finland 2.6 - Italy 1.5 | 1/N/2 : 62/18/20% | base sur 6 et 6 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Finland : repos 16 j  ||  Italy : repos 16 j",
-   "day": "2026-12-01",
-   "kickoff": "2026-12-01T16:30Z",
-   "prio": 13,
-   "live_score": "0-1",
-   "minute": "89'"
+   "minute": "90'+5'"
   },
   {
    "league": "FIFA Women's World Cup Qualifying - UEFA",
@@ -2663,8 +2643,8 @@
    "day": "2026-12-01",
    "kickoff": "2026-12-01T17:00Z",
    "prio": 13,
-   "live_score": "0-0",
-   "minute": "59'"
+   "live_score": "0-1",
+   "minute": "68'"
   },
   {
    "league": "FIFA Women's World Cup Qualifying - UEFA",
@@ -2683,8 +2663,8 @@
    "day": "2026-12-01",
    "kickoff": "2026-12-01T17:00Z",
    "prio": 13,
-   "live_score": "0-0",
-   "minute": "56'"
+   "live_score": "0-2",
+   "minute": "64'"
   },
   {
    "league": "FIFA Women's World Cup Qualifying - UEFA",
@@ -2704,7 +2684,7 @@
    "kickoff": "2026-12-01T17:00Z",
    "prio": 13,
    "live_score": "0-1",
-   "minute": "55'"
+   "minute": "64'"
   },
   {
    "league": "FIFA Women's World Cup Qualifying - UEFA",
@@ -2724,7 +2704,7 @@
    "kickoff": "2026-12-01T18:00Z",
    "prio": 13,
    "live_score": "0-0",
-   "minute": "15'"
+   "minute": "23'"
   },
   {
    "league": "Dutch KNVB Beker",
@@ -2743,8 +2723,8 @@
    "day": "2026-12-01",
    "kickoff": "2026-12-01T17:45Z",
    "prio": 13,
-   "live_score": "1-0",
-   "minute": "31'"
+   "live_score": "1-1",
+   "minute": "39'"
   },
   {
    "league": "Women's International Friendly",
@@ -3465,6 +3445,26 @@
    "day": "2026-12-02",
    "kickoff": "2026-12-02T19:30Z",
    "prio": 3
+  },
+  {
+   "league": "FIFA Women's World Cup Qualifying - UEFA",
+   "home": "Finland",
+   "away": "Italy",
+   "status": "finished",
+   "conf": 62,
+   "victoire": "Victoire Finland",
+   "score_exact": "2-1 (8%) · 3-1 (7%)",
+   "double_chance": "12 82%",
+   "corner": "N/D",
+   "over": "Over 2.5 78%",
+   "btts": "BTTS OUI 72%",
+   "analyse": "Resultat 0-1 | 1X2 RATE | DC OK | O/U RATE | BTTS RATE | Score RATE | calcule apres coup, sans voir le match",
+   "contexte": "",
+   "day": "2026-12-01",
+   "kickoff": "2026-12-01T16:30Z",
+   "prio": 13,
+   "live_score": "0-1",
+   "minute": "FT"
   },
   {
    "league": "FIFA Women's World Cup Qualifying - UEFA",
@@ -4244,26 +4244,6 @@
    "kickoff": "2026-11-29T23:30Z",
    "prio": 12,
    "live_score": "2-1",
-   "minute": "FT"
-  },
-  {
-   "league": "Liga Chili",
-   "home": "Everton CD",
-   "away": "O'Higgins",
-   "status": "finished",
-   "conf": 77,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "1-2 (8%) · 2-1 (8%)",
-   "double_chance": "12 77%",
-   "corner": "N/D",
-   "over": "Over 2.5 56%",
-   "btts": "BTTS OUI 55%",
-   "analyse": "Resultat 2-2 | 1X2 RATE | DC RATE | O/U OK | BTTS OK | Score RATE | pronostic fige avant match",
-   "contexte": "Face-à-face (8 confrontations) : Everton CD 1V · 2N · O'Higgins 5V (scores : 0-2 x2, 1-1 x2, 0-1 x2)  ||  Everton CD : repos 8 j | prochains : Palestino (Liga Chili, 6 j)  ||  O'Higgins : repos 8 j | prochains : Coquimbo Unido (Liga Chili, 7 j)",
-   "day": "2026-11-29",
-   "kickoff": "2026-11-29T23:30Z",
-   "prio": 12,
-   "live_score": "2-2",
    "minute": "FT"
   }
  ]
