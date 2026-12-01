@@ -1,7 +1,7 @@
 {
- "date": "2026-12-01 17:18 UTC",
+ "date": "2026-12-01 17:26 UTC",
  "version": "V17",
- "ts": "2026-12-01T17:18:06.718058+00:00",
+ "ts": "2026-12-01T17:26:25.472730+00:00",
  "stats": {
   "n": 767,
   "n_avant": 419,
@@ -29,12 +29,12 @@
   "Matchs ignorés car illisibles : 0",
   "Matchs sans données masqués (remplacés par d'autres) : 45",
   "Matchs africains affichés (à venir / live) : 4",
-  "Matchs ajoutés par le filet « tous les matchs ESPN » : 52",
+  "Matchs ajoutés par le filet « tous les matchs ESPN » : 51",
   "Cartes à venir affichées : 40 (jours : 2026-12-01, 2026-12-02, 2026-12-03)",
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:740~e:401882792\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 3 s"
+  "Durée du run : 24 s"
  ],
  "tickets": [
   {
@@ -2623,8 +2623,8 @@
    "day": "2026-12-01",
    "kickoff": "2026-12-01T16:30Z",
    "prio": -1,
-   "live_score": "0-2",
-   "minute": "45'+2'"
+   "live_score": "0-3",
+   "minute": "HT"
   },
   {
    "league": "FIFA Women's World Cup Qualifying - UEFA",
@@ -2643,8 +2643,8 @@
    "day": "2026-12-01",
    "kickoff": "2026-12-01T16:00Z",
    "prio": 13,
-   "live_score": "1-2",
-   "minute": "56'"
+   "live_score": "1-3",
+   "minute": "65'"
   },
   {
    "league": "FIFA Women's World Cup Qualifying - UEFA",
@@ -2684,7 +2684,7 @@
    "kickoff": "2026-12-01T17:00Z",
    "prio": 13,
    "live_score": "0-0",
-   "minute": "17'"
+   "minute": "25'"
   },
   {
    "league": "FIFA Women's World Cup Qualifying - UEFA",
@@ -2704,7 +2704,7 @@
    "kickoff": "2026-12-01T17:00Z",
    "prio": 13,
    "live_score": "0-0",
-   "minute": "16'"
+   "minute": "25'"
   },
   {
    "league": "FIFA Women's World Cup Qualifying - UEFA",
@@ -2724,7 +2724,7 @@
    "kickoff": "2026-12-01T17:00Z",
    "prio": 13,
    "live_score": "0-0",
-   "minute": "17'"
+   "minute": "26'"
   },
   {
    "league": "Women's International Friendly",
@@ -2744,7 +2744,7 @@
    "kickoff": "2026-12-01T16:00Z",
    "prio": 13,
    "live_score": "3-1",
-   "minute": "56'"
+   "minute": "64'"
   },
   {
    "league": "Women's International Friendly",
