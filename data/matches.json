@@ -1,7 +1,7 @@
 {
- "date": "2026-12-01 05:03 UTC",
+ "date": "2026-12-01 05:11 UTC",
  "version": "V17",
- "ts": "2026-12-01T05:03:28.050591+00:00",
+ "ts": "2026-12-01T05:11:43.602761+00:00",
  "stats": {
   "n": 755,
   "n_avant": 413,
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:740~e:401882792\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 3 s"
+  "Durée du run : 19 s"
  ],
  "tickets": [
   {
@@ -2745,7 +2745,7 @@
    "over": "Under 2.5 53%",
    "btts": "BTTS NON 51%",
    "analyse": "2026-12-01 | Buts attendus Leyton Orient 1.9 - Peterborough United 0.8 | 1/N/2 : 52/28/20% | base sur 14 et 14 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (6 confrontations) : Leyton Orient 1V · 3N · Peterborough United 2V (scores : 1-1, 1-2, 2-2)  ||  Leyton Orient : 10e/24 (23 pts en 14 m.) | repos 3 j | prochains : Port Vale (FA Cup, 4 j), Huddersfield Town (League One, 11 j)  ||  Peterborough United : 22e/24 (13 pts en 14 m.) | repos 3 j | prochains : Oxford United (League One, 4 j), Barnsley (League One, 11 j)",
+   "contexte": "Face-à-face (6 confrontations) : Leyton Orient 1V · 3N · Peterborough United 2V (scores : 1-1, 1-2, 2-2)  ||  Leyton Orient : 10e/24 (23 pts en 14 m.) | repos 3 j | prochains : Port Vale (FA Cup, 4 j), Huddersfield Town (League One, 11 j)  ||  Peterborough United : 22e/24 (13 pts en 14 m.) | repos 3 j | prochains : Oxford United (League One, 4 j), Barnsley (League One, 11 j), Notts County (League One, 14 j)",
    "day": "2026-12-01",
    "kickoff": "2026-12-01T19:00Z",
    "prio": 9
@@ -2763,7 +2763,7 @@
    "over": "Over 2.5 70%",
    "btts": "BTTS OUI 69%",
    "analyse": "2026-12-01 | Buts attendus Barnsley 1.6 - Wycombe Wanderers 2.0 | 1/N/2 : 32/22/45% | base sur 15 et 15 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (8 confrontations) : Barnsley 3V · 2N · Wycombe Wanderers 3V (scores : 1-0 x2, 2-2 x2, 0-3)  ||  Barnsley : 24e/24 (9 pts en 15 m.) | repos 3 j | prochains : Wigan Athletic (FA Cup, 4 j), Peterborough United (League One, 11 j)  ||  Wycombe Wanderers : 14e/24 (19 pts en 15 m.) | repos 3 j | prochains : Milton Keynes Dons (FA Cup, 3 j), Mansfield Town (League One, 11 j)",
+   "contexte": "Face-à-face (8 confrontations) : Barnsley 3V · 2N · Wycombe Wanderers 3V (scores : 1-0 x2, 2-2 x2, 0-3)  ||  Barnsley : 24e/24 (9 pts en 15 m.) | repos 3 j | prochains : Wigan Athletic (FA Cup, 4 j), Peterborough United (League One, 11 j), Milton Keynes Dons (League One, 14 j)  ||  Wycombe Wanderers : 14e/24 (19 pts en 15 m.) | repos 3 j | prochains : Milton Keynes Dons (FA Cup, 3 j), Mansfield Town (League One, 11 j)",
    "day": "2026-12-01",
    "kickoff": "2026-12-01T19:45Z",
    "prio": 9
@@ -2799,7 +2799,7 @@
    "over": "Under 2.5 61%",
    "btts": "BTTS NON 55%",
    "analyse": "2026-12-01 | Buts attendus Bradford City 1.3 - Milton Keynes Dons 1.0 | 1/N/2 : 43/28/29% | base sur 15 et 15 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Bradford City : 8e/24 (24 pts en 15 m.) | enjeu fort (proche d'une zone cle) | repos 3 j | prochains : Wimborne Town (FA Cup, 3 j), AFC Wimbledon (League One, 11 j)  ||  Milton Keynes Dons : 11e/24 (22 pts en 15 m.) | enjeu fort (proche d'une zone cle) | repos 3 j | prochains : Wycombe Wanderers (FA Cup, 3 j), Cambridge United (League One, 11 j)",
+   "contexte": "Bradford City : 8e/24 (24 pts en 15 m.) | enjeu fort (proche d'une zone cle) | repos 3 j | prochains : Wimborne Town (FA Cup, 3 j), AFC Wimbledon (League One, 11 j), Manchester City (Coupe de la Ligue (ENG), 14 j)  ||  Milton Keynes Dons : 11e/24 (22 pts en 15 m.) | enjeu fort (proche d'une zone cle) | repos 3 j | prochains : Wycombe Wanderers (FA Cup, 3 j), Cambridge United (League One, 11 j), Barnsley (League One, 14 j)",
    "day": "2026-12-01",
    "kickoff": "2026-12-01T19:45Z",
    "prio": 9
@@ -2889,7 +2889,7 @@
    "over": "Under 2.5 70%",
    "btts": "BTTS NON 65%",
    "analyse": "2026-12-01 | Buts attendus Notts County 1.2 - AFC Wimbledon 0.7 | 1/N/2 : 50/30/20% | base sur 13 et 15 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Notts County : 19e/24 (14 pts en 13 m.) | repos 3 j | prochains : Guiseley (FA Cup, 6 j), Plymouth Argyle (League One, 11 j)  ||  AFC Wimbledon : 16e/24 (19 pts en 15 m.) | repos 3 j | prochains : Bradford City (League One, 11 j)",
+   "contexte": "Notts County : 19e/24 (14 pts en 13 m.) | repos 3 j | prochains : Guiseley (FA Cup, 6 j), Plymouth Argyle (League One, 11 j), Peterborough United (League One, 14 j)  ||  AFC Wimbledon : 16e/24 (19 pts en 15 m.) | repos 3 j | prochains : Bradford City (League One, 11 j)",
    "day": "2026-12-01",
    "kickoff": "2026-12-01T19:45Z",
    "prio": 9
@@ -2907,7 +2907,7 @@
    "over": "Over 2.5 54%",
    "btts": "BTTS OUI 56%",
    "analyse": "2026-12-01 | Buts attendus Oxford United 1.7 - Sheffield Wednesday 1.1 | 1/N/2 : 51/24/25% | base sur 14 et 16 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (2 confrontations) : Oxford United 0V · 2N · Sheffield Wednesday 0V (scores : 0-0, 1-1) - trop peu pour influer  ||  Oxford United : 3e/24 (29 pts en 14 m.) | repos 3 j | prochains : Peterborough United (League One, 4 j), Blackpool (League One, 11 j)  ||  Sheffield Wednesday : 7e/24 (24 pts en 16 m.) | enjeu fort (proche d'une zone cle) | repos 3 j | prochains : Leicester City (League One, 9 j)",
+   "contexte": "Face-à-face (2 confrontations) : Oxford United 0V · 2N · Sheffield Wednesday 0V (scores : 0-0, 1-1) - trop peu pour influer  ||  Oxford United : 3e/24 (29 pts en 14 m.) | repos 3 j | prochains : Peterborough United (League One, 4 j), Blackpool (League One, 11 j), Doncaster Rovers (League One, 14 j)  ||  Sheffield Wednesday : 7e/24 (24 pts en 16 m.) | enjeu fort (proche d'une zone cle) | repos 3 j | prochains : Leicester City (League One, 9 j)",
    "day": "2026-12-01",
    "kickoff": "2026-12-01T19:45Z",
    "prio": 9
@@ -3015,7 +3015,7 @@
    "over": "Under 2.5 57%",
    "btts": "BTTS NON 51%",
    "analyse": "2026-12-01 | Buts attendus Crawley Town 1.2 - Port Vale 1.2 | 1/N/2 : 36/28/37% | base sur 14 et 15 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Crawley Town : 23e/24 (14 pts en 14 m.) | repos 3 j | prochains : Walsall (League Two, 4 j), Newport County (League Two, 11 j)  ||  Port Vale : 9e/24 (22 pts en 15 m.) | enjeu fort (proche d'une zone cle) | repos 3 j | prochains : Leyton Orient (FA Cup, 4 j), Shrewsbury Town (League Two, 11 j)",
+   "contexte": "Crawley Town : 23e/24 (14 pts en 14 m.) | repos 3 j | prochains : Walsall (League Two, 4 j), Newport County (League Two, 11 j)  ||  Port Vale : 9e/24 (22 pts en 15 m.) | enjeu fort (proche d'une zone cle) | repos 3 j | prochains : Leyton Orient (FA Cup, 4 j), Shrewsbury Town (League Two, 11 j), Colchester United (League Two, 14 j)",
    "day": "2026-12-01",
    "kickoff": "2026-12-01T19:45Z",
    "prio": 9
@@ -3051,7 +3051,7 @@
    "over": "Over 2.5 56%",
    "btts": "BTTS NON 50%",
    "analyse": "2026-12-01 | Buts attendus Grimsby Town 2.0 - Colchester United 0.9 | 1/N/2 : 57/15/29% | base sur 16 et 15 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (8 confrontations) : Grimsby Town 3V · 0N · Colchester United 5V (scores : 1-0 x2, 0-1 x2, 2-3)  ||  Grimsby Town : 4e/24 (24 pts en 16 m.) | enjeu fort (proche d'une zone cle) | repos 3 j | prochains : Oldham Athletic (FA Cup, 4 j), Chesterfield (League Two, 11 j)  ||  Colchester United : 21e/24 (17 pts en 15 m.) | enjeu fort (proche d'une zone cle) | repos 3 j | prochains : Mansfield Town (FA Cup, 4 j), Salford City (League Two, 11 j)",
+   "contexte": "Face-à-face (8 confrontations) : Grimsby Town 3V · 0N · Colchester United 5V (scores : 1-0 x2, 0-1 x2, 2-3)  ||  Grimsby Town : 4e/24 (24 pts en 16 m.) | enjeu fort (proche d'une zone cle) | repos 3 j | prochains : Oldham Athletic (FA Cup, 4 j), Chesterfield (League Two, 11 j)  ||  Colchester United : 21e/24 (17 pts en 15 m.) | enjeu fort (proche d'une zone cle) | repos 3 j | prochains : Mansfield Town (FA Cup, 4 j), Salford City (League Two, 11 j), Port Vale (League Two, 14 j)",
    "day": "2026-12-01",
    "kickoff": "2026-12-01T19:45Z",
    "prio": 9
@@ -3141,7 +3141,7 @@
    "over": "Over 2.5 60%",
    "btts": "BTTS OUI 54%",
    "analyse": "2026-12-01 | Buts attendus Reading 2.2 - Doncaster Rovers 0.9 | 1/N/2 : 66/19/15% | base sur 16 et 14 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (2 confrontations) : Reading 0V · 1N · Doncaster Rovers 1V (scores : 1-1, 0-1) - trop peu pour influer  ||  Reading : 4e/24 (25 pts en 16 m.) | enjeu fort (proche d'une zone cle) | repos 3 j | prochains : Stockport County (FA Cup, 4 j), Burton Albion (League One, 11 j)  ||  Doncaster Rovers : 21e/24 (13 pts en 14 m.) | repos 5 j | prochains : Bromley (League One, 11 j)",
+   "contexte": "Face-à-face (2 confrontations) : Reading 0V · 1N · Doncaster Rovers 1V (scores : 1-1, 0-1) - trop peu pour influer  ||  Reading : 4e/24 (25 pts en 16 m.) | enjeu fort (proche d'une zone cle) | repos 3 j | prochains : Stockport County (FA Cup, 4 j), Burton Albion (League One, 11 j)  ||  Doncaster Rovers : 21e/24 (13 pts en 14 m.) | repos 5 j | prochains : Bromley (League One, 11 j), Oxford United (League One, 14 j)",
    "day": "2026-12-01",
    "kickoff": "2026-12-01T20:00Z",
    "prio": 9
@@ -3177,7 +3177,7 @@
    "over": "Over 2.5 72%",
    "btts": "BTTS OUI 70%",
    "analyse": "2026-12-01 | Buts attendus Chanmari FC 2.2 - Mohammedan SC 1.6 | 1/N/2 : 51/21/28% | base sur 4 et 4 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Chanmari FC : repos 7 j | prochains : Nagaland United SC (Indian Football League, 6 j)  ||  Mohammedan SC : repos 6 j | prochains : Samaleswari SC (Indian Football League, 8 j), Real Kashmir (Indian Football League, 13 j)",
+   "contexte": "Chanmari FC : repos 7 j | prochains : Nagaland United SC (Indian Football League, 6 j), Gokulam Kerala FC (Indian Football League, 14 j)  ||  Mohammedan SC : repos 6 j | prochains : Samaleswari SC (Indian Football League, 8 j), Real Kashmir (Indian Football League, 13 j)",
    "day": "2026-12-01",
    "kickoff": "2026-12-01T13:00Z",
    "prio": 10
