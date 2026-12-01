@@ -1,7 +1,7 @@
 {
- "date": "2026-12-01 23:17 UTC",
+ "date": "2026-12-01 23:26 UTC",
  "version": "V17",
- "ts": "2026-12-01T23:17:50.498019+00:00",
+ "ts": "2026-12-01T23:26:23.750028+00:00",
  "stats": {
   "n": 808,
   "n_avant": 448,
@@ -30,13 +30,205 @@
   "Matchs sans données masqués (remplacés par d'autres) : 45",
   "Matchs africains affichés (à venir / live) : 0",
   "Matchs ajoutés par le filet « tous les matchs ESPN » : 29",
-  "Cartes à venir affichées : 40 (jours : 2026-12-01, 2026-12-02, 2026-12-03)",
+  "Cartes à venir affichées : 40 (jours : 2026-12-02, 2026-12-03)",
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:740~e:401882792\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
   "Durée du run : 5 s"
  ],
  "tickets": [
+  {
+   "v": 2,
+   "day": "2026-12-02",
+   "eligible": 26,
+   "tickets": [
+    {
+     "name": "Ticket 10 matchs (risqué)",
+     "rule": "60 à 79 %",
+     "target": 10,
+     "n": 10,
+     "legs": [
+      {
+       "id": "401912592",
+       "match": "Jeonbuk Hyundai Motors vs Gamba Osaka",
+       "league": "AFC Champions League",
+       "time": "10:00",
+       "pick": "Double chance 12 (pas de nul)",
+       "code": "12",
+       "p": 76,
+       "ok": null,
+       "score": null
+      },
+      {
+       "id": "401878321",
+       "match": "St Johnstone vs St Mirren",
+       "league": "Scottish Premiership",
+       "time": "19:45",
+       "pick": "Double chance 1X (St Johnstone ou nul)",
+       "code": "1X",
+       "p": 76,
+       "ok": null,
+       "score": null
+      },
+      {
+       "id": "401930044",
+       "match": "Real Potosí vs Universitario de Vinto",
+       "league": "Liga Bolivie",
+       "time": "00:30",
+       "pick": "Double chance 12 (pas de nul)",
+       "code": "12",
+       "p": 72,
+       "ok": null,
+       "score": null
+      },
+      {
+       "id": "401912591",
+       "match": "Port FC vs Kashima Antlers",
+       "league": "AFC Champions League",
+       "time": "12:15",
+       "pick": "Over 2.5 buts",
+       "code": "O25",
+       "p": 72,
+       "ok": null,
+       "score": null
+      },
+      {
+       "id": "401879220",
+       "match": "Hull City vs Nottingham Forest",
+       "league": "Premier League",
+       "time": "19:30",
+       "pick": "Double chance 12 (pas de nul)",
+       "code": "12",
+       "p": 72,
+       "ok": null,
+       "score": null
+      },
+      {
+       "id": "401879223",
+       "match": "AFC Bournemouth vs Brighton & Hove Albion",
+       "league": "Premier League",
+       "time": "20:15",
+       "pick": "Double chance X2 (nul ou Brighton & Hove Albion)",
+       "code": "X2",
+       "p": 71,
+       "ok": null,
+       "score": null
+      },
+      {
+       "id": "401917874",
+       "match": "Panama vs Haiti",
+       "league": "Concacaf W Championship",
+       "time": "21:30",
+       "pick": "Under 3.5 buts",
+       "code": "U35",
+       "p": 71,
+       "ok": null,
+       "score": null
+      },
+      {
+       "id": "401917924",
+       "match": "United States vs Jamaica",
+       "league": "Concacaf W Championship",
+       "time": "01:30",
+       "pick": "Victoire United States",
+       "code": "H",
+       "p": 71,
+       "ok": null,
+       "score": null
+      },
+      {
+       "id": "401878751",
+       "match": "Aston Villa vs Everton",
+       "league": "Premier League",
+       "time": "20:15",
+       "pick": "Over 1.5 buts",
+       "code": "O15",
+       "p": 71,
+       "ok": null,
+       "score": null
+      },
+      {
+       "id": "401878323",
+       "match": "Kilmarnock vs Hibernian",
+       "league": "Scottish Premiership",
+       "time": "19:45",
+       "pick": "Double chance 12 (pas de nul)",
+       "code": "12",
+       "p": 71,
+       "ok": null,
+       "score": null
+      }
+     ],
+     "combined": 4.0,
+     "status": "en cours"
+    },
+    {
+     "name": "Ticket 5 matchs (sûr)",
+     "rule": "80 % ou plus",
+     "target": 5,
+     "n": 5,
+     "legs": [
+      {
+       "id": "401937337",
+       "match": "Colón (Santa Fe) vs Tristán Suárez",
+       "league": "Argentine Nacional B",
+       "time": "23:00",
+       "pick": "Under 3.5 buts",
+       "code": "U35",
+       "p": 98,
+       "ok": null,
+       "score": null
+      },
+      {
+       "id": "401879222",
+       "match": "Chelsea vs Crystal Palace",
+       "league": "Premier League",
+       "time": "19:30",
+       "pick": "Over 1.5 buts",
+       "code": "O15",
+       "p": 95,
+       "ok": null,
+       "score": null
+      },
+      {
+       "id": "401878324",
+       "match": "Heart of Midlothian vs Aberdeen",
+       "league": "Scottish Premiership",
+       "time": "19:45",
+       "pick": "Over 1.5 buts",
+       "code": "O15",
+       "p": 91,
+       "ok": null,
+       "score": null
+      },
+      {
+       "id": "401882700",
+       "match": "Barcelona vs Atlético Madrid",
+       "league": "La Liga",
+       "time": "20:30",
+       "pick": "Over 1.5 buts",
+       "code": "O15",
+       "p": 91,
+       "ok": null,
+       "score": null
+      },
+      {
+       "id": "401882698",
+       "match": "Real Sociedad vs Real Madrid",
+       "league": "La Liga",
+       "time": "18:00",
+       "pick": "Over 1.5 buts",
+       "code": "O15",
+       "p": 90,
+       "ok": null,
+       "score": null
+      }
+     ],
+     "combined": 69.6,
+     "status": "en cours"
+    }
+   ]
+  },
   {
    "v": 2,
    "day": "2026-12-01",
@@ -2411,201 +2603,29 @@
      "status": "en cours"
     }
    ]
-  },
-  {
-   "v": 2,
-   "day": "2026-11-18",
-   "eligible": 9,
-   "tickets": [
-    {
-     "name": "Ticket 10 matchs (risqué)",
-     "rule": "60 à 79 %",
-     "target": 10,
-     "n": 10,
-     "legs": [
-      {
-       "id": "401916979",
-       "match": "Juventus vs OH Leuven",
-       "league": "UEFA Women's Champions League",
-       "time": "20:00",
-       "pick": "Under 3.5 buts",
-       "code": "U35",
-       "p": 72,
-       "ok": null,
-       "score": null
-      },
-      {
-       "id": "401923286",
-       "match": "Nottingham Forest vs Liverpool",
-       "league": "English WSL Players Cup",
-       "time": "19:00",
-       "pick": "Under 3.5 buts",
-       "code": "U35",
-       "p": 72,
-       "ok": null,
-       "score": null
-      },
-      {
-       "id": "401930226",
-       "match": "Always Ready vs Real Potosí",
-       "league": "Copa Bolivia",
-       "time": "23:30",
-       "pick": "Over 1.5 buts",
-       "code": "O15",
-       "p": 71,
-       "ok": null,
-       "score": null
-      },
-      {
-       "id": "401841314",
-       "match": "Cruzeiro vs Palmeiras",
-       "league": "Brasileirao",
-       "time": "23:30",
-       "pick": "Double chance 12 (pas de nul)",
-       "code": "12",
-       "p": 70,
-       "ok": true,
-       "score": "2-1"
-      },
-      {
-       "id": "401841315",
-       "match": "Coritiba vs Santos",
-       "league": "Brasileirao",
-       "time": "22:30",
-       "pick": "Under 3.5 buts",
-       "code": "U35",
-       "p": 69,
-       "ok": true,
-       "score": "0-1"
-      },
-      {
-       "id": "401929763",
-       "match": "Mexico vs Jamaica",
-       "league": "Ligue des nations (CONCACAF)",
-       "time": "02:30",
-       "pick": "Under 3.5 buts",
-       "code": "U35",
-       "p": 67,
-       "ok": true,
-       "score": "1-0"
-      },
-      {
-       "id": "401841310",
-       "match": "Remo vs Chapecoense",
-       "league": "Brasileirao",
-       "time": "23:00",
-       "pick": "Under 3.5 buts",
-       "code": "U35",
-       "p": 66,
-       "ok": true,
-       "score": "2-0"
-      },
-      {
-       "id": "401923284",
-       "match": "Manchester United vs Everton",
-       "league": "English WSL Players Cup",
-       "time": "19:00",
-       "pick": "Double chance X2 (nul ou Everton)",
-       "code": "X2",
-       "p": 64,
-       "ok": null,
-       "score": null
-      },
-      {
-       "id": "401886138",
-       "match": "Alianza Atlético vs Melgar",
-       "league": "Liga Perou",
-       "time": "20:00",
-       "pick": "BTTS OUI",
-       "code": "BY",
-       "p": 64,
-       "ok": true,
-       "score": "1-1"
-      },
-      {
-       "id": "401923285",
-       "match": "Tottenham Hotspur vs Leicester City",
-       "league": "English WSL Players Cup",
-       "time": "19:00",
-       "pick": "Under 3.5 buts",
-       "code": "U35",
-       "p": 63,
-       "ok": null,
-       "score": null
-      }
-     ],
-     "combined": 2.0,
-     "status": "en cours"
-    },
-    {
-     "name": "Ticket 5 matchs (sûr)",
-     "rule": "80 % ou plus",
-     "target": 5,
-     "n": 5,
-     "legs": [
-      {
-       "id": "401916980",
-       "match": "Chelsea vs Paris Saint-Germain",
-       "league": "UEFA Women's Champions League",
-       "time": "20:00",
-       "pick": "Over 1.5 buts",
-       "code": "O15",
-       "p": 92,
-       "ok": null,
-       "score": null
-      },
-      {
-       "id": "401841313",
-       "match": "Flamengo vs Athletico-PR",
-       "league": "Brasileirao",
-       "time": "23:30",
-       "pick": "Over 1.5 buts",
-       "code": "O15",
-       "p": 90,
-       "ok": true,
-       "score": "2-1"
-      },
-      {
-       "id": "401916981",
-       "match": "Real Madrid vs Internazionale",
-       "league": "UEFA Women's Champions League",
-       "time": "17:45",
-       "pick": "Over 1.5 buts",
-       "code": "O15",
-       "p": 89,
-       "ok": null,
-       "score": null
-      },
-      {
-       "id": "401928559",
-       "match": "Levante vs Eibar",
-       "league": "Spanish Copa de la Reina",
-       "time": "17:00",
-       "pick": "Over 1.5 buts",
-       "code": "O15",
-       "p": 88,
-       "ok": null,
-       "score": null
-      },
-      {
-       "id": "401929703",
-       "match": "Nicaragua vs Montserrat",
-       "league": "Ligue des nations (CONCACAF)",
-       "time": "03:00",
-       "pick": "Over 1.5 buts",
-       "code": "O15",
-       "p": 85,
-       "ok": true,
-       "score": "2-0"
-      }
-     ],
-     "combined": 54.6,
-     "status": "en cours"
-    }
-   ]
   }
  ],
  "matches": [
+  {
+   "league": "Liga Colombia",
+   "home": "Atlético Bucaramanga",
+   "away": "Deportivo Cali",
+   "status": "live",
+   "conf": 69,
+   "victoire": "Serré : Nul ou Atlético Bucaramanga",
+   "score_exact": "0-0 (12%) · 1-0 (11%)",
+   "double_chance": "1X 69%",
+   "corner": "N/D",
+   "over": "Under 2.5 62%",
+   "btts": "BTTS NON 52%",
+   "analyse": "2026-12-01 | Buts attendus Atlético Bucaramanga 1.2 - Deportivo Cali 1.1 | 1/N/2 : 34/35/31% | base sur 18 et 19 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (8 confrontations) : Atlético Bucaramanga 2V · 4N · Deportivo Cali 2V (scores : 1-1 x2, 0-0 x2, 1-0)  ||  Atlético Bucaramanga : repos 4 j  ||  Deportivo Cali : repos 4 j",
+   "day": "2026-12-01",
+   "kickoff": "2026-12-01T23:20Z",
+   "prio": 12,
+   "live_score": "0-0",
+   "minute": "6'"
+  },
   {
    "league": "Concacaf W Championship",
    "home": "Canada",
@@ -2624,25 +2644,7 @@
    "kickoff": "2026-12-01T22:00Z",
    "prio": 13,
    "live_score": "0-0",
-   "minute": "60'"
-  },
-  {
-   "league": "Liga Colombia",
-   "home": "Atlético Bucaramanga",
-   "away": "Deportivo Cali",
-   "status": "today",
-   "conf": 69,
-   "victoire": "Serré : Nul ou Atlético Bucaramanga",
-   "score_exact": "0-0 (12%) · 1-0 (11%)",
-   "double_chance": "1X 69%",
-   "corner": "N/D",
-   "over": "Under 2.5 62%",
-   "btts": "BTTS NON 52%",
-   "analyse": "2026-12-01 | Buts attendus Atlético Bucaramanga 1.2 - Deportivo Cali 1.1 | 1/N/2 : 34/35/31% | base sur 18 et 19 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (8 confrontations) : Atlético Bucaramanga 2V · 4N · Deportivo Cali 2V (scores : 1-1 x2, 0-0 x2, 1-0)  ||  Atlético Bucaramanga : repos 4 j  ||  Deportivo Cali : repos 4 j",
-   "day": "2026-12-01",
-   "kickoff": "2026-12-01T23:20Z",
-   "prio": 12
+   "minute": "69'"
   },
   {
    "league": "La Liga",
@@ -3344,6 +3346,24 @@
    "contexte": "⚠️ Peu ou pas de données pour : Quick Boys (estimation neutre, très incertaine). FC Eindhoven : repos 11 j | prochains : Roda JC Kerkrade (Dutch Keuken Kampioen Divisie, 4 j), TOP Oss (Dutch Keuken Kampioen Divisie, 9 j)  ||  Quick Boys",
    "day": "2026-12-02",
    "kickoff": "2026-12-02T19:00Z",
+   "prio": 13
+  },
+  {
+   "league": "Copa Argentina",
+   "home": "Boca Juniors",
+   "away": "Platense",
+   "status": "today",
+   "conf": 79,
+   "victoire": "Victoire Boca Juniors",
+   "score_exact": "2-1 (9%) · 3-1 (8%)",
+   "double_chance": "1X 92%",
+   "corner": "N/D",
+   "over": "Over 2.5 69%",
+   "btts": "BTTS OUI 50%",
+   "analyse": "2026-12-02 | Buts attendus Boca Juniors 2.8 - Platense 0.8 | 1/N/2 : 79/13/8% | base sur 6 et 0 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "⚠️ Peu ou pas de données pour : Platense (estimation neutre, très incertaine). Boca Juniors : repos 3 j | prochains : Rosario Central (Liga Argentina, 4 j)  ||  Platense : repos 3 j",
+   "day": "2026-12-02",
+   "kickoff": "2026-12-02T23:00Z",
    "prio": 13
   },
   {
