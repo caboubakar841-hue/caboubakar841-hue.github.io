@@ -1,19 +1,19 @@
 {
- "date": "2026-12-01 19:48 UTC",
+ "date": "2026-12-01 19:57 UTC",
  "version": "V17",
- "ts": "2026-12-01T19:48:53.624466+00:00",
+ "ts": "2026-12-01T19:57:11.460338+00:00",
  "stats": {
-  "n": 775,
+  "n": 776,
   "n_avant": 420,
   "dc": 78,
   "over": 55,
   "btts": 55,
   "score": 18,
   "1x2": 59,
-  "n_fav": 373,
+  "n_fav": 374,
   "serre": 74,
   "n_serre": 402,
-  "base_dom": 46,
+  "base_dom": 45,
   "n_euro": 21,
   "dc_euro": 86,
   "n_ctx": 258,
@@ -25,11 +25,11 @@
  },
  "diag": [
   "Compétitions suivies : 90 dont 14 découvertes automatiquement",
-  "Matchs trouvés aujourd'hui par compétition : eng.3 12, eng.4 11, esp.copa_del_rey 10, bol.1 3, ger.dfb_pokal 2, eng.1 1, col.1 1, ita.coppa_italia 1",
+  "Matchs trouvés aujourd'hui par compétition : eng.3 12, eng.4 11, esp.copa_del_rey 8, bol.1 3, ger.dfb_pokal 2, eng.1 1, col.1 1, ita.coppa_italia 1",
   "Matchs ignorés car illisibles : 0",
   "Matchs sans données masqués (remplacés par d'autres) : 45",
   "Matchs africains affichés (à venir / live) : 2",
-  "Matchs ajoutés par le filet « tous les matchs ESPN » : 41",
+  "Matchs ajoutés par le filet « tous les matchs ESPN » : 40",
   "Cartes à venir affichées : 40 (jours : 2026-12-01, 2026-12-02, 2026-12-03)",
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:740~e:401882792\"}",
   "Compétitions sans nom : aucune",
@@ -2644,7 +2644,7 @@
    "kickoff": "2026-12-01T19:00Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "45'+4'"
+   "minute": "HT"
   },
   {
    "league": "League One",
@@ -2664,7 +2664,7 @@
    "kickoff": "2026-12-01T19:45Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "1'"
+   "minute": "9'"
   },
   {
    "league": "League One",
@@ -2684,7 +2684,7 @@
    "kickoff": "2026-12-01T19:45Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "4'"
+   "minute": "12'"
   },
   {
    "league": "League One",
@@ -2704,7 +2704,7 @@
    "kickoff": "2026-12-01T19:45Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "4'"
+   "minute": "12'"
   },
   {
    "league": "League One",
@@ -2724,7 +2724,7 @@
    "kickoff": "2026-12-01T19:45Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "4'"
+   "minute": "12'"
   },
   {
    "league": "League One",
@@ -2744,7 +2744,7 @@
    "kickoff": "2026-12-01T19:45Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "3'"
+   "minute": "12'"
   },
   {
    "league": "League One",
@@ -2764,7 +2764,7 @@
    "kickoff": "2026-12-01T19:45Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "4'"
+   "minute": "12'"
   },
   {
    "league": "League One",
@@ -2784,7 +2784,7 @@
    "kickoff": "2026-12-01T19:45Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "4'"
+   "minute": "12'"
   },
   {
    "league": "League One",
@@ -2803,8 +2803,8 @@
    "day": "2026-12-01",
    "kickoff": "2026-12-01T19:45Z",
    "prio": 9,
-   "live_score": "0-0",
-   "minute": "4'"
+   "live_score": "1-0",
+   "minute": "12'"
   },
   {
    "league": "League One",
@@ -2824,7 +2824,7 @@
    "kickoff": "2026-12-01T19:45Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "4'"
+   "minute": "12'"
   },
   {
    "league": "League One",
@@ -2844,7 +2844,7 @@
    "kickoff": "2026-12-01T19:45Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "4'"
+   "minute": "12'"
   },
   {
    "league": "League Two",
@@ -2864,7 +2864,7 @@
    "kickoff": "2026-12-01T19:45Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "4'"
+   "minute": "12'"
   },
   {
    "league": "League Two",
@@ -2884,7 +2884,7 @@
    "kickoff": "2026-12-01T19:45Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "4'"
+   "minute": "12'"
   },
   {
    "league": "League Two",
@@ -2904,7 +2904,7 @@
    "kickoff": "2026-12-01T19:45Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "4'"
+   "minute": "12'"
   },
   {
    "league": "League Two",
@@ -2924,7 +2924,7 @@
    "kickoff": "2026-12-01T19:45Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "4'"
+   "minute": "12'"
   },
   {
    "league": "League Two",
@@ -2944,7 +2944,7 @@
    "kickoff": "2026-12-01T19:45Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "3'"
+   "minute": "12'"
   },
   {
    "league": "League Two",
@@ -2964,7 +2964,7 @@
    "kickoff": "2026-12-01T19:45Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "4'"
+   "minute": "12'"
   },
   {
    "league": "League Two",
@@ -2984,7 +2984,7 @@
    "kickoff": "2026-12-01T19:45Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "4'"
+   "minute": "12'"
   },
   {
    "league": "League Two",
@@ -3004,7 +3004,7 @@
    "kickoff": "2026-12-01T19:45Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "3'"
+   "minute": "11'"
   },
   {
    "league": "League Two",
@@ -3024,7 +3024,7 @@
    "kickoff": "2026-12-01T19:45Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "3'"
+   "minute": "12'"
   },
   {
    "league": "League Two",
@@ -3044,7 +3044,7 @@
    "kickoff": "2026-12-01T19:45Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "3'"
+   "minute": "11'"
   },
   {
    "league": "League Two",
@@ -3063,8 +3063,8 @@
    "day": "2026-12-01",
    "kickoff": "2026-12-01T19:45Z",
    "prio": 9,
-   "live_score": "0-0",
-   "minute": "4'"
+   "live_score": "1-0",
+   "minute": "12'"
   },
   {
    "league": "Liga Bolivie",
@@ -3088,26 +3088,6 @@
   },
   {
    "league": "FIFA Women's World Cup Qualifying - UEFA",
-   "home": "Switzerland",
-   "away": "Austria",
-   "status": "live",
-   "conf": 64,
-   "victoire": "Victoire Switzerland",
-   "score_exact": "2-1 (10%) · 3-1 (7%)",
-   "double_chance": "1X 83%",
-   "corner": "N/D",
-   "over": "Over 2.5 62%",
-   "btts": "BTTS OUI 57%",
-   "analyse": "2026-12-01 | Buts attendus Switzerland 2.2 - Austria 1.0 | 1/N/2 : 64/20/17% | base sur 6 et 6 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Switzerland : repos 15 j  ||  Austria : repos 14 j",
-   "day": "2026-12-01",
-   "kickoff": "2026-12-01T18:00Z",
-   "prio": 13,
-   "live_score": "0-1",
-   "minute": "90'"
-  },
-  {
-   "league": "FIFA Women's World Cup Qualifying - UEFA",
    "home": "Wales",
    "away": "Norway",
    "status": "live",
@@ -3124,7 +3104,7 @@
    "kickoff": "2026-12-01T19:15Z",
    "prio": 13,
    "live_score": "0-0",
-   "minute": "34'"
+   "minute": "42'"
   },
   {
    "league": "FIFA Women's World Cup Qualifying - UEFA",
@@ -3144,7 +3124,7 @@
    "kickoff": "2026-12-01T19:25Z",
    "prio": 13,
    "live_score": "0-0",
-   "minute": "23'"
+   "minute": "31'"
   },
   {
    "league": "Dutch KNVB Beker",
@@ -3164,7 +3144,7 @@
    "kickoff": "2026-12-01T19:00Z",
    "prio": 13,
    "live_score": "1-0",
-   "minute": "45'+2'"
+   "minute": "HT"
   },
   {
    "league": "Dutch KNVB Beker",
@@ -3184,7 +3164,7 @@
    "kickoff": "2026-12-01T19:00Z",
    "prio": 13,
    "live_score": "1-1",
-   "minute": "45'+2'"
+   "minute": "HT"
   },
   {
    "league": "Dutch KNVB Beker",
@@ -3204,7 +3184,7 @@
    "kickoff": "2026-12-01T19:00Z",
    "prio": 13,
    "live_score": "1-0",
-   "minute": "45'"
+   "minute": "HT"
   },
   {
    "league": "Women's International Friendly",
@@ -3925,6 +3905,26 @@
    "day": "2026-12-02",
    "kickoff": "2026-12-02T13:00Z",
    "prio": 13
+  },
+  {
+   "league": "FIFA Women's World Cup Qualifying - UEFA",
+   "home": "Switzerland",
+   "away": "Austria",
+   "status": "finished",
+   "conf": 64,
+   "victoire": "Victoire Switzerland",
+   "score_exact": "2-1 (10%) · 3-1 (7%)",
+   "double_chance": "1X 83%",
+   "corner": "N/D",
+   "over": "Over 2.5 62%",
+   "btts": "BTTS OUI 57%",
+   "analyse": "Resultat 0-1 | 1X2 RATE | DC RATE | O/U RATE | BTTS RATE | Score RATE | calcule apres coup, sans voir le match",
+   "contexte": "",
+   "day": "2026-12-01",
+   "kickoff": "2026-12-01T18:00Z",
+   "prio": 13,
+   "live_score": "0-1",
+   "minute": "FT"
   },
   {
    "league": "Dutch KNVB Beker",
@@ -4704,26 +4704,6 @@
    "kickoff": "2026-11-30T09:00Z",
    "prio": 13,
    "live_score": "3-2",
-   "minute": "FT"
-  },
-  {
-   "league": "Liga MX",
-   "home": "Cruz Azul",
-   "away": "León",
-   "status": "finished",
-   "conf": 64,
-   "victoire": "Victoire Cruz Azul",
-   "score_exact": "2-1 (11%) · 3-1 (8%)",
-   "double_chance": "12 85%",
-   "corner": "N/D",
-   "over": "Over 2.5 70%",
-   "btts": "BTTS OUI 64%",
-   "analyse": "Resultat 2-2 | 1X2 RATE | DC RATE | O/U OK | BTTS OK | Score RATE | pronostic fige avant match",
-   "contexte": "Face-à-face (8 confrontations) : Cruz Azul 7V · 0N · León 1V (scores : 2-1 x4, 3-2 x2, 4-1)  ||  Cruz Azul : repos 3 j  ||  León : repos 3 j",
-   "day": "2026-11-30",
-   "kickoff": "2026-11-30T03:00Z",
-   "prio": 12,
-   "live_score": "2-2",
    "minute": "FT"
   }
  ]
