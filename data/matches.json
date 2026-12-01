@@ -1,16 +1,16 @@
 {
- "date": "2026-12-01 17:51 UTC",
+ "date": "2026-12-01 18:00 UTC",
  "version": "V17",
- "ts": "2026-12-01T17:51:52.307619+00:00",
+ "ts": "2026-12-01T18:00:11.102393+00:00",
  "stats": {
-  "n": 768,
+  "n": 770,
   "n_avant": 419,
   "dc": 78,
   "over": 55,
   "btts": 55,
   "score": 18,
   "1x2": 59,
-  "n_fav": 368,
+  "n_fav": 370,
   "serre": 74,
   "n_serre": 400,
   "base_dom": 46,
@@ -29,12 +29,12 @@
   "Matchs ignorés car illisibles : 0",
   "Matchs sans données masqués (remplacés par d'autres) : 45",
   "Matchs africains affichés (à venir / live) : 3",
-  "Matchs ajoutés par le filet « tous les matchs ESPN » : 49",
+  "Matchs ajoutés par le filet « tous les matchs ESPN » : 47",
   "Cartes à venir affichées : 40 (jours : 2026-12-01, 2026-12-02, 2026-12-03)",
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:740~e:401882792\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 3 s"
+  "Durée du run : 7 s"
  ],
  "tickets": [
   {
@@ -2624,27 +2624,7 @@
    "kickoff": "2026-12-01T16:30Z",
    "prio": -1,
    "live_score": "0-3",
-   "minute": "62'"
-  },
-  {
-   "league": "FIFA Women's World Cup Qualifying - UEFA",
-   "home": "Slovenia",
-   "away": "Netherlands",
-   "status": "live",
-   "conf": 51,
-   "victoire": "Victoire Slovenia",
-   "score_exact": "2-1 (10%) · 3-1 (6%)",
-   "double_chance": "12 78%",
-   "corner": "N/D",
-   "over": "Over 2.5 62%",
-   "btts": "BTTS OUI 62%",
-   "analyse": "2026-12-01 | Buts attendus Slovenia 1.9 - Netherlands 1.3 | 1/N/2 : 51/22/27% | base sur 6 et 6 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Slovenia : repos 15 j  ||  Netherlands : repos 15 j",
-   "day": "2026-12-01",
-   "kickoff": "2026-12-01T16:00Z",
-   "prio": 13,
-   "live_score": "1-4",
-   "minute": "90'"
+   "minute": "70'"
   },
   {
    "league": "FIFA Women's World Cup Qualifying - UEFA",
@@ -2664,7 +2644,7 @@
    "kickoff": "2026-12-01T16:30Z",
    "prio": 13,
    "live_score": "0-1",
-   "minute": "64'"
+   "minute": "73'"
   },
   {
    "league": "FIFA Women's World Cup Qualifying - UEFA",
@@ -2704,7 +2684,7 @@
    "kickoff": "2026-12-01T17:00Z",
    "prio": 13,
    "live_score": "0-0",
-   "minute": "45'+5'"
+   "minute": "HT"
   },
   {
    "league": "FIFA Women's World Cup Qualifying - UEFA",
@@ -2723,28 +2703,8 @@
    "day": "2026-12-01",
    "kickoff": "2026-12-01T17:00Z",
    "prio": 13,
-   "live_score": "0-0",
-   "minute": "45'+6'"
-  },
-  {
-   "league": "Women's International Friendly",
-   "home": "Northern Ireland",
-   "away": "Greece",
-   "status": "live",
-   "conf": 60,
-   "victoire": "Victoire Northern Ireland",
-   "score_exact": "1-0 (15%) · 2-0 (13%)",
-   "double_chance": "1X 84%",
-   "corner": "N/D",
-   "over": "Under 2.5 57%",
-   "btts": "BTTS NON 58%",
-   "analyse": "2026-12-01 | Buts attendus Northern Ireland 1.7 - Greece 0.7 | 1/N/2 : 60/24/16% | base sur 6 et 6 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Northern Ireland : repos 14 j  ||  Greece : repos 15 j",
-   "day": "2026-12-01",
-   "kickoff": "2026-12-01T16:00Z",
-   "prio": 13,
-   "live_score": "4-1",
-   "minute": "89'"
+   "live_score": "0-1",
+   "minute": "HT"
   },
   {
    "league": "Dutch KNVB Beker",
@@ -2763,8 +2723,8 @@
    "day": "2026-12-01",
    "kickoff": "2026-12-01T17:45Z",
    "prio": 13,
-   "live_score": "0-0",
-   "minute": "6'"
+   "live_score": "1-0",
+   "minute": "14'"
   },
   {
    "league": "Women's International Friendly",
@@ -3487,6 +3447,26 @@
    "prio": 3
   },
   {
+   "league": "FIFA Women's World Cup Qualifying - UEFA",
+   "home": "Slovenia",
+   "away": "Netherlands",
+   "status": "finished",
+   "conf": 51,
+   "victoire": "Victoire Slovenia",
+   "score_exact": "2-1 (10%) · 3-1 (6%)",
+   "double_chance": "12 78%",
+   "corner": "N/D",
+   "over": "Over 2.5 62%",
+   "btts": "BTTS OUI 62%",
+   "analyse": "Resultat 1-4 | 1X2 RATE | DC OK | O/U OK | BTTS OK | Score RATE | calcule apres coup, sans voir le match",
+   "contexte": "",
+   "day": "2026-12-01",
+   "kickoff": "2026-12-01T16:00Z",
+   "prio": 13,
+   "live_score": "1-4",
+   "minute": "FT"
+  },
+  {
    "league": "Women's International Friendly",
    "home": "Ivory Coast",
    "away": "Senegal",
@@ -3504,6 +3484,26 @@
    "kickoff": "2026-12-01T16:00Z",
    "prio": -1,
    "live_score": "1-0",
+   "minute": "FT"
+  },
+  {
+   "league": "Women's International Friendly",
+   "home": "Northern Ireland",
+   "away": "Greece",
+   "status": "finished",
+   "conf": 60,
+   "victoire": "Victoire Northern Ireland",
+   "score_exact": "1-0 (15%) · 2-0 (13%)",
+   "double_chance": "1X 84%",
+   "corner": "N/D",
+   "over": "Under 2.5 57%",
+   "btts": "BTTS NON 58%",
+   "analyse": "Resultat 4-1 | 1X2 OK | DC OK | O/U RATE | BTTS RATE | Score RATE | calcule apres coup, sans voir le match",
+   "contexte": "",
+   "day": "2026-12-01",
+   "kickoff": "2026-12-01T16:00Z",
+   "prio": 13,
+   "live_score": "4-1",
    "minute": "FT"
   },
   {
@@ -4244,46 +4244,6 @@
    "kickoff": "2026-11-29T23:30Z",
    "prio": 12,
    "live_score": "2-2",
-   "minute": "FT"
-  },
-  {
-   "league": "Liga Chili",
-   "home": "Ñublense",
-   "away": "Cobresal",
-   "status": "finished",
-   "conf": 73,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "2-1 (9%) · 1-2 (6%)",
-   "double_chance": "12 73%",
-   "corner": "N/D",
-   "over": "Over 2.5 63%",
-   "btts": "BTTS OUI 66%",
-   "analyse": "Resultat 2-0 | 1X2 OK | DC OK | O/U RATE | BTTS RATE | Score RATE | pronostic fige avant match",
-   "contexte": "Face-à-face (8 confrontations) : Ñublense 4V · 3N · Cobresal 1V (scores : 1-1 x2, 1-0 x2, 3-2)  ||  Ñublense : repos 8 j | prochains : Huachipato (Liga Chili, 6 j)  ||  Cobresal : repos 9 j | prochains : Colo Colo (Liga Chili, 7 j)",
-   "day": "2026-11-29",
-   "kickoff": "2026-11-29T23:30Z",
-   "prio": 12,
-   "live_score": "2-0",
-   "minute": "FT"
-  },
-  {
-   "league": "Liga Chili",
-   "home": "Unión La Calera",
-   "away": "Universidad de Concepción",
-   "status": "finished",
-   "conf": 62,
-   "victoire": "Victoire Unión La Calera",
-   "score_exact": "1-0 (15%) · 2-0 (13%)",
-   "double_chance": "1X 85%",
-   "corner": "N/D",
-   "over": "Under 2.5 56%",
-   "btts": "BTTS NON 58%",
-   "analyse": "Resultat 2-1 | 1X2 OK | DC OK | O/U RATE | BTTS RATE | Score RATE | pronostic fige avant match",
-   "contexte": "Face-à-face (1 confrontation) : Unión La Calera 0V · 1N · Universidad de Concepción 0V (scores : 0-0) - trop peu pour influer  ||  Unión La Calera : repos 9 j | prochains : Universidad de Chile (Liga Chili, 7 j)  ||  Universidad de Concepción : repos 8 j | prochains : Universidad Católica (Liga Chili, 7 j)",
-   "day": "2026-11-29",
-   "kickoff": "2026-11-29T23:30Z",
-   "prio": 12,
-   "live_score": "2-1",
    "minute": "FT"
   }
  ]
