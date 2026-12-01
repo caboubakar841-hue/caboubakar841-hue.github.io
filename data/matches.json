@@ -1,10 +1,10 @@
 {
- "date": "2026-12-01 19:32 UTC",
+ "date": "2026-12-01 19:40 UTC",
  "version": "V17",
- "ts": "2026-12-01T19:32:05.828478+00:00",
+ "ts": "2026-12-01T19:40:32.751280+00:00",
  "stats": {
-  "n": 774,
-  "n_avant": 419,
+  "n": 775,
+  "n_avant": 420,
   "dc": 78,
   "over": 55,
   "btts": 55,
@@ -12,7 +12,7 @@
   "1x2": 59,
   "n_fav": 373,
   "serre": 74,
-  "n_serre": 401,
+  "n_serre": 402,
   "base_dom": 46,
   "n_euro": 21,
   "dc_euro": 86,
@@ -29,12 +29,12 @@
   "Matchs ignorés car illisibles : 0",
   "Matchs sans données masqués (remplacés par d'autres) : 45",
   "Matchs africains affichés (à venir / live) : 2",
-  "Matchs ajoutés par le filet « tous les matchs ESPN » : 42",
+  "Matchs ajoutés par le filet « tous les matchs ESPN » : 41",
   "Cartes à venir affichées : 40 (jours : 2026-12-01, 2026-12-02, 2026-12-03)",
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:740~e:401882792\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 4 s"
+  "Durée du run : 5 s"
  ],
  "tickets": [
   {
@@ -2624,7 +2624,7 @@
    "kickoff": "2026-12-01T19:00Z",
    "prio": -1,
    "live_score": "0-0",
-   "minute": "31'"
+   "minute": "40'"
   },
   {
    "league": "League One",
@@ -2643,8 +2643,8 @@
    "day": "2026-12-01",
    "kickoff": "2026-12-01T19:00Z",
    "prio": 9,
-   "live_score": "0-0",
-   "minute": "32'"
+   "live_score": "1-0",
+   "minute": "40'"
   },
   {
    "league": "Liga Bolivie",
@@ -2664,7 +2664,7 @@
    "kickoff": "2026-12-01T19:00Z",
    "prio": 12,
    "live_score": "0-1",
-   "minute": "32'"
+   "minute": "40'"
   },
   {
    "league": "FIFA Women's World Cup Qualifying - UEFA",
@@ -2684,7 +2684,7 @@
    "kickoff": "2026-12-01T18:00Z",
    "prio": 13,
    "live_score": "0-1",
-   "minute": "74'"
+   "minute": "82'"
   },
   {
    "league": "FIFA Women's World Cup Qualifying - UEFA",
@@ -2704,7 +2704,7 @@
    "kickoff": "2026-12-01T19:15Z",
    "prio": 13,
    "live_score": "0-0",
-   "minute": "17'"
+   "minute": "25'"
   },
   {
    "league": "FIFA Women's World Cup Qualifying - UEFA",
@@ -2724,27 +2724,7 @@
    "kickoff": "2026-12-01T19:25Z",
    "prio": 13,
    "live_score": "0-0",
-   "minute": "5'"
-  },
-  {
-   "league": "Dutch KNVB Beker",
-   "home": "RKC Waalwijk",
-   "away": "SC Cambuur",
-   "status": "live",
-   "conf": 77,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "1-2 (9%) · 2-1 (8%)",
-   "double_chance": "12 77%",
-   "corner": "N/D",
-   "over": "Over 2.5 64%",
-   "btts": "BTTS OUI 65%",
-   "analyse": "2026-12-01 | Buts attendus RKC Waalwijk 1.6 - SC Cambuur 1.7 | 1/N/2 : 35/23/42% | base sur 14 et 12 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "RKC Waalwijk : repos 10 j | prochains : Jong AZ (Dutch Keuken Kampioen Divisie, 3 j), VVV-Venlo (Dutch Keuken Kampioen Divisie, 7 j), Jong FC Utrecht (Dutch Keuken Kampioen Divisie, 10 j)  ||  SC Cambuur : 7e/18 (19 pts en 12 m.) | repos 3 j | prochains : Heerenveen (Eredivisie, 5 j), Ajax Amsterdam (Eredivisie, 12 j)",
-   "day": "2026-12-01",
-   "kickoff": "2026-12-01T17:45Z",
-   "prio": 13,
-   "live_score": "1-1",
-   "minute": "89'"
+   "minute": "14'"
   },
   {
    "league": "Dutch KNVB Beker",
@@ -2764,7 +2744,7 @@
    "kickoff": "2026-12-01T19:00Z",
    "prio": 13,
    "live_score": "1-0",
-   "minute": "30'"
+   "minute": "39'"
   },
   {
    "league": "Dutch KNVB Beker",
@@ -2783,8 +2763,8 @@
    "day": "2026-12-01",
    "kickoff": "2026-12-01T19:00Z",
    "prio": 13,
-   "live_score": "0-0",
-   "minute": "30'"
+   "live_score": "1-0",
+   "minute": "39'"
   },
   {
    "league": "Dutch KNVB Beker",
@@ -2804,7 +2784,7 @@
    "kickoff": "2026-12-01T19:00Z",
    "prio": 13,
    "live_score": "1-0",
-   "minute": "28'"
+   "minute": "36'"
   },
   {
    "league": "Women's International Friendly",
@@ -3525,6 +3505,26 @@
    "day": "2026-12-02",
    "kickoff": "2026-12-02T19:45Z",
    "prio": 9
+  },
+  {
+   "league": "Dutch KNVB Beker",
+   "home": "RKC Waalwijk",
+   "away": "SC Cambuur",
+   "status": "finished",
+   "conf": 77,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "1-2 (9%) · 2-1 (8%)",
+   "double_chance": "12 77%",
+   "corner": "N/D",
+   "over": "Over 2.5 64%",
+   "btts": "BTTS OUI 65%",
+   "analyse": "Resultat 1-2 | 1X2 OK | DC OK | O/U OK | BTTS OK | Score OK | pronostic fige avant match",
+   "contexte": "RKC Waalwijk : repos 10 j | prochains : Jong AZ (Dutch Keuken Kampioen Divisie, 3 j), VVV-Venlo (Dutch Keuken Kampioen Divisie, 7 j), Jong FC Utrecht (Dutch Keuken Kampioen Divisie, 10 j)  ||  SC Cambuur : 7e/18 (19 pts en 12 m.) | repos 3 j | prochains : Heerenveen (Eredivisie, 5 j), Ajax Amsterdam (Eredivisie, 12 j)",
+   "day": "2026-12-01",
+   "kickoff": "2026-12-01T17:45Z",
+   "prio": 13,
+   "live_score": "1-2",
+   "minute": "FT"
   },
   {
    "league": "FIFA Women's World Cup Qualifying - UEFA",
@@ -4304,26 +4304,6 @@
    "kickoff": "2026-11-30T03:00Z",
    "prio": 12,
    "live_score": "2-2",
-   "minute": "FT"
-  },
-  {
-   "league": "Liga MX",
-   "home": "Guadalajara",
-   "away": "Pachuca",
-   "status": "finished",
-   "conf": 76,
-   "victoire": "Serré : Nul ou Guadalajara",
-   "score_exact": "2-1 (10%) · 2-2 (6%)",
-   "double_chance": "1X 76%",
-   "corner": "N/D",
-   "over": "Over 2.5 51%",
-   "btts": "BTTS OUI 57%",
-   "analyse": "Resultat 4-1 | 1X2 OK | DC OK | O/U OK | BTTS OK | Score RATE | pronostic fige avant match",
-   "contexte": "Face-à-face (8 confrontations) : Guadalajara 5V · 3N · Pachuca 0V (scores : 1-1 x2, 1-0 x2, 2-0 x2)  ||  Guadalajara : repos 3 j  ||  Pachuca : repos 3 j",
-   "day": "2026-11-30",
-   "kickoff": "2026-11-30T01:07Z",
-   "prio": 12,
-   "live_score": "4-1",
    "minute": "FT"
   }
  ]
