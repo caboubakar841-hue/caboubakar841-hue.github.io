@@ -1,7 +1,7 @@
 {
- "date": "2026-12-01 17:43 UTC",
+ "date": "2026-12-01 17:51 UTC",
  "version": "V17",
- "ts": "2026-12-01T17:43:24.180923+00:00",
+ "ts": "2026-12-01T17:51:52.307619+00:00",
  "stats": {
   "n": 768,
   "n_avant": 419,
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:740~e:401882792\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 4 s"
+  "Durée du run : 3 s"
  ],
  "tickets": [
   {
@@ -2624,7 +2624,7 @@
    "kickoff": "2026-12-01T16:30Z",
    "prio": -1,
    "live_score": "0-3",
-   "minute": "53'"
+   "minute": "62'"
   },
   {
    "league": "FIFA Women's World Cup Qualifying - UEFA",
@@ -2644,7 +2644,7 @@
    "kickoff": "2026-12-01T16:00Z",
    "prio": 13,
    "live_score": "1-4",
-   "minute": "81'"
+   "minute": "90'"
   },
   {
    "league": "FIFA Women's World Cup Qualifying - UEFA",
@@ -2664,7 +2664,7 @@
    "kickoff": "2026-12-01T16:30Z",
    "prio": 13,
    "live_score": "0-1",
-   "minute": "55'"
+   "minute": "64'"
   },
   {
    "league": "FIFA Women's World Cup Qualifying - UEFA",
@@ -2684,7 +2684,7 @@
    "kickoff": "2026-12-01T17:00Z",
    "prio": 13,
    "live_score": "0-0",
-   "minute": "43'"
+   "minute": "HT"
   },
   {
    "league": "FIFA Women's World Cup Qualifying - UEFA",
@@ -2704,7 +2704,7 @@
    "kickoff": "2026-12-01T17:00Z",
    "prio": 13,
    "live_score": "0-0",
-   "minute": "42'"
+   "minute": "45'+5'"
   },
   {
    "league": "FIFA Women's World Cup Qualifying - UEFA",
@@ -2724,7 +2724,7 @@
    "kickoff": "2026-12-01T17:00Z",
    "prio": 13,
    "live_score": "0-0",
-   "minute": "43'"
+   "minute": "45'+6'"
   },
   {
    "league": "Women's International Friendly",
@@ -2744,7 +2744,27 @@
    "kickoff": "2026-12-01T16:00Z",
    "prio": 13,
    "live_score": "4-1",
-   "minute": "81'"
+   "minute": "89'"
+  },
+  {
+   "league": "Dutch KNVB Beker",
+   "home": "RKC Waalwijk",
+   "away": "SC Cambuur",
+   "status": "live",
+   "conf": 77,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "1-2 (9%) · 2-1 (8%)",
+   "double_chance": "12 77%",
+   "corner": "N/D",
+   "over": "Over 2.5 64%",
+   "btts": "BTTS OUI 65%",
+   "analyse": "2026-12-01 | Buts attendus RKC Waalwijk 1.6 - SC Cambuur 1.7 | 1/N/2 : 35/23/42% | base sur 14 et 12 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "RKC Waalwijk : repos 10 j | prochains : Jong AZ (Dutch Keuken Kampioen Divisie, 3 j), VVV-Venlo (Dutch Keuken Kampioen Divisie, 7 j), Jong FC Utrecht (Dutch Keuken Kampioen Divisie, 10 j)  ||  SC Cambuur : 7e/18 (19 pts en 12 m.) | repos 3 j | prochains : Heerenveen (Eredivisie, 5 j), Ajax Amsterdam (Eredivisie, 12 j)",
+   "day": "2026-12-01",
+   "kickoff": "2026-12-01T17:45Z",
+   "prio": 13,
+   "live_score": "0-0",
+   "minute": "6'"
   },
   {
    "league": "Women's International Friendly",
@@ -3287,24 +3307,6 @@
    "prio": 12
   },
   {
-   "league": "Dutch KNVB Beker",
-   "home": "RKC Waalwijk",
-   "away": "SC Cambuur",
-   "status": "today",
-   "conf": 77,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "1-2 (9%) · 2-1 (8%)",
-   "double_chance": "12 77%",
-   "corner": "N/D",
-   "over": "Over 2.5 64%",
-   "btts": "BTTS OUI 65%",
-   "analyse": "2026-12-01 | Buts attendus RKC Waalwijk 1.6 - SC Cambuur 1.7 | 1/N/2 : 35/23/42% | base sur 14 et 12 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "RKC Waalwijk : repos 10 j | prochains : Jong AZ (Dutch Keuken Kampioen Divisie, 3 j), VVV-Venlo (Dutch Keuken Kampioen Divisie, 7 j), Jong FC Utrecht (Dutch Keuken Kampioen Divisie, 10 j)  ||  SC Cambuur : 7e/18 (19 pts en 12 m.) | repos 3 j | prochains : Heerenveen (Eredivisie, 5 j), Ajax Amsterdam (Eredivisie, 12 j)",
-   "day": "2026-12-01",
-   "kickoff": "2026-12-01T17:45Z",
-   "prio": 13
-  },
-  {
    "league": "FIFA Women's World Cup Qualifying - UEFA",
    "home": "Switzerland",
    "away": "Austria",
@@ -3464,6 +3466,24 @@
    "contexte": "Face-à-face (8 confrontations) : Real Sociedad 1V · 0N · Real Madrid 7V (scores : 1-2 x2, 0-2 x2, 1-4 x2)  ||  Real Sociedad : 5e/20 (22 pts en 14 m.) | repos 3 j | prochains : Villarreal (La Liga, 3 j), Torreense (Ligue Europa, 8 j), Getafe (La Liga, 11 j)  ||  Real Madrid : 3e/20 (33 pts en 14 m.) | repos 4 j | prochains : Athletic Club (La Liga, 4 j), Arsenal (Ligue des champions, 7 j), Osasuna (La Liga, 11 j)",
    "day": "2026-12-02",
    "kickoff": "2026-12-02T18:00Z",
+   "prio": 3
+  },
+  {
+   "league": "Premier League",
+   "home": "Chelsea",
+   "away": "Crystal Palace",
+   "status": "today",
+   "conf": 70,
+   "victoire": "Victoire Chelsea",
+   "score_exact": "3-1 (7%) · 2-1 (6%)",
+   "double_chance": "1X 90%",
+   "corner": "N/D",
+   "over": "Over 2.5 84%",
+   "btts": "BTTS OUI 76%",
+   "analyse": "2026-12-02 | Buts attendus Chelsea 3.3 - Crystal Palace 1.5 | 1/N/2 : 70/20/10% | base sur 12 et 12 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (8 confrontations) : Chelsea 5V · 3N · Crystal Palace 0V (scores : 2-1 x2, 3-1 x2, 1-1 x2)  ||  Chelsea : 11e/20 (16 pts en 12 m.) | repos 5 j | prochains : Liverpool (Premier League, 3 j), Manchester City (Premier League, 10 j)  ||  Crystal Palace : 20e/20 (7 pts en 12 m.) | repos 3 j | prochains : Aston Villa (Premier League, 3 j), Jagiellonia Bialystok (Ligue Europa, 8 j), Manchester United (Premier League, 11 j)",
+   "day": "2026-12-02",
+   "kickoff": "2026-12-02T19:30Z",
    "prio": 3
   },
   {
