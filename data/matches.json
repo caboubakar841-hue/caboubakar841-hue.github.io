@@ -1,7 +1,7 @@
 {
- "date": "2026-12-01 11:35 UTC",
+ "date": "2026-12-01 11:43 UTC",
  "version": "V17",
- "ts": "2026-12-01T11:35:30.740856+00:00",
+ "ts": "2026-12-01T11:43:49.091755+00:00",
  "stats": {
   "n": 755,
   "n_avant": 413,
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:740~e:401882792\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 3 s"
+  "Durée du run : 5 s"
  ],
  "tickets": [
   {
@@ -2623,8 +2623,8 @@
    "day": "2026-12-01",
    "kickoff": "2026-12-01T10:30Z",
    "prio": 10,
-   "live_score": "0-0",
-   "minute": "48'"
+   "live_score": "0-1",
+   "minute": "57'"
   },
   {
    "league": "AFC Champions League",
@@ -2644,7 +2644,7 @@
    "kickoff": "2026-12-01T10:00Z",
    "prio": 12,
    "live_score": "5-0",
-   "minute": "77'"
+   "minute": "85'"
   },
   {
    "league": "AFC Champions League",
@@ -2664,7 +2664,7 @@
    "kickoff": "2026-12-01T10:00Z",
    "prio": 12,
    "live_score": "2-0",
-   "minute": "78'"
+   "minute": "86'"
   },
   {
    "league": "AFC Champions League",
@@ -2684,7 +2684,27 @@
    "kickoff": "2026-12-01T10:00Z",
    "prio": 12,
    "live_score": "1-0",
-   "minute": "78'"
+   "minute": "85'"
+  },
+  {
+   "league": "Women's International Friendly",
+   "home": "China",
+   "away": "Albania",
+   "status": "live",
+   "conf": 59,
+   "victoire": "Victoire Albania",
+   "score_exact": "1-2 (10%) · 1-3 (6%)",
+   "double_chance": "X2 82%",
+   "corner": "N/D",
+   "over": "Over 2.5 52%",
+   "btts": "BTTS OUI 51%",
+   "analyse": "2026-12-01 | Buts attendus China 0.9 - Albania 1.8 | 1/N/2 : 18/22/59% | base sur 6 et 6 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "China : repos 14 j  ||  Albania : repos 16 j",
+   "day": "2026-12-01",
+   "kickoff": "2026-12-01T11:35Z",
+   "prio": 13,
+   "live_score": "0-0",
+   "minute": "9'"
   },
   {
    "league": "Women's International Friendly",
@@ -3372,24 +3392,6 @@
   },
   {
    "league": "Women's International Friendly",
-   "home": "China",
-   "away": "Albania",
-   "status": "today",
-   "conf": 59,
-   "victoire": "Victoire Albania",
-   "score_exact": "1-2 (10%) · 1-3 (6%)",
-   "double_chance": "X2 82%",
-   "corner": "N/D",
-   "over": "Over 2.5 52%",
-   "btts": "BTTS OUI 51%",
-   "analyse": "2026-12-01 | Buts attendus China 0.9 - Albania 1.8 | 1/N/2 : 18/22/59% | base sur 6 et 6 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "China : repos 14 j  ||  Albania : repos 16 j",
-   "day": "2026-12-01",
-   "kickoff": "2026-12-01T11:35Z",
-   "prio": 13
-  },
-  {
-   "league": "Women's International Friendly",
    "home": "Serbia",
    "away": "Hungary",
    "status": "today",
@@ -3404,6 +3406,24 @@
    "contexte": "Serbia : repos 15 j  ||  Hungary : repos 14 j",
    "day": "2026-12-01",
    "kickoff": "2026-12-01T12:00Z",
+   "prio": 13
+  },
+  {
+   "league": "FIFA Women's World Cup Qualifying - Playoff Tournament",
+   "home": "Papua New Guinea",
+   "away": "Chinese Taipei",
+   "status": "today",
+   "conf": 50,
+   "victoire": "Victoire Papua New Guinea",
+   "score_exact": "2-1 (10%) · 3-1 (5%)",
+   "double_chance": "12 76%",
+   "corner": "N/D",
+   "over": "Over 2.5 52%",
+   "btts": "BTTS OUI 54%",
+   "analyse": "2026-12-01 | Buts attendus Papua New Guinea 1.7 - Chinese Taipei 1.1 | 1/N/2 : 50/24/25% | base sur 4 et 2 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Papua New Guinea : repos 62 j  ||  Chinese Taipei : repos 17 j",
+   "day": "2026-12-01",
+   "kickoff": "2026-12-01T14:00Z",
    "prio": 13
   },
   {
