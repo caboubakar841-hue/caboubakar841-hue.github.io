@@ -1,16 +1,16 @@
 {
- "date": "2026-12-01 13:48 UTC",
+ "date": "2026-12-01 13:57 UTC",
  "version": "V17",
- "ts": "2026-12-01T13:48:46.956305+00:00",
+ "ts": "2026-12-01T13:57:07.916698+00:00",
  "stats": {
-  "n": 760,
+  "n": 762,
   "n_avant": 416,
   "dc": 78,
-  "over": 55,
+  "over": 56,
   "btts": 56,
   "score": 18,
   "1x2": 59,
-  "n_fav": 364,
+  "n_fav": 366,
   "serre": 73,
   "n_serre": 396,
   "base_dom": 46,
@@ -29,12 +29,12 @@
   "Matchs ignorés car illisibles : 0",
   "Matchs sans données masqués (remplacés par d'autres) : 46",
   "Matchs africains affichés (à venir / live) : 6",
-  "Matchs ajoutés par le filet « tous les matchs ESPN » : 65",
+  "Matchs ajoutés par le filet « tous les matchs ESPN » : 63",
   "Cartes à venir affichées : 40 (jours : 2026-12-01, 2026-12-02, 2026-12-03)",
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:740~e:401882792\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 8 s"
+  "Durée du run : 5 s"
  ],
  "tickets": [
   {
@@ -2624,7 +2624,7 @@
    "kickoff": "2026-12-01T12:15Z",
    "prio": 12,
    "live_score": "0-1",
-   "minute": "75'"
+   "minute": "83'"
   },
   {
    "league": "AFC Champions League",
@@ -2644,7 +2644,7 @@
    "kickoff": "2026-12-01T12:15Z",
    "prio": 12,
    "live_score": "1-0",
-   "minute": "76'"
+   "minute": "84'"
   },
   {
    "league": "AFC Champions League",
@@ -2663,8 +2663,8 @@
    "day": "2026-12-01",
    "kickoff": "2026-12-01T12:15Z",
    "prio": 12,
-   "live_score": "2-1",
-   "minute": "74'"
+   "live_score": "3-1",
+   "minute": "82'"
   },
   {
    "league": "Women's International Friendly",
@@ -3279,42 +3279,6 @@
    "prio": 12
   },
   {
-   "league": "Women's International Friendly",
-   "home": "Singapore",
-   "away": "Lebanon",
-   "status": "today",
-   "conf": 68,
-   "victoire": "Victoire Lebanon",
-   "score_exact": "1-2 (9%) · 1-3 (8%)",
-   "double_chance": "X2 85%",
-   "corner": "N/D",
-   "over": "Over 2.5 71%",
-   "btts": "BTTS OUI 62%",
-   "analyse": "2026-12-01 | Buts attendus Singapore 1.1 - Lebanon 2.6 | 1/N/2 : 15/17/68% | base sur 2 et 4 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Singapore : repos 14 j  ||  Lebanon : repos 14 j",
-   "day": "2026-12-01",
-   "kickoff": "2026-12-01T11:30Z",
-   "prio": 13
-  },
-  {
-   "league": "Women's International Friendly",
-   "home": "Serbia",
-   "away": "Hungary",
-   "status": "today",
-   "conf": 51,
-   "victoire": "Victoire Hungary",
-   "score_exact": "0-1 (13%) · 0-2 (10%)",
-   "double_chance": "X2 77%",
-   "corner": "N/D",
-   "over": "Under 2.5 55%",
-   "btts": "BTTS NON 52%",
-   "analyse": "2026-12-01 | Buts attendus Serbia 1.0 - Hungary 1.5 | 1/N/2 : 23/26/51% | base sur 6 et 6 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Serbia : repos 15 j  ||  Hungary : repos 14 j",
-   "day": "2026-12-01",
-   "kickoff": "2026-12-01T12:00Z",
-   "prio": 13
-  },
-  {
    "league": "FIFA Women's World Cup Qualifying - Playoff Tournament",
    "home": "Papua New Guinea",
    "away": "Chinese Taipei",
@@ -3387,6 +3351,62 @@
    "prio": 13
   },
   {
+   "league": "FIFA Women's World Cup Qualifying - UEFA",
+   "home": "Finland",
+   "away": "Italy",
+   "status": "today",
+   "conf": 62,
+   "victoire": "Victoire Finland",
+   "score_exact": "2-1 (8%) · 3-1 (7%)",
+   "double_chance": "12 82%",
+   "corner": "N/D",
+   "over": "Over 2.5 78%",
+   "btts": "BTTS OUI 72%",
+   "analyse": "2026-12-01 | Buts attendus Finland 2.6 - Italy 1.5 | 1/N/2 : 62/18/20% | base sur 6 et 6 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Finland : repos 16 j  ||  Italy : repos 16 j",
+   "day": "2026-12-01",
+   "kickoff": "2026-12-01T16:30Z",
+   "prio": 13
+  },
+  {
+   "league": "FIFA Women's World Cup Qualifying - UEFA",
+   "home": "Poland",
+   "away": "Republic of Ireland",
+   "status": "today",
+   "conf": 75,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "2-1 (9%) · 1-2 (8%)",
+   "double_chance": "12 75%",
+   "corner": "N/D",
+   "over": "Over 2.5 52%",
+   "btts": "BTTS OUI 56%",
+   "analyse": "2026-12-01 | Buts attendus Poland 1.4 - Republic of Ireland 1.3 | 1/N/2 : 39/25/35% | base sur 6 et 6 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Poland : repos 14 j  ||  Republic of Ireland : repos 14 j",
+   "day": "2026-12-01",
+   "kickoff": "2026-12-01T17:00Z",
+   "prio": 13
+  },
+  {
+   "league": "Women's International Friendly",
+   "home": "Serbia",
+   "away": "Hungary",
+   "status": "finished",
+   "conf": 51,
+   "victoire": "Victoire Hungary",
+   "score_exact": "0-1 (13%) · 0-2 (10%)",
+   "double_chance": "X2 77%",
+   "corner": "N/D",
+   "over": "Under 2.5 55%",
+   "btts": "BTTS NON 52%",
+   "analyse": "Resultat 0-1 | 1X2 OK | DC OK | O/U OK | BTTS OK | Score OK | calcule apres coup, sans voir le match",
+   "contexte": "",
+   "day": "2026-12-01",
+   "kickoff": "2026-12-01T12:00Z",
+   "prio": 13,
+   "live_score": "0-1",
+   "minute": "FT"
+  },
+  {
    "league": "Women's International Friendly",
    "home": "China",
    "away": "Albania",
@@ -3404,6 +3424,26 @@
    "kickoff": "2026-12-01T11:35Z",
    "prio": 13,
    "live_score": "1-0",
+   "minute": "FT"
+  },
+  {
+   "league": "Women's International Friendly",
+   "home": "Singapore",
+   "away": "Lebanon",
+   "status": "finished",
+   "conf": 68,
+   "victoire": "Victoire Lebanon",
+   "score_exact": "1-2 (9%) · 1-3 (8%)",
+   "double_chance": "X2 85%",
+   "corner": "N/D",
+   "over": "Over 2.5 71%",
+   "btts": "BTTS OUI 62%",
+   "analyse": "Resultat 1-5 | 1X2 OK | DC OK | O/U OK | BTTS OK | Score RATE | calcule apres coup, sans voir le match",
+   "contexte": "",
+   "day": "2026-12-01",
+   "kickoff": "2026-12-01T11:30Z",
+   "prio": 13,
+   "live_score": "1-5",
    "minute": "FT"
   },
   {
@@ -4144,46 +4184,6 @@
    "kickoff": "2026-11-29T21:15Z",
    "prio": 12,
    "live_score": "2-2",
-   "minute": "FT"
-  },
-  {
-   "league": "Liga Chili",
-   "home": "Deportes Concepcion",
-   "away": "Universidad de Chile",
-   "status": "finished",
-   "conf": 70,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "1-0 (13%) · 0-1 (12%)",
-   "double_chance": "12 70%",
-   "corner": "N/D",
-   "over": "Under 2.5 65%",
-   "btts": "BTTS NON 58%",
-   "analyse": "Resultat 1-5 | 1X2 OK | DC OK | O/U RATE | BTTS RATE | Score RATE | pronostic fige avant match",
-   "contexte": "Face-à-face (1 confrontation) : Deportes Concepcion 0V · 0N · Universidad de Chile 1V (scores : 1-2) - trop peu pour influer  ||  Deportes Concepcion : repos 7 j | prochains : Deportes Limache (Liga Chili, 6 j)  ||  Universidad de Chile : repos 8 j | prochains : Unión La Calera (Liga Chili, 7 j)",
-   "day": "2026-11-29",
-   "kickoff": "2026-11-29T21:00Z",
-   "prio": 12,
-   "live_score": "1-5",
-   "minute": "FT"
-  },
-  {
-   "league": "Liga Chili",
-   "home": "Universidad Católica",
-   "away": "Huachipato",
-   "status": "finished",
-   "conf": 53,
-   "victoire": "Victoire Universidad Católica",
-   "score_exact": "1-0 (14%) · 2-0 (11%)",
-   "double_chance": "1X 82%",
-   "corner": "N/D",
-   "over": "Under 2.5 60%",
-   "btts": "BTTS NON 56%",
-   "analyse": "Resultat 2-1 | 1X2 OK | DC OK | O/U RATE | BTTS RATE | Score RATE | pronostic fige avant match",
-   "contexte": "Face-à-face (8 confrontations) : Universidad Católica 4V · 3N · Huachipato 1V (scores : 1-0 x2, 0-0 x2, 1-2)  ||  Universidad Católica : repos 7 j | prochains : Universidad de Concepción (Liga Chili, 7 j)  ||  Huachipato : repos 7 j | prochains : Ñublense (Liga Chili, 6 j)",
-   "day": "2026-11-29",
-   "kickoff": "2026-11-29T21:00Z",
-   "prio": 12,
-   "live_score": "2-1",
    "minute": "FT"
   }
  ]
