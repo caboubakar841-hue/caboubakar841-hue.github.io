@@ -1,7 +1,7 @@
 {
- "date": "2026-12-01 20:13 UTC",
+ "date": "2026-12-01 20:22 UTC",
  "version": "V17",
- "ts": "2026-12-01T20:13:55.355593+00:00",
+ "ts": "2026-12-01T20:22:23.107727+00:00",
  "stats": {
   "n": 776,
   "n_avant": 420,
@@ -2624,7 +2624,7 @@
    "kickoff": "2026-12-01T19:00Z",
    "prio": -1,
    "live_score": "1-0",
-   "minute": "56'"
+   "minute": "65'"
   },
   {
    "league": "Premier League",
@@ -2644,7 +2644,7 @@
    "kickoff": "2026-12-01T20:00Z",
    "prio": 3,
    "live_score": "0-0",
-   "minute": "13'"
+   "minute": "21'"
   },
   {
    "league": "League One",
@@ -2664,7 +2664,7 @@
    "kickoff": "2026-12-01T19:00Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "55'"
+   "minute": "63'"
   },
   {
    "league": "League One",
@@ -2684,7 +2684,7 @@
    "kickoff": "2026-12-01T19:45Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "26'"
+   "minute": "34'"
   },
   {
    "league": "League One",
@@ -2703,8 +2703,8 @@
    "day": "2026-12-01",
    "kickoff": "2026-12-01T19:45Z",
    "prio": 9,
-   "live_score": "0-1",
-   "minute": "29'"
+   "live_score": "0-2",
+   "minute": "37'"
   },
   {
    "league": "League One",
@@ -2724,7 +2724,7 @@
    "kickoff": "2026-12-01T19:45Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "29'"
+   "minute": "37'"
   },
   {
    "league": "League One",
@@ -2744,7 +2744,7 @@
    "kickoff": "2026-12-01T19:45Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "29'"
+   "minute": "37'"
   },
   {
    "league": "League One",
@@ -2764,7 +2764,7 @@
    "kickoff": "2026-12-01T19:45Z",
    "prio": 9,
    "live_score": "2-0",
-   "minute": "28'"
+   "minute": "36'"
   },
   {
    "league": "League One",
@@ -2784,7 +2784,7 @@
    "kickoff": "2026-12-01T19:45Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "29'"
+   "minute": "37'"
   },
   {
    "league": "League One",
@@ -2804,7 +2804,7 @@
    "kickoff": "2026-12-01T19:45Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "29'"
+   "minute": "37'"
   },
   {
    "league": "League One",
@@ -2824,7 +2824,7 @@
    "kickoff": "2026-12-01T19:45Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "29'"
+   "minute": "37'"
   },
   {
    "league": "League One",
@@ -2844,7 +2844,7 @@
    "kickoff": "2026-12-01T19:45Z",
    "prio": 9,
    "live_score": "0-1",
-   "minute": "29'"
+   "minute": "37'"
   },
   {
    "league": "League One",
@@ -2864,7 +2864,7 @@
    "kickoff": "2026-12-01T19:45Z",
    "prio": 9,
    "live_score": "2-0",
-   "minute": "29'"
+   "minute": "37'"
   },
   {
    "league": "League One",
@@ -2884,7 +2884,7 @@
    "kickoff": "2026-12-01T20:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "14'"
+   "minute": "22'"
   },
   {
    "league": "League Two",
@@ -2904,7 +2904,7 @@
    "kickoff": "2026-12-01T19:45Z",
    "prio": 9,
    "live_score": "0-1",
-   "minute": "29'"
+   "minute": "38'"
   },
   {
    "league": "League Two",
@@ -2924,7 +2924,7 @@
    "kickoff": "2026-12-01T19:45Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "29'"
+   "minute": "38'"
   },
   {
    "league": "League Two",
@@ -2944,7 +2944,7 @@
    "kickoff": "2026-12-01T19:45Z",
    "prio": 9,
    "live_score": "0-1",
-   "minute": "29'"
+   "minute": "37'"
   },
   {
    "league": "League Two",
@@ -2964,7 +2964,7 @@
    "kickoff": "2026-12-01T19:45Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "29'"
+   "minute": "37'"
   },
   {
    "league": "League Two",
@@ -2984,7 +2984,7 @@
    "kickoff": "2026-12-01T19:45Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "28'"
+   "minute": "37'"
   },
   {
    "league": "League Two",
@@ -3004,7 +3004,7 @@
    "kickoff": "2026-12-01T19:45Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "29'"
+   "minute": "37'"
   },
   {
    "league": "League Two",
@@ -3024,7 +3024,7 @@
    "kickoff": "2026-12-01T19:45Z",
    "prio": 9,
    "live_score": "0-1",
-   "minute": "29'"
+   "minute": "38'"
   },
   {
    "league": "League Two",
@@ -3044,7 +3044,7 @@
    "kickoff": "2026-12-01T19:45Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "28'"
+   "minute": "37'"
   },
   {
    "league": "League Two",
@@ -3064,7 +3064,7 @@
    "kickoff": "2026-12-01T19:45Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "28'"
+   "minute": "37'"
   },
   {
    "league": "League Two",
@@ -3084,7 +3084,7 @@
    "kickoff": "2026-12-01T19:45Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "28'"
+   "minute": "37'"
   },
   {
    "league": "League Two",
@@ -3104,7 +3104,7 @@
    "kickoff": "2026-12-01T19:45Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "29'"
+   "minute": "38'"
   },
   {
    "league": "Liga Bolivie",
@@ -3123,8 +3123,8 @@
    "day": "2026-12-01",
    "kickoff": "2026-12-01T19:00Z",
    "prio": 12,
-   "live_score": "0-2",
-   "minute": "55'"
+   "live_score": "0-3",
+   "minute": "65'"
   },
   {
    "league": "FIFA Women's World Cup Qualifying - UEFA",
@@ -3144,7 +3144,7 @@
    "kickoff": "2026-12-01T19:15Z",
    "prio": 13,
    "live_score": "1-0",
-   "minute": "HT"
+   "minute": "48'"
   },
   {
    "league": "FIFA Women's World Cup Qualifying - UEFA",
@@ -3164,7 +3164,7 @@
    "kickoff": "2026-12-01T19:25Z",
    "prio": 13,
    "live_score": "0-1",
-   "minute": "45'+2'"
+   "minute": "HT"
   },
   {
    "league": "Dutch KNVB Beker",
@@ -3184,7 +3184,7 @@
    "kickoff": "2026-12-01T19:00Z",
    "prio": 13,
    "live_score": "3-0",
-   "minute": "55'"
+   "minute": "63'"
   },
   {
    "league": "Dutch KNVB Beker",
@@ -3203,8 +3203,8 @@
    "day": "2026-12-01",
    "kickoff": "2026-12-01T19:00Z",
    "prio": 13,
-   "live_score": "1-1",
-   "minute": "54'"
+   "live_score": "2-1",
+   "minute": "63'"
   },
   {
    "league": "Dutch KNVB Beker",
@@ -3224,7 +3224,7 @@
    "kickoff": "2026-12-01T19:00Z",
    "prio": 13,
    "live_score": "1-0",
-   "minute": "53'"
+   "minute": "61'"
   },
   {
    "league": "Dutch KNVB Beker",
@@ -3244,7 +3244,7 @@
    "kickoff": "2026-12-01T20:00Z",
    "prio": 13,
    "live_score": "0-0",
-   "minute": "13'"
+   "minute": "22'"
   },
   {
    "league": "Women's International Friendly",
