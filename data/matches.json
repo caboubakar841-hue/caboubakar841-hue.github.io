@@ -1,7 +1,7 @@
 {
- "date": "2026-12-01 19:15 UTC",
+ "date": "2026-12-01 19:23 UTC",
  "version": "V17",
- "ts": "2026-12-01T19:15:25.414213+00:00",
+ "ts": "2026-12-01T19:23:42.544349+00:00",
  "stats": {
   "n": 774,
   "n_avant": 419,
@@ -2624,7 +2624,7 @@
    "kickoff": "2026-12-01T19:00Z",
    "prio": -1,
    "live_score": "0-0",
-   "minute": "15'"
+   "minute": "23'"
   },
   {
    "league": "League One",
@@ -2644,7 +2644,7 @@
    "kickoff": "2026-12-01T19:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "15'"
+   "minute": "23'"
   },
   {
    "league": "Liga Bolivie",
@@ -2664,7 +2664,7 @@
    "kickoff": "2026-12-01T19:00Z",
    "prio": 12,
    "live_score": "0-1",
-   "minute": "15'"
+   "minute": "23'"
   },
   {
    "league": "FIFA Women's World Cup Qualifying - UEFA",
@@ -2684,7 +2684,27 @@
    "kickoff": "2026-12-01T18:00Z",
    "prio": 13,
    "live_score": "0-1",
-   "minute": "57'"
+   "minute": "65'"
+  },
+  {
+   "league": "FIFA Women's World Cup Qualifying - UEFA",
+   "home": "Wales",
+   "away": "Norway",
+   "status": "live",
+   "conf": 76,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "1-2 (9%) · 2-1 (8%)",
+   "double_chance": "12 76%",
+   "corner": "N/D",
+   "over": "Over 2.5 60%",
+   "btts": "BTTS OUI 62%",
+   "analyse": "2026-12-01 | Buts attendus Wales 1.4 - Norway 1.7 | 1/N/2 : 32/24/45% | base sur 6 et 6 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Wales : repos 14 j  ||  Norway : repos 14 j",
+   "day": "2026-12-01",
+   "kickoff": "2026-12-01T19:15Z",
+   "prio": 13,
+   "live_score": "0-0",
+   "minute": "9'"
   },
   {
    "league": "Dutch KNVB Beker",
@@ -2704,7 +2724,7 @@
    "kickoff": "2026-12-01T17:45Z",
    "prio": 13,
    "live_score": "1-1",
-   "minute": "72'"
+   "minute": "81'"
   },
   {
    "league": "Dutch KNVB Beker",
@@ -2723,8 +2743,8 @@
    "day": "2026-12-01",
    "kickoff": "2026-12-01T19:00Z",
    "prio": 13,
-   "live_score": "0-0",
-   "minute": "13'"
+   "live_score": "1-0",
+   "minute": "22'"
   },
   {
    "league": "Dutch KNVB Beker",
@@ -2744,7 +2764,7 @@
    "kickoff": "2026-12-01T19:00Z",
    "prio": 13,
    "live_score": "0-0",
-   "minute": "14'"
+   "minute": "22'"
   },
   {
    "league": "Dutch KNVB Beker",
@@ -2764,7 +2784,7 @@
    "kickoff": "2026-12-01T19:00Z",
    "prio": 13,
    "live_score": "1-0",
-   "minute": "11'"
+   "minute": "19'"
   },
   {
    "league": "Women's International Friendly",
@@ -3254,24 +3274,6 @@
   },
   {
    "league": "FIFA Women's World Cup Qualifying - UEFA",
-   "home": "Wales",
-   "away": "Norway",
-   "status": "today",
-   "conf": 76,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "1-2 (9%) · 2-1 (8%)",
-   "double_chance": "12 76%",
-   "corner": "N/D",
-   "over": "Over 2.5 60%",
-   "btts": "BTTS OUI 62%",
-   "analyse": "2026-12-01 | Buts attendus Wales 1.4 - Norway 1.7 | 1/N/2 : 32/24/45% | base sur 6 et 6 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Wales : repos 14 j  ||  Norway : repos 14 j",
-   "day": "2026-12-01",
-   "kickoff": "2026-12-01T19:15Z",
-   "prio": 13
-  },
-  {
-   "league": "FIFA Women's World Cup Qualifying - UEFA",
    "home": "Scotland",
    "away": "Sweden",
    "status": "today",
@@ -3484,6 +3486,24 @@
    "contexte": "Face-à-face (8 confrontations) : Newcastle United 5V · 1N · Manchester United 2V (scores : 2-0 x2, 0-0, 1-0)  ||  Newcastle United : 12e/20 (16 pts en 12 m.) | repos 3 j | prochains : Sunderland (Premier League, 4 j), Ipswich Town (Premier League, 10 j)  ||  Manchester United : 19e/20 (8 pts en 12 m.) | repos 4 j | prochains : Coventry City (Premier League, 3 j), RB Leipzig (Ligue des champions, 6 j), Crystal Palace (Premier League, 11 j)",
    "day": "2026-12-02",
    "kickoff": "2026-12-02T20:15Z",
+   "prio": 3
+  },
+  {
+   "league": "La Liga",
+   "home": "Barcelona",
+   "away": "Atlético Madrid",
+   "status": "today",
+   "conf": 66,
+   "victoire": "Victoire Barcelona",
+   "score_exact": "2-1 (10%) · 3-1 (8%)",
+   "double_chance": "12 86%",
+   "corner": "N/D",
+   "over": "Over 2.5 77%",
+   "btts": "BTTS OUI 70%",
+   "analyse": "2026-12-02 | Buts attendus Barcelona 2.4 - Atlético Madrid 1.5 | 1/N/2 : 66/14/21% | base sur 14 et 14 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (8 confrontations) : Barcelona 7V · 0N · Atlético Madrid 1V (scores : 1-0 x2, 2-1 x2, 3-0)  ||  Barcelona : 1e/20 (39 pts en 14 m.) | repos 3 j | prochains : Celta Vigo (La Liga, 3 j), Manchester City (Ligue des champions, 6 j), Málaga (La Liga, 10 j)  ||  Atlético Madrid : 2e/20 (34 pts en 14 m.) | repos 4 j | prochains : Real Betis (La Liga, 4 j), PSV Eindhoven (Ligue des champions, 7 j), Valencia (La Liga, 11 j)",
+   "day": "2026-12-02",
+   "kickoff": "2026-12-02T20:30Z",
    "prio": 3
   },
   {
