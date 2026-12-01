@@ -1,7 +1,7 @@
 {
- "date": "2026-12-01 15:04 UTC",
+ "date": "2026-12-01 15:12 UTC",
  "version": "V17",
- "ts": "2026-12-01T15:04:03.891212+00:00",
+ "ts": "2026-12-01T15:12:34.129640+00:00",
  "stats": {
   "n": 765,
   "n_avant": 419,
@@ -28,13 +28,13 @@
   "Matchs trouvés aujourd'hui par compétition : eng.3 12, eng.4 11, esp.copa_del_rey 10, ger.dfb_pokal 4, bol.1 3, eng.1 1, col.1 1, ita.coppa_italia 1",
   "Matchs ignorés car illisibles : 0",
   "Matchs sans données masqués (remplacés par d'autres) : 46",
-  "Matchs africains affichés (à venir / live) : 5",
-  "Matchs ajoutés par le filet « tous les matchs ESPN » : 59",
+  "Matchs africains affichés (à venir / live) : 4",
+  "Matchs ajoutés par le filet « tous les matchs ESPN » : 58",
   "Cartes à venir affichées : 40 (jours : 2026-12-01, 2026-12-02, 2026-12-03)",
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:740~e:401882792\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 5 s"
+  "Durée du run : 2 s"
  ],
  "tickets": [
   {
@@ -2624,7 +2624,7 @@
    "kickoff": "2026-12-01T15:00Z",
    "prio": 13,
    "live_score": "0-0",
-   "minute": "3'"
+   "minute": "12'"
   },
   {
    "league": "FIFA Women's World Cup Qualifying - Playoff Tournament",
@@ -2644,7 +2644,7 @@
    "kickoff": "2026-12-01T14:00Z",
    "prio": 13,
    "live_score": "0-3",
-   "minute": "HT"
+   "minute": "49'"
   },
   {
    "league": "Women's International Friendly",
@@ -2698,24 +2698,6 @@
    "contexte": "South Africa : repos 58 j  ||  Ecuador : repos 14 j",
    "day": "2026-12-01",
    "kickoff": "2026-12-01T19:00Z",
-   "prio": -1
-  },
-  {
-   "league": "Women's International Friendly",
-   "home": "Tanzania",
-   "away": "Kenya",
-   "status": "today",
-   "conf": 65,
-   "victoire": "Victoire Kenya",
-   "score_exact": "1-2 (10%) · 1-3 (7%)",
-   "double_chance": "X2 85%",
-   "corner": "N/D",
-   "over": "Over 2.5 57%",
-   "btts": "BTTS OUI 52%",
-   "analyse": "2026-12-01 | Buts attendus Tanzania 0.9 - Kenya 2.1 | 1/N/2 : 15/20/65% | base sur 0 et 1 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "⚠️ Peu ou pas de données pour : Tanzania (estimation neutre, très incertaine). Tanzania  ||  Kenya : repos 57 j",
-   "day": "2026-12-01",
-   "kickoff": "2026-12-01T13:00Z",
    "prio": -1
   },
   {
@@ -3365,6 +3347,44 @@
    "day": "2026-12-01",
    "kickoff": "2026-12-01T17:45Z",
    "prio": 13
+  },
+  {
+   "league": "FIFA Women's World Cup Qualifying - UEFA",
+   "home": "Switzerland",
+   "away": "Austria",
+   "status": "today",
+   "conf": 64,
+   "victoire": "Victoire Switzerland",
+   "score_exact": "2-1 (10%) · 3-1 (7%)",
+   "double_chance": "1X 83%",
+   "corner": "N/D",
+   "over": "Over 2.5 62%",
+   "btts": "BTTS OUI 57%",
+   "analyse": "2026-12-01 | Buts attendus Switzerland 2.2 - Austria 1.0 | 1/N/2 : 64/20/17% | base sur 6 et 6 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Switzerland : repos 15 j  ||  Austria : repos 14 j",
+   "day": "2026-12-01",
+   "kickoff": "2026-12-01T18:00Z",
+   "prio": 13
+  },
+  {
+   "league": "Women's International Friendly",
+   "home": "Tanzania",
+   "away": "Kenya",
+   "status": "finished",
+   "conf": 65,
+   "victoire": "Victoire Kenya",
+   "score_exact": "1-2 (10%) · 1-3 (7%)",
+   "double_chance": "X2 85%",
+   "corner": "N/D",
+   "over": "Over 2.5 57%",
+   "btts": "BTTS OUI 52%",
+   "analyse": "Resultat 2-0 | 1X2 RATE | DC RATE | O/U RATE | BTTS RATE | Score RATE | calcule apres coup, sans voir le match",
+   "contexte": "⚠️ Peu ou pas de données pour : Tanzania (estimation neutre, très incertaine). ",
+   "day": "2026-12-01",
+   "kickoff": "2026-12-01T13:00Z",
+   "prio": -1,
+   "live_score": "2-0",
+   "minute": "FT"
   },
   {
    "league": "Women's International Friendly",
@@ -4144,26 +4164,6 @@
    "kickoff": "2026-11-29T22:30Z",
    "prio": 12,
    "live_score": "2-1",
-   "minute": "FT"
-  },
-  {
-   "league": "Brasileirao",
-   "home": "Corinthians",
-   "away": "Grêmio",
-   "status": "finished",
-   "conf": 79,
-   "victoire": "Serré : Nul ou Corinthians",
-   "score_exact": "1-1 (15%) · 1-0 (13%)",
-   "double_chance": "1X 79%",
-   "corner": "N/D",
-   "over": "Under 2.5 56%",
-   "btts": "BTTS OUI 51%",
-   "analyse": "Resultat 3-1 | 1X2 OK | DC OK | O/U RATE | BTTS OK | Score RATE | pronostic fige avant match",
-   "contexte": "Face-à-face (7 confrontations) : Corinthians 4V · 3N · Grêmio 0V (scores : 4-4, 1-0, 2-2)  ||  Corinthians : repos 4 j | prochains : Remo (Brasileirao, 3 j)  ||  Grêmio : repos 6 j | prochains : Mirassol (Brasileirao, 3 j)",
-   "day": "2026-11-29",
-   "kickoff": "2026-11-29T21:30Z",
-   "prio": 9,
-   "live_score": "3-1",
    "minute": "FT"
   }
  ]
