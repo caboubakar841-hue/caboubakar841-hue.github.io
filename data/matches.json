@@ -1,7 +1,7 @@
 {
- "date": "2026-12-01 10:36 UTC",
+ "date": "2026-12-01 10:44 UTC",
  "version": "V17",
- "ts": "2026-12-01T10:36:40.613939+00:00",
+ "ts": "2026-12-01T10:44:56.462321+00:00",
  "stats": {
   "n": 755,
   "n_avant": 413,
@@ -27,9 +27,9 @@
   "Compétitions suivies : 90 dont 14 découvertes automatiquement",
   "Matchs trouvés aujourd'hui par compétition : eng.3 12, eng.4 11, esp.copa_del_rey 10, afc.champions 6, ger.dfb_pokal 4, bol.1 3, ind.2 2, eng.1 1, col.1 1, ita.coppa_italia 1",
   "Matchs ignorés car illisibles : 0",
-  "Matchs sans données masqués (remplacés par d'autres) : 39",
+  "Matchs sans données masqués (remplacés par d'autres) : 46",
   "Matchs africains affichés (à venir / live) : 6",
-  "Matchs ajoutés par le filet « tous les matchs ESPN » : 52",
+  "Matchs ajoutés par le filet « tous les matchs ESPN » : 66",
   "Cartes à venir affichées : 40 (jours : 2026-12-01, 2026-12-02, 2026-12-03)",
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:740~e:401882792\"}",
   "Compétitions sans nom : aucune",
@@ -2624,7 +2624,7 @@
    "kickoff": "2026-12-01T10:30Z",
    "prio": 10,
    "live_score": "0-0",
-   "minute": "6'"
+   "minute": "14'"
   },
   {
    "league": "AFC Champions League",
@@ -2644,7 +2644,7 @@
    "kickoff": "2026-12-01T10:00Z",
    "prio": 12,
    "live_score": "1-0",
-   "minute": "36'"
+   "minute": "44'"
   },
   {
    "league": "AFC Champions League",
@@ -2664,7 +2664,7 @@
    "kickoff": "2026-12-01T10:00Z",
    "prio": 12,
    "live_score": "2-0",
-   "minute": "36'"
+   "minute": "44'"
   },
   {
    "league": "AFC Champions League",
@@ -2684,7 +2684,7 @@
    "kickoff": "2026-12-01T10:00Z",
    "prio": 12,
    "live_score": "0-0",
-   "minute": "36'"
+   "minute": "44'"
   },
   {
    "league": "Women's International Friendly",
