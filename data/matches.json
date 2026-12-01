@@ -1,18 +1,18 @@
 {
- "date": "2026-12-01 17:26 UTC",
+ "date": "2026-12-01 17:35 UTC",
  "version": "V17",
- "ts": "2026-12-01T17:26:25.472730+00:00",
+ "ts": "2026-12-01T17:35:03.229509+00:00",
  "stats": {
-  "n": 767,
+  "n": 768,
   "n_avant": 419,
   "dc": 78,
   "over": 55,
-  "btts": 56,
+  "btts": 55,
   "score": 18,
   "1x2": 59,
   "n_fav": 368,
   "serre": 74,
-  "n_serre": 399,
+  "n_serre": 400,
   "base_dom": 46,
   "n_euro": 21,
   "dc_euro": 86,
@@ -28,13 +28,13 @@
   "Matchs trouvés aujourd'hui par compétition : eng.3 12, eng.4 11, esp.copa_del_rey 10, ger.dfb_pokal 4, bol.1 3, eng.1 1, col.1 1, ita.coppa_italia 1",
   "Matchs ignorés car illisibles : 0",
   "Matchs sans données masqués (remplacés par d'autres) : 45",
-  "Matchs africains affichés (à venir / live) : 4",
+  "Matchs africains affichés (à venir / live) : 3",
   "Matchs ajoutés par le filet « tous les matchs ESPN » : 51",
   "Cartes à venir affichées : 40 (jours : 2026-12-01, 2026-12-02, 2026-12-03)",
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:740~e:401882792\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 24 s"
+  "Durée du run : 5 s"
  ],
  "tickets": [
   {
@@ -2643,8 +2643,8 @@
    "day": "2026-12-01",
    "kickoff": "2026-12-01T16:00Z",
    "prio": 13,
-   "live_score": "1-3",
-   "minute": "65'"
+   "live_score": "1-4",
+   "minute": "73'"
   },
   {
    "league": "FIFA Women's World Cup Qualifying - UEFA",
@@ -2664,7 +2664,7 @@
    "kickoff": "2026-12-01T16:30Z",
    "prio": 13,
    "live_score": "0-1",
-   "minute": "HT"
+   "minute": "47'"
   },
   {
    "league": "FIFA Women's World Cup Qualifying - UEFA",
@@ -2684,7 +2684,7 @@
    "kickoff": "2026-12-01T17:00Z",
    "prio": 13,
    "live_score": "0-0",
-   "minute": "25'"
+   "minute": "34'"
   },
   {
    "league": "FIFA Women's World Cup Qualifying - UEFA",
@@ -2704,7 +2704,7 @@
    "kickoff": "2026-12-01T17:00Z",
    "prio": 13,
    "live_score": "0-0",
-   "minute": "25'"
+   "minute": "33'"
   },
   {
    "league": "FIFA Women's World Cup Qualifying - UEFA",
@@ -2724,7 +2724,7 @@
    "kickoff": "2026-12-01T17:00Z",
    "prio": 13,
    "live_score": "0-0",
-   "minute": "26'"
+   "minute": "34'"
   },
   {
    "league": "Women's International Friendly",
@@ -2743,26 +2743,8 @@
    "day": "2026-12-01",
    "kickoff": "2026-12-01T16:00Z",
    "prio": 13,
-   "live_score": "3-1",
-   "minute": "64'"
-  },
-  {
-   "league": "Women's International Friendly",
-   "home": "Ivory Coast",
-   "away": "Senegal",
-   "status": "today",
-   "conf": 74,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "1-2 (8%) · 2-1 (8%)",
-   "double_chance": "12 74%",
-   "corner": "N/D",
-   "over": "Under 2.5 52%",
-   "btts": "BTTS OUI 53%",
-   "analyse": "2026-12-01 | Buts attendus Ivory Coast 1.3 - Senegal 1.4 | 1/N/2 : 35/26/39% | base sur 1 et 1 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Ivory Coast : repos 59 j  ||  Senegal : repos 58 j",
-   "day": "2026-12-01",
-   "kickoff": "2026-12-01T16:00Z",
-   "prio": -1
+   "live_score": "4-1",
+   "minute": "72'"
   },
   {
    "league": "Women's International Friendly",
@@ -3395,6 +3377,24 @@
    "prio": 13
   },
   {
+   "league": "Women's International Friendly",
+   "home": "Singapore",
+   "away": "Lebanon",
+   "status": "today",
+   "conf": 68,
+   "victoire": "Victoire Lebanon",
+   "score_exact": "1-2 (9%) · 1-3 (8%)",
+   "double_chance": "X2 85%",
+   "corner": "N/D",
+   "over": "Over 2.5 71%",
+   "btts": "BTTS OUI 62%",
+   "analyse": "2026-12-01 | Buts attendus Singapore 1.1 - Lebanon 2.6 | 1/N/2 : 15/17/68% | base sur 2 et 4 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Singapore : repos 14 j  ||  Lebanon : repos 14 j",
+   "day": "2026-12-01",
+   "kickoff": "2026-12-01T20:00Z",
+   "prio": 13
+  },
+  {
    "league": "Dutch KNVB Beker",
    "home": "Go Ahead Eagles",
    "away": "TOP Oss",
@@ -3465,6 +3465,26 @@
    "day": "2026-12-01",
    "kickoff": "2026-12-01T19:00Z",
    "prio": 13
+  },
+  {
+   "league": "Women's International Friendly",
+   "home": "Ivory Coast",
+   "away": "Senegal",
+   "status": "finished",
+   "conf": 74,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "1-2 (8%) · 2-1 (8%)",
+   "double_chance": "12 74%",
+   "corner": "N/D",
+   "over": "Under 2.5 52%",
+   "btts": "BTTS OUI 53%",
+   "analyse": "Resultat 1-0 | 1X2 OK | DC OK | O/U OK | BTTS RATE | Score RATE | calcule apres coup, sans voir le match",
+   "contexte": "",
+   "day": "2026-12-01",
+   "kickoff": "2026-12-01T16:00Z",
+   "prio": -1,
+   "live_score": "1-0",
+   "minute": "FT"
   },
   {
    "league": "Women's International Friendly",
@@ -4244,26 +4264,6 @@
    "kickoff": "2026-11-29T23:00Z",
    "prio": 12,
    "live_score": "3-1",
-   "minute": "FT"
-  },
-  {
-   "league": "Primera Paraguay",
-   "home": "Sportivo San Lorenzo",
-   "away": "Sportivo Ameliano",
-   "status": "finished",
-   "conf": 76,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "0-1 (13%) · 1-0 (8%)",
-   "double_chance": "12 76%",
-   "corner": "N/D",
-   "over": "Under 2.5 54%",
-   "btts": "BTTS NON 51%",
-   "analyse": "Resultat 4-1 | 1X2 OK | DC OK | O/U RATE | BTTS RATE | Score RATE | pronostic fige avant match",
-   "contexte": "Face-à-face (3 confrontations) : Sportivo San Lorenzo 0V · 0N · Sportivo Ameliano 3V (scores : 0-1 x2, 1-2)  ||  Sportivo San Lorenzo : repos 6 j | prochains : Club Olimpia (Primera Paraguay, 3 j)  ||  Sportivo Ameliano : repos 9 j | prochains : Libertad (Primera Paraguay, 3 j)",
-   "day": "2026-11-29",
-   "kickoff": "2026-11-29T23:00Z",
-   "prio": 12,
-   "live_score": "4-1",
    "minute": "FT"
   }
  ]
