@@ -1,7 +1,7 @@
 {
- "date": "2026-12-02 18:05 UTC",
+ "date": "2026-12-02 18:13 UTC",
  "version": "V17",
- "ts": "2026-12-02T18:05:17.966165+00:00",
+ "ts": "2026-12-02T18:13:37.203200+00:00",
  "stats": {
   "n": 796,
   "n_avant": 413,
@@ -2624,7 +2624,7 @@
    "kickoff": "2026-12-02T18:00Z",
    "prio": 3,
    "live_score": "0-0",
-   "minute": "4'"
+   "minute": "12'"
   },
   {
    "league": "Concacaf W Championship",
@@ -2643,8 +2643,8 @@
    "day": "2026-12-02",
    "kickoff": "2026-12-02T18:00Z",
    "prio": 13,
-   "live_score": "0-0",
-   "minute": "5'"
+   "live_score": "1-0",
+   "minute": "13'"
   },
   {
    "league": "Dutch KNVB Beker",
@@ -2664,7 +2664,7 @@
    "kickoff": "2026-12-02T17:45Z",
    "prio": 13,
    "live_score": "1-0",
-   "minute": "19'"
+   "minute": "27'"
   },
   {
    "league": "Premier League",
