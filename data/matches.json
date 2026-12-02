@@ -1,16 +1,16 @@
 {
- "date": "2026-12-02 21:26 UTC",
+ "date": "2026-12-02 21:35 UTC",
  "version": "V17",
- "ts": "2026-12-02T21:26:41.244604+00:00",
+ "ts": "2026-12-02T21:35:02.031392+00:00",
  "stats": {
-  "n": 801,
-  "n_avant": 418,
+  "n": 803,
+  "n_avant": 420,
   "dc": 77,
   "over": 56,
-  "btts": 55,
+  "btts": 54,
   "score": 18,
   "1x2": 58,
-  "n_fav": 390,
+  "n_fav": 392,
   "serre": 73,
   "n_serre": 411,
   "base_dom": 45,
@@ -25,7 +25,7 @@
  },
  "diag": [
   "Compétitions suivies : 90 dont 14 découvertes automatiquement",
-  "Matchs trouvés aujourd'hui par compétition : eng.1 6, sco.1 6, esp.copa_del_rey 5, ger.dfb_pokal 2, arg.2 2, esp.1 1, par.1 1, col.1 1, bol.1 1, ita.coppa_italia 1",
+  "Matchs trouvés aujourd'hui par compétition : sco.1 6, eng.1 4, esp.copa_del_rey 4, ger.dfb_pokal 2, arg.2 2, esp.1 1, par.1 1, col.1 1, bol.1 1, ita.coppa_italia 1",
   "Matchs ignorés car illisibles : 0",
   "Matchs sans données masqués (remplacés par d'autres) : 40",
   "Matchs africains affichés (à venir / live) : 0",
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:700~e:401879221\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 8 s"
+  "Durée du run : 5 s"
  ],
  "tickets": [
   {
@@ -100,8 +100,8 @@
        "pick": "Double chance 12 (pas de nul)",
        "code": "12",
        "p": 72,
-       "ok": null,
-       "score": null
+       "ok": false,
+       "score": "1-1"
       },
       {
        "id": "401879223",
@@ -2608,46 +2608,6 @@
  "matches": [
   {
    "league": "Premier League",
-   "home": "Hull City",
-   "away": "Nottingham Forest",
-   "status": "live",
-   "conf": 51,
-   "victoire": "Victoire Hull City",
-   "score_exact": "1-0 (16%) · 2-0 (11%)",
-   "double_chance": "1X 78%",
-   "corner": "N/D",
-   "over": "Under 2.5 63%",
-   "btts": "BTTS NON 59%",
-   "analyse": "2026-12-02 | Buts attendus Hull City 1.4 - Nottingham Forest 0.8 | 1/N/2 : 51/28/22% | base sur 12 et 12 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Hull City : 9e/20 (17 pts en 12 m.) | repos 3 j | prochains : AFC Bournemouth (Premier League, 3 j), Tottenham Hotspur (Premier League, 12 j)  ||  Nottingham Forest : 15e/20 (12 pts en 12 m.) | repos 5 j | prochains : Brighton & Hove Albion (Premier League, 3 j), Sunderland (Premier League, 11 j)",
-   "day": "2026-12-02",
-   "kickoff": "2026-12-02T19:30Z",
-   "prio": 3,
-   "live_score": "1-1",
-   "minute": "90'"
-  },
-  {
-   "league": "Premier League",
-   "home": "Liverpool",
-   "away": "Sunderland",
-   "status": "live",
-   "conf": 66,
-   "victoire": "Victoire Liverpool",
-   "score_exact": "1-0 (17%) · 2-0 (15%)",
-   "double_chance": "1X 88%",
-   "corner": "N/D",
-   "over": "Under 2.5 58%",
-   "btts": "BTTS NON 63%",
-   "analyse": "2026-12-02 | Buts attendus Liverpool 1.8 - Sunderland 0.6 | 1/N/2 : 66/22/12% | base sur 12 et 12 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (2 confrontations) : Liverpool 1V · 1N · Sunderland 0V (scores : 1-1, 1-0) - trop peu pour influer  ||  Liverpool : repos 3 j | prochains : Peñarol (Liga Uruguay, 1 j), Chelsea (Premier League, 3 j), Peñarol (Liga Uruguay, 4 j)  ||  Sunderland : 18e/20 (9 pts en 12 m.) | repos 3 j | prochains : Newcastle United (Premier League, 4 j), AC Milan (Ligue Europa, 8 j), Nottingham Forest (Premier League, 11 j)",
-   "day": "2026-12-02",
-   "kickoff": "2026-12-02T19:30Z",
-   "prio": 3,
-   "live_score": "2-1",
-   "minute": "90'+8'"
-  },
-  {
-   "league": "Premier League",
    "home": "AFC Bournemouth",
    "away": "Brighton & Hove Albion",
    "status": "live",
@@ -2664,7 +2624,7 @@
    "kickoff": "2026-12-02T20:15Z",
    "prio": 3,
    "live_score": "0-0",
-   "minute": "56'"
+   "minute": "64'"
   },
   {
    "league": "Premier League",
@@ -2684,7 +2644,7 @@
    "kickoff": "2026-12-02T20:15Z",
    "prio": 3,
    "live_score": "0-1",
-   "minute": "52'"
+   "minute": "60'"
   },
   {
    "league": "Premier League",
@@ -2704,7 +2664,7 @@
    "kickoff": "2026-12-02T20:15Z",
    "prio": 3,
    "live_score": "0-1",
-   "minute": "54'"
+   "minute": "62'"
   },
   {
    "league": "Premier League",
@@ -2724,7 +2684,7 @@
    "kickoff": "2026-12-02T20:15Z",
    "prio": 3,
    "live_score": "1-0",
-   "minute": "54'"
+   "minute": "63'"
   },
   {
    "league": "La Liga",
@@ -2764,7 +2724,7 @@
    "kickoff": "2026-12-02T19:45Z",
    "prio": 9,
    "live_score": "1-3",
-   "minute": "83'"
+   "minute": "90'+2'"
   },
   {
    "league": "Scottish Premiership",
@@ -2783,8 +2743,8 @@
    "day": "2026-12-02",
    "kickoff": "2026-12-02T19:45Z",
    "prio": 9,
-   "live_score": "0-1",
-   "minute": "86'"
+   "live_score": "1-1",
+   "minute": "90'+4'"
   },
   {
    "league": "Scottish Premiership",
@@ -2803,8 +2763,8 @@
    "day": "2026-12-02",
    "kickoff": "2026-12-02T19:45Z",
    "prio": 9,
-   "live_score": "3-1",
-   "minute": "83'"
+   "live_score": "4-1",
+   "minute": "90'+1'"
   },
   {
    "league": "Scottish Premiership",
@@ -2823,8 +2783,8 @@
    "day": "2026-12-02",
    "kickoff": "2026-12-02T19:45Z",
    "prio": 9,
-   "live_score": "0-2",
-   "minute": "86'"
+   "live_score": "1-2",
+   "minute": "90'+4'"
   },
   {
    "league": "Scottish Premiership",
@@ -2844,7 +2804,7 @@
    "kickoff": "2026-12-02T19:45Z",
    "prio": 9,
    "live_score": "3-0",
-   "minute": "83'"
+   "minute": "90'+1'"
   },
   {
    "league": "Scottish Premiership",
@@ -2863,8 +2823,8 @@
    "day": "2026-12-02",
    "kickoff": "2026-12-02T19:45Z",
    "prio": 9,
-   "live_score": "1-3",
-   "minute": "85'"
+   "live_score": "1-4",
+   "minute": "90'+4'"
   },
   {
    "league": "Dutch KNVB Beker",
@@ -2883,8 +2843,8 @@
    "day": "2026-12-02",
    "kickoff": "2026-12-02T20:00Z",
    "prio": 13,
-   "live_score": "0-0",
-   "minute": "66'"
+   "live_score": "1-0",
+   "minute": "74'"
   },
   {
    "league": "Argentine Nacional B",
@@ -3043,7 +3003,7 @@
    "over": "Under 2.5 70%",
    "btts": "BTTS NON 67%",
    "analyse": "2026-12-03 | Buts attendus Tottenham Hotspur 1.2 - Fulham 0.7 | 1/N/2 : 45/26/30% | base sur 12 et 12 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (8 confrontations) : Tottenham Hotspur 3V · 1N · Fulham 4V (scores : 1-2 x2, 2-1, 1-0)  ||  Tottenham Hotspur : 9e/20 (18 pts en 12 m.) | repos 4 j | prochains : Arsenal (Premier League, 3 j), Hull City (Premier League, 11 j)  ||  Fulham : 17e/20 (11 pts en 12 m.) | repos 4 j | prochains : Everton (Premier League, 3 j), Brentford (Premier League, 9 j)",
+   "contexte": "Face-à-face (8 confrontations) : Tottenham Hotspur 3V · 1N · Fulham 4V (scores : 1-2 x2, 2-1, 1-0)  ||  Tottenham Hotspur : 10e/20 (18 pts en 12 m.) | repos 4 j | prochains : Arsenal (Premier League, 3 j), Hull City (Premier League, 11 j)  ||  Fulham : 17e/20 (11 pts en 12 m.) | repos 4 j | prochains : Everton (Premier League, 3 j), Brentford (Premier League, 9 j)",
    "day": "2026-12-03",
    "kickoff": "2026-12-03T20:00Z",
    "prio": 3
@@ -3547,7 +3507,7 @@
    "over": "Under 2.5 65%",
    "btts": "BTTS NON 61%",
    "analyse": "2026-12-03 | Buts attendus Liverpool 1.0 - Peñarol 1.0 | 1/N/2 : 39/25/35% | base sur 14 et 14 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (8 confrontations) : Liverpool 4V · 1N · Peñarol 3V (scores : 1-2 x2, 0-2, 3-0)  ||  Liverpool : repos 4 j | prochains : Chelsea (Premier League, 2 j), Peñarol (Liga Uruguay, 3 j), FC Porto (Ligue des champions, 6 j)  ||  Peñarol : repos 14 j | prochains : Liverpool (Liga Uruguay, 3 j)",
+   "contexte": "Face-à-face (8 confrontations) : Liverpool 4V · 1N · Peñarol 3V (scores : 1-2 x2, 0-2, 3-0)  ||  Liverpool : repos 1 j | prochains : Chelsea (Premier League, 2 j), Peñarol (Liga Uruguay, 3 j), FC Porto (Ligue des champions, 6 j)  ||  Peñarol : repos 14 j | prochains : Liverpool (Liga Uruguay, 3 j)",
    "day": "2026-12-03",
    "kickoff": "2026-12-03T23:00Z",
    "prio": 12
@@ -3620,6 +3580,46 @@
    "btts": "BTTS OUI 76%",
    "analyse": "Resultat 2-1 | 1X2 OK | DC OK | O/U OK | BTTS OK | Score OK | pronostic fige avant match",
    "contexte": "Face-à-face (8 confrontations) : Chelsea 5V · 3N · Crystal Palace 0V (scores : 2-1 x2, 3-1 x2, 1-1 x2)  ||  Chelsea : 11e/20 (16 pts en 12 m.) | repos 5 j | prochains : Liverpool (Premier League, 3 j), Manchester City (Premier League, 10 j)  ||  Crystal Palace : 20e/20 (7 pts en 12 m.) | repos 3 j | prochains : Aston Villa (Premier League, 3 j), Jagiellonia Bialystok (Ligue Europa, 8 j), Manchester United (Premier League, 11 j)",
+   "day": "2026-12-02",
+   "kickoff": "2026-12-02T19:30Z",
+   "prio": 3,
+   "live_score": "2-1",
+   "minute": "FT"
+  },
+  {
+   "league": "Premier League",
+   "home": "Hull City",
+   "away": "Nottingham Forest",
+   "status": "finished",
+   "conf": 51,
+   "victoire": "Victoire Hull City",
+   "score_exact": "1-0 (16%) · 2-0 (11%)",
+   "double_chance": "1X 78%",
+   "corner": "N/D",
+   "over": "Under 2.5 63%",
+   "btts": "BTTS NON 59%",
+   "analyse": "Resultat 1-1 | 1X2 RATE | DC OK | O/U OK | BTTS RATE | Score RATE | pronostic fige avant match",
+   "contexte": "Hull City : 9e/20 (17 pts en 12 m.) | repos 3 j | prochains : AFC Bournemouth (Premier League, 3 j), Tottenham Hotspur (Premier League, 12 j)  ||  Nottingham Forest : 15e/20 (12 pts en 12 m.) | repos 5 j | prochains : Brighton & Hove Albion (Premier League, 3 j), Sunderland (Premier League, 11 j)",
+   "day": "2026-12-02",
+   "kickoff": "2026-12-02T19:30Z",
+   "prio": 3,
+   "live_score": "1-1",
+   "minute": "FT"
+  },
+  {
+   "league": "Premier League",
+   "home": "Liverpool",
+   "away": "Sunderland",
+   "status": "finished",
+   "conf": 66,
+   "victoire": "Victoire Liverpool",
+   "score_exact": "1-0 (17%) · 2-0 (15%)",
+   "double_chance": "1X 88%",
+   "corner": "N/D",
+   "over": "Under 2.5 58%",
+   "btts": "BTTS NON 63%",
+   "analyse": "Resultat 2-1 | 1X2 OK | DC OK | O/U RATE | BTTS RATE | Score RATE | pronostic fige avant match",
+   "contexte": "Face-à-face (2 confrontations) : Liverpool 1V · 1N · Sunderland 0V (scores : 1-1, 1-0) - trop peu pour influer  ||  Liverpool : repos 3 j | prochains : Peñarol (Liga Uruguay, 1 j), Chelsea (Premier League, 3 j), Peñarol (Liga Uruguay, 4 j)  ||  Sunderland : 18e/20 (9 pts en 12 m.) | repos 3 j | prochains : Newcastle United (Premier League, 4 j), AC Milan (Ligue Europa, 8 j), Nottingham Forest (Premier League, 11 j)",
    "day": "2026-12-02",
    "kickoff": "2026-12-02T19:30Z",
    "prio": 3,
@@ -4360,46 +4360,6 @@
    "btts": "BTTS NON 64%",
    "analyse": "Resultat 1-0 | 1X2 OK | DC OK | O/U OK | BTTS OK | Score OK | pronostic fige avant match",
    "contexte": "Chesterfield : 2e/24 (28 pts en 16 m.) | repos 3 j | prochains : Cheltenham Town (FA Cup, 4 j), Grimsby Town (League Two, 11 j)  ||  Exeter City : 5e/24 (24 pts en 16 m.) | enjeu fort (proche d'une zone cle) | repos 3 j | prochains : Stevenage (FA Cup, 4 j), Rochdale (League Two, 11 j)",
-   "day": "2026-12-01",
-   "kickoff": "2026-12-01T19:45Z",
-   "prio": 9,
-   "live_score": "1-0",
-   "minute": "FT"
-  },
-  {
-   "league": "League Two",
-   "home": "Crawley Town",
-   "away": "Port Vale",
-   "status": "finished",
-   "conf": 72,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "0-1 (11%) · 1-0 (11%)",
-   "double_chance": "12 72%",
-   "corner": "N/D",
-   "over": "Under 2.5 57%",
-   "btts": "BTTS NON 51%",
-   "analyse": "Resultat 0-3 | 1X2 OK | DC OK | O/U RATE | BTTS OK | Score RATE | pronostic fige avant match",
-   "contexte": "Crawley Town : 23e/24 (14 pts en 14 m.) | repos 3 j | prochains : Walsall (League Two, 4 j), Newport County (League Two, 11 j)  ||  Port Vale : 9e/24 (22 pts en 15 m.) | enjeu fort (proche d'une zone cle) | repos 3 j | prochains : Leyton Orient (FA Cup, 4 j), Shrewsbury Town (League Two, 11 j), Colchester United (League Two, 14 j)",
-   "day": "2026-12-01",
-   "kickoff": "2026-12-01T19:45Z",
-   "prio": 9,
-   "live_score": "0-3",
-   "minute": "FT"
-  },
-  {
-   "league": "League Two",
-   "home": "Gillingham",
-   "away": "Swindon Town",
-   "status": "finished",
-   "conf": 81,
-   "victoire": "Serré : Nul ou Gillingham",
-   "score_exact": "1-1 (16%) · 1-0 (9%)",
-   "double_chance": "1X 81%",
-   "corner": "N/D",
-   "over": "Under 2.5 52%",
-   "btts": "BTTS OUI 53%",
-   "analyse": "Resultat 1-0 | 1X2 OK | DC OK | O/U OK | BTTS RATE | Score OK | pronostic fige avant match",
-   "contexte": "Face-à-face (8 confrontations) : Gillingham 1V · 5N · Swindon Town 2V (scores : 1-1 x2, 0-2 x2, 0-0)  ||  Gillingham : 6e/24 (24 pts en 16 m.) | enjeu fort (proche d'une zone cle) | repos 3 j | prochains : Oldham Athletic (League Two, 11 j)  ||  Swindon Town : 20e/24 (18 pts en 16 m.) | enjeu fort (proche d'une zone cle) | repos 3 j | prochains : Fleetwood Town (League Two, 11 j)",
    "day": "2026-12-01",
    "kickoff": "2026-12-01T19:45Z",
    "prio": 9,
