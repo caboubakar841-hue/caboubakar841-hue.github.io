@@ -1,19 +1,19 @@
 {
- "date": "2026-12-02 23:23 UTC",
+ "date": "2026-12-02 23:32 UTC",
  "version": "V17",
- "ts": "2026-12-02T23:23:45.873395+00:00",
+ "ts": "2026-12-02T23:32:07.060734+00:00",
  "stats": {
-  "n": 815,
-  "n_avant": 432,
+  "n": 816,
+  "n_avant": 433,
   "dc": 77,
   "over": 56,
   "btts": 55,
   "score": 18,
   "1x2": 58,
-  "n_fav": 402,
+  "n_fav": 403,
   "serre": 73,
   "n_serre": 413,
-  "base_dom": 46,
+  "base_dom": 45,
   "n_euro": 21,
   "dc_euro": 86,
   "n_ctx": 279,
@@ -29,12 +29,12 @@
   "Matchs ignorés car illisibles : 0",
   "Matchs sans données masqués (remplacés par d'autres) : 40",
   "Matchs africains affichés (à venir / live) : 5",
-  "Matchs ajoutés par le filet « tous les matchs ESPN » : 45",
+  "Matchs ajoutés par le filet « tous les matchs ESPN » : 44",
   "Cartes à venir affichées : 40 (jours : 2026-12-03, 2026-12-04)",
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:700~e:401879221\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 4 s"
+  "Durée du run : 7 s"
  ],
  "tickets": [
   {
@@ -2745,7 +2745,7 @@
    "kickoff": "2026-12-02T23:00Z",
    "prio": 10,
    "live_score": "0-0",
-   "minute": "17'"
+   "minute": "26'"
   },
   {
    "league": "Argentine Nacional B",
@@ -2765,7 +2765,7 @@
    "kickoff": "2026-12-02T23:00Z",
    "prio": 10,
    "live_score": "0-0",
-   "minute": "18'"
+   "minute": "27'"
   },
   {
    "league": "Primera Paraguay",
@@ -2785,7 +2785,7 @@
    "kickoff": "2026-12-02T22:00Z",
    "prio": 12,
    "live_score": "1-1",
-   "minute": "67'"
+   "minute": "75'"
   },
   {
    "league": "Liga Colombia",
@@ -2805,7 +2805,7 @@
    "kickoff": "2026-12-02T23:20Z",
    "prio": 12,
    "live_score": "0-0",
-   "minute": "4'"
+   "minute": "12'"
   },
   {
    "league": "Liga Bolivie",
@@ -2828,26 +2828,6 @@
    "minute": "HT"
   },
   {
-   "league": "Concacaf W Championship",
-   "home": "Panama",
-   "away": "Haiti",
-   "status": "live",
-   "conf": 54,
-   "victoire": "Victoire Panama",
-   "score_exact": "2-1 (10%) · 3-1 (6%)",
-   "double_chance": "1X 78%",
-   "corner": "N/D",
-   "over": "Over 2.5 51%",
-   "btts": "BTTS OUI 52%",
-   "analyse": "2026-12-02 | Buts attendus Panama 1.7 - Haiti 1.0 | 1/N/2 : 54/24/22% | base sur 3 et 6 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Panama : repos 17 j | prochains : Peru (Matchs amicaux internationaux, 7 j)  ||  Haiti : repos 15 j",
-   "day": "2026-12-02",
-   "kickoff": "2026-12-02T21:30Z",
-   "prio": 13,
-   "live_score": "0-5",
-   "minute": "87'"
-  },
-  {
    "league": "Copa Argentina",
    "home": "Boca Juniors",
    "away": "Platense",
@@ -2864,8 +2844,8 @@
    "day": "2026-12-02",
    "kickoff": "2026-12-02T23:00Z",
    "prio": 13,
-   "live_score": "0-0",
-   "minute": "19'"
+   "live_score": "1-0",
+   "minute": "27'"
   },
   {
    "league": "Copa Chile",
@@ -2884,8 +2864,8 @@
    "day": "2026-12-02",
    "kickoff": "2026-12-02T22:00Z",
    "prio": 13,
-   "live_score": "0-3",
-   "minute": "62'"
+   "live_score": "1-3",
+   "minute": "70'"
   },
   {
    "league": "Premier League",
@@ -3606,6 +3586,26 @@
    "day": "2026-12-04",
    "kickoff": "2026-12-04T20:00Z",
    "prio": -1
+  },
+  {
+   "league": "Concacaf W Championship",
+   "home": "Panama",
+   "away": "Haiti",
+   "status": "finished",
+   "conf": 54,
+   "victoire": "Victoire Panama",
+   "score_exact": "2-1 (10%) · 3-1 (6%)",
+   "double_chance": "1X 78%",
+   "corner": "N/D",
+   "over": "Over 2.5 51%",
+   "btts": "BTTS OUI 52%",
+   "analyse": "Resultat 0-6 | 1X2 RATE | DC RATE | O/U OK | BTTS RATE | Score RATE | pronostic fige avant match",
+   "contexte": "Panama : repos 17 j | prochains : Peru (Matchs amicaux internationaux, 7 j)  ||  Haiti : repos 15 j",
+   "day": "2026-12-02",
+   "kickoff": "2026-12-02T21:30Z",
+   "prio": 13,
+   "live_score": "0-6",
+   "minute": "FT"
   },
   {
    "league": "La Liga",
@@ -4385,26 +4385,6 @@
    "kickoff": "2026-12-01T19:45Z",
    "prio": 9,
    "live_score": "2-2",
-   "minute": "FT"
-  },
-  {
-   "league": "League One",
-   "home": "Blackpool",
-   "away": "Luton Town",
-   "status": "finished",
-   "conf": 77,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "1-2 (9%) · 2-1 (7%)",
-   "double_chance": "12 77%",
-   "corner": "N/D",
-   "over": "Over 2.5 61%",
-   "btts": "BTTS OUI 61%",
-   "analyse": "Resultat 0-2 | 1X2 OK | DC OK | O/U RATE | BTTS RATE | Score RATE | pronostic fige avant match",
-   "contexte": "Face-à-face (2 confrontations) : Blackpool 0V · 1N · Luton Town 1V (scores : 2-2, 0-1) - trop peu pour influer  ||  Blackpool : 20e/24 (13 pts en 15 m.) | enjeu fort (proche d'une zone cle) | repos 3 j | prochains : Salisbury FC (FA Cup, 5 j), Oxford United (League One, 11 j)  ||  Luton Town : 5e/24 (25 pts en 15 m.) | enjeu fort (proche d'une zone cle) | repos 3 j | prochains : AFC Fylde (FA Cup, 5 j), Wigan Athletic (League One, 11 j)",
-   "day": "2026-12-01",
-   "kickoff": "2026-12-01T19:45Z",
-   "prio": 9,
-   "live_score": "0-2",
    "minute": "FT"
   }
  ]
