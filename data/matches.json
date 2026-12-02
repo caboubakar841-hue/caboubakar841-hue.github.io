@@ -1,40 +1,40 @@
 {
- "date": "2026-12-02 22:25 UTC",
+ "date": "2026-12-02 22:33 UTC",
  "version": "V17",
- "ts": "2026-12-02T22:25:21.820378+00:00",
+ "ts": "2026-12-02T22:33:40.355866+00:00",
  "stats": {
-  "n": 814,
-  "n_avant": 431,
+  "n": 815,
+  "n_avant": 432,
   "dc": 77,
   "over": 56,
   "btts": 55,
   "score": 18,
   "1x2": 58,
-  "n_fav": 401,
+  "n_fav": 402,
   "serre": 73,
   "n_serre": 413,
-  "base_dom": 45,
+  "base_dom": 46,
   "n_euro": 21,
   "dc_euro": 86,
-  "n_ctx": 278,
-  "brier_ctx": 0.614,
-  "brier_base": 0.62,
-  "n_h2h": 241,
-  "brier_h2h": 0.607,
-  "brier_noh2h": 0.615
+  "n_ctx": 279,
+  "brier_ctx": 0.612,
+  "brier_base": 0.619,
+  "n_h2h": 242,
+  "brier_h2h": 0.605,
+  "brier_noh2h": 0.614
  },
  "diag": [
   "Compétitions suivies : 90 dont 14 découvertes automatiquement",
-  "Matchs trouvés aujourd'hui par compétition : arg.2 2, esp.1 1, par.1 1, col.1 1, bol.1 1, esp.copa_del_rey 1",
+  "Matchs trouvés aujourd'hui par compétition : arg.2 2, par.1 1, col.1 1, bol.1 1, esp.copa_del_rey 1",
   "Matchs ignorés car illisibles : 0",
   "Matchs sans données masqués (remplacés par d'autres) : 40",
-  "Matchs africains affichés (à venir / live) : 0",
+  "Matchs africains affichés (à venir / live) : 1",
   "Matchs ajoutés par le filet « tous les matchs ESPN » : 45",
   "Cartes à venir affichées : 40 (jours : 2026-12-02, 2026-12-03, 2026-12-04)",
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:700~e:401879221\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 2 s"
+  "Durée du run : 5 s"
  ],
  "tickets": [
   {
@@ -209,8 +209,8 @@
        "pick": "Over 1.5 buts",
        "code": "O15",
        "p": 91,
-       "ok": null,
-       "score": null
+       "ok": true,
+       "score": "2-1"
       },
       {
        "id": "401882698",
@@ -2607,26 +2607,6 @@
  ],
  "matches": [
   {
-   "league": "La Liga",
-   "home": "Barcelona",
-   "away": "Atlético Madrid",
-   "status": "live",
-   "conf": 66,
-   "victoire": "Victoire Barcelona",
-   "score_exact": "2-1 (10%) · 3-1 (8%)",
-   "double_chance": "12 86%",
-   "corner": "N/D",
-   "over": "Over 2.5 77%",
-   "btts": "BTTS OUI 70%",
-   "analyse": "2026-12-02 | Buts attendus Barcelona 2.4 - Atlético Madrid 1.5 | 1/N/2 : 66/14/21% | base sur 14 et 14 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (8 confrontations) : Barcelona 7V · 0N · Atlético Madrid 1V (scores : 1-0 x2, 2-1 x2, 3-0)  ||  Barcelona : 1e/20 (39 pts en 14 m.) | repos 3 j | prochains : Celta Vigo (La Liga, 3 j), Manchester City (Ligue des champions, 6 j), Málaga (La Liga, 10 j)  ||  Atlético Madrid : 3e/20 (34 pts en 14 m.) | repos 4 j | prochains : Real Betis (La Liga, 4 j), PSV Eindhoven (Ligue des champions, 7 j), Valencia (La Liga, 11 j)",
-   "day": "2026-12-02",
-   "kickoff": "2026-12-02T20:30Z",
-   "prio": 3,
-   "live_score": "2-1",
-   "minute": "90'+4'"
-  },
-  {
    "league": "Primera Paraguay",
    "home": "Deportivo Recoleta",
    "away": "Sportivo Luqueño",
@@ -2644,7 +2624,27 @@
    "kickoff": "2026-12-02T22:00Z",
    "prio": 12,
    "live_score": "0-1",
-   "minute": "25'"
+   "minute": "34'"
+  },
+  {
+   "league": "Liga Bolivie",
+   "home": "The Strongest",
+   "away": "Nacional Potosí",
+   "status": "live",
+   "conf": 55,
+   "victoire": "Victoire The Strongest",
+   "score_exact": "2-1 (10%) · 3-1 (7%)",
+   "double_chance": "12 77%",
+   "corner": "N/D",
+   "over": "Over 2.5 67%",
+   "btts": "BTTS OUI 66%",
+   "analyse": "2026-12-02 | Buts attendus The Strongest 2.0 - Nacional Potosí 1.4 | 1/N/2 : 55/23/23% | base sur 12 et 12 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (8 confrontations) : The Strongest 5V · 2N · Nacional Potosí 1V (scores : 1-1 x2, 2-0 x2, 3-6)  ||  The Strongest : repos 3 j | prochains : Independiente Petrolero (Liga Bolivie, 5 j)  ||  Nacional Potosí : repos 4 j | prochains : San Antonio Bulo Bulo (Liga Bolivie, 5 j)",
+   "day": "2026-12-02",
+   "kickoff": "2026-12-02T22:30Z",
+   "prio": 12,
+   "live_score": "0-0",
+   "minute": "3'"
   },
   {
    "league": "Concacaf W Championship",
@@ -2664,7 +2664,7 @@
    "kickoff": "2026-12-02T21:30Z",
    "prio": 13,
    "live_score": "0-2",
-   "minute": "45'+4'"
+   "minute": "HT"
   },
   {
    "league": "Copa Chile",
@@ -2684,7 +2684,7 @@
    "kickoff": "2026-12-02T22:00Z",
    "prio": 13,
    "live_score": "0-2",
-   "minute": "23'"
+   "minute": "31'"
   },
   {
    "league": "Argentine Nacional B",
@@ -2721,24 +2721,6 @@
    "day": "2026-12-02",
    "kickoff": "2026-12-02T23:00Z",
    "prio": 10
-  },
-  {
-   "league": "Liga Bolivie",
-   "home": "The Strongest",
-   "away": "Nacional Potosí",
-   "status": "today",
-   "conf": 55,
-   "victoire": "Victoire The Strongest",
-   "score_exact": "2-1 (10%) · 3-1 (7%)",
-   "double_chance": "12 77%",
-   "corner": "N/D",
-   "over": "Over 2.5 67%",
-   "btts": "BTTS OUI 66%",
-   "analyse": "2026-12-02 | Buts attendus The Strongest 2.0 - Nacional Potosí 1.4 | 1/N/2 : 55/23/23% | base sur 12 et 12 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (8 confrontations) : The Strongest 5V · 2N · Nacional Potosí 1V (scores : 1-1 x2, 2-0 x2, 3-6)  ||  The Strongest : repos 3 j | prochains : Independiente Petrolero (Liga Bolivie, 5 j)  ||  Nacional Potosí : repos 4 j | prochains : San Antonio Bulo Bulo (Liga Bolivie, 5 j)",
-   "day": "2026-12-02",
-   "kickoff": "2026-12-02T22:30Z",
-   "prio": 12
   },
   {
    "league": "Liga Colombia",
@@ -3405,6 +3387,44 @@
    "day": "2026-12-03",
    "kickoff": "2026-12-03T19:00Z",
    "prio": 13
+  },
+  {
+   "league": "Women's International Friendly",
+   "home": "Türkiye",
+   "away": "Cameroon",
+   "status": "today",
+   "conf": 54,
+   "victoire": "Victoire Cameroon",
+   "score_exact": "1-2 (10%) · 1-3 (6%)",
+   "double_chance": "X2 77%",
+   "corner": "N/D",
+   "over": "Over 2.5 55%",
+   "btts": "BTTS OUI 55%",
+   "analyse": "2026-12-04 | Buts attendus Türkiye 1.1 - Cameroon 1.8 | 1/N/2 : 23/23/54% | base sur 6 et 1 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Türkiye : repos 19 j  ||  Cameroon : repos 62 j",
+   "day": "2026-12-04",
+   "kickoff": "2026-12-04T11:00Z",
+   "prio": -1
+  },
+  {
+   "league": "La Liga",
+   "home": "Barcelona",
+   "away": "Atlético Madrid",
+   "status": "finished",
+   "conf": 66,
+   "victoire": "Victoire Barcelona",
+   "score_exact": "2-1 (10%) · 3-1 (8%)",
+   "double_chance": "12 86%",
+   "corner": "N/D",
+   "over": "Over 2.5 77%",
+   "btts": "BTTS OUI 70%",
+   "analyse": "Resultat 2-1 | 1X2 OK | DC OK | O/U OK | BTTS OK | Score OK | pronostic fige avant match",
+   "contexte": "Face-à-face (8 confrontations) : Barcelona 7V · 0N · Atlético Madrid 1V (scores : 1-0 x2, 2-1 x2, 3-0)  ||  Barcelona : 1e/20 (39 pts en 14 m.) | repos 3 j | prochains : Celta Vigo (La Liga, 3 j), Manchester City (Ligue des champions, 6 j), Málaga (La Liga, 10 j)  ||  Atlético Madrid : 3e/20 (34 pts en 14 m.) | repos 4 j | prochains : Real Betis (La Liga, 4 j), PSV Eindhoven (Ligue des champions, 7 j), Valencia (La Liga, 11 j)",
+   "day": "2026-12-02",
+   "kickoff": "2026-12-02T20:30Z",
+   "prio": 3,
+   "live_score": "2-1",
+   "minute": "FT"
   },
   {
    "league": "Premier League",
@@ -4184,26 +4204,6 @@
    "kickoff": "2026-12-01T19:45Z",
    "prio": 9,
    "live_score": "0-2",
-   "minute": "FT"
-  },
-  {
-   "league": "League One",
-   "home": "Bradford City",
-   "away": "Milton Keynes Dons",
-   "status": "finished",
-   "conf": 72,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "1-0 (13%) · 0-1 (10%)",
-   "double_chance": "12 72%",
-   "corner": "N/D",
-   "over": "Under 2.5 61%",
-   "btts": "BTTS NON 55%",
-   "analyse": "Resultat 1-1 | 1X2 RATE | DC RATE | O/U OK | BTTS RATE | Score RATE | pronostic fige avant match",
-   "contexte": "Bradford City : 8e/24 (24 pts en 15 m.) | enjeu fort (proche d'une zone cle) | repos 3 j | prochains : Wimborne Town (FA Cup, 3 j), AFC Wimbledon (League One, 11 j), Manchester City (Coupe de la Ligue (ENG), 14 j)  ||  Milton Keynes Dons : 11e/24 (22 pts en 15 m.) | enjeu fort (proche d'une zone cle) | repos 3 j | prochains : Wycombe Wanderers (FA Cup, 3 j), Cambridge United (League One, 11 j), Barnsley (League One, 14 j)",
-   "day": "2026-12-01",
-   "kickoff": "2026-12-01T19:45Z",
-   "prio": 9,
-   "live_score": "1-1",
    "minute": "FT"
   }
  ]
