@@ -1,7 +1,7 @@
 {
- "date": "2026-12-02 10:08 UTC",
+ "date": "2026-12-02 10:17 UTC",
  "version": "V17",
- "ts": "2026-12-02T10:08:49.020936+00:00",
+ "ts": "2026-12-02T10:17:06.448404+00:00",
  "stats": {
   "n": 788,
   "n_avant": 413,
@@ -2624,7 +2624,7 @@
    "kickoff": "2026-12-02T10:00Z",
    "prio": 12,
    "live_score": "0-0",
-   "minute": "8'"
+   "minute": "17'"
   },
   {
    "league": "AFC Champions League Two",
@@ -2643,8 +2643,8 @@
    "day": "2026-12-02",
    "kickoff": "2026-12-02T10:00Z",
    "prio": 12,
-   "live_score": "0-0",
-   "minute": "8'"
+   "live_score": "0-1",
+   "minute": "17'"
   },
   {
    "league": "AFC Champions League Two",
@@ -2664,7 +2664,7 @@
    "kickoff": "2026-12-02T10:00Z",
    "prio": 12,
    "live_score": "0-0",
-   "minute": "9'"
+   "minute": "17'"
   },
   {
    "league": "Women's International Friendly",
@@ -2683,8 +2683,8 @@
    "day": "2026-12-02",
    "kickoff": "2026-12-02T08:35Z",
    "prio": 13,
-   "live_score": "0-0",
-   "minute": "60'"
+   "live_score": "1-0",
+   "minute": "68'"
   },
   {
    "league": "La Liga",
