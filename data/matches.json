@@ -1,7 +1,7 @@
 {
- "date": "2026-12-02 20:19 UTC",
+ "date": "2026-12-02 20:27 UTC",
  "version": "V17",
- "ts": "2026-12-02T20:19:11.612104+00:00",
+ "ts": "2026-12-02T20:27:33.821441+00:00",
  "stats": {
   "n": 798,
   "n_avant": 415,
@@ -2643,8 +2643,8 @@
    "day": "2026-12-02",
    "kickoff": "2026-12-02T19:30Z",
    "prio": 3,
-   "live_score": "0-1",
-   "minute": "45'+4'"
+   "live_score": "1-1",
+   "minute": "HT"
   },
   {
    "league": "Premier League",
@@ -2704,7 +2704,7 @@
    "kickoff": "2026-12-02T20:15Z",
    "prio": 3,
    "live_score": "0-0",
-   "minute": "4'"
+   "minute": "12'"
   },
   {
    "league": "Premier League",
@@ -2723,8 +2723,8 @@
    "day": "2026-12-02",
    "kickoff": "2026-12-02T20:15Z",
    "prio": 3,
-   "live_score": "0-0",
-   "minute": "4'"
+   "live_score": "0-1",
+   "minute": "12'"
   },
   {
    "league": "Premier League",
@@ -2744,7 +2744,7 @@
    "kickoff": "2026-12-02T20:15Z",
    "prio": 3,
    "live_score": "0-0",
-   "minute": "4'"
+   "minute": "12'"
   },
   {
    "league": "Premier League",
@@ -2764,7 +2764,7 @@
    "kickoff": "2026-12-02T20:15Z",
    "prio": 3,
    "live_score": "0-0",
-   "minute": "4'"
+   "minute": "12'"
   },
   {
    "league": "Scottish Premiership",
@@ -2784,7 +2784,7 @@
    "kickoff": "2026-12-02T19:45Z",
    "prio": 9,
    "live_score": "1-1",
-   "minute": "34'"
+   "minute": "42'"
   },
   {
    "league": "Scottish Premiership",
@@ -2804,7 +2804,7 @@
    "kickoff": "2026-12-02T19:45Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "35'"
+   "minute": "43'"
   },
   {
    "league": "Scottish Premiership",
@@ -2823,8 +2823,8 @@
    "day": "2026-12-02",
    "kickoff": "2026-12-02T19:45Z",
    "prio": 9,
-   "live_score": "2-0",
-   "minute": "33'"
+   "live_score": "3-1",
+   "minute": "41'"
   },
   {
    "league": "Scottish Premiership",
@@ -2844,7 +2844,7 @@
    "kickoff": "2026-12-02T19:45Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "34'"
+   "minute": "42'"
   },
   {
    "league": "Scottish Premiership",
@@ -2864,7 +2864,7 @@
    "kickoff": "2026-12-02T19:45Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "31'"
+   "minute": "39'"
   },
   {
    "league": "Scottish Premiership",
@@ -2883,8 +2883,8 @@
    "day": "2026-12-02",
    "kickoff": "2026-12-02T19:45Z",
    "prio": 9,
-   "live_score": "0-1",
-   "minute": "34'"
+   "live_score": "0-2",
+   "minute": "42'"
   },
   {
    "league": "Liga Bolivie",
@@ -2903,8 +2903,8 @@
    "day": "2026-12-02",
    "kickoff": "2026-12-02T19:00Z",
    "prio": 12,
-   "live_score": "3-0",
-   "minute": "60'"
+   "live_score": "5-0",
+   "minute": "68'"
   },
   {
    "league": "Dutch KNVB Beker",
@@ -2924,7 +2924,7 @@
    "kickoff": "2026-12-02T19:00Z",
    "prio": 13,
    "live_score": "1-0",
-   "minute": "56'"
+   "minute": "65'"
   },
   {
    "league": "Dutch KNVB Beker",
@@ -2944,7 +2944,7 @@
    "kickoff": "2026-12-02T20:00Z",
    "prio": 13,
    "live_score": "0-0",
-   "minute": "17'"
+   "minute": "25'"
   },
   {
    "league": "La Liga",
