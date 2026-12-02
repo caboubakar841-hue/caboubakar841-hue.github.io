@@ -1,16 +1,16 @@
 {
- "date": "2026-12-02 21:51 UTC",
+ "date": "2026-12-02 21:59 UTC",
  "version": "V17",
- "ts": "2026-12-02T21:51:38.602591+00:00",
+ "ts": "2026-12-02T21:59:59.963454+00:00",
  "stats": {
-  "n": 809,
-  "n_avant": 426,
+  "n": 810,
+  "n_avant": 427,
   "dc": 77,
   "over": 56,
   "btts": 55,
   "score": 18,
   "1x2": 58,
-  "n_fav": 397,
+  "n_fav": 398,
   "serre": 73,
   "n_serre": 412,
   "base_dom": 45,
@@ -25,16 +25,16 @@
  },
  "diag": [
   "Compétitions suivies : 90 dont 14 découvertes automatiquement",
-  "Matchs trouvés aujourd'hui par compétition : eng.1 4, esp.copa_del_rey 3, arg.2 2, esp.1 1, par.1 1, col.1 1, bol.1 1, ita.coppa_italia 1",
+  "Matchs trouvés aujourd'hui par compétition : eng.1 4, arg.2 2, esp.1 1, par.1 1, col.1 1, bol.1 1, esp.copa_del_rey 1",
   "Matchs ignorés car illisibles : 0",
   "Matchs sans données masqués (remplacés par d'autres) : 40",
   "Matchs africains affichés (à venir / live) : 0",
-  "Matchs ajoutés par le filet « tous les matchs ESPN » : 46",
+  "Matchs ajoutés par le filet « tous les matchs ESPN » : 45",
   "Cartes à venir affichées : 40 (jours : 2026-12-02, 2026-12-03, 2026-12-04)",
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:700~e:401879221\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 4 s"
+  "Durée du run : 3 s"
  ],
  "tickets": [
   {
@@ -2624,7 +2624,7 @@
    "kickoff": "2026-12-02T20:15Z",
    "prio": 3,
    "live_score": "0-0",
-   "minute": "80'"
+   "minute": "89'"
   },
   {
    "league": "Premier League",
@@ -2644,7 +2644,7 @@
    "kickoff": "2026-12-02T20:15Z",
    "prio": 3,
    "live_score": "2-1",
-   "minute": "77'"
+   "minute": "85'"
   },
   {
    "league": "Premier League",
@@ -2664,7 +2664,7 @@
    "kickoff": "2026-12-02T20:15Z",
    "prio": 3,
    "live_score": "0-1",
-   "minute": "79'"
+   "minute": "87'"
   },
   {
    "league": "Premier League",
@@ -2683,8 +2683,8 @@
    "day": "2026-12-02",
    "kickoff": "2026-12-02T20:15Z",
    "prio": 3,
-   "live_score": "1-0",
-   "minute": "79'"
+   "live_score": "2-0",
+   "minute": "88'"
   },
   {
    "league": "La Liga",
@@ -2704,7 +2704,7 @@
    "kickoff": "2026-12-02T20:30Z",
    "prio": 3,
    "live_score": "2-0",
-   "minute": "60'"
+   "minute": "69'"
   },
   {
    "league": "Concacaf W Championship",
@@ -2724,27 +2724,7 @@
    "kickoff": "2026-12-02T21:30Z",
    "prio": 13,
    "live_score": "0-0",
-   "minute": "15'"
-  },
-  {
-   "league": "Dutch KNVB Beker",
-   "home": "Fortuna Sittard",
-   "away": "FC Twente",
-   "status": "live",
-   "conf": 52,
-   "victoire": "Victoire FC Twente",
-   "score_exact": "0-1 (13%) · 0-2 (10%)",
-   "double_chance": "X2 78%",
-   "corner": "N/D",
-   "over": "Under 2.5 56%",
-   "btts": "BTTS NON 53%",
-   "analyse": "2026-12-02 | Buts attendus Fortuna Sittard 0.9 - FC Twente 1.5 | 1/N/2 : 22/26/52% | base sur 12 et 12 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Fortuna Sittard : 8e/18 (19 pts en 12 m.) | repos 3 j | prochains : PEC Zwolle (Eredivisie, 3 j), FC Utrecht (Eredivisie, 10 j)  ||  FC Twente : 2e/18 (27 pts en 12 m.) | repos 3 j | prochains : Go Ahead Eagles (Eredivisie, 4 j), AGF (Conference League, 8 j)",
-   "day": "2026-12-02",
-   "kickoff": "2026-12-02T20:00Z",
-   "prio": 13,
-   "live_score": "1-0",
-   "minute": "90'+1'"
+   "minute": "23'"
   },
   {
    "league": "Argentine Nacional B",
@@ -3465,6 +3445,26 @@
    "day": "2026-12-03",
    "kickoff": "2026-12-03T14:45Z",
    "prio": 13
+  },
+  {
+   "league": "Dutch KNVB Beker",
+   "home": "Fortuna Sittard",
+   "away": "FC Twente",
+   "status": "finished",
+   "conf": 52,
+   "victoire": "Victoire FC Twente",
+   "score_exact": "0-1 (13%) · 0-2 (10%)",
+   "double_chance": "X2 78%",
+   "corner": "N/D",
+   "over": "Under 2.5 56%",
+   "btts": "BTTS NON 53%",
+   "analyse": "Resultat 1-0 | 1X2 RATE | DC RATE | O/U OK | BTTS OK | Score RATE | pronostic fige avant match",
+   "contexte": "Fortuna Sittard : 8e/18 (19 pts en 12 m.) | repos 3 j | prochains : PEC Zwolle (Eredivisie, 3 j), FC Utrecht (Eredivisie, 10 j)  ||  FC Twente : 2e/18 (27 pts en 12 m.) | repos 3 j | prochains : Go Ahead Eagles (Eredivisie, 4 j), AGF (Conference League, 8 j)",
+   "day": "2026-12-02",
+   "kickoff": "2026-12-02T20:00Z",
+   "prio": 13,
+   "live_score": "1-0",
+   "minute": "FT"
   },
   {
    "league": "Scottish Premiership",
@@ -4244,26 +4244,6 @@
    "kickoff": "2026-12-01T19:45Z",
    "prio": 9,
    "live_score": "0-2",
-   "minute": "FT"
-  },
-  {
-   "league": "League One",
-   "home": "Notts County",
-   "away": "AFC Wimbledon",
-   "status": "finished",
-   "conf": 50,
-   "victoire": "Victoire Notts County",
-   "score_exact": "1-0 (18%) · 2-0 (11%)",
-   "double_chance": "1X 80%",
-   "corner": "N/D",
-   "over": "Under 2.5 70%",
-   "btts": "BTTS NON 65%",
-   "analyse": "Resultat 1-1 | 1X2 RATE | DC OK | O/U OK | BTTS RATE | Score RATE | pronostic fige avant match",
-   "contexte": "Notts County : 19e/24 (14 pts en 13 m.) | repos 3 j | prochains : Guiseley (FA Cup, 6 j), Plymouth Argyle (League One, 11 j), Peterborough United (League One, 14 j)  ||  AFC Wimbledon : 16e/24 (19 pts en 15 m.) | repos 3 j | prochains : Bradford City (League One, 11 j)",
-   "day": "2026-12-01",
-   "kickoff": "2026-12-01T19:45Z",
-   "prio": 9,
-   "live_score": "1-1",
    "minute": "FT"
   }
  ]
