@@ -1,7 +1,7 @@
 {
- "date": "2026-12-02 01:57 UTC",
+ "date": "2026-12-02 02:06 UTC",
  "version": "V17",
- "ts": "2026-12-02T01:57:43.626495+00:00",
+ "ts": "2026-12-02T02:06:06.022551+00:00",
  "stats": {
   "n": 785,
   "n_avant": 410,
@@ -2624,7 +2624,7 @@
    "kickoff": "2026-12-02T01:30Z",
    "prio": 12,
    "live_score": "0-0",
-   "minute": "26'"
+   "minute": "34'"
   },
   {
    "league": "Liga Bolivie",
@@ -2644,7 +2644,7 @@
    "kickoff": "2026-12-02T00:30Z",
    "prio": 12,
    "live_score": "0-1",
-   "minute": "70'"
+   "minute": "79'"
   },
   {
    "league": "Concacaf W Championship",
@@ -2664,7 +2664,7 @@
    "kickoff": "2026-12-02T01:30Z",
    "prio": 13,
    "live_score": "0-0",
-   "minute": "21'"
+   "minute": "30'"
   },
   {
    "league": "La Liga",
