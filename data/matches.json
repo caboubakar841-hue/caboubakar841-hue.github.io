@@ -1,7 +1,7 @@
 {
- "date": "2026-12-02 17:56 UTC",
+ "date": "2026-12-02 18:05 UTC",
  "version": "V17",
- "ts": "2026-12-02T17:56:49.946085+00:00",
+ "ts": "2026-12-02T18:05:17.966165+00:00",
  "stats": {
   "n": 796,
   "n_avant": 413,
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:700~e:401879221\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 14 s"
+  "Durée du run : 4 s"
  ],
  "tickets": [
   {
@@ -2607,6 +2607,46 @@
  ],
  "matches": [
   {
+   "league": "La Liga",
+   "home": "Real Sociedad",
+   "away": "Real Madrid",
+   "status": "live",
+   "conf": 72,
+   "victoire": "Victoire Real Madrid",
+   "score_exact": "1-2 (10%) · 1-3 (8%)",
+   "double_chance": "12 88%",
+   "corner": "N/D",
+   "over": "Over 2.5 77%",
+   "btts": "BTTS OUI 66%",
+   "analyse": "2026-12-02 | Buts attendus Real Sociedad 1.3 - Real Madrid 2.6 | 1/N/2 : 16/12/72% | base sur 14 et 14 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (8 confrontations) : Real Sociedad 1V · 0N · Real Madrid 7V (scores : 1-2 x2, 0-2 x2, 1-4 x2)  ||  Real Sociedad : 5e/20 (22 pts en 14 m.) | repos 3 j | prochains : Villarreal (La Liga, 3 j), Torreense (Ligue Europa, 8 j), Getafe (La Liga, 11 j)  ||  Real Madrid : 3e/20 (33 pts en 14 m.) | repos 4 j | prochains : Athletic Club (La Liga, 4 j), Arsenal (Ligue des champions, 7 j), Osasuna (La Liga, 11 j)",
+   "day": "2026-12-02",
+   "kickoff": "2026-12-02T18:00Z",
+   "prio": 3,
+   "live_score": "0-0",
+   "minute": "4'"
+  },
+  {
+   "league": "Concacaf W Championship",
+   "home": "El Salvador",
+   "away": "Costa Rica",
+   "status": "live",
+   "conf": 57,
+   "victoire": "Victoire El Salvador",
+   "score_exact": "2-1 (9%) · 3-1 (7%)",
+   "double_chance": "12 80%",
+   "corner": "N/D",
+   "over": "Over 2.5 72%",
+   "btts": "BTTS OUI 68%",
+   "analyse": "2026-12-02 | Buts attendus El Salvador 2.3 - Costa Rica 1.4 | 1/N/2 : 57/20/23% | base sur 6 et 6 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "El Salvador : repos 15 j  ||  Costa Rica : repos 15 j",
+   "day": "2026-12-02",
+   "kickoff": "2026-12-02T18:00Z",
+   "prio": 13,
+   "live_score": "0-0",
+   "minute": "5'"
+  },
+  {
    "league": "Dutch KNVB Beker",
    "home": "Heerenveen",
    "away": "De Treffers",
@@ -2623,26 +2663,8 @@
    "day": "2026-12-02",
    "kickoff": "2026-12-02T17:45Z",
    "prio": 13,
-   "live_score": "0-0",
-   "minute": "10'"
-  },
-  {
-   "league": "La Liga",
-   "home": "Real Sociedad",
-   "away": "Real Madrid",
-   "status": "today",
-   "conf": 72,
-   "victoire": "Victoire Real Madrid",
-   "score_exact": "1-2 (10%) · 1-3 (8%)",
-   "double_chance": "12 88%",
-   "corner": "N/D",
-   "over": "Over 2.5 77%",
-   "btts": "BTTS OUI 66%",
-   "analyse": "2026-12-02 | Buts attendus Real Sociedad 1.3 - Real Madrid 2.6 | 1/N/2 : 16/12/72% | base sur 14 et 14 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (8 confrontations) : Real Sociedad 1V · 0N · Real Madrid 7V (scores : 1-2 x2, 0-2 x2, 1-4 x2)  ||  Real Sociedad : 5e/20 (22 pts en 14 m.) | repos 3 j | prochains : Villarreal (La Liga, 3 j), Torreense (Ligue Europa, 8 j), Getafe (La Liga, 11 j)  ||  Real Madrid : 3e/20 (33 pts en 14 m.) | repos 4 j | prochains : Athletic Club (La Liga, 4 j), Arsenal (Ligue des champions, 7 j), Osasuna (La Liga, 11 j)",
-   "day": "2026-12-02",
-   "kickoff": "2026-12-02T18:00Z",
-   "prio": 3
+   "live_score": "1-0",
+   "minute": "19'"
   },
   {
    "league": "Premier League",
@@ -3023,24 +3045,6 @@
    "prio": 12
   },
   {
-   "league": "Concacaf W Championship",
-   "home": "El Salvador",
-   "away": "Costa Rica",
-   "status": "today",
-   "conf": 57,
-   "victoire": "Victoire El Salvador",
-   "score_exact": "2-1 (9%) · 3-1 (7%)",
-   "double_chance": "12 80%",
-   "corner": "N/D",
-   "over": "Over 2.5 72%",
-   "btts": "BTTS OUI 68%",
-   "analyse": "2026-12-02 | Buts attendus El Salvador 2.3 - Costa Rica 1.4 | 1/N/2 : 57/20/23% | base sur 6 et 6 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "El Salvador : repos 15 j  ||  Costa Rica : repos 15 j",
-   "day": "2026-12-02",
-   "kickoff": "2026-12-02T18:00Z",
-   "prio": 13
-  },
-  {
    "league": "Dutch KNVB Beker",
    "home": "Fortuna Sittard",
    "away": "FC Twente",
@@ -3344,6 +3348,42 @@
    "contexte": "Face-à-face (5 confrontations) : Vasco da Gama 3V · 0N · Vitória 2V (scores : 2-1, 1-0, 1-2)  ||  Vasco da Gama : repos 3 j  ||  Vitória : repos 3 j",
    "day": "2026-12-03",
    "kickoff": "2026-12-03T00:30Z",
+   "prio": 9
+  },
+  {
+   "league": "MLS",
+   "home": "St. Louis CITY SC",
+   "away": "LAFC",
+   "status": "today",
+   "conf": 78,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "1-2 (9%) · 2-1 (7%)",
+   "double_chance": "12 78%",
+   "corner": "N/D",
+   "over": "Over 2.5 66%",
+   "btts": "BTTS OUI 66%",
+   "analyse": "2026-12-03 | Buts attendus St. Louis CITY SC 2.1 - LAFC 1.4 | 1/N/2 : 42/22/36% | base sur 17 et 16 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (8 confrontations) : St. Louis CITY SC 1V · 2N · LAFC 5V (scores : 0-3 x2, 0-2 x2, 0-0)  ||  St. Louis CITY SC : repos 4 j  ||  LAFC : repos 4 j",
+   "day": "2026-12-03",
+   "kickoff": "2026-12-03T01:30Z",
+   "prio": 9
+  },
+  {
+   "league": "Guatemalan Liga Nacional",
+   "home": "CD Guastatoya",
+   "away": "Xelajú MC",
+   "status": "today",
+   "conf": 75,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "1-2 (9%) · 2-1 (8%)",
+   "double_chance": "12 75%",
+   "corner": "N/D",
+   "over": "Over 2.5 52%",
+   "btts": "BTTS OUI 56%",
+   "analyse": "2026-12-03 | Buts attendus CD Guastatoya 1.4 - Xelajú MC 1.3 | 1/N/2 : 35/25/40% | base sur 18 et 19 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (8 confrontations) : CD Guastatoya 2V · 2N · Xelajú MC 4V (scores : 0-1, 2-2, 0-5)  ||  CD Guastatoya : repos 4 j | prochains : Xelajú MC (Guatemalan Liga Nacional, 3 j)  ||  Xelajú MC : repos 4 j | prochains : CD Guastatoya (Guatemalan Liga Nacional, 3 j)",
+   "day": "2026-12-03",
+   "kickoff": "2026-12-03T02:00Z",
    "prio": 9
   },
   {
