@@ -1,10 +1,10 @@
 {
- "date": "2026-12-02 02:31 UTC",
+ "date": "2026-12-02 02:39 UTC",
  "version": "V17",
- "ts": "2026-12-02T02:31:23.803247+00:00",
+ "ts": "2026-12-02T02:39:42.459199+00:00",
  "stats": {
-  "n": 785,
-  "n_avant": 410,
+  "n": 786,
+  "n_avant": 411,
   "dc": 77,
   "over": 56,
   "btts": 55,
@@ -12,7 +12,7 @@
   "1x2": 58,
   "n_fav": 380,
   "serre": 73,
-  "n_serre": 405,
+  "n_serre": 406,
   "base_dom": 45,
   "n_euro": 21,
   "dc_euro": 86,
@@ -25,7 +25,7 @@
  },
  "diag": [
   "Compétitions suivies : 90 dont 14 découvertes automatiquement",
-  "Matchs trouvés aujourd'hui par compétition : esp.copa_del_rey 12, eng.1 8, sco.1 6, ger.dfb_pokal 4, bol.1 3, esp.1 2, col.1 2, afc.champions 2, afc.cup 2, arg.2 2, par.1 1, ita.coppa_italia 1",
+  "Matchs trouvés aujourd'hui par compétition : esp.copa_del_rey 12, eng.1 8, sco.1 6, ger.dfb_pokal 4, esp.1 2, col.1 2, bol.1 2, afc.champions 2, afc.cup 2, arg.2 2, par.1 1, ita.coppa_italia 1",
   "Matchs ignorés car illisibles : 0",
   "Matchs sans données masqués (remplacés par d'autres) : 36",
   "Matchs africains affichés (à venir / live) : 0",
@@ -78,8 +78,8 @@
        "pick": "Double chance 12 (pas de nul)",
        "code": "12",
        "p": 72,
-       "ok": null,
-       "score": null
+       "ok": true,
+       "score": "0-1"
       },
       {
        "id": "401912591",
@@ -281,8 +281,8 @@
        "pick": "Double chance 12 (pas de nul)",
        "code": "12",
        "p": 72,
-       "ok": null,
-       "score": null
+       "ok": true,
+       "score": "0-1"
       },
       {
        "id": "401912582",
@@ -2624,27 +2624,7 @@
    "kickoff": "2026-12-02T01:30Z",
    "prio": 12,
    "live_score": "0-0",
-   "minute": "HT"
-  },
-  {
-   "league": "Liga Bolivie",
-   "home": "Real Potosí",
-   "away": "Universitario de Vinto",
-   "status": "live",
-   "conf": 76,
-   "victoire": "Serré : Nul ou Real Potosí",
-   "score_exact": "1-0 (15%) · 0-0 (11%)",
-   "double_chance": "1X 76%",
-   "corner": "N/D",
-   "over": "Under 2.5 62%",
-   "btts": "BTTS NON 58%",
-   "analyse": "2026-12-02 | Buts attendus Real Potosí 1.3 - Universitario de Vinto 0.9 | 1/N/2 : 48/28/24% | base sur 12 et 12 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (1 confrontation) : Real Potosí 1V · 0N · Universitario de Vinto 0V (scores : 2-0) - trop peu pour influer  ||  Real Potosí : repos 3 j | prochains : Blooming (Liga Bolivie, 6 j)  ||  Universitario de Vinto : repos 3 j | prochains : Oriente Petrolero (Liga Bolivie, 4 j)",
-   "day": "2026-12-02",
-   "kickoff": "2026-12-02T00:30Z",
-   "prio": 12,
-   "live_score": "0-1",
-   "minute": "90'+14'"
+   "minute": "49'"
   },
   {
    "league": "Concacaf W Championship",
@@ -2664,7 +2644,7 @@
    "kickoff": "2026-12-02T01:30Z",
    "prio": 13,
    "live_score": "0-0",
-   "minute": "HT"
+   "minute": "46'"
   },
   {
    "league": "La Liga",
@@ -3385,6 +3365,26 @@
    "day": "2026-12-03",
    "kickoff": "2026-12-03T00:30Z",
    "prio": 9
+  },
+  {
+   "league": "Liga Bolivie",
+   "home": "Real Potosí",
+   "away": "Universitario de Vinto",
+   "status": "finished",
+   "conf": 76,
+   "victoire": "Serré : Nul ou Real Potosí",
+   "score_exact": "1-0 (15%) · 0-0 (11%)",
+   "double_chance": "1X 76%",
+   "corner": "N/D",
+   "over": "Under 2.5 62%",
+   "btts": "BTTS NON 58%",
+   "analyse": "Resultat 0-1 | 1X2 RATE | DC RATE | O/U OK | BTTS OK | Score RATE | pronostic fige avant match",
+   "contexte": "Face-à-face (1 confrontation) : Real Potosí 1V · 0N · Universitario de Vinto 0V (scores : 2-0) - trop peu pour influer  ||  Real Potosí : repos 3 j | prochains : Blooming (Liga Bolivie, 6 j)  ||  Universitario de Vinto : repos 3 j | prochains : Oriente Petrolero (Liga Bolivie, 4 j)",
+   "day": "2026-12-02",
+   "kickoff": "2026-12-02T00:30Z",
+   "prio": 12,
+   "live_score": "0-1",
+   "minute": "FT"
   },
   {
    "league": "Liga Colombia",
@@ -4164,26 +4164,6 @@
    "kickoff": "2026-12-01T17:00Z",
    "prio": 13,
    "live_score": "0-1",
-   "minute": "FT"
-  },
-  {
-   "league": "FIFA Women's World Cup Qualifying - UEFA",
-   "home": "Portugal",
-   "away": "Iceland",
-   "status": "finished",
-   "conf": 56,
-   "victoire": "Victoire Iceland",
-   "score_exact": "1-2 (10%) · 1-3 (7%)",
-   "double_chance": "12 79%",
-   "corner": "N/D",
-   "over": "Over 2.5 65%",
-   "btts": "BTTS OUI 63%",
-   "analyse": "Resultat 1-2 | 1X2 OK | DC OK | O/U OK | BTTS OK | Score OK | calcule apres coup, sans voir le match",
-   "contexte": "",
-   "day": "2026-12-01",
-   "kickoff": "2026-12-01T17:00Z",
-   "prio": 13,
-   "live_score": "1-2",
    "minute": "FT"
   }
  ]
