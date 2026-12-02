@@ -1,9 +1,9 @@
 {
- "date": "2026-12-02 10:42 UTC",
+ "date": "2026-12-02 10:50 UTC",
  "version": "V17",
- "ts": "2026-12-02T10:42:08.122918+00:00",
+ "ts": "2026-12-02T10:50:29.669395+00:00",
  "stats": {
-  "n": 788,
+  "n": 789,
   "n_avant": 413,
   "dc": 77,
   "over": 56,
@@ -12,7 +12,7 @@
   "1x2": 58,
   "n_fav": 381,
   "serre": 73,
-  "n_serre": 407,
+  "n_serre": 408,
   "base_dom": 45,
   "n_euro": 21,
   "dc_euro": 86,
@@ -29,12 +29,12 @@
   "Matchs ignorés car illisibles : 0",
   "Matchs sans données masqués (remplacés par d'autres) : 36",
   "Matchs africains affichés (à venir / live) : 0",
-  "Matchs ajoutés par le filet « tous les matchs ESPN » : 50",
+  "Matchs ajoutés par le filet « tous les matchs ESPN » : 48",
   "Cartes à venir affichées : 40 (jours : 2026-12-02, 2026-12-03, 2026-12-04)",
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:700~e:401879221\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 4 s"
+  "Durée du run : 5 s"
  ],
  "tickets": [
   {
@@ -2624,7 +2624,7 @@
    "kickoff": "2026-12-02T10:00Z",
    "prio": 12,
    "live_score": "0-0",
-   "minute": "41'"
+   "minute": "HT"
   },
   {
    "league": "AFC Champions League Two",
@@ -2644,7 +2644,7 @@
    "kickoff": "2026-12-02T10:00Z",
    "prio": 12,
    "live_score": "2-1",
-   "minute": "42'"
+   "minute": "HT"
   },
   {
    "league": "AFC Champions League Two",
@@ -2664,27 +2664,7 @@
    "kickoff": "2026-12-02T10:00Z",
    "prio": 12,
    "live_score": "0-1",
-   "minute": "42'"
-  },
-  {
-   "league": "Women's International Friendly",
-   "home": "Australia",
-   "away": "Colombia",
-   "status": "live",
-   "conf": 72,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "1-0 (11%) · 0-1 (11%)",
-   "double_chance": "12 72%",
-   "corner": "N/D",
-   "over": "Under 2.5 57%",
-   "btts": "BTTS NON 51%",
-   "analyse": "2026-12-02 | Buts attendus Australia 1.2 - Colombia 1.2 | 1/N/2 : 37/28/35% | base sur 4 et 5 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Australia : repos 15 j  ||  Colombia : repos 14 j",
-   "day": "2026-12-02",
-   "kickoff": "2026-12-02T08:35Z",
-   "prio": 13,
-   "live_score": "1-1",
-   "minute": "90'+3'"
+   "minute": "HT"
   },
   {
    "league": "La Liga",
@@ -3405,6 +3385,26 @@
    "day": "2026-12-03",
    "kickoff": "2026-12-03T00:30Z",
    "prio": 9
+  },
+  {
+   "league": "Women's International Friendly",
+   "home": "Australia",
+   "away": "Colombia",
+   "status": "finished",
+   "conf": 72,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "1-0 (11%) · 0-1 (11%)",
+   "double_chance": "12 72%",
+   "corner": "N/D",
+   "over": "Under 2.5 57%",
+   "btts": "BTTS NON 51%",
+   "analyse": "Resultat 1-1 | 1X2 RATE | DC RATE | O/U OK | BTTS RATE | Score RATE | calcule apres coup, sans voir le match",
+   "contexte": "",
+   "day": "2026-12-02",
+   "kickoff": "2026-12-02T08:35Z",
+   "prio": 13,
+   "live_score": "1-1",
+   "minute": "FT"
   },
   {
    "league": "Liga Colombia",
@@ -4184,26 +4184,6 @@
    "kickoff": "2026-12-01T18:30Z",
    "prio": -1,
    "live_score": "3-1",
-   "minute": "FT"
-  },
-  {
-   "league": "FIFA Women's World Cup Qualifying - UEFA",
-   "home": "Switzerland",
-   "away": "Austria",
-   "status": "finished",
-   "conf": 64,
-   "victoire": "Victoire Switzerland",
-   "score_exact": "2-1 (10%) · 3-1 (7%)",
-   "double_chance": "1X 83%",
-   "corner": "N/D",
-   "over": "Over 2.5 62%",
-   "btts": "BTTS OUI 57%",
-   "analyse": "Resultat 0-1 | 1X2 RATE | DC RATE | O/U RATE | BTTS RATE | Score RATE | calcule apres coup, sans voir le match",
-   "contexte": "",
-   "day": "2026-12-01",
-   "kickoff": "2026-12-01T18:00Z",
-   "prio": 13,
-   "live_score": "0-1",
    "minute": "FT"
   }
  ]
