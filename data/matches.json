@@ -1,7 +1,7 @@
 {
- "date": "2026-12-03 03:18 UTC",
+ "date": "2026-12-03 03:26 UTC",
  "version": "V17",
- "ts": "2026-12-03T03:18:36.973398+00:00",
+ "ts": "2026-12-03T03:26:53.703809+00:00",
  "stats": {
   "n": 804,
   "n_avant": 367,
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:700~e:401879222\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 4 s"
+  "Durée du run : 8 s"
  ],
  "tickets": [
   {
@@ -2745,7 +2745,7 @@
    "kickoff": "2026-12-03T01:30Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "81'"
+   "minute": "89'"
   },
   {
    "league": "MLS",
@@ -2764,8 +2764,8 @@
    "day": "2026-12-03",
    "kickoff": "2026-12-03T03:00Z",
    "prio": 9,
-   "live_score": "0-0",
-   "minute": "3'"
+   "live_score": "1-0",
+   "minute": "11'"
   },
   {
    "league": "Guatemalan Liga Nacional",
@@ -2785,7 +2785,7 @@
    "kickoff": "2026-12-03T02:00Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "54'"
+   "minute": "63'"
   },
   {
    "league": "Liga MX",
@@ -2805,7 +2805,7 @@
    "kickoff": "2026-12-03T02:00Z",
    "prio": 12,
    "live_score": "2-0",
-   "minute": "57'"
+   "minute": "65'"
   },
   {
    "league": "Liga Colombia",
@@ -2825,7 +2825,7 @@
    "kickoff": "2026-12-03T01:30Z",
    "prio": 12,
    "live_score": "1-1",
-   "minute": "90'"
+   "minute": "90'+8'"
   },
   {
    "league": "Premier League",
