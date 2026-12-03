@@ -1,18 +1,18 @@
 {
- "date": "2026-12-03 21:53 UTC",
+ "date": "2026-12-03 22:01 UTC",
  "version": "V17",
- "ts": "2026-12-03T21:53:24.527140+00:00",
+ "ts": "2026-12-03T22:01:46.617940+00:00",
  "stats": {
-  "n": 819,
+  "n": 815,
   "n_avant": 381,
   "dc": 77,
   "over": 57,
   "btts": 56,
   "score": 19,
   "1x2": 58,
-  "n_fav": 404,
-  "serre": 73,
-  "n_serre": 415,
+  "n_fav": 402,
+  "serre": 74,
+  "n_serre": 413,
   "base_dom": 46,
   "n_euro": 21,
   "dc_euro": 86,
@@ -25,16 +25,16 @@
  },
  "diag": [
   "Compétitions suivies : 90 dont 14 découvertes automatiquement",
-  "Matchs trouvés aujourd'hui par compétition : par.1 1, uru.1 1, esp.copa_del_rey 1, ita.coppa_italia 1, gua.1 1",
+  "Matchs trouvés aujourd'hui par compétition : par.1 1, uru.1 1, gua.1 1",
   "Matchs ignorés car illisibles : 0",
-  "Matchs sans données masqués (remplacés par d'autres) : 57",
+  "Matchs sans données masqués (remplacés par d'autres) : 48",
   "Matchs africains affichés (à venir / live) : 5",
-  "Matchs ajoutés par le filet « tous les matchs ESPN » : 79",
+  "Matchs ajoutés par le filet « tous les matchs ESPN » : 77",
   "Cartes à venir affichées : 40 (jours : 2026-12-03, 2026-12-04, 2026-12-05)",
-  "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:700~e:401879222\"}",
+  "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:740~e:401882786\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 8 s"
+  "Durée du run : 3 s"
  ],
  "tickets": [
   {
@@ -2745,33 +2745,13 @@
    "kickoff": "2026-12-03T21:00Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "45'+5'"
-  },
-  {
-   "league": "Copa Chile",
-   "home": "Coquimbo Unido",
-   "away": "Universidad de Chile",
-   "status": "live",
-   "conf": 54,
-   "victoire": "Victoire Universidad de Chile",
-   "score_exact": "1-2 (9%) · 1-3 (7%)",
-   "double_chance": "12 80%",
-   "corner": "N/D",
-   "over": "Over 2.5 74%",
-   "btts": "BTTS OUI 71%",
-   "analyse": "2026-12-03 | Buts attendus Coquimbo Unido 1.6 - Universidad de Chile 2.3 | 1/N/2 : 26/20/54% | base sur 12 et 10 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Coquimbo Unido : repos 5 j | prochains : O'Higgins (Liga Chili, 3 j)  ||  Universidad de Chile : repos 4 j | prochains : Unión La Calera (Liga Chili, 3 j)",
-   "day": "2026-12-03",
-   "kickoff": "2026-12-03T21:00Z",
-   "prio": 13,
-   "live_score": "0-1",
    "minute": "HT"
   },
   {
    "league": "Primera Paraguay",
    "home": "Rubio Ñú",
    "away": "Cerro Porteño",
-   "status": "today",
+   "status": "live",
    "conf": 52,
    "victoire": "Victoire Cerro Porteño",
    "score_exact": "1-2 (10%) · 1-3 (5%)",
@@ -2783,7 +2763,9 @@
    "contexte": "Face-à-face (3 confrontations) : Rubio Ñú 1V · 0N · Cerro Porteño 2V (scores : 2-0, 0-2, 0-1)  ||  Rubio Ñú : repos 6 j  ||  Cerro Porteño : repos 4 j",
    "day": "2026-12-03",
    "kickoff": "2026-12-03T22:00Z",
-   "prio": 12
+   "prio": 12,
+   "live_score": "0-0",
+   "minute": "2'"
   },
   {
    "league": "Liga Uruguay",
@@ -3488,6 +3470,24 @@
    "prio": 12
   },
   {
+   "league": "Saudi Pro League",
+   "home": "Al Nassr",
+   "away": "Al Qadsiah",
+   "status": "today",
+   "conf": 80,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "1-2 (8%) · 2-1 (7%)",
+   "double_chance": "12 80%",
+   "corner": "N/D",
+   "over": "Over 2.5 77%",
+   "btts": "BTTS OUI 75%",
+   "analyse": "2026-12-04 | Buts attendus Al Nassr 1.9 - Al Qadsiah 2.2 | 1/N/2 : 33/20/47% | base sur 4 et 5 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Al Nassr : repos 10 j | prochains : Al-Gharafa (AFC Champions League, 4 j)  ||  Al Qadsiah : repos 10 j | prochains : Al-Shamal (AFC Champions League, 3 j)",
+   "day": "2026-12-04",
+   "kickoff": "2026-12-04T17:30Z",
+   "prio": 13
+  },
+  {
    "league": "Premier League",
    "home": "Tottenham Hotspur",
    "away": "Fulham",
@@ -3523,7 +3523,7 @@
    "contexte": "Ajax Amsterdam : 3e/18 (25 pts en 12 m.) | repos 4 j | prochains : FC Utrecht (Eredivisie, 3 j), Sint-Truidense (Conference League, 7 j), SC Cambuur (Eredivisie, 10 j)  ||  FC Den Bosch : repos 6 j | prochains : Jong Ajax (Dutch Keuken Kampioen Divisie, 3 j), Roda JC Kerkrade (Dutch Keuken Kampioen Divisie, 8 j)",
    "day": "2026-12-03",
    "kickoff": "2026-12-03T20:00Z",
-   "prio": 13,
+   "prio": 9,
    "live_score": "5-2",
    "minute": "FT"
   },
@@ -3563,7 +3563,7 @@
    "contexte": "⚠️ Peu ou pas de données pour : RKAV Volendam (estimation neutre, très incertaine). Roda JC Kerkrade : repos 4 j | prochains : FC Eindhoven (Dutch Keuken Kampioen Divisie, 3 j), FC Den Bosch (Dutch Keuken Kampioen Divisie, 8 j)  ||  RKAV Volendam",
    "day": "2026-12-03",
    "kickoff": "2026-12-03T19:00Z",
-   "prio": 13,
+   "prio": 9,
    "live_score": "2-2",
    "minute": "FT"
   },
@@ -3583,7 +3583,7 @@
    "contexte": "FC Emmen : repos 13 j | prochains : Heracles Almelo (Dutch Keuken Kampioen Divisie, 3 j), Jong PSV (Dutch Keuken Kampioen Divisie, 8 j), Helmond Sport (Dutch Keuken Kampioen Divisie, 11 j)  ||  FC Utrecht : 10e/18 (15 pts en 12 m.) | repos 4 j | prochains : Ajax Amsterdam (Eredivisie, 3 j), Fortuna Sittard (Eredivisie, 9 j)",
    "day": "2026-12-03",
    "kickoff": "2026-12-03T17:45Z",
-   "prio": 13,
+   "prio": 9,
    "live_score": "2-5",
    "minute": "FT"
   },
@@ -4143,7 +4143,7 @@
    "contexte": "⚠️ Peu ou pas de données pour : Platense (estimation neutre, très incertaine). Boca Juniors : repos 3 j | prochains : Rosario Central (Liga Argentina, 4 j)  ||  Platense : repos 3 j",
    "day": "2026-12-02",
    "kickoff": "2026-12-02T23:00Z",
-   "prio": 13,
+   "prio": 9,
    "live_score": "3-0",
    "minute": "FT"
   },
@@ -4223,7 +4223,7 @@
    "contexte": "O'Higgins : repos 3 j | prochains : Coquimbo Unido (Liga Chili, 4 j)  ||  Colo Colo : repos 4 j | prochains : Cobresal (Liga Chili, 4 j)",
    "day": "2026-12-02",
    "kickoff": "2026-12-02T22:00Z",
-   "prio": 13,
+   "prio": 9,
    "live_score": "2-5",
    "minute": "FT"
   },
