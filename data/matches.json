@@ -1,7 +1,7 @@
 {
- "date": "2026-12-03 19:56 UTC",
+ "date": "2026-12-03 20:04 UTC",
  "version": "V17",
- "ts": "2026-12-03T19:56:12.499191+00:00",
+ "ts": "2026-12-03T20:04:29.098229+00:00",
  "stats": {
   "n": 816,
   "n_avant": 378,
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:700~e:401879222\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 3 s"
+  "Durée du run : 5 s"
  ],
  "tickets": [
   {
@@ -2728,6 +2728,26 @@
  ],
  "matches": [
   {
+   "league": "Premier League",
+   "home": "Tottenham Hotspur",
+   "away": "Fulham",
+   "status": "live",
+   "conf": 74,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "1-0 (17%) · 0-1 (15%)",
+   "double_chance": "12 74%",
+   "corner": "N/D",
+   "over": "Under 2.5 70%",
+   "btts": "BTTS NON 67%",
+   "analyse": "2026-12-03 | Buts attendus Tottenham Hotspur 1.2 - Fulham 0.7 | 1/N/2 : 45/26/30% | base sur 12 et 12 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (8 confrontations) : Tottenham Hotspur 3V · 1N · Fulham 4V (scores : 1-2 x2, 2-1, 1-0)  ||  Tottenham Hotspur : 11e/20 (18 pts en 12 m.) | repos 4 j | prochains : Arsenal (Premier League, 3 j), Hull City (Premier League, 11 j)  ||  Fulham : 17e/20 (11 pts en 12 m.) | repos 4 j | prochains : Everton (Premier League, 3 j), Brentford (Premier League, 9 j)",
+   "day": "2026-12-03",
+   "kickoff": "2026-12-03T20:00Z",
+   "prio": 3,
+   "live_score": "0-0",
+   "minute": "4'"
+  },
+  {
    "league": "Liga Bolivie",
    "home": "San Antonio Bulo Bulo",
    "away": "GV San José",
@@ -2765,25 +2785,27 @@
    "kickoff": "2026-12-03T19:00Z",
    "prio": 13,
    "live_score": "1-1",
-   "minute": "HT"
+   "minute": "48'"
   },
   {
-   "league": "Premier League",
-   "home": "Tottenham Hotspur",
-   "away": "Fulham",
-   "status": "today",
-   "conf": 74,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "1-0 (17%) · 0-1 (15%)",
-   "double_chance": "12 74%",
+   "league": "Dutch KNVB Beker",
+   "home": "Ajax Amsterdam",
+   "away": "FC Den Bosch",
+   "status": "live",
+   "conf": 81,
+   "victoire": "Victoire Ajax Amsterdam",
+   "score_exact": "2-1 (8%) · 3-1 (8%)",
+   "double_chance": "1X 93%",
    "corner": "N/D",
-   "over": "Under 2.5 70%",
-   "btts": "BTTS NON 67%",
-   "analyse": "2026-12-03 | Buts attendus Tottenham Hotspur 1.2 - Fulham 0.7 | 1/N/2 : 45/26/30% | base sur 12 et 12 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (8 confrontations) : Tottenham Hotspur 3V · 1N · Fulham 4V (scores : 1-2 x2, 2-1, 1-0)  ||  Tottenham Hotspur : 11e/20 (18 pts en 12 m.) | repos 4 j | prochains : Arsenal (Premier League, 3 j), Hull City (Premier League, 11 j)  ||  Fulham : 17e/20 (11 pts en 12 m.) | repos 4 j | prochains : Everton (Premier League, 3 j), Brentford (Premier League, 9 j)",
+   "over": "Over 2.5 71%",
+   "btts": "BTTS OUI 51%",
+   "analyse": "2026-12-03 | Buts attendus Ajax Amsterdam 2.9 - FC Den Bosch 0.8 | 1/N/2 : 81/12/7% | base sur 12 et 15 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Ajax Amsterdam : 3e/18 (25 pts en 12 m.) | repos 4 j | prochains : FC Utrecht (Eredivisie, 3 j), Sint-Truidense (Conference League, 7 j), SC Cambuur (Eredivisie, 10 j)  ||  FC Den Bosch : repos 6 j | prochains : Jong Ajax (Dutch Keuken Kampioen Divisie, 3 j), Roda JC Kerkrade (Dutch Keuken Kampioen Divisie, 8 j)",
    "day": "2026-12-03",
    "kickoff": "2026-12-03T20:00Z",
-   "prio": 3
+   "prio": 13,
+   "live_score": "0-0",
+   "minute": "2'"
   },
   {
    "league": "Guatemalan Liga Nacional",
@@ -2838,24 +2860,6 @@
    "day": "2026-12-03",
    "kickoff": "2026-12-03T23:00Z",
    "prio": 12
-  },
-  {
-   "league": "Dutch KNVB Beker",
-   "home": "Ajax Amsterdam",
-   "away": "FC Den Bosch",
-   "status": "today",
-   "conf": 81,
-   "victoire": "Victoire Ajax Amsterdam",
-   "score_exact": "2-1 (8%) · 3-1 (8%)",
-   "double_chance": "1X 93%",
-   "corner": "N/D",
-   "over": "Over 2.5 71%",
-   "btts": "BTTS OUI 51%",
-   "analyse": "2026-12-03 | Buts attendus Ajax Amsterdam 2.9 - FC Den Bosch 0.8 | 1/N/2 : 81/12/7% | base sur 12 et 15 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Ajax Amsterdam : 3e/18 (25 pts en 12 m.) | repos 4 j | prochains : FC Utrecht (Eredivisie, 3 j), Sint-Truidense (Conference League, 7 j), SC Cambuur (Eredivisie, 10 j)  ||  FC Den Bosch : repos 6 j | prochains : Jong Ajax (Dutch Keuken Kampioen Divisie, 3 j), Roda JC Kerkrade (Dutch Keuken Kampioen Divisie, 8 j)",
-   "day": "2026-12-03",
-   "kickoff": "2026-12-03T20:00Z",
-   "prio": 13
   },
   {
    "league": "Copa Chile",
@@ -3485,6 +3489,42 @@
    "contexte": "Face-à-face (8 confrontations) : Aurora 3V · 2N · Independiente Petrolero 3V (scores : 1-1 x2, 2-3 x2, 1-0)  ||  Aurora : repos 4 j | prochains : Bolívar (Liga Bolivie, 3 j)  ||  Independiente Petrolero : repos 6 j | prochains : The Strongest (Liga Bolivie, 4 j)",
    "day": "2026-12-04",
    "kickoff": "2026-12-04T00:00Z",
+   "prio": 12
+  },
+  {
+   "league": "Liga MX",
+   "home": "Monterrey",
+   "away": "Guadalajara",
+   "status": "today",
+   "conf": 53,
+   "victoire": "Victoire Guadalajara",
+   "score_exact": "0-1 (13%) · 0-2 (10%)",
+   "double_chance": "12 78%",
+   "corner": "N/D",
+   "over": "Under 2.5 51%",
+   "btts": "BTTS NON 50%",
+   "analyse": "2026-12-04 | Buts attendus Monterrey 1.0 - Guadalajara 1.5 | 1/N/2 : 25/22/53% | base sur 15 et 15 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (8 confrontations) : Monterrey 2V · 1N · Guadalajara 5V (scores : 0-1 x2, 2-1, 0-2)  ||  Monterrey : repos 5 j | prochains : Guadalajara (Liga MX, 3 j)  ||  Guadalajara : repos 4 j | prochains : Monterrey (Liga MX, 3 j)",
+   "day": "2026-12-04",
+   "kickoff": "2026-12-04T03:00Z",
+   "prio": 12
+  },
+  {
+   "league": "J1 League",
+   "home": "FC Tokyo",
+   "away": "Kawasaki Frontale",
+   "status": "today",
+   "conf": 71,
+   "victoire": "Victoire FC Tokyo",
+   "score_exact": "3-0 (10%) · 4-0 (7%)",
+   "double_chance": "12 91%",
+   "corner": "N/D",
+   "over": "Over 2.5 63%",
+   "btts": "BTTS NON 56%",
+   "analyse": "2026-12-04 | Buts attendus FC Tokyo 2.7 - Kawasaki Frontale 0.6 | 1/N/2 : 71/9/19% | base sur 15 et 15 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (8 confrontations) : FC Tokyo 4V · 0N · Kawasaki Frontale 4V (scores : 0-3 x3, 2-1 x2, 0-1)  ||  FC Tokyo : repos 5 j | prochains : Avispa Fukuoka (J1 League, 9 j)  ||  Kawasaki Frontale : repos 5 j | prochains : Urawa Red Diamonds (J1 League, 9 j)",
+   "day": "2026-12-04",
+   "kickoff": "2026-12-04T09:30Z",
    "prio": 12
   },
   {
