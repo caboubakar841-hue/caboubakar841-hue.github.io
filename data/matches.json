@@ -1,27 +1,27 @@
 {
- "date": "2026-12-03 00:55 UTC",
+ "date": "2026-12-03 01:04 UTC",
  "version": "V17",
- "ts": "2026-12-03T00:55:55.379282+00:00",
+ "ts": "2026-12-03T01:04:25.646112+00:00",
  "stats": {
-  "n": 789,
-  "n_avant": 352,
+  "n": 791,
+  "n_avant": 354,
   "dc": 76,
   "over": 57,
-  "btts": 56,
+  "btts": 55,
   "score": 18,
   "1x2": 58,
   "n_fav": 394,
   "serre": 73,
-  "n_serre": 395,
-  "base_dom": 45,
+  "n_serre": 397,
+  "base_dom": 46,
   "n_euro": 21,
   "dc_euro": 86,
-  "n_ctx": 246,
+  "n_ctx": 247,
   "brier_ctx": 0.622,
-  "brier_base": 0.629,
-  "n_h2h": 217,
-  "brier_h2h": 0.614,
-  "brier_noh2h": 0.621
+  "brier_base": 0.627,
+  "n_h2h": 218,
+  "brier_h2h": 0.613,
+  "brier_noh2h": 0.62
  },
  "diag": [
   "Compétitions suivies : 90 dont 14 découvertes automatiquement",
@@ -29,12 +29,12 @@
   "Matchs ignorés car illisibles : 0",
   "Matchs sans données masqués (remplacés par d'autres) : 58",
   "Matchs africains affichés (à venir / live) : 5",
-  "Matchs ajoutés par le filet « tous les matchs ESPN » : 93",
+  "Matchs ajoutés par le filet « tous les matchs ESPN » : 92",
   "Cartes à venir affichées : 40 (jours : 2026-12-03, 2026-12-04, 2026-12-05)",
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:700~e:401879222\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 5 s"
+  "Durée du run : 19 s"
  ],
  "tickets": [
   {
@@ -368,8 +368,8 @@
        "pick": "Under 3.5 buts",
        "code": "U35",
        "p": 98,
-       "ok": null,
-       "score": null
+       "ok": true,
+       "score": "1-0"
       },
       {
        "id": "401879222",
@@ -417,7 +417,7 @@
       }
      ],
      "combined": 69.6,
-     "status": "en cours"
+     "status": "gagné"
     }
    ]
   },
@@ -2745,7 +2745,7 @@
    "kickoff": "2026-12-03T00:00Z",
    "prio": 9,
    "live_score": "1-1",
-   "minute": "45'"
+   "minute": "HT"
   },
   {
    "league": "Brasileirao",
@@ -2764,8 +2764,8 @@
    "day": "2026-12-03",
    "kickoff": "2026-12-03T00:30Z",
    "prio": 9,
-   "live_score": "0-0",
-   "minute": "21'"
+   "live_score": "1-0",
+   "minute": "30'"
   },
   {
    "league": "Brasileirao",
@@ -2785,7 +2785,7 @@
    "kickoff": "2026-12-03T00:30Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "22'"
+   "minute": "30'"
   },
   {
    "league": "Brasileirao",
@@ -2804,8 +2804,8 @@
    "day": "2026-12-03",
    "kickoff": "2026-12-03T00:30Z",
    "prio": 9,
-   "live_score": "0-0",
-   "minute": "22'"
+   "live_score": "0-1",
+   "minute": "30'"
   },
   {
    "league": "Brasileirao",
@@ -2825,7 +2825,7 @@
    "kickoff": "2026-12-03T00:30Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "22'"
+   "minute": "30'"
   },
   {
    "league": "Brasileirao",
@@ -2845,7 +2845,7 @@
    "kickoff": "2026-12-03T00:30Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "22'"
+   "minute": "30'"
   },
   {
    "league": "Brasileirao",
@@ -2865,7 +2865,7 @@
    "kickoff": "2026-12-03T00:30Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "22'"
+   "minute": "30'"
   },
   {
    "league": "Brasileirao",
@@ -2885,7 +2885,7 @@
    "kickoff": "2026-12-03T00:30Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "22'"
+   "minute": "30'"
   },
   {
    "league": "Brasileirao",
@@ -2905,7 +2905,7 @@
    "kickoff": "2026-12-03T00:30Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "22'"
+   "minute": "31'"
   },
   {
    "league": "Brasileirao",
@@ -2924,8 +2924,8 @@
    "day": "2026-12-03",
    "kickoff": "2026-12-03T00:30Z",
    "prio": 9,
-   "live_score": "2-0",
-   "minute": "22'"
+   "live_score": "3-0",
+   "minute": "31'"
   },
   {
    "league": "Brasileirao",
@@ -2945,47 +2945,27 @@
    "kickoff": "2026-12-03T00:30Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "22'"
+   "minute": "30'"
   },
   {
-   "league": "Argentine Nacional B",
-   "home": "Colón (Santa Fe)",
-   "away": "Tristán Suárez",
+   "league": "Honduran Liga Nacional",
+   "home": "UPNFM",
+   "away": "FC Motagua",
    "status": "live",
-   "conf": 80,
-   "victoire": "Serré : Nul ou Colón (Santa Fe)",
-   "score_exact": "0-0 (35%) · 1-0 (22%)",
-   "double_chance": "1X 80%",
+   "conf": 53,
+   "victoire": "Victoire UPNFM",
+   "score_exact": "2-1 (9%) · 3-1 (6%)",
+   "double_chance": "12 77%",
    "corner": "N/D",
-   "over": "Under 2.5 91%",
-   "btts": "BTTS NON 84%",
-   "analyse": "2026-12-02 | Buts attendus Colón (Santa Fe) 0.6 - Tristán Suárez 0.4 | 1/N/2 : 36/44/20% | base sur 14 et 15 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Colón (Santa Fe) : repos 5 j | prochains : Tristán Suárez (Argentine Nacional B, 4 j)  ||  Tristán Suárez : repos 5 j | prochains : Colón (Santa Fe) (Argentine Nacional B, 4 j)",
-   "day": "2026-12-02",
-   "kickoff": "2026-12-02T23:00Z",
-   "prio": 10,
-   "live_score": "1-0",
-   "minute": "90'"
-  },
-  {
-   "league": "Argentine Nacional B",
-   "home": "Deportivo Madryn",
-   "away": "Atlanta",
-   "status": "live",
-   "conf": 81,
-   "victoire": "Serré : Nul ou Deportivo Madryn",
-   "score_exact": "0-0 (18%) · 1-0 (18%)",
-   "double_chance": "1X 81%",
-   "corner": "N/D",
-   "over": "Under 2.5 74%",
-   "btts": "BTTS NON 69%",
-   "analyse": "2026-12-02 | Buts attendus Deportivo Madryn 1.3 - Atlanta 0.5 | 1/N/2 : 47/33/19% | base sur 14 et 15 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (7 confrontations) : Deportivo Madryn 2V · 3N · Atlanta 2V (scores : 1-1 x3, 0-1 x2, 4-1)  ||  Deportivo Madryn : repos 4 j | prochains : Atlanta (Argentine Nacional B, 4 j)  ||  Atlanta : repos 5 j | prochains : Deportivo Madryn (Argentine Nacional B, 4 j)",
-   "day": "2026-12-02",
-   "kickoff": "2026-12-02T23:00Z",
-   "prio": 10,
-   "live_score": "2-1",
-   "minute": "88'"
+   "over": "Over 2.5 56%",
+   "btts": "BTTS OUI 55%",
+   "analyse": "2026-12-03 | Buts attendus UPNFM 1.9 - FC Motagua 1.0 | 1/N/2 : 53/23/25% | base sur 1 et 1 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "⚠️ Peu ou pas de données pour : UPNFM, FC Motagua (estimation neutre, très incertaine). Face-à-face (8 confrontations) : UPNFM 3V · 2N · FC Motagua 3V (scores : 2-1 x2, 0-5, 3-3)  ||  UPNFM : repos 4 j | prochains : FC Motagua (Honduran Liga Nacional, 3 j)  ||  FC Motagua : repos 4 j | prochains : UPNFM (Honduran Liga Nacional, 3 j)",
+   "day": "2026-12-03",
+   "kickoff": "2026-12-03T01:00Z",
+   "prio": 9,
+   "live_score": "0-0",
+   "minute": "4'"
   },
   {
    "league": "Liga Colombia",
@@ -3005,7 +2985,7 @@
    "kickoff": "2026-12-02T23:20Z",
    "prio": 12,
    "live_score": "2-1",
-   "minute": "77'"
+   "minute": "85'"
   },
   {
    "league": "Liga Bolivie",
@@ -3025,27 +3005,7 @@
    "kickoff": "2026-12-03T00:30Z",
    "prio": 12,
    "live_score": "0-1",
-   "minute": "25'"
-  },
-  {
-   "league": "Copa Argentina",
-   "home": "Boca Juniors",
-   "away": "Platense",
-   "status": "live",
-   "conf": 72,
-   "victoire": "Victoire Boca Juniors",
-   "score_exact": "2-1 (10%) · 3-1 (8%)",
-   "double_chance": "1X 89%",
-   "corner": "N/D",
-   "over": "Over 2.5 63%",
-   "btts": "BTTS OUI 52%",
-   "analyse": "2026-12-02 | Buts attendus Boca Juniors 2.4 - Platense 0.8 | 1/N/2 : 72/17/11% | base sur 5 et 0 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "⚠️ Peu ou pas de données pour : Platense (estimation neutre, très incertaine). Boca Juniors : repos 3 j | prochains : Rosario Central (Liga Argentina, 4 j)  ||  Platense : repos 3 j",
-   "day": "2026-12-02",
-   "kickoff": "2026-12-02T23:00Z",
-   "prio": 13,
-   "live_score": "2-0",
-   "minute": "90'+3'"
+   "minute": "33'"
   },
   {
    "league": "Premier League",
@@ -3135,24 +3095,6 @@
    "contexte": "Face-à-face (2 confrontations) : Deportivo San Pedro 1V · 0N · Deportivo Mixco 1V (scores : 2-0, 1-2) - trop peu pour influer  ||  Deportivo San Pedro : repos 5 j | prochains : Deportivo Mixco (Guatemalan Liga Nacional, 3 j)  ||  Deportivo Mixco : repos 5 j | prochains : Deportivo San Pedro (Guatemalan Liga Nacional, 3 j)",
    "day": "2026-12-03",
    "kickoff": "2026-12-03T21:00Z",
-   "prio": 9
-  },
-  {
-   "league": "Honduran Liga Nacional",
-   "home": "UPNFM",
-   "away": "FC Motagua",
-   "status": "today",
-   "conf": 53,
-   "victoire": "Victoire UPNFM",
-   "score_exact": "2-1 (9%) · 3-1 (6%)",
-   "double_chance": "12 77%",
-   "corner": "N/D",
-   "over": "Over 2.5 56%",
-   "btts": "BTTS OUI 55%",
-   "analyse": "2026-12-03 | Buts attendus UPNFM 1.9 - FC Motagua 1.0 | 1/N/2 : 53/23/25% | base sur 1 et 1 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "⚠️ Peu ou pas de données pour : UPNFM, FC Motagua (estimation neutre, très incertaine). Face-à-face (8 confrontations) : UPNFM 3V · 2N · FC Motagua 3V (scores : 2-1 x2, 0-5, 3-3)  ||  UPNFM : repos 4 j | prochains : FC Motagua (Honduran Liga Nacional, 3 j)  ||  FC Motagua : repos 4 j | prochains : UPNFM (Honduran Liga Nacional, 3 j)",
-   "day": "2026-12-03",
-   "kickoff": "2026-12-03T01:00Z",
    "prio": 9
   },
   {
@@ -3766,6 +3708,84 @@
    "day": "2026-12-04",
    "kickoff": "2026-12-04T19:00Z",
    "prio": 9
+  },
+  {
+   "league": "Ligue 2",
+   "home": "Grenoble",
+   "away": "Guingamp",
+   "status": "today",
+   "conf": 72,
+   "victoire": "Serré : Nul ou Guingamp",
+   "score_exact": "2-2 (9%) · 1-2 (8%)",
+   "double_chance": "X2 72%",
+   "corner": "N/D",
+   "over": "Over 2.5 52%",
+   "btts": "BTTS OUI 61%",
+   "analyse": "2026-12-04 | Buts attendus Grenoble 1.4 - Guingamp 1.5 | 1/N/2 : 28/36/37% | base sur 11 et 11 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (8 confrontations) : Grenoble 1V · 5N · Guingamp 2V (scores : 0-0 x2, 1-1 x2, 4-2)  ||  Grenoble : 17e/18 (10 pts en 11 m.) | repos 6 j | prochains : Red Star FC 93 (Ligue 2, 8 j)  ||  Guingamp : 14e/18 (11 pts en 11 m.) | repos 14 j | prochains : Dijon FCO (Ligue 2, 7 j)",
+   "day": "2026-12-04",
+   "kickoff": "2026-12-04T19:00Z",
+   "prio": 9
+  },
+  {
+   "league": "Copa Argentina",
+   "home": "Boca Juniors",
+   "away": "Platense",
+   "status": "finished",
+   "conf": 72,
+   "victoire": "Victoire Boca Juniors",
+   "score_exact": "2-1 (10%) · 3-1 (8%)",
+   "double_chance": "1X 89%",
+   "corner": "N/D",
+   "over": "Over 2.5 63%",
+   "btts": "BTTS OUI 52%",
+   "analyse": "Resultat 3-0 | 1X2 OK | DC OK | O/U OK | BTTS RATE | Score RATE | pronostic fige avant match",
+   "contexte": "⚠️ Peu ou pas de données pour : Platense (estimation neutre, très incertaine). Boca Juniors : repos 3 j | prochains : Rosario Central (Liga Argentina, 4 j)  ||  Platense : repos 3 j",
+   "day": "2026-12-02",
+   "kickoff": "2026-12-02T23:00Z",
+   "prio": 13,
+   "live_score": "3-0",
+   "minute": "FT"
+  },
+  {
+   "league": "Argentine Nacional B",
+   "home": "Colón (Santa Fe)",
+   "away": "Tristán Suárez",
+   "status": "finished",
+   "conf": 80,
+   "victoire": "Serré : Nul ou Colón (Santa Fe)",
+   "score_exact": "0-0 (35%) · 1-0 (22%)",
+   "double_chance": "1X 80%",
+   "corner": "N/D",
+   "over": "Under 2.5 91%",
+   "btts": "BTTS NON 84%",
+   "analyse": "Resultat 1-0 | 1X2 OK | DC OK | O/U OK | BTTS OK | Score OK | pronostic fige avant match",
+   "contexte": "Colón (Santa Fe) : repos 5 j | prochains : Tristán Suárez (Argentine Nacional B, 4 j)  ||  Tristán Suárez : repos 5 j | prochains : Colón (Santa Fe) (Argentine Nacional B, 4 j)",
+   "day": "2026-12-02",
+   "kickoff": "2026-12-02T23:00Z",
+   "prio": 10,
+   "live_score": "1-0",
+   "minute": "FT"
+  },
+  {
+   "league": "Argentine Nacional B",
+   "home": "Deportivo Madryn",
+   "away": "Atlanta",
+   "status": "finished",
+   "conf": 81,
+   "victoire": "Serré : Nul ou Deportivo Madryn",
+   "score_exact": "0-0 (18%) · 1-0 (18%)",
+   "double_chance": "1X 81%",
+   "corner": "N/D",
+   "over": "Under 2.5 74%",
+   "btts": "BTTS NON 69%",
+   "analyse": "Resultat 2-1 | 1X2 OK | DC OK | O/U RATE | BTTS RATE | Score RATE | pronostic fige avant match",
+   "contexte": "Face-à-face (7 confrontations) : Deportivo Madryn 2V · 3N · Atlanta 2V (scores : 1-1 x3, 0-1 x2, 4-1)  ||  Deportivo Madryn : repos 4 j | prochains : Atlanta (Argentine Nacional B, 4 j)  ||  Atlanta : repos 5 j | prochains : Deportivo Madryn (Argentine Nacional B, 4 j)",
+   "day": "2026-12-02",
+   "kickoff": "2026-12-02T23:00Z",
+   "prio": 10,
+   "live_score": "2-1",
+   "minute": "FT"
   },
   {
    "league": "Liga Bolivie",
@@ -4505,66 +4525,6 @@
    "kickoff": "2026-12-01T23:20Z",
    "prio": 12,
    "live_score": "4-1",
-   "minute": "FT"
-  },
-  {
-   "league": "Concacaf W Championship",
-   "home": "Canada",
-   "away": "Mexico",
-   "status": "finished",
-   "conf": 69,
-   "victoire": "Victoire Canada",
-   "score_exact": "2-1 (10%) · 3-1 (7%)",
-   "double_chance": "1X 88%",
-   "corner": "N/D",
-   "over": "Over 2.5 59%",
-   "btts": "BTTS OUI 50%",
-   "analyse": "Resultat 1-0 | 1X2 OK | DC OK | O/U RATE | BTTS RATE | Score RATE | pronostic fige avant match",
-   "contexte": "Canada : repos 15 j  ||  Mexico : repos 14 j",
-   "day": "2026-12-01",
-   "kickoff": "2026-12-01T22:00Z",
-   "prio": 13,
-   "live_score": "1-0",
-   "minute": "FT"
-  },
-  {
-   "league": "Liga Bolivie",
-   "home": "Real Tomayapo",
-   "away": "Guabirá",
-   "status": "finished",
-   "conf": 81,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "1-2 (9%) · 2-1 (9%)",
-   "double_chance": "12 81%",
-   "corner": "N/D",
-   "over": "Over 2.5 50%",
-   "btts": "BTTS OUI 50%",
-   "analyse": "Resultat 0-0 | 1X2 RATE | DC RATE | O/U RATE | BTTS RATE | Score RATE | pronostic fige avant match",
-   "contexte": "Face-à-face (8 confrontations) : Real Tomayapo 3V · 0N · Guabirá 5V (scores : 1-2 x2, 0-1 x2, 2-0)  ||  Real Tomayapo : repos 4 j | prochains : Real Oruro (Liga Bolivie, 4 j)  ||  Guabirá : repos 3 j | prochains : ABB (Liga Bolivie, 5 j)",
-   "day": "2026-12-01",
-   "kickoff": "2026-12-01T21:15Z",
-   "prio": 12,
-   "live_score": "0-0",
-   "minute": "FT"
-  },
-  {
-   "league": "Premier League",
-   "home": "Coventry City",
-   "away": "Ipswich Town",
-   "status": "finished",
-   "conf": 78,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "2-1 (8%) · 1-2 (7%)",
-   "double_chance": "12 78%",
-   "corner": "N/D",
-   "over": "Over 2.5 70%",
-   "btts": "BTTS OUI 69%",
-   "analyse": "Resultat 2-0 | 1X2 OK | DC OK | O/U RATE | BTTS RATE | Score RATE | pronostic fige avant match",
-   "contexte": "Coventry City : 16e/20 (12 pts en 12 m.) | repos 3 j | prochains : Manchester United (Premier League, 4 j), Aston Villa (Premier League, 12 j)  ||  Ipswich Town : 15e/20 (12 pts en 12 m.) | repos 3 j | prochains : Leeds United (Premier League, 4 j), Newcastle United (Premier League, 11 j)",
-   "day": "2026-12-01",
-   "kickoff": "2026-12-01T20:00Z",
-   "prio": 3,
-   "live_score": "2-0",
    "minute": "FT"
   }
  ]
