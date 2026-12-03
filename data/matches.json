@@ -1,18 +1,18 @@
 {
- "date": "2026-12-03 19:30 UTC",
+ "date": "2026-12-03 19:39 UTC",
  "version": "V17",
- "ts": "2026-12-03T19:30:58.424950+00:00",
+ "ts": "2026-12-03T19:39:21.300050+00:00",
  "stats": {
-  "n": 815,
-  "n_avant": 377,
+  "n": 816,
+  "n_avant": 378,
   "dc": 77,
   "over": 57,
-  "btts": 55,
+  "btts": 56,
   "score": 19,
   "1x2": 58,
   "n_fav": 403,
   "serre": 74,
-  "n_serre": 412,
+  "n_serre": 413,
   "base_dom": 46,
   "n_euro": 21,
   "dc_euro": 86,
@@ -29,12 +29,12 @@
   "Matchs ignorés car illisibles : 0",
   "Matchs sans données masqués (remplacés par d'autres) : 57",
   "Matchs africains affichés (à venir / live) : 5",
-  "Matchs ajoutés par le filet « tous les matchs ESPN » : 83",
+  "Matchs ajoutés par le filet « tous les matchs ESPN » : 82",
   "Cartes à venir affichées : 40 (jours : 2026-12-03, 2026-12-04, 2026-12-05)",
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:700~e:401879222\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 9 s"
+  "Durée du run : 8 s"
  ],
  "tickets": [
   {
@@ -2745,27 +2745,7 @@
    "kickoff": "2026-12-03T19:00Z",
    "prio": 12,
    "live_score": "1-0",
-   "minute": "30'"
-  },
-  {
-   "league": "Dutch KNVB Beker",
-   "home": "FC Emmen",
-   "away": "FC Utrecht",
-   "status": "live",
-   "conf": 79,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "1-2 (8%) · 2-1 (7%)",
-   "double_chance": "12 79%",
-   "corner": "N/D",
-   "over": "Over 2.5 71%",
-   "btts": "BTTS OUI 71%",
-   "analyse": "2026-12-03 | Buts attendus FC Emmen 1.7 - FC Utrecht 2.0 | 1/N/2 : 34/21/44% | base sur 14 et 12 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "FC Emmen : repos 13 j | prochains : Heracles Almelo (Dutch Keuken Kampioen Divisie, 3 j), Jong PSV (Dutch Keuken Kampioen Divisie, 8 j), Helmond Sport (Dutch Keuken Kampioen Divisie, 11 j)  ||  FC Utrecht : 10e/18 (15 pts en 12 m.) | repos 4 j | prochains : Ajax Amsterdam (Eredivisie, 3 j), Fortuna Sittard (Eredivisie, 9 j)",
-   "day": "2026-12-03",
-   "kickoff": "2026-12-03T17:45Z",
-   "prio": 13,
-   "live_score": "2-5",
-   "minute": "88'"
+   "minute": "38'"
   },
   {
    "league": "Dutch KNVB Beker",
@@ -2784,8 +2764,8 @@
    "day": "2026-12-03",
    "kickoff": "2026-12-03T19:00Z",
    "prio": 13,
-   "live_score": "1-0",
-   "minute": "31'"
+   "live_score": "1-1",
+   "minute": "39'"
   },
   {
    "league": "Premier League",
@@ -3506,6 +3486,26 @@
    "day": "2026-12-04",
    "kickoff": "2026-12-04T00:00Z",
    "prio": 12
+  },
+  {
+   "league": "Dutch KNVB Beker",
+   "home": "FC Emmen",
+   "away": "FC Utrecht",
+   "status": "finished",
+   "conf": 79,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "1-2 (8%) · 2-1 (7%)",
+   "double_chance": "12 79%",
+   "corner": "N/D",
+   "over": "Over 2.5 71%",
+   "btts": "BTTS OUI 71%",
+   "analyse": "Resultat 2-5 | 1X2 OK | DC OK | O/U OK | BTTS OK | Score RATE | pronostic fige avant match",
+   "contexte": "FC Emmen : repos 13 j | prochains : Heracles Almelo (Dutch Keuken Kampioen Divisie, 3 j), Jong PSV (Dutch Keuken Kampioen Divisie, 8 j), Helmond Sport (Dutch Keuken Kampioen Divisie, 11 j)  ||  FC Utrecht : 10e/18 (15 pts en 12 m.) | repos 4 j | prochains : Ajax Amsterdam (Eredivisie, 3 j), Fortuna Sittard (Eredivisie, 9 j)",
+   "day": "2026-12-03",
+   "kickoff": "2026-12-03T17:45Z",
+   "prio": 13,
+   "live_score": "2-5",
+   "minute": "FT"
   },
   {
    "league": "Saudi Pro League",
@@ -4285,26 +4285,6 @@
    "kickoff": "2026-12-02T20:15Z",
    "prio": 3,
    "live_score": "2-1",
-   "minute": "FT"
-  },
-  {
-   "league": "Dutch KNVB Beker",
-   "home": "Fortuna Sittard",
-   "away": "FC Twente",
-   "status": "finished",
-   "conf": 52,
-   "victoire": "Victoire FC Twente",
-   "score_exact": "0-1 (13%) · 0-2 (10%)",
-   "double_chance": "X2 78%",
-   "corner": "N/D",
-   "over": "Under 2.5 56%",
-   "btts": "BTTS NON 53%",
-   "analyse": "Resultat 1-0 | 1X2 RATE | DC RATE | O/U OK | BTTS OK | Score RATE | pronostic fige avant match",
-   "contexte": "Fortuna Sittard : 8e/18 (19 pts en 12 m.) | repos 3 j | prochains : PEC Zwolle (Eredivisie, 3 j), FC Utrecht (Eredivisie, 10 j)  ||  FC Twente : 2e/18 (27 pts en 12 m.) | repos 3 j | prochains : Go Ahead Eagles (Eredivisie, 4 j), AGF (Conference League, 8 j)",
-   "day": "2026-12-02",
-   "kickoff": "2026-12-02T20:00Z",
-   "prio": 13,
-   "live_score": "1-0",
    "minute": "FT"
   }
  ]
