@@ -1,7 +1,7 @@
 {
- "date": "2026-12-03 01:38 UTC",
+ "date": "2026-12-03 01:46 UTC",
  "version": "V17",
- "ts": "2026-12-03T01:38:02.054553+00:00",
+ "ts": "2026-12-03T01:46:31.428721+00:00",
  "stats": {
   "n": 792,
   "n_avant": 355,
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:700~e:401879222\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 6 s"
+  "Durée du run : 15 s"
  ],
  "tickets": [
   {
@@ -2745,7 +2745,27 @@
    "kickoff": "2026-12-03T00:00Z",
    "prio": 9,
    "live_score": "1-1",
-   "minute": "68'"
+   "minute": "76'"
+  },
+  {
+   "league": "MLS",
+   "home": "St. Louis CITY SC",
+   "away": "LAFC",
+   "status": "live",
+   "conf": 78,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "1-2 (9%) · 2-1 (7%)",
+   "double_chance": "12 78%",
+   "corner": "N/D",
+   "over": "Over 2.5 66%",
+   "btts": "BTTS OUI 66%",
+   "analyse": "2026-12-03 | Buts attendus St. Louis CITY SC 2.1 - LAFC 1.4 | 1/N/2 : 42/22/35% | base sur 17 et 16 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (8 confrontations) : St. Louis CITY SC 1V · 2N · LAFC 5V (scores : 0-3 x2, 0-2 x2, 0-0)  ||  St. Louis CITY SC : repos 4 j  ||  LAFC : repos 4 j",
+   "day": "2026-12-03",
+   "kickoff": "2026-12-03T01:30Z",
+   "prio": 9,
+   "live_score": "0-0",
+   "minute": "6'"
   },
   {
    "league": "Brasileirao",
@@ -2765,7 +2785,7 @@
    "kickoff": "2026-12-03T00:30Z",
    "prio": 9,
    "live_score": "1-1",
-   "minute": "HT"
+   "minute": "50'"
   },
   {
    "league": "Brasileirao",
@@ -2785,7 +2805,7 @@
    "kickoff": "2026-12-03T00:30Z",
    "prio": 9,
    "live_score": "1-1",
-   "minute": "HT"
+   "minute": "50'"
   },
   {
    "league": "Brasileirao",
@@ -2805,7 +2825,7 @@
    "kickoff": "2026-12-03T00:30Z",
    "prio": 9,
    "live_score": "0-1",
-   "minute": "HT"
+   "minute": "50'"
   },
   {
    "league": "Brasileirao",
@@ -2825,7 +2845,7 @@
    "kickoff": "2026-12-03T00:30Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "47'"
+   "minute": "55'"
   },
   {
    "league": "Brasileirao",
@@ -2845,7 +2865,7 @@
    "kickoff": "2026-12-03T00:30Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "HT"
+   "minute": "50'"
   },
   {
    "league": "Brasileirao",
@@ -2865,7 +2885,7 @@
    "kickoff": "2026-12-03T00:30Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "HT"
+   "minute": "50'"
   },
   {
    "league": "Brasileirao",
@@ -2885,7 +2905,7 @@
    "kickoff": "2026-12-03T00:30Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "HT"
+   "minute": "50'"
   },
   {
    "league": "Brasileirao",
@@ -2905,7 +2925,7 @@
    "kickoff": "2026-12-03T00:30Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "HT"
+   "minute": "50'"
   },
   {
    "league": "Brasileirao",
@@ -2925,7 +2945,7 @@
    "kickoff": "2026-12-03T00:30Z",
    "prio": 9,
    "live_score": "3-0",
-   "minute": "HT"
+   "minute": "50'"
   },
   {
    "league": "Brasileirao",
@@ -2945,7 +2965,7 @@
    "kickoff": "2026-12-03T00:30Z",
    "prio": 9,
    "live_score": "2-0",
-   "minute": "HT"
+   "minute": "50'"
   },
   {
    "league": "Honduran Liga Nacional",
@@ -2964,8 +2984,8 @@
    "day": "2026-12-03",
    "kickoff": "2026-12-03T01:00Z",
    "prio": 9,
-   "live_score": "0-0",
-   "minute": "37'"
+   "live_score": "1-0",
+   "minute": "45'+1'"
   },
   {
    "league": "Liga Colombia",
@@ -2984,8 +3004,8 @@
    "day": "2026-12-03",
    "kickoff": "2026-12-03T01:30Z",
    "prio": 12,
-   "live_score": "0-0",
-   "minute": "8'"
+   "live_score": "0-1",
+   "minute": "16'"
   },
   {
    "league": "Liga Bolivie",
@@ -3005,7 +3025,7 @@
    "kickoff": "2026-12-03T00:30Z",
    "prio": 12,
    "live_score": "0-1",
-   "minute": "49'"
+   "minute": "57'"
   },
   {
    "league": "Premier League",
@@ -3024,24 +3044,6 @@
    "day": "2026-12-03",
    "kickoff": "2026-12-03T20:00Z",
    "prio": 3
-  },
-  {
-   "league": "MLS",
-   "home": "St. Louis CITY SC",
-   "away": "LAFC",
-   "status": "today",
-   "conf": 78,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "1-2 (9%) · 2-1 (7%)",
-   "double_chance": "12 78%",
-   "corner": "N/D",
-   "over": "Over 2.5 66%",
-   "btts": "BTTS OUI 66%",
-   "analyse": "2026-12-03 | Buts attendus St. Louis CITY SC 2.1 - LAFC 1.4 | 1/N/2 : 42/22/35% | base sur 17 et 16 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (8 confrontations) : St. Louis CITY SC 1V · 2N · LAFC 5V (scores : 0-3 x2, 0-2 x2, 0-0)  ||  St. Louis CITY SC : repos 4 j  ||  LAFC : repos 4 j",
-   "day": "2026-12-03",
-   "kickoff": "2026-12-03T01:30Z",
-   "prio": 9
   },
   {
    "league": "Guatemalan Liga Nacional",
@@ -3723,6 +3725,24 @@
    "btts": "BTTS NON 54%",
    "analyse": "2026-12-04 | Buts attendus Montpellier 1.5 - Nantes 0.9 | 1/N/2 : 50/26/23% | base sur 11 et 11 matchs joues | modele Poisson, aucun aleatoire",
    "contexte": "Montpellier : 3e/18 (20 pts en 11 m.) | repos 6 j | prochains : Sochaux (Ligue 2, 10 j)  ||  Nantes : 9e/18 (15 pts en 11 m.) | repos 5 j | prochains : Annecy (Ligue 2, 7 j)",
+   "day": "2026-12-04",
+   "kickoff": "2026-12-04T19:00Z",
+   "prio": 9
+  },
+  {
+   "league": "Eredivisie",
+   "home": "Telstar",
+   "away": "FC Groningen",
+   "status": "today",
+   "conf": 80,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "1-2 (8%) · 2-1 (6%)",
+   "double_chance": "12 80%",
+   "corner": "N/D",
+   "over": "Over 2.5 78%",
+   "btts": "BTTS OUI 76%",
+   "analyse": "2026-12-04 | Buts attendus Telstar 1.8 - FC Groningen 2.3 | 1/N/2 : 31/20/49% | base sur 12 et 12 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (2 confrontations) : Telstar 0V · 0N · FC Groningen 2V (scores : 0-2 x2) - trop peu pour influer  ||  Telstar : 17e/18 (7 pts en 12 m.) | repos 6 j | prochains : PSV Eindhoven (Eredivisie, 9 j)  ||  FC Groningen : 14e/18 (10 pts en 12 m.) | repos 7 j | prochains : Feyenoord Rotterdam (Eredivisie, 9 j)",
    "day": "2026-12-04",
    "kickoff": "2026-12-04T19:00Z",
    "prio": 9
