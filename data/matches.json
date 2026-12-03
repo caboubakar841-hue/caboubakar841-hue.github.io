@@ -1,31 +1,31 @@
 {
- "date": "2026-12-03 03:26 UTC",
+ "date": "2026-12-03 03:35 UTC",
  "version": "V17",
- "ts": "2026-12-03T03:26:53.703809+00:00",
+ "ts": "2026-12-03T03:35:17.364266+00:00",
  "stats": {
-  "n": 804,
-  "n_avant": 367,
+  "n": 806,
+  "n_avant": 369,
   "dc": 77,
   "over": 56,
   "btts": 56,
   "score": 19,
   "1x2": 58,
-  "n_fav": 400,
+  "n_fav": 401,
   "serre": 73,
-  "n_serre": 404,
+  "n_serre": 405,
   "base_dom": 46,
   "n_euro": 21,
   "dc_euro": 86,
-  "n_ctx": 258,
+  "n_ctx": 260,
   "brier_ctx": 0.62,
   "brier_base": 0.623,
-  "n_h2h": 229,
-  "brier_h2h": 0.611,
-  "brier_noh2h": 0.616
+  "n_h2h": 231,
+  "brier_h2h": 0.612,
+  "brier_noh2h": 0.615
  },
  "diag": [
   "Compétitions suivies : 90 dont 14 découvertes automatiquement",
-  "Matchs trouvés aujourd'hui par compétition : afc.cup 6, esp.copa_del_rey 6, gua.1 2, usa.1 2, eng.1 1, par.1 1, bol.1 1, uru.1 1, ita.coppa_italia 1, mex.1 1, col.1 1",
+  "Matchs trouvés aujourd'hui par compétition : afc.cup 6, esp.copa_del_rey 6, gua.1 2, eng.1 1, par.1 1, bol.1 1, uru.1 1, ita.coppa_italia 1, usa.1 1, mex.1 1",
   "Matchs ignorés car illisibles : 0",
   "Matchs sans données masqués (remplacés par d'autres) : 58",
   "Matchs africains affichés (à venir / live) : 5",
@@ -67,8 +67,8 @@
        "pick": "Over 1.5 buts",
        "code": "O15",
        "p": 73,
-       "ok": null,
-       "score": null
+       "ok": true,
+       "score": "1-1"
       },
       {
        "id": "401912732",
@@ -2729,26 +2729,6 @@
  "matches": [
   {
    "league": "MLS",
-   "home": "St. Louis CITY SC",
-   "away": "LAFC",
-   "status": "live",
-   "conf": 78,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "1-2 (9%) · 2-1 (7%)",
-   "double_chance": "12 78%",
-   "corner": "N/D",
-   "over": "Over 2.5 66%",
-   "btts": "BTTS OUI 66%",
-   "analyse": "2026-12-03 | Buts attendus St. Louis CITY SC 2.1 - LAFC 1.4 | 1/N/2 : 42/22/35% | base sur 17 et 16 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (8 confrontations) : St. Louis CITY SC 1V · 2N · LAFC 5V (scores : 0-3 x2, 0-2 x2, 0-0)  ||  St. Louis CITY SC : repos 4 j  ||  LAFC : repos 4 j",
-   "day": "2026-12-03",
-   "kickoff": "2026-12-03T01:30Z",
-   "prio": 9,
-   "live_score": "1-0",
-   "minute": "89'"
-  },
-  {
-   "league": "MLS",
    "home": "San Jose Earthquakes",
    "away": "Houston Dynamo FC",
    "status": "live",
@@ -2765,7 +2745,7 @@
    "kickoff": "2026-12-03T03:00Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "11'"
+   "minute": "20'"
   },
   {
    "league": "Guatemalan Liga Nacional",
@@ -2785,7 +2765,7 @@
    "kickoff": "2026-12-03T02:00Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "63'"
+   "minute": "71'"
   },
   {
    "league": "Liga MX",
@@ -2805,27 +2785,7 @@
    "kickoff": "2026-12-03T02:00Z",
    "prio": 12,
    "live_score": "2-0",
-   "minute": "65'"
-  },
-  {
-   "league": "Liga Colombia",
-   "home": "Atlético Nacional",
-   "away": "Independiente Santa Fe",
-   "status": "live",
-   "conf": 52,
-   "victoire": "Victoire Atlético Nacional",
-   "score_exact": "2-1 (10%) · 1-0 (12%)",
-   "double_chance": "1X 78%",
-   "corner": "N/D",
-   "over": "Under 2.5 52%",
-   "btts": "BTTS OUI 51%",
-   "analyse": "2026-12-03 | Buts attendus Atlético Nacional 1.5 - Independiente Santa Fe 1.1 | 1/N/2 : 52/25/22% | base sur 20 et 19 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (8 confrontations) : Atlético Nacional 5V · 2N · Independiente Santa Fe 1V (scores : 2-1 x2, 5-0, 3-0)  ||  Atlético Nacional : repos 4 j | prochains : Independiente Medellín (Liga Colombia, 4 j)  ||  Independiente Santa Fe : repos 4 j | prochains : Once Caldas (Liga Colombia, 4 j)",
-   "day": "2026-12-03",
-   "kickoff": "2026-12-03T01:30Z",
-   "prio": 12,
-   "live_score": "1-1",
-   "minute": "90'+8'"
+   "minute": "73'"
   },
   {
    "league": "Premier League",
@@ -3546,6 +3506,46 @@
    "day": "2026-12-04",
    "kickoff": "2026-12-04T20:15Z",
    "prio": 9
+  },
+  {
+   "league": "MLS",
+   "home": "St. Louis CITY SC",
+   "away": "LAFC",
+   "status": "finished",
+   "conf": 78,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "1-2 (9%) · 2-1 (7%)",
+   "double_chance": "12 78%",
+   "corner": "N/D",
+   "over": "Over 2.5 66%",
+   "btts": "BTTS OUI 66%",
+   "analyse": "Resultat 1-0 | 1X2 OK | DC OK | O/U RATE | BTTS RATE | Score RATE | pronostic fige avant match",
+   "contexte": "Face-à-face (8 confrontations) : St. Louis CITY SC 1V · 2N · LAFC 5V (scores : 0-3 x2, 0-2 x2, 0-0)  ||  St. Louis CITY SC : repos 4 j  ||  LAFC : repos 4 j",
+   "day": "2026-12-03",
+   "kickoff": "2026-12-03T01:30Z",
+   "prio": 9,
+   "live_score": "1-0",
+   "minute": "FT"
+  },
+  {
+   "league": "Liga Colombia",
+   "home": "Atlético Nacional",
+   "away": "Independiente Santa Fe",
+   "status": "finished",
+   "conf": 52,
+   "victoire": "Victoire Atlético Nacional",
+   "score_exact": "2-1 (10%) · 1-0 (12%)",
+   "double_chance": "1X 78%",
+   "corner": "N/D",
+   "over": "Under 2.5 52%",
+   "btts": "BTTS OUI 51%",
+   "analyse": "Resultat 1-1 | 1X2 RATE | DC OK | O/U OK | BTTS OK | Score RATE | pronostic fige avant match",
+   "contexte": "Face-à-face (8 confrontations) : Atlético Nacional 5V · 2N · Independiente Santa Fe 1V (scores : 2-1 x2, 5-0, 3-0)  ||  Atlético Nacional : repos 4 j | prochains : Independiente Medellín (Liga Colombia, 4 j)  ||  Independiente Santa Fe : repos 4 j | prochains : Once Caldas (Liga Colombia, 4 j)",
+   "day": "2026-12-03",
+   "kickoff": "2026-12-03T01:30Z",
+   "prio": 12,
+   "live_score": "1-1",
+   "minute": "FT"
   },
   {
    "league": "Honduran Liga Nacional",
@@ -4305,46 +4305,6 @@
    "kickoff": "2026-12-02T19:00Z",
    "prio": 12,
    "live_score": "6-0",
-   "minute": "FT"
-  },
-  {
-   "league": "Dutch KNVB Beker",
-   "home": "FC Eindhoven",
-   "away": "Quick Boys",
-   "status": "finished",
-   "conf": 77,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "2-1 (9%) · 1-2 (8%)",
-   "double_chance": "12 77%",
-   "corner": "N/D",
-   "over": "Over 2.5 62%",
-   "btts": "BTTS OUI 64%",
-   "analyse": "Resultat 2-0 | 1X2 OK | DC OK | O/U RATE | BTTS RATE | Score RATE | pronostic fige avant match",
-   "contexte": "⚠️ Peu ou pas de données pour : Quick Boys (estimation neutre, très incertaine). FC Eindhoven : repos 11 j | prochains : Roda JC Kerkrade (Dutch Keuken Kampioen Divisie, 4 j), TOP Oss (Dutch Keuken Kampioen Divisie, 9 j), FC Volendam (Dutch Keuken Kampioen Divisie, 12 j)  ||  Quick Boys",
-   "day": "2026-12-02",
-   "kickoff": "2026-12-02T19:00Z",
-   "prio": 13,
-   "live_score": "2-0",
-   "minute": "FT"
-  },
-  {
-   "league": "La Liga",
-   "home": "Real Sociedad",
-   "away": "Real Madrid",
-   "status": "finished",
-   "conf": 72,
-   "victoire": "Victoire Real Madrid",
-   "score_exact": "1-2 (10%) · 1-3 (8%)",
-   "double_chance": "12 88%",
-   "corner": "N/D",
-   "over": "Over 2.5 77%",
-   "btts": "BTTS OUI 66%",
-   "analyse": "Resultat 0-4 | 1X2 OK | DC OK | O/U OK | BTTS RATE | Score RATE | pronostic fige avant match",
-   "contexte": "Face-à-face (8 confrontations) : Real Sociedad 1V · 0N · Real Madrid 7V (scores : 1-2 x2, 0-2 x2, 1-4 x2)  ||  Real Sociedad : 5e/20 (22 pts en 14 m.) | repos 3 j | prochains : Villarreal (La Liga, 3 j), Torreense (Ligue Europa, 8 j), Getafe (La Liga, 11 j)  ||  Real Madrid : 3e/20 (33 pts en 14 m.) | repos 4 j | prochains : Athletic Club (La Liga, 4 j), Arsenal (Ligue des champions, 7 j), Osasuna (La Liga, 11 j)",
-   "day": "2026-12-02",
-   "kickoff": "2026-12-02T18:00Z",
-   "prio": 3,
-   "live_score": "0-4",
    "minute": "FT"
   }
  ]
