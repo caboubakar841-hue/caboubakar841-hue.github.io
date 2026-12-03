@@ -1,7 +1,7 @@
 {
- "date": "2026-12-03 19:14 UTC",
+ "date": "2026-12-03 19:22 UTC",
  "version": "V17",
- "ts": "2026-12-03T19:14:20.094337+00:00",
+ "ts": "2026-12-03T19:22:39.309899+00:00",
  "stats": {
   "n": 815,
   "n_avant": 377,
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:700~e:401879222\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 3 s"
+  "Durée du run : 4 s"
  ],
  "tickets": [
   {
@@ -2745,7 +2745,7 @@
    "kickoff": "2026-12-03T19:00Z",
    "prio": 12,
    "live_score": "0-0",
-   "minute": "14'"
+   "minute": "22'"
   },
   {
    "league": "Dutch KNVB Beker",
@@ -2764,8 +2764,8 @@
    "day": "2026-12-03",
    "kickoff": "2026-12-03T17:45Z",
    "prio": 13,
-   "live_score": "2-4",
-   "minute": "71'"
+   "live_score": "2-5",
+   "minute": "80'"
   },
   {
    "league": "Dutch KNVB Beker",
@@ -2785,7 +2785,7 @@
    "kickoff": "2026-12-03T19:00Z",
    "prio": 13,
    "live_score": "0-0",
-   "minute": "15'"
+   "minute": "23'"
   },
   {
    "league": "Saudi Pro League",
@@ -2805,7 +2805,7 @@
    "kickoff": "2026-12-03T17:30Z",
    "prio": 13,
    "live_score": "3-0",
-   "minute": "85'"
+   "minute": "90'+3'"
   },
   {
    "league": "Premier League",
