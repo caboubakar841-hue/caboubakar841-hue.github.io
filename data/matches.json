@@ -1,7 +1,7 @@
 {
- "date": "2026-12-04 14:45 UTC",
+ "date": "2026-12-04 14:54 UTC",
  "version": "V17",
- "ts": "2026-12-04T14:45:59.953042+00:00",
+ "ts": "2026-12-04T14:54:23.794666+00:00",
  "stats": {
   "n": 813,
   "n_avant": 311,
@@ -29,12 +29,12 @@
   "Matchs ignorés car illisibles : 0",
   "Matchs sans données masqués (remplacés par d'autres) : 66",
   "Matchs africains affichés (à venir / live) : 7",
-  "Matchs ajoutés par le filet « tous les matchs ESPN » : 78",
+  "Matchs ajoutés par le filet « tous les matchs ESPN » : 77",
   "Cartes à venir affichées : 40 (jours : 2026-12-04, 2026-12-05, 2026-12-06)",
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:700~e:401878749\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 3 s"
+  "Durée du run : 5 s"
  ],
  "tickets": [
   {
@@ -2745,27 +2745,7 @@
    "kickoff": "2026-12-04T14:00Z",
    "prio": 9,
    "live_score": "0-1",
-   "minute": "45'"
-  },
-  {
-   "league": "Saudi Pro League",
-   "home": "Al Khaleej",
-   "away": "Al Ittihad",
-   "status": "live",
-   "conf": 76,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "1-2 (8%) · 2-1 (8%)",
-   "double_chance": "12 76%",
-   "corner": "N/D",
-   "over": "Over 2.5 61%",
-   "btts": "BTTS OUI 63%",
-   "analyse": "2026-12-04 | Buts attendus Al Khaleej 1.6 - Al Ittihad 1.6 | 1/N/2 : 37/24/39% | base sur 0 et 5 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "⚠️ Peu ou pas de données pour : Al Khaleej (estimation neutre, très incertaine). Al Khaleej  ||  Al Ittihad : repos 11 j | prochains : Al Wasl (AFC Champions League, 3 j)",
-   "day": "2026-12-04",
-   "kickoff": "2026-12-04T12:55Z",
-   "prio": 13,
-   "live_score": "2-2",
-   "minute": "90'+1'"
+   "minute": "HT"
   },
   {
    "league": "Women's International Friendly",
@@ -3486,6 +3466,26 @@
    "day": "2026-12-05",
    "kickoff": "2026-12-05T17:00Z",
    "prio": -1
+  },
+  {
+   "league": "Saudi Pro League",
+   "home": "Al Khaleej",
+   "away": "Al Ittihad",
+   "status": "finished",
+   "conf": 76,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "1-2 (8%) · 2-1 (8%)",
+   "double_chance": "12 76%",
+   "corner": "N/D",
+   "over": "Over 2.5 61%",
+   "btts": "BTTS OUI 63%",
+   "analyse": "Resultat 2-2 | 1X2 RATE | DC RATE | O/U OK | BTTS OK | Score RATE | pronostic fige avant match",
+   "contexte": "⚠️ Peu ou pas de données pour : Al Khaleej (estimation neutre, très incertaine). Al Khaleej  ||  Al Ittihad : repos 11 j | prochains : Al Wasl (AFC Champions League, 3 j)",
+   "day": "2026-12-04",
+   "kickoff": "2026-12-04T12:55Z",
+   "prio": 13,
+   "live_score": "2-2",
+   "minute": "FT"
   },
   {
    "league": "Women's International Friendly",
@@ -4265,26 +4265,6 @@
    "kickoff": "2026-12-03T00:30Z",
    "prio": 9,
    "live_score": "0-3",
-   "minute": "FT"
-  },
-  {
-   "league": "Brasileirao",
-   "home": "Santos",
-   "away": "Botafogo",
-   "status": "finished",
-   "conf": 58,
-   "victoire": "Victoire Santos",
-   "score_exact": "3-0 (8%) · 4-0 (4%)",
-   "double_chance": "1X 81%",
-   "corner": "N/D",
-   "over": "Over 2.5 53%",
-   "btts": "BTTS NON 51%",
-   "analyse": "Resultat 4-0 | 1X2 OK | DC OK | O/U OK | BTTS OK | Score OK | pronostic fige avant match",
-   "contexte": "Face-à-face (7 confrontations) : Santos 1V · 3N · Botafogo 3V (scores : 2-2 x2, 2-0, 0-3)  ||  Santos : repos 3 j  ||  Botafogo : repos 4 j",
-   "day": "2026-12-03",
-   "kickoff": "2026-12-03T00:30Z",
-   "prio": 9,
-   "live_score": "4-0",
    "minute": "FT"
   }
  ]
