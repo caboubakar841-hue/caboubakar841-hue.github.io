@@ -1,7 +1,7 @@
 {
- "date": "2026-12-04 12:48 UTC",
+ "date": "2026-12-04 12:56 UTC",
  "version": "V17",
- "ts": "2026-12-04T12:48:04.249542+00:00",
+ "ts": "2026-12-04T12:56:28.710687+00:00",
  "stats": {
   "n": 812,
   "n_avant": 311,
@@ -28,13 +28,13 @@
   "Matchs trouvés aujourd'hui par compétition : fra.2 6, ned.2 5, ger.2 2, par.1 2, eng.fa 2, ind.1 2, eng.2 1, esp.1 1, ita.1 1, ita.2 1, ger.1 1, fra.1 1",
   "Matchs ignorés car illisibles : 0",
   "Matchs sans données masqués (remplacés par d'autres) : 67",
-  "Matchs africains affichés (à venir / live) : 6",
+  "Matchs africains affichés (à venir / live) : 7",
   "Matchs ajoutés par le filet « tous les matchs ESPN » : 84",
   "Cartes à venir affichées : 40 (jours : 2026-12-04, 2026-12-05, 2026-12-06)",
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:700~e:401878749\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 8 s"
+  "Durée du run : 3 s"
  ],
  "tickets": [
   {
@@ -2745,7 +2745,27 @@
    "kickoff": "2026-12-04T11:35Z",
    "prio": -1,
    "live_score": "3-0",
-   "minute": "54'"
+   "minute": "63'"
+  },
+  {
+   "league": "Saudi Pro League",
+   "home": "Al Khaleej",
+   "away": "Al Ittihad",
+   "status": "live",
+   "conf": 76,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "1-2 (8%) · 2-1 (8%)",
+   "double_chance": "12 76%",
+   "corner": "N/D",
+   "over": "Over 2.5 61%",
+   "btts": "BTTS OUI 63%",
+   "analyse": "2026-12-04 | Buts attendus Al Khaleej 1.6 - Al Ittihad 1.6 | 1/N/2 : 37/24/39% | base sur 0 et 5 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "⚠️ Peu ou pas de données pour : Al Khaleej (estimation neutre, très incertaine). Al Khaleej  ||  Al Ittihad : repos 11 j | prochains : Al Wasl (AFC Champions League, 3 j)",
+   "day": "2026-12-04",
+   "kickoff": "2026-12-04T12:55Z",
+   "prio": 13,
+   "live_score": "0-0",
+   "minute": "1'"
   },
   {
    "league": "Women's International Friendly",
@@ -3415,24 +3435,6 @@
   },
   {
    "league": "Saudi Pro League",
-   "home": "Al Khaleej",
-   "away": "Al Ittihad",
-   "status": "today",
-   "conf": 76,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "1-2 (8%) · 2-1 (8%)",
-   "double_chance": "12 76%",
-   "corner": "N/D",
-   "over": "Over 2.5 61%",
-   "btts": "BTTS OUI 63%",
-   "analyse": "2026-12-04 | Buts attendus Al Khaleej 1.6 - Al Ittihad 1.6 | 1/N/2 : 37/24/39% | base sur 0 et 5 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "⚠️ Peu ou pas de données pour : Al Khaleej (estimation neutre, très incertaine). Al Khaleej  ||  Al Ittihad : repos 11 j | prochains : Al Wasl (AFC Champions League, 3 j)",
-   "day": "2026-12-04",
-   "kickoff": "2026-12-04T12:55Z",
-   "prio": 13
-  },
-  {
-   "league": "Saudi Pro League",
    "home": "Al Ahli",
    "away": "Al Faisaly",
    "status": "today",
@@ -3465,6 +3467,24 @@
    "contexte": "South Africa : repos 62 j  ||  Uzbekistan : repos 18 j",
    "day": "2026-12-05",
    "kickoff": "2026-12-05T17:00Z",
+   "prio": -1
+  },
+  {
+   "league": "Women's International Friendly",
+   "home": "France",
+   "away": "Morocco",
+   "status": "today",
+   "conf": 52,
+   "victoire": "Victoire France",
+   "score_exact": "2-1 (10%) · 3-1 (6%)",
+   "double_chance": "12 76%",
+   "corner": "N/D",
+   "over": "Over 2.5 54%",
+   "btts": "BTTS OUI 55%",
+   "analyse": "2026-12-05 | Buts attendus France 1.7 - Morocco 1.1 | 1/N/2 : 52/24/24% | base sur 6 et 1 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "France : repos 20 j  ||  Morocco : repos 62 j",
+   "day": "2026-12-05",
+   "kickoff": "2026-12-05T20:10Z",
    "prio": -1
   },
   {
