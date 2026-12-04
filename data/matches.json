@@ -1,31 +1,31 @@
 {
- "date": "2026-12-04 22:10 UTC",
+ "date": "2026-12-04 22:18 UTC",
  "version": "V17",
- "ts": "2026-12-04T22:10:31.364079+00:00",
+ "ts": "2026-12-04T22:18:51.216541+00:00",
  "stats": {
-  "n": 839,
-  "n_avant": 334,
+  "n": 840,
+  "n_avant": 335,
   "dc": 78,
   "over": 56,
   "btts": 56,
   "score": 19,
   "1x2": 57,
-  "n_fav": 421,
+  "n_fav": 422,
   "serre": 75,
   "n_serre": 418,
   "base_dom": 45,
   "n_euro": 21,
   "dc_euro": 86,
-  "n_ctx": 238,
-  "brier_ctx": 0.617,
-  "brier_base": 0.618,
+  "n_ctx": 239,
+  "brier_ctx": 0.615,
+  "brier_base": 0.616,
   "n_h2h": 212,
   "brier_h2h": 0.611,
   "brier_noh2h": 0.614
  },
  "diag": [
   "Compétitions suivies : 91 dont 15 découvertes automatiquement",
-  "Matchs trouvés aujourd'hui par compétition : par.1 2, por.1 1",
+  "Matchs trouvés aujourd'hui par compétition : par.1 2",
   "Matchs ignorés car illisibles : 0",
   "Matchs sans données masqués (remplacés par d'autres) : 66",
   "Matchs africains affichés (à venir / live) : 4",
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:700~e:401878749\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 4 s"
+  "Durée du run : 3 s"
  ],
  "tickets": [
   {
@@ -2728,26 +2728,6 @@
  ],
  "matches": [
   {
-   "league": "Liga Portugal",
-   "home": "Sporting CP",
-   "away": "Maritimo",
-   "status": "live",
-   "conf": 70,
-   "victoire": "Victoire Sporting CP",
-   "score_exact": "2-1 (10%) · 3-1 (8%)",
-   "double_chance": "1X 87%",
-   "corner": "N/D",
-   "over": "Over 2.5 65%",
-   "btts": "BTTS OUI 56%",
-   "analyse": "2026-12-04 | Buts attendus Sporting CP 2.4 - Maritimo 0.9 | 1/N/2 : 70/17/13% | base sur 10 et 9 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (2 confrontations) : Sporting CP 1V · 0N · Maritimo 1V (scores : 0-1, 2-1) - trop peu pour influer  ||  Sporting CP : 3e/18 (20 pts en 10 m.) | repos 5 j | match europeen proche : rotation possible | prochains : AS Roma (Ligue des champions, 4 j), Gil Vicente (Liga Portugal, 8 j)  ||  Maritimo : 17e/18 (2 pts en 9 m.) | repos 7 j | prochains : Rio Ave (Liga Portugal, 8 j)",
-   "day": "2026-12-04",
-   "kickoff": "2026-12-04T20:15Z",
-   "prio": 9,
-   "live_score": "3-2",
-   "minute": "89'"
-  },
-  {
    "league": "Primera Paraguay",
    "home": "Club Olimpia",
    "away": "Sportivo San Lorenzo",
@@ -2764,8 +2744,8 @@
    "day": "2026-12-04",
    "kickoff": "2026-12-04T20:30Z",
    "prio": 12,
-   "live_score": "1-1",
-   "minute": "81'"
+   "live_score": "2-1",
+   "minute": "90'"
   },
   {
    "league": "Women's International Friendly",
@@ -2805,7 +2785,7 @@
    "kickoff": "2026-12-04T22:00Z",
    "prio": 13,
    "live_score": "0-0",
-   "minute": "9'"
+   "minute": "17'"
   },
   {
    "league": "Primera Paraguay",
@@ -3526,6 +3506,26 @@
    "day": "2026-12-05",
    "kickoff": "2026-12-05T13:00Z",
    "prio": 9
+  },
+  {
+   "league": "Liga Portugal",
+   "home": "Sporting CP",
+   "away": "Maritimo",
+   "status": "finished",
+   "conf": 70,
+   "victoire": "Victoire Sporting CP",
+   "score_exact": "2-1 (10%) · 3-1 (8%)",
+   "double_chance": "1X 87%",
+   "corner": "N/D",
+   "over": "Over 2.5 65%",
+   "btts": "BTTS OUI 56%",
+   "analyse": "Resultat 3-2 | 1X2 OK | DC OK | O/U OK | BTTS OK | Score RATE | pronostic fige avant match",
+   "contexte": "Face-à-face (2 confrontations) : Sporting CP 1V · 0N · Maritimo 1V (scores : 0-1, 2-1) - trop peu pour influer  ||  Sporting CP : 3e/18 (20 pts en 10 m.) | repos 5 j | match europeen proche : rotation possible | prochains : AS Roma (Ligue des champions, 4 j), Gil Vicente (Liga Portugal, 8 j)  ||  Maritimo : 17e/18 (2 pts en 9 m.) | repos 7 j | prochains : Rio Ave (Liga Portugal, 8 j)",
+   "day": "2026-12-04",
+   "kickoff": "2026-12-04T20:15Z",
+   "prio": 9,
+   "live_score": "3-2",
+   "minute": "FT"
   },
   {
    "league": "Championship",
@@ -4305,26 +4305,6 @@
    "kickoff": "2026-12-04T03:00Z",
    "prio": 12,
    "live_score": "0-0",
-   "minute": "FT"
-  },
-  {
-   "league": "Honduran Liga Nacional",
-   "home": "CD Estrella Roja",
-   "away": "Real España",
-   "status": "finished",
-   "conf": 54,
-   "victoire": "Victoire CD Estrella Roja",
-   "score_exact": "2-1 (9%) · 3-1 (7%)",
-   "double_chance": "12 80%",
-   "corner": "N/D",
-   "over": "Over 2.5 71%",
-   "btts": "BTTS OUI 69%",
-   "analyse": "Resultat 2-1 | 1X2 OK | DC OK | O/U OK | BTTS OK | Score OK | pronostic fige avant match",
-   "contexte": "⚠️ Peu ou pas de données pour : CD Estrella Roja, Real España (estimation neutre, très incertaine). Face-à-face (1 confrontation) : CD Estrella Roja 0V · 0N · Real España 1V (scores : 0-1) - trop peu pour influer  ||  CD Estrella Roja : repos 5 j | prochains : Real España (Honduran Liga Nacional, 3 j)  ||  Real España : repos 5 j | prochains : CD Estrella Roja (Honduran Liga Nacional, 3 j)",
-   "day": "2026-12-04",
-   "kickoff": "2026-12-04T01:00Z",
-   "prio": 9,
-   "live_score": "2-1",
    "minute": "FT"
   }
  ]
