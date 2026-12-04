@@ -1,7 +1,7 @@
 {
- "date": "2026-12-04 16:26 UTC",
+ "date": "2026-12-04 16:34 UTC",
  "version": "V17",
- "ts": "2026-12-04T16:26:10.393900+00:00",
+ "ts": "2026-12-04T16:34:30.896349+00:00",
  "stats": {
   "n": 813,
   "n_avant": 311,
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:700~e:401878749\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 3 s"
+  "Durée du run : 4 s"
  ],
  "tickets": [
   {
@@ -2728,6 +2728,26 @@
  ],
  "matches": [
   {
+   "league": "Russian Premier League",
+   "home": "Dynamo Makhachkala",
+   "away": "Krylia Sovetov",
+   "status": "live",
+   "conf": 75,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "1-0 (18%) · 0-1 (13%)",
+   "double_chance": "12 75%",
+   "corner": "N/D",
+   "over": "Under 2.5 68%",
+   "btts": "BTTS NON 64%",
+   "analyse": "2026-12-04 | Buts attendus Dynamo Makhachkala 1.0 - Krylia Sovetov 0.9 | 1/N/2 : 44/25/31% | base sur 1 et 1 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "⚠️ Peu ou pas de données pour : Dynamo Makhachkala, Krylia Sovetov (estimation neutre, très incertaine). Face-à-face (5 confrontations) : Dynamo Makhachkala 4V · 0N · Krylia Sovetov 1V (scores : 1-0, 4-0, 2-0)  ||  Dynamo Makhachkala : repos 5 j  ||  Krylia Sovetov : repos 5 j",
+   "day": "2026-12-04",
+   "kickoff": "2026-12-04T16:30Z",
+   "prio": 9,
+   "live_score": "0-0",
+   "minute": "2'"
+  },
+  {
    "league": "Saudi Pro League",
    "home": "Al Ahli",
    "away": "Al Faisaly",
@@ -2745,7 +2765,7 @@
    "kickoff": "2026-12-04T15:15Z",
    "prio": 13,
    "live_score": "2-0",
-   "minute": "49'"
+   "minute": "57'"
   },
   {
    "league": "Women's International Friendly",
@@ -3126,24 +3146,6 @@
    "prio": 9
   },
   {
-   "league": "Russian Premier League",
-   "home": "Dynamo Makhachkala",
-   "away": "Krylia Sovetov",
-   "status": "today",
-   "conf": 75,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "1-0 (18%) · 0-1 (13%)",
-   "double_chance": "12 75%",
-   "corner": "N/D",
-   "over": "Under 2.5 68%",
-   "btts": "BTTS NON 64%",
-   "analyse": "2026-12-04 | Buts attendus Dynamo Makhachkala 1.0 - Krylia Sovetov 0.9 | 1/N/2 : 44/25/31% | base sur 1 et 1 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "⚠️ Peu ou pas de données pour : Dynamo Makhachkala, Krylia Sovetov (estimation neutre, très incertaine). Face-à-face (5 confrontations) : Dynamo Makhachkala 4V · 0N · Krylia Sovetov 1V (scores : 1-0, 4-0, 2-0)  ||  Dynamo Makhachkala : repos 5 j  ||  Krylia Sovetov : repos 5 j",
-   "day": "2026-12-04",
-   "kickoff": "2026-12-04T16:30Z",
-   "prio": 9
-  },
-  {
    "league": "South African Premiership",
    "home": "Marumo Gallants",
    "away": "Chippa United",
@@ -3465,6 +3467,24 @@
    "contexte": "Face-à-face (8 confrontations) : Chelsea 2V · 4N · Liverpool 2V (scores : 0-0 x2, 1-1 x2, 1-4)  ||  Chelsea : 9e/20 (19 pts en 13 m.) | repos 3 j | prochains : Manchester City (Premier League, 7 j)  ||  Liverpool : repos 2 j | match europeen proche : rotation possible | prochains : Peñarol (Liga Uruguay, 1 j), FC Porto (Ligue des champions, 4 j), Leeds United (Premier League, 7 j)",
    "day": "2026-12-05",
    "kickoff": "2026-12-05T12:30Z",
+   "prio": 3
+  },
+  {
+   "league": "La Liga",
+   "home": "Racing Santander",
+   "away": "Deportivo",
+   "status": "today",
+   "conf": 78,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "1-2 (8%) · 2-1 (8%)",
+   "double_chance": "12 78%",
+   "corner": "N/D",
+   "over": "Over 2.5 70%",
+   "btts": "BTTS OUI 70%",
+   "analyse": "2026-12-05 | Buts attendus Racing Santander 1.7 - Deportivo 1.8 | 1/N/2 : 37/22/41% | base sur 13 et 13 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Racing Santander : 8e/20 (19 pts en 13 m.) | repos 4 j | prochains : Real Betis (La Liga, 7 j)  ||  Deportivo : 12e/20 (14 pts en 13 m.) | repos 3 j | prochains : Athletic Club (La Liga, 8 j)",
+   "day": "2026-12-05",
+   "kickoff": "2026-12-05T13:00Z",
    "prio": 3
   },
   {
