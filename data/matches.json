@@ -1,16 +1,16 @@
 {
- "date": "2026-12-04 23:50 UTC",
+ "date": "2026-12-04 23:58 UTC",
  "version": "V17",
- "ts": "2026-12-04T23:50:14.088392+00:00",
+ "ts": "2026-12-04T23:58:42.847474+00:00",
  "stats": {
-  "n": 842,
+  "n": 843,
   "n_avant": 336,
   "dc": 78,
   "over": 56,
   "btts": 56,
   "score": 19,
   "1x2": 58,
-  "n_fav": 424,
+  "n_fav": 425,
   "serre": 75,
   "n_serre": 418,
   "base_dom": 46,
@@ -29,12 +29,12 @@
   "Matchs ignorés car illisibles : 0",
   "Matchs sans données masqués (remplacés par d'autres) : 66",
   "Matchs africains affichés (à venir / live) : 4",
-  "Matchs ajoutés par le filet « tous les matchs ESPN » : 62",
+  "Matchs ajoutés par le filet « tous les matchs ESPN » : 61",
   "Cartes à venir affichées : 40 (jours : 2026-12-05, 2026-12-06)",
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:700~e:401878749\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 6 s"
+  "Durée du run : 7 s"
  ],
  "tickets": [
   {
@@ -2748,26 +2748,6 @@
    "minute": "HT"
   },
   {
-   "league": "Women's International Friendly",
-   "home": "Argentina",
-   "away": "Uruguay",
-   "status": "live",
-   "conf": 57,
-   "victoire": "Victoire Argentina",
-   "score_exact": "2-1 (8%) · 3-1 (7%)",
-   "double_chance": "12 81%",
-   "corner": "N/D",
-   "over": "Over 2.5 79%",
-   "btts": "BTTS OUI 74%",
-   "analyse": "2026-12-04 | Buts attendus Argentina 2.5 - Uruguay 1.6 | 1/N/2 : 57/19/24% | base sur 5 et 5 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Argentina : repos 17 j  ||  Uruguay : repos 17 j",
-   "day": "2026-12-04",
-   "kickoff": "2026-12-04T22:00Z",
-   "prio": 13,
-   "live_score": "2-1",
-   "minute": "90'+1'"
-  },
-  {
    "league": "FIFA Women's World Cup Qualifying - Playoff Tournament",
    "home": "South Africa",
    "away": "Uzbekistan",
@@ -3486,6 +3466,26 @@
    "day": "2026-12-05",
    "kickoff": "2026-12-05T13:00Z",
    "prio": 9
+  },
+  {
+   "league": "Women's International Friendly",
+   "home": "Argentina",
+   "away": "Uruguay",
+   "status": "finished",
+   "conf": 57,
+   "victoire": "Victoire Argentina",
+   "score_exact": "2-1 (8%) · 3-1 (7%)",
+   "double_chance": "12 81%",
+   "corner": "N/D",
+   "over": "Over 2.5 79%",
+   "btts": "BTTS OUI 74%",
+   "analyse": "Resultat 2-1 | 1X2 OK | DC OK | O/U OK | BTTS OK | Score OK | calcule apres coup, sans voir le match",
+   "contexte": "",
+   "day": "2026-12-04",
+   "kickoff": "2026-12-04T22:00Z",
+   "prio": 13,
+   "live_score": "2-1",
+   "minute": "FT"
   },
   {
    "league": "Women's International Friendly",
@@ -4265,26 +4265,6 @@
    "kickoff": "2026-12-04T09:30Z",
    "prio": 12,
    "live_score": "1-0",
-   "minute": "FT"
-  },
-  {
-   "league": "Women's International Friendly",
-   "home": "Albania",
-   "away": "Thailand",
-   "status": "finished",
-   "conf": 88,
-   "victoire": "Victoire Albania",
-   "score_exact": "3-0 (13%) · 4-0 (10%)",
-   "double_chance": "1X 96%",
-   "corner": "N/D",
-   "over": "Over 2.5 73%",
-   "btts": "BTTS NON 59%",
-   "analyse": "Resultat 1-1 | 1X2 RATE | DC OK | O/U RATE | BTTS RATE | Score RATE | calcule apres coup, sans voir le match",
-   "contexte": "⚠️ Peu ou pas de données pour : Thailand (estimation neutre, très incertaine). ",
-   "day": "2026-12-04",
-   "kickoff": "2026-12-04T07:00Z",
-   "prio": 13,
-   "live_score": "1-1",
    "minute": "FT"
   }
  ]
