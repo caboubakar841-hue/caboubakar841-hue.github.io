@@ -1,40 +1,40 @@
 {
- "date": "2026-12-04 21:20 UTC",
+ "date": "2026-12-04 21:28 UTC",
  "version": "V17",
- "ts": "2026-12-04T21:20:21.110214+00:00",
+ "ts": "2026-12-04T21:28:40.547248+00:00",
  "stats": {
-  "n": 831,
-  "n_avant": 327,
+  "n": 833,
+  "n_avant": 329,
   "dc": 78,
   "over": 56,
   "btts": 56,
   "score": 19,
   "1x2": 57,
-  "n_fav": 416,
+  "n_fav": 418,
   "serre": 76,
   "n_serre": 415,
   "base_dom": 45,
   "n_euro": 21,
   "dc_euro": 86,
-  "n_ctx": 232,
-  "brier_ctx": 0.62,
-  "brier_base": 0.622,
-  "n_h2h": 207,
-  "brier_h2h": 0.612,
-  "brier_noh2h": 0.614
+  "n_ctx": 234,
+  "brier_ctx": 0.617,
+  "brier_base": 0.618,
+  "n_h2h": 208,
+  "brier_h2h": 0.61,
+  "brier_noh2h": 0.613
  },
  "diag": [
   "Compétitions suivies : 91 dont 15 découvertes automatiquement",
-  "Matchs trouvés aujourd'hui par compétition : par.1 2, eng.fa 2, eng.2 1, esp.1 1, ita.1 1, ita.2 1, ger.1 1, fra.1 1, por.1 1, ned.2 1, sco.2 1",
+  "Matchs trouvés aujourd'hui par compétition : par.1 2, eng.2 1, esp.1 1, ita.1 1, fra.1 1, por.1 1, eng.fa 1, ned.2 1",
   "Matchs ignorés car illisibles : 0",
-  "Matchs sans données masqués (remplacés par d'autres) : 67",
+  "Matchs sans données masqués (remplacés par d'autres) : 66",
   "Matchs africains affichés (à venir / live) : 4",
   "Matchs ajoutés par le filet « tous les matchs ESPN » : 65",
   "Cartes à venir affichées : 40 (jours : 2026-12-04, 2026-12-05, 2026-12-06)",
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:700~e:401878749\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 5 s"
+  "Durée du run : 3 s"
  ],
  "tickets": [
   {
@@ -2745,7 +2745,7 @@
    "kickoff": "2026-12-04T20:00Z",
    "prio": 3,
    "live_score": "1-1",
-   "minute": "56'"
+   "minute": "65'"
   },
   {
    "league": "Serie A",
@@ -2765,27 +2765,7 @@
    "kickoff": "2026-12-04T19:45Z",
    "prio": 3,
    "live_score": "1-0",
-   "minute": "78'"
-  },
-  {
-   "league": "Bundesliga",
-   "home": "Bayern Munich",
-   "away": "SC Paderborn 07",
-   "status": "live",
-   "conf": 76,
-   "victoire": "Victoire Bayern Munich",
-   "score_exact": "2-1 (9%) · 3-1 (8%)",
-   "double_chance": "1X 90%",
-   "corner": "N/D",
-   "over": "Over 2.5 68%",
-   "btts": "BTTS OUI 53%",
-   "analyse": "2026-12-04 | Buts attendus Bayern Munich 2.7 - SC Paderborn 07 0.9 | 1/N/2 : 76/15/10% | base sur 11 et 11 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Bayern Munich : 2e/18 (23 pts en 11 m.) | repos 3 j | match europeen proche : rotation possible | prochains : Slavia Prague (Ligue des champions, 4 j), TSG Hoffenheim (Bundesliga, 9 j), Werder Bremen (Bundesliga, 14 j)  ||  SC Paderborn 07 : 11e/18 (13 pts en 11 m.) | repos 6 j | prochains : SV Elversberg (Bundesliga, 8 j)",
-   "day": "2026-12-04",
-   "kickoff": "2026-12-04T19:30Z",
-   "prio": 3,
-   "live_score": "1-0",
-   "minute": "90'+1'"
+   "minute": "86'"
   },
   {
    "league": "Ligue 1",
@@ -2805,7 +2785,7 @@
    "kickoff": "2026-12-04T19:45Z",
    "prio": 3,
    "live_score": "0-2",
-   "minute": "77'"
+   "minute": "85'"
   },
   {
    "league": "Championship",
@@ -2825,27 +2805,7 @@
    "kickoff": "2026-12-04T20:00Z",
    "prio": 9,
    "live_score": "1-1",
-   "minute": "62'"
-  },
-  {
-   "league": "Serie B",
-   "home": "Pisa",
-   "away": "Sampdoria",
-   "status": "live",
-   "conf": 61,
-   "victoire": "Victoire Pisa",
-   "score_exact": "2-1 (11%) · 3-1 (7%)",
-   "double_chance": "12 81%",
-   "corner": "N/D",
-   "over": "Over 2.5 60%",
-   "btts": "BTTS OUI 57%",
-   "analyse": "2026-12-04 | Buts attendus Pisa 1.9 - Sampdoria 1.2 | 1/N/2 : 61/19/20% | base sur 14 et 14 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (4 confrontations) : Pisa 4V · 0N · Sampdoria 0V (scores : 2-0 x2, 3-0, 1-0)  ||  Pisa : 7e/20 (20 pts en 14 m.) | repos 5 j | prochains : Carrarese (Serie B, 4 j), Ascoli (Serie B, 8 j)  ||  Sampdoria : 13e/20 (17 pts en 14 m.) | repos 5 j | prochains : Modena (Serie B, 4 j), Vicenza (Serie B, 8 j)",
-   "day": "2026-12-04",
-   "kickoff": "2026-12-04T19:30Z",
-   "prio": 9,
-   "live_score": "1-0",
-   "minute": "90'+2'"
+   "minute": "70'"
   },
   {
    "league": "Liga Portugal",
@@ -2865,7 +2825,7 @@
    "kickoff": "2026-12-04T20:15Z",
    "prio": 9,
    "live_score": "1-2",
-   "minute": "HT"
+   "minute": "47'"
   },
   {
    "league": "Dutch Keuken Kampioen Divisie",
@@ -2885,7 +2845,7 @@
    "kickoff": "2026-12-04T19:00Z",
    "prio": 10,
    "live_score": "1-3",
-   "minute": "78'"
+   "minute": "86'"
   },
   {
    "league": "Primera Paraguay",
@@ -2924,8 +2884,8 @@
    "day": "2026-12-04",
    "kickoff": "2026-12-04T20:00Z",
    "prio": 13,
-   "live_score": "4-1",
-   "minute": "62'"
+   "live_score": "5-2",
+   "minute": "70'"
   },
   {
    "league": "Women's International Friendly",
@@ -2944,8 +2904,8 @@
    "day": "2026-12-04",
    "kickoff": "2026-12-04T21:15Z",
    "prio": 13,
-   "live_score": "0-0",
-   "minute": "4'"
+   "live_score": "1-0",
+   "minute": "12'"
   },
   {
    "league": "Primera Paraguay",
@@ -3666,6 +3626,46 @@
    "day": "2026-12-05",
    "kickoff": "2026-12-05T13:00Z",
    "prio": 9
+  },
+  {
+   "league": "Serie B",
+   "home": "Pisa",
+   "away": "Sampdoria",
+   "status": "finished",
+   "conf": 61,
+   "victoire": "Victoire Pisa",
+   "score_exact": "2-1 (11%) · 3-1 (7%)",
+   "double_chance": "12 81%",
+   "corner": "N/D",
+   "over": "Over 2.5 60%",
+   "btts": "BTTS OUI 57%",
+   "analyse": "Resultat 2-0 | 1X2 OK | DC OK | O/U RATE | BTTS RATE | Score RATE | pronostic fige avant match",
+   "contexte": "Face-à-face (4 confrontations) : Pisa 4V · 0N · Sampdoria 0V (scores : 2-0 x2, 3-0, 1-0)  ||  Pisa : 7e/20 (20 pts en 14 m.) | repos 5 j | prochains : Carrarese (Serie B, 4 j), Ascoli (Serie B, 8 j)  ||  Sampdoria : 13e/20 (17 pts en 14 m.) | repos 5 j | prochains : Modena (Serie B, 4 j), Vicenza (Serie B, 8 j)",
+   "day": "2026-12-04",
+   "kickoff": "2026-12-04T19:30Z",
+   "prio": 9,
+   "live_score": "2-0",
+   "minute": "FT"
+  },
+  {
+   "league": "Bundesliga",
+   "home": "Bayern Munich",
+   "away": "SC Paderborn 07",
+   "status": "finished",
+   "conf": 76,
+   "victoire": "Victoire Bayern Munich",
+   "score_exact": "2-1 (9%) · 3-1 (8%)",
+   "double_chance": "1X 90%",
+   "corner": "N/D",
+   "over": "Over 2.5 68%",
+   "btts": "BTTS OUI 53%",
+   "analyse": "Resultat 1-0 | 1X2 OK | DC OK | O/U RATE | BTTS RATE | Score RATE | pronostic fige avant match",
+   "contexte": "Bayern Munich : 2e/18 (23 pts en 11 m.) | repos 3 j | match europeen proche : rotation possible | prochains : Slavia Prague (Ligue des champions, 4 j), TSG Hoffenheim (Bundesliga, 9 j), Werder Bremen (Bundesliga, 14 j)  ||  SC Paderborn 07 : 11e/18 (13 pts en 11 m.) | repos 6 j | prochains : SV Elversberg (Bundesliga, 8 j)",
+   "day": "2026-12-04",
+   "kickoff": "2026-12-04T19:30Z",
+   "prio": 3,
+   "live_score": "1-0",
+   "minute": "FT"
   },
   {
    "league": "Ligue 2",
@@ -4425,46 +4425,6 @@
    "kickoff": "2026-12-03T20:00Z",
    "prio": 3,
    "live_score": "1-1",
-   "minute": "FT"
-  },
-  {
-   "league": "Dutch KNVB Beker",
-   "home": "Ajax Amsterdam",
-   "away": "FC Den Bosch",
-   "status": "finished",
-   "conf": 81,
-   "victoire": "Victoire Ajax Amsterdam",
-   "score_exact": "2-1 (8%) · 3-1 (8%)",
-   "double_chance": "1X 93%",
-   "corner": "N/D",
-   "over": "Over 2.5 71%",
-   "btts": "BTTS OUI 51%",
-   "analyse": "Resultat 5-2 | 1X2 OK | DC OK | O/U OK | BTTS OK | Score RATE | pronostic fige avant match",
-   "contexte": "Ajax Amsterdam : 3e/18 (25 pts en 12 m.) | repos 4 j | prochains : FC Utrecht (Eredivisie, 3 j), Sint-Truidense (Conference League, 7 j), SC Cambuur (Eredivisie, 10 j)  ||  FC Den Bosch : repos 6 j | prochains : Jong Ajax (Dutch Keuken Kampioen Divisie, 3 j), Roda JC Kerkrade (Dutch Keuken Kampioen Divisie, 8 j)",
-   "day": "2026-12-03",
-   "kickoff": "2026-12-03T20:00Z",
-   "prio": 13,
-   "live_score": "5-2",
-   "minute": "FT"
-  },
-  {
-   "league": "Liga Bolivie",
-   "home": "San Antonio Bulo Bulo",
-   "away": "GV San José",
-   "status": "finished",
-   "conf": 75,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "2-1 (8%) · 1-2 (7%)",
-   "double_chance": "12 75%",
-   "corner": "N/D",
-   "over": "Over 2.5 69%",
-   "btts": "BTTS OUI 71%",
-   "analyse": "Resultat 2-1 | 1X2 OK | DC OK | O/U OK | BTTS OK | Score OK | pronostic fige avant match",
-   "contexte": "Face-à-face (5 confrontations) : San Antonio Bulo Bulo 2V · 2N · GV San José 1V (scores : 0-2, 3-3, 2-0)  ||  San Antonio Bulo Bulo : repos 4 j | prochains : Nacional Potosí (Liga Bolivie, 4 j)  ||  GV San José : repos 5 j | prochains : Always Ready (Liga Bolivie, 3 j)",
-   "day": "2026-12-03",
-   "kickoff": "2026-12-03T19:00Z",
-   "prio": 12,
-   "live_score": "2-1",
    "minute": "FT"
   }
  ]
