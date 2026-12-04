@@ -1,7 +1,7 @@
 {
- "date": "2026-12-04 20:38 UTC",
+ "date": "2026-12-04 20:47 UTC",
  "version": "V17",
- "ts": "2026-12-04T20:38:44.085294+00:00",
+ "ts": "2026-12-04T20:47:00.009098+00:00",
  "stats": {
   "n": 820,
   "n_avant": 316,
@@ -2744,8 +2744,8 @@
    "day": "2026-12-04",
    "kickoff": "2026-12-04T20:00Z",
    "prio": 3,
-   "live_score": "1-0",
-   "minute": "38'"
+   "live_score": "1-2",
+   "minute": "45'+1'"
   },
   {
    "league": "Serie A",
@@ -2785,7 +2785,7 @@
    "kickoff": "2026-12-04T19:30Z",
    "prio": 3,
    "live_score": "1-0",
-   "minute": "49'"
+   "minute": "57'"
   },
   {
    "league": "Ligue 1",
@@ -2825,7 +2825,7 @@
    "kickoff": "2026-12-04T20:00Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "39'"
+   "minute": "45'+2'"
   },
   {
    "league": "Serie B",
@@ -2845,7 +2845,7 @@
    "kickoff": "2026-12-04T19:30Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "50'"
+   "minute": "59'"
   },
   {
    "league": "Ligue 2",
@@ -2864,8 +2864,8 @@
    "day": "2026-12-04",
    "kickoff": "2026-12-04T19:00Z",
    "prio": 9,
-   "live_score": "2-2",
-   "minute": "80'"
+   "live_score": "3-2",
+   "minute": "88'"
   },
   {
    "league": "Ligue 2",
@@ -2885,7 +2885,7 @@
    "kickoff": "2026-12-04T19:00Z",
    "prio": 9,
    "live_score": "4-3",
-   "minute": "80'"
+   "minute": "88'"
   },
   {
    "league": "Ligue 2",
@@ -2905,7 +2905,7 @@
    "kickoff": "2026-12-04T19:00Z",
    "prio": 9,
    "live_score": "0-3",
-   "minute": "82'"
+   "minute": "90'"
   },
   {
    "league": "Ligue 2",
@@ -2925,7 +2925,7 @@
    "kickoff": "2026-12-04T19:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "81'"
+   "minute": "89'"
   },
   {
    "league": "Ligue 2",
@@ -2945,7 +2945,7 @@
    "kickoff": "2026-12-04T19:00Z",
    "prio": 9,
    "live_score": "1-2",
-   "minute": "80'"
+   "minute": "88'"
   },
   {
    "league": "Ligue 2",
@@ -2965,7 +2965,7 @@
    "kickoff": "2026-12-04T19:00Z",
    "prio": 9,
    "live_score": "1-1",
-   "minute": "80'"
+   "minute": "88'"
   },
   {
    "league": "Eredivisie",
@@ -2985,7 +2985,7 @@
    "kickoff": "2026-12-04T19:00Z",
    "prio": 9,
    "live_score": "1-1",
-   "minute": "79'"
+   "minute": "87'"
   },
   {
    "league": "Liga Portugal",
@@ -3004,8 +3004,8 @@
    "day": "2026-12-04",
    "kickoff": "2026-12-04T20:15Z",
    "prio": 9,
-   "live_score": "0-0",
-   "minute": "21'"
+   "live_score": "1-0",
+   "minute": "29'"
   },
   {
    "league": "Dutch Keuken Kampioen Divisie",
@@ -3025,7 +3025,7 @@
    "kickoff": "2026-12-04T19:00Z",
    "prio": 10,
    "live_score": "3-1",
-   "minute": "83'"
+   "minute": "90'+1'"
   },
   {
    "league": "Dutch Keuken Kampioen Divisie",
@@ -3045,7 +3045,7 @@
    "kickoff": "2026-12-04T19:00Z",
    "prio": 10,
    "live_score": "0-2",
-   "minute": "78'"
+   "minute": "87'"
   },
   {
    "league": "Dutch Keuken Kampioen Divisie",
@@ -3065,7 +3065,7 @@
    "kickoff": "2026-12-04T19:00Z",
    "prio": 10,
    "live_score": "4-0",
-   "minute": "79'"
+   "minute": "88'"
   },
   {
    "league": "Dutch Keuken Kampioen Divisie",
@@ -3085,7 +3085,7 @@
    "kickoff": "2026-12-04T19:00Z",
    "prio": 10,
    "live_score": "2-0",
-   "minute": "77'"
+   "minute": "86'"
   },
   {
    "league": "Dutch Keuken Kampioen Divisie",
@@ -3125,7 +3125,7 @@
    "kickoff": "2026-12-04T20:30Z",
    "prio": 12,
    "live_score": "0-0",
-   "minute": "9'"
+   "minute": "17'"
   },
   {
    "league": "Women's International Friendly",
@@ -3145,7 +3145,7 @@
    "kickoff": "2026-12-04T20:00Z",
    "prio": 13,
    "live_score": "3-1",
-   "minute": "38'"
+   "minute": "45'+1'"
   },
   {
    "league": "Primera Paraguay",
