@@ -1,7 +1,7 @@
 {
- "date": "2026-12-04 22:52 UTC",
+ "date": "2026-12-04 23:00 UTC",
  "version": "V17",
- "ts": "2026-12-04T22:52:01.071781+00:00",
+ "ts": "2026-12-04T23:00:20.853566+00:00",
  "stats": {
   "n": 841,
   "n_avant": 336,
@@ -2744,8 +2744,8 @@
    "day": "2026-12-04",
    "kickoff": "2026-12-04T21:15Z",
    "prio": 13,
-   "live_score": "8-0",
-   "minute": "75'"
+   "live_score": "9-0",
+   "minute": "84'"
   },
   {
    "league": "Women's International Friendly",
