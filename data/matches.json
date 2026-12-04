@@ -1,16 +1,16 @@
 {
- "date": "2026-12-04 19:14 UTC",
+ "date": "2026-12-04 19:22 UTC",
  "version": "V17",
- "ts": "2026-12-04T19:14:35.184735+00:00",
+ "ts": "2026-12-04T19:22:53.150436+00:00",
  "stats": {
-  "n": 816,
-  "n_avant": 312,
+  "n": 817,
+  "n_avant": 313,
   "dc": 78,
   "over": 57,
   "btts": 56,
   "score": 19,
   "1x2": 57,
-  "n_fav": 408,
+  "n_fav": 409,
   "serre": 76,
   "n_serre": 408,
   "base_dom": 45,
@@ -25,7 +25,7 @@
  },
  "diag": [
   "Compétitions suivies : 91 dont 15 découvertes automatiquement",
-  "Matchs trouvés aujourd'hui par compétition : fra.2 6, ned.2 5, ger.2 2, par.1 2, eng.fa 2, eng.2 1, esp.1 1, ita.1 1, ita.2 1, ger.1 1, fra.1 1, ned.1 1",
+  "Matchs trouvés aujourd'hui par compétition : fra.2 6, ned.2 5, par.1 2, eng.fa 2, eng.2 1, esp.1 1, ita.1 1, ita.2 1, ger.1 1, ger.2 1, fra.1 1, ned.1 1",
   "Matchs ignorés car illisibles : 0",
   "Matchs sans données masqués (remplacés par d'autres) : 67",
   "Matchs africains affichés (à venir / live) : 4",
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:700~e:401878749\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 3 s"
+  "Durée du run : 4 s"
  ],
  "tickets": [
   {
@@ -2729,26 +2729,6 @@
  "matches": [
   {
    "league": "2. Bundesliga",
-   "home": "Arminia Bielefeld",
-   "away": "Dynamo Dresden",
-   "status": "live",
-   "conf": 56,
-   "victoire": "Victoire Arminia Bielefeld",
-   "score_exact": "2-1 (9%) · 3-1 (7%)",
-   "double_chance": "12 80%",
-   "corner": "N/D",
-   "over": "Over 2.5 69%",
-   "btts": "BTTS OUI 66%",
-   "analyse": "2026-12-04 | Buts attendus Arminia Bielefeld 2.2 - Dynamo Dresden 1.4 | 1/N/2 : 56/20/23% | base sur 11 et 11 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (2 confrontations) : Arminia Bielefeld 0V · 1N · Dynamo Dresden 1V (scores : 1-2, 1-1) - trop peu pour influer  ||  Arminia Bielefeld : 8e/18 (15 pts en 11 m.) | repos 5 j | prochains : Kaiserslautern (2. Bundesliga, 7 j)  ||  Dynamo Dresden : 12e/18 (12 pts en 11 m.) | repos 3 j | prochains : Energie Cottbus (2. Bundesliga, 8 j)",
-   "day": "2026-12-04",
-   "kickoff": "2026-12-04T17:30Z",
-   "prio": 9,
-   "live_score": "0-0",
-   "minute": "86'"
-  },
-  {
-   "league": "2. Bundesliga",
    "home": "Energie Cottbus",
    "away": "VfL Osnabruck",
    "status": "live",
@@ -2765,7 +2745,7 @@
    "kickoff": "2026-12-04T17:30Z",
    "prio": 9,
    "live_score": "2-1",
-   "minute": "81'"
+   "minute": "90'"
   },
   {
    "league": "Ligue 2",
@@ -2785,7 +2765,7 @@
    "kickoff": "2026-12-04T19:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "14'"
+   "minute": "23'"
   },
   {
    "league": "Ligue 2",
@@ -2804,8 +2784,8 @@
    "day": "2026-12-04",
    "kickoff": "2026-12-04T19:00Z",
    "prio": 9,
-   "live_score": "1-1",
-   "minute": "14'"
+   "live_score": "1-2",
+   "minute": "23'"
   },
   {
    "league": "Ligue 2",
@@ -2825,7 +2805,7 @@
    "kickoff": "2026-12-04T19:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "14'"
+   "minute": "22'"
   },
   {
    "league": "Ligue 2",
@@ -2845,7 +2825,7 @@
    "kickoff": "2026-12-04T19:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "15'"
+   "minute": "23'"
   },
   {
    "league": "Ligue 2",
@@ -2865,7 +2845,7 @@
    "kickoff": "2026-12-04T19:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "15'"
+   "minute": "23'"
   },
   {
    "league": "Ligue 2",
@@ -2884,8 +2864,8 @@
    "day": "2026-12-04",
    "kickoff": "2026-12-04T19:00Z",
    "prio": 9,
-   "live_score": "0-0",
-   "minute": "14'"
+   "live_score": "0-1",
+   "minute": "23'"
   },
   {
    "league": "Eredivisie",
@@ -2905,7 +2885,7 @@
    "kickoff": "2026-12-04T19:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "14'"
+   "minute": "22'"
   },
   {
    "league": "Bundesliga (AUT)",
@@ -2925,7 +2905,7 @@
    "kickoff": "2026-12-04T18:30Z",
    "prio": 9,
    "live_score": "1-4",
-   "minute": "44'"
+   "minute": "HT"
   },
   {
    "league": "South African Premiership",
@@ -2944,8 +2924,8 @@
    "day": "2026-12-04",
    "kickoff": "2026-12-04T17:30Z",
    "prio": 9,
-   "live_score": "0-0",
-   "minute": "86'"
+   "live_score": "1-0",
+   "minute": "90'+4'"
   },
   {
    "league": "Norwegian Eliteserien",
@@ -2964,8 +2944,8 @@
    "day": "2026-12-04",
    "kickoff": "2026-12-04T18:00Z",
    "prio": 9,
-   "live_score": "2-3",
-   "minute": "55'"
+   "live_score": "2-4",
+   "minute": "64'"
   },
   {
    "league": "Dutch Keuken Kampioen Divisie",
@@ -2985,7 +2965,7 @@
    "kickoff": "2026-12-04T19:00Z",
    "prio": 10,
    "live_score": "0-0",
-   "minute": "15'"
+   "minute": "23'"
   },
   {
    "league": "Dutch Keuken Kampioen Divisie",
@@ -3005,7 +2985,7 @@
    "kickoff": "2026-12-04T19:00Z",
    "prio": 10,
    "live_score": "0-2",
-   "minute": "12'"
+   "minute": "20'"
   },
   {
    "league": "Dutch Keuken Kampioen Divisie",
@@ -3025,7 +3005,7 @@
    "kickoff": "2026-12-04T19:00Z",
    "prio": 10,
    "live_score": "0-0",
-   "minute": "13'"
+   "minute": "21'"
   },
   {
    "league": "Dutch Keuken Kampioen Divisie",
@@ -3045,7 +3025,7 @@
    "kickoff": "2026-12-04T19:00Z",
    "prio": 10,
    "live_score": "1-0",
-   "minute": "13'"
+   "minute": "21'"
   },
   {
    "league": "Saudi Pro League",
@@ -3065,7 +3045,7 @@
    "kickoff": "2026-12-04T17:30Z",
    "prio": 13,
    "live_score": "1-0",
-   "minute": "86'"
+   "minute": "90'+5'"
   },
   {
    "league": "Bundesliga",
@@ -3786,6 +3766,26 @@
    "day": "2026-12-05",
    "kickoff": "2026-12-05T19:45Z",
    "prio": 3
+  },
+  {
+   "league": "2. Bundesliga",
+   "home": "Arminia Bielefeld",
+   "away": "Dynamo Dresden",
+   "status": "finished",
+   "conf": 56,
+   "victoire": "Victoire Arminia Bielefeld",
+   "score_exact": "2-1 (9%) · 3-1 (7%)",
+   "double_chance": "12 80%",
+   "corner": "N/D",
+   "over": "Over 2.5 69%",
+   "btts": "BTTS OUI 66%",
+   "analyse": "Resultat 0-0 | 1X2 RATE | DC RATE | O/U RATE | BTTS RATE | Score RATE | pronostic fige avant match",
+   "contexte": "Face-à-face (2 confrontations) : Arminia Bielefeld 0V · 1N · Dynamo Dresden 1V (scores : 1-2, 1-1) - trop peu pour influer  ||  Arminia Bielefeld : 8e/18 (15 pts en 11 m.) | repos 5 j | prochains : Kaiserslautern (2. Bundesliga, 7 j)  ||  Dynamo Dresden : 12e/18 (12 pts en 11 m.) | repos 3 j | prochains : Energie Cottbus (2. Bundesliga, 8 j)",
+   "day": "2026-12-04",
+   "kickoff": "2026-12-04T17:30Z",
+   "prio": 9,
+   "live_score": "0-0",
+   "minute": "FT"
   },
   {
    "league": "Super Lig",
@@ -4565,26 +4565,6 @@
    "kickoff": "2026-12-03T01:00Z",
    "prio": 9,
    "live_score": "2-3",
-   "minute": "FT"
-  },
-  {
-   "league": "Brasileirao",
-   "home": "Athletico-PR",
-   "away": "São Paulo",
-   "status": "finished",
-   "conf": 79,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "1-2 (9%) · 2-1 (8%)",
-   "double_chance": "12 79%",
-   "corner": "N/D",
-   "over": "Over 2.5 59%",
-   "btts": "BTTS OUI 59%",
-   "analyse": "Resultat 1-1 | 1X2 RATE | DC RATE | O/U RATE | BTTS OK | Score RATE | pronostic fige avant match",
-   "contexte": "Face-à-face (7 confrontations) : Athletico-PR 2V · 1N · São Paulo 4V (scores : 1-2 x3, 0-4, 1-0)  ||  Athletico-PR : repos 3 j  ||  São Paulo : repos 6 j",
-   "day": "2026-12-03",
-   "kickoff": "2026-12-03T00:30Z",
-   "prio": 9,
-   "live_score": "1-1",
    "minute": "FT"
   }
  ]
