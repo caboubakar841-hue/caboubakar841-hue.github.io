@@ -1,7 +1,7 @@
 {
- "date": "2026-12-04 11:33 UTC",
+ "date": "2026-12-04 11:41 UTC",
  "version": "V17",
- "ts": "2026-12-04T11:33:14.942216+00:00",
+ "ts": "2026-12-04T11:41:36.992556+00:00",
  "stats": {
   "n": 812,
   "n_avant": 311,
@@ -28,13 +28,13 @@
   "Matchs trouvés aujourd'hui par compétition : fra.2 6, ned.2 5, ger.2 2, par.1 2, eng.fa 2, ind.1 2, eng.2 1, esp.1 1, ita.1 1, ita.2 1, ger.1 1, fra.1 1",
   "Matchs ignorés car illisibles : 0",
   "Matchs sans données masqués (remplacés par d'autres) : 67",
-  "Matchs africains affichés (à venir / live) : 5",
+  "Matchs africains affichés (à venir / live) : 6",
   "Matchs ajoutés par le filet « tous les matchs ESPN » : 84",
   "Cartes à venir affichées : 40 (jours : 2026-12-04, 2026-12-05, 2026-12-06)",
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:700~e:401878749\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 3 s"
+  "Durée du run : 4 s"
  ],
  "tickets": [
   {
@@ -2729,6 +2729,26 @@
  "matches": [
   {
    "league": "Women's International Friendly",
+   "home": "China",
+   "away": "Malawi",
+   "status": "live",
+   "conf": 68,
+   "victoire": "Victoire China",
+   "score_exact": "2-1 (10%) · 3-1 (8%)",
+   "double_chance": "1X 86%",
+   "corner": "N/D",
+   "over": "Over 2.5 66%",
+   "btts": "BTTS OUI 58%",
+   "analyse": "2026-12-04 | Buts attendus China 2.4 - Malawi 1.0 | 1/N/2 : 68/18/14% | base sur 6 et 0 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "⚠️ Peu ou pas de données pour : Malawi (estimation neutre, très incertaine). China : repos 17 j  ||  Malawi",
+   "day": "2026-12-04",
+   "kickoff": "2026-12-04T11:35Z",
+   "prio": -1,
+   "live_score": "0-0",
+   "minute": "6'"
+  },
+  {
+   "league": "Women's International Friendly",
    "home": "Türkiye",
    "away": "Cameroon",
    "status": "today",
@@ -2779,24 +2799,6 @@
    "contexte": "Algeria : repos 59 j  ||  Nigeria : repos 59 j",
    "day": "2026-12-04",
    "kickoff": "2026-12-04T16:00Z",
-   "prio": -1
-  },
-  {
-   "league": "Women's International Friendly",
-   "home": "China",
-   "away": "Malawi",
-   "status": "today",
-   "conf": 68,
-   "victoire": "Victoire China",
-   "score_exact": "2-1 (10%) · 3-1 (8%)",
-   "double_chance": "1X 86%",
-   "corner": "N/D",
-   "over": "Over 2.5 66%",
-   "btts": "BTTS OUI 58%",
-   "analyse": "2026-12-04 | Buts attendus China 2.4 - Malawi 1.0 | 1/N/2 : 68/18/14% | base sur 6 et 0 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "⚠️ Peu ou pas de données pour : Malawi (estimation neutre, très incertaine). China : repos 17 j  ||  Malawi",
-   "day": "2026-12-04",
-   "kickoff": "2026-12-04T11:35Z",
    "prio": -1
   },
   {
@@ -3446,6 +3448,24 @@
    "day": "2026-12-04",
    "kickoff": "2026-12-04T15:15Z",
    "prio": 13
+  },
+  {
+   "league": "FIFA Women's World Cup Qualifying - Playoff Tournament",
+   "home": "South Africa",
+   "away": "Uzbekistan",
+   "status": "today",
+   "conf": 77,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "2-1 (9%) · 1-2 (8%)",
+   "double_chance": "12 77%",
+   "corner": "N/D",
+   "over": "Over 2.5 62%",
+   "btts": "BTTS OUI 63%",
+   "analyse": "2026-12-05 | Buts attendus South Africa 1.7 - Uzbekistan 1.5 | 1/N/2 : 43/23/34% | base sur 1 et 5 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "South Africa : repos 62 j  ||  Uzbekistan : repos 18 j",
+   "day": "2026-12-05",
+   "kickoff": "2026-12-05T17:00Z",
+   "prio": -1
   },
   {
    "league": "J1 League",
