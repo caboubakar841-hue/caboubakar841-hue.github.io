@@ -1,31 +1,31 @@
 {
- "date": "2026-12-04 22:18 UTC",
+ "date": "2026-12-04 22:27 UTC",
  "version": "V17",
- "ts": "2026-12-04T22:18:51.216541+00:00",
+ "ts": "2026-12-04T22:27:07.106885+00:00",
  "stats": {
-  "n": 840,
-  "n_avant": 335,
+  "n": 841,
+  "n_avant": 336,
   "dc": 78,
   "over": 56,
   "btts": 56,
   "score": 19,
   "1x2": 57,
-  "n_fav": 422,
+  "n_fav": 423,
   "serre": 75,
   "n_serre": 418,
-  "base_dom": 45,
+  "base_dom": 46,
   "n_euro": 21,
   "dc_euro": 86,
-  "n_ctx": 239,
-  "brier_ctx": 0.615,
-  "brier_base": 0.616,
-  "n_h2h": 212,
-  "brier_h2h": 0.611,
-  "brier_noh2h": 0.614
+  "n_ctx": 240,
+  "brier_ctx": 0.613,
+  "brier_base": 0.614,
+  "n_h2h": 213,
+  "brier_h2h": 0.608,
+  "brier_noh2h": 0.611
  },
  "diag": [
   "Compétitions suivies : 91 dont 15 découvertes automatiquement",
-  "Matchs trouvés aujourd'hui par compétition : par.1 2",
+  "Matchs trouvés aujourd'hui par compétition : par.1 1",
   "Matchs ignorés car illisibles : 0",
   "Matchs sans données masqués (remplacés par d'autres) : 66",
   "Matchs africains affichés (à venir / live) : 4",
@@ -2728,26 +2728,6 @@
  ],
  "matches": [
   {
-   "league": "Primera Paraguay",
-   "home": "Club Olimpia",
-   "away": "Sportivo San Lorenzo",
-   "status": "live",
-   "conf": 67,
-   "victoire": "Victoire Club Olimpia",
-   "score_exact": "3-0 (9%) · 4-0 (5%)",
-   "double_chance": "1X 86%",
-   "corner": "N/D",
-   "over": "Over 2.5 58%",
-   "btts": "BTTS NON 50%",
-   "analyse": "2026-12-04 | Buts attendus Club Olimpia 2.3 - Sportivo San Lorenzo 0.8 | 1/N/2 : 67/19/14% | base sur 16 et 16 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (3 confrontations) : Club Olimpia 1V · 1N · Sportivo San Lorenzo 1V (scores : 1-1, 0-1, 3-0)  ||  Club Olimpia : repos 7 j  ||  Sportivo San Lorenzo : repos 5 j",
-   "day": "2026-12-04",
-   "kickoff": "2026-12-04T20:30Z",
-   "prio": 12,
-   "live_score": "2-1",
-   "minute": "90'"
-  },
-  {
    "league": "Women's International Friendly",
    "home": "Germany",
    "away": "Peru",
@@ -2765,7 +2745,7 @@
    "kickoff": "2026-12-04T21:15Z",
    "prio": 13,
    "live_score": "6-0",
-   "minute": "HT"
+   "minute": "51'"
   },
   {
    "league": "Women's International Friendly",
@@ -2784,8 +2764,8 @@
    "day": "2026-12-04",
    "kickoff": "2026-12-04T22:00Z",
    "prio": 13,
-   "live_score": "0-0",
-   "minute": "17'"
+   "live_score": "1-0",
+   "minute": "25'"
   },
   {
    "league": "Primera Paraguay",
@@ -3506,6 +3486,26 @@
    "day": "2026-12-05",
    "kickoff": "2026-12-05T13:00Z",
    "prio": 9
+  },
+  {
+   "league": "Primera Paraguay",
+   "home": "Club Olimpia",
+   "away": "Sportivo San Lorenzo",
+   "status": "finished",
+   "conf": 67,
+   "victoire": "Victoire Club Olimpia",
+   "score_exact": "3-0 (9%) · 4-0 (5%)",
+   "double_chance": "1X 86%",
+   "corner": "N/D",
+   "over": "Over 2.5 58%",
+   "btts": "BTTS NON 50%",
+   "analyse": "Resultat 3-1 | 1X2 OK | DC OK | O/U OK | BTTS RATE | Score RATE | pronostic fige avant match",
+   "contexte": "Face-à-face (3 confrontations) : Club Olimpia 1V · 1N · Sportivo San Lorenzo 1V (scores : 1-1, 0-1, 3-0)  ||  Club Olimpia : repos 7 j  ||  Sportivo San Lorenzo : repos 5 j",
+   "day": "2026-12-04",
+   "kickoff": "2026-12-04T20:30Z",
+   "prio": 12,
+   "live_score": "3-1",
+   "minute": "FT"
   },
   {
    "league": "Liga Portugal",
@@ -4285,26 +4285,6 @@
    "kickoff": "2026-12-04T04:00Z",
    "prio": 13,
    "live_score": "3-0",
-   "minute": "FT"
-  },
-  {
-   "league": "Liga MX",
-   "home": "Monterrey",
-   "away": "Guadalajara",
-   "status": "finished",
-   "conf": 53,
-   "victoire": "Victoire Guadalajara",
-   "score_exact": "0-1 (13%) · 0-2 (10%)",
-   "double_chance": "12 78%",
-   "corner": "N/D",
-   "over": "Under 2.5 51%",
-   "btts": "BTTS NON 50%",
-   "analyse": "Resultat 0-0 | 1X2 RATE | DC RATE | O/U OK | BTTS OK | Score RATE | pronostic fige avant match",
-   "contexte": "Face-à-face (8 confrontations) : Monterrey 2V · 1N · Guadalajara 5V (scores : 0-1 x2, 2-1, 0-2)  ||  Monterrey : repos 5 j | prochains : Guadalajara (Liga MX, 3 j)  ||  Guadalajara : repos 4 j | prochains : Monterrey (Liga MX, 3 j)",
-   "day": "2026-12-04",
-   "kickoff": "2026-12-04T03:00Z",
-   "prio": 12,
-   "live_score": "0-0",
    "minute": "FT"
   }
  ]
