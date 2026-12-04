@@ -1,7 +1,7 @@
 {
- "date": "2026-12-04 19:31 UTC",
+ "date": "2026-12-04 19:39 UTC",
  "version": "V17",
- "ts": "2026-12-04T19:31:14.099604+00:00",
+ "ts": "2026-12-04T19:39:51.324905+00:00",
  "stats": {
   "n": 819,
   "n_avant": 315,
@@ -2745,7 +2745,27 @@
    "kickoff": "2026-12-04T19:30Z",
    "prio": 3,
    "live_score": "0-0",
-   "minute": "1'"
+   "minute": "10'"
+  },
+  {
+   "league": "Serie B",
+   "home": "Pisa",
+   "away": "Sampdoria",
+   "status": "live",
+   "conf": 61,
+   "victoire": "Victoire Pisa",
+   "score_exact": "2-1 (11%) · 3-1 (7%)",
+   "double_chance": "12 81%",
+   "corner": "N/D",
+   "over": "Over 2.5 60%",
+   "btts": "BTTS OUI 57%",
+   "analyse": "2026-12-04 | Buts attendus Pisa 1.9 - Sampdoria 1.2 | 1/N/2 : 61/19/20% | base sur 14 et 14 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (4 confrontations) : Pisa 4V · 0N · Sampdoria 0V (scores : 2-0 x2, 3-0, 1-0)  ||  Pisa : 7e/20 (20 pts en 14 m.) | repos 5 j | prochains : Carrarese (Serie B, 4 j), Ascoli (Serie B, 8 j)  ||  Sampdoria : 13e/20 (17 pts en 14 m.) | repos 5 j | prochains : Modena (Serie B, 4 j), Vicenza (Serie B, 8 j)",
+   "day": "2026-12-04",
+   "kickoff": "2026-12-04T19:30Z",
+   "prio": 9,
+   "live_score": "0-0",
+   "minute": "8'"
   },
   {
    "league": "Ligue 2",
@@ -2764,8 +2784,8 @@
    "day": "2026-12-04",
    "kickoff": "2026-12-04T19:00Z",
    "prio": 9,
-   "live_score": "0-0",
-   "minute": "31'"
+   "live_score": "1-0",
+   "minute": "40'"
   },
   {
    "league": "Ligue 2",
@@ -2784,8 +2804,8 @@
    "day": "2026-12-04",
    "kickoff": "2026-12-04T19:00Z",
    "prio": 9,
-   "live_score": "1-2",
-   "minute": "31'"
+   "live_score": "2-2",
+   "minute": "40'"
   },
   {
    "league": "Ligue 2",
@@ -2805,7 +2825,7 @@
    "kickoff": "2026-12-04T19:00Z",
    "prio": 9,
    "live_score": "0-1",
-   "minute": "30'"
+   "minute": "39'"
   },
   {
    "league": "Ligue 2",
@@ -2825,7 +2845,7 @@
    "kickoff": "2026-12-04T19:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "31'"
+   "minute": "40'"
   },
   {
    "league": "Ligue 2",
@@ -2844,8 +2864,8 @@
    "day": "2026-12-04",
    "kickoff": "2026-12-04T19:00Z",
    "prio": 9,
-   "live_score": "0-0",
-   "minute": "31'"
+   "live_score": "1-1",
+   "minute": "40'"
   },
   {
    "league": "Ligue 2",
@@ -2865,7 +2885,7 @@
    "kickoff": "2026-12-04T19:00Z",
    "prio": 9,
    "live_score": "0-1",
-   "minute": "31'"
+   "minute": "40'"
   },
   {
    "league": "Eredivisie",
@@ -2884,8 +2904,8 @@
    "day": "2026-12-04",
    "kickoff": "2026-12-04T19:00Z",
    "prio": 9,
-   "live_score": "0-0",
-   "minute": "30'"
+   "live_score": "0-1",
+   "minute": "39'"
   },
   {
    "league": "Bundesliga (AUT)",
@@ -2905,7 +2925,7 @@
    "kickoff": "2026-12-04T18:30Z",
    "prio": 9,
    "live_score": "1-4",
-   "minute": "HT"
+   "minute": "50'"
   },
   {
    "league": "Norwegian Eliteserien",
@@ -2924,8 +2944,8 @@
    "day": "2026-12-04",
    "kickoff": "2026-12-04T18:00Z",
    "prio": 9,
-   "live_score": "2-4",
-   "minute": "72'"
+   "live_score": "3-4",
+   "minute": "80'"
   },
   {
    "league": "Dutch Keuken Kampioen Divisie",
@@ -2944,8 +2964,8 @@
    "day": "2026-12-04",
    "kickoff": "2026-12-04T19:00Z",
    "prio": 10,
-   "live_score": "0-0",
-   "minute": "31'"
+   "live_score": "1-0",
+   "minute": "40'"
   },
   {
    "league": "Dutch Keuken Kampioen Divisie",
@@ -2965,7 +2985,7 @@
    "kickoff": "2026-12-04T19:00Z",
    "prio": 10,
    "live_score": "0-2",
-   "minute": "29'"
+   "minute": "37'"
   },
   {
    "league": "Dutch Keuken Kampioen Divisie",
@@ -2984,8 +3004,8 @@
    "day": "2026-12-04",
    "kickoff": "2026-12-04T19:00Z",
    "prio": 10,
-   "live_score": "1-0",
-   "minute": "30'"
+   "live_score": "2-0",
+   "minute": "38'"
   },
   {
    "league": "Dutch Keuken Kampioen Divisie",
@@ -3005,7 +3025,7 @@
    "kickoff": "2026-12-04T19:00Z",
    "prio": 10,
    "live_score": "1-0",
-   "minute": "29'"
+   "minute": "38'"
   },
   {
    "league": "Serie A",
@@ -3060,24 +3080,6 @@
    "day": "2026-12-04",
    "kickoff": "2026-12-04T20:00Z",
    "prio": 3
-  },
-  {
-   "league": "Serie B",
-   "home": "Pisa",
-   "away": "Sampdoria",
-   "status": "today",
-   "conf": 61,
-   "victoire": "Victoire Pisa",
-   "score_exact": "2-1 (11%) · 3-1 (7%)",
-   "double_chance": "12 81%",
-   "corner": "N/D",
-   "over": "Over 2.5 60%",
-   "btts": "BTTS OUI 57%",
-   "analyse": "2026-12-04 | Buts attendus Pisa 1.9 - Sampdoria 1.2 | 1/N/2 : 61/19/20% | base sur 14 et 14 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (4 confrontations) : Pisa 4V · 0N · Sampdoria 0V (scores : 2-0 x2, 3-0, 1-0)  ||  Pisa : 7e/20 (20 pts en 14 m.) | repos 5 j | prochains : Carrarese (Serie B, 4 j), Ascoli (Serie B, 8 j)  ||  Sampdoria : 13e/20 (17 pts en 14 m.) | repos 5 j | prochains : Modena (Serie B, 4 j), Vicenza (Serie B, 8 j)",
-   "day": "2026-12-04",
-   "kickoff": "2026-12-04T19:30Z",
-   "prio": 9
   },
   {
    "league": "Championship",
@@ -3723,6 +3725,24 @@
    "btts": "BTTS OUI 59%",
    "analyse": "2026-12-05 | Buts attendus Brentford 2.1 - Manchester City 1.1 | 1/N/2 : 50/18/32% | base sur 13 et 13 matchs joues | modele Poisson, aucun aleatoire",
    "contexte": "Face-à-face (8 confrontations) : Brentford 2V · 1N · Manchester City 5V (scores : 0-1 x2, 2-1, 1-0)  ||  Brentford : 6e/20 (21 pts en 13 m.) | repos 3 j | prochains : Fulham (Premier League, 7 j)  ||  Manchester City : 2e/20 (26 pts en 13 m.) | repos 3 j | match europeen proche : rotation possible | prochains : Barcelona (Ligue des champions, 3 j), Chelsea (Premier League, 7 j), Bradford City (Coupe de la Ligue (ENG), 10 j)",
+   "day": "2026-12-05",
+   "kickoff": "2026-12-05T20:00Z",
+   "prio": 3
+  },
+  {
+   "league": "La Liga",
+   "home": "Barcelona",
+   "away": "Celta Vigo",
+   "status": "today",
+   "conf": 76,
+   "victoire": "Victoire Barcelona",
+   "score_exact": "2-1 (9%) · 3-1 (8%)",
+   "double_chance": "1X 90%",
+   "corner": "N/D",
+   "over": "Over 2.5 68%",
+   "btts": "BTTS OUI 52%",
+   "analyse": "2026-12-05 | Buts attendus Barcelona 2.7 - Celta Vigo 0.8 | 1/N/2 : 76/14/10% | base sur 15 et 14 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (8 confrontations) : Barcelona 6V · 1N · Celta Vigo 1V (scores : 1-0 x2, 1-2, 3-2)  ||  Barcelona : 1e/20 (42 pts en 15 m.) | repos 3 j | match europeen proche : rotation possible | prochains : Manchester City (Ligue des champions, 3 j), Málaga (La Liga, 7 j), Real Zaragoza (Coupe du Roi, 11 j)  ||  Celta Vigo : 14e/20 (13 pts en 14 m.) | repos 3 j | prochains : Marseille (Ligue Europa, 5 j), Espanyol (La Liga, 9 j)",
    "day": "2026-12-05",
    "kickoff": "2026-12-05T20:00Z",
    "prio": 3
