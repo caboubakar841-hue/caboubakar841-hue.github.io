@@ -1,7 +1,7 @@
 {
- "date": "2026-12-05 20:16 UTC",
+ "date": "2026-12-05 20:24 UTC",
  "version": "V17",
- "ts": "2026-12-05T20:16:14.232788+00:00",
+ "ts": "2026-12-05T20:24:32.692340+00:00",
  "stats": {
   "n": 878,
   "n_avant": 373,
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:740~e:401882786\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 4 s"
+  "Durée du run : 3 s"
  ],
  "tickets": [
   {
@@ -2744,8 +2744,8 @@
    "day": "2026-12-05",
    "kickoff": "2026-12-05T20:10Z",
    "prio": -1,
-   "live_score": "0-0",
-   "minute": "5'"
+   "live_score": "1-0",
+   "minute": "13'"
   },
   {
    "league": "Premier League",
@@ -2765,7 +2765,7 @@
    "kickoff": "2026-12-05T20:00Z",
    "prio": 3,
    "live_score": "0-0",
-   "minute": "16'"
+   "minute": "24'"
   },
   {
    "league": "La Liga",
@@ -2785,7 +2785,7 @@
    "kickoff": "2026-12-05T20:00Z",
    "prio": 3,
    "live_score": "0-0",
-   "minute": "12'"
+   "minute": "20'"
   },
   {
    "league": "Serie A",
@@ -2805,7 +2805,7 @@
    "kickoff": "2026-12-05T19:45Z",
    "prio": 3,
    "live_score": "0-1",
-   "minute": "31'"
+   "minute": "39'"
   },
   {
    "league": "Ligue 1",
@@ -2825,7 +2825,7 @@
    "kickoff": "2026-12-05T19:45Z",
    "prio": 3,
    "live_score": "1-1",
-   "minute": "31'"
+   "minute": "39'"
   },
   {
    "league": "Ligue 1",
@@ -2845,7 +2845,7 @@
    "kickoff": "2026-12-05T19:45Z",
    "prio": 3,
    "live_score": "0-1",
-   "minute": "31'"
+   "minute": "39'"
   },
   {
    "league": "Ligue 1",
@@ -2865,7 +2865,7 @@
    "kickoff": "2026-12-05T19:45Z",
    "prio": 3,
    "live_score": "0-0",
-   "minute": "31'"
+   "minute": "39'"
   },
   {
    "league": "Ligue 1",
@@ -2885,7 +2885,7 @@
    "kickoff": "2026-12-05T19:45Z",
    "prio": 3,
    "live_score": "0-0",
-   "minute": "31'"
+   "minute": "39'"
   },
   {
    "league": "La Liga 2",
@@ -2904,8 +2904,8 @@
    "day": "2026-12-05",
    "kickoff": "2026-12-05T20:00Z",
    "prio": 9,
-   "live_score": "1-0",
-   "minute": "15'"
+   "live_score": "1-1",
+   "minute": "23'"
   },
   {
    "league": "Serie B",
@@ -2924,8 +2924,8 @@
    "day": "2026-12-05",
    "kickoff": "2026-12-05T18:30Z",
    "prio": 9,
-   "live_score": "1-1",
-   "minute": "81'"
+   "live_score": "2-1",
+   "minute": "90'"
   },
   {
    "league": "2. Bundesliga",
@@ -2945,7 +2945,7 @@
    "kickoff": "2026-12-05T19:30Z",
    "prio": 9,
    "live_score": "0-2",
-   "minute": "45'+1'"
+   "minute": "HT"
   },
   {
    "league": "Ligue 2",
@@ -2965,7 +2965,7 @@
    "kickoff": "2026-12-05T19:45Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "30'"
+   "minute": "38'"
   },
   {
    "league": "Eredivisie",
@@ -2985,7 +2985,7 @@
    "kickoff": "2026-12-05T19:00Z",
    "prio": 9,
    "live_score": "0-1",
-   "minute": "46'"
+   "minute": "54'"
   },
   {
    "league": "Eredivisie",
@@ -3005,7 +3005,7 @@
    "kickoff": "2026-12-05T20:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "14'"
+   "minute": "22'"
   },
   {
    "league": "Bundesliga (AUT)",
@@ -3025,7 +3025,7 @@
    "kickoff": "2026-12-05T18:30Z",
    "prio": 9,
    "live_score": "0-1",
-   "minute": "87'"
+   "minute": "90'+6'"
   },
   {
    "league": "Liga Bolivie",
@@ -3045,7 +3045,7 @@
    "kickoff": "2026-12-05T19:30Z",
    "prio": 12,
    "live_score": "0-1",
-   "minute": "45'"
+   "minute": "HT"
   },
   {
    "league": "Liga Bolivie",
@@ -3065,7 +3065,7 @@
    "kickoff": "2026-12-05T19:30Z",
    "prio": 12,
    "live_score": "0-0",
-   "minute": "45'+1'"
+   "minute": "HT"
   },
   {
    "league": "Liga Equateur",
@@ -3085,7 +3085,7 @@
    "kickoff": "2026-12-05T19:00Z",
    "prio": 12,
    "live_score": "1-2",
-   "minute": "56'"
+   "minute": "64'"
   },
   {
    "league": "Concacaf W Championship",
@@ -3105,7 +3105,27 @@
    "kickoff": "2026-12-05T20:00Z",
    "prio": 13,
    "live_score": "1-0",
-   "minute": "16'"
+   "minute": "24'"
+  },
+  {
+   "league": "FIFA Women's World Cup Qualifying - UEFA",
+   "home": "Italy",
+   "away": "Finland",
+   "status": "live",
+   "conf": 80,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "1-2 (8%) · 2-1 (7%)",
+   "double_chance": "12 80%",
+   "corner": "N/D",
+   "over": "Over 2.5 76%",
+   "btts": "BTTS OUI 74%",
+   "analyse": "2026-12-05 | Buts attendus Italy 1.8 - Finland 2.2 | 1/N/2 : 33/20/47% | base sur 6 et 6 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Italy : repos 20 j  ||  Finland : repos 20 j",
+   "day": "2026-12-05",
+   "kickoff": "2026-12-05T20:15Z",
+   "prio": 13,
+   "live_score": "0-0",
+   "minute": "9'"
   },
   {
    "league": "Liga Portugal",
@@ -3321,24 +3341,6 @@
    "contexte": "Malta : repos 19 j  ||  Israel : repos 18 j",
    "day": "2026-12-05",
    "kickoff": "2026-12-05T18:00Z",
-   "prio": 13
-  },
-  {
-   "league": "FIFA Women's World Cup Qualifying - UEFA",
-   "home": "Italy",
-   "away": "Finland",
-   "status": "today",
-   "conf": 80,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "1-2 (8%) · 2-1 (7%)",
-   "double_chance": "12 80%",
-   "corner": "N/D",
-   "over": "Over 2.5 76%",
-   "btts": "BTTS OUI 74%",
-   "analyse": "2026-12-05 | Buts attendus Italy 1.8 - Finland 2.2 | 1/N/2 : 33/20/47% | base sur 6 et 6 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Italy : repos 20 j  ||  Finland : repos 20 j",
-   "day": "2026-12-05",
-   "kickoff": "2026-12-05T20:15Z",
    "prio": 13
   },
   {
@@ -3823,6 +3825,24 @@
    "btts": "BTTS NON 51%",
    "analyse": "2026-12-06 | Buts attendus RC Celta Fortuna 1.1 - Mallorca 1.4 | 1/N/2 : 30/27/43% | base sur 15 et 14 matchs joues | modele Poisson, aucun aleatoire",
    "contexte": "RC Celta Fortuna : 19e/22 (14 pts en 15 m.) | enjeu fort (proche d'une zone cle) | repos 6 j | prochains : Las Palmas (La Liga 2, 6 j)  ||  Mallorca : 9e/22 (22 pts en 14 m.) | repos 4 j | prochains : FC Andorra (La Liga 2, 3 j), Burgos (La Liga 2, 7 j)",
+   "day": "2026-12-06",
+   "kickoff": "2026-12-06T13:00Z",
+   "prio": 9
+  },
+  {
+   "league": "Super Lig",
+   "home": "Besiktas",
+   "away": "Samsunspor",
+   "status": "today",
+   "conf": 65,
+   "victoire": "Victoire Besiktas",
+   "score_exact": "2-1 (8%) · 3-1 (7%)",
+   "double_chance": "1X 88%",
+   "corner": "N/D",
+   "over": "Over 2.5 68%",
+   "btts": "BTTS OUI 61%",
+   "analyse": "2026-12-06 | Buts attendus Besiktas 2.8 - Samsunspor 1.0 | 1/N/2 : 65/23/12% | base sur 12 et 12 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (6 confrontations) : Besiktas 2V · 3N · Samsunspor 1V (scores : 1-1 x2, 2-1, 2-0)  ||  Besiktas : 5e/18 (23 pts en 12 m.) | repos 6 j | match europeen proche : rotation possible | prochains : Bayer Leverkusen (Ligue Europa, 4 j), Gaziantep FK (Super Lig, 8 j)  ||  Samsunspor : 16e/18 (9 pts en 12 m.) | repos 8 j | prochains : Alanyaspor (Super Lig, 6 j)",
    "day": "2026-12-06",
    "kickoff": "2026-12-06T13:00Z",
    "prio": 9
