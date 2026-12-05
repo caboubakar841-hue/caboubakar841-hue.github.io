@@ -1,27 +1,27 @@
 {
- "date": "2026-12-05 10:32 UTC",
+ "date": "2026-12-05 10:40 UTC",
  "version": "V17",
- "ts": "2026-12-05T10:32:36.108273+00:00",
+ "ts": "2026-12-05T10:40:52.579180+00:00",
  "stats": {
-  "n": 808,
-  "n_avant": 316,
+  "n": 809,
+  "n_avant": 317,
   "dc": 78,
   "over": 57,
   "btts": 56,
   "score": 19,
   "1x2": 58,
-  "n_fav": 404,
+  "n_fav": 405,
   "serre": 75,
   "n_serre": 404,
   "base_dom": 46,
   "n_euro": 21,
   "dc_euro": 86,
-  "n_ctx": 223,
-  "brier_ctx": 0.611,
-  "brier_base": 0.611,
-  "n_h2h": 206,
-  "brier_h2h": 0.608,
-  "brier_noh2h": 0.609
+  "n_ctx": 224,
+  "brier_ctx": 0.61,
+  "brier_base": 0.61,
+  "n_h2h": 207,
+  "brier_h2h": 0.607,
+  "brier_noh2h": 0.608
  },
  "diag": [
   "Compétitions suivies : 91 dont 15 découvertes automatiquement",
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:740~e:401882786\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 4 s"
+  "Durée du run : 6 s"
  ],
  "tickets": [
   {
@@ -2745,7 +2745,7 @@
    "kickoff": "2026-12-05T10:30Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "2'"
+   "minute": "10'"
   },
   {
    "league": "Russian Premier League",
@@ -2765,27 +2765,7 @@
    "kickoff": "2026-12-05T10:00Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "30'"
-  },
-  {
-   "league": "A-League",
-   "home": "Western Sydney Wanderers FC",
-   "away": "Perth Glory FC",
-   "status": "live",
-   "conf": 57,
-   "victoire": "Victoire Western Sydney Wanderers FC",
-   "score_exact": "2-1 (10%) · 3-1 (6%)",
-   "double_chance": "12 83%",
-   "corner": "N/D",
-   "over": "Over 2.5 54%",
-   "btts": "BTTS OUI 51%",
-   "analyse": "2026-12-05 | Buts attendus Western Sydney Wanderers FC 1.8 - Perth Glory FC 1.0 | 1/N/2 : 57/17/26% | base sur 5 et 5 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (8 confrontations) : Western Sydney Wanderers FC 5V · 0N · Perth Glory FC 3V (scores : 0-1 x2, 2-1 x2, 2-0)  ||  Western Sydney Wanderers FC : repos 15 j | prochains : Wellington Phoenix (A-League, 8 j), Brisbane Roar FC (A-League, 14 j)  ||  Perth Glory FC : repos 14 j | prochains : Melbourne City FC (A-League, 6 j), Sydney FC (A-League, 13 j)",
-   "day": "2026-12-05",
-   "kickoff": "2026-12-05T08:40Z",
-   "prio": 12,
-   "live_score": "1-0",
-   "minute": "89'"
+   "minute": "38'"
   },
   {
    "league": "FIFA Women's World Cup Qualifying - Playoff Tournament",
@@ -3506,6 +3486,26 @@
    "day": "2026-12-05",
    "kickoff": "2026-12-05T14:00Z",
    "prio": 9
+  },
+  {
+   "league": "A-League",
+   "home": "Western Sydney Wanderers FC",
+   "away": "Perth Glory FC",
+   "status": "finished",
+   "conf": 57,
+   "victoire": "Victoire Western Sydney Wanderers FC",
+   "score_exact": "2-1 (10%) · 3-1 (6%)",
+   "double_chance": "12 83%",
+   "corner": "N/D",
+   "over": "Over 2.5 54%",
+   "btts": "BTTS OUI 51%",
+   "analyse": "Resultat 1-0 | 1X2 OK | DC OK | O/U RATE | BTTS RATE | Score RATE | pronostic fige avant match",
+   "contexte": "Face-à-face (8 confrontations) : Western Sydney Wanderers FC 5V · 0N · Perth Glory FC 3V (scores : 0-1 x2, 2-1 x2, 2-0)  ||  Western Sydney Wanderers FC : repos 15 j | prochains : Wellington Phoenix (A-League, 8 j), Brisbane Roar FC (A-League, 14 j)  ||  Perth Glory FC : repos 14 j | prochains : Melbourne City FC (A-League, 6 j), Sydney FC (A-League, 13 j)",
+   "day": "2026-12-05",
+   "kickoff": "2026-12-05T08:40Z",
+   "prio": 12,
+   "live_score": "1-0",
+   "minute": "FT"
   },
   {
    "league": "J1 League",
@@ -4285,26 +4285,6 @@
    "kickoff": "2026-12-04T16:30Z",
    "prio": 9,
    "live_score": "1-2",
-   "minute": "FT"
-  },
-  {
-   "league": "Women's International Friendly",
-   "home": "Algeria",
-   "away": "Nigeria",
-   "status": "finished",
-   "conf": 78,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "2-1 (8%) · 1-2 (7%)",
-   "double_chance": "12 78%",
-   "corner": "N/D",
-   "over": "Over 2.5 70%",
-   "btts": "BTTS OUI 70%",
-   "analyse": "Resultat 3-1 | 1X2 OK | DC OK | O/U OK | BTTS OK | Score RATE | calcule apres coup, sans voir le match",
-   "contexte": "",
-   "day": "2026-12-04",
-   "kickoff": "2026-12-04T16:00Z",
-   "prio": -1,
-   "live_score": "3-1",
    "minute": "FT"
   }
  ]
