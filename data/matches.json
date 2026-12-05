@@ -1,16 +1,16 @@
 {
- "date": "2026-12-05 20:32 UTC",
+ "date": "2026-12-05 20:41 UTC",
  "version": "V17",
- "ts": "2026-12-05T20:32:51.318655+00:00",
+ "ts": "2026-12-05T20:41:12.980920+00:00",
  "stats": {
-  "n": 880,
+  "n": 881,
   "n_avant": 375,
   "dc": 78,
   "over": 57,
   "btts": 56,
   "score": 19,
   "1x2": 56,
-  "n_fav": 442,
+  "n_fav": 443,
   "serre": 75,
   "n_serre": 438,
   "base_dom": 46,
@@ -29,12 +29,12 @@
   "Matchs ignorés car illisibles : 0",
   "Matchs sans données masqués (remplacés par d'autres) : 61",
   "Matchs africains affichés (à venir / live) : 1",
-  "Matchs ajoutés par le filet « tous les matchs ESPN » : 30",
+  "Matchs ajoutés par le filet « tous les matchs ESPN » : 29",
   "Cartes à venir affichées : 40 (jours : 2026-12-05, 2026-12-06, 2026-12-07)",
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:740~e:401882786\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 8 s"
+  "Durée du run : 5 s"
  ],
  "tickets": [
   {
@@ -2745,7 +2745,7 @@
    "kickoff": "2026-12-05T20:10Z",
    "prio": -1,
    "live_score": "1-0",
-   "minute": "22'"
+   "minute": "30'"
   },
   {
    "league": "Premier League",
@@ -2765,7 +2765,7 @@
    "kickoff": "2026-12-05T20:00Z",
    "prio": 3,
    "live_score": "0-0",
-   "minute": "33'"
+   "minute": "41'"
   },
   {
    "league": "La Liga",
@@ -2785,7 +2785,7 @@
    "kickoff": "2026-12-05T20:00Z",
    "prio": 3,
    "live_score": "0-0",
-   "minute": "28'"
+   "minute": "37'"
   },
   {
    "league": "Serie A",
@@ -2905,7 +2905,7 @@
    "kickoff": "2026-12-05T20:00Z",
    "prio": 9,
    "live_score": "1-1",
-   "minute": "32'"
+   "minute": "40'"
   },
   {
    "league": "2. Bundesliga",
@@ -2925,7 +2925,7 @@
    "kickoff": "2026-12-05T19:30Z",
    "prio": 9,
    "live_score": "0-2",
-   "minute": "HT"
+   "minute": "53'"
   },
   {
    "league": "Ligue 2",
@@ -2945,7 +2945,7 @@
    "kickoff": "2026-12-05T19:45Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "45'+1'"
+   "minute": "HT"
   },
   {
    "league": "Eredivisie",
@@ -2965,7 +2965,7 @@
    "kickoff": "2026-12-05T19:00Z",
    "prio": 9,
    "live_score": "0-1",
-   "minute": "63'"
+   "minute": "72'"
   },
   {
    "league": "Eredivisie",
@@ -2985,7 +2985,7 @@
    "kickoff": "2026-12-05T20:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "31'"
+   "minute": "39'"
   },
   {
    "league": "Liga Portugal",
@@ -3005,7 +3005,7 @@
    "kickoff": "2026-12-05T20:30Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "2'"
+   "minute": "11'"
   },
   {
    "league": "Liga Bolivie",
@@ -3025,7 +3025,7 @@
    "kickoff": "2026-12-05T19:30Z",
    "prio": 12,
    "live_score": "0-1",
-   "minute": "HT"
+   "minute": "52'"
   },
   {
    "league": "Liga Bolivie",
@@ -3045,7 +3045,7 @@
    "kickoff": "2026-12-05T19:30Z",
    "prio": 12,
    "live_score": "0-0",
-   "minute": "HT"
+   "minute": "53'"
   },
   {
    "league": "Liga Equateur",
@@ -3064,8 +3064,8 @@
    "day": "2026-12-05",
    "kickoff": "2026-12-05T19:00Z",
    "prio": 12,
-   "live_score": "2-2",
-   "minute": "72'"
+   "live_score": "3-2",
+   "minute": "80'"
   },
   {
    "league": "Concacaf W Championship",
@@ -3085,7 +3085,7 @@
    "kickoff": "2026-12-05T20:00Z",
    "prio": 13,
    "live_score": "1-1",
-   "minute": "33'"
+   "minute": "41'"
   },
   {
    "league": "FIFA Women's World Cup Qualifying - UEFA",
@@ -3105,7 +3105,7 @@
    "kickoff": "2026-12-05T20:15Z",
    "prio": 13,
    "live_score": "0-0",
-   "minute": "17'"
+   "minute": "25'"
   },
   {
    "league": "Guatemalan Liga Nacional",
@@ -3286,24 +3286,6 @@
    "day": "2026-12-05",
    "kickoff": "2026-12-05T22:00Z",
    "prio": 12
-  },
-  {
-   "league": "Women's International Friendly",
-   "home": "Malta",
-   "away": "Israel",
-   "status": "today",
-   "conf": 55,
-   "victoire": "Victoire Malta",
-   "score_exact": "1-0 (15%) · 2-0 (11%)",
-   "double_chance": "1X 81%",
-   "corner": "N/D",
-   "over": "Under 2.5 57%",
-   "btts": "BTTS NON 56%",
-   "analyse": "2026-12-05 | Buts attendus Malta 1.6 - Israel 0.8 | 1/N/2 : 55/25/19% | base sur 6 et 6 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Malta : repos 19 j  ||  Israel : repos 18 j",
-   "day": "2026-12-05",
-   "kickoff": "2026-12-05T18:00Z",
-   "prio": 13
   },
   {
    "league": "Concacaf W Championship",
@@ -3828,6 +3810,24 @@
    "prio": 9
   },
   {
+   "league": "Super League (GRE)",
+   "home": "Kalamata",
+   "away": "Levadiakos",
+   "status": "today",
+   "conf": 61,
+   "victoire": "Victoire Kalamata",
+   "score_exact": "1-0 (17%) · 2-0 (14%)",
+   "double_chance": "1X 85%",
+   "corner": "N/D",
+   "over": "Under 2.5 60%",
+   "btts": "BTTS NON 62%",
+   "analyse": "2026-12-06 | Buts attendus Kalamata 1.6 - Levadiakos 0.6 | 1/N/2 : 61/24/15% | base sur 12 et 12 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Kalamata : 9e/14 (13 pts en 12 m.) | repos 8 j | prochains : Panetolikos (Super League (GRE), 6 j)  ||  Levadiakos : 13e/14 (7 pts en 12 m.) | repos 7 j | prochains : Asteras Tripoli (Super League (GRE), 6 j), Volos NFC (Super League (GRE), 13 j)",
+   "day": "2026-12-06",
+   "kickoff": "2026-12-06T13:00Z",
+   "prio": 9
+  },
+  {
    "league": "Serie B",
    "home": "Juve Stabia",
    "away": "Benevento",
@@ -3885,6 +3885,26 @@
    "kickoff": "2026-12-05T18:00Z",
    "prio": 9,
    "live_score": "2-2",
+   "minute": "FT"
+  },
+  {
+   "league": "Women's International Friendly",
+   "home": "Malta",
+   "away": "Israel",
+   "status": "finished",
+   "conf": 55,
+   "victoire": "Victoire Malta",
+   "score_exact": "1-0 (15%) · 2-0 (11%)",
+   "double_chance": "1X 81%",
+   "corner": "N/D",
+   "over": "Under 2.5 57%",
+   "btts": "BTTS NON 56%",
+   "analyse": "Resultat 1-2 | 1X2 RATE | DC RATE | O/U RATE | BTTS RATE | Score RATE | calcule apres coup, sans voir le match",
+   "contexte": "",
+   "day": "2026-12-05",
+   "kickoff": "2026-12-05T18:00Z",
+   "prio": 13,
+   "live_score": "1-2",
    "minute": "FT"
   },
   {
@@ -4605,26 +4625,6 @@
    "kickoff": "2026-12-05T15:00Z",
    "prio": 9,
    "live_score": "1-1",
-   "minute": "FT"
-  },
-  {
-   "league": "Championship",
-   "home": "Portsmouth",
-   "away": "West Bromwich Albion",
-   "status": "finished",
-   "conf": 71,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "0-1 (13%) · 1-0 (12%)",
-   "double_chance": "12 71%",
-   "corner": "N/D",
-   "over": "Under 2.5 64%",
-   "btts": "BTTS NON 58%",
-   "analyse": "Resultat 0-2 | 1X2 OK | DC OK | O/U OK | BTTS OK | Score RATE | pronostic fige avant match",
-   "contexte": "Face-à-face (4 confrontations) : Portsmouth 1V · 1N · West Bromwich Albion 2V (scores : 0-3, 1-5, 1-1)  ||  Portsmouth : 13e/24 (26 pts en 17 m.) | repos 7 j | prochains : Preston North End (Championship, 4 j), Birmingham City (Championship, 7 j), Middlesbrough (Championship, 14 j)  ||  West Bromwich Albion : 5e/24 (32 pts en 17 m.) | enjeu fort (proche d'une zone cle) | repos 7 j | prochains : Cardiff City (Championship, 3 j), Stoke City (Championship, 7 j), Sheffield United (Championship, 13 j)",
-   "day": "2026-12-05",
-   "kickoff": "2026-12-05T15:00Z",
-   "prio": 9,
-   "live_score": "0-2",
    "minute": "FT"
   }
  ]
