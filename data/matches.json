@@ -1,7 +1,7 @@
 {
- "date": "2026-12-05 19:25 UTC",
+ "date": "2026-12-05 19:34 UTC",
  "version": "V17",
- "ts": "2026-12-05T19:25:45.336085+00:00",
+ "ts": "2026-12-05T19:34:25.407751+00:00",
  "stats": {
   "n": 876,
   "n_avant": 371,
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:740~e:401882786\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 28 s"
+  "Durée du run : 4 s"
  ],
  "tickets": [
   {
@@ -2748,6 +2748,26 @@
    "minute": "HT"
   },
   {
+   "league": "2. Bundesliga",
+   "home": "Hannover 96",
+   "away": "Hertha Berlin",
+   "status": "live",
+   "conf": 76,
+   "victoire": "Serré : Nul ou Hertha Berlin",
+   "score_exact": "1-1 (14%) · 0-1 (10%)",
+   "double_chance": "X2 76%",
+   "corner": "N/D",
+   "over": "Under 2.5 51%",
+   "btts": "BTTS OUI 54%",
+   "analyse": "2026-12-05 | Buts attendus Hannover 96 1.0 - Hertha Berlin 1.7 | 1/N/2 : 24/29/47% | base sur 11 et 11 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (4 confrontations) : Hannover 96 1V · 2N · Hertha Berlin 1V (scores : 0-0, 1-1, 0-3)  ||  Hannover 96 : 6e/18 (18 pts en 11 m.) | repos 7 j | prochains : Holstein Kiel (2. Bundesliga, 7 j)  ||  Hertha Berlin : 1e/18 (31 pts en 11 m.) | repos 4 j | prochains : SV Darmstadt 98 (2. Bundesliga, 7 j), St. Pauli (2. Bundesliga, 14 j)",
+   "day": "2026-12-05",
+   "kickoff": "2026-12-05T19:30Z",
+   "prio": 9,
+   "live_score": "0-0",
+   "minute": "5'"
+  },
+  {
    "league": "Eredivisie",
    "home": "Sparta Rotterdam",
    "away": "NEC Nijmegen",
@@ -2765,7 +2785,7 @@
    "kickoff": "2026-12-05T17:45Z",
    "prio": 9,
    "live_score": "0-3",
-   "minute": "83'"
+   "minute": "90'+1'"
   },
   {
    "league": "Eredivisie",
@@ -2785,7 +2805,7 @@
    "kickoff": "2026-12-05T19:00Z",
    "prio": 9,
    "live_score": "0-1",
-   "minute": "16'"
+   "minute": "24'"
   },
   {
    "league": "Liga Portugal",
@@ -2805,7 +2825,7 @@
    "kickoff": "2026-12-05T18:00Z",
    "prio": 9,
    "live_score": "0-1",
-   "minute": "65'"
+   "minute": "73'"
   },
   {
    "league": "Bundesliga (AUT)",
@@ -2825,7 +2845,47 @@
    "kickoff": "2026-12-05T18:30Z",
    "prio": 9,
    "live_score": "0-1",
-   "minute": "HT"
+   "minute": "46'"
+  },
+  {
+   "league": "Liga Bolivie",
+   "home": "Real Oruro",
+   "away": "Real Tomayapo",
+   "status": "live",
+   "conf": 76,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "1-0 (13%) · 0-1 (10%)",
+   "double_chance": "12 76%",
+   "corner": "N/D",
+   "over": "Under 2.5 55%",
+   "btts": "BTTS NON 52%",
+   "analyse": "2026-12-05 | Buts attendus Real Oruro 1.3 - Real Tomayapo 1.1 | 1/N/2 : 45/24/31% | base sur 13 et 13 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (3 confrontations) : Real Oruro 2V · 0N · Real Tomayapo 1V (scores : 2-3, 5-2, 2-1)  ||  Real Oruro : repos 4 j | prochains : Oriente Petrolero (Liga Bolivie, 6 j)  ||  Real Tomayapo : repos 4 j | prochains : Universitario de Vinto (Liga Bolivie, 7 j)",
+   "day": "2026-12-05",
+   "kickoff": "2026-12-05T19:30Z",
+   "prio": 12,
+   "live_score": "0-0",
+   "minute": "3'"
+  },
+  {
+   "league": "Liga Bolivie",
+   "home": "Universitario de Vinto",
+   "away": "Oriente Petrolero",
+   "status": "live",
+   "conf": 75,
+   "victoire": "Serré : Nul ou Universitario de Vinto",
+   "score_exact": "1-1 (15%) · 1-0 (9%)",
+   "double_chance": "1X 75%",
+   "corner": "N/D",
+   "over": "Under 2.5 50%",
+   "btts": "BTTS OUI 56%",
+   "analyse": "2026-12-05 | Buts attendus Universitario de Vinto 1.7 - Oriente Petrolero 1.1 | 1/N/2 : 43/32/25% | base sur 12 et 13 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (8 confrontations) : Universitario de Vinto 2V · 4N · Oriente Petrolero 2V (scores : 0-0 x2, 1-1 x2, 1-2)  ||  Universitario de Vinto : repos 4 j | prochains : Real Tomayapo (Liga Bolivie, 7 j)  ||  Oriente Petrolero : repos 3 j | prochains : Real Oruro (Liga Bolivie, 6 j)",
+   "day": "2026-12-05",
+   "kickoff": "2026-12-05T19:30Z",
+   "prio": 12,
+   "live_score": "0-0",
+   "minute": "4'"
   },
   {
    "league": "Liga Equateur",
@@ -2844,8 +2904,8 @@
    "day": "2026-12-05",
    "kickoff": "2026-12-05T19:00Z",
    "prio": 12,
-   "live_score": "0-1",
-   "minute": "26'"
+   "live_score": "1-2",
+   "minute": "34'"
   },
   {
    "league": "Women's International Friendly",
@@ -2992,24 +3052,6 @@
    "prio": 3
   },
   {
-   "league": "2. Bundesliga",
-   "home": "Hannover 96",
-   "away": "Hertha Berlin",
-   "status": "today",
-   "conf": 76,
-   "victoire": "Serré : Nul ou Hertha Berlin",
-   "score_exact": "1-1 (14%) · 0-1 (10%)",
-   "double_chance": "X2 76%",
-   "corner": "N/D",
-   "over": "Under 2.5 51%",
-   "btts": "BTTS OUI 54%",
-   "analyse": "2026-12-05 | Buts attendus Hannover 96 1.0 - Hertha Berlin 1.7 | 1/N/2 : 24/29/47% | base sur 11 et 11 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (4 confrontations) : Hannover 96 1V · 2N · Hertha Berlin 1V (scores : 0-0, 1-1, 0-3)  ||  Hannover 96 : 6e/18 (18 pts en 11 m.) | repos 7 j | prochains : Holstein Kiel (2. Bundesliga, 7 j)  ||  Hertha Berlin : 1e/18 (31 pts en 11 m.) | repos 4 j | prochains : SV Darmstadt 98 (2. Bundesliga, 7 j), St. Pauli (2. Bundesliga, 14 j)",
-   "day": "2026-12-05",
-   "kickoff": "2026-12-05T19:30Z",
-   "prio": 9
-  },
-  {
    "league": "Ligue 2",
    "home": "Saint-Étienne",
    "away": "AS Nancy Lorraine",
@@ -3098,42 +3140,6 @@
    "day": "2026-12-05",
    "kickoff": "2026-12-05T21:00Z",
    "prio": 9
-  },
-  {
-   "league": "Liga Bolivie",
-   "home": "Real Oruro",
-   "away": "Real Tomayapo",
-   "status": "today",
-   "conf": 76,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "1-0 (13%) · 0-1 (10%)",
-   "double_chance": "12 76%",
-   "corner": "N/D",
-   "over": "Under 2.5 55%",
-   "btts": "BTTS NON 52%",
-   "analyse": "2026-12-05 | Buts attendus Real Oruro 1.3 - Real Tomayapo 1.1 | 1/N/2 : 45/24/31% | base sur 13 et 13 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (3 confrontations) : Real Oruro 2V · 0N · Real Tomayapo 1V (scores : 2-3, 5-2, 2-1)  ||  Real Oruro : repos 4 j | prochains : Oriente Petrolero (Liga Bolivie, 6 j)  ||  Real Tomayapo : repos 4 j | prochains : Universitario de Vinto (Liga Bolivie, 7 j)",
-   "day": "2026-12-05",
-   "kickoff": "2026-12-05T19:30Z",
-   "prio": 12
-  },
-  {
-   "league": "Liga Bolivie",
-   "home": "Universitario de Vinto",
-   "away": "Oriente Petrolero",
-   "status": "today",
-   "conf": 75,
-   "victoire": "Serré : Nul ou Universitario de Vinto",
-   "score_exact": "1-1 (15%) · 1-0 (9%)",
-   "double_chance": "1X 75%",
-   "corner": "N/D",
-   "over": "Under 2.5 50%",
-   "btts": "BTTS OUI 56%",
-   "analyse": "2026-12-05 | Buts attendus Universitario de Vinto 1.7 - Oriente Petrolero 1.1 | 1/N/2 : 43/32/25% | base sur 12 et 13 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (8 confrontations) : Universitario de Vinto 2V · 4N · Oriente Petrolero 2V (scores : 0-0 x2, 1-1 x2, 1-2)  ||  Universitario de Vinto : repos 4 j | prochains : Real Tomayapo (Liga Bolivie, 7 j)  ||  Oriente Petrolero : repos 3 j | prochains : Real Oruro (Liga Bolivie, 6 j)",
-   "day": "2026-12-05",
-   "kickoff": "2026-12-05T19:30Z",
-   "prio": 12
   },
   {
    "league": "Primera Paraguay",
@@ -3565,6 +3571,60 @@
    "contexte": "SV Elversberg : 15e/18 (13 pts en 11 m.) | repos 8 j | prochains : SC Paderborn 07 (Bundesliga, 6 j), Hamburg SV (Bundesliga, 13 j)  ||  VfB Stuttgart : 11e/18 (14 pts en 11 m.) | repos 5 j | match europeen proche : rotation possible | prochains : Lille (Ligue des champions, 3 j), 1. FC Union Berlin (Bundesliga, 6 j)",
    "day": "2026-12-06",
    "kickoff": "2026-12-06T16:30Z",
+   "prio": 3
+  },
+  {
+   "league": "Serie A",
+   "home": "Juventus",
+   "away": "Udinese",
+   "status": "today",
+   "conf": 66,
+   "victoire": "Victoire Juventus",
+   "score_exact": "2-1 (11%) · 3-1 (7%)",
+   "double_chance": "12 84%",
+   "corner": "N/D",
+   "over": "Over 2.5 57%",
+   "btts": "BTTS OUI 52%",
+   "analyse": "2026-12-06 | Buts attendus Juventus 1.9 - Udinese 1.0 | 1/N/2 : 66/16/18% | base sur 13 et 13 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (8 confrontations) : Juventus 7V · 0N · Udinese 1V (scores : 1-0 x3, 2-0 x2, 3-0)  ||  Juventus : 8e/20 (21 pts en 13 m.) | repos 3 j | match europeen proche : rotation possible | prochains : Hapoel Be'er (Ligue Europa, 4 j), Monza (Serie A, 8 j), AS Roma (Serie A, 13 j)  ||  Udinese : 17e/20 (9 pts en 13 m.) | repos 7 j | prochains : Frosinone (Serie A, 5 j)",
+   "day": "2026-12-06",
+   "kickoff": "2026-12-06T17:00Z",
+   "prio": 3
+  },
+  {
+   "league": "La Liga",
+   "home": "Getafe",
+   "away": "Valencia",
+   "status": "today",
+   "conf": 72,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "0-1 (20%) · 1-0 (14%)",
+   "double_chance": "12 72%",
+   "corner": "N/D",
+   "over": "Under 2.5 75%",
+   "btts": "BTTS NON 70%",
+   "analyse": "2026-12-06 | Buts attendus Getafe 0.8 - Valencia 0.9 | 1/N/2 : 30/28/42% | base sur 13 et 14 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (8 confrontations) : Getafe 2V · 1N · Valencia 5V (scores : 1-0 x2, 0-1 x2, 0-3 x2)  ||  Getafe : 16e/20 (13 pts en 13 m.) | repos 3 j | match europeen proche : rotation possible | prochains : Inter D'Escaldes (Conference League, 4 j), Real Sociedad (La Liga, 7 j), Ajax Amsterdam (Conference League, 11 j)  ||  Valencia : 17e/20 (13 pts en 14 m.) | repos 3 j | prochains : Atlético Madrid (La Liga, 7 j), Sant Andreu (Coupe du Roi, 10 j), Espanyol (La Liga, 13 j)",
+   "day": "2026-12-06",
+   "kickoff": "2026-12-06T17:30Z",
+   "prio": 3
+  },
+  {
+   "league": "Serie A",
+   "home": "AC Milan",
+   "away": "Parma",
+   "status": "today",
+   "conf": 64,
+   "victoire": "Victoire AC Milan",
+   "score_exact": "2-1 (8%) · 3-1 (7%)",
+   "double_chance": "1X 82%",
+   "corner": "N/D",
+   "over": "Over 2.5 59%",
+   "btts": "BTTS OUI 50%",
+   "analyse": "2026-12-06 | Buts attendus AC Milan 2.3 - Parma 0.8 | 1/N/2 : 64/18/18% | base sur 13 et 13 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (4 confrontations) : AC Milan 1V · 1N · Parma 2V (scores : 1-2, 3-2, 2-2)  ||  AC Milan : 4e/20 (30 pts en 13 m.) | repos 6 j | match europeen proche : rotation possible | prochains : Sunderland (Ligue Europa, 4 j), Napoli (Serie A, 7 j), Como (Serie A, 13 j)  ||  Parma : 19e/20 (8 pts en 13 m.) | repos 8 j | prochains : Fiorentina (Serie A, 7 j), Sassuolo (Serie A, 13 j)",
+   "day": "2026-12-06",
+   "kickoff": "2026-12-06T19:45Z",
    "prio": 3
   },
   {
