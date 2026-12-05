@@ -1,7 +1,7 @@
 {
- "date": "2026-12-05 12:54 UTC",
+ "date": "2026-12-05 13:02 UTC",
  "version": "V17",
- "ts": "2026-12-05T12:54:10.778886+00:00",
+ "ts": "2026-12-05T13:02:29.485804+00:00",
  "stats": {
   "n": 810,
   "n_avant": 318,
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:740~e:401882786\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 4 s"
+  "Durée du run : 8 s"
  ],
  "tickets": [
   {
@@ -2745,7 +2745,27 @@
    "kickoff": "2026-12-05T12:30Z",
    "prio": 3,
    "live_score": "1-0",
-   "minute": "24'"
+   "minute": "32'"
+  },
+  {
+   "league": "La Liga",
+   "home": "Racing Santander",
+   "away": "Deportivo",
+   "status": "live",
+   "conf": 78,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "1-2 (8%) · 2-1 (8%)",
+   "double_chance": "12 78%",
+   "corner": "N/D",
+   "over": "Over 2.5 69%",
+   "btts": "BTTS OUI 69%",
+   "analyse": "2026-12-05 | Buts attendus Racing Santander 1.7 - Deportivo 1.8 | 1/N/2 : 37/22/41% | base sur 13 et 13 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Racing Santander : 8e/20 (19 pts en 13 m.) | repos 4 j | prochains : Real Betis (La Liga, 7 j), Sevilla (La Liga, 14 j)  ||  Deportivo : 13e/20 (14 pts en 13 m.) | repos 3 j | prochains : Athletic Club (La Liga, 8 j), Mirandés (Coupe du Roi, 11 j)",
+   "day": "2026-12-05",
+   "kickoff": "2026-12-05T13:00Z",
+   "prio": 3,
+   "live_score": "0-0",
+   "minute": "2'"
   },
   {
    "league": "Championship",
@@ -2764,8 +2784,8 @@
    "day": "2026-12-05",
    "kickoff": "2026-12-05T12:30Z",
    "prio": 9,
-   "live_score": "0-0",
-   "minute": "23'"
+   "live_score": "2-0",
+   "minute": "31'"
   },
   {
    "league": "Championship",
@@ -2785,7 +2805,7 @@
    "kickoff": "2026-12-05T12:30Z",
    "prio": 9,
    "live_score": "1-1",
-   "minute": "24'"
+   "minute": "32'"
   },
   {
    "league": "Championship",
@@ -2805,7 +2825,7 @@
    "kickoff": "2026-12-05T12:30Z",
    "prio": 9,
    "live_score": "0-1",
-   "minute": "24'"
+   "minute": "32'"
   },
   {
    "league": "Championship",
@@ -2825,7 +2845,27 @@
    "kickoff": "2026-12-05T12:30Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "24'"
+   "minute": "32'"
+  },
+  {
+   "league": "La Liga 2",
+   "home": "Real Sociedad II",
+   "away": "Leganés",
+   "status": "live",
+   "conf": 76,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "2-1 (9%) · 1-2 (7%)",
+   "double_chance": "12 76%",
+   "corner": "N/D",
+   "over": "Over 2.5 58%",
+   "btts": "BTTS OUI 60%",
+   "analyse": "2026-12-05 | Buts attendus Real Sociedad II 1.7 - Leganés 1.3 | 1/N/2 : 45/24/31% | base sur 15 et 15 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (2 confrontations) : Real Sociedad II 1V · 0N · Leganés 1V (scores : 2-1, 0-2) - trop peu pour influer  ||  Real Sociedad II : 20e/22 (13 pts en 15 m.) | enjeu fort (proche d'une zone cle) | repos 7 j | prochains : Real Oviedo (La Liga 2, 7 j), Córdoba (La Liga 2, 14 j)  ||  Leganés : 15e/22 (18 pts en 15 m.) | repos 3 j | prochains : Ceuta (La Liga 2, 7 j)",
+   "day": "2026-12-05",
+   "kickoff": "2026-12-05T13:00Z",
+   "prio": 9,
+   "live_score": "0-0",
+   "minute": "2'"
   },
   {
    "league": "2. Bundesliga",
@@ -2888,6 +2928,46 @@
    "minute": "HT"
   },
   {
+   "league": "Ligue 2",
+   "home": "Dunkerque",
+   "away": "Red Star FC 93",
+   "status": "live",
+   "conf": 75,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "2-1 (9%) · 1-2 (7%)",
+   "double_chance": "12 75%",
+   "corner": "N/D",
+   "over": "Over 2.5 52%",
+   "btts": "BTTS OUI 56%",
+   "analyse": "2026-12-05 | Buts attendus Dunkerque 1.5 - Red Star FC 93 1.3 | 1/N/2 : 43/25/32% | base sur 10 et 10 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (4 confrontations) : Dunkerque 2V · 1N · Red Star FC 93 1V (scores : 2-0, 1-1, 3-0)  ||  Dunkerque : 11e/18 (14 pts en 10 m.) | repos 12 j | prochains : Stade Laval (Ligue 2, 6 j)  ||  Red Star FC 93 : 9e/18 (15 pts en 10 m.) | repos 7 j | prochains : Grenoble (Ligue 2, 7 j), Clermont Foot (Coupe de France, 13 j)",
+   "day": "2026-12-05",
+   "kickoff": "2026-12-05T13:00Z",
+   "prio": 9,
+   "live_score": "0-0",
+   "minute": "2'"
+  },
+  {
+   "league": "Super Lig",
+   "home": "Amed SFK",
+   "away": "Alanyaspor",
+   "status": "live",
+   "conf": 71,
+   "victoire": "Victoire Amed SFK",
+   "score_exact": "2-1 (9%) · 3-1 (8%)",
+   "double_chance": "1X 87%",
+   "corner": "N/D",
+   "over": "Over 2.5 68%",
+   "btts": "BTTS OUI 57%",
+   "analyse": "2026-12-05 | Buts attendus Amed SFK 2.5 - Alanyaspor 1.0 | 1/N/2 : 71/17/13% | base sur 12 et 12 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Amed SFK : 5e/18 (23 pts en 12 m.) | repos 7 j | prochains : Çorum FK (Super Lig, 6 j), Goztepe (Super Lig, 13 j)  ||  Alanyaspor : 14e/18 (11 pts en 12 m.) | repos 8 j | prochains : Samsunspor (Super Lig, 7 j), Galatasaray (Super Lig, 14 j)",
+   "day": "2026-12-05",
+   "kickoff": "2026-12-05T13:00Z",
+   "prio": 9,
+   "live_score": "0-1",
+   "minute": "3'"
+  },
+  {
    "league": "Russian Premier League",
    "home": "Rodina Moscow",
    "away": "CSKA Moscow",
@@ -2904,8 +2984,8 @@
    "day": "2026-12-05",
    "kickoff": "2026-12-05T12:15Z",
    "prio": 9,
-   "live_score": "1-1",
-   "minute": "38'"
+   "live_score": "2-1",
+   "minute": "45'+1'"
   },
   {
    "league": "Indian Super League",
@@ -2925,7 +3005,7 @@
    "kickoff": "2026-12-05T11:30Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "65'"
+   "minute": "73'"
   },
   {
    "league": "FIFA Women's World Cup Qualifying - Playoff Tournament",
@@ -2998,24 +3078,6 @@
    "day": "2026-12-05",
    "kickoff": "2026-12-05T17:00Z",
    "prio": -1
-  },
-  {
-   "league": "La Liga",
-   "home": "Racing Santander",
-   "away": "Deportivo",
-   "status": "today",
-   "conf": 78,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "1-2 (8%) · 2-1 (8%)",
-   "double_chance": "12 78%",
-   "corner": "N/D",
-   "over": "Over 2.5 69%",
-   "btts": "BTTS OUI 69%",
-   "analyse": "2026-12-05 | Buts attendus Racing Santander 1.7 - Deportivo 1.8 | 1/N/2 : 37/22/41% | base sur 13 et 13 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Racing Santander : 8e/20 (19 pts en 13 m.) | repos 4 j | prochains : Real Betis (La Liga, 7 j), Sevilla (La Liga, 14 j)  ||  Deportivo : 13e/20 (14 pts en 13 m.) | repos 3 j | prochains : Athletic Club (La Liga, 8 j), Mirandés (Coupe du Roi, 11 j)",
-   "day": "2026-12-05",
-   "kickoff": "2026-12-05T13:00Z",
-   "prio": 3
   },
   {
    "league": "Serie A",
@@ -3432,60 +3494,6 @@
    "prio": 3
   },
   {
-   "league": "La Liga 2",
-   "home": "Real Sociedad II",
-   "away": "Leganés",
-   "status": "today",
-   "conf": 76,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "2-1 (9%) · 1-2 (7%)",
-   "double_chance": "12 76%",
-   "corner": "N/D",
-   "over": "Over 2.5 58%",
-   "btts": "BTTS OUI 60%",
-   "analyse": "2026-12-05 | Buts attendus Real Sociedad II 1.7 - Leganés 1.3 | 1/N/2 : 45/24/31% | base sur 15 et 15 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (2 confrontations) : Real Sociedad II 1V · 0N · Leganés 1V (scores : 2-1, 0-2) - trop peu pour influer  ||  Real Sociedad II : 20e/22 (13 pts en 15 m.) | enjeu fort (proche d'une zone cle) | repos 7 j | prochains : Real Oviedo (La Liga 2, 7 j), Córdoba (La Liga 2, 14 j)  ||  Leganés : 15e/22 (18 pts en 15 m.) | repos 3 j | prochains : Ceuta (La Liga 2, 7 j)",
-   "day": "2026-12-05",
-   "kickoff": "2026-12-05T13:00Z",
-   "prio": 9
-  },
-  {
-   "league": "Ligue 2",
-   "home": "Dunkerque",
-   "away": "Red Star FC 93",
-   "status": "today",
-   "conf": 75,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "2-1 (9%) · 1-2 (7%)",
-   "double_chance": "12 75%",
-   "corner": "N/D",
-   "over": "Over 2.5 52%",
-   "btts": "BTTS OUI 56%",
-   "analyse": "2026-12-05 | Buts attendus Dunkerque 1.5 - Red Star FC 93 1.3 | 1/N/2 : 43/25/32% | base sur 10 et 10 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (4 confrontations) : Dunkerque 2V · 1N · Red Star FC 93 1V (scores : 2-0, 1-1, 3-0)  ||  Dunkerque : 11e/18 (14 pts en 10 m.) | repos 12 j | prochains : Stade Laval (Ligue 2, 6 j)  ||  Red Star FC 93 : 9e/18 (15 pts en 10 m.) | repos 7 j | prochains : Grenoble (Ligue 2, 7 j), Clermont Foot (Coupe de France, 13 j)",
-   "day": "2026-12-05",
-   "kickoff": "2026-12-05T13:00Z",
-   "prio": 9
-  },
-  {
-   "league": "Super Lig",
-   "home": "Amed SFK",
-   "away": "Alanyaspor",
-   "status": "today",
-   "conf": 71,
-   "victoire": "Victoire Amed SFK",
-   "score_exact": "2-1 (9%) · 3-1 (8%)",
-   "double_chance": "1X 87%",
-   "corner": "N/D",
-   "over": "Over 2.5 68%",
-   "btts": "BTTS OUI 57%",
-   "analyse": "2026-12-05 | Buts attendus Amed SFK 2.5 - Alanyaspor 1.0 | 1/N/2 : 71/17/13% | base sur 12 et 12 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Amed SFK : 5e/18 (23 pts en 12 m.) | repos 7 j | prochains : Çorum FK (Super Lig, 6 j), Goztepe (Super Lig, 13 j)  ||  Alanyaspor : 14e/18 (11 pts en 12 m.) | repos 8 j | prochains : Samsunspor (Super Lig, 7 j), Galatasaray (Super Lig, 14 j)",
-   "day": "2026-12-05",
-   "kickoff": "2026-12-05T13:00Z",
-   "prio": 9
-  },
-  {
    "league": "Serie B",
    "home": "Cesena",
    "away": "Carrarese",
@@ -3643,6 +3651,78 @@
    "btts": "BTTS OUI 50%",
    "analyse": "2026-12-05 | Buts attendus Wolverhampton Wanderers 1.2 - Southampton 1.2 | 1/N/2 : 36/27/36% | base sur 17 et 17 matchs joues | modele Poisson, aucun aleatoire",
    "contexte": "Wolverhampton Wanderers : 3e/24 (34 pts en 17 m.) | enjeu fort (proche d'une zone cle) | repos 7 j | prochains : Queens Park Rangers (Championship, 3 j), Millwall (Championship, 7 j), Norwich City (Championship, 14 j)  ||  Southampton : 1e/24 (35 pts en 17 m.) | enjeu fort (proche d'une zone cle) | repos 8 j | prochains : Burnley (Championship, 4 j), Cardiff City (Championship, 7 j), Blackburn Rovers (Championship, 14 j)",
+   "day": "2026-12-05",
+   "kickoff": "2026-12-05T15:00Z",
+   "prio": 9
+  },
+  {
+   "league": "League One",
+   "home": "Peterborough United",
+   "away": "Oxford United",
+   "status": "today",
+   "conf": 52,
+   "victoire": "Victoire Oxford United",
+   "score_exact": "1-2 (9%) · 1-3 (5%)",
+   "double_chance": "X2 77%",
+   "corner": "N/D",
+   "over": "Over 2.5 51%",
+   "btts": "BTTS OUI 52%",
+   "analyse": "2026-12-05 | Buts attendus Peterborough United 1.0 - Oxford United 1.8 | 1/N/2 : 23/25/52% | base sur 15 et 15 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (6 confrontations) : Peterborough United 2V · 2N · Oxford United 2V (scores : 2-1, 0-0, 3-0)  ||  Peterborough United : 22e/24 (13 pts en 15 m.) | enjeu fort (proche d'une zone cle) | repos 4 j | prochains : Barnsley (League One, 7 j), Notts County (League One, 10 j), Wigan Athletic (League One, 14 j)  ||  Oxford United : 3e/24 (32 pts en 15 m.) | repos 4 j | prochains : Blackpool (League One, 7 j), Doncaster Rovers (League One, 10 j), AFC Wimbledon (League One, 14 j)",
+   "day": "2026-12-05",
+   "kickoff": "2026-12-05T15:00Z",
+   "prio": 9
+  },
+  {
+   "league": "League Two",
+   "home": "Tranmere Rovers",
+   "away": "Salford City",
+   "status": "today",
+   "conf": 78,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "1-2 (9%) · 2-1 (8%)",
+   "double_chance": "12 78%",
+   "corner": "N/D",
+   "over": "Over 2.5 50%",
+   "btts": "BTTS OUI 53%",
+   "analyse": "2026-12-05 | Buts attendus Tranmere Rovers 1.3 - Salford City 1.3 | 1/N/2 : 38/22/40% | base sur 16 et 16 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (8 confrontations) : Tranmere Rovers 3V · 1N · Salford City 4V (scores : 1-0 x2, 0-2 x2, 3-4)  ||  Tranmere Rovers : 11e/24 (22 pts en 16 m.) | repos 7 j | prochains : York City (League Two, 7 j), Swindon Town (League Two, 14 j)  ||  Salford City : 1e/24 (33 pts en 16 m.) | repos 7 j | prochains : Colchester United (League Two, 7 j), Crewe Alexandra (League Two, 12 j)",
+   "day": "2026-12-05",
+   "kickoff": "2026-12-05T15:00Z",
+   "prio": 9
+  },
+  {
+   "league": "League Two",
+   "home": "Walsall",
+   "away": "Crawley Town",
+   "status": "today",
+   "conf": 56,
+   "victoire": "Victoire Walsall",
+   "score_exact": "2-0 (11%) · 1-0 (11%)",
+   "double_chance": "1X 91%",
+   "corner": "N/D",
+   "over": "Under 2.5 54%",
+   "btts": "BTTS NON 51%",
+   "analyse": "2026-12-05 | Buts attendus Walsall 2.0 - Crawley Town 0.7 | 1/N/2 : 56/34/9% | base sur 15 et 15 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (6 confrontations) : Walsall 1V · 5N · Crawley Town 0V (scores : 1-1 x3, 0-0 x2, 2-1)  ||  Walsall : 7e/24 (24 pts en 15 m.) | enjeu fort (proche d'une zone cle) | repos 4 j | prochains : Rotherham United (League Two, 7 j), Shrewsbury Town (League Two, 14 j)  ||  Crawley Town : 23e/24 (14 pts en 15 m.) | enjeu fort (proche d'une zone cle) | repos 4 j | prochains : Newport County (League Two, 7 j), York City (League Two, 14 j)",
+   "day": "2026-12-05",
+   "kickoff": "2026-12-05T15:00Z",
+   "prio": 9
+  },
+  {
+   "league": "Scottish Premiership",
+   "home": "Aberdeen",
+   "away": "Dundee United",
+   "status": "today",
+   "conf": 73,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "1-2 (9%) · 2-1 (6%)",
+   "double_chance": "12 73%",
+   "corner": "N/D",
+   "over": "Over 2.5 64%",
+   "btts": "BTTS OUI 67%",
+   "analyse": "2026-12-05 | Buts attendus Aberdeen 1.6 - Dundee United 1.8 | 1/N/2 : 28/27/45% | base sur 14 et 13 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (8 confrontations) : Aberdeen 1V · 3N · Dundee United 4V (scores : 0-1, 2-2, 1-2)  ||  Aberdeen : 7e/12 (14 pts en 14 m.) | repos 3 j | prochains : Falkirk (Scottish Premiership, 7 j)  ||  Dundee United : 5e/12 (19 pts en 13 m.) | repos 3 j | prochains : St Mirren (Scottish Premiership, 7 j), Kilmarnock (Scottish Premiership, 14 j)",
    "day": "2026-12-05",
    "kickoff": "2026-12-05T15:00Z",
    "prio": 9
