@@ -1,7 +1,7 @@
 {
- "date": "2026-12-05 20:07 UTC",
+ "date": "2026-12-05 20:16 UTC",
  "version": "V17",
- "ts": "2026-12-05T20:07:54.811883+00:00",
+ "ts": "2026-12-05T20:16:14.232788+00:00",
  "stats": {
   "n": 878,
   "n_avant": 373,
@@ -2728,6 +2728,26 @@
  ],
  "matches": [
   {
+   "league": "Women's International Friendly",
+   "home": "France",
+   "away": "Morocco",
+   "status": "live",
+   "conf": 52,
+   "victoire": "Victoire France",
+   "score_exact": "2-1 (10%) · 3-1 (6%)",
+   "double_chance": "12 76%",
+   "corner": "N/D",
+   "over": "Over 2.5 54%",
+   "btts": "BTTS OUI 55%",
+   "analyse": "2026-12-05 | Buts attendus France 1.7 - Morocco 1.1 | 1/N/2 : 52/24/24% | base sur 6 et 1 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "France : repos 20 j  ||  Morocco : repos 62 j",
+   "day": "2026-12-05",
+   "kickoff": "2026-12-05T20:10Z",
+   "prio": -1,
+   "live_score": "0-0",
+   "minute": "5'"
+  },
+  {
    "league": "Premier League",
    "home": "Brentford",
    "away": "Manchester City",
@@ -2745,7 +2765,7 @@
    "kickoff": "2026-12-05T20:00Z",
    "prio": 3,
    "live_score": "0-0",
-   "minute": "8'"
+   "minute": "16'"
   },
   {
    "league": "La Liga",
@@ -2765,7 +2785,7 @@
    "kickoff": "2026-12-05T20:00Z",
    "prio": 3,
    "live_score": "0-0",
-   "minute": "4'"
+   "minute": "12'"
   },
   {
    "league": "Serie A",
@@ -2785,7 +2805,7 @@
    "kickoff": "2026-12-05T19:45Z",
    "prio": 3,
    "live_score": "0-1",
-   "minute": "22'"
+   "minute": "31'"
   },
   {
    "league": "Ligue 1",
@@ -2804,8 +2824,8 @@
    "day": "2026-12-05",
    "kickoff": "2026-12-05T19:45Z",
    "prio": 3,
-   "live_score": "0-1",
-   "minute": "23'"
+   "live_score": "1-1",
+   "minute": "31'"
   },
   {
    "league": "Ligue 1",
@@ -2825,7 +2845,7 @@
    "kickoff": "2026-12-05T19:45Z",
    "prio": 3,
    "live_score": "0-1",
-   "minute": "23'"
+   "minute": "31'"
   },
   {
    "league": "Ligue 1",
@@ -2845,7 +2865,7 @@
    "kickoff": "2026-12-05T19:45Z",
    "prio": 3,
    "live_score": "0-0",
-   "minute": "23'"
+   "minute": "31'"
   },
   {
    "league": "Ligue 1",
@@ -2865,7 +2885,7 @@
    "kickoff": "2026-12-05T19:45Z",
    "prio": 3,
    "live_score": "0-0",
-   "minute": "23'"
+   "minute": "31'"
   },
   {
    "league": "La Liga 2",
@@ -2885,7 +2905,7 @@
    "kickoff": "2026-12-05T20:00Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "6'"
+   "minute": "15'"
   },
   {
    "league": "Serie B",
@@ -2905,7 +2925,7 @@
    "kickoff": "2026-12-05T18:30Z",
    "prio": 9,
    "live_score": "1-1",
-   "minute": "73'"
+   "minute": "81'"
   },
   {
    "league": "2. Bundesliga",
@@ -2925,7 +2945,7 @@
    "kickoff": "2026-12-05T19:30Z",
    "prio": 9,
    "live_score": "0-2",
-   "minute": "38'"
+   "minute": "45'+1'"
   },
   {
    "league": "Ligue 2",
@@ -2945,7 +2965,7 @@
    "kickoff": "2026-12-05T19:45Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "21'"
+   "minute": "30'"
   },
   {
    "league": "Eredivisie",
@@ -2965,7 +2985,7 @@
    "kickoff": "2026-12-05T19:00Z",
    "prio": 9,
    "live_score": "0-1",
-   "minute": "HT"
+   "minute": "46'"
   },
   {
    "league": "Eredivisie",
@@ -2985,7 +3005,7 @@
    "kickoff": "2026-12-05T20:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "6'"
+   "minute": "14'"
   },
   {
    "league": "Bundesliga (AUT)",
@@ -3005,7 +3025,7 @@
    "kickoff": "2026-12-05T18:30Z",
    "prio": 9,
    "live_score": "0-1",
-   "minute": "79'"
+   "minute": "87'"
   },
   {
    "league": "Liga Bolivie",
@@ -3025,7 +3045,7 @@
    "kickoff": "2026-12-05T19:30Z",
    "prio": 12,
    "live_score": "0-1",
-   "minute": "37'"
+   "minute": "45'"
   },
   {
    "league": "Liga Bolivie",
@@ -3045,7 +3065,7 @@
    "kickoff": "2026-12-05T19:30Z",
    "prio": 12,
    "live_score": "0-0",
-   "minute": "38'"
+   "minute": "45'+1'"
   },
   {
    "league": "Liga Equateur",
@@ -3065,7 +3085,7 @@
    "kickoff": "2026-12-05T19:00Z",
    "prio": 12,
    "live_score": "1-2",
-   "minute": "47'"
+   "minute": "56'"
   },
   {
    "league": "Concacaf W Championship",
@@ -3084,26 +3104,8 @@
    "day": "2026-12-05",
    "kickoff": "2026-12-05T20:00Z",
    "prio": 13,
-   "live_score": "0-0",
-   "minute": "7'"
-  },
-  {
-   "league": "Women's International Friendly",
-   "home": "France",
-   "away": "Morocco",
-   "status": "today",
-   "conf": 52,
-   "victoire": "Victoire France",
-   "score_exact": "2-1 (10%) · 3-1 (6%)",
-   "double_chance": "12 76%",
-   "corner": "N/D",
-   "over": "Over 2.5 54%",
-   "btts": "BTTS OUI 55%",
-   "analyse": "2026-12-05 | Buts attendus France 1.7 - Morocco 1.1 | 1/N/2 : 52/24/24% | base sur 6 et 1 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "France : repos 20 j  ||  Morocco : repos 62 j",
-   "day": "2026-12-05",
-   "kickoff": "2026-12-05T20:10Z",
-   "prio": -1
+   "live_score": "1-0",
+   "minute": "16'"
   },
   {
    "league": "Liga Portugal",
@@ -3805,6 +3807,24 @@
    "contexte": "VfL Wolfsburg : 4e/18 (19 pts en 11 m.) | repos 7 j | prochains : SpVgg Greuther Fürth (2. Bundesliga, 7 j), Arminia Bielefeld (2. Bundesliga, 13 j)  ||  1. FC Magdeburg : 2e/18 (23 pts en 11 m.) | repos 7 j | prochains : 1. FC Nürnberg (2. Bundesliga, 5 j), VfL Bochum (2. Bundesliga, 13 j)",
    "day": "2026-12-06",
    "kickoff": "2026-12-06T12:30Z",
+   "prio": 9
+  },
+  {
+   "league": "La Liga 2",
+   "home": "RC Celta Fortuna",
+   "away": "Mallorca",
+   "status": "today",
+   "conf": 73,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "0-1 (12%) · 1-0 (9%)",
+   "double_chance": "12 73%",
+   "corner": "N/D",
+   "over": "Under 2.5 56%",
+   "btts": "BTTS NON 51%",
+   "analyse": "2026-12-06 | Buts attendus RC Celta Fortuna 1.1 - Mallorca 1.4 | 1/N/2 : 30/27/43% | base sur 15 et 14 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "RC Celta Fortuna : 19e/22 (14 pts en 15 m.) | enjeu fort (proche d'une zone cle) | repos 6 j | prochains : Las Palmas (La Liga 2, 6 j)  ||  Mallorca : 9e/22 (22 pts en 14 m.) | repos 4 j | prochains : FC Andorra (La Liga 2, 3 j), Burgos (La Liga 2, 7 j)",
+   "day": "2026-12-06",
+   "kickoff": "2026-12-06T13:00Z",
    "prio": 9
   },
   {
