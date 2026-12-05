@@ -1,7 +1,7 @@
 {
- "date": "2026-12-05 16:14 UTC",
+ "date": "2026-12-05 16:22 UTC",
  "version": "V17",
- "ts": "2026-12-05T16:14:00.648649+00:00",
+ "ts": "2026-12-05T16:22:16.448911+00:00",
  "stats": {
   "n": 830,
   "n_avant": 334,
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:740~e:401882786\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 4 s"
+  "Durée du run : 11 s"
  ],
  "tickets": [
   {
@@ -2745,7 +2745,7 @@
    "kickoff": "2026-12-05T15:00Z",
    "prio": 3,
    "live_score": "0-1",
-   "minute": "55'"
+   "minute": "63'"
   },
   {
    "league": "Premier League",
@@ -2765,7 +2765,7 @@
    "kickoff": "2026-12-05T15:00Z",
    "prio": 3,
    "live_score": "0-3",
-   "minute": "55'"
+   "minute": "64'"
   },
   {
    "league": "Premier League",
@@ -2785,7 +2785,7 @@
    "kickoff": "2026-12-05T15:00Z",
    "prio": 3,
    "live_score": "1-0",
-   "minute": "55'"
+   "minute": "64'"
   },
   {
    "league": "La Liga",
@@ -2805,7 +2805,7 @@
    "kickoff": "2026-12-05T15:15Z",
    "prio": 3,
    "live_score": "1-0",
-   "minute": "HT"
+   "minute": "48'"
   },
   {
    "league": "Bundesliga",
@@ -2825,7 +2825,7 @@
    "kickoff": "2026-12-05T14:30Z",
    "prio": 3,
    "live_score": "1-1",
-   "minute": "82'"
+   "minute": "90'+1'"
   },
   {
    "league": "Bundesliga",
@@ -2844,8 +2844,8 @@
    "day": "2026-12-05",
    "kickoff": "2026-12-05T14:30Z",
    "prio": 3,
-   "live_score": "1-1",
-   "minute": "86'"
+   "live_score": "2-1",
+   "minute": "90'+4'"
   },
   {
    "league": "Bundesliga",
@@ -2864,8 +2864,8 @@
    "day": "2026-12-05",
    "kickoff": "2026-12-05T14:30Z",
    "prio": 3,
-   "live_score": "1-0",
-   "minute": "86'"
+   "live_score": "2-0",
+   "minute": "90'+4'"
   },
   {
    "league": "Bundesliga",
@@ -2884,8 +2884,8 @@
    "day": "2026-12-05",
    "kickoff": "2026-12-05T14:30Z",
    "prio": 3,
-   "live_score": "1-2",
-   "minute": "85'"
+   "live_score": "1-3",
+   "minute": "90'+3'"
   },
   {
    "league": "Bundesliga",
@@ -2905,7 +2905,27 @@
    "kickoff": "2026-12-05T14:30Z",
    "prio": 3,
    "live_score": "1-1",
-   "minute": "84'"
+   "minute": "90'+3'"
+  },
+  {
+   "league": "Ligue 1",
+   "home": "Lille",
+   "away": "AJ Auxerre",
+   "status": "live",
+   "conf": 57,
+   "victoire": "Victoire Lille",
+   "score_exact": "1-0 (13%) · 2-0 (11%)",
+   "double_chance": "1X 83%",
+   "corner": "N/D",
+   "over": "Under 2.5 54%",
+   "btts": "BTTS NON 54%",
+   "analyse": "2026-12-05 | Buts attendus Lille 1.7 - AJ Auxerre 0.8 | 1/N/2 : 57/26/17% | base sur 12 et 12 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (6 confrontations) : Lille 3V · 2N · AJ Auxerre 1V (scores : 4-1, 1-1, 0-0)  ||  Lille : 4e/18 (21 pts en 12 m.) | repos 7 j | match europeen proche : rotation possible | prochains : VfB Stuttgart (Ligue des champions, 4 j), Lorient (Ligue 1, 8 j)  ||  AJ Auxerre : 16e/18 (11 pts en 12 m.) | repos 6 j | prochains : Toulouse (Ligue 1, 6 j), Union Cosnoise (Coupe de France, 14 j)",
+   "day": "2026-12-05",
+   "kickoff": "2026-12-05T16:15Z",
+   "prio": 3,
+   "live_score": "0-0",
+   "minute": "7'"
   },
   {
    "league": "Championship",
@@ -2925,7 +2945,7 @@
    "kickoff": "2026-12-05T15:00Z",
    "prio": 9,
    "live_score": "3-0",
-   "minute": "52'"
+   "minute": "60'"
   },
   {
    "league": "Championship",
@@ -2945,7 +2965,7 @@
    "kickoff": "2026-12-05T15:00Z",
    "prio": 9,
    "live_score": "2-1",
-   "minute": "55'"
+   "minute": "63'"
   },
   {
    "league": "Championship",
@@ -2964,8 +2984,8 @@
    "day": "2026-12-05",
    "kickoff": "2026-12-05T15:00Z",
    "prio": 9,
-   "live_score": "0-0",
-   "minute": "55'"
+   "live_score": "0-1",
+   "minute": "63'"
   },
   {
    "league": "Championship",
@@ -2985,7 +3005,7 @@
    "kickoff": "2026-12-05T15:00Z",
    "prio": 9,
    "live_score": "0-1",
-   "minute": "55'"
+   "minute": "63'"
   },
   {
    "league": "Championship",
@@ -3005,7 +3025,7 @@
    "kickoff": "2026-12-05T15:00Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "57'"
+   "minute": "65'"
   },
   {
    "league": "Championship",
@@ -3025,7 +3045,7 @@
    "kickoff": "2026-12-05T15:00Z",
    "prio": 9,
    "live_score": "4-0",
-   "minute": "56'"
+   "minute": "64'"
   },
   {
    "league": "League One",
@@ -3045,7 +3065,7 @@
    "kickoff": "2026-12-05T15:00Z",
    "prio": 9,
    "live_score": "1-1",
-   "minute": "57'"
+   "minute": "65'"
   },
   {
    "league": "League Two",
@@ -3065,7 +3085,7 @@
    "kickoff": "2026-12-05T15:00Z",
    "prio": 9,
    "live_score": "2-0",
-   "minute": "57'"
+   "minute": "66'"
   },
   {
    "league": "League Two",
@@ -3085,7 +3105,7 @@
    "kickoff": "2026-12-05T15:00Z",
    "prio": 9,
    "live_score": "0-1",
-   "minute": "57'"
+   "minute": "65'"
   },
   {
    "league": "La Liga 2",
@@ -3105,7 +3125,27 @@
    "kickoff": "2026-12-05T15:15Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "HT"
+   "minute": "50'"
+  },
+  {
+   "league": "Serie B",
+   "home": "Padova",
+   "away": "Vicenza",
+   "status": "live",
+   "conf": 75,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "2-1 (9%) · 1-2 (6%)",
+   "double_chance": "12 75%",
+   "corner": "N/D",
+   "over": "Under 2.5 51%",
+   "btts": "BTTS OUI 52%",
+   "analyse": "2026-12-05 | Buts attendus Padova 1.6 - Vicenza 1.1 | 1/N/2 : 49/25/26% | base sur 14 et 13 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Padova : 15e/20 (16 pts en 14 m.) | repos 6 j | prochains : Benevento (Serie B, 3 j), Juve Stabia (Serie B, 7 j), Cesena (Serie B, 14 j)  ||  Vicenza : 20e/20 (8 pts en 13 m.) | repos 7 j | prochains : Mantova (Serie B, 3 j), Sampdoria (Serie B, 7 j), Sudtirol (Serie B, 14 j)",
+   "day": "2026-12-05",
+   "kickoff": "2026-12-05T16:15Z",
+   "prio": 9,
+   "live_score": "0-0",
+   "minute": "4'"
   },
   {
    "league": "Eredivisie",
@@ -3125,7 +3165,7 @@
    "kickoff": "2026-12-05T15:30Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "42'"
+   "minute": "HT"
   },
   {
    "league": "Liga Portugal",
@@ -3145,7 +3185,7 @@
    "kickoff": "2026-12-05T15:30Z",
    "prio": 9,
    "live_score": "0-2",
-   "minute": "43'"
+   "minute": "HT"
   },
   {
    "league": "Super Lig",
@@ -3165,7 +3205,7 @@
    "kickoff": "2026-12-05T16:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "14'"
+   "minute": "22'"
   },
   {
    "league": "Scottish Premiership",
@@ -3185,7 +3225,7 @@
    "kickoff": "2026-12-05T15:00Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "57'"
+   "minute": "65'"
   },
   {
    "league": "Scottish Premiership",
@@ -3204,8 +3244,8 @@
    "day": "2026-12-05",
    "kickoff": "2026-12-05T15:00Z",
    "prio": 9,
-   "live_score": "1-0",
-   "minute": "57'"
+   "live_score": "2-0",
+   "minute": "65'"
   },
   {
    "league": "Scottish Premiership",
@@ -3225,7 +3265,7 @@
    "kickoff": "2026-12-05T15:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "58'"
+   "minute": "66'"
   },
   {
    "league": "Scottish Premiership",
@@ -3245,7 +3285,7 @@
    "kickoff": "2026-12-05T15:00Z",
    "prio": 9,
    "live_score": "0-1",
-   "minute": "57'"
+   "minute": "65'"
   },
   {
    "league": "Bundesliga (AUT)",
@@ -3264,8 +3304,8 @@
    "day": "2026-12-05",
    "kickoff": "2026-12-05T16:00Z",
    "prio": 9,
-   "live_score": "0-0",
-   "minute": "14'"
+   "live_score": "1-0",
+   "minute": "22'"
   },
   {
    "league": "Superliga (DEN)",
@@ -3284,8 +3324,8 @@
    "day": "2026-12-05",
    "kickoff": "2026-12-05T16:00Z",
    "prio": 9,
-   "live_score": "0-0",
-   "minute": "13'"
+   "live_score": "0-1",
+   "minute": "22'"
   },
   {
    "league": "Russian Premier League",
@@ -3305,7 +3345,7 @@
    "kickoff": "2026-12-05T14:30Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "81'"
+   "minute": "89'"
   },
   {
    "league": "South African Premiership",
@@ -3325,7 +3365,7 @@
    "kickoff": "2026-12-05T16:00Z",
    "prio": 9,
    "live_score": "2-0",
-   "minute": "12'"
+   "minute": "21'"
   },
   {
    "league": "South African Premiership",
@@ -3345,7 +3385,7 @@
    "kickoff": "2026-12-05T16:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "12'"
+   "minute": "21'"
   },
   {
    "league": "Norwegian Eliteserien",
@@ -3365,7 +3405,7 @@
    "kickoff": "2026-12-05T15:00Z",
    "prio": 9,
    "live_score": "1-1",
-   "minute": "48'"
+   "minute": "57'"
   },
   {
    "league": "FIFA Women's World Cup Qualifying - UEFA",
@@ -3384,8 +3424,8 @@
    "day": "2026-12-05",
    "kickoff": "2026-12-05T15:00Z",
    "prio": 13,
-   "live_score": "0-0",
-   "minute": "58'"
+   "live_score": "0-1",
+   "minute": "66'"
   },
   {
    "league": "FIFA Women's World Cup Qualifying - UEFA",
@@ -3405,7 +3445,7 @@
    "kickoff": "2026-12-05T15:10Z",
    "prio": 13,
    "live_score": "0-0",
-   "minute": "46'"
+   "minute": "54'"
   },
   {
    "league": "FIFA Women's World Cup Qualifying - UEFA",
@@ -3424,8 +3464,8 @@
    "day": "2026-12-05",
    "kickoff": "2026-12-05T16:00Z",
    "prio": 13,
-   "live_score": "2-1",
-   "minute": "12'"
+   "live_score": "3-0",
+   "minute": "20'"
   },
   {
    "league": "FIFA Women's World Cup Qualifying - Playoff Tournament",
@@ -3480,24 +3520,6 @@
    "day": "2026-12-05",
    "kickoff": "2026-12-05T17:00Z",
    "prio": -1
-  },
-  {
-   "league": "Ligue 1",
-   "home": "Lille",
-   "away": "AJ Auxerre",
-   "status": "today",
-   "conf": 57,
-   "victoire": "Victoire Lille",
-   "score_exact": "1-0 (13%) · 2-0 (11%)",
-   "double_chance": "1X 83%",
-   "corner": "N/D",
-   "over": "Under 2.5 54%",
-   "btts": "BTTS NON 54%",
-   "analyse": "2026-12-05 | Buts attendus Lille 1.7 - AJ Auxerre 0.8 | 1/N/2 : 57/26/17% | base sur 12 et 12 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (6 confrontations) : Lille 3V · 2N · AJ Auxerre 1V (scores : 4-1, 1-1, 0-0)  ||  Lille : 4e/18 (21 pts en 12 m.) | repos 7 j | match europeen proche : rotation possible | prochains : VfB Stuttgart (Ligue des champions, 4 j), Lorient (Ligue 1, 8 j)  ||  AJ Auxerre : 16e/18 (11 pts en 12 m.) | repos 6 j | prochains : Toulouse (Ligue 1, 6 j), Union Cosnoise (Coupe de France, 14 j)",
-   "day": "2026-12-05",
-   "kickoff": "2026-12-05T16:15Z",
-   "prio": 3
   },
   {
    "league": "Premier League",
@@ -3714,24 +3736,6 @@
    "day": "2026-12-05",
    "kickoff": "2026-12-05T20:00Z",
    "prio": 3
-  },
-  {
-   "league": "Serie B",
-   "home": "Padova",
-   "away": "Vicenza",
-   "status": "today",
-   "conf": 75,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "2-1 (9%) · 1-2 (6%)",
-   "double_chance": "12 75%",
-   "corner": "N/D",
-   "over": "Under 2.5 51%",
-   "btts": "BTTS OUI 52%",
-   "analyse": "2026-12-05 | Buts attendus Padova 1.6 - Vicenza 1.1 | 1/N/2 : 49/25/26% | base sur 14 et 13 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Padova : 15e/20 (16 pts en 14 m.) | repos 6 j | prochains : Benevento (Serie B, 3 j), Juve Stabia (Serie B, 7 j), Cesena (Serie B, 14 j)  ||  Vicenza : 20e/20 (8 pts en 13 m.) | repos 7 j | prochains : Mantova (Serie B, 3 j), Sampdoria (Serie B, 7 j), Sudtirol (Serie B, 14 j)",
-   "day": "2026-12-05",
-   "kickoff": "2026-12-05T16:15Z",
-   "prio": 9
   },
   {
    "league": "La Liga 2",
@@ -4145,6 +4149,42 @@
    "contexte": "Face-à-face (5 confrontations) : La Serena 2V · 1N · Audax Italiano 2V (scores : 3-2, 0-3, 1-2)  ||  La Serena : repos 7 j  ||  Audax Italiano : repos 6 j",
    "day": "2026-12-05",
    "kickoff": "2026-12-05T21:00Z",
+   "prio": 12
+  },
+  {
+   "league": "Liga Chili",
+   "home": "Palestino",
+   "away": "Everton CD",
+   "status": "today",
+   "conf": 75,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "2-1 (8%) · 1-2 (8%)",
+   "double_chance": "12 75%",
+   "corner": "N/D",
+   "over": "Over 2.5 52%",
+   "btts": "BTTS OUI 56%",
+   "analyse": "2026-12-05 | Buts attendus Palestino 1.4 - Everton CD 1.3 | 1/N/2 : 38/25/36% | base sur 10 et 10 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (8 confrontations) : Palestino 3V · 2N · Everton CD 3V (scores : 2-1 x3, 1-4 x2, 2-2)  ||  Palestino : repos 6 j  ||  Everton CD : repos 6 j",
+   "day": "2026-12-05",
+   "kickoff": "2026-12-05T21:00Z",
+   "prio": 12
+  },
+  {
+   "league": "Liga Equateur",
+   "home": "Aucas",
+   "away": "Universidad Católica (Quito)",
+   "status": "today",
+   "conf": 69,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "1-0 (12%) · 0-1 (10%)",
+   "double_chance": "12 69%",
+   "corner": "N/D",
+   "over": "Under 2.5 60%",
+   "btts": "BTTS NON 52%",
+   "analyse": "2026-12-05 | Buts attendus Aucas 1.2 - Universidad Católica (Quito) 1.1 | 1/N/2 : 38/31/31% | base sur 13 et 13 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (8 confrontations) : Aucas 3V · 3N · Universidad Católica (Quito) 2V (scores : 2-1 x3, 2-2 x2, 2-3)  ||  Aucas : repos 7 j | prochains : Macará (Liga Equateur, 8 j)  ||  Universidad Católica (Quito) : repos 7 j | prochains : Liga de Quito (Liga Equateur, 8 j)",
+   "day": "2026-12-05",
+   "kickoff": "2026-12-05T21:30Z",
    "prio": 12
   },
   {
