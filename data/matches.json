@@ -1,10 +1,10 @@
 {
- "date": "2026-12-05 18:27 UTC",
+ "date": "2026-12-05 18:35 UTC",
  "version": "V17",
- "ts": "2026-12-05T18:27:27.334649+00:00",
+ "ts": "2026-12-05T18:35:45.696344+00:00",
  "stats": {
-  "n": 863,
-  "n_avant": 364,
+  "n": 864,
+  "n_avant": 365,
   "dc": 77,
   "over": 57,
   "btts": 56,
@@ -12,20 +12,20 @@
   "1x2": 56,
   "n_fav": 436,
   "serre": 75,
-  "n_serre": 427,
+  "n_serre": 428,
   "base_dom": 46,
   "n_euro": 21,
   "dc_euro": 86,
-  "n_ctx": 258,
+  "n_ctx": 259,
   "brier_ctx": 0.623,
-  "brier_base": 0.63,
+  "brier_base": 0.629,
   "n_h2h": 235,
   "brier_h2h": 0.617,
   "brier_noh2h": 0.623
  },
  "diag": [
   "Compétitions suivies : 91 dont 15 découvertes automatiquement",
-  "Matchs trouvés aujourd'hui par compétition : fra.1 4, chi.1 4, eng.1 3, ned.1 3, ecu.1 3, esp.1 2, esp.2 2, ita.1 2, por.1 2, par.1 2, bol.1 2, eng.fa 2",
+  "Matchs trouvés aujourd'hui par compétition : fra.1 4, chi.1 4, ned.1 3, ecu.1 3, eng.1 2, esp.1 2, esp.2 2, ita.1 2, por.1 2, par.1 2, bol.1 2, eng.fa 2",
   "Matchs ignorés car illisibles : 0",
   "Matchs sans données masqués (remplacés par d'autres) : 61",
   "Matchs africains affichés (à venir / live) : 3",
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:740~e:401882786\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 6 s"
+  "Durée du run : 4 s"
  ],
  "tickets": [
   {
@@ -2744,8 +2744,8 @@
    "day": "2026-12-05",
    "kickoff": "2026-12-05T17:00Z",
    "prio": -1,
-   "live_score": "0-5",
-   "minute": "65'"
+   "live_score": "0-6",
+   "minute": "73'"
   },
   {
    "league": "FIFA Women's World Cup Qualifying - Playoff Tournament",
@@ -2765,27 +2765,7 @@
    "kickoff": "2026-12-05T17:00Z",
    "prio": -1,
    "live_score": "0-0",
-   "minute": "71'"
-  },
-  {
-   "league": "Premier League",
-   "home": "Manchester United",
-   "away": "Coventry City",
-   "status": "live",
-   "conf": 77,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "2-1 (8%) · 1-2 (8%)",
-   "double_chance": "12 77%",
-   "corner": "N/D",
-   "over": "Over 2.5 65%",
-   "btts": "BTTS OUI 66%",
-   "analyse": "2026-12-05 | Buts attendus Manchester United 1.7 - Coventry City 1.6 | 1/N/2 : 40/23/37% | base sur 13 et 12 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Manchester United : 19e/20 (8 pts en 13 m.) | repos 3 j | match europeen proche : rotation possible | prochains : RB Leipzig (Ligue des champions, 3 j), Crystal Palace (Premier League, 8 j)  ||  Coventry City : 14e/20 (15 pts en 12 m.) | repos 4 j | prochains : Aston Villa (Premier League, 8 j), AFC Bournemouth (Premier League, 14 j)",
-   "day": "2026-12-05",
-   "kickoff": "2026-12-05T16:35Z",
-   "prio": 3,
-   "live_score": "3-1",
-   "minute": "90'"
+   "minute": "80'"
   },
   {
    "league": "Premier League",
@@ -2805,7 +2785,7 @@
    "kickoff": "2026-12-05T17:30Z",
    "prio": 3,
    "live_score": "0-0",
-   "minute": "HT"
+   "minute": "48'"
   },
   {
    "league": "La Liga",
@@ -2825,7 +2805,7 @@
    "kickoff": "2026-12-05T17:30Z",
    "prio": 3,
    "live_score": "0-0",
-   "minute": "HT"
+   "minute": "49'"
   },
   {
    "league": "Serie A",
@@ -2844,8 +2824,8 @@
    "day": "2026-12-05",
    "kickoff": "2026-12-05T17:00Z",
    "prio": 3,
-   "live_score": "4-1",
-   "minute": "67'"
+   "live_score": "4-2",
+   "minute": "75'"
   },
   {
    "league": "Bundesliga",
@@ -2885,7 +2865,7 @@
    "kickoff": "2026-12-05T17:30Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "HT"
+   "minute": "46'"
   },
   {
    "league": "Eredivisie",
@@ -2905,7 +2885,7 @@
    "kickoff": "2026-12-05T17:45Z",
    "prio": 9,
    "live_score": "0-3",
-   "minute": "41'"
+   "minute": "HT"
   },
   {
    "league": "Liga Portugal",
@@ -2925,7 +2905,7 @@
    "kickoff": "2026-12-05T18:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "26'"
+   "minute": "34'"
   },
   {
    "league": "Scottish Premiership",
@@ -2945,7 +2925,27 @@
    "kickoff": "2026-12-05T17:30Z",
    "prio": 9,
    "live_score": "0-1",
-   "minute": "HT"
+   "minute": "46'"
+  },
+  {
+   "league": "Bundesliga (AUT)",
+   "home": "Rapid Vienna",
+   "away": "LASK Linz",
+   "status": "live",
+   "conf": 56,
+   "victoire": "Victoire Rapid Vienna",
+   "score_exact": "2-1 (8%) · 3-1 (7%)",
+   "double_chance": "12 87%",
+   "corner": "N/D",
+   "over": "Over 2.5 74%",
+   "btts": "BTTS OUI 66%",
+   "analyse": "2026-12-05 | Buts attendus Rapid Vienna 2.5 - LASK Linz 1.3 | 1/N/2 : 56/13/31% | base sur 11 et 11 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (8 confrontations) : Rapid Vienna 3V · 0N · LASK Linz 5V (scores : 1-3 x2, 1-2, 3-0)  ||  Rapid Vienna : 1e/12 (30 pts en 11 m.) | repos 7 j | prochains : SV Josko Ried (Bundesliga (AUT), 7 j)  ||  LASK Linz : 4e/12 (20 pts en 11 m.) | repos 6 j | match europeen proche : rotation possible | prochains : Fenerbahce (Ligue des champions, 4 j), Austria Vienna (Bundesliga (AUT), 8 j)",
+   "day": "2026-12-05",
+   "kickoff": "2026-12-05T18:30Z",
+   "prio": 9,
+   "live_score": "0-0",
+   "minute": "5'"
   },
   {
    "league": "Russian Premier League",
@@ -2965,7 +2965,7 @@
    "kickoff": "2026-12-05T16:45Z",
    "prio": 9,
    "live_score": "2-2",
-   "minute": "82'"
+   "minute": "90'+1'"
   },
   {
    "league": "Norwegian Eliteserien",
@@ -2984,8 +2984,8 @@
    "day": "2026-12-05",
    "kickoff": "2026-12-05T17:00Z",
    "prio": 9,
-   "live_score": "0-3",
-   "minute": "62'"
+   "live_score": "1-3",
+   "minute": "71'"
   },
   {
    "league": "FIFA Women's World Cup Qualifying - UEFA",
@@ -3004,8 +3004,8 @@
    "day": "2026-12-05",
    "kickoff": "2026-12-05T17:00Z",
    "prio": 13,
-   "live_score": "2-0",
-   "minute": "71'"
+   "live_score": "3-0",
+   "minute": "79'"
   },
   {
    "league": "FIFA Women's World Cup Qualifying - UEFA",
@@ -3025,7 +3025,7 @@
    "kickoff": "2026-12-05T17:00Z",
    "prio": 13,
    "live_score": "2-0",
-   "minute": "70'"
+   "minute": "79'"
   },
   {
    "league": "FIFA Women's World Cup Qualifying - UEFA",
@@ -3045,7 +3045,7 @@
    "kickoff": "2026-12-05T17:30Z",
    "prio": 13,
    "live_score": "1-0",
-   "minute": "HT"
+   "minute": "47'"
   },
   {
    "league": "FIFA Women's World Cup Qualifying - Playoff Tournament",
@@ -3065,7 +3065,7 @@
    "kickoff": "2026-12-05T17:00Z",
    "prio": 13,
    "live_score": "1-2",
-   "minute": "69'"
+   "minute": "77'"
   },
   {
    "league": "Women's International Friendly",
@@ -3225,24 +3225,6 @@
    "btts": "BTTS NON 52%",
    "analyse": "2026-12-05 | Buts attendus Juve Stabia 1.1 - Benevento 1.3 | 1/N/2 : 32/28/41% | base sur 14 et 14 matchs joues | modele Poisson, aucun aleatoire",
    "contexte": "Juve Stabia : 15e/20 (16 pts en 14 m.) | repos 7 j | prochains : Ascoli (Serie B, 3 j), Padova (Serie B, 7 j), Mantova (Serie B, 14 j)  ||  Benevento : 9e/20 (19 pts en 14 m.) | repos 7 j | prochains : Padova (Serie B, 3 j), Mantova (Serie B, 7 j), Pisa (Serie B, 14 j)",
-   "day": "2026-12-05",
-   "kickoff": "2026-12-05T18:30Z",
-   "prio": 9
-  },
-  {
-   "league": "Bundesliga (AUT)",
-   "home": "Rapid Vienna",
-   "away": "LASK Linz",
-   "status": "today",
-   "conf": 56,
-   "victoire": "Victoire Rapid Vienna",
-   "score_exact": "2-1 (8%) · 3-1 (7%)",
-   "double_chance": "12 87%",
-   "corner": "N/D",
-   "over": "Over 2.5 74%",
-   "btts": "BTTS OUI 66%",
-   "analyse": "2026-12-05 | Buts attendus Rapid Vienna 2.5 - LASK Linz 1.3 | 1/N/2 : 56/13/31% | base sur 11 et 11 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (8 confrontations) : Rapid Vienna 3V · 0N · LASK Linz 5V (scores : 1-3 x2, 1-2, 3-0)  ||  Rapid Vienna : 1e/12 (30 pts en 11 m.) | repos 7 j | prochains : SV Josko Ried (Bundesliga (AUT), 7 j)  ||  LASK Linz : 4e/12 (20 pts en 11 m.) | repos 6 j | match europeen proche : rotation possible | prochains : Fenerbahce (Ligue des champions, 4 j), Austria Vienna (Bundesliga (AUT), 8 j)",
    "day": "2026-12-05",
    "kickoff": "2026-12-05T18:30Z",
    "prio": 9
@@ -3746,7 +3728,7 @@
    "over": "Under 2.5 52%",
    "btts": "BTTS NON 53%",
    "analyse": "2026-12-06 | Buts attendus Newcastle United 1.8 - Sunderland 0.8 | 1/N/2 : 59/23/18% | base sur 13 et 13 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (2 confrontations) : Newcastle United 0V · 0N · Sunderland 2V (scores : 0-1, 1-2) - trop peu pour influer  ||  Newcastle United : 11e/20 (19 pts en 13 m.) | repos 4 j | prochains : Ipswich Town (Premier League, 6 j), Brentford (Premier League, 13 j)  ||  Sunderland : 18e/20 (9 pts en 13 m.) | repos 4 j | match europeen proche : rotation possible | prochains : AC Milan (Ligue Europa, 4 j), Nottingham Forest (Premier League, 7 j), Crystal Palace (Coupe de la Ligue (ENG), 10 j)",
+   "contexte": "Face-à-face (2 confrontations) : Newcastle United 0V · 0N · Sunderland 2V (scores : 0-1, 1-2) - trop peu pour influer  ||  Newcastle United : 11e/20 (19 pts en 13 m.) | repos 4 j | prochains : Ipswich Town (Premier League, 6 j), Brentford (Premier League, 13 j)  ||  Sunderland : 19e/20 (9 pts en 13 m.) | repos 4 j | match europeen proche : rotation possible | prochains : AC Milan (Ligue Europa, 4 j), Nottingham Forest (Premier League, 7 j), Crystal Palace (Coupe de la Ligue (ENG), 10 j)",
    "day": "2026-12-06",
    "kickoff": "2026-12-06T14:00Z",
    "prio": 3
@@ -3786,6 +3768,44 @@
    "day": "2026-12-06",
    "kickoff": "2026-12-06T14:00Z",
    "prio": 3
+  },
+  {
+   "league": "Bundesliga",
+   "home": "Schalke 04",
+   "away": "Borussia Dortmund",
+   "status": "today",
+   "conf": 75,
+   "victoire": "Serré : Nul ou Borussia Dortmund",
+   "score_exact": "0-1 (16%) · 0-0 (14%)",
+   "double_chance": "X2 75%",
+   "corner": "N/D",
+   "over": "Under 2.5 69%",
+   "btts": "BTTS NON 63%",
+   "analyse": "2026-12-06 | Buts attendus Schalke 04 0.8 - Borussia Dortmund 1.1 | 1/N/2 : 25/31/44% | base sur 11 et 11 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (2 confrontations) : Schalke 04 0V · 1N · Borussia Dortmund 1V (scores : 0-1, 2-2) - trop peu pour influer  ||  Schalke 04 : 16e/18 (7 pts en 11 m.) | repos 8 j | prochains : Hamburg SV (Bundesliga, 5 j)  ||  Borussia Dortmund : 4e/18 (24 pts en 11 m.) | repos 4 j | match europeen proche : rotation possible | prochains : Internazionale (Ligue des champions, 3 j), FC Augsburg (Bundesliga, 6 j), RB Leipzig (Bundesliga, 13 j)",
+   "day": "2026-12-06",
+   "kickoff": "2026-12-06T14:30Z",
+   "prio": 3
+  },
+  {
+   "league": "Premier League",
+   "home": "Manchester United",
+   "away": "Coventry City",
+   "status": "finished",
+   "conf": 77,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "2-1 (8%) · 1-2 (8%)",
+   "double_chance": "12 77%",
+   "corner": "N/D",
+   "over": "Over 2.5 65%",
+   "btts": "BTTS OUI 66%",
+   "analyse": "Resultat 3-1 | 1X2 OK | DC OK | O/U OK | BTTS OK | Score RATE | pronostic fige avant match",
+   "contexte": "Manchester United : 19e/20 (8 pts en 13 m.) | repos 3 j | match europeen proche : rotation possible | prochains : RB Leipzig (Ligue des champions, 3 j), Crystal Palace (Premier League, 8 j)  ||  Coventry City : 14e/20 (15 pts en 12 m.) | repos 4 j | prochains : Aston Villa (Premier League, 8 j), AFC Bournemouth (Premier League, 14 j)",
+   "day": "2026-12-05",
+   "kickoff": "2026-12-05T16:35Z",
+   "prio": 3,
+   "live_score": "3-1",
+   "minute": "FT"
   },
   {
    "league": "Serie B",
@@ -4565,26 +4585,6 @@
    "kickoff": "2026-12-05T14:00Z",
    "prio": 9,
    "live_score": "0-2",
-   "minute": "FT"
-  },
-  {
-   "league": "Serie B",
-   "home": "Mantova",
-   "away": "Ascoli",
-   "status": "finished",
-   "conf": 73,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "1-0 (12%) · 0-1 (10%)",
-   "double_chance": "12 73%",
-   "corner": "N/D",
-   "over": "Under 2.5 56%",
-   "btts": "BTTS NON 51%",
-   "analyse": "Resultat 2-2 | 1X2 RATE | DC RATE | O/U RATE | BTTS RATE | Score RATE | pronostic fige avant match",
-   "contexte": "Mantova : 3e/20 (25 pts en 14 m.) | repos 6 j | prochains : Vicenza (Serie B, 3 j), Benevento (Serie B, 7 j), Juve Stabia (Serie B, 14 j)  ||  Ascoli : 4e/20 (24 pts en 14 m.) | repos 7 j | prochains : Juve Stabia (Serie B, 3 j), Pisa (Serie B, 7 j), Modena (Serie B, 14 j)",
-   "day": "2026-12-05",
-   "kickoff": "2026-12-05T14:00Z",
-   "prio": 9,
-   "live_score": "2-2",
    "minute": "FT"
   }
  ]
