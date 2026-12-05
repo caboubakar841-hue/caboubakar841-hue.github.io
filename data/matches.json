@@ -1,27 +1,27 @@
 {
- "date": "2026-12-05 17:54 UTC",
+ "date": "2026-12-05 18:02 UTC",
  "version": "V17",
- "ts": "2026-12-05T17:54:07.192611+00:00",
+ "ts": "2026-12-05T18:02:23.912916+00:00",
  "stats": {
-  "n": 859,
-  "n_avant": 360,
-  "dc": 78,
+  "n": 861,
+  "n_avant": 362,
+  "dc": 77,
   "over": 57,
   "btts": 56,
   "score": 19,
   "1x2": 57,
-  "n_fav": 434,
+  "n_fav": 435,
   "serre": 75,
-  "n_serre": 425,
+  "n_serre": 426,
   "base_dom": 46,
   "n_euro": 21,
   "dc_euro": 86,
-  "n_ctx": 255,
-  "brier_ctx": 0.62,
-  "brier_base": 0.626,
-  "n_h2h": 232,
-  "brier_h2h": 0.613,
-  "brier_noh2h": 0.619
+  "n_ctx": 257,
+  "brier_ctx": 0.622,
+  "brier_base": 0.628,
+  "n_h2h": 234,
+  "brier_h2h": 0.616,
+  "brier_noh2h": 0.622
  },
  "diag": [
   "Compétitions suivies : 91 dont 15 découvertes automatiquement",
@@ -29,12 +29,12 @@
   "Matchs ignorés car illisibles : 0",
   "Matchs sans données masqués (remplacés par d'autres) : 61",
   "Matchs africains affichés (à venir / live) : 3",
-  "Matchs ajoutés par le filet « tous les matchs ESPN » : 39",
+  "Matchs ajoutés par le filet « tous les matchs ESPN » : 38",
   "Cartes à venir affichées : 40 (jours : 2026-12-05, 2026-12-06, 2026-12-07)",
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:740~e:401882786\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 4 s"
+  "Durée du run : 3 s"
  ],
  "tickets": [
   {
@@ -2765,7 +2765,7 @@
    "kickoff": "2026-12-05T17:00Z",
    "prio": -1,
    "live_score": "0-0",
-   "minute": "HT"
+   "minute": "46'"
   },
   {
    "league": "Premier League",
@@ -2785,7 +2785,7 @@
    "kickoff": "2026-12-05T16:35Z",
    "prio": 3,
    "live_score": "3-1",
-   "minute": "57'"
+   "minute": "65'"
   },
   {
    "league": "Premier League",
@@ -2805,7 +2805,7 @@
    "kickoff": "2026-12-05T17:30Z",
    "prio": 3,
    "live_score": "0-0",
-   "minute": "24'"
+   "minute": "32'"
   },
   {
    "league": "La Liga",
@@ -2825,7 +2825,7 @@
    "kickoff": "2026-12-05T17:30Z",
    "prio": 3,
    "live_score": "0-0",
-   "minute": "23'"
+   "minute": "32'"
   },
   {
    "league": "Serie A",
@@ -2864,8 +2864,8 @@
    "day": "2026-12-05",
    "kickoff": "2026-12-05T17:30Z",
    "prio": 3,
-   "live_score": "0-1",
-   "minute": "24'"
+   "live_score": "1-1",
+   "minute": "32'"
   },
   {
    "league": "Ligue 1",
@@ -2885,7 +2885,7 @@
    "kickoff": "2026-12-05T16:15Z",
    "prio": 3,
    "live_score": "1-1",
-   "minute": "77'"
+   "minute": "85'"
   },
   {
    "league": "La Liga 2",
@@ -2905,7 +2905,7 @@
    "kickoff": "2026-12-05T17:30Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "24'"
+   "minute": "32'"
   },
   {
    "league": "Serie B",
@@ -2925,7 +2925,7 @@
    "kickoff": "2026-12-05T16:15Z",
    "prio": 9,
    "live_score": "0-1",
-   "minute": "76'"
+   "minute": "84'"
   },
   {
    "league": "Eredivisie",
@@ -2945,27 +2945,27 @@
    "kickoff": "2026-12-05T17:45Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "7'"
+   "minute": "15'"
   },
   {
-   "league": "Super Lig",
-   "home": "Istanbul Basaksehir",
-   "away": "Fenerbahce",
+   "league": "Liga Portugal",
+   "home": "Santa Clara",
+   "away": "FC Porto",
    "status": "live",
-   "conf": 60,
-   "victoire": "Victoire Fenerbahce",
-   "score_exact": "1-2 (11%) · 1-3 (7%)",
-   "double_chance": "12 81%",
+   "conf": 52,
+   "victoire": "Victoire FC Porto",
+   "score_exact": "0-1 (16%) · 0-2 (11%)",
+   "double_chance": "X2 81%",
    "corner": "N/D",
-   "over": "Over 2.5 73%",
-   "btts": "BTTS OUI 69%",
-   "analyse": "2026-12-05 | Buts attendus Istanbul Basaksehir 1.6 - Fenerbahce 2.1 | 1/N/2 : 21/19/60% | base sur 12 et 12 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (8 confrontations) : Istanbul Basaksehir 0V · 1N · Fenerbahce 7V (scores : 0-1 x2, 1-3 x2, 1-2)  ||  Istanbul Basaksehir : 8e/18 (20 pts en 12 m.) | repos 6 j | prochains : Caykur Rizespor (Super Lig, 8 j), Erzurum BB (Super Lig, 14 j)  ||  Fenerbahce : 4e/18 (23 pts en 12 m.) | repos 6 j | match europeen proche : rotation possible | prochains : LASK Linz (Ligue des champions, 4 j), Trabzonspor (Super Lig, 8 j), Kasimpasa (Super Lig, 13 j)",
+   "over": "Under 2.5 61%",
+   "btts": "BTTS NON 56%",
+   "analyse": "2026-12-05 | Buts attendus Santa Clara 0.9 - FC Porto 1.4 | 1/N/2 : 19/29/52% | base sur 10 et 10 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (6 confrontations) : Santa Clara 0V · 2N · FC Porto 4V (scores : 1-1 x2, 0-1 x2, 1-2)  ||  Santa Clara : 4e/18 (20 pts en 10 m.) | repos 7 j | prochains : Estoril (Liga Portugal, 7 j)  ||  FC Porto : 2e/18 (30 pts en 10 m.) | repos 6 j | match europeen proche : rotation possible | prochains : Liverpool (Ligue des champions, 4 j), Estrela (Liga Portugal, 8 j)",
    "day": "2026-12-05",
-   "kickoff": "2026-12-05T16:00Z",
+   "kickoff": "2026-12-05T18:00Z",
    "prio": 9,
-   "live_score": "2-2",
-   "minute": "90'+2'"
+   "live_score": "0-0",
+   "minute": "1'"
   },
   {
    "league": "Scottish Premiership",
@@ -2985,27 +2985,7 @@
    "kickoff": "2026-12-05T17:30Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "24'"
-  },
-  {
-   "league": "Superliga (DEN)",
-   "home": "AGF",
-   "away": "Randers FC",
-   "status": "live",
-   "conf": 76,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "2-1 (8%) · 1-2 (8%)",
-   "double_chance": "12 76%",
-   "corner": "N/D",
-   "over": "Under 2.5 51%",
-   "btts": "BTTS OUI 50%",
-   "analyse": "2026-12-05 | Buts attendus AGF 1.7 - Randers FC 0.9 | 1/N/2 : 46/24/29% | base sur 13 et 12 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (8 confrontations) : AGF 2V · 2N · Randers FC 4V (scores : 2-1 x2, 1-3 x2, 1-2 x2)  ||  AGF : 6e/12 (19 pts en 13 m.) | repos 6 j | prochains : FC Twente (Conference League, 5 j), Inter D'Escaldes (Conference League, 12 j)  ||  Randers FC : 9e/12 (11 pts en 12 m.) | repos 6 j",
-   "day": "2026-12-05",
-   "kickoff": "2026-12-05T16:00Z",
-   "prio": 9,
-   "live_score": "1-2",
-   "minute": "90'+5'"
+   "minute": "32'"
   },
   {
    "league": "Russian Premier League",
@@ -3025,27 +3005,7 @@
    "kickoff": "2026-12-05T16:45Z",
    "prio": 9,
    "live_score": "1-1",
-   "minute": "49'"
-  },
-  {
-   "league": "South African Premiership",
-   "home": "Mamelodi Sundowns",
-   "away": "Polokwane City FC",
-   "status": "live",
-   "conf": 74,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "1-0 (14%) · 0-1 (12%)",
-   "double_chance": "12 74%",
-   "corner": "N/D",
-   "over": "Under 2.5 62%",
-   "btts": "BTTS NON 58%",
-   "analyse": "2026-12-05 | Buts attendus Mamelodi Sundowns 0.9 - Polokwane City FC 1.3 | 1/N/2 : 36/26/39% | base sur 1 et 0 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "⚠️ Peu ou pas de données pour : Mamelodi Sundowns, Polokwane City FC (estimation neutre, très incertaine). Face-à-face (6 confrontations) : Mamelodi Sundowns 4V · 1N · Polokwane City FC 1V (scores : 2-0 x2, 0-0, 0-1)  ||  Mamelodi Sundowns : repos 7 j | prochains : Sekhukhune United FC (South African Premiership, 10 j)  ||  Polokwane City FC : prochains : Golden Arrows (South African Premiership, 11 j)",
-   "day": "2026-12-05",
-   "kickoff": "2026-12-05T16:00Z",
-   "prio": 9,
-   "live_score": "3-0",
-   "minute": "90'+4'"
+   "minute": "57'"
   },
   {
    "league": "Norwegian Eliteserien",
@@ -3085,7 +3045,7 @@
    "kickoff": "2026-12-05T17:00Z",
    "prio": 13,
    "live_score": "2-0",
-   "minute": "HT"
+   "minute": "46'"
   },
   {
    "league": "FIFA Women's World Cup Qualifying - UEFA",
@@ -3125,7 +3085,7 @@
    "kickoff": "2026-12-05T17:30Z",
    "prio": 13,
    "live_score": "1-0",
-   "minute": "23'"
+   "minute": "32'"
   },
   {
    "league": "FIFA Women's World Cup Qualifying - Playoff Tournament",
@@ -3290,24 +3250,6 @@
    "day": "2026-12-05",
    "kickoff": "2026-12-05T20:00Z",
    "prio": 3
-  },
-  {
-   "league": "Liga Portugal",
-   "home": "Santa Clara",
-   "away": "FC Porto",
-   "status": "today",
-   "conf": 52,
-   "victoire": "Victoire FC Porto",
-   "score_exact": "0-1 (16%) · 0-2 (11%)",
-   "double_chance": "X2 81%",
-   "corner": "N/D",
-   "over": "Under 2.5 61%",
-   "btts": "BTTS NON 56%",
-   "analyse": "2026-12-05 | Buts attendus Santa Clara 0.9 - FC Porto 1.4 | 1/N/2 : 19/29/52% | base sur 10 et 10 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (6 confrontations) : Santa Clara 0V · 2N · FC Porto 4V (scores : 1-1 x2, 0-1 x2, 1-2)  ||  Santa Clara : 4e/18 (20 pts en 10 m.) | repos 7 j | prochains : Estoril (Liga Portugal, 7 j)  ||  FC Porto : 2e/18 (30 pts en 10 m.) | repos 6 j | match europeen proche : rotation possible | prochains : Liverpool (Ligue des champions, 4 j), Estrela (Liga Portugal, 8 j)",
-   "day": "2026-12-05",
-   "kickoff": "2026-12-05T18:00Z",
-   "prio": 9
   },
   {
    "league": "Serie B",
@@ -3868,6 +3810,44 @@
    "prio": 3
   },
   {
+   "league": "Ligue 1",
+   "home": "Troyes",
+   "away": "Lyon",
+   "status": "today",
+   "conf": 76,
+   "victoire": "Serré : Nul ou Lyon",
+   "score_exact": "0-1 (14%) · 0-0 (10%)",
+   "double_chance": "X2 76%",
+   "corner": "N/D",
+   "over": "Under 2.5 58%",
+   "btts": "BTTS NON 54%",
+   "analyse": "2026-12-06 | Buts attendus Troyes 0.9 - Lyon 1.4 | 1/N/2 : 24/27/49% | base sur 12 et 12 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (2 confrontations) : Troyes 0V · 0N · Lyon 2V (scores : 1-4, 1-3) - trop peu pour influer  ||  Troyes : 15e/18 (11 pts en 12 m.) | repos 8 j | prochains : Brest (Ligue 1, 6 j), St Paul en Jarez (Coupe de France, 13 j)  ||  Lyon : 5e/18 (20 pts en 12 m.) | repos 7 j | match europeen proche : rotation possible | prochains : Union St.-Gilloise (Ligue Europa, 4 j), Marseille (Ligue 1, 7 j)",
+   "day": "2026-12-06",
+   "kickoff": "2026-12-06T14:00Z",
+   "prio": 3
+  },
+  {
+   "league": "Super Lig",
+   "home": "Istanbul Basaksehir",
+   "away": "Fenerbahce",
+   "status": "finished",
+   "conf": 60,
+   "victoire": "Victoire Fenerbahce",
+   "score_exact": "1-2 (11%) · 1-3 (7%)",
+   "double_chance": "12 81%",
+   "corner": "N/D",
+   "over": "Over 2.5 73%",
+   "btts": "BTTS OUI 69%",
+   "analyse": "Resultat 2-2 | 1X2 RATE | DC RATE | O/U OK | BTTS OK | Score RATE | pronostic fige avant match",
+   "contexte": "Face-à-face (8 confrontations) : Istanbul Basaksehir 0V · 1N · Fenerbahce 7V (scores : 0-1 x2, 1-3 x2, 1-2)  ||  Istanbul Basaksehir : 8e/18 (20 pts en 12 m.) | repos 6 j | prochains : Caykur Rizespor (Super Lig, 8 j), Erzurum BB (Super Lig, 14 j)  ||  Fenerbahce : 4e/18 (23 pts en 12 m.) | repos 6 j | match europeen proche : rotation possible | prochains : LASK Linz (Ligue des champions, 4 j), Trabzonspor (Super Lig, 8 j), Kasimpasa (Super Lig, 13 j)",
+   "day": "2026-12-05",
+   "kickoff": "2026-12-05T16:00Z",
+   "prio": 9,
+   "live_score": "2-2",
+   "minute": "FT"
+  },
+  {
    "league": "Bundesliga (AUT)",
    "home": "TSV Hartberg",
    "away": "Grazer AK",
@@ -3885,6 +3865,46 @@
    "kickoff": "2026-12-05T16:00Z",
    "prio": 9,
    "live_score": "1-2",
+   "minute": "FT"
+  },
+  {
+   "league": "Superliga (DEN)",
+   "home": "AGF",
+   "away": "Randers FC",
+   "status": "finished",
+   "conf": 76,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "2-1 (8%) · 1-2 (8%)",
+   "double_chance": "12 76%",
+   "corner": "N/D",
+   "over": "Under 2.5 51%",
+   "btts": "BTTS OUI 50%",
+   "analyse": "Resultat 2-2 | 1X2 RATE | DC RATE | O/U RATE | BTTS OK | Score RATE | pronostic fige avant match",
+   "contexte": "Face-à-face (8 confrontations) : AGF 2V · 2N · Randers FC 4V (scores : 2-1 x2, 1-3 x2, 1-2 x2)  ||  AGF : 6e/12 (19 pts en 13 m.) | repos 6 j | prochains : FC Twente (Conference League, 5 j), Inter D'Escaldes (Conference League, 12 j)  ||  Randers FC : 9e/12 (11 pts en 12 m.) | repos 6 j",
+   "day": "2026-12-05",
+   "kickoff": "2026-12-05T16:00Z",
+   "prio": 9,
+   "live_score": "2-2",
+   "minute": "FT"
+  },
+  {
+   "league": "South African Premiership",
+   "home": "Mamelodi Sundowns",
+   "away": "Polokwane City FC",
+   "status": "finished",
+   "conf": 74,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "1-0 (14%) · 0-1 (12%)",
+   "double_chance": "12 74%",
+   "corner": "N/D",
+   "over": "Under 2.5 62%",
+   "btts": "BTTS NON 58%",
+   "analyse": "Resultat 3-0 | 1X2 OK | DC OK | O/U RATE | BTTS OK | Score RATE | pronostic fige avant match",
+   "contexte": "⚠️ Peu ou pas de données pour : Mamelodi Sundowns, Polokwane City FC (estimation neutre, très incertaine). Face-à-face (6 confrontations) : Mamelodi Sundowns 4V · 1N · Polokwane City FC 1V (scores : 2-0 x2, 0-0, 0-1)  ||  Mamelodi Sundowns : repos 7 j | prochains : Sekhukhune United FC (South African Premiership, 10 j)  ||  Polokwane City FC : prochains : Golden Arrows (South African Premiership, 11 j)",
+   "day": "2026-12-05",
+   "kickoff": "2026-12-05T16:00Z",
+   "prio": 9,
+   "live_score": "3-0",
    "minute": "FT"
   },
   {
@@ -4605,66 +4625,6 @@
    "kickoff": "2026-12-05T14:00Z",
    "prio": 9,
    "live_score": "2-2",
-   "minute": "FT"
-  },
-  {
-   "league": "FIFA Women's World Cup Qualifying - UEFA",
-   "home": "Iceland",
-   "away": "Portugal",
-   "status": "finished",
-   "conf": 70,
-   "victoire": "Victoire Iceland",
-   "score_exact": "2-1 (9%) · 3-1 (8%)",
-   "double_chance": "1X 86%",
-   "corner": "N/D",
-   "over": "Over 2.5 70%",
-   "btts": "BTTS OUI 60%",
-   "analyse": "Resultat 3-1 | 1X2 OK | DC OK | O/U OK | BTTS OK | Score OK | calcule apres coup, sans voir le match",
-   "contexte": "",
-   "day": "2026-12-05",
-   "kickoff": "2026-12-05T14:00Z",
-   "prio": 13,
-   "live_score": "3-1",
-   "minute": "FT"
-  },
-  {
-   "league": "South African Premiership",
-   "home": "Golden Arrows",
-   "away": "Kruger United",
-   "status": "finished",
-   "conf": 74,
-   "victoire": "Serré : Nul ou Kruger United",
-   "score_exact": "0-1 (14%) · 0-0 (11%)",
-   "double_chance": "X2 74%",
-   "corner": "N/D",
-   "over": "Under 2.5 63%",
-   "btts": "BTTS NON 57%",
-   "analyse": "Resultat 3-0 | 1X2 RATE | DC RATE | O/U RATE | BTTS OK | Score RATE | pronostic fige avant match",
-   "contexte": "⚠️ Peu ou pas de données pour : Golden Arrows, Kruger United (estimation neutre, très incertaine). Golden Arrows : prochains : Polokwane City FC (South African Premiership, 11 j), Sekhukhune United FC (South African Premiership, 14 j)  ||  Kruger United : repos 7 j | prochains : Siwelele (South African Premiership, 10 j), AmaZulu (South African Premiership, 14 j)",
-   "day": "2026-12-05",
-   "kickoff": "2026-12-05T13:30Z",
-   "prio": 9,
-   "live_score": "3-0",
-   "minute": "FT"
-  },
-  {
-   "league": "South African Premiership",
-   "home": "Milford FC",
-   "away": "Kaizer Chiefs",
-   "status": "finished",
-   "conf": 76,
-   "victoire": "Serré : Nul ou Kaizer Chiefs",
-   "score_exact": "0-0 (20%) · 0-1 (19%)",
-   "double_chance": "X2 76%",
-   "corner": "N/D",
-   "over": "Under 2.5 78%",
-   "btts": "BTTS NON 70%",
-   "analyse": "Resultat 1-2 | 1X2 OK | DC OK | O/U RATE | BTTS RATE | Score RATE | pronostic fige avant match",
-   "contexte": "⚠️ Peu ou pas de données pour : Milford FC, Kaizer Chiefs (estimation neutre, très incertaine). Milford FC : prochains : Stellenbosch (South African Premiership, 10 j)  ||  Kaizer Chiefs : repos 7 j | prochains : TS Galaxy FC (South African Premiership, 10 j), Marumo Gallants (South African Premiership, 14 j)",
-   "day": "2026-12-05",
-   "kickoff": "2026-12-05T13:30Z",
-   "prio": 9,
-   "live_score": "1-2",
    "minute": "FT"
   }
  ]
