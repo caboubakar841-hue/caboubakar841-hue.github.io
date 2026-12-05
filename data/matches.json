@@ -1,7 +1,7 @@
 {
- "date": "2026-12-05 23:19 UTC",
+ "date": "2026-12-05 23:28 UTC",
  "version": "V17",
- "ts": "2026-12-05T23:19:37.530725+00:00",
+ "ts": "2026-12-05T23:28:06.681175+00:00",
  "stats": {
   "n": 907,
   "n_avant": 399,
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:740~e:401882786\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 6 s"
+  "Durée du run : 4 s"
  ],
  "tickets": [
   {
@@ -2745,7 +2745,7 @@
    "kickoff": "2026-12-05T21:30Z",
    "prio": 12,
    "live_score": "0-0",
-   "minute": "81'"
+   "minute": "90'"
   },
   {
    "league": "Liga Equateur",
@@ -2764,8 +2764,8 @@
    "day": "2026-12-05",
    "kickoff": "2026-12-05T21:30Z",
    "prio": 12,
-   "live_score": "1-1",
-   "minute": "82'"
+   "live_score": "2-1",
+   "minute": "90'"
   },
   {
    "league": "Liga Venezuela",
@@ -2785,7 +2785,7 @@
    "kickoff": "2026-12-05T22:00Z",
    "prio": 12,
    "live_score": "0-1",
-   "minute": "59'"
+   "minute": "68'"
   },
   {
    "league": "Concacaf W Championship",
