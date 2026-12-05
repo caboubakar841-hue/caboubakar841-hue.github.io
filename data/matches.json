@@ -1,40 +1,40 @@
 {
- "date": "2026-12-05 21:47 UTC",
+ "date": "2026-12-05 21:56 UTC",
  "version": "V17",
- "ts": "2026-12-05T21:47:56.146464+00:00",
+ "ts": "2026-12-05T21:56:16.556476+00:00",
  "stats": {
-  "n": 892,
-  "n_avant": 386,
+  "n": 896,
+  "n_avant": 390,
   "dc": 77,
   "over": 57,
   "btts": 56,
   "score": 19,
   "1x2": 56,
-  "n_fav": 448,
+  "n_fav": 449,
   "serre": 75,
-  "n_serre": 444,
+  "n_serre": 447,
   "base_dom": 45,
   "n_euro": 21,
   "dc_euro": 86,
-  "n_ctx": 277,
-  "brier_ctx": 0.626,
-  "brier_base": 0.634,
-  "n_h2h": 252,
-  "brier_h2h": 0.619,
-  "brier_noh2h": 0.627
+  "n_ctx": 280,
+  "brier_ctx": 0.629,
+  "brier_base": 0.636,
+  "n_h2h": 255,
+  "brier_h2h": 0.623,
+  "brier_noh2h": 0.63
  },
  "diag": [
   "Compétitions suivies : 91 dont 15 découvertes automatiquement",
-  "Matchs trouvés aujourd'hui par compétition : chi.1 4, par.1 2, ecu.1 2, eng.1 1, esp.1 1, esp.2 1, ned.1 1, por.1 1, ven.1 1, eng.fa 1, gua.1 1, arg.3 1",
+  "Matchs trouvés aujourd'hui par compétition : chi.1 4, par.1 2, ecu.1 2, esp.1 1, por.1 1, ven.1 1, eng.fa 1, gua.1 1, arg.3 1",
   "Matchs ignorés car illisibles : 0",
   "Matchs sans données masqués (remplacés par d'autres) : 61",
   "Matchs africains affichés (à venir / live) : 1",
-  "Matchs ajoutés par le filet « tous les matchs ESPN » : 26",
+  "Matchs ajoutés par le filet « tous les matchs ESPN » : 25",
   "Cartes à venir affichées : 40 (jours : 2026-12-05, 2026-12-06, 2026-12-07)",
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:740~e:401882786\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 7 s"
+  "Durée du run : 3 s"
  ],
  "tickets": [
   {
@@ -2745,27 +2745,7 @@
    "kickoff": "2026-12-05T20:10Z",
    "prio": -1,
    "live_score": "4-0",
-   "minute": "79'"
-  },
-  {
-   "league": "Premier League",
-   "home": "Brentford",
-   "away": "Manchester City",
-   "status": "live",
-   "conf": 82,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "1-2 (9%) · 2-1 (8%)",
-   "double_chance": "12 82%",
-   "corner": "N/D",
-   "over": "Over 2.5 63%",
-   "btts": "BTTS OUI 60%",
-   "analyse": "2026-12-05 | Buts attendus Brentford 2.1 - Manchester City 1.1 | 1/N/2 : 49/18/32% | base sur 13 et 13 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (8 confrontations) : Brentford 2V · 1N · Manchester City 5V (scores : 0-1 x2, 2-1, 1-0)  ||  Brentford : 8e/20 (21 pts en 13 m.) | repos 3 j | prochains : Fulham (Premier League, 7 j), Newcastle United (Premier League, 14 j)  ||  Manchester City : 2e/20 (26 pts en 13 m.) | repos 3 j | match europeen proche : rotation possible | prochains : Barcelona (Ligue des champions, 3 j), Chelsea (Premier League, 7 j), Bradford City (Coupe de la Ligue (ENG), 10 j)",
-   "day": "2026-12-05",
-   "kickoff": "2026-12-05T20:00Z",
-   "prio": 3,
-   "live_score": "1-1",
-   "minute": "90'"
+   "minute": "87'"
   },
   {
    "league": "La Liga",
@@ -2784,47 +2764,7 @@
    "day": "2026-12-05",
    "kickoff": "2026-12-05T20:00Z",
    "prio": 3,
-   "live_score": "3-0",
-   "minute": "81'"
-  },
-  {
-   "league": "La Liga 2",
-   "home": "Tenerife",
-   "away": "Eldense",
-   "status": "live",
-   "conf": 77,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "0-1 (12%) · 1-0 (12%)",
-   "double_chance": "12 77%",
-   "corner": "N/D",
-   "over": "Under 2.5 56%",
-   "btts": "BTTS NON 53%",
-   "analyse": "2026-12-05 | Buts attendus Tenerife 1.2 - Eldense 1.2 | 1/N/2 : 38/23/39% | base sur 14 et 15 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (4 confrontations) : Tenerife 2V · 0N · Eldense 2V (scores : 3-0, 1-0, 1-2)  ||  Tenerife : 17e/22 (16 pts en 14 m.) | repos 3 j | prochains : Granada (La Liga 2, 4 j), Real Valladolid (La Liga 2, 8 j), FC Andorra (Coupe du Roi, 11 j)  ||  Eldense : 14e/22 (20 pts en 15 m.) | repos 3 j | prochains : FC Andorra (La Liga 2, 9 j)",
-   "day": "2026-12-05",
-   "kickoff": "2026-12-05T20:00Z",
-   "prio": 9,
-   "live_score": "1-1",
-   "minute": "89'"
-  },
-  {
-   "league": "Eredivisie",
-   "home": "Fortuna Sittard",
-   "away": "PEC Zwolle",
-   "status": "live",
-   "conf": 80,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "1-2 (10%) · 2-1 (8%)",
-   "double_chance": "12 80%",
-   "corner": "N/D",
-   "over": "Over 2.5 54%",
-   "btts": "BTTS OUI 54%",
-   "analyse": "2026-12-05 | Buts attendus Fortuna Sittard 1.4 - PEC Zwolle 1.3 | 1/N/2 : 38/20/42% | base sur 12 et 12 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (6 confrontations) : Fortuna Sittard 2V · 0N · PEC Zwolle 4V (scores : 0-2, 3-1, 1-3)  ||  Fortuna Sittard : 8e/18 (19 pts en 12 m.) | repos 6 j | prochains : FC Utrecht (Eredivisie, 7 j), Sparta Rotterdam (Eredivisie, 14 j)  ||  PEC Zwolle : 9e/18 (16 pts en 12 m.) | repos 6 j | prochains : Excelsior (Eredivisie, 7 j)",
-   "day": "2026-12-05",
-   "kickoff": "2026-12-05T20:00Z",
-   "prio": 9,
-   "live_score": "0-0",
+   "live_score": "4-0",
    "minute": "89'"
   },
   {
@@ -2845,7 +2785,7 @@
    "kickoff": "2026-12-05T20:30Z",
    "prio": 9,
    "live_score": "2-1",
-   "minute": "57'"
+   "minute": "65'"
   },
   {
    "league": "Guatemalan Liga Nacional",
@@ -2865,7 +2805,7 @@
    "kickoff": "2026-12-05T21:00Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "43'"
+   "minute": "45'+6'"
   },
   {
    "league": "Primera Paraguay",
@@ -2885,7 +2825,7 @@
    "kickoff": "2026-12-05T21:00Z",
    "prio": 12,
    "live_score": "0-0",
-   "minute": "45'+2'"
+   "minute": "HT"
   },
   {
    "league": "Primera Paraguay",
@@ -2905,7 +2845,7 @@
    "kickoff": "2026-12-05T21:00Z",
    "prio": 12,
    "live_score": "0-0",
-   "minute": "45'+1'"
+   "minute": "HT"
   },
   {
    "league": "Liga Equateur",
@@ -2925,7 +2865,7 @@
    "kickoff": "2026-12-05T21:30Z",
    "prio": 12,
    "live_score": "0-0",
-   "minute": "17'"
+   "minute": "25'"
   },
   {
    "league": "Liga Equateur",
@@ -2945,7 +2885,7 @@
    "kickoff": "2026-12-05T21:30Z",
    "prio": 12,
    "live_score": "0-0",
-   "minute": "17'"
+   "minute": "26'"
   },
   {
    "league": "Liga Chili",
@@ -2965,7 +2905,7 @@
    "kickoff": "2026-12-05T21:00Z",
    "prio": 12,
    "live_score": "0-0",
-   "minute": "45'+1'"
+   "minute": "HT"
   },
   {
    "league": "Liga Chili",
@@ -2985,7 +2925,7 @@
    "kickoff": "2026-12-05T21:00Z",
    "prio": 12,
    "live_score": "0-0",
-   "minute": "45'"
+   "minute": "HT"
   },
   {
    "league": "Liga Chili",
@@ -3005,7 +2945,7 @@
    "kickoff": "2026-12-05T21:00Z",
    "prio": 12,
    "live_score": "0-0",
-   "minute": "45'+1'"
+   "minute": "HT"
   },
   {
    "league": "Liga Chili",
@@ -3025,27 +2965,7 @@
    "kickoff": "2026-12-05T21:00Z",
    "prio": 12,
    "live_score": "0-1",
-   "minute": "45'+1'"
-  },
-  {
-   "league": "Concacaf W Championship",
-   "home": "United States",
-   "away": "Mexico",
-   "status": "live",
-   "conf": 82,
-   "victoire": "Victoire United States",
-   "score_exact": "3-1 (8%) · 2-1 (8%)",
-   "double_chance": "1X 93%",
-   "corner": "N/D",
-   "over": "Over 2.5 74%",
-   "btts": "BTTS OUI 53%",
-   "analyse": "2026-12-05 | Buts attendus United States 3.0 - Mexico 0.8 | 1/N/2 : 82/12/7% | base sur 6 et 6 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "United States : repos 18 j | prochains : Jamaica (Matchs amicaux internationaux, 8 j)  ||  Mexico : repos 18 j",
-   "day": "2026-12-05",
-   "kickoff": "2026-12-05T20:00Z",
-   "prio": 13,
-   "live_score": "3-1",
-   "minute": "88'"
+   "minute": "HT"
   },
   {
    "league": "FIFA Women's World Cup Qualifying - UEFA",
@@ -3065,7 +2985,7 @@
    "kickoff": "2026-12-05T20:15Z",
    "prio": 13,
    "live_score": "2-0",
-   "minute": "77'"
+   "minute": "85'"
   },
   {
    "league": "Liga Venezuela",
@@ -3278,7 +3198,7 @@
    "over": "Under 2.5 69%",
    "btts": "BTTS NON 64%",
    "analyse": "2026-12-06 | Buts attendus Tottenham Hotspur 0.9 - Arsenal 1.0 | 1/N/2 : 23/26/51% | base sur 13 et 12 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (8 confrontations) : Tottenham Hotspur 0V · 1N · Arsenal 7V (scores : 1-4 x2, 1-3, 0-2)  ||  Tottenham Hotspur : 10e/20 (19 pts en 13 m.) | repos 3 j | prochains : Hull City (Premier League, 8 j), Liverpool (Premier League, 13 j)  ||  Arsenal : 1e/20 (27 pts en 12 m.) | repos 4 j | match europeen proche : rotation possible | prochains : Real Madrid (Ligue des champions, 3 j), AFC Bournemouth (Premier League, 7 j)",
+   "contexte": "Face-à-face (8 confrontations) : Tottenham Hotspur 0V · 1N · Arsenal 7V (scores : 1-4 x2, 1-3, 0-2)  ||  Tottenham Hotspur : 10e/20 (19 pts en 13 m.) | repos 3 j | prochains : Hull City (Premier League, 8 j), Liverpool (Premier League, 13 j)  ||  Arsenal : 2e/20 (27 pts en 12 m.) | repos 4 j | match europeen proche : rotation possible | prochains : Real Madrid (Ligue des champions, 3 j), AFC Bournemouth (Premier League, 7 j)",
    "day": "2026-12-06",
    "kickoff": "2026-12-06T16:30Z",
    "prio": 3
@@ -3476,7 +3396,7 @@
    "over": "Over 2.5 75%",
    "btts": "BTTS OUI 74%",
    "analyse": "2026-12-06 | Buts attendus Heerenveen 2.0 - SC Cambuur 1.9 | 1/N/2 : 42/21/37% | base sur 12 et 12 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (2 confrontations) : Heerenveen 2V · 0N · SC Cambuur 0V (scores : 2-1 x2) - trop peu pour influer  ||  Heerenveen : 4e/18 (23 pts en 12 m.) | repos 7 j | prochains : Go Ahead Eagles (Eredivisie, 6 j), FC Utrecht (Eredivisie, 13 j)  ||  SC Cambuur : 7e/18 (19 pts en 12 m.) | repos 8 j | prochains : Ajax Amsterdam (Eredivisie, 7 j)",
+   "contexte": "Face-à-face (2 confrontations) : Heerenveen 2V · 0N · SC Cambuur 0V (scores : 2-1 x2) - trop peu pour influer  ||  Heerenveen : 4e/18 (23 pts en 12 m.) | repos 7 j | prochains : Go Ahead Eagles (Eredivisie, 6 j), FC Utrecht (Eredivisie, 13 j)  ||  SC Cambuur : 8e/18 (19 pts en 12 m.) | repos 8 j | prochains : Ajax Amsterdam (Eredivisie, 7 j)",
    "day": "2026-12-06",
    "kickoff": "2026-12-06T11:15Z",
    "prio": 9
@@ -3786,6 +3706,86 @@
    "day": "2026-12-06",
    "kickoff": "2026-12-06T14:00Z",
    "prio": 9
+  },
+  {
+   "league": "Premier League",
+   "home": "Brentford",
+   "away": "Manchester City",
+   "status": "finished",
+   "conf": 82,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "1-2 (9%) · 2-1 (8%)",
+   "double_chance": "12 82%",
+   "corner": "N/D",
+   "over": "Over 2.5 63%",
+   "btts": "BTTS OUI 60%",
+   "analyse": "Resultat 1-1 | 1X2 RATE | DC RATE | O/U RATE | BTTS OK | Score RATE | pronostic fige avant match",
+   "contexte": "Face-à-face (8 confrontations) : Brentford 2V · 1N · Manchester City 5V (scores : 0-1 x2, 2-1, 1-0)  ||  Brentford : 8e/20 (21 pts en 13 m.) | repos 3 j | prochains : Fulham (Premier League, 7 j), Newcastle United (Premier League, 14 j)  ||  Manchester City : 2e/20 (26 pts en 13 m.) | repos 3 j | match europeen proche : rotation possible | prochains : Barcelona (Ligue des champions, 3 j), Chelsea (Premier League, 7 j), Bradford City (Coupe de la Ligue (ENG), 10 j)",
+   "day": "2026-12-05",
+   "kickoff": "2026-12-05T20:00Z",
+   "prio": 3,
+   "live_score": "1-1",
+   "minute": "FT"
+  },
+  {
+   "league": "La Liga 2",
+   "home": "Tenerife",
+   "away": "Eldense",
+   "status": "finished",
+   "conf": 77,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "0-1 (12%) · 1-0 (12%)",
+   "double_chance": "12 77%",
+   "corner": "N/D",
+   "over": "Under 2.5 56%",
+   "btts": "BTTS NON 53%",
+   "analyse": "Resultat 1-1 | 1X2 RATE | DC RATE | O/U OK | BTTS RATE | Score RATE | pronostic fige avant match",
+   "contexte": "Face-à-face (4 confrontations) : Tenerife 2V · 0N · Eldense 2V (scores : 3-0, 1-0, 1-2)  ||  Tenerife : 17e/22 (16 pts en 14 m.) | repos 3 j | prochains : Granada (La Liga 2, 4 j), Real Valladolid (La Liga 2, 8 j), FC Andorra (Coupe du Roi, 11 j)  ||  Eldense : 14e/22 (20 pts en 15 m.) | repos 3 j | prochains : FC Andorra (La Liga 2, 9 j)",
+   "day": "2026-12-05",
+   "kickoff": "2026-12-05T20:00Z",
+   "prio": 9,
+   "live_score": "1-1",
+   "minute": "FT"
+  },
+  {
+   "league": "Eredivisie",
+   "home": "Fortuna Sittard",
+   "away": "PEC Zwolle",
+   "status": "finished",
+   "conf": 80,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "1-2 (10%) · 2-1 (8%)",
+   "double_chance": "12 80%",
+   "corner": "N/D",
+   "over": "Over 2.5 54%",
+   "btts": "BTTS OUI 54%",
+   "analyse": "Resultat 0-0 | 1X2 RATE | DC RATE | O/U RATE | BTTS RATE | Score RATE | pronostic fige avant match",
+   "contexte": "Face-à-face (6 confrontations) : Fortuna Sittard 2V · 0N · PEC Zwolle 4V (scores : 0-2, 3-1, 1-3)  ||  Fortuna Sittard : 8e/18 (19 pts en 12 m.) | repos 6 j | prochains : FC Utrecht (Eredivisie, 7 j), Sparta Rotterdam (Eredivisie, 14 j)  ||  PEC Zwolle : 9e/18 (16 pts en 12 m.) | repos 6 j | prochains : Excelsior (Eredivisie, 7 j)",
+   "day": "2026-12-05",
+   "kickoff": "2026-12-05T20:00Z",
+   "prio": 9,
+   "live_score": "0-0",
+   "minute": "FT"
+  },
+  {
+   "league": "Concacaf W Championship",
+   "home": "United States",
+   "away": "Mexico",
+   "status": "finished",
+   "conf": 82,
+   "victoire": "Victoire United States",
+   "score_exact": "3-1 (8%) · 2-1 (8%)",
+   "double_chance": "1X 93%",
+   "corner": "N/D",
+   "over": "Over 2.5 74%",
+   "btts": "BTTS OUI 53%",
+   "analyse": "Resultat 3-1 | 1X2 OK | DC OK | O/U OK | BTTS OK | Score OK | pronostic fige avant match",
+   "contexte": "United States : repos 18 j | prochains : Jamaica (Matchs amicaux internationaux, 8 j)  ||  Mexico : repos 18 j",
+   "day": "2026-12-05",
+   "kickoff": "2026-12-05T20:00Z",
+   "prio": 13,
+   "live_score": "3-1",
+   "minute": "FT"
   },
   {
    "league": "Serie A",
@@ -4505,86 +4505,6 @@
    "kickoff": "2026-12-05T16:00Z",
    "prio": 9,
    "live_score": "1-2",
-   "minute": "FT"
-  },
-  {
-   "league": "Superliga (DEN)",
-   "home": "AGF",
-   "away": "Randers FC",
-   "status": "finished",
-   "conf": 76,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "2-1 (8%) · 1-2 (8%)",
-   "double_chance": "12 76%",
-   "corner": "N/D",
-   "over": "Under 2.5 51%",
-   "btts": "BTTS OUI 50%",
-   "analyse": "Resultat 2-2 | 1X2 RATE | DC RATE | O/U RATE | BTTS OK | Score RATE | pronostic fige avant match",
-   "contexte": "Face-à-face (8 confrontations) : AGF 2V · 2N · Randers FC 4V (scores : 2-1 x2, 1-3 x2, 1-2 x2)  ||  AGF : 6e/12 (19 pts en 13 m.) | repos 6 j | prochains : FC Twente (Conference League, 5 j), Inter D'Escaldes (Conference League, 12 j)  ||  Randers FC : 9e/12 (11 pts en 12 m.) | repos 6 j",
-   "day": "2026-12-05",
-   "kickoff": "2026-12-05T16:00Z",
-   "prio": 9,
-   "live_score": "2-2",
-   "minute": "FT"
-  },
-  {
-   "league": "South African Premiership",
-   "home": "Mamelodi Sundowns",
-   "away": "Polokwane City FC",
-   "status": "finished",
-   "conf": 74,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "1-0 (14%) · 0-1 (12%)",
-   "double_chance": "12 74%",
-   "corner": "N/D",
-   "over": "Under 2.5 62%",
-   "btts": "BTTS NON 58%",
-   "analyse": "Resultat 3-0 | 1X2 OK | DC OK | O/U RATE | BTTS OK | Score RATE | pronostic fige avant match",
-   "contexte": "⚠️ Peu ou pas de données pour : Mamelodi Sundowns, Polokwane City FC (estimation neutre, très incertaine). Face-à-face (6 confrontations) : Mamelodi Sundowns 4V · 1N · Polokwane City FC 1V (scores : 2-0 x2, 0-0, 0-1)  ||  Mamelodi Sundowns : repos 7 j | prochains : Sekhukhune United FC (South African Premiership, 10 j)  ||  Polokwane City FC : prochains : Golden Arrows (South African Premiership, 11 j)",
-   "day": "2026-12-05",
-   "kickoff": "2026-12-05T16:00Z",
-   "prio": 9,
-   "live_score": "3-0",
-   "minute": "FT"
-  },
-  {
-   "league": "South African Premiership",
-   "home": "Sekhukhune United FC",
-   "away": "AmaZulu",
-   "status": "finished",
-   "conf": 79,
-   "victoire": "Serré : Nul ou AmaZulu",
-   "score_exact": "0-0 (22%) · 0-1 (20%)",
-   "double_chance": "X2 79%",
-   "corner": "N/D",
-   "over": "Under 2.5 81%",
-   "btts": "BTTS NON 74%",
-   "analyse": "Resultat 1-1 | 1X2 OK | DC OK | O/U OK | BTTS RATE | Score RATE | pronostic fige avant match",
-   "contexte": "⚠️ Peu ou pas de données pour : Sekhukhune United FC, AmaZulu (estimation neutre, très incertaine). Face-à-face (8 confrontations) : Sekhukhune United FC 2V · 3N · AmaZulu 3V (scores : 0-1 x2, 0-0, 0-2)  ||  Sekhukhune United FC : repos 6 j | prochains : Mamelodi Sundowns (South African Premiership, 10 j), Golden Arrows (South African Premiership, 14 j)  ||  AmaZulu : prochains : Chippa United (South African Premiership, 10 j), Kruger United (South African Premiership, 14 j)",
-   "day": "2026-12-05",
-   "kickoff": "2026-12-05T16:00Z",
-   "prio": 9,
-   "live_score": "1-1",
-   "minute": "FT"
-  },
-  {
-   "league": "FIFA Women's World Cup Qualifying - UEFA",
-   "home": "Norway",
-   "away": "Wales",
-   "status": "finished",
-   "conf": 58,
-   "victoire": "Victoire Norway",
-   "score_exact": "2-1 (10%) · 3-1 (7%)",
-   "double_chance": "1X 79%",
-   "corner": "N/D",
-   "over": "Over 2.5 63%",
-   "btts": "BTTS OUI 60%",
-   "analyse": "Resultat 7-0 | 1X2 OK | DC OK | O/U OK | BTTS RATE | Score RATE | calcule apres coup, sans voir le match",
-   "contexte": "",
-   "day": "2026-12-05",
-   "kickoff": "2026-12-05T16:00Z",
-   "prio": 13,
-   "live_score": "7-0",
    "minute": "FT"
   }
  ]
