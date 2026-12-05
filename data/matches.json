@@ -1,7 +1,7 @@
 {
- "date": "2026-12-05 13:27 UTC",
+ "date": "2026-12-05 13:35 UTC",
  "version": "V17",
- "ts": "2026-12-05T13:27:30.711627+00:00",
+ "ts": "2026-12-05T13:35:59.396661+00:00",
  "stats": {
   "n": 811,
   "n_avant": 318,
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:740~e:401882786\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 7 s"
+  "Durée du run : 5 s"
  ],
  "tickets": [
   {
@@ -2744,8 +2744,8 @@
    "day": "2026-12-05",
    "kickoff": "2026-12-05T13:00Z",
    "prio": -1,
-   "live_score": "3-0",
-   "minute": "24'"
+   "live_score": "4-0",
+   "minute": "32'"
   },
   {
    "league": "Premier League",
@@ -2785,7 +2785,7 @@
    "kickoff": "2026-12-05T13:00Z",
    "prio": 3,
    "live_score": "1-0",
-   "minute": "28'"
+   "minute": "36'"
   },
   {
    "league": "Championship",
@@ -2825,7 +2825,7 @@
    "kickoff": "2026-12-05T12:30Z",
    "prio": 9,
    "live_score": "1-2",
-   "minute": "HT"
+   "minute": "49'"
   },
   {
    "league": "Championship",
@@ -2865,7 +2865,7 @@
    "kickoff": "2026-12-05T12:30Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "HT"
+   "minute": "49'"
   },
   {
    "league": "La Liga 2",
@@ -2885,7 +2885,7 @@
    "kickoff": "2026-12-05T13:00Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "27'"
+   "minute": "35'"
   },
   {
    "league": "2. Bundesliga",
@@ -2905,7 +2905,7 @@
    "kickoff": "2026-12-05T12:00Z",
    "prio": 9,
    "live_score": "0-3",
-   "minute": "69'"
+   "minute": "78'"
   },
   {
    "league": "2. Bundesliga",
@@ -2925,7 +2925,7 @@
    "kickoff": "2026-12-05T12:00Z",
    "prio": 9,
    "live_score": "2-1",
-   "minute": "67'"
+   "minute": "75'"
   },
   {
    "league": "2. Bundesliga",
@@ -2945,7 +2945,7 @@
    "kickoff": "2026-12-05T12:00Z",
    "prio": 9,
    "live_score": "0-1",
-   "minute": "69'"
+   "minute": "77'"
   },
   {
    "league": "Ligue 2",
@@ -2965,7 +2965,7 @@
    "kickoff": "2026-12-05T13:00Z",
    "prio": 9,
    "live_score": "0-1",
-   "minute": "27'"
+   "minute": "36'"
   },
   {
    "league": "Super Lig",
@@ -2985,7 +2985,7 @@
    "kickoff": "2026-12-05T13:00Z",
    "prio": 9,
    "live_score": "0-1",
-   "minute": "27'"
+   "minute": "36'"
   },
   {
    "league": "Russian Premier League",
@@ -3004,8 +3004,48 @@
    "day": "2026-12-05",
    "kickoff": "2026-12-05T12:15Z",
    "prio": 9,
-   "live_score": "2-2",
-   "minute": "50'"
+   "live_score": "4-2",
+   "minute": "59'"
+  },
+  {
+   "league": "South African Premiership",
+   "home": "Golden Arrows",
+   "away": "Kruger United",
+   "status": "live",
+   "conf": 74,
+   "victoire": "Serré : Nul ou Kruger United",
+   "score_exact": "0-1 (14%) · 0-0 (11%)",
+   "double_chance": "X2 74%",
+   "corner": "N/D",
+   "over": "Under 2.5 63%",
+   "btts": "BTTS NON 57%",
+   "analyse": "2026-12-05 | Buts attendus Golden Arrows 0.9 - Kruger United 1.3 | 1/N/2 : 26/29/45% | base sur 0 et 1 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "⚠️ Peu ou pas de données pour : Golden Arrows, Kruger United (estimation neutre, très incertaine). Golden Arrows : prochains : Polokwane City FC (South African Premiership, 11 j), Sekhukhune United FC (South African Premiership, 14 j)  ||  Kruger United : repos 7 j | prochains : Siwelele (South African Premiership, 10 j), AmaZulu (South African Premiership, 14 j)",
+   "day": "2026-12-05",
+   "kickoff": "2026-12-05T13:30Z",
+   "prio": 9,
+   "live_score": "0-0",
+   "minute": "4'"
+  },
+  {
+   "league": "South African Premiership",
+   "home": "Milford FC",
+   "away": "Kaizer Chiefs",
+   "status": "live",
+   "conf": 76,
+   "victoire": "Serré : Nul ou Kaizer Chiefs",
+   "score_exact": "0-0 (20%) · 0-1 (19%)",
+   "double_chance": "X2 76%",
+   "corner": "N/D",
+   "over": "Under 2.5 78%",
+   "btts": "BTTS NON 70%",
+   "analyse": "2026-12-05 | Buts attendus Milford FC 0.7 - Kaizer Chiefs 1.0 | 1/N/2 : 24/34/42% | base sur 0 et 1 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "⚠️ Peu ou pas de données pour : Milford FC, Kaizer Chiefs (estimation neutre, très incertaine). Milford FC : prochains : Stellenbosch (South African Premiership, 10 j)  ||  Kaizer Chiefs : repos 7 j | prochains : TS Galaxy FC (South African Premiership, 10 j), Marumo Gallants (South African Premiership, 14 j)",
+   "day": "2026-12-05",
+   "kickoff": "2026-12-05T13:30Z",
+   "prio": 9,
+   "live_score": "0-0",
+   "minute": "6'"
   },
   {
    "league": "FIFA Women's World Cup Qualifying - Playoff Tournament",
