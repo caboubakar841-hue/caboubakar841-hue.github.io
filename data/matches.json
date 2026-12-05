@@ -1,7 +1,7 @@
 {
- "date": "2026-12-05 10:24 UTC",
+ "date": "2026-12-05 10:32 UTC",
  "version": "V17",
- "ts": "2026-12-05T10:24:12.726033+00:00",
+ "ts": "2026-12-05T10:32:36.108273+00:00",
  "stats": {
   "n": 808,
   "n_avant": 316,
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:740~e:401882786\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 8 s"
+  "Durée du run : 4 s"
  ],
  "tickets": [
   {
@@ -2728,6 +2728,26 @@
  ],
  "matches": [
   {
+   "league": "Super Lig",
+   "home": "Konyaspor",
+   "away": "Gaziantep FK",
+   "status": "live",
+   "conf": 76,
+   "victoire": "Serré : Nul ou Konyaspor",
+   "score_exact": "1-0 (15%) · 0-0 (11%)",
+   "double_chance": "1X 76%",
+   "corner": "N/D",
+   "over": "Under 2.5 63%",
+   "btts": "BTTS NON 59%",
+   "analyse": "2026-12-05 | Buts attendus Konyaspor 1.3 - Gaziantep FK 0.8 | 1/N/2 : 49/27/24% | base sur 12 et 12 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (8 confrontations) : Konyaspor 4V · 2N · Gaziantep FK 2V (scores : 3-0 x2, 1-1 x2, 0-1)  ||  Konyaspor : 13e/18 (11 pts en 12 m.) | repos 8 j | prochains : Goztepe (Super Lig, 8 j), Eyupspor (Super Lig, 14 j)  ||  Gaziantep FK : 17e/18 (7 pts en 12 m.) | repos 7 j | prochains : Besiktas (Super Lig, 9 j)",
+   "day": "2026-12-05",
+   "kickoff": "2026-12-05T10:30Z",
+   "prio": 9,
+   "live_score": "0-0",
+   "minute": "2'"
+  },
+  {
    "league": "Russian Premier League",
    "home": "Akron Tolyatti",
    "away": "Gazovik Orenburg",
@@ -2745,7 +2765,7 @@
    "kickoff": "2026-12-05T10:00Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "21'"
+   "minute": "30'"
   },
   {
    "league": "A-League",
@@ -2765,7 +2785,7 @@
    "kickoff": "2026-12-05T08:40Z",
    "prio": 12,
    "live_score": "1-0",
-   "minute": "81'"
+   "minute": "89'"
   },
   {
    "league": "FIFA Women's World Cup Qualifying - Playoff Tournament",
@@ -3290,24 +3310,6 @@
    "prio": 3
   },
   {
-   "league": "Super Lig",
-   "home": "Konyaspor",
-   "away": "Gaziantep FK",
-   "status": "today",
-   "conf": 76,
-   "victoire": "Serré : Nul ou Konyaspor",
-   "score_exact": "1-0 (15%) · 0-0 (11%)",
-   "double_chance": "1X 76%",
-   "corner": "N/D",
-   "over": "Under 2.5 63%",
-   "btts": "BTTS NON 59%",
-   "analyse": "2026-12-05 | Buts attendus Konyaspor 1.3 - Gaziantep FK 0.8 | 1/N/2 : 49/27/24% | base sur 12 et 12 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (8 confrontations) : Konyaspor 4V · 2N · Gaziantep FK 2V (scores : 3-0 x2, 1-1 x2, 0-1)  ||  Konyaspor : 13e/18 (11 pts en 12 m.) | repos 8 j | prochains : Goztepe (Super Lig, 8 j), Eyupspor (Super Lig, 14 j)  ||  Gaziantep FK : 17e/18 (7 pts en 12 m.) | repos 7 j | prochains : Besiktas (Super Lig, 9 j)",
-   "day": "2026-12-05",
-   "kickoff": "2026-12-05T10:30Z",
-   "prio": 9
-  },
-  {
    "league": "2. Bundesliga",
    "home": "1. FC Nürnberg",
    "away": "VfL Bochum",
@@ -3485,6 +3487,24 @@
    "contexte": "Amed SFK : 5e/18 (23 pts en 12 m.) | repos 7 j | prochains : Çorum FK (Super Lig, 6 j), Goztepe (Super Lig, 13 j)  ||  Alanyaspor : 14e/18 (11 pts en 12 m.) | repos 8 j | prochains : Samsunspor (Super Lig, 7 j), Galatasaray (Super Lig, 14 j)",
    "day": "2026-12-05",
    "kickoff": "2026-12-05T13:00Z",
+   "prio": 9
+  },
+  {
+   "league": "Serie B",
+   "home": "Cesena",
+   "away": "Carrarese",
+   "status": "today",
+   "conf": 76,
+   "victoire": "Serré : Nul ou Cesena",
+   "score_exact": "1-0 (15%) · 0-0 (11%)",
+   "double_chance": "1X 76%",
+   "corner": "N/D",
+   "over": "Under 2.5 63%",
+   "btts": "BTTS NON 58%",
+   "analyse": "2026-12-05 | Buts attendus Cesena 1.3 - Carrarese 0.8 | 1/N/2 : 48/28/24% | base sur 14 et 14 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (4 confrontations) : Cesena 2V · 1N · Carrarese 1V (scores : 2-1 x2, 0-2, 0-0)  ||  Cesena : 7e/20 (22 pts en 14 m.) | repos 7 j | prochains : Arezzo (Serie B, 4 j), Palermo (Serie B, 7 j), Padova (Serie B, 14 j)  ||  Carrarese : 9e/20 (19 pts en 14 m.) | repos 7 j | prochains : Pisa (Serie B, 3 j), Cremonese (Serie B, 8 j), US Avellino (Serie B, 14 j)",
+   "day": "2026-12-05",
+   "kickoff": "2026-12-05T14:00Z",
    "prio": 9
   },
   {
