@@ -1,7 +1,7 @@
 {
- "date": "2026-12-05 18:35 UTC",
+ "date": "2026-12-05 18:44 UTC",
  "version": "V17",
- "ts": "2026-12-05T18:35:45.696344+00:00",
+ "ts": "2026-12-05T18:44:03.338980+00:00",
  "stats": {
   "n": 864,
   "n_avant": 365,
@@ -2745,7 +2745,7 @@
    "kickoff": "2026-12-05T17:00Z",
    "prio": -1,
    "live_score": "0-6",
-   "minute": "73'"
+   "minute": "82'"
   },
   {
    "league": "FIFA Women's World Cup Qualifying - Playoff Tournament",
@@ -2764,8 +2764,8 @@
    "day": "2026-12-05",
    "kickoff": "2026-12-05T17:00Z",
    "prio": -1,
-   "live_score": "0-0",
-   "minute": "80'"
+   "live_score": "2-0",
+   "minute": "88'"
   },
   {
    "league": "Premier League",
@@ -2785,7 +2785,7 @@
    "kickoff": "2026-12-05T17:30Z",
    "prio": 3,
    "live_score": "0-0",
-   "minute": "48'"
+   "minute": "56'"
   },
   {
    "league": "La Liga",
@@ -2805,7 +2805,7 @@
    "kickoff": "2026-12-05T17:30Z",
    "prio": 3,
    "live_score": "0-0",
-   "minute": "49'"
+   "minute": "57'"
   },
   {
    "league": "Serie A",
@@ -2825,7 +2825,7 @@
    "kickoff": "2026-12-05T17:00Z",
    "prio": 3,
    "live_score": "4-2",
-   "minute": "75'"
+   "minute": "83'"
   },
   {
    "league": "Bundesliga",
@@ -2845,7 +2845,7 @@
    "kickoff": "2026-12-05T17:30Z",
    "prio": 3,
    "live_score": "1-1",
-   "minute": "HT"
+   "minute": "53'"
   },
   {
    "league": "La Liga 2",
@@ -2865,7 +2865,27 @@
    "kickoff": "2026-12-05T17:30Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "46'"
+   "minute": "55'"
+  },
+  {
+   "league": "Serie B",
+   "home": "Juve Stabia",
+   "away": "Benevento",
+   "status": "live",
+   "conf": 72,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "0-1 (12%) · 1-0 (10%)",
+   "double_chance": "12 72%",
+   "corner": "N/D",
+   "over": "Under 2.5 57%",
+   "btts": "BTTS NON 52%",
+   "analyse": "2026-12-05 | Buts attendus Juve Stabia 1.1 - Benevento 1.3 | 1/N/2 : 32/28/41% | base sur 14 et 14 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Juve Stabia : 15e/20 (16 pts en 14 m.) | repos 7 j | prochains : Ascoli (Serie B, 3 j), Padova (Serie B, 7 j), Mantova (Serie B, 14 j)  ||  Benevento : 9e/20 (19 pts en 14 m.) | repos 7 j | prochains : Padova (Serie B, 3 j), Mantova (Serie B, 7 j), Pisa (Serie B, 14 j)",
+   "day": "2026-12-05",
+   "kickoff": "2026-12-05T18:30Z",
+   "prio": 9,
+   "live_score": "0-0",
+   "minute": "7'"
   },
   {
    "league": "Eredivisie",
@@ -2905,7 +2925,7 @@
    "kickoff": "2026-12-05T18:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "34'"
+   "minute": "43'"
   },
   {
    "league": "Scottish Premiership",
@@ -2924,8 +2944,8 @@
    "day": "2026-12-05",
    "kickoff": "2026-12-05T17:30Z",
    "prio": 9,
-   "live_score": "0-1",
-   "minute": "46'"
+   "live_score": "0-2",
+   "minute": "54'"
   },
   {
    "league": "Bundesliga (AUT)",
@@ -2945,27 +2965,7 @@
    "kickoff": "2026-12-05T18:30Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "5'"
-  },
-  {
-   "league": "Russian Premier League",
-   "home": "Akhmat Grozny",
-   "away": "Lokomotiv Moscow",
-   "status": "live",
-   "conf": 80,
-   "victoire": "Serré : Nul ou Lokomotiv Moscow",
-   "score_exact": "0-1 (15%) · 0-0 (14%)",
-   "double_chance": "X2 80%",
-   "corner": "N/D",
-   "over": "Under 2.5 66%",
-   "btts": "BTTS NON 56%",
-   "analyse": "2026-12-05 | Buts attendus Akhmat Grozny 0.9 - Lokomotiv Moscow 1.2 | 1/N/2 : 20/35/44% | base sur 1 et 1 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "⚠️ Peu ou pas de données pour : Akhmat Grozny, Lokomotiv Moscow (estimation neutre, très incertaine). Face-à-face (8 confrontations) : Akhmat Grozny 0V · 4N · Lokomotiv Moscow 4V (scores : 1-1 x3, 0-1, 1-2)  ||  Akhmat Grozny : repos 7 j  ||  Lokomotiv Moscow : repos 6 j",
-   "day": "2026-12-05",
-   "kickoff": "2026-12-05T16:45Z",
-   "prio": 9,
-   "live_score": "2-2",
-   "minute": "90'+1'"
+   "minute": "13'"
   },
   {
    "league": "Norwegian Eliteserien",
@@ -2985,7 +2985,7 @@
    "kickoff": "2026-12-05T17:00Z",
    "prio": 9,
    "live_score": "1-3",
-   "minute": "71'"
+   "minute": "79'"
   },
   {
    "league": "FIFA Women's World Cup Qualifying - UEFA",
@@ -3005,7 +3005,7 @@
    "kickoff": "2026-12-05T17:00Z",
    "prio": 13,
    "live_score": "3-0",
-   "minute": "79'"
+   "minute": "88'"
   },
   {
    "league": "FIFA Women's World Cup Qualifying - UEFA",
@@ -3025,7 +3025,7 @@
    "kickoff": "2026-12-05T17:00Z",
    "prio": 13,
    "live_score": "2-0",
-   "minute": "79'"
+   "minute": "87'"
   },
   {
    "league": "FIFA Women's World Cup Qualifying - UEFA",
@@ -3045,7 +3045,7 @@
    "kickoff": "2026-12-05T17:30Z",
    "prio": 13,
    "live_score": "1-0",
-   "minute": "47'"
+   "minute": "55'"
   },
   {
    "league": "FIFA Women's World Cup Qualifying - Playoff Tournament",
@@ -3065,7 +3065,7 @@
    "kickoff": "2026-12-05T17:00Z",
    "prio": 13,
    "live_score": "1-2",
-   "minute": "77'"
+   "minute": "86'"
   },
   {
    "league": "Women's International Friendly",
@@ -3210,24 +3210,6 @@
    "day": "2026-12-05",
    "kickoff": "2026-12-05T20:00Z",
    "prio": 3
-  },
-  {
-   "league": "Serie B",
-   "home": "Juve Stabia",
-   "away": "Benevento",
-   "status": "today",
-   "conf": 72,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "0-1 (12%) · 1-0 (10%)",
-   "double_chance": "12 72%",
-   "corner": "N/D",
-   "over": "Under 2.5 57%",
-   "btts": "BTTS NON 52%",
-   "analyse": "2026-12-05 | Buts attendus Juve Stabia 1.1 - Benevento 1.3 | 1/N/2 : 32/28/41% | base sur 14 et 14 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Juve Stabia : 15e/20 (16 pts en 14 m.) | repos 7 j | prochains : Ascoli (Serie B, 3 j), Padova (Serie B, 7 j), Mantova (Serie B, 14 j)  ||  Benevento : 9e/20 (19 pts en 14 m.) | repos 7 j | prochains : Padova (Serie B, 3 j), Mantova (Serie B, 7 j), Pisa (Serie B, 14 j)",
-   "day": "2026-12-05",
-   "kickoff": "2026-12-05T18:30Z",
-   "prio": 9
   },
   {
    "league": "Eredivisie",
@@ -3786,6 +3768,44 @@
    "day": "2026-12-06",
    "kickoff": "2026-12-06T14:30Z",
    "prio": 3
+  },
+  {
+   "league": "La Liga",
+   "home": "Athletic Club",
+   "away": "Real Madrid",
+   "status": "today",
+   "conf": 59,
+   "victoire": "Victoire Real Madrid",
+   "score_exact": "1-2 (11%) · 1-3 (6%)",
+   "double_chance": "X2 80%",
+   "corner": "N/D",
+   "over": "Over 2.5 54%",
+   "btts": "BTTS OUI 53%",
+   "analyse": "2026-12-06 | Buts attendus Athletic Club 1.1 - Real Madrid 1.7 | 1/N/2 : 20/21/59% | base sur 13 et 15 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (8 confrontations) : Athletic Club 1V · 1N · Real Madrid 6V (scores : 0-2 x3, 1-1, 2-1)  ||  Athletic Club : 6e/20 (19 pts en 13 m.) | repos 5 j | prochains : Rayo Vallecano (La Liga, 3 j), Deportivo (La Liga, 7 j), Granada (Coupe du Roi, 10 j)  ||  Real Madrid : 2e/20 (36 pts en 15 m.) | repos 4 j | match europeen proche : rotation possible | prochains : Arsenal (Ligue des champions, 3 j), Osasuna (La Liga, 7 j), Real Ávila (Coupe du Roi, 10 j)",
+   "day": "2026-12-06",
+   "kickoff": "2026-12-06T15:15Z",
+   "prio": 3
+  },
+  {
+   "league": "Russian Premier League",
+   "home": "Akhmat Grozny",
+   "away": "Lokomotiv Moscow",
+   "status": "finished",
+   "conf": 80,
+   "victoire": "Serré : Nul ou Lokomotiv Moscow",
+   "score_exact": "0-1 (15%) · 0-0 (14%)",
+   "double_chance": "X2 80%",
+   "corner": "N/D",
+   "over": "Under 2.5 66%",
+   "btts": "BTTS NON 56%",
+   "analyse": "Resultat 2-2 | 1X2 OK | DC OK | O/U RATE | BTTS RATE | Score RATE | pronostic fige avant match",
+   "contexte": "⚠️ Peu ou pas de données pour : Akhmat Grozny, Lokomotiv Moscow (estimation neutre, très incertaine). Face-à-face (8 confrontations) : Akhmat Grozny 0V · 4N · Lokomotiv Moscow 4V (scores : 1-1 x3, 0-1, 1-2)  ||  Akhmat Grozny : repos 7 j  ||  Lokomotiv Moscow : repos 6 j",
+   "day": "2026-12-05",
+   "kickoff": "2026-12-05T16:45Z",
+   "prio": 9,
+   "live_score": "2-2",
+   "minute": "FT"
   },
   {
    "league": "Premier League",
@@ -4565,26 +4585,6 @@
    "kickoff": "2026-12-05T14:00Z",
    "prio": 3,
    "live_score": "2-0",
-   "minute": "FT"
-  },
-  {
-   "league": "Serie B",
-   "home": "Cesena",
-   "away": "Carrarese",
-   "status": "finished",
-   "conf": 76,
-   "victoire": "Serré : Nul ou Cesena",
-   "score_exact": "1-0 (15%) · 0-0 (11%)",
-   "double_chance": "1X 76%",
-   "corner": "N/D",
-   "over": "Under 2.5 63%",
-   "btts": "BTTS NON 58%",
-   "analyse": "Resultat 0-2 | 1X2 RATE | DC RATE | O/U OK | BTTS OK | Score RATE | pronostic fige avant match",
-   "contexte": "Face-à-face (4 confrontations) : Cesena 2V · 1N · Carrarese 1V (scores : 2-1 x2, 0-2, 0-0)  ||  Cesena : 7e/20 (22 pts en 14 m.) | repos 7 j | prochains : Arezzo (Serie B, 4 j), Palermo (Serie B, 7 j), Padova (Serie B, 14 j)  ||  Carrarese : 9e/20 (19 pts en 14 m.) | repos 7 j | prochains : Pisa (Serie B, 3 j), Cremonese (Serie B, 8 j), US Avellino (Serie B, 14 j)",
-   "day": "2026-12-05",
-   "kickoff": "2026-12-05T14:00Z",
-   "prio": 9,
-   "live_score": "0-2",
    "minute": "FT"
   }
  ]
