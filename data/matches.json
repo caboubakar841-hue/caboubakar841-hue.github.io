@@ -1,10 +1,10 @@
 {
- "date": "2026-12-05 05:58 UTC",
+ "date": "2026-12-05 06:06 UTC",
  "version": "V17",
- "ts": "2026-12-05T05:58:16.032516+00:00",
+ "ts": "2026-12-05T06:06:32.025367+00:00",
  "stats": {
-  "n": 802,
-  "n_avant": 311,
+  "n": 803,
+  "n_avant": 312,
   "dc": 78,
   "over": 57,
   "btts": 56,
@@ -12,7 +12,7 @@
   "1x2": 58,
   "n_fav": 402,
   "serre": 75,
-  "n_serre": 400,
+  "n_serre": 401,
   "base_dom": 46,
   "n_euro": 21,
   "dc_euro": 86,
@@ -25,7 +25,7 @@
  },
  "diag": [
   "Compétitions suivies : 91 dont 15 découvertes automatiquement",
-  "Matchs trouvés aujourd'hui par compétition : eng.fa 13, eng.2 10, eng.1 7, ger.1 6, ita.2 5, fra.1 5, sco.1 5, jpn.1 5, esp.1 4, esp.2 4, ger.2 4, ned.1 4",
+  "Matchs trouvés aujourd'hui par compétition : eng.fa 13, eng.2 10, eng.1 7, ger.1 6, ita.2 5, fra.1 5, sco.1 5, esp.1 4, esp.2 4, ger.2 4, ned.1 4, chi.1 4",
   "Matchs ignorés car illisibles : 0",
   "Matchs sans données masqués (remplacés par d'autres) : 61",
   "Matchs africains affichés (à venir / live) : 4",
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:740~e:401882786\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 3 s"
+  "Durée du run : 11 s"
  ],
  "tickets": [
   {
@@ -2745,7 +2745,7 @@
    "kickoff": "2026-12-05T05:00Z",
    "prio": 12,
    "live_score": "0-0",
-   "minute": "HT"
+   "minute": "47'"
   },
   {
    "league": "J1 League",
@@ -2765,27 +2765,67 @@
    "kickoff": "2026-12-05T05:00Z",
    "prio": 12,
    "live_score": "0-0",
-   "minute": "HT"
+   "minute": "46'"
   },
   {
    "league": "J1 League",
-   "home": "JEF United Ichihara-Chiba",
-   "away": "Kashima Antlers",
+   "home": "Cerezo Osaka",
+   "away": "Mito Hollyhock",
    "status": "live",
-   "conf": 77,
+   "conf": 75,
    "victoire": "Serré : pas de nul (12)",
-   "score_exact": "2-1 (9%) · 1-2 (8%)",
-   "double_chance": "12 77%",
+   "score_exact": "2-1 (9%) · 1-2 (7%)",
+   "double_chance": "12 75%",
    "corner": "N/D",
-   "over": "Over 2.5 62%",
-   "btts": "BTTS OUI 64%",
-   "analyse": "2026-12-05 | Buts attendus JEF United Ichihara-Chiba 1.7 - Kashima Antlers 1.5 | 1/N/2 : 42/23/35% | base sur 14 et 14 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (2 confrontations) : JEF United Ichihara-Chiba 0V · 0N · Kashima Antlers 2V (scores : 1-2, 0-2) - trop peu pour influer  ||  JEF United Ichihara-Chiba : repos 7 j | prochains : Kyoto Sanga (J1 League, 8 j), Cerezo Osaka (J1 League, 14 j)  ||  Kashima Antlers : repos 3 j | prochains : Sanfrecce Hiroshima (J1 League, 8 j), Machida Zelvia (J1 League, 11 j)",
+   "over": "Over 2.5 51%",
+   "btts": "BTTS OUI 55%",
+   "analyse": "2026-12-05 | Buts attendus Cerezo Osaka 1.5 - Mito Hollyhock 1.2 | 1/N/2 : 45/25/30% | base sur 15 et 15 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Cerezo Osaka : repos 7 j | prochains : Machida Zelvia (J1 League, 7 j), JEF United Ichihara-Chiba (J1 League, 14 j)  ||  Mito Hollyhock : repos 6 j | prochains : Nagoya Grampus (J1 League, 8 j)",
    "day": "2026-12-05",
-   "kickoff": "2026-12-05T04:00Z",
+   "kickoff": "2026-12-05T06:00Z",
    "prio": 12,
-   "live_score": "3-2",
-   "minute": "90'+8'"
+   "live_score": "0-0",
+   "minute": "3'"
+  },
+  {
+   "league": "J1 League",
+   "home": "V-Varen Nagasaki",
+   "away": "Shimizu S-Pulse",
+   "status": "live",
+   "conf": 52,
+   "victoire": "Victoire V-Varen Nagasaki",
+   "score_exact": "1-0 (16%) · 2-0 (11%)",
+   "double_chance": "1X 80%",
+   "corner": "N/D",
+   "over": "Under 2.5 64%",
+   "btts": "BTTS NON 60%",
+   "analyse": "2026-12-05 | Buts attendus V-Varen Nagasaki 1.4 - Shimizu S-Pulse 0.8 | 1/N/2 : 52/28/20% | base sur 14 et 15 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (2 confrontations) : V-Varen Nagasaki 1V · 0N · Shimizu S-Pulse 1V (scores : 0-3, 2-1) - trop peu pour influer  ||  V-Varen Nagasaki : repos 6 j | prochains : Yokohama F. Marinos (J1 League, 8 j)  ||  Shimizu S-Pulse : repos 7 j | prochains : Vissel Kobe (J1 League, 7 j)",
+   "day": "2026-12-05",
+   "kickoff": "2026-12-05T06:00Z",
+   "prio": 12,
+   "live_score": "0-0",
+   "minute": "3'"
+  },
+  {
+   "league": "Women's International Friendly",
+   "home": "Japan",
+   "away": "Brazil",
+   "status": "live",
+   "conf": 80,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "1-2 (7%) · 2-1 (7%)",
+   "double_chance": "12 80%",
+   "corner": "N/D",
+   "over": "Over 2.5 79%",
+   "btts": "BTTS OUI 77%",
+   "analyse": "2026-12-05 | Buts attendus Japan 2.0 - Brazil 2.2 | 1/N/2 : 37/20/43% | base sur 4 et 5 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Japan : repos 18 j  ||  Brazil : repos 18 j",
+   "day": "2026-12-05",
+   "kickoff": "2026-12-05T06:00Z",
+   "prio": 13,
+   "live_score": "0-0",
+   "minute": "4'"
   },
   {
    "league": "FIFA Women's World Cup Qualifying - Playoff Tournament",
@@ -3506,6 +3546,26 @@
    "day": "2026-12-05",
    "kickoff": "2026-12-05T13:00Z",
    "prio": 9
+  },
+  {
+   "league": "J1 League",
+   "home": "JEF United Ichihara-Chiba",
+   "away": "Kashima Antlers",
+   "status": "finished",
+   "conf": 77,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "2-1 (9%) · 1-2 (8%)",
+   "double_chance": "12 77%",
+   "corner": "N/D",
+   "over": "Over 2.5 62%",
+   "btts": "BTTS OUI 64%",
+   "analyse": "Resultat 3-2 | 1X2 OK | DC OK | O/U OK | BTTS OK | Score RATE | pronostic fige avant match",
+   "contexte": "Face-à-face (2 confrontations) : JEF United Ichihara-Chiba 0V · 0N · Kashima Antlers 2V (scores : 1-2, 0-2) - trop peu pour influer  ||  JEF United Ichihara-Chiba : repos 7 j | prochains : Kyoto Sanga (J1 League, 8 j), Cerezo Osaka (J1 League, 14 j)  ||  Kashima Antlers : repos 3 j | prochains : Sanfrecce Hiroshima (J1 League, 8 j), Machida Zelvia (J1 League, 11 j)",
+   "day": "2026-12-05",
+   "kickoff": "2026-12-05T04:00Z",
+   "prio": 12,
+   "live_score": "3-2",
+   "minute": "FT"
   },
   {
    "league": "Liga Perou",
@@ -4285,26 +4345,6 @@
    "kickoff": "2026-12-04T12:55Z",
    "prio": 13,
    "live_score": "2-2",
-   "minute": "FT"
-  },
-  {
-   "league": "Women's International Friendly",
-   "home": "China",
-   "away": "Malawi",
-   "status": "finished",
-   "conf": 68,
-   "victoire": "Victoire China",
-   "score_exact": "2-1 (10%) · 3-1 (8%)",
-   "double_chance": "1X 86%",
-   "corner": "N/D",
-   "over": "Over 2.5 66%",
-   "btts": "BTTS OUI 58%",
-   "analyse": "Resultat 4-0 | 1X2 OK | DC OK | O/U OK | BTTS RATE | Score RATE | calcule apres coup, sans voir le match",
-   "contexte": "⚠️ Peu ou pas de données pour : Malawi (estimation neutre, très incertaine). ",
-   "day": "2026-12-04",
-   "kickoff": "2026-12-04T11:35Z",
-   "prio": -1,
-   "live_score": "4-0",
    "minute": "FT"
   }
  ]
