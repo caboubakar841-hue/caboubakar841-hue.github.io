@@ -1,7 +1,7 @@
 {
- "date": "2026-12-05 17:29 UTC",
+ "date": "2026-12-05 17:37 UTC",
  "version": "V17",
- "ts": "2026-12-05T17:29:08.714797+00:00",
+ "ts": "2026-12-05T17:37:25.888216+00:00",
  "stats": {
   "n": 857,
   "n_avant": 359,
@@ -25,7 +25,7 @@
  },
  "diag": [
   "Compétitions suivies : 91 dont 15 découvertes automatiquement",
-  "Matchs trouvés aujourd'hui par compétition : fra.1 5, chi.1 4, eng.1 3, ned.1 3, ecu.1 3, eng.fa 3, esp.1 2, esp.2 2, ita.1 2, ita.2 2, por.1 2, aut.1 2",
+  "Matchs trouvés aujourd'hui par compétition : fra.1 5, chi.1 4, eng.1 3, ned.1 3, ecu.1 3, esp.1 2, esp.2 2, ita.1 2, ita.2 2, por.1 2, aut.1 2, par.1 2",
   "Matchs ignorés car illisibles : 0",
   "Matchs sans données masqués (remplacés par d'autres) : 61",
   "Matchs africains affichés (à venir / live) : 3",
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:740~e:401882786\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 3 s"
+  "Durée du run : 9 s"
  ],
  "tickets": [
   {
@@ -2745,7 +2745,7 @@
    "kickoff": "2026-12-05T17:00Z",
    "prio": -1,
    "live_score": "0-2",
-   "minute": "29'"
+   "minute": "37'"
   },
   {
    "league": "FIFA Women's World Cup Qualifying - Playoff Tournament",
@@ -2765,7 +2765,7 @@
    "kickoff": "2026-12-05T17:00Z",
    "prio": -1,
    "live_score": "0-0",
-   "minute": "28'"
+   "minute": "36'"
   },
   {
    "league": "Premier League",
@@ -2788,6 +2788,46 @@
    "minute": "HT"
   },
   {
+   "league": "Premier League",
+   "home": "Nottingham Forest",
+   "away": "Brighton & Hove Albion",
+   "status": "live",
+   "conf": 53,
+   "victoire": "Victoire Brighton & Hove Albion",
+   "score_exact": "0-1 (14%) · 0-2 (11%)",
+   "double_chance": "X2 79%",
+   "corner": "N/D",
+   "over": "Under 2.5 58%",
+   "btts": "BTTS NON 56%",
+   "analyse": "2026-12-05 | Buts attendus Nottingham Forest 0.8 - Brighton & Hove Albion 1.5 | 1/N/2 : 21/25/53% | base sur 13 et 13 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (8 confrontations) : Nottingham Forest 2V · 2N · Brighton & Hove Albion 4V (scores : 0-0, 3-1, 2-3)  ||  Nottingham Forest : 15e/20 (13 pts en 13 m.) | repos 3 j | prochains : Sunderland (Premier League, 8 j)  ||  Brighton & Hove Albion : 4e/20 (23 pts en 13 m.) | repos 3 j | prochains : AS Monaco (Conference League, 5 j), Everton (Premier League, 8 j), Panathinaikos (Conference League, 12 j)",
+   "day": "2026-12-05",
+   "kickoff": "2026-12-05T17:30Z",
+   "prio": 3,
+   "live_score": "0-0",
+   "minute": "8'"
+  },
+  {
+   "league": "La Liga",
+   "home": "Villarreal",
+   "away": "Real Sociedad",
+   "status": "live",
+   "conf": 81,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "2-1 (9%) · 1-2 (7%)",
+   "double_chance": "12 81%",
+   "corner": "N/D",
+   "over": "Over 2.5 72%",
+   "btts": "BTTS OUI 69%",
+   "analyse": "2026-12-05 | Buts attendus Villarreal 2.1 - Real Sociedad 1.6 | 1/N/2 : 49/19/32% | base sur 13 et 14 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (8 confrontations) : Villarreal 4V · 1N · Real Sociedad 3V (scores : 0-1 x2, 3-1 x2, 2-0)  ||  Villarreal : 9e/20 (17 pts en 13 m.) | repos 3 j | match europeen proche : rotation possible | prochains : Sabah FK (Ligue des champions, 3 j), Rayo Vallecano (La Liga, 7 j), Antequera CF (Coupe du Roi, 11 j)  ||  Real Sociedad : 5e/20 (22 pts en 14 m.) | repos 3 j | prochains : Torreense (Ligue Europa, 5 j), Getafe (La Liga, 8 j), Reus FC Reddis (Coupe du Roi, 11 j)",
+   "day": "2026-12-05",
+   "kickoff": "2026-12-05T17:30Z",
+   "prio": 3,
+   "live_score": "0-0",
+   "minute": "7'"
+  },
+  {
    "league": "Serie A",
    "home": "Frosinone",
    "away": "Internazionale",
@@ -2804,8 +2844,28 @@
    "day": "2026-12-05",
    "kickoff": "2026-12-05T17:00Z",
    "prio": 3,
-   "live_score": "2-1",
-   "minute": "27'"
+   "live_score": "3-1",
+   "minute": "36'"
+  },
+  {
+   "league": "Bundesliga",
+   "home": "Eintracht Frankfurt",
+   "away": "Werder Bremen",
+   "status": "live",
+   "conf": 74,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "2-1 (9%) · 1-2 (6%)",
+   "double_chance": "12 74%",
+   "corner": "N/D",
+   "over": "Over 2.5 72%",
+   "btts": "BTTS OUI 73%",
+   "analyse": "2026-12-05 | Buts attendus Eintracht Frankfurt 2.0 - Werder Bremen 1.7 | 1/N/2 : 47/26/27% | base sur 11 et 11 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (8 confrontations) : Eintracht Frankfurt 4V · 3N · Werder Bremen 1V (scores : 4-3, 2-0, 2-2)  ||  Eintracht Frankfurt : 9e/18 (16 pts en 11 m.) | repos 3 j | prochains : Borussia Mönchengladbach (Bundesliga, 7 j), Bayer Leverkusen (Bundesliga, 14 j)  ||  Werder Bremen : 6e/18 (19 pts en 11 m.) | repos 8 j | prochains : Bayer Leverkusen (Bundesliga, 8 j), Bayern Munich (Bundesliga, 13 j)",
+   "day": "2026-12-05",
+   "kickoff": "2026-12-05T17:30Z",
+   "prio": 3,
+   "live_score": "0-0",
+   "minute": "8'"
   },
   {
    "league": "Ligue 1",
@@ -2825,7 +2885,27 @@
    "kickoff": "2026-12-05T16:15Z",
    "prio": 3,
    "live_score": "0-1",
-   "minute": "52'"
+   "minute": "60'"
+  },
+  {
+   "league": "La Liga 2",
+   "home": "FC Andorra",
+   "away": "Real Oviedo",
+   "status": "live",
+   "conf": 81,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "2-1 (9%) · 1-2 (8%)",
+   "double_chance": "12 81%",
+   "corner": "N/D",
+   "over": "Over 2.5 63%",
+   "btts": "BTTS OUI 62%",
+   "analyse": "2026-12-05 | Buts attendus FC Andorra 1.5 - Real Oviedo 1.7 | 1/N/2 : 41/19/39% | base sur 14 et 15 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (4 confrontations) : FC Andorra 3V · 0N · Real Oviedo 1V (scores : 1-0 x2, 3-1, 0-3)  ||  FC Andorra : 21e/22 (8 pts en 14 m.) | repos 4 j | prochains : Mallorca (La Liga 2, 4 j), Eldense (La Liga 2, 9 j), Tenerife (Coupe du Roi, 11 j)  ||  Real Oviedo : 12e/22 (21 pts en 15 m.) | repos 5 j | prochains : Real Sociedad II (La Liga 2, 7 j)",
+   "day": "2026-12-05",
+   "kickoff": "2026-12-05T17:30Z",
+   "prio": 9,
+   "live_score": "0-0",
+   "minute": "6'"
   },
   {
    "league": "Serie B",
@@ -2845,7 +2925,7 @@
    "kickoff": "2026-12-05T16:15Z",
    "prio": 9,
    "live_score": "0-1",
-   "minute": "51'"
+   "minute": "59'"
   },
   {
    "league": "Super Lig",
@@ -2865,7 +2945,27 @@
    "kickoff": "2026-12-05T16:00Z",
    "prio": 9,
    "live_score": "2-1",
-   "minute": "66'"
+   "minute": "75'"
+  },
+  {
+   "league": "Scottish Premiership",
+   "home": "St Mirren",
+   "away": "Heart of Midlothian",
+   "status": "live",
+   "conf": 68,
+   "victoire": "Victoire Heart of Midlothian",
+   "score_exact": "1-3 (7%) · 1-2 (7%)",
+   "double_chance": "X2 84%",
+   "corner": "N/D",
+   "over": "Over 2.5 82%",
+   "btts": "BTTS OUI 71%",
+   "analyse": "2026-12-05 | Buts attendus St Mirren 1.3 - Heart of Midlothian 3.2 | 1/N/2 : 16/17/68% | base sur 14 et 13 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (8 confrontations) : St Mirren 2V · 2N · Heart of Midlothian 4V (scores : 2-2 x2, 2-1, 0-4)  ||  St Mirren : 12e/12 (11 pts en 14 m.) | repos 3 j | prochains : Dundee United (Scottish Premiership, 7 j), Falkirk (Scottish Premiership, 14 j)  ||  Heart of Midlothian : 3e/12 (26 pts en 13 m.) | repos 3 j | prochains : Borac Banja Luka (Conference League, 5 j), Motherwell (Scottish Premiership, 8 j), Pafos (Conference League, 12 j)",
+   "day": "2026-12-05",
+   "kickoff": "2026-12-05T17:30Z",
+   "prio": 9,
+   "live_score": "0-0",
+   "minute": "7'"
   },
   {
    "league": "Bundesliga (AUT)",
@@ -2885,7 +2985,7 @@
    "kickoff": "2026-12-05T16:00Z",
    "prio": 9,
    "live_score": "1-2",
-   "minute": "74'"
+   "minute": "82'"
   },
   {
    "league": "Superliga (DEN)",
@@ -2905,7 +3005,7 @@
    "kickoff": "2026-12-05T16:00Z",
    "prio": 9,
    "live_score": "1-2",
-   "minute": "69'"
+   "minute": "78'"
   },
   {
    "league": "Russian Premier League",
@@ -2924,8 +3024,8 @@
    "day": "2026-12-05",
    "kickoff": "2026-12-05T16:45Z",
    "prio": 9,
-   "live_score": "0-1",
-   "minute": "42'"
+   "live_score": "1-1",
+   "minute": "HT"
   },
   {
    "league": "South African Premiership",
@@ -2945,7 +3045,7 @@
    "kickoff": "2026-12-05T16:00Z",
    "prio": 9,
    "live_score": "2-0",
-   "minute": "69'"
+   "minute": "78'"
   },
   {
    "league": "South African Premiership",
@@ -2964,8 +3064,8 @@
    "day": "2026-12-05",
    "kickoff": "2026-12-05T16:00Z",
    "prio": 9,
-   "live_score": "0-0",
-   "minute": "71'"
+   "live_score": "1-1",
+   "minute": "80'"
   },
   {
    "league": "Norwegian Eliteserien",
@@ -2984,8 +3084,8 @@
    "day": "2026-12-05",
    "kickoff": "2026-12-05T17:00Z",
    "prio": 9,
-   "live_score": "0-1",
-   "minute": "27'"
+   "live_score": "0-2",
+   "minute": "36'"
   },
   {
    "league": "FIFA Women's World Cup Qualifying - UEFA",
@@ -3005,7 +3105,7 @@
    "kickoff": "2026-12-05T16:00Z",
    "prio": 13,
    "live_score": "7-0",
-   "minute": "70'"
+   "minute": "79'"
   },
   {
    "league": "FIFA Women's World Cup Qualifying - UEFA",
@@ -3024,8 +3124,8 @@
    "day": "2026-12-05",
    "kickoff": "2026-12-05T17:00Z",
    "prio": 13,
-   "live_score": "1-0",
-   "minute": "29'"
+   "live_score": "2-0",
+   "minute": "37'"
   },
   {
    "league": "FIFA Women's World Cup Qualifying - UEFA",
@@ -3045,7 +3145,27 @@
    "kickoff": "2026-12-05T17:00Z",
    "prio": 13,
    "live_score": "0-0",
-   "minute": "27'"
+   "minute": "35'"
+  },
+  {
+   "league": "FIFA Women's World Cup Qualifying - UEFA",
+   "home": "England",
+   "away": "Ukraine",
+   "status": "live",
+   "conf": 71,
+   "victoire": "Victoire England",
+   "score_exact": "2-1 (10%) · 3-1 (8%)",
+   "double_chance": "1X 88%",
+   "corner": "N/D",
+   "over": "Over 2.5 65%",
+   "btts": "BTTS OUI 55%",
+   "analyse": "2026-12-05 | Buts attendus England 2.4 - Ukraine 0.9 | 1/N/2 : 71/17/12% | base sur 6 et 6 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "England : repos 20 j  ||  Ukraine : repos 18 j",
+   "day": "2026-12-05",
+   "kickoff": "2026-12-05T17:30Z",
+   "prio": 13,
+   "live_score": "0-0",
+   "minute": "7'"
   },
   {
    "league": "FIFA Women's World Cup Qualifying - Playoff Tournament",
@@ -3065,7 +3185,7 @@
    "kickoff": "2026-12-05T17:00Z",
    "prio": 13,
    "live_score": "0-1",
-   "minute": "29'"
+   "minute": "37'"
   },
   {
    "league": "Women's International Friendly",
@@ -3084,60 +3204,6 @@
    "day": "2026-12-05",
    "kickoff": "2026-12-05T20:10Z",
    "prio": -1
-  },
-  {
-   "league": "Premier League",
-   "home": "Nottingham Forest",
-   "away": "Brighton & Hove Albion",
-   "status": "today",
-   "conf": 53,
-   "victoire": "Victoire Brighton & Hove Albion",
-   "score_exact": "0-1 (14%) · 0-2 (11%)",
-   "double_chance": "X2 79%",
-   "corner": "N/D",
-   "over": "Under 2.5 58%",
-   "btts": "BTTS NON 56%",
-   "analyse": "2026-12-05 | Buts attendus Nottingham Forest 0.8 - Brighton & Hove Albion 1.5 | 1/N/2 : 21/25/53% | base sur 13 et 13 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (8 confrontations) : Nottingham Forest 2V · 2N · Brighton & Hove Albion 4V (scores : 0-0, 3-1, 2-3)  ||  Nottingham Forest : 15e/20 (13 pts en 13 m.) | repos 3 j | prochains : Sunderland (Premier League, 8 j)  ||  Brighton & Hove Albion : 4e/20 (23 pts en 13 m.) | repos 3 j | prochains : AS Monaco (Conference League, 5 j), Everton (Premier League, 8 j), Panathinaikos (Conference League, 12 j)",
-   "day": "2026-12-05",
-   "kickoff": "2026-12-05T17:30Z",
-   "prio": 3
-  },
-  {
-   "league": "La Liga",
-   "home": "Villarreal",
-   "away": "Real Sociedad",
-   "status": "today",
-   "conf": 81,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "2-1 (9%) · 1-2 (7%)",
-   "double_chance": "12 81%",
-   "corner": "N/D",
-   "over": "Over 2.5 72%",
-   "btts": "BTTS OUI 69%",
-   "analyse": "2026-12-05 | Buts attendus Villarreal 2.1 - Real Sociedad 1.6 | 1/N/2 : 49/19/32% | base sur 13 et 14 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (8 confrontations) : Villarreal 4V · 1N · Real Sociedad 3V (scores : 0-1 x2, 3-1 x2, 2-0)  ||  Villarreal : 9e/20 (17 pts en 13 m.) | repos 3 j | match europeen proche : rotation possible | prochains : Sabah FK (Ligue des champions, 3 j), Rayo Vallecano (La Liga, 7 j), Antequera CF (Coupe du Roi, 11 j)  ||  Real Sociedad : 5e/20 (22 pts en 14 m.) | repos 3 j | prochains : Torreense (Ligue Europa, 5 j), Getafe (La Liga, 8 j), Reus FC Reddis (Coupe du Roi, 11 j)",
-   "day": "2026-12-05",
-   "kickoff": "2026-12-05T17:30Z",
-   "prio": 3
-  },
-  {
-   "league": "Bundesliga",
-   "home": "Eintracht Frankfurt",
-   "away": "Werder Bremen",
-   "status": "today",
-   "conf": 74,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "2-1 (9%) · 1-2 (6%)",
-   "double_chance": "12 74%",
-   "corner": "N/D",
-   "over": "Over 2.5 72%",
-   "btts": "BTTS OUI 73%",
-   "analyse": "2026-12-05 | Buts attendus Eintracht Frankfurt 2.0 - Werder Bremen 1.7 | 1/N/2 : 47/26/27% | base sur 11 et 11 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (8 confrontations) : Eintracht Frankfurt 4V · 3N · Werder Bremen 1V (scores : 4-3, 2-0, 2-2)  ||  Eintracht Frankfurt : 9e/18 (16 pts en 11 m.) | repos 3 j | prochains : Borussia Mönchengladbach (Bundesliga, 7 j), Bayer Leverkusen (Bundesliga, 14 j)  ||  Werder Bremen : 6e/18 (19 pts en 11 m.) | repos 8 j | prochains : Bayer Leverkusen (Bundesliga, 8 j), Bayern Munich (Bundesliga, 13 j)",
-   "day": "2026-12-05",
-   "kickoff": "2026-12-05T17:30Z",
-   "prio": 3
   },
   {
    "league": "Serie A",
@@ -3264,42 +3330,6 @@
    "day": "2026-12-05",
    "kickoff": "2026-12-05T20:00Z",
    "prio": 3
-  },
-  {
-   "league": "La Liga 2",
-   "home": "FC Andorra",
-   "away": "Real Oviedo",
-   "status": "today",
-   "conf": 81,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "2-1 (9%) · 1-2 (8%)",
-   "double_chance": "12 81%",
-   "corner": "N/D",
-   "over": "Over 2.5 63%",
-   "btts": "BTTS OUI 62%",
-   "analyse": "2026-12-05 | Buts attendus FC Andorra 1.5 - Real Oviedo 1.7 | 1/N/2 : 41/19/39% | base sur 14 et 15 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (4 confrontations) : FC Andorra 3V · 0N · Real Oviedo 1V (scores : 1-0 x2, 3-1, 0-3)  ||  FC Andorra : 21e/22 (8 pts en 14 m.) | repos 4 j | prochains : Mallorca (La Liga 2, 4 j), Eldense (La Liga 2, 9 j), Tenerife (Coupe du Roi, 11 j)  ||  Real Oviedo : 12e/22 (21 pts en 15 m.) | repos 5 j | prochains : Real Sociedad II (La Liga 2, 7 j)",
-   "day": "2026-12-05",
-   "kickoff": "2026-12-05T17:30Z",
-   "prio": 9
-  },
-  {
-   "league": "Scottish Premiership",
-   "home": "St Mirren",
-   "away": "Heart of Midlothian",
-   "status": "today",
-   "conf": 68,
-   "victoire": "Victoire Heart of Midlothian",
-   "score_exact": "1-3 (7%) · 1-2 (7%)",
-   "double_chance": "X2 84%",
-   "corner": "N/D",
-   "over": "Over 2.5 82%",
-   "btts": "BTTS OUI 71%",
-   "analyse": "2026-12-05 | Buts attendus St Mirren 1.3 - Heart of Midlothian 3.2 | 1/N/2 : 16/17/68% | base sur 14 et 13 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (8 confrontations) : St Mirren 2V · 2N · Heart of Midlothian 4V (scores : 2-2 x2, 2-1, 0-4)  ||  St Mirren : 12e/12 (11 pts en 14 m.) | repos 3 j | prochains : Dundee United (Scottish Premiership, 7 j), Falkirk (Scottish Premiership, 14 j)  ||  Heart of Midlothian : 3e/12 (26 pts en 13 m.) | repos 3 j | prochains : Borac Banja Luka (Conference League, 5 j), Motherwell (Scottish Premiership, 8 j), Pafos (Conference League, 12 j)",
-   "day": "2026-12-05",
-   "kickoff": "2026-12-05T17:30Z",
-   "prio": 9
   },
   {
    "league": "Eredivisie",
@@ -3734,24 +3764,6 @@
    "prio": 13
   },
   {
-   "league": "FIFA Women's World Cup Qualifying - UEFA",
-   "home": "England",
-   "away": "Ukraine",
-   "status": "today",
-   "conf": 71,
-   "victoire": "Victoire England",
-   "score_exact": "2-1 (10%) · 3-1 (8%)",
-   "double_chance": "1X 88%",
-   "corner": "N/D",
-   "over": "Over 2.5 65%",
-   "btts": "BTTS OUI 55%",
-   "analyse": "2026-12-05 | Buts attendus England 2.4 - Ukraine 0.9 | 1/N/2 : 71/17/12% | base sur 6 et 6 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "England : repos 20 j  ||  Ukraine : repos 18 j",
-   "day": "2026-12-05",
-   "kickoff": "2026-12-05T17:30Z",
-   "prio": 13
-  },
-  {
    "league": "Women's International Friendly",
    "home": "Malta",
    "away": "Israel",
@@ -3786,6 +3798,114 @@
    "day": "2026-12-05",
    "kickoff": "2026-12-05T20:00Z",
    "prio": 13
+  },
+  {
+   "league": "FIFA Women's World Cup Qualifying - UEFA",
+   "home": "Italy",
+   "away": "Finland",
+   "status": "today",
+   "conf": 80,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "1-2 (8%) · 2-1 (7%)",
+   "double_chance": "12 80%",
+   "corner": "N/D",
+   "over": "Over 2.5 76%",
+   "btts": "BTTS OUI 74%",
+   "analyse": "2026-12-05 | Buts attendus Italy 1.8 - Finland 2.2 | 1/N/2 : 33/20/47% | base sur 6 et 6 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Italy : repos 20 j  ||  Finland : repos 20 j",
+   "day": "2026-12-05",
+   "kickoff": "2026-12-05T20:15Z",
+   "prio": 13
+  },
+  {
+   "league": "Concacaf W Championship",
+   "home": "Jamaica",
+   "away": "Canada",
+   "status": "today",
+   "conf": 75,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "1-2 (9%) · 2-1 (7%)",
+   "double_chance": "12 75%",
+   "corner": "N/D",
+   "over": "Over 2.5 52%",
+   "btts": "BTTS OUI 55%",
+   "analyse": "2026-12-05 | Buts attendus Jamaica 1.2 - Canada 1.5 | 1/N/2 : 30/25/45% | base sur 6 et 5 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Jamaica : repos 18 j | prochains : United States (Matchs amicaux internationaux, 8 j)  ||  Canada : repos 19 j",
+   "day": "2026-12-05",
+   "kickoff": "2026-12-05T23:30Z",
+   "prio": 13
+  },
+  {
+   "league": "Serie A",
+   "home": "Genoa",
+   "away": "Torino",
+   "status": "today",
+   "conf": 67,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "0-1 (10%) · 1-0 (10%)",
+   "double_chance": "12 67%",
+   "corner": "N/D",
+   "over": "Under 2.5 59%",
+   "btts": "BTTS NON 50%",
+   "analyse": "2026-12-06 | Buts attendus Genoa 1.2 - Torino 1.1 | 1/N/2 : 34/33/34% | base sur 13 et 13 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (6 confrontations) : Genoa 1V · 3N · Torino 2V (scores : 0-0 x2, 0-1, 1-1)  ||  Genoa : 11e/20 (16 pts en 13 m.) | repos 5 j | prochains : Atalanta (Serie A, 8 j)  ||  Torino : 13e/20 (14 pts en 13 m.) | repos 8 j | prochains : Internazionale (Serie A, 7 j)",
+   "day": "2026-12-06",
+   "kickoff": "2026-12-06T11:30Z",
+   "prio": 3
+  },
+  {
+   "league": "La Liga",
+   "home": "Osasuna",
+   "away": "Elche",
+   "status": "today",
+   "conf": 70,
+   "victoire": "Serré : Nul ou Elche",
+   "score_exact": "2-2 (8%) · 1-2 (8%)",
+   "double_chance": "X2 70%",
+   "corner": "N/D",
+   "over": "Over 2.5 51%",
+   "btts": "BTTS OUI 59%",
+   "analyse": "2026-12-06 | Buts attendus Osasuna 1.3 - Elche 1.6 | 1/N/2 : 30/33/37% | base sur 14 et 13 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (4 confrontations) : Osasuna 1V · 3N · Elche 0V (scores : 1-1 x2, 2-1, 0-0)  ||  Osasuna : 13e/20 (16 pts en 14 m.) | repos 3 j | prochains : Real Madrid (La Liga, 7 j), Rayo Majadahonda (Coupe du Roi, 10 j), Villarreal (La Liga, 13 j)  ||  Elche : 19e/20 (10 pts en 13 m.) | repos 5 j | prochains : Sevilla (La Liga, 5 j)",
+   "day": "2026-12-06",
+   "kickoff": "2026-12-06T13:00Z",
+   "prio": 3
+  },
+  {
+   "league": "Premier League",
+   "home": "Everton",
+   "away": "Fulham",
+   "status": "today",
+   "conf": 74,
+   "victoire": "Serré : Nul ou Everton",
+   "score_exact": "1-0 (15%) · 0-0 (15%)",
+   "double_chance": "1X 74%",
+   "corner": "N/D",
+   "over": "Under 2.5 69%",
+   "btts": "BTTS NON 61%",
+   "analyse": "2026-12-06 | Buts attendus Everton 1.1 - Fulham 0.8 | 1/N/2 : 41/33/26% | base sur 13 et 13 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (8 confrontations) : Everton 3V · 3N · Fulham 2V (scores : 0-0 x2, 1-3, 0-1)  ||  Everton : 13e/20 (17 pts en 13 m.) | repos 4 j | prochains : Brighton & Hove Albion (Premier League, 7 j), Fleetwood Town (Coupe de la Ligue (ENG), 11 j)  ||  Fulham : 16e/20 (12 pts en 13 m.) | repos 3 j | prochains : Brentford (Premier League, 6 j), Leeds United (Premier League, 13 j)",
+   "day": "2026-12-06",
+   "kickoff": "2026-12-06T14:00Z",
+   "prio": 3
+  },
+  {
+   "league": "Premier League",
+   "home": "Newcastle United",
+   "away": "Sunderland",
+   "status": "today",
+   "conf": 59,
+   "victoire": "Victoire Newcastle United",
+   "score_exact": "1-0 (13%) · 2-0 (12%)",
+   "double_chance": "1X 82%",
+   "corner": "N/D",
+   "over": "Under 2.5 52%",
+   "btts": "BTTS NON 53%",
+   "analyse": "2026-12-06 | Buts attendus Newcastle United 1.8 - Sunderland 0.8 | 1/N/2 : 59/23/18% | base sur 13 et 13 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (2 confrontations) : Newcastle United 0V · 0N · Sunderland 2V (scores : 0-1, 1-2) - trop peu pour influer  ||  Newcastle United : 11e/20 (19 pts en 13 m.) | repos 4 j | prochains : Ipswich Town (Premier League, 6 j), Brentford (Premier League, 13 j)  ||  Sunderland : 18e/20 (9 pts en 13 m.) | repos 4 j | match europeen proche : rotation possible | prochains : AC Milan (Ligue Europa, 4 j), Nottingham Forest (Premier League, 7 j), Crystal Palace (Coupe de la Ligue (ENG), 10 j)",
+   "day": "2026-12-06",
+   "kickoff": "2026-12-06T14:00Z",
+   "prio": 3
   },
   {
    "league": "Eredivisie",
