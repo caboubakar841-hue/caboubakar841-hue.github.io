@@ -1,18 +1,18 @@
 {
- "date": "2026-12-05 17:04 UTC",
+ "date": "2026-12-05 17:12 UTC",
  "version": "V17",
- "ts": "2026-12-05T17:04:08.379638+00:00",
+ "ts": "2026-12-05T17:12:27.374728+00:00",
  "stats": {
-  "n": 852,
-  "n_avant": 355,
+  "n": 855,
+  "n_avant": 357,
   "dc": 78,
   "over": 57,
   "btts": 56,
   "score": 19,
   "1x2": 57,
-  "n_fav": 429,
+  "n_fav": 430,
   "serre": 75,
-  "n_serre": 423,
+  "n_serre": 425,
   "base_dom": 46,
   "n_euro": 21,
   "dc_euro": 86,
@@ -25,11 +25,11 @@
  },
  "diag": [
   "Compétitions suivies : 91 dont 15 découvertes automatiquement",
-  "Matchs trouvés aujourd'hui par compétition : fra.1 5, ned.1 4, chi.1 4, eng.1 3, esp.1 3, esp.2 3, por.1 3, ecu.1 3, eng.fa 3, ita.1 2, ita.2 2, aut.1 2",
+  "Matchs trouvés aujourd'hui par compétition : fra.1 5, ned.1 4, chi.1 4, eng.1 3, por.1 3, ecu.1 3, eng.fa 3, esp.1 2, esp.2 2, ita.1 2, ita.2 2, aut.1 2",
   "Matchs ignorés car illisibles : 0",
   "Matchs sans données masqués (remplacés par d'autres) : 61",
   "Matchs africains affichés (à venir / live) : 3",
-  "Matchs ajoutés par le filet « tous les matchs ESPN » : 43",
+  "Matchs ajoutés par le filet « tous les matchs ESPN » : 42",
   "Cartes à venir affichées : 40 (jours : 2026-12-05, 2026-12-06, 2026-12-07)",
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:740~e:401882786\"}",
   "Compétitions sans nom : aucune",
@@ -2744,8 +2744,8 @@
    "day": "2026-12-05",
    "kickoff": "2026-12-05T17:00Z",
    "prio": -1,
-   "live_score": "0-0",
-   "minute": "3'"
+   "live_score": "0-2",
+   "minute": "11'"
   },
   {
    "league": "FIFA Women's World Cup Qualifying - Playoff Tournament",
@@ -2765,7 +2765,7 @@
    "kickoff": "2026-12-05T17:00Z",
    "prio": -1,
    "live_score": "0-0",
-   "minute": "3'"
+   "minute": "11'"
   },
   {
    "league": "Premier League",
@@ -2784,28 +2784,8 @@
    "day": "2026-12-05",
    "kickoff": "2026-12-05T16:35Z",
    "prio": 3,
-   "live_score": "2-0",
-   "minute": "27'"
-  },
-  {
-   "league": "La Liga",
-   "home": "Rayo Vallecano",
-   "away": "Levante",
-   "status": "live",
-   "conf": 75,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "2-1 (8%) · 1-2 (8%)",
-   "double_chance": "12 75%",
-   "corner": "N/D",
-   "over": "Over 2.5 56%",
-   "btts": "BTTS OUI 59%",
-   "analyse": "2026-12-05 | Buts attendus Rayo Vallecano 1.5 - Levante 1.4 | 1/N/2 : 38/25/37% | base sur 11 et 13 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (2 confrontations) : Rayo Vallecano 1V · 1N · Levante 0V (scores : 3-0, 1-1) - trop peu pour influer  ||  Rayo Vallecano : 14e/20 (14 pts en 11 m.) | repos 4 j | prochains : Athletic Club (La Liga, 4 j), Villarreal (La Liga, 7 j)  ||  Levante : 18e/20 (12 pts en 13 m.) | repos 4 j | prochains : Alavés (La Liga, 7 j)",
-   "day": "2026-12-05",
-   "kickoff": "2026-12-05T15:15Z",
-   "prio": 3,
-   "live_score": "2-1",
-   "minute": "90'"
+   "live_score": "3-0",
+   "minute": "35'"
   },
   {
    "league": "Serie A",
@@ -2824,8 +2804,8 @@
    "day": "2026-12-05",
    "kickoff": "2026-12-05T17:00Z",
    "prio": 3,
-   "live_score": "0-0",
-   "minute": "2'"
+   "live_score": "1-1",
+   "minute": "10'"
   },
   {
    "league": "Ligue 1",
@@ -2845,27 +2825,7 @@
    "kickoff": "2026-12-05T16:15Z",
    "prio": 3,
    "live_score": "0-1",
-   "minute": "45'+4'"
-  },
-  {
-   "league": "La Liga 2",
-   "home": "CD Sabadell",
-   "away": "Eibar",
-   "status": "live",
-   "conf": 72,
-   "victoire": "Serré : Nul ou Eibar",
-   "score_exact": "0-1 (16%) · 0-0 (14%)",
-   "double_chance": "X2 72%",
-   "corner": "N/D",
-   "over": "Under 2.5 69%",
-   "btts": "BTTS NON 62%",
-   "analyse": "2026-12-05 | Buts attendus CD Sabadell 0.9 - Eibar 1.1 | 1/N/2 : 28/31/41% | base sur 15 et 14 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "CD Sabadell : 14e/22 (19 pts en 15 m.) | repos 3 j | prochains : Cádiz (La Liga 2, 7 j), Las Palmas (La Liga 2, 14 j)  ||  Eibar : 4e/22 (27 pts en 14 m.) | repos 3 j | prochains : Castellón (La Liga 2, 4 j), Sporting Gijón (La Liga 2, 8 j), Ceuta (La Liga 2, 14 j)",
-   "day": "2026-12-05",
-   "kickoff": "2026-12-05T15:15Z",
-   "prio": 9,
-   "live_score": "0-0",
-   "minute": "90'+2'"
+   "minute": "HT"
   },
   {
    "league": "Serie B",
@@ -2885,7 +2845,7 @@
    "kickoff": "2026-12-05T16:15Z",
    "prio": 9,
    "live_score": "0-1",
-   "minute": "45'+1'"
+   "minute": "HT"
   },
   {
    "league": "Eredivisie",
@@ -2905,7 +2865,7 @@
    "kickoff": "2026-12-05T15:30Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "75'"
+   "minute": "84'"
   },
   {
    "league": "Liga Portugal",
@@ -2925,7 +2885,7 @@
    "kickoff": "2026-12-05T15:30Z",
    "prio": 9,
    "live_score": "0-3",
-   "minute": "74'"
+   "minute": "83'"
   },
   {
    "league": "Super Lig",
@@ -2945,7 +2905,7 @@
    "kickoff": "2026-12-05T16:00Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "HT"
+   "minute": "50'"
   },
   {
    "league": "Bundesliga (AUT)",
@@ -2965,7 +2925,7 @@
    "kickoff": "2026-12-05T16:00Z",
    "prio": 9,
    "live_score": "1-2",
-   "minute": "49'"
+   "minute": "57'"
   },
   {
    "league": "Superliga (DEN)",
@@ -2984,8 +2944,8 @@
    "day": "2026-12-05",
    "kickoff": "2026-12-05T16:00Z",
    "prio": 9,
-   "live_score": "0-1",
-   "minute": "HT"
+   "live_score": "0-2",
+   "minute": "53'"
   },
   {
    "league": "Russian Premier League",
@@ -3005,7 +2965,7 @@
    "kickoff": "2026-12-05T16:45Z",
    "prio": 9,
    "live_score": "0-1",
-   "minute": "17'"
+   "minute": "25'"
   },
   {
    "league": "South African Premiership",
@@ -3025,7 +2985,7 @@
    "kickoff": "2026-12-05T16:00Z",
    "prio": 9,
    "live_score": "2-0",
-   "minute": "HT"
+   "minute": "52'"
   },
   {
    "league": "South African Premiership",
@@ -3045,7 +3005,7 @@
    "kickoff": "2026-12-05T16:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "47'"
+   "minute": "55'"
   },
   {
    "league": "Norwegian Eliteserien",
@@ -3065,27 +3025,7 @@
    "kickoff": "2026-12-05T17:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "2'"
-  },
-  {
-   "league": "FIFA Women's World Cup Qualifying - UEFA",
-   "home": "Austria",
-   "away": "Switzerland",
-   "status": "live",
-   "conf": 51,
-   "victoire": "Victoire Switzerland",
-   "score_exact": "1-2 (10%) · 1-3 (6%)",
-   "double_chance": "12 77%",
-   "corner": "N/D",
-   "over": "Over 2.5 58%",
-   "btts": "BTTS OUI 59%",
-   "analyse": "2026-12-05 | Buts attendus Austria 1.2 - Switzerland 1.8 | 1/N/2 : 26/23/51% | base sur 6 et 6 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Austria : repos 18 j  ||  Switzerland : repos 19 j",
-   "day": "2026-12-05",
-   "kickoff": "2026-12-05T15:10Z",
-   "prio": 13,
-   "live_score": "1-1",
-   "minute": "90'+6'"
+   "minute": "11'"
   },
   {
    "league": "FIFA Women's World Cup Qualifying - UEFA",
@@ -3105,7 +3045,7 @@
    "kickoff": "2026-12-05T16:00Z",
    "prio": 13,
    "live_score": "5-0",
-   "minute": "HT"
+   "minute": "54'"
   },
   {
    "league": "FIFA Women's World Cup Qualifying - UEFA",
@@ -3125,7 +3065,7 @@
    "kickoff": "2026-12-05T17:00Z",
    "prio": 13,
    "live_score": "0-0",
-   "minute": "4'"
+   "minute": "12'"
   },
   {
    "league": "FIFA Women's World Cup Qualifying - UEFA",
@@ -3145,7 +3085,7 @@
    "kickoff": "2026-12-05T17:00Z",
    "prio": 13,
    "live_score": "0-0",
-   "minute": "2'"
+   "minute": "10'"
   },
   {
    "league": "FIFA Women's World Cup Qualifying - Playoff Tournament",
@@ -3165,7 +3105,7 @@
    "kickoff": "2026-12-05T17:00Z",
    "prio": 13,
    "live_score": "0-0",
-   "minute": "3'"
+   "minute": "11'"
   },
   {
    "league": "Women's International Friendly",
@@ -3540,7 +3480,7 @@
    "over": "Under 2.5 56%",
    "btts": "BTTS NON 53%",
    "analyse": "2026-12-05 | Buts attendus Tenerife 1.2 - Eldense 1.2 | 1/N/2 : 38/23/39% | base sur 14 et 15 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (4 confrontations) : Tenerife 2V · 0N · Eldense 2V (scores : 3-0, 1-0, 1-2)  ||  Tenerife : 17e/22 (16 pts en 14 m.) | repos 3 j | prochains : Granada (La Liga 2, 4 j), Real Valladolid (La Liga 2, 8 j), FC Andorra (Coupe du Roi, 11 j)  ||  Eldense : 13e/22 (20 pts en 15 m.) | repos 3 j | prochains : FC Andorra (La Liga 2, 9 j)",
+   "contexte": "Face-à-face (4 confrontations) : Tenerife 2V · 0N · Eldense 2V (scores : 3-0, 1-0, 1-2)  ||  Tenerife : 17e/22 (16 pts en 14 m.) | repos 3 j | prochains : Granada (La Liga 2, 4 j), Real Valladolid (La Liga 2, 8 j), FC Andorra (Coupe du Roi, 11 j)  ||  Eldense : 14e/22 (20 pts en 15 m.) | repos 3 j | prochains : FC Andorra (La Liga 2, 9 j)",
    "day": "2026-12-05",
    "kickoff": "2026-12-05T20:00Z",
    "prio": 9
@@ -3886,6 +3826,66 @@
    "day": "2026-12-05",
    "kickoff": "2026-12-05T20:00Z",
    "prio": 13
+  },
+  {
+   "league": "La Liga",
+   "home": "Rayo Vallecano",
+   "away": "Levante",
+   "status": "finished",
+   "conf": 75,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "2-1 (8%) · 1-2 (8%)",
+   "double_chance": "12 75%",
+   "corner": "N/D",
+   "over": "Over 2.5 56%",
+   "btts": "BTTS OUI 59%",
+   "analyse": "Resultat 2-1 | 1X2 OK | DC OK | O/U OK | BTTS OK | Score OK | pronostic fige avant match",
+   "contexte": "Face-à-face (2 confrontations) : Rayo Vallecano 1V · 1N · Levante 0V (scores : 3-0, 1-1) - trop peu pour influer  ||  Rayo Vallecano : 14e/20 (14 pts en 11 m.) | repos 4 j | prochains : Athletic Club (La Liga, 4 j), Villarreal (La Liga, 7 j)  ||  Levante : 18e/20 (12 pts en 13 m.) | repos 4 j | prochains : Alavés (La Liga, 7 j)",
+   "day": "2026-12-05",
+   "kickoff": "2026-12-05T15:15Z",
+   "prio": 3,
+   "live_score": "2-1",
+   "minute": "FT"
+  },
+  {
+   "league": "La Liga 2",
+   "home": "CD Sabadell",
+   "away": "Eibar",
+   "status": "finished",
+   "conf": 72,
+   "victoire": "Serré : Nul ou Eibar",
+   "score_exact": "0-1 (16%) · 0-0 (14%)",
+   "double_chance": "X2 72%",
+   "corner": "N/D",
+   "over": "Under 2.5 69%",
+   "btts": "BTTS NON 62%",
+   "analyse": "Resultat 0-0 | 1X2 OK | DC OK | O/U OK | BTTS OK | Score OK | pronostic fige avant match",
+   "contexte": "CD Sabadell : 14e/22 (19 pts en 15 m.) | repos 3 j | prochains : Cádiz (La Liga 2, 7 j), Las Palmas (La Liga 2, 14 j)  ||  Eibar : 4e/22 (27 pts en 14 m.) | repos 3 j | prochains : Castellón (La Liga 2, 4 j), Sporting Gijón (La Liga 2, 8 j), Ceuta (La Liga 2, 14 j)",
+   "day": "2026-12-05",
+   "kickoff": "2026-12-05T15:15Z",
+   "prio": 9,
+   "live_score": "0-0",
+   "minute": "FT"
+  },
+  {
+   "league": "FIFA Women's World Cup Qualifying - UEFA",
+   "home": "Austria",
+   "away": "Switzerland",
+   "status": "finished",
+   "conf": 51,
+   "victoire": "Victoire Switzerland",
+   "score_exact": "1-2 (10%) · 1-3 (6%)",
+   "double_chance": "12 77%",
+   "corner": "N/D",
+   "over": "Over 2.5 58%",
+   "btts": "BTTS OUI 59%",
+   "analyse": "Resultat 1-1 | 1X2 RATE | DC RATE | O/U RATE | BTTS OK | Score RATE | calcule apres coup, sans voir le match",
+   "contexte": "",
+   "day": "2026-12-05",
+   "kickoff": "2026-12-05T15:10Z",
+   "prio": 13,
+   "live_score": "1-1",
+   "minute": "FT"
   },
   {
    "league": "Premier League",
@@ -4625,66 +4625,6 @@
    "kickoff": "2026-12-05T13:00Z",
    "prio": -1,
    "live_score": "9-0",
-   "minute": "FT"
-  },
-  {
-   "league": "Premier League",
-   "home": "Chelsea",
-   "away": "Liverpool",
-   "status": "finished",
-   "conf": 69,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "1-2 (8%) · 2-1 (7%)",
-   "double_chance": "12 69%",
-   "corner": "N/D",
-   "over": "Over 2.5 61%",
-   "btts": "BTTS OUI 67%",
-   "analyse": "Resultat 3-0 | 1X2 OK | DC OK | O/U OK | BTTS RATE | Score RATE | pronostic fige avant match",
-   "contexte": "Face-à-face (8 confrontations) : Chelsea 2V · 4N · Liverpool 2V (scores : 0-0 x2, 1-1 x2, 1-4)  ||  Chelsea : 9e/20 (19 pts en 13 m.) | repos 3 j | prochains : Manchester City (Premier League, 7 j)  ||  Liverpool : repos 2 j | match europeen proche : rotation possible | prochains : Peñarol (Liga Uruguay, 1 j), FC Porto (Ligue des champions, 4 j), Leeds United (Premier League, 7 j)",
-   "day": "2026-12-05",
-   "kickoff": "2026-12-05T12:30Z",
-   "prio": 3,
-   "live_score": "3-0",
-   "minute": "FT"
-  },
-  {
-   "league": "Championship",
-   "home": "Bolton Wanderers",
-   "away": "Blackburn Rovers",
-   "status": "finished",
-   "conf": 77,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "2-1 (9%) · 1-2 (8%)",
-   "double_chance": "12 77%",
-   "corner": "N/D",
-   "over": "Over 2.5 63%",
-   "btts": "BTTS OUI 64%",
-   "analyse": "Resultat 3-1 | 1X2 OK | DC OK | O/U OK | BTTS OK | Score RATE | pronostic fige avant match",
-   "contexte": "Bolton Wanderers : 16e/24 (18 pts en 17 m.) | repos 7 j | prochains : Swansea City (Championship, 3 j), Wrexham (Championship, 6 j), Watford (Championship, 14 j)  ||  Blackburn Rovers : 10e/24 (27 pts en 17 m.) | repos 7 j | prochains : Norwich City (Championship, 3 j), Derby County (Championship, 7 j), Southampton (Championship, 14 j)",
-   "day": "2026-12-05",
-   "kickoff": "2026-12-05T12:30Z",
-   "prio": 9,
-   "live_score": "3-1",
-   "minute": "FT"
-  },
-  {
-   "league": "Championship",
-   "home": "Bristol City",
-   "away": "Swansea City",
-   "status": "finished",
-   "conf": 74,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "1-2 (8%) · 2-1 (8%)",
-   "double_chance": "12 74%",
-   "corner": "N/D",
-   "over": "Under 2.5 54%",
-   "btts": "BTTS OUI 50%",
-   "analyse": "Resultat 2-4 | 1X2 OK | DC OK | O/U RATE | BTTS OK | Score RATE | pronostic fige avant match",
-   "contexte": "Face-à-face (8 confrontations) : Bristol City 3V · 2N · Swansea City 3V (scores : 1-1 x2, 0-1 x2, 0-2)  ||  Bristol City : 15e/24 (19 pts en 17 m.) | repos 7 j | prochains : Derby County (Championship, 4 j), West Ham United (Championship, 7 j), Cardiff City (Championship, 14 j)  ||  Swansea City : 9e/24 (27 pts en 17 m.) | repos 6 j | prochains : Bolton Wanderers (Championship, 3 j), Charlton Athletic (Championship, 7 j), Preston North End (Championship, 14 j)",
-   "day": "2026-12-05",
-   "kickoff": "2026-12-05T12:30Z",
-   "prio": 9,
-   "live_score": "2-4",
    "minute": "FT"
   }
  ]
