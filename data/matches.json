@@ -1,7 +1,7 @@
 {
- "date": "2026-12-05 09:51 UTC",
+ "date": "2026-12-05 09:59 UTC",
  "version": "V17",
- "ts": "2026-12-05T09:51:06.809920+00:00",
+ "ts": "2026-12-05T09:59:20.713980+00:00",
  "stats": {
   "n": 808,
   "n_avant": 316,
@@ -2745,7 +2745,7 @@
    "kickoff": "2026-12-05T08:40Z",
    "prio": 12,
    "live_score": "0-0",
-   "minute": "48'"
+   "minute": "56'"
   },
   {
    "league": "FIFA Women's World Cup Qualifying - Playoff Tournament",
