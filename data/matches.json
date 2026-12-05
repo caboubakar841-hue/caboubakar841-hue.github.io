@@ -1,31 +1,31 @@
 {
- "date": "2026-12-05 21:06 UTC",
+ "date": "2026-12-05 21:14 UTC",
  "version": "V17",
- "ts": "2026-12-05T21:06:08.612803+00:00",
+ "ts": "2026-12-05T21:14:24.145933+00:00",
  "stats": {
-  "n": 882,
-  "n_avant": 376,
+  "n": 883,
+  "n_avant": 377,
   "dc": 78,
   "over": 57,
   "btts": 56,
   "score": 19,
   "1x2": 56,
-  "n_fav": 443,
+  "n_fav": 444,
   "serre": 75,
   "n_serre": 439,
   "base_dom": 46,
   "n_euro": 21,
   "dc_euro": 86,
-  "n_ctx": 269,
-  "brier_ctx": 0.623,
-  "brier_base": 0.63,
-  "n_h2h": 244,
-  "brier_h2h": 0.616,
-  "brier_noh2h": 0.623
+  "n_ctx": 270,
+  "brier_ctx": 0.621,
+  "brier_base": 0.628,
+  "n_h2h": 245,
+  "brier_h2h": 0.614,
+  "brier_noh2h": 0.621
  },
  "diag": [
   "Compétitions suivies : 91 dont 15 découvertes automatiquement",
-  "Matchs trouvés aujourd'hui par compétition : fra.1 4, chi.1 4, ned.1 2, par.1 2, bol.1 2, ecu.1 2, eng.1 1, esp.1 1, esp.2 1, ita.1 1, ger.2 1, fra.2 1",
+  "Matchs trouvés aujourd'hui par compétition : fra.1 4, chi.1 4, par.1 2, bol.1 2, ecu.1 2, eng.1 1, esp.1 1, esp.2 1, ita.1 1, ger.2 1, fra.2 1, ned.1 1",
   "Matchs ignorés car illisibles : 0",
   "Matchs sans données masqués (remplacés par d'autres) : 61",
   "Matchs africains affichés (à venir / live) : 1",
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:740~e:401882786\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 3 s"
+  "Durée du run : 4 s"
  ],
  "tickets": [
   {
@@ -2765,7 +2765,7 @@
    "kickoff": "2026-12-05T20:00Z",
    "prio": 3,
    "live_score": "0-1",
-   "minute": "48'"
+   "minute": "56'"
   },
   {
    "league": "La Liga",
@@ -2785,7 +2785,7 @@
    "kickoff": "2026-12-05T20:00Z",
    "prio": 3,
    "live_score": "1-0",
-   "minute": "HT"
+   "minute": "47'"
   },
   {
    "league": "Serie A",
@@ -2805,7 +2805,7 @@
    "kickoff": "2026-12-05T19:45Z",
    "prio": 3,
    "live_score": "0-1",
-   "minute": "64'"
+   "minute": "72'"
   },
   {
    "league": "Ligue 1",
@@ -2825,7 +2825,7 @@
    "kickoff": "2026-12-05T19:45Z",
    "prio": 3,
    "live_score": "1-1",
-   "minute": "61'"
+   "minute": "70'"
   },
   {
    "league": "Ligue 1",
@@ -2845,7 +2845,7 @@
    "kickoff": "2026-12-05T19:45Z",
    "prio": 3,
    "live_score": "0-1",
-   "minute": "64'"
+   "minute": "72'"
   },
   {
    "league": "Ligue 1",
@@ -2865,7 +2865,7 @@
    "kickoff": "2026-12-05T19:45Z",
    "prio": 3,
    "live_score": "0-0",
-   "minute": "64'"
+   "minute": "72'"
   },
   {
    "league": "Ligue 1",
@@ -2885,7 +2885,7 @@
    "kickoff": "2026-12-05T19:45Z",
    "prio": 3,
    "live_score": "0-2",
-   "minute": "65'"
+   "minute": "73'"
   },
   {
    "league": "La Liga 2",
@@ -2905,7 +2905,7 @@
    "kickoff": "2026-12-05T20:00Z",
    "prio": 9,
    "live_score": "1-1",
-   "minute": "47'"
+   "minute": "55'"
   },
   {
    "league": "2. Bundesliga",
@@ -2925,7 +2925,7 @@
    "kickoff": "2026-12-05T19:30Z",
    "prio": 9,
    "live_score": "1-3",
-   "minute": "78'"
+   "minute": "86'"
   },
   {
    "league": "Ligue 2",
@@ -2945,27 +2945,7 @@
    "kickoff": "2026-12-05T19:45Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "63'"
-  },
-  {
-   "league": "Eredivisie",
-   "home": "AZ Alkmaar",
-   "away": "PSV Eindhoven",
-   "status": "live",
-   "conf": 66,
-   "victoire": "Victoire PSV Eindhoven",
-   "score_exact": "1-2 (9%) · 1-3 (8%)",
-   "double_chance": "12 84%",
-   "corner": "N/D",
-   "over": "Over 2.5 75%",
-   "btts": "BTTS OUI 67%",
-   "analyse": "2026-12-05 | Buts attendus AZ Alkmaar 1.3 - PSV Eindhoven 2.5 | 1/N/2 : 17/16/66% | base sur 12 et 12 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (8 confrontations) : AZ Alkmaar 1V · 1N · PSV Eindhoven 6V (scores : 1-2 x3, 1-5 x2, 1-0)  ||  AZ Alkmaar : 6e/18 (21 pts en 12 m.) | repos 6 j | prochains : SK Sturm Graz (Ligue Europa, 5 j), NEC Nijmegen (Eredivisie, 8 j), Excelsior (Eredivisie, 14 j)  ||  PSV Eindhoven : 1e/18 (28 pts en 12 m.) | repos 7 j | match europeen proche : rotation possible | prochains : Atlético Madrid (Ligue des champions, 4 j), Telstar (Eredivisie, 8 j)",
-   "day": "2026-12-05",
-   "kickoff": "2026-12-05T19:00Z",
-   "prio": 9,
-   "live_score": "1-1",
-   "minute": "90'+6'"
+   "minute": "71'"
   },
   {
    "league": "Eredivisie",
@@ -2985,7 +2965,7 @@
    "kickoff": "2026-12-05T20:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "47'"
+   "minute": "55'"
   },
   {
    "league": "Liga Portugal",
@@ -3004,8 +2984,28 @@
    "day": "2026-12-05",
    "kickoff": "2026-12-05T20:30Z",
    "prio": 9,
-   "live_score": "1-1",
-   "minute": "36'"
+   "live_score": "2-1",
+   "minute": "44'"
+  },
+  {
+   "league": "Guatemalan Liga Nacional",
+   "home": "Xelajú MC",
+   "away": "CD Guastatoya",
+   "status": "live",
+   "conf": 64,
+   "victoire": "Victoire Xelajú MC",
+   "score_exact": "3-0 (8%) · 4-0 (4%)",
+   "double_chance": "1X 84%",
+   "corner": "N/D",
+   "over": "Over 2.5 55%",
+   "btts": "BTTS NON 51%",
+   "analyse": "2026-12-05 | Buts attendus Xelajú MC 2.2 - CD Guastatoya 0.8 | 1/N/2 : 64/21/16% | base sur 20 et 19 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (8 confrontations) : Xelajú MC 4V · 2N · CD Guastatoya 2V (scores : 1-0, 2-2, 5-0)  ||  Xelajú MC : repos 3 j  ||  CD Guastatoya : repos 3 j",
+   "day": "2026-12-05",
+   "kickoff": "2026-12-05T21:00Z",
+   "prio": 9,
+   "live_score": "0-0",
+   "minute": "9'"
   },
   {
    "league": "Primera Paraguay",
@@ -3025,7 +3025,7 @@
    "kickoff": "2026-12-05T21:00Z",
    "prio": 12,
    "live_score": "0-0",
-   "minute": "5'"
+   "minute": "12'"
   },
   {
    "league": "Primera Paraguay",
@@ -3045,7 +3045,7 @@
    "kickoff": "2026-12-05T21:00Z",
    "prio": 12,
    "live_score": "0-0",
-   "minute": "5'"
+   "minute": "13'"
   },
   {
    "league": "Liga Bolivie",
@@ -3065,7 +3065,7 @@
    "kickoff": "2026-12-05T19:30Z",
    "prio": 12,
    "live_score": "0-1",
-   "minute": "77'"
+   "minute": "85'"
   },
   {
    "league": "Liga Bolivie",
@@ -3085,7 +3085,7 @@
    "kickoff": "2026-12-05T19:30Z",
    "prio": 12,
    "live_score": "0-0",
-   "minute": "77'"
+   "minute": "85'"
   },
   {
    "league": "Liga Chili",
@@ -3105,7 +3105,7 @@
    "kickoff": "2026-12-05T21:00Z",
    "prio": 12,
    "live_score": "0-0",
-   "minute": "4'"
+   "minute": "13'"
   },
   {
    "league": "Liga Chili",
@@ -3125,7 +3125,7 @@
    "kickoff": "2026-12-05T21:00Z",
    "prio": 12,
    "live_score": "0-0",
-   "minute": "3'"
+   "minute": "12'"
   },
   {
    "league": "Liga Chili",
@@ -3145,7 +3145,7 @@
    "kickoff": "2026-12-05T21:00Z",
    "prio": 12,
    "live_score": "0-0",
-   "minute": "5'"
+   "minute": "13'"
   },
   {
    "league": "Liga Chili",
@@ -3165,7 +3165,7 @@
    "kickoff": "2026-12-05T21:00Z",
    "prio": 12,
    "live_score": "0-0",
-   "minute": "5'"
+   "minute": "13'"
   },
   {
    "league": "Concacaf W Championship",
@@ -3185,7 +3185,7 @@
    "kickoff": "2026-12-05T20:00Z",
    "prio": 13,
    "live_score": "1-1",
-   "minute": "47'"
+   "minute": "55'"
   },
   {
    "league": "FIFA Women's World Cup Qualifying - UEFA",
@@ -3206,24 +3206,6 @@
    "prio": 13,
    "live_score": "0-0",
    "minute": "HT"
-  },
-  {
-   "league": "Guatemalan Liga Nacional",
-   "home": "Xelajú MC",
-   "away": "CD Guastatoya",
-   "status": "today",
-   "conf": 64,
-   "victoire": "Victoire Xelajú MC",
-   "score_exact": "3-0 (8%) · 4-0 (4%)",
-   "double_chance": "1X 84%",
-   "corner": "N/D",
-   "over": "Over 2.5 55%",
-   "btts": "BTTS NON 51%",
-   "analyse": "2026-12-05 | Buts attendus Xelajú MC 2.2 - CD Guastatoya 0.8 | 1/N/2 : 64/21/16% | base sur 20 et 19 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (8 confrontations) : Xelajú MC 4V · 2N · CD Guastatoya 2V (scores : 1-0, 2-2, 5-0)  ||  Xelajú MC : repos 3 j  ||  CD Guastatoya : repos 3 j",
-   "day": "2026-12-05",
-   "kickoff": "2026-12-05T21:00Z",
-   "prio": 9
   },
   {
    "league": "Liga Equateur",
@@ -3926,6 +3908,44 @@
    "day": "2026-12-06",
    "kickoff": "2026-12-06T13:30Z",
    "prio": 9
+  },
+  {
+   "league": "Serie B",
+   "home": "Cremonese",
+   "away": "Catanzaro",
+   "status": "today",
+   "conf": 80,
+   "victoire": "Serré : Nul ou Cremonese",
+   "score_exact": "1-1 (15%) · 1-0 (11%)",
+   "double_chance": "1X 80%",
+   "corner": "N/D",
+   "over": "Under 2.5 52%",
+   "btts": "BTTS OUI 54%",
+   "analyse": "2026-12-06 | Buts attendus Cremonese 1.6 - Catanzaro 1.1 | 1/N/2 : 50/31/20% | base sur 14 et 13 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (6 confrontations) : Cremonese 3V · 3N · Catanzaro 0V (scores : 0-0 x2, 2-2, 4-1)  ||  Cremonese : 11e/20 (18 pts en 14 m.) | repos 4 j | prochains : Palermo (Serie B, 3 j), Carrarese (Serie B, 7 j), Hellas Verona (Serie B, 12 j)  ||  Catanzaro : 16e/20 (15 pts en 13 m.) | repos 6 j | prochains : Virtus Entella (Serie B, 3 j), Modena (Serie B, 7 j)",
+   "day": "2026-12-06",
+   "kickoff": "2026-12-06T14:00Z",
+   "prio": 9
+  },
+  {
+   "league": "Eredivisie",
+   "home": "AZ Alkmaar",
+   "away": "PSV Eindhoven",
+   "status": "finished",
+   "conf": 66,
+   "victoire": "Victoire PSV Eindhoven",
+   "score_exact": "1-2 (9%) · 1-3 (8%)",
+   "double_chance": "12 84%",
+   "corner": "N/D",
+   "over": "Over 2.5 75%",
+   "btts": "BTTS OUI 67%",
+   "analyse": "Resultat 1-2 | 1X2 OK | DC OK | O/U OK | BTTS OK | Score OK | pronostic fige avant match",
+   "contexte": "Face-à-face (8 confrontations) : AZ Alkmaar 1V · 1N · PSV Eindhoven 6V (scores : 1-2 x3, 1-5 x2, 1-0)  ||  AZ Alkmaar : 6e/18 (21 pts en 12 m.) | repos 6 j | prochains : SK Sturm Graz (Ligue Europa, 5 j), NEC Nijmegen (Eredivisie, 8 j), Excelsior (Eredivisie, 14 j)  ||  PSV Eindhoven : 1e/18 (28 pts en 12 m.) | repos 7 j | match europeen proche : rotation possible | prochains : Atlético Madrid (Ligue des champions, 4 j), Telstar (Eredivisie, 8 j)",
+   "day": "2026-12-05",
+   "kickoff": "2026-12-05T19:00Z",
+   "prio": 9,
+   "live_score": "1-2",
+   "minute": "FT"
   },
   {
    "league": "Liga Equateur",
@@ -4705,26 +4725,6 @@
    "kickoff": "2026-12-05T15:00Z",
    "prio": 9,
    "live_score": "3-2",
-   "minute": "FT"
-  },
-  {
-   "league": "Championship",
-   "home": "Charlton Athletic",
-   "away": "Birmingham City",
-   "status": "finished",
-   "conf": 51,
-   "victoire": "Victoire Birmingham City",
-   "score_exact": "0-1 (12%) · 0-2 (10%)",
-   "double_chance": "X2 76%",
-   "corner": "N/D",
-   "over": "Under 2.5 54%",
-   "btts": "BTTS NON 51%",
-   "analyse": "Resultat 2-1 | 1X2 RATE | DC RATE | O/U RATE | BTTS RATE | Score RATE | pronostic fige avant match",
-   "contexte": "Face-à-face (2 confrontations) : Charlton Athletic 1V · 1N · Birmingham City 0V (scores : 1-1, 1-0) - trop peu pour influer  ||  Charlton Athletic : 19e/24 (17 pts en 17 m.) | repos 7 j | prochains : Wrexham (Championship, 3 j), Swansea City (Championship, 7 j), Millwall (Championship, 14 j)  ||  Birmingham City : 6e/24 (31 pts en 17 m.) | enjeu fort (proche d'une zone cle) | repos 7 j | prochains : Watford (Championship, 3 j), Portsmouth (Championship, 7 j), West Ham United (Championship, 14 j)",
-   "day": "2026-12-05",
-   "kickoff": "2026-12-05T15:00Z",
-   "prio": 9,
-   "live_score": "2-1",
    "minute": "FT"
   }
  ]
