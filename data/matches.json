@@ -1,16 +1,16 @@
 {
- "date": "2026-12-05 21:39 UTC",
+ "date": "2026-12-05 21:47 UTC",
  "version": "V17",
- "ts": "2026-12-05T21:39:38.097362+00:00",
+ "ts": "2026-12-05T21:47:56.146464+00:00",
  "stats": {
-  "n": 891,
-  "n_avant": 385,
+  "n": 892,
+  "n_avant": 386,
   "dc": 77,
   "over": 57,
   "btts": 56,
   "score": 19,
   "1x2": 56,
-  "n_fav": 447,
+  "n_fav": 448,
   "serre": 75,
   "n_serre": 444,
   "base_dom": 45,
@@ -25,7 +25,7 @@
  },
  "diag": [
   "Compétitions suivies : 91 dont 15 découvertes automatiquement",
-  "Matchs trouvés aujourd'hui par compétition : chi.1 4, par.1 2, ecu.1 2, eng.1 1, esp.1 1, esp.2 1, fra.1 1, ned.1 1, por.1 1, ven.1 1, eng.fa 1, gua.1 1",
+  "Matchs trouvés aujourd'hui par compétition : chi.1 4, par.1 2, ecu.1 2, eng.1 1, esp.1 1, esp.2 1, ned.1 1, por.1 1, ven.1 1, eng.fa 1, gua.1 1, arg.3 1",
   "Matchs ignorés car illisibles : 0",
   "Matchs sans données masqués (remplacés par d'autres) : 61",
   "Matchs africains affichés (à venir / live) : 1",
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:740~e:401882786\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 3 s"
+  "Durée du run : 7 s"
  ],
  "tickets": [
   {
@@ -2744,8 +2744,8 @@
    "day": "2026-12-05",
    "kickoff": "2026-12-05T20:10Z",
    "prio": -1,
-   "live_score": "3-0",
-   "minute": "70'"
+   "live_score": "4-0",
+   "minute": "79'"
   },
   {
    "league": "Premier League",
@@ -2764,8 +2764,8 @@
    "day": "2026-12-05",
    "kickoff": "2026-12-05T20:00Z",
    "prio": 3,
-   "live_score": "0-1",
-   "minute": "81'"
+   "live_score": "1-1",
+   "minute": "90'"
   },
   {
    "league": "La Liga",
@@ -2785,27 +2785,7 @@
    "kickoff": "2026-12-05T20:00Z",
    "prio": 3,
    "live_score": "3-0",
-   "minute": "73'"
-  },
-  {
-   "league": "Ligue 1",
-   "home": "Paris FC",
-   "away": "Le Mans",
-   "status": "live",
-   "conf": 60,
-   "victoire": "Victoire Paris FC",
-   "score_exact": "2-1 (10%) · 3-1 (7%)",
-   "double_chance": "1X 81%",
-   "corner": "N/D",
-   "over": "Over 2.5 58%",
-   "btts": "BTTS OUI 55%",
-   "analyse": "2026-12-05 | Buts attendus Paris FC 2.0 - Le Mans 1.0 | 1/N/2 : 60/21/19% | base sur 12 et 12 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Paris FC : 2e/18 (23 pts en 12 m.) | repos 8 j | prochains : Paris Saint-Germain (Ligue 1, 7 j)  ||  Le Mans : 13e/18 (14 pts en 12 m.) | repos 7 j | prochains : Le Havre AC (Ligue 1, 7 j), Lannion (Coupe de France, 14 j)",
-   "day": "2026-12-05",
-   "kickoff": "2026-12-05T19:45Z",
-   "prio": 3,
-   "live_score": "0-0",
-   "minute": "90'+7'"
+   "minute": "81'"
   },
   {
    "league": "La Liga 2",
@@ -2825,7 +2805,7 @@
    "kickoff": "2026-12-05T20:00Z",
    "prio": 9,
    "live_score": "1-1",
-   "minute": "80'"
+   "minute": "89'"
   },
   {
    "league": "Eredivisie",
@@ -2845,7 +2825,7 @@
    "kickoff": "2026-12-05T20:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "80'"
+   "minute": "89'"
   },
   {
    "league": "Liga Portugal",
@@ -2865,7 +2845,7 @@
    "kickoff": "2026-12-05T20:30Z",
    "prio": 9,
    "live_score": "2-1",
-   "minute": "49'"
+   "minute": "57'"
   },
   {
    "league": "Guatemalan Liga Nacional",
@@ -2885,7 +2865,7 @@
    "kickoff": "2026-12-05T21:00Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "34'"
+   "minute": "43'"
   },
   {
    "league": "Primera Paraguay",
@@ -2905,7 +2885,7 @@
    "kickoff": "2026-12-05T21:00Z",
    "prio": 12,
    "live_score": "0-0",
-   "minute": "38'"
+   "minute": "45'+2'"
   },
   {
    "league": "Primera Paraguay",
@@ -2925,7 +2905,7 @@
    "kickoff": "2026-12-05T21:00Z",
    "prio": 12,
    "live_score": "0-0",
-   "minute": "38'"
+   "minute": "45'+1'"
   },
   {
    "league": "Liga Equateur",
@@ -2945,7 +2925,7 @@
    "kickoff": "2026-12-05T21:30Z",
    "prio": 12,
    "live_score": "0-0",
-   "minute": "9'"
+   "minute": "17'"
   },
   {
    "league": "Liga Equateur",
@@ -2965,7 +2945,7 @@
    "kickoff": "2026-12-05T21:30Z",
    "prio": 12,
    "live_score": "0-0",
-   "minute": "9'"
+   "minute": "17'"
   },
   {
    "league": "Liga Chili",
@@ -2985,7 +2965,7 @@
    "kickoff": "2026-12-05T21:00Z",
    "prio": 12,
    "live_score": "0-0",
-   "minute": "37'"
+   "minute": "45'+1'"
   },
   {
    "league": "Liga Chili",
@@ -3005,7 +2985,7 @@
    "kickoff": "2026-12-05T21:00Z",
    "prio": 12,
    "live_score": "0-0",
-   "minute": "37'"
+   "minute": "45'"
   },
   {
    "league": "Liga Chili",
@@ -3025,7 +3005,7 @@
    "kickoff": "2026-12-05T21:00Z",
    "prio": 12,
    "live_score": "0-0",
-   "minute": "38'"
+   "minute": "45'+1'"
   },
   {
    "league": "Liga Chili",
@@ -3045,7 +3025,7 @@
    "kickoff": "2026-12-05T21:00Z",
    "prio": 12,
    "live_score": "0-1",
-   "minute": "38'"
+   "minute": "45'+1'"
   },
   {
    "league": "Concacaf W Championship",
@@ -3065,7 +3045,7 @@
    "kickoff": "2026-12-05T20:00Z",
    "prio": 13,
    "live_score": "3-1",
-   "minute": "80'"
+   "minute": "88'"
   },
   {
    "league": "FIFA Women's World Cup Qualifying - UEFA",
@@ -3085,7 +3065,7 @@
    "kickoff": "2026-12-05T20:15Z",
    "prio": 13,
    "live_score": "2-0",
-   "minute": "68'"
+   "minute": "77'"
   },
   {
    "league": "Liga Venezuela",
@@ -3869,6 +3849,26 @@
   },
   {
    "league": "Ligue 1",
+   "home": "Paris FC",
+   "away": "Le Mans",
+   "status": "finished",
+   "conf": 60,
+   "victoire": "Victoire Paris FC",
+   "score_exact": "2-1 (10%) · 3-1 (7%)",
+   "double_chance": "1X 81%",
+   "corner": "N/D",
+   "over": "Over 2.5 58%",
+   "btts": "BTTS OUI 55%",
+   "analyse": "Resultat 0-0 | 1X2 RATE | DC OK | O/U RATE | BTTS RATE | Score RATE | pronostic fige avant match",
+   "contexte": "Paris FC : 2e/18 (23 pts en 12 m.) | repos 8 j | prochains : Paris Saint-Germain (Ligue 1, 7 j)  ||  Le Mans : 13e/18 (14 pts en 12 m.) | repos 7 j | prochains : Le Havre AC (Ligue 1, 7 j), Lannion (Coupe de France, 14 j)",
+   "day": "2026-12-05",
+   "kickoff": "2026-12-05T19:45Z",
+   "prio": 3,
+   "live_score": "0-0",
+   "minute": "FT"
+  },
+  {
+   "league": "Ligue 1",
    "home": "Strasbourg",
    "away": "Lorient",
    "status": "finished",
@@ -4585,26 +4585,6 @@
    "kickoff": "2026-12-05T16:00Z",
    "prio": 13,
    "live_score": "7-0",
-   "minute": "FT"
-  },
-  {
-   "league": "Eredivisie",
-   "home": "Willem II",
-   "away": "Feyenoord Rotterdam",
-   "status": "finished",
-   "conf": 83,
-   "victoire": "Victoire Feyenoord Rotterdam",
-   "score_exact": "1-3 (8%) · 1-4 (7%)",
-   "double_chance": "X2 93%",
-   "corner": "N/D",
-   "over": "Over 2.5 85%",
-   "btts": "BTTS OUI 65%",
-   "analyse": "Resultat 1-0 | 1X2 RATE | DC RATE | O/U RATE | BTTS RATE | Score RATE | pronostic fige avant match",
-   "contexte": "Face-à-face (2 confrontations) : Willem II 0V · 2N · Feyenoord Rotterdam 0V (scores : 1-1 x2) - trop peu pour influer  ||  Willem II : 18e/18 (4 pts en 12 m.) | repos 8 j | prochains : ADO Den Haag (Eredivisie, 8 j), Telstar (Eredivisie, 13 j)  ||  Feyenoord Rotterdam : 5e/18 (22 pts en 12 m.) | repos 6 j | match europeen proche : rotation possible | prochains : Viking FK (Ligue des champions, 3 j), FC Groningen (Eredivisie, 8 j)",
-   "day": "2026-12-05",
-   "kickoff": "2026-12-05T15:30Z",
-   "prio": 9,
-   "live_score": "1-0",
    "minute": "FT"
   }
  ]
