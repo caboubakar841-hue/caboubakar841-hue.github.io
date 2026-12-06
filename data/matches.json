@@ -1,31 +1,31 @@
 {
- "date": "2026-12-06 15:19 UTC",
+ "date": "2026-12-06 15:27 UTC",
  "version": "V17",
- "ts": "2026-12-06T15:19:31.192395+00:00",
+ "ts": "2026-12-06T15:27:49.963011+00:00",
  "stats": {
-  "n": 776,
-  "n_avant": 393,
+  "n": 781,
+  "n_avant": 398,
   "dc": 77,
-  "over": 57,
-  "btts": 57,
+  "over": 58,
+  "btts": 56,
   "score": 19,
   "1x2": 55,
-  "n_fav": 387,
+  "n_fav": 389,
   "serre": 76,
-  "n_serre": 389,
+  "n_serre": 392,
   "base_dom": 47,
   "n_euro": 21,
   "dc_euro": 81,
-  "n_ctx": 287,
-  "brier_ctx": 0.63,
-  "brier_base": 0.636,
-  "n_h2h": 263,
-  "brier_h2h": 0.628,
-  "brier_noh2h": 0.634
+  "n_ctx": 291,
+  "brier_ctx": 0.629,
+  "brier_base": 0.634,
+  "n_h2h": 267,
+  "brier_h2h": 0.627,
+  "brier_noh2h": 0.632
  },
  "diag": [
   "Compétitions suivies : 91 dont 15 découvertes automatiquement",
-  "Matchs trouvés aujourd'hui par compétition : nor.1 5, esp.2 4, ita.2 4, por.1 4, gre.1 4, chi.1 4, ned.2 4, eng.1 3, esp.1 3, ita.1 3, fra.1 3, aut.1 3",
+  "Matchs trouvés aujourd'hui par compétition : nor.1 5, esp.2 4, ita.2 4, por.1 4, gre.1 4, chi.1 4, eng.1 3, esp.1 3, ita.1 3, fra.1 3, usa.1 3, bol.1 3",
   "Matchs ignorés car illisibles : 0",
   "Matchs sans données masqués (remplacés par d'autres) : 54",
   "Matchs africains affichés (à venir / live) : 0",
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:700~e:401879213\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 5 s"
+  "Durée du run : 4 s"
  ],
  "tickets": [
   {
@@ -89,8 +89,8 @@
        "pick": "Double chance 1X (SV Josko Ried ou nul)",
        "code": "1X",
        "p": 71,
-       "ok": null,
-       "score": null
+       "ok": true,
+       "score": "4-2"
       },
       {
        "id": "401875029",
@@ -144,8 +144,8 @@
        "pick": "Double chance X2 (nul ou Austria Lustenau)",
        "code": "X2",
        "p": 70,
-       "ok": null,
-       "score": null
+       "ok": false,
+       "score": "5-1"
       },
       {
        "id": "401899519",
@@ -176,8 +176,8 @@
        "pick": "Over 1.5 buts",
        "code": "O15",
        "p": 94,
-       "ok": null,
-       "score": null
+       "ok": true,
+       "score": "4-0"
       },
       {
        "id": "401874497",
@@ -2744,8 +2744,8 @@
    "day": "2026-12-06",
    "kickoff": "2026-12-06T14:00Z",
    "prio": 3,
-   "live_score": "1-1",
-   "minute": "61'"
+   "live_score": "2-1",
+   "minute": "69'"
   },
   {
    "league": "Premier League",
@@ -2765,7 +2765,7 @@
    "kickoff": "2026-12-06T14:00Z",
    "prio": 3,
    "live_score": "0-1",
-   "minute": "55'"
+   "minute": "63'"
   },
   {
    "league": "La Liga",
@@ -2785,7 +2785,7 @@
    "kickoff": "2026-12-06T15:15Z",
    "prio": 3,
    "live_score": "0-0",
-   "minute": "2'"
+   "minute": "11'"
   },
   {
    "league": "Serie A",
@@ -2805,7 +2805,7 @@
    "kickoff": "2026-12-06T14:00Z",
    "prio": 3,
    "live_score": "2-2",
-   "minute": "62'"
+   "minute": "70'"
   },
   {
    "league": "Bundesliga",
@@ -2845,7 +2845,7 @@
    "kickoff": "2026-12-06T14:00Z",
    "prio": 3,
    "live_score": "0-2",
-   "minute": "59'"
+   "minute": "68'"
   },
   {
    "league": "La Liga 2",
@@ -2865,7 +2865,7 @@
    "kickoff": "2026-12-06T15:15Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "2'"
+   "minute": "11'"
   },
   {
    "league": "Serie B",
@@ -2884,8 +2884,8 @@
    "day": "2026-12-06",
    "kickoff": "2026-12-06T14:00Z",
    "prio": 9,
-   "live_score": "0-0",
-   "minute": "64'"
+   "live_score": "0-1",
+   "minute": "72'"
   },
   {
    "league": "Serie B",
@@ -2905,27 +2905,7 @@
    "kickoff": "2026-12-06T14:00Z",
    "prio": 9,
    "live_score": "0-1",
-   "minute": "57'"
-  },
-  {
-   "league": "Eredivisie",
-   "home": "Ajax Amsterdam",
-   "away": "FC Utrecht",
-   "status": "live",
-   "conf": 54,
-   "victoire": "Victoire Ajax Amsterdam",
-   "score_exact": "3-1 (6%) · 2-1 (6%)",
-   "double_chance": "12 82%",
-   "corner": "N/D",
-   "over": "Over 2.5 83%",
-   "btts": "BTTS OUI 77%",
-   "analyse": "2026-12-06 | Buts attendus Ajax Amsterdam 3.0 - FC Utrecht 1.6 | 1/N/2 : 54/18/27% | base sur 12 et 11 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (8 confrontations) : Ajax Amsterdam 2V · 2N · FC Utrecht 4V (scores : 1-2 x2, 3-1, 3-4)  ||  Ajax Amsterdam : 3e/18 (25 pts en 12 m.) | repos 7 j | match europeen proche : rotation possible | prochains : Sint-Truidense (Conference League, 4 j), SC Cambuur (Eredivisie, 7 j), Getafe (Conference League, 11 j)  ||  FC Utrecht : 11e/18 (14 pts en 11 m.) | repos 7 j | prochains : Fortuna Sittard (Eredivisie, 6 j), Heerenveen (Eredivisie, 13 j)",
-   "day": "2026-12-06",
-   "kickoff": "2026-12-06T13:30Z",
-   "prio": 9,
-   "live_score": "4-0",
-   "minute": "90'"
+   "minute": "65'"
   },
   {
    "league": "Eredivisie",
@@ -2944,8 +2924,8 @@
    "day": "2026-12-06",
    "kickoff": "2026-12-06T13:30Z",
    "prio": 9,
-   "live_score": "2-2",
-   "minute": "78'"
+   "live_score": "3-2",
+   "minute": "87'"
   },
   {
    "league": "Super League (GRE)",
@@ -2965,47 +2945,7 @@
    "kickoff": "2026-12-06T14:00Z",
    "prio": 9,
    "live_score": "1-3",
-   "minute": "58'"
-  },
-  {
-   "league": "Bundesliga (AUT)",
-   "home": "SV Josko Ried",
-   "away": "WSG Swarovski Tirol",
-   "status": "live",
-   "conf": 72,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "2-1 (9%) · 1-2 (7%)",
-   "double_chance": "12 72%",
-   "corner": "N/D",
-   "over": "Over 2.5 54%",
-   "btts": "BTTS OUI 59%",
-   "analyse": "2026-12-06 | Buts attendus SV Josko Ried 1.6 - WSG Swarovski Tirol 1.3 | 1/N/2 : 43/28/29% | base sur 10 et 11 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (8 confrontations) : SV Josko Ried 3V · 3N · WSG Swarovski Tirol 2V (scores : 1-1 x3, 2-1 x2, 0-2)  ||  SV Josko Ried : 5e/12 (16 pts en 10 m.) | repos 7 j | prochains : Rapid Vienna (Bundesliga (AUT), 6 j)  ||  WSG Swarovski Tirol : 6e/12 (15 pts en 11 m.) | repos 7 j | prochains : SC Rheindorf Altach (Bundesliga (AUT), 6 j)",
-   "day": "2026-12-06",
-   "kickoff": "2026-12-06T13:30Z",
-   "prio": 9,
-   "live_score": "4-2",
-   "minute": "89'"
-  },
-  {
-   "league": "Bundesliga (AUT)",
-   "home": "Wolfsberger",
-   "away": "Austria Lustenau",
-   "status": "live",
-   "conf": 73,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "1-2 (8%) · 2-1 (7%)",
-   "double_chance": "12 73%",
-   "corner": "N/D",
-   "over": "Over 2.5 61%",
-   "btts": "BTTS OUI 64%",
-   "analyse": "2026-12-06 | Buts attendus Wolfsberger 1.3 - Austria Lustenau 1.9 | 1/N/2 : 30/27/43% | base sur 11 et 10 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (8 confrontations) : Wolfsberger 3V · 3N · Austria Lustenau 2V (scores : 1-2 x2, 1-1 x2, 3-1)  ||  Wolfsberger : 12e/12 (2 pts en 11 m.) | repos 8 j | prochains : RB Salzburg (Bundesliga (AUT), 7 j)  ||  Austria Lustenau : 11e/12 (9 pts en 10 m.) | repos 8 j | prochains : TSV Hartberg (Bundesliga (AUT), 5 j)",
-   "day": "2026-12-06",
-   "kickoff": "2026-12-06T13:30Z",
-   "prio": 9,
-   "live_score": "4-1",
-   "minute": "90'+1'"
+   "minute": "66'"
   },
   {
    "league": "Superliga (DEN)",
@@ -3025,7 +2965,7 @@
    "kickoff": "2026-12-06T15:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "19'"
+   "minute": "28'"
   },
   {
    "league": "Russian Premier League",
@@ -3045,27 +2985,7 @@
    "kickoff": "2026-12-06T14:00Z",
    "prio": 9,
    "live_score": "0-1",
-   "minute": "53'"
-  },
-  {
-   "league": "South African Premiership",
-   "home": "TS Galaxy FC",
-   "away": "Richards Bay FC",
-   "status": "live",
-   "conf": 71,
-   "victoire": "Serré : Nul ou Richards Bay FC",
-   "score_exact": "0-0 (15%) · 0-1 (13%)",
-   "double_chance": "X2 71%",
-   "corner": "N/D",
-   "over": "Under 2.5 68%",
-   "btts": "BTTS NON 58%",
-   "analyse": "2026-12-06 | Buts attendus TS Galaxy FC 1.0 - Richards Bay FC 1.0 | 1/N/2 : 29/36/35% | base sur 0 et 1 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "⚠️ Peu ou pas de données pour : TS Galaxy FC, Richards Bay FC (estimation neutre, très incertaine). Face-à-face (8 confrontations) : TS Galaxy FC 1V · 4N · Richards Bay FC 3V (scores : 0-1 x3, 0-0 x2, 1-1 x2)  ||  TS Galaxy FC : prochains : Kaizer Chiefs (South African Premiership, 9 j), Milford FC (South African Premiership, 14 j)  ||  Richards Bay FC : repos 7 j | prochains : Orlando Pirates (South African Premiership, 10 j), Siwelele (South African Premiership, 14 j)",
-   "day": "2026-12-06",
-   "kickoff": "2026-12-06T13:30Z",
-   "prio": 9,
-   "live_score": "1-1",
-   "minute": "90'+1'"
+   "minute": "62'"
   },
   {
    "league": "Indian Super League",
@@ -3085,7 +3005,7 @@
    "kickoff": "2026-12-06T14:00Z",
    "prio": 9,
    "live_score": "1-2",
-   "minute": "58'"
+   "minute": "67'"
   },
   {
    "league": "Norwegian Eliteserien",
@@ -3105,47 +3025,7 @@
    "kickoff": "2026-12-06T13:30Z",
    "prio": 9,
    "live_score": "3-2",
-   "minute": "87'"
-  },
-  {
-   "league": "Dutch Keuken Kampioen Divisie",
-   "home": "FC Eindhoven",
-   "away": "Roda JC Kerkrade",
-   "status": "live",
-   "conf": 68,
-   "victoire": "Serré : Nul ou Roda JC Kerkrade",
-   "score_exact": "1-1 (15%) · 0-1 (8%)",
-   "double_chance": "X2 68%",
-   "corner": "N/D",
-   "over": "Under 2.5 50%",
-   "btts": "BTTS OUI 58%",
-   "analyse": "2026-12-06 | Buts attendus FC Eindhoven 1.3 - Roda JC Kerkrade 1.4 | 1/N/2 : 32/33/35% | base sur 13 et 14 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (8 confrontations) : FC Eindhoven 2V · 4N · Roda JC Kerkrade 2V (scores : 0-0 x2, 3-3, 2-1)  ||  FC Eindhoven : repos 15 j | prochains : TOP Oss (Dutch Keuken Kampioen Divisie, 5 j), FC Volendam (Dutch Keuken Kampioen Divisie, 8 j), Jong PSV (Dutch Keuken Kampioen Divisie, 12 j)  ||  Roda JC Kerkrade : repos 7 j | prochains : FC Den Bosch (Dutch Keuken Kampioen Divisie, 5 j), NAC Breda (Dutch Keuken Kampioen Divisie, 12 j)",
-   "day": "2026-12-06",
-   "kickoff": "2026-12-06T13:30Z",
-   "prio": 10,
-   "live_score": "1-0",
-   "minute": "89'"
-  },
-  {
-   "league": "Dutch Keuken Kampioen Divisie",
-   "home": "Heracles Almelo",
-   "away": "FC Emmen",
-   "status": "live",
-   "conf": 83,
-   "victoire": "Victoire Heracles Almelo",
-   "score_exact": "3-1 (8%) · 2-1 (7%)",
-   "double_chance": "1X 93%",
-   "corner": "N/D",
-   "over": "Over 2.5 80%",
-   "btts": "BTTS OUI 59%",
-   "analyse": "2026-12-06 | Buts attendus Heracles Almelo 3.4 - FC Emmen 0.9 | 1/N/2 : 83/10/7% | base sur 15 et 13 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Heracles Almelo : repos 9 j | prochains : FC Volendam (Dutch Keuken Kampioen Divisie, 5 j), De Graafschap (Dutch Keuken Kampioen Divisie, 12 j)  ||  FC Emmen : repos 16 j | prochains : Jong PSV (Dutch Keuken Kampioen Divisie, 5 j), Helmond Sport (Dutch Keuken Kampioen Divisie, 8 j), FC Volendam (Dutch Keuken Kampioen Divisie, 12 j)",
-   "day": "2026-12-06",
-   "kickoff": "2026-12-06T13:30Z",
-   "prio": 10,
-   "live_score": "7-0",
-   "minute": "90'"
+   "minute": "90'+5'"
   },
   {
    "league": "Liga Chili",
@@ -3165,7 +3045,7 @@
    "kickoff": "2026-12-06T15:00Z",
    "prio": 12,
    "live_score": "0-1",
-   "minute": "18'"
+   "minute": "26'"
   },
   {
    "league": "Ligue 1",
@@ -3888,6 +3768,126 @@
    "prio": 12
   },
   {
+   "league": "Eredivisie",
+   "home": "Ajax Amsterdam",
+   "away": "FC Utrecht",
+   "status": "finished",
+   "conf": 54,
+   "victoire": "Victoire Ajax Amsterdam",
+   "score_exact": "3-1 (6%) · 2-1 (6%)",
+   "double_chance": "12 82%",
+   "corner": "N/D",
+   "over": "Over 2.5 83%",
+   "btts": "BTTS OUI 77%",
+   "analyse": "Resultat 4-0 | 1X2 OK | DC OK | O/U OK | BTTS RATE | Score RATE | pronostic fige avant match",
+   "contexte": "Face-à-face (8 confrontations) : Ajax Amsterdam 2V · 2N · FC Utrecht 4V (scores : 1-2 x2, 3-1, 3-4)  ||  Ajax Amsterdam : 3e/18 (25 pts en 12 m.) | repos 7 j | match europeen proche : rotation possible | prochains : Sint-Truidense (Conference League, 4 j), SC Cambuur (Eredivisie, 7 j), Getafe (Conference League, 11 j)  ||  FC Utrecht : 11e/18 (14 pts en 11 m.) | repos 7 j | prochains : Fortuna Sittard (Eredivisie, 6 j), Heerenveen (Eredivisie, 13 j)",
+   "day": "2026-12-06",
+   "kickoff": "2026-12-06T13:30Z",
+   "prio": 9,
+   "live_score": "4-0",
+   "minute": "FT"
+  },
+  {
+   "league": "Bundesliga (AUT)",
+   "home": "SV Josko Ried",
+   "away": "WSG Swarovski Tirol",
+   "status": "finished",
+   "conf": 72,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "2-1 (9%) · 1-2 (7%)",
+   "double_chance": "12 72%",
+   "corner": "N/D",
+   "over": "Over 2.5 54%",
+   "btts": "BTTS OUI 59%",
+   "analyse": "Resultat 4-2 | 1X2 OK | DC OK | O/U OK | BTTS OK | Score RATE | pronostic fige avant match",
+   "contexte": "Face-à-face (8 confrontations) : SV Josko Ried 3V · 3N · WSG Swarovski Tirol 2V (scores : 1-1 x3, 2-1 x2, 0-2)  ||  SV Josko Ried : 5e/12 (16 pts en 10 m.) | repos 7 j | prochains : Rapid Vienna (Bundesliga (AUT), 6 j)  ||  WSG Swarovski Tirol : 6e/12 (15 pts en 11 m.) | repos 7 j | prochains : SC Rheindorf Altach (Bundesliga (AUT), 6 j)",
+   "day": "2026-12-06",
+   "kickoff": "2026-12-06T13:30Z",
+   "prio": 9,
+   "live_score": "4-2",
+   "minute": "FT"
+  },
+  {
+   "league": "Bundesliga (AUT)",
+   "home": "Wolfsberger",
+   "away": "Austria Lustenau",
+   "status": "finished",
+   "conf": 73,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "1-2 (8%) · 2-1 (7%)",
+   "double_chance": "12 73%",
+   "corner": "N/D",
+   "over": "Over 2.5 61%",
+   "btts": "BTTS OUI 64%",
+   "analyse": "Resultat 5-1 | 1X2 OK | DC OK | O/U OK | BTTS OK | Score RATE | pronostic fige avant match",
+   "contexte": "Face-à-face (8 confrontations) : Wolfsberger 3V · 3N · Austria Lustenau 2V (scores : 1-2 x2, 1-1 x2, 3-1)  ||  Wolfsberger : 12e/12 (2 pts en 11 m.) | repos 8 j | prochains : RB Salzburg (Bundesliga (AUT), 7 j)  ||  Austria Lustenau : 11e/12 (9 pts en 10 m.) | repos 8 j | prochains : TSV Hartberg (Bundesliga (AUT), 5 j)",
+   "day": "2026-12-06",
+   "kickoff": "2026-12-06T13:30Z",
+   "prio": 9,
+   "live_score": "5-1",
+   "minute": "FT"
+  },
+  {
+   "league": "Dutch Keuken Kampioen Divisie",
+   "home": "FC Eindhoven",
+   "away": "Roda JC Kerkrade",
+   "status": "finished",
+   "conf": 68,
+   "victoire": "Serré : Nul ou Roda JC Kerkrade",
+   "score_exact": "1-1 (15%) · 0-1 (8%)",
+   "double_chance": "X2 68%",
+   "corner": "N/D",
+   "over": "Under 2.5 50%",
+   "btts": "BTTS OUI 58%",
+   "analyse": "Resultat 1-0 | 1X2 RATE | DC RATE | O/U OK | BTTS RATE | Score RATE | pronostic fige avant match",
+   "contexte": "Face-à-face (8 confrontations) : FC Eindhoven 2V · 4N · Roda JC Kerkrade 2V (scores : 0-0 x2, 3-3, 2-1)  ||  FC Eindhoven : repos 15 j | prochains : TOP Oss (Dutch Keuken Kampioen Divisie, 5 j), FC Volendam (Dutch Keuken Kampioen Divisie, 8 j), Jong PSV (Dutch Keuken Kampioen Divisie, 12 j)  ||  Roda JC Kerkrade : repos 7 j | prochains : FC Den Bosch (Dutch Keuken Kampioen Divisie, 5 j), NAC Breda (Dutch Keuken Kampioen Divisie, 12 j)",
+   "day": "2026-12-06",
+   "kickoff": "2026-12-06T13:30Z",
+   "prio": 10,
+   "live_score": "1-0",
+   "minute": "FT"
+  },
+  {
+   "league": "Dutch Keuken Kampioen Divisie",
+   "home": "Heracles Almelo",
+   "away": "FC Emmen",
+   "status": "finished",
+   "conf": 83,
+   "victoire": "Victoire Heracles Almelo",
+   "score_exact": "3-1 (8%) · 2-1 (7%)",
+   "double_chance": "1X 93%",
+   "corner": "N/D",
+   "over": "Over 2.5 80%",
+   "btts": "BTTS OUI 59%",
+   "analyse": "Resultat 7-0 | 1X2 OK | DC OK | O/U OK | BTTS RATE | Score RATE | pronostic fige avant match",
+   "contexte": "Heracles Almelo : repos 9 j | prochains : FC Volendam (Dutch Keuken Kampioen Divisie, 5 j), De Graafschap (Dutch Keuken Kampioen Divisie, 12 j)  ||  FC Emmen : repos 16 j | prochains : Jong PSV (Dutch Keuken Kampioen Divisie, 5 j), Helmond Sport (Dutch Keuken Kampioen Divisie, 8 j), FC Volendam (Dutch Keuken Kampioen Divisie, 12 j)",
+   "day": "2026-12-06",
+   "kickoff": "2026-12-06T13:30Z",
+   "prio": 10,
+   "live_score": "7-0",
+   "minute": "FT"
+  },
+  {
+   "league": "South African Premiership",
+   "home": "TS Galaxy FC",
+   "away": "Richards Bay FC",
+   "status": "finished",
+   "conf": 71,
+   "victoire": "Serré : Nul ou Richards Bay FC",
+   "score_exact": "0-0 (15%) · 0-1 (13%)",
+   "double_chance": "X2 71%",
+   "corner": "N/D",
+   "over": "Under 2.5 68%",
+   "btts": "BTTS NON 58%",
+   "analyse": "Resultat 1-1 | 1X2 OK | DC OK | O/U OK | BTTS RATE | Score RATE | pronostic fige avant match",
+   "contexte": "⚠️ Peu ou pas de données pour : TS Galaxy FC, Richards Bay FC (estimation neutre, très incertaine). Face-à-face (8 confrontations) : TS Galaxy FC 1V · 4N · Richards Bay FC 3V (scores : 0-1 x3, 0-0 x2, 1-1 x2)  ||  TS Galaxy FC : prochains : Kaizer Chiefs (South African Premiership, 9 j), Milford FC (South African Premiership, 14 j)  ||  Richards Bay FC : repos 7 j | prochains : Orlando Pirates (South African Premiership, 10 j), Siwelele (South African Premiership, 14 j)",
+   "day": "2026-12-06",
+   "kickoff": "2026-12-06T13:30Z",
+   "prio": 9,
+   "live_score": "1-1",
+   "minute": "FT"
+  },
+  {
    "league": "La Liga",
    "home": "Osasuna",
    "away": "Elche",
@@ -4565,126 +4565,6 @@
    "kickoff": "2026-12-05T21:00Z",
    "prio": 12,
    "live_score": "1-2",
-   "minute": "FT"
-  },
-  {
-   "league": "Primera Paraguay",
-   "home": "Sportivo Ameliano",
-   "away": "Libertad",
-   "status": "finished",
-   "conf": 76,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "1-2 (9%) · 2-1 (7%)",
-   "double_chance": "12 76%",
-   "corner": "N/D",
-   "over": "Under 2.5 51%",
-   "btts": "BTTS OUI 50%",
-   "analyse": "Resultat 1-1 | 1X2 RATE | DC RATE | O/U OK | BTTS OK | Score RATE | pronostic fige avant match",
-   "contexte": "Face-à-face (8 confrontations) : Sportivo Ameliano 3V · 2N · Libertad 3V (scores : 2-1 x2, 0-2, 0-0)  ||  Sportivo Ameliano : repos 6 j  ||  Libertad : repos 6 j",
-   "day": "2026-12-05",
-   "kickoff": "2026-12-05T21:00Z",
-   "prio": 12,
-   "live_score": "1-1",
-   "minute": "FT"
-  },
-  {
-   "league": "Liga Chili",
-   "home": "Deportes Limache",
-   "away": "Deportes Concepcion",
-   "status": "finished",
-   "conf": 74,
-   "victoire": "Serré : Nul ou Deportes Limache",
-   "score_exact": "1-0 (13%) · 0-0 (10%)",
-   "double_chance": "1X 74%",
-   "corner": "N/D",
-   "over": "Under 2.5 59%",
-   "btts": "BTTS NON 54%",
-   "analyse": "Resultat 1-0 | 1X2 OK | DC OK | O/U OK | BTTS OK | Score OK | pronostic fige avant match",
-   "contexte": "Face-à-face (1 confrontation) : Deportes Limache 0V · 0N · Deportes Concepcion 1V (scores : 2-3) - trop peu pour influer  ||  Deportes Limache : repos 7 j  ||  Deportes Concepcion : repos 6 j",
-   "day": "2026-12-05",
-   "kickoff": "2026-12-05T21:00Z",
-   "prio": 12,
-   "live_score": "1-0",
-   "minute": "FT"
-  },
-  {
-   "league": "Liga Chili",
-   "home": "Huachipato",
-   "away": "Ñublense",
-   "status": "finished",
-   "conf": 53,
-   "victoire": "Victoire Huachipato",
-   "score_exact": "1-0 (18%) · 2-0 (12%)",
-   "double_chance": "1X 76%",
-   "corner": "N/D",
-   "over": "Under 2.5 66%",
-   "btts": "BTTS NON 65%",
-   "analyse": "Resultat 1-1 | 1X2 RATE | DC OK | O/U OK | BTTS RATE | Score RATE | pronostic fige avant match",
-   "contexte": "Face-à-face (8 confrontations) : Huachipato 4V · 1N · Ñublense 3V (scores : 1-0 x3, 0-2, 2-0)  ||  Huachipato : repos 6 j  ||  Ñublense : repos 6 j",
-   "day": "2026-12-05",
-   "kickoff": "2026-12-05T21:00Z",
-   "prio": 12,
-   "live_score": "1-1",
-   "minute": "FT"
-  },
-  {
-   "league": "Liga Chili",
-   "home": "La Serena",
-   "away": "Audax Italiano",
-   "status": "finished",
-   "conf": 56,
-   "victoire": "Victoire La Serena",
-   "score_exact": "2-1 (9%) · 3-1 (6%)",
-   "double_chance": "12 78%",
-   "corner": "N/D",
-   "over": "Over 2.5 52%",
-   "btts": "BTTS OUI 51%",
-   "analyse": "Resultat 0-0 | 1X2 RATE | DC RATE | O/U RATE | BTTS RATE | Score RATE | pronostic fige avant match",
-   "contexte": "Face-à-face (5 confrontations) : La Serena 2V · 1N · Audax Italiano 2V (scores : 3-2, 0-3, 1-2)  ||  La Serena : repos 7 j  ||  Audax Italiano : repos 6 j",
-   "day": "2026-12-05",
-   "kickoff": "2026-12-05T21:00Z",
-   "prio": 12,
-   "live_score": "0-0",
-   "minute": "FT"
-  },
-  {
-   "league": "Liga Chili",
-   "home": "Palestino",
-   "away": "Everton CD",
-   "status": "finished",
-   "conf": 75,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "2-1 (8%) · 1-2 (8%)",
-   "double_chance": "12 75%",
-   "corner": "N/D",
-   "over": "Over 2.5 52%",
-   "btts": "BTTS OUI 56%",
-   "analyse": "Resultat 0-3 | 1X2 OK | DC OK | O/U OK | BTTS RATE | Score RATE | pronostic fige avant match",
-   "contexte": "Face-à-face (8 confrontations) : Palestino 3V · 2N · Everton CD 3V (scores : 2-1 x3, 1-4 x2, 2-2)  ||  Palestino : repos 6 j  ||  Everton CD : repos 6 j",
-   "day": "2026-12-05",
-   "kickoff": "2026-12-05T21:00Z",
-   "prio": 12,
-   "live_score": "0-3",
-   "minute": "FT"
-  },
-  {
-   "league": "Guatemalan Liga Nacional",
-   "home": "Xelajú MC",
-   "away": "CD Guastatoya",
-   "status": "finished",
-   "conf": 64,
-   "victoire": "Victoire Xelajú MC",
-   "score_exact": "3-0 (8%) · 4-0 (4%)",
-   "double_chance": "1X 84%",
-   "corner": "N/D",
-   "over": "Over 2.5 55%",
-   "btts": "BTTS NON 51%",
-   "analyse": "Resultat 1-0 | 1X2 OK | DC OK | O/U RATE | BTTS OK | Score RATE | pronostic fige avant match",
-   "contexte": "Face-à-face (8 confrontations) : Xelajú MC 4V · 2N · CD Guastatoya 2V (scores : 1-0, 2-2, 5-0)  ||  Xelajú MC : repos 3 j  ||  CD Guastatoya : repos 3 j",
-   "day": "2026-12-05",
-   "kickoff": "2026-12-05T21:00Z",
-   "prio": 9,
-   "live_score": "1-0",
    "minute": "FT"
   }
  ]
