@@ -1,27 +1,27 @@
 {
- "date": "2026-12-06 17:32 UTC",
+ "date": "2026-12-06 17:41 UTC",
  "version": "V17",
- "ts": "2026-12-06T17:32:45.798416+00:00",
+ "ts": "2026-12-06T17:41:07.342375+00:00",
  "stats": {
-  "n": 797,
-  "n_avant": 414,
-  "dc": 77,
+  "n": 799,
+  "n_avant": 416,
+  "dc": 76,
   "over": 58,
   "btts": 57,
   "score": 19,
   "1x2": 54,
-  "n_fav": 398,
+  "n_fav": 399,
   "serre": 75,
-  "n_serre": 399,
+  "n_serre": 400,
   "base_dom": 46,
   "n_euro": 21,
   "dc_euro": 81,
-  "n_ctx": 305,
+  "n_ctx": 306,
   "brier_ctx": 0.635,
-  "brier_base": 0.64,
-  "n_h2h": 278,
-  "brier_h2h": 0.633,
-  "brier_noh2h": 0.639
+  "brier_base": 0.641,
+  "n_h2h": 279,
+  "brier_h2h": 0.634,
+  "brier_noh2h": 0.64
  },
  "diag": [
   "Compétitions suivies : 91 dont 15 découvertes automatiquement",
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:700~e:401879213\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 6 s"
+  "Durée du run : 4 s"
  ],
  "tickets": [
   {
@@ -2745,7 +2745,27 @@
    "kickoff": "2026-12-06T16:30Z",
    "prio": 3,
    "live_score": "1-0",
-   "minute": "HT"
+   "minute": "53'"
+  },
+  {
+   "league": "La Liga",
+   "home": "Getafe",
+   "away": "Valencia",
+   "status": "live",
+   "conf": 72,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "0-1 (19%) · 1-0 (14%)",
+   "double_chance": "12 72%",
+   "corner": "N/D",
+   "over": "Under 2.5 73%",
+   "btts": "BTTS NON 68%",
+   "analyse": "2026-12-06 | Buts attendus Getafe 0.9 - Valencia 0.9 | 1/N/2 : 30/28/42% | base sur 13 et 13 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (8 confrontations) : Getafe 2V · 1N · Valencia 5V (scores : 1-0 x2, 0-1 x2, 0-3 x2)  ||  Getafe : 15e/20 (13 pts en 13 m.) | repos 3 j | match europeen proche : rotation possible | prochains : Inter D'Escaldes (Conference League, 4 j), Real Sociedad (La Liga, 7 j), Ajax Amsterdam (Conference League, 11 j)  ||  Valencia : 18e/20 (12 pts en 13 m.) | repos 3 j | prochains : Atlético Madrid (La Liga, 7 j), Sant Andreu (Coupe du Roi, 10 j), Espanyol (La Liga, 13 j)",
+   "day": "2026-12-06",
+   "kickoff": "2026-12-06T17:30Z",
+   "prio": 3,
+   "live_score": "0-0",
+   "minute": "9'"
   },
   {
    "league": "Serie A",
@@ -2765,7 +2785,7 @@
    "kickoff": "2026-12-06T17:00Z",
    "prio": 3,
    "live_score": "1-0",
-   "minute": "32'"
+   "minute": "40'"
   },
   {
    "league": "Bundesliga",
@@ -2785,7 +2805,7 @@
    "kickoff": "2026-12-06T16:30Z",
    "prio": 3,
    "live_score": "3-0",
-   "minute": "HT"
+   "minute": "49'"
   },
   {
    "league": "Ligue 1",
@@ -2805,7 +2825,7 @@
    "kickoff": "2026-12-06T16:15Z",
    "prio": 3,
    "live_score": "2-1",
-   "minute": "57'"
+   "minute": "65'"
   },
   {
    "league": "La Liga 2",
@@ -2825,7 +2845,7 @@
    "kickoff": "2026-12-06T17:30Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "3'"
+   "minute": "11'"
   },
   {
    "league": "La Liga 2",
@@ -2845,7 +2865,7 @@
    "kickoff": "2026-12-06T17:30Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "3'"
+   "minute": "11'"
   },
   {
    "league": "Serie B",
@@ -2864,8 +2884,8 @@
    "day": "2026-12-06",
    "kickoff": "2026-12-06T16:15Z",
    "prio": 9,
-   "live_score": "0-1",
-   "minute": "59'"
+   "live_score": "0-2",
+   "minute": "67'"
   },
   {
    "league": "Super Lig",
@@ -2885,7 +2905,7 @@
    "kickoff": "2026-12-06T16:00Z",
    "prio": 9,
    "live_score": "2-0",
-   "minute": "74'"
+   "minute": "83'"
   },
   {
    "league": "Super League (GRE)",
@@ -2905,7 +2925,7 @@
    "kickoff": "2026-12-06T16:00Z",
    "prio": 9,
    "live_score": "2-0",
-   "minute": "74'"
+   "minute": "82'"
   },
   {
    "league": "Super League (GRE)",
@@ -2925,7 +2945,7 @@
    "kickoff": "2026-12-06T17:30Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "2'"
+   "minute": "10'"
   },
   {
    "league": "Bundesliga (AUT)",
@@ -2944,8 +2964,8 @@
    "day": "2026-12-06",
    "kickoff": "2026-12-06T16:00Z",
    "prio": 9,
-   "live_score": "0-0",
-   "minute": "74'"
+   "live_score": "1-0",
+   "minute": "82'"
   },
   {
    "league": "Superliga (DEN)",
@@ -2965,7 +2985,7 @@
    "kickoff": "2026-12-06T17:00Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "30'"
+   "minute": "38'"
   },
   {
    "league": "MLS",
@@ -2985,7 +3005,7 @@
    "kickoff": "2026-12-06T17:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "22'"
+   "minute": "31'"
   },
   {
    "league": "Guatemalan Liga Nacional",
@@ -3004,8 +3024,8 @@
    "day": "2026-12-06",
    "kickoff": "2026-12-06T17:00Z",
    "prio": 9,
-   "live_score": "1-0",
-   "minute": "31'"
+   "live_score": "1-1",
+   "minute": "39'"
   },
   {
    "league": "Russian Premier League",
@@ -3045,7 +3065,7 @@
    "kickoff": "2026-12-06T16:00Z",
    "prio": 9,
    "live_score": "2-0",
-   "minute": "75'"
+   "minute": "83'"
   },
   {
    "league": "Norwegian Eliteserien",
@@ -3064,8 +3084,8 @@
    "day": "2026-12-06",
    "kickoff": "2026-12-06T16:00Z",
    "prio": 9,
-   "live_score": "3-0",
-   "minute": "74'"
+   "live_score": "4-0",
+   "minute": "83'"
   },
   {
    "league": "Norwegian Eliteserien",
@@ -3085,65 +3105,7 @@
    "kickoff": "2026-12-06T16:00Z",
    "prio": 9,
    "live_score": "3-0",
-   "minute": "74'"
-  },
-  {
-   "league": "Dutch Keuken Kampioen Divisie",
-   "home": "FC Den Bosch",
-   "away": "Jong Ajax",
-   "status": "live",
-   "conf": 76,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "2-1 (10%) · 1-2 (7%)",
-   "double_chance": "12 76%",
-   "corner": "N/D",
-   "over": "Over 2.5 60%",
-   "btts": "BTTS OUI 63%",
-   "analyse": "2026-12-06 | Buts attendus FC Den Bosch 1.5 - Jong Ajax 1.6 | 1/N/2 : 44/24/31% | base sur 14 et 14 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (8 confrontations) : FC Den Bosch 5V · 2N · Jong Ajax 1V (scores : 2-0 x2, 4-4, 4-2)  ||  FC Den Bosch : repos 9 j | prochains : Roda JC Kerkrade (Dutch Keuken Kampioen Divisie, 5 j), FC Dordrecht (Dutch Keuken Kampioen Divisie, 12 j)  ||  Jong Ajax : repos 9 j | prochains : MVV Maastricht (Dutch Keuken Kampioen Divisie, 5 j), RKC Waalwijk (Dutch Keuken Kampioen Divisie, 12 j)",
-   "day": "2026-12-06",
-   "kickoff": "2026-12-06T15:45Z",
-   "prio": 10,
-   "live_score": "2-2",
-   "minute": "90'+1'"
-  },
-  {
-   "league": "Dutch Keuken Kampioen Divisie",
-   "home": "NAC Breda",
-   "away": "FC Volendam",
-   "status": "live",
-   "conf": 62,
-   "victoire": "Victoire NAC Breda",
-   "score_exact": "2-1 (8%) · 3-1 (7%)",
-   "double_chance": "12 83%",
-   "corner": "N/D",
-   "over": "Over 2.5 81%",
-   "btts": "BTTS OUI 75%",
-   "analyse": "2026-12-06 | Buts attendus NAC Breda 2.8 - FC Volendam 1.6 | 1/N/2 : 62/17/21% | base sur 14 et 13 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "NAC Breda : repos 9 j | prochains : Jong AZ (Dutch Keuken Kampioen Divisie, 5 j), Roda JC Kerkrade (Dutch Keuken Kampioen Divisie, 12 j)  ||  FC Volendam : repos 16 j | prochains : Heracles Almelo (Dutch Keuken Kampioen Divisie, 5 j), FC Eindhoven (Dutch Keuken Kampioen Divisie, 8 j), FC Emmen (Dutch Keuken Kampioen Divisie, 12 j)",
-   "day": "2026-12-06",
-   "kickoff": "2026-12-06T15:45Z",
-   "prio": 10,
-   "live_score": "0-1",
-   "minute": "88'"
-  },
-  {
-   "league": "La Liga",
-   "home": "Getafe",
-   "away": "Valencia",
-   "status": "today",
-   "conf": 72,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "0-1 (19%) · 1-0 (14%)",
-   "double_chance": "12 72%",
-   "corner": "N/D",
-   "over": "Under 2.5 73%",
-   "btts": "BTTS NON 68%",
-   "analyse": "2026-12-06 | Buts attendus Getafe 0.9 - Valencia 0.9 | 1/N/2 : 30/28/42% | base sur 13 et 13 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (8 confrontations) : Getafe 2V · 1N · Valencia 5V (scores : 1-0 x2, 0-1 x2, 0-3 x2)  ||  Getafe : 15e/20 (13 pts en 13 m.) | repos 3 j | match europeen proche : rotation possible | prochains : Inter D'Escaldes (Conference League, 4 j), Real Sociedad (La Liga, 7 j), Ajax Amsterdam (Conference League, 11 j)  ||  Valencia : 18e/20 (12 pts en 13 m.) | repos 3 j | prochains : Atlético Madrid (La Liga, 7 j), Sant Andreu (Coupe du Roi, 10 j), Espanyol (La Liga, 13 j)",
-   "day": "2026-12-06",
-   "kickoff": "2026-12-06T17:30Z",
-   "prio": 3
+   "minute": "82'"
   },
   {
    "league": "Serie A",
@@ -3846,6 +3808,64 @@
    "day": "2026-12-07",
    "kickoff": "2026-12-07T00:00Z",
    "prio": 10
+  },
+  {
+   "league": "Indian Football League",
+   "home": "Nagaland United SC",
+   "away": "Chanmari FC",
+   "status": "today",
+   "conf": 77,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "1-2 (8%) · 2-1 (8%)",
+   "double_chance": "12 77%",
+   "corner": "N/D",
+   "over": "Over 2.5 64%",
+   "btts": "BTTS OUI 65%",
+   "analyse": "2026-12-07 | Buts attendus Nagaland United SC 1.6 - Chanmari FC 1.7 | 1/N/2 : 37/23/40% | base sur 5 et 4 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Nagaland United SC : repos 7 j | prochains : Sreenidi Deccan FC (Indian Football League, 8 j)  ||  Chanmari FC : repos 13 j | prochains : Gokulam Kerala FC (Indian Football League, 8 j)",
+   "day": "2026-12-07",
+   "kickoff": "2026-12-07T13:00Z",
+   "prio": 10
+  },
+  {
+   "league": "Dutch Keuken Kampioen Divisie",
+   "home": "FC Den Bosch",
+   "away": "Jong Ajax",
+   "status": "finished",
+   "conf": 76,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "2-1 (10%) · 1-2 (7%)",
+   "double_chance": "12 76%",
+   "corner": "N/D",
+   "over": "Over 2.5 60%",
+   "btts": "BTTS OUI 63%",
+   "analyse": "Resultat 2-2 | 1X2 RATE | DC RATE | O/U OK | BTTS OK | Score RATE | pronostic fige avant match",
+   "contexte": "Face-à-face (8 confrontations) : FC Den Bosch 5V · 2N · Jong Ajax 1V (scores : 2-0 x2, 4-4, 4-2)  ||  FC Den Bosch : repos 9 j | prochains : Roda JC Kerkrade (Dutch Keuken Kampioen Divisie, 5 j), FC Dordrecht (Dutch Keuken Kampioen Divisie, 12 j)  ||  Jong Ajax : repos 9 j | prochains : MVV Maastricht (Dutch Keuken Kampioen Divisie, 5 j), RKC Waalwijk (Dutch Keuken Kampioen Divisie, 12 j)",
+   "day": "2026-12-06",
+   "kickoff": "2026-12-06T15:45Z",
+   "prio": 10,
+   "live_score": "2-2",
+   "minute": "FT"
+  },
+  {
+   "league": "Dutch Keuken Kampioen Divisie",
+   "home": "NAC Breda",
+   "away": "FC Volendam",
+   "status": "finished",
+   "conf": 62,
+   "victoire": "Victoire NAC Breda",
+   "score_exact": "2-1 (8%) · 3-1 (7%)",
+   "double_chance": "12 83%",
+   "corner": "N/D",
+   "over": "Over 2.5 81%",
+   "btts": "BTTS OUI 75%",
+   "analyse": "Resultat 0-1 | 1X2 RATE | DC OK | O/U RATE | BTTS RATE | Score RATE | pronostic fige avant match",
+   "contexte": "NAC Breda : repos 9 j | prochains : Jong AZ (Dutch Keuken Kampioen Divisie, 5 j), Roda JC Kerkrade (Dutch Keuken Kampioen Divisie, 12 j)  ||  FC Volendam : repos 16 j | prochains : Heracles Almelo (Dutch Keuken Kampioen Divisie, 5 j), FC Eindhoven (Dutch Keuken Kampioen Divisie, 8 j), FC Emmen (Dutch Keuken Kampioen Divisie, 12 j)",
+   "day": "2026-12-06",
+   "kickoff": "2026-12-06T15:45Z",
+   "prio": 10,
+   "live_score": "0-1",
+   "minute": "FT"
   },
   {
    "league": "Liga Portugal",
@@ -4605,46 +4625,6 @@
    "kickoff": "2026-12-06T11:30Z",
    "prio": 9,
    "live_score": "2-2",
-   "minute": "FT"
-  },
-  {
-   "league": "Indian Super League",
-   "home": "Kerala Blasters FC",
-   "away": "Churchill Brothers",
-   "status": "finished",
-   "conf": 53,
-   "victoire": "Victoire Kerala Blasters FC",
-   "score_exact": "2-1 (10%) · 3-1 (6%)",
-   "double_chance": "12 77%",
-   "corner": "N/D",
-   "over": "Over 2.5 58%",
-   "btts": "BTTS OUI 58%",
-   "analyse": "Resultat 4-1 | 1X2 OK | DC OK | O/U OK | BTTS OK | Score RATE | pronostic fige avant match",
-   "contexte": "⚠️ Peu ou pas de données pour : Kerala Blasters FC, Churchill Brothers (estimation neutre, très incertaine). Kerala Blasters FC : repos 7 j | prochains : Sporting Club Delhi (Indian Super League, 4 j), Punjab FC (Indian Super League, 8 j), Odisha FC (Indian Super League, 14 j)  ||  Churchill Brothers : prochains : Chennaiyin FC (Indian Super League, 4 j), FC GOA (Indian Super League, 7 j), Sporting Club Delhi (Indian Super League, 14 j)",
-   "day": "2026-12-06",
-   "kickoff": "2026-12-06T11:30Z",
-   "prio": 9,
-   "live_score": "4-1",
-   "minute": "FT"
-  },
-  {
-   "league": "Eredivisie",
-   "home": "Heerenveen",
-   "away": "SC Cambuur",
-   "status": "finished",
-   "conf": 80,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "2-1 (8%) · 1-2 (7%)",
-   "double_chance": "12 80%",
-   "corner": "N/D",
-   "over": "Over 2.5 77%",
-   "btts": "BTTS OUI 75%",
-   "analyse": "Resultat 2-1 | 1X2 OK | DC OK | O/U OK | BTTS OK | Score OK | pronostic fige avant match",
-   "contexte": "Face-à-face (2 confrontations) : Heerenveen 2V · 0N · SC Cambuur 0V (scores : 2-1 x2) - trop peu pour influer  ||  Heerenveen : 4e/18 (23 pts en 11 m.) | repos 7 j | prochains : Go Ahead Eagles (Eredivisie, 6 j), FC Utrecht (Eredivisie, 13 j)  ||  SC Cambuur : 7e/18 (19 pts en 12 m.) | repos 8 j | prochains : Ajax Amsterdam (Eredivisie, 7 j), FC Groningen (Eredivisie, 14 j)",
-   "day": "2026-12-06",
-   "kickoff": "2026-12-06T11:15Z",
-   "prio": 9,
-   "live_score": "2-1",
    "minute": "FT"
   }
  ]
