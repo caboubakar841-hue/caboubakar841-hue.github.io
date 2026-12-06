@@ -1,7 +1,7 @@
 {
- "date": "2026-12-06 14:37 UTC",
+ "date": "2026-12-06 14:46 UTC",
  "version": "V17",
- "ts": "2026-12-06T14:37:51.203594+00:00",
+ "ts": "2026-12-06T14:46:17.687774+00:00",
  "stats": {
   "n": 769,
   "n_avant": 386,
@@ -2745,7 +2745,7 @@
    "kickoff": "2026-12-06T14:00Z",
    "prio": 3,
    "live_score": "1-1",
-   "minute": "37'"
+   "minute": "45'+1'"
   },
   {
    "league": "Premier League",
@@ -2765,7 +2765,7 @@
    "kickoff": "2026-12-06T14:00Z",
    "prio": 3,
    "live_score": "0-0",
-   "minute": "38'"
+   "minute": "45'+1'"
   },
   {
    "league": "La Liga",
@@ -2785,7 +2785,7 @@
    "kickoff": "2026-12-06T13:00Z",
    "prio": 3,
    "live_score": "2-0",
-   "minute": "80'"
+   "minute": "88'"
   },
   {
    "league": "Serie A",
@@ -2805,7 +2805,7 @@
    "kickoff": "2026-12-06T14:00Z",
    "prio": 3,
    "live_score": "1-2",
-   "minute": "36'"
+   "minute": "45'"
   },
   {
    "league": "Bundesliga",
@@ -2825,7 +2825,7 @@
    "kickoff": "2026-12-06T14:30Z",
    "prio": 3,
    "live_score": "0-0",
-   "minute": "8'"
+   "minute": "16'"
   },
   {
    "league": "Ligue 1",
@@ -2845,7 +2845,7 @@
    "kickoff": "2026-12-06T14:00Z",
    "prio": 3,
    "live_score": "0-1",
-   "minute": "37'"
+   "minute": "45'+1'"
   },
   {
    "league": "La Liga 2",
@@ -2865,7 +2865,7 @@
    "kickoff": "2026-12-06T13:00Z",
    "prio": 9,
    "live_score": "0-1",
-   "minute": "80'"
+   "minute": "88'"
   },
   {
    "league": "Serie B",
@@ -2885,7 +2885,7 @@
    "kickoff": "2026-12-06T14:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "37'"
+   "minute": "45'"
   },
   {
    "league": "Serie B",
@@ -2905,7 +2905,7 @@
    "kickoff": "2026-12-06T14:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "35'"
+   "minute": "43'"
   },
   {
    "league": "Eredivisie",
@@ -2925,7 +2925,7 @@
    "kickoff": "2026-12-06T13:30Z",
    "prio": 9,
    "live_score": "2-0",
-   "minute": "49'"
+   "minute": "57'"
   },
   {
    "league": "Eredivisie",
@@ -2945,7 +2945,7 @@
    "kickoff": "2026-12-06T13:30Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "46'"
+   "minute": "54'"
   },
   {
    "league": "Super Lig",
@@ -2964,8 +2964,8 @@
    "day": "2026-12-06",
    "kickoff": "2026-12-06T13:00Z",
    "prio": 9,
-   "live_score": "3-2",
-   "minute": "79'"
+   "live_score": "4-2",
+   "minute": "87'"
   },
   {
    "league": "Super Lig",
@@ -2985,7 +2985,7 @@
    "kickoff": "2026-12-06T13:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "81'"
+   "minute": "90'"
   },
   {
    "league": "Super League (GRE)",
@@ -3005,7 +3005,7 @@
    "kickoff": "2026-12-06T13:00Z",
    "prio": 9,
    "live_score": "3-1",
-   "minute": "80'"
+   "minute": "88'"
   },
   {
    "league": "Super League (GRE)",
@@ -3024,8 +3024,8 @@
    "day": "2026-12-06",
    "kickoff": "2026-12-06T14:00Z",
    "prio": 9,
-   "live_score": "1-1",
-   "minute": "38'"
+   "live_score": "1-2",
+   "minute": "45'+1'"
   },
   {
    "league": "Bundesliga (AUT)",
@@ -3045,7 +3045,7 @@
    "kickoff": "2026-12-06T13:30Z",
    "prio": 9,
    "live_score": "1-1",
-   "minute": "48'"
+   "minute": "57'"
   },
   {
    "league": "Bundesliga (AUT)",
@@ -3065,7 +3065,7 @@
    "kickoff": "2026-12-06T13:30Z",
    "prio": 9,
    "live_score": "3-1",
-   "minute": "50'"
+   "minute": "58'"
   },
   {
    "league": "Superliga (DEN)",
@@ -3085,7 +3085,7 @@
    "kickoff": "2026-12-06T13:00Z",
    "prio": 9,
    "live_score": "3-1",
-   "minute": "77'"
+   "minute": "86'"
   },
   {
    "league": "Superliga (DEN)",
@@ -3105,7 +3105,7 @@
    "kickoff": "2026-12-06T13:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "80'"
+   "minute": "88'"
   },
   {
    "league": "Russian Premier League",
@@ -3125,7 +3125,7 @@
    "kickoff": "2026-12-06T14:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "31'"
+   "minute": "39'"
   },
   {
    "league": "South African Premiership",
@@ -3145,7 +3145,7 @@
    "kickoff": "2026-12-06T13:30Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "49'"
+   "minute": "58'"
   },
   {
    "league": "Indian Super League",
@@ -3164,8 +3164,8 @@
    "day": "2026-12-06",
    "kickoff": "2026-12-06T14:00Z",
    "prio": 9,
-   "live_score": "1-1",
-   "minute": "37'"
+   "live_score": "1-2",
+   "minute": "45'+1'"
   },
   {
    "league": "Norwegian Eliteserien",
@@ -3184,8 +3184,8 @@
    "day": "2026-12-06",
    "kickoff": "2026-12-06T13:30Z",
    "prio": 9,
-   "live_score": "1-1",
-   "minute": "HT"
+   "live_score": "2-1",
+   "minute": "53'"
   },
   {
    "league": "Dutch Keuken Kampioen Divisie",
@@ -3205,7 +3205,7 @@
    "kickoff": "2026-12-06T13:30Z",
    "prio": 10,
    "live_score": "0-0",
-   "minute": "48'"
+   "minute": "56'"
   },
   {
    "league": "Dutch Keuken Kampioen Divisie",
@@ -3225,7 +3225,7 @@
    "kickoff": "2026-12-06T13:30Z",
    "prio": 10,
    "live_score": "4-0",
-   "minute": "48'"
+   "minute": "57'"
   },
   {
    "league": "La Liga",
@@ -3477,24 +3477,6 @@
    "contexte": "Face-à-face (8 confrontations) : Panathinaikos 3V · 2N · Aris 3V (scores : 0-2 x2, 2-0 x2, 1-1 x2)  ||  Panathinaikos : 1e/14 (33 pts en 12 m.) | repos 7 j | match europeen proche : rotation possible | prochains : SC Freiburg (Conference League, 4 j), PAOK (Super League (GRE), 7 j), Brighton & Hove Albion (Conference League, 11 j)  ||  Aris : 6e/14 (19 pts en 11 m.) | repos 7 j | prochains : Iraklis (Super League (GRE), 6 j), AEK Athens (Super League (GRE), 14 j)",
    "day": "2026-12-06",
    "kickoff": "2026-12-06T15:30Z",
-   "prio": 9
-  },
-  {
-   "league": "Eredivisie",
-   "home": "ADO Den Haag",
-   "away": "Excelsior",
-   "status": "today",
-   "conf": 78,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "2-1 (9%) · 1-2 (7%)",
-   "double_chance": "12 78%",
-   "corner": "N/D",
-   "over": "Over 2.5 67%",
-   "btts": "BTTS OUI 67%",
-   "analyse": "2026-12-06 | Buts attendus ADO Den Haag 1.9 - Excelsior 1.6 | 1/N/2 : 46/22/32% | base sur 12 et 12 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "ADO Den Haag : 15e/18 (9 pts en 12 m.) | repos 7 j | prochains : Willem II (Eredivisie, 7 j), NEC Nijmegen (Eredivisie, 14 j)  ||  Excelsior : 12e/18 (14 pts en 12 m.) | repos 8 j | prochains : PEC Zwolle (Eredivisie, 6 j), AZ Alkmaar (Eredivisie, 13 j)",
-   "day": "2026-12-06",
-   "kickoff": "2026-12-06T15:45Z",
    "prio": 9
   },
   {
@@ -3945,6 +3927,24 @@
    "contexte": "NAC Breda : repos 9 j | prochains : Jong AZ (Dutch Keuken Kampioen Divisie, 5 j), Roda JC Kerkrade (Dutch Keuken Kampioen Divisie, 12 j)  ||  FC Volendam : repos 16 j | prochains : Heracles Almelo (Dutch Keuken Kampioen Divisie, 5 j), FC Eindhoven (Dutch Keuken Kampioen Divisie, 8 j), FC Emmen (Dutch Keuken Kampioen Divisie, 12 j)",
    "day": "2026-12-06",
    "kickoff": "2026-12-06T15:45Z",
+   "prio": 10
+  },
+  {
+   "league": "Argentine Nacional B",
+   "home": "Atlanta",
+   "away": "Deportivo Madryn",
+   "status": "today",
+   "conf": 68,
+   "victoire": "Serré : Nul ou Atlanta",
+   "score_exact": "0-0 (18%) · 1-0 (15%)",
+   "double_chance": "1X 68%",
+   "corner": "N/D",
+   "over": "Under 2.5 75%",
+   "btts": "BTTS NON 65%",
+   "analyse": "2026-12-06 | Buts attendus Atlanta 0.9 - Deportivo Madryn 0.9 | 1/N/2 : 33/36/32% | base sur 15 et 14 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (7 confrontations) : Atlanta 2V · 3N · Deportivo Madryn 2V (scores : 1-1 x3, 1-0 x2, 1-4)  ||  Atlanta : repos 4 j  ||  Deportivo Madryn : repos 4 j",
+   "day": "2026-12-06",
+   "kickoff": "2026-12-06T22:00Z",
    "prio": 10
   },
   {
