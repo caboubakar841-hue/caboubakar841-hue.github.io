@@ -1,7 +1,7 @@
 {
- "date": "2026-12-06 21:26 UTC",
+ "date": "2026-12-06 21:35 UTC",
  "version": "V17",
- "ts": "2026-12-06T21:26:53.819704+00:00",
+ "ts": "2026-12-06T21:35:11.430824+00:00",
  "stats": {
   "n": 819,
   "n_avant": 436,
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:700~e:401879213\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 3 s"
+  "Durée du run : 14 s"
  ],
  "tickets": [
   {
@@ -2744,8 +2744,8 @@
    "day": "2026-12-06",
    "kickoff": "2026-12-06T20:00Z",
    "prio": 3,
-   "live_score": "2-4",
-   "minute": "64'"
+   "live_score": "4-4",
+   "minute": "72'"
   },
   {
    "league": "Serie A",
@@ -2765,7 +2765,7 @@
    "kickoff": "2026-12-06T19:45Z",
    "prio": 3,
    "live_score": "1-0",
-   "minute": "84'"
+   "minute": "90'+3'"
   },
   {
    "league": "Ligue 1",
@@ -2785,7 +2785,7 @@
    "kickoff": "2026-12-06T19:45Z",
    "prio": 3,
    "live_score": "0-0",
-   "minute": "84'"
+   "minute": "90'+2'"
   },
   {
    "league": "La Liga 2",
@@ -2805,7 +2805,7 @@
    "kickoff": "2026-12-06T20:00Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "70'"
+   "minute": "78'"
   },
   {
    "league": "Liga Portugal",
@@ -2845,7 +2845,7 @@
    "kickoff": "2026-12-06T20:30Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "31'"
+   "minute": "39'"
   },
   {
    "league": "Liga Bolivie",
@@ -2864,8 +2864,8 @@
    "day": "2026-12-06",
    "kickoff": "2026-12-06T20:00Z",
    "prio": 12,
-   "live_score": "2-0",
-   "minute": "69'"
+   "live_score": "3-0",
+   "minute": "77'"
   },
   {
    "league": "Liga Bolivie",
@@ -2885,7 +2885,7 @@
    "kickoff": "2026-12-06T20:00Z",
    "prio": 12,
    "live_score": "2-0",
-   "minute": "69'"
+   "minute": "78'"
   },
   {
    "league": "Liga Bolivie",
@@ -2905,7 +2905,27 @@
    "kickoff": "2026-12-06T20:00Z",
    "prio": 12,
    "live_score": "2-0",
-   "minute": "69'"
+   "minute": "78'"
+  },
+  {
+   "league": "Liga Equateur",
+   "home": "Barcelona SC",
+   "away": "Macará",
+   "status": "live",
+   "conf": 77,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "1-2 (9%) · 2-1 (8%)",
+   "double_chance": "12 77%",
+   "corner": "N/D",
+   "over": "Under 2.5 51%",
+   "btts": "BTTS OUI 51%",
+   "analyse": "2026-12-06 | Buts attendus Barcelona SC 1.3 - Macará 1.3 | 1/N/2 : 36/23/41% | base sur 13 et 13 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (8 confrontations) : Barcelona SC 3V · 1N · Macará 4V (scores : 5-3, 1-1, 2-1)  ||  Barcelona SC : repos 8 j | prochains : Independiente del Valle (Liga Equateur, 7 j)  ||  Macará : repos 8 j | prochains : Aucas (Liga Equateur, 7 j)",
+   "day": "2026-12-06",
+   "kickoff": "2026-12-06T21:30Z",
+   "prio": 12,
+   "live_score": "0-0",
+   "minute": "5'"
   },
   {
    "league": "Liga Chili",
@@ -2925,7 +2945,7 @@
    "kickoff": "2026-12-06T21:00Z",
    "prio": 12,
    "live_score": "0-0",
-   "minute": "26'"
+   "minute": "35'"
   },
   {
    "league": "Liga Chili",
@@ -2945,7 +2965,7 @@
    "kickoff": "2026-12-06T21:00Z",
    "prio": 12,
    "live_score": "1-0",
-   "minute": "26'"
+   "minute": "35'"
   },
   {
    "league": "Liga Chili",
@@ -2965,7 +2985,7 @@
    "kickoff": "2026-12-06T21:00Z",
    "prio": 12,
    "live_score": "0-0",
-   "minute": "25'"
+   "minute": "33'"
   },
   {
    "league": "Liga Argentina",
@@ -3038,24 +3058,6 @@
    "day": "2026-12-06",
    "kickoff": "2026-12-06T22:00Z",
    "prio": 10
-  },
-  {
-   "league": "Liga Equateur",
-   "home": "Barcelona SC",
-   "away": "Macará",
-   "status": "today",
-   "conf": 77,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "1-2 (9%) · 2-1 (8%)",
-   "double_chance": "12 77%",
-   "corner": "N/D",
-   "over": "Under 2.5 51%",
-   "btts": "BTTS OUI 51%",
-   "analyse": "2026-12-06 | Buts attendus Barcelona SC 1.3 - Macará 1.3 | 1/N/2 : 36/23/41% | base sur 13 et 13 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (8 confrontations) : Barcelona SC 3V · 1N · Macará 4V (scores : 5-3, 1-1, 2-1)  ||  Barcelona SC : repos 8 j | prochains : Independiente del Valle (Liga Equateur, 7 j)  ||  Macará : repos 8 j | prochains : Aucas (Liga Equateur, 7 j)",
-   "day": "2026-12-06",
-   "kickoff": "2026-12-06T21:30Z",
-   "prio": 12
   },
   {
    "league": "Liga Uruguay",
@@ -3683,6 +3685,24 @@
    "btts": "BTTS OUI 69%",
    "analyse": "2026-12-08 | Buts attendus Aston Villa 1.5 - Paris Saint-Germain 2.1 | 1/N/2 : 27/21/52% | base sur 14 et 13 matchs joues | modele Poisson, aucun aleatoire",
    "contexte": "⚠️ Coupe d'Europe : forces comparées via des coefficients de championnat estimés (moins fiable). Face-à-face (2 confrontations) : Aston Villa 1V · 0N · Paris Saint-Germain 1V (scores : 1-3, 3-2) - trop peu pour influer  ||  Aston Villa : 10e/20 (19 pts en 14 m.) | repos 3 j | prochains : Coventry City (Premier League, 5 j)  ||  Paris Saint-Germain : 1e/18 (32 pts en 13 m.) | repos 4 j | prochains : Paris FC (Ligue 1, 4 j), Saint-Pierre Milizac (Coupe de France, 11 j)",
+   "day": "2026-12-08",
+   "kickoff": "2026-12-08T20:00Z",
+   "prio": 0
+  },
+  {
+   "league": "Ligue des champions",
+   "home": "Barcelona",
+   "away": "Manchester City",
+   "status": "today",
+   "conf": 75,
+   "victoire": "Victoire Barcelona",
+   "score_exact": "3-1 (7%) · 4-1 (6%)",
+   "double_chance": "12 88%",
+   "corner": "N/D",
+   "over": "Over 2.5 89%",
+   "btts": "BTTS OUI 77%",
+   "analyse": "2026-12-08 | Buts attendus Barcelona 3.6 - Manchester City 1.6 | 1/N/2 : 75/12/12% | base sur 16 et 14 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "⚠️ Coupe d'Europe : forces comparées via des coefficients de championnat estimés (moins fiable). Barcelona : 1e/20 (45 pts en 16 m.) | repos 3 j | prochains : Málaga (La Liga, 4 j), Real Zaragoza (Coupe du Roi, 7 j), Real Sociedad (La Liga, 11 j)  ||  Manchester City : 2e/20 (27 pts en 14 m.) | repos 3 j | prochains : Chelsea (Premier League, 4 j), Bradford City (Coupe de la Ligue (ENG), 7 j), Hull City (Premier League, 11 j)",
    "day": "2026-12-08",
    "kickoff": "2026-12-08T20:00Z",
    "prio": 0
