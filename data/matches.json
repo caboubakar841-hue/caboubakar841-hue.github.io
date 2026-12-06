@@ -1,31 +1,31 @@
 {
- "date": "2026-12-06 21:35 UTC",
+ "date": "2026-12-06 21:43 UTC",
  "version": "V17",
- "ts": "2026-12-06T21:35:11.430824+00:00",
+ "ts": "2026-12-06T21:43:38.091626+00:00",
  "stats": {
-  "n": 819,
-  "n_avant": 436,
+  "n": 821,
+  "n_avant": 438,
   "dc": 76,
   "over": 58,
   "btts": 57,
   "score": 19,
   "1x2": 55,
-  "n_fav": 409,
+  "n_fav": 410,
   "serre": 75,
-  "n_serre": 410,
+  "n_serre": 411,
   "base_dom": 47,
   "n_euro": 21,
   "dc_euro": 81,
-  "n_ctx": 321,
-  "brier_ctx": 0.63,
-  "brier_base": 0.633,
-  "n_h2h": 291,
-  "brier_h2h": 0.632,
-  "brier_noh2h": 0.636
+  "n_ctx": 323,
+  "brier_ctx": 0.628,
+  "brier_base": 0.631,
+  "n_h2h": 293,
+  "brier_h2h": 0.63,
+  "brier_noh2h": 0.634
  },
  "diag": [
   "Compétitions suivies : 91 dont 15 découvertes automatiquement",
-  "Matchs trouvés aujourd'hui par compétition : bol.1 3, chi.1 3, usa.1 2, col.1 2, esp.1 1, esp.2 1, ita.1 1, fra.1 1, por.1 1, arg.1 1, uru.1 1, ecu.1 1",
+  "Matchs trouvés aujourd'hui par compétition : bol.1 3, chi.1 3, usa.1 2, col.1 2, esp.1 1, esp.2 1, por.1 1, arg.1 1, uru.1 1, ecu.1 1, arg.2 1, hon.1 1",
   "Matchs ignorés car illisibles : 0",
   "Matchs sans données masqués (remplacés par d'autres) : 54",
   "Matchs africains affichés (à venir / live) : 0",
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:700~e:401879213\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 14 s"
+  "Durée du run : 5 s"
  ],
  "tickets": [
   {
@@ -2745,47 +2745,7 @@
    "kickoff": "2026-12-06T20:00Z",
    "prio": 3,
    "live_score": "4-4",
-   "minute": "72'"
-  },
-  {
-   "league": "Serie A",
-   "home": "AC Milan",
-   "away": "Parma",
-   "status": "live",
-   "conf": 63,
-   "victoire": "Victoire AC Milan",
-   "score_exact": "2-1 (9%) · 3-1 (7%)",
-   "double_chance": "1X 82%",
-   "corner": "N/D",
-   "over": "Over 2.5 59%",
-   "btts": "BTTS OUI 52%",
-   "analyse": "2026-12-06 | Buts attendus AC Milan 2.3 - Parma 0.8 | 1/N/2 : 63/19/18% | base sur 13 et 12 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (4 confrontations) : AC Milan 1V · 1N · Parma 2V (scores : 1-2, 3-2, 2-2)  ||  AC Milan : 4e/20 (30 pts en 13 m.) | repos 6 j | match europeen proche : rotation possible | prochains : Sunderland (Ligue Europa, 4 j), Napoli (Serie A, 7 j), Como (Serie A, 13 j)  ||  Parma : 18e/20 (8 pts en 12 m.) | repos 8 j | prochains : Fiorentina (Serie A, 7 j), Sassuolo (Serie A, 13 j)",
-   "day": "2026-12-06",
-   "kickoff": "2026-12-06T19:45Z",
-   "prio": 3,
-   "live_score": "1-0",
-   "minute": "90'+3'"
-  },
-  {
-   "league": "Ligue 1",
-   "home": "Marseille",
-   "away": "Nice",
-   "status": "live",
-   "conf": 77,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "1-2 (8%) · 2-1 (8%)",
-   "double_chance": "12 77%",
-   "corner": "N/D",
-   "over": "Over 2.5 69%",
-   "btts": "BTTS OUI 69%",
-   "analyse": "2026-12-06 | Buts attendus Marseille 1.8 - Nice 1.8 | 1/N/2 : 38/23/39% | base sur 11 et 11 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (8 confrontations) : Marseille 3V · 2N · Nice 3V (scores : 3-0, 1-3, 0-1)  ||  Marseille : 9e/18 (18 pts en 11 m.) | repos 7 j | match europeen proche : rotation possible | prochains : Celta Vigo (Ligue Europa, 4 j), Lyon (Ligue 1, 7 j), Castanet (Coupe de France, 14 j)  ||  Nice : 8e/18 (19 pts en 11 m.) | repos 8 j | prochains : Lens (Ligue 1, 6 j), Toulouse (Coupe de France, 12 j)",
-   "day": "2026-12-06",
-   "kickoff": "2026-12-06T19:45Z",
-   "prio": 3,
-   "live_score": "0-0",
-   "minute": "90'+2'"
+   "minute": "81'"
   },
   {
    "league": "La Liga 2",
@@ -2805,7 +2765,7 @@
    "kickoff": "2026-12-06T20:00Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "78'"
+   "minute": "86'"
   },
   {
    "league": "Liga Portugal",
@@ -2825,7 +2785,7 @@
    "kickoff": "2026-12-06T20:30Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "HT"
+   "minute": "54'"
   },
   {
    "league": "MLS",
@@ -2845,7 +2805,7 @@
    "kickoff": "2026-12-06T20:30Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "39'"
+   "minute": "45'+3'"
   },
   {
    "league": "Liga Bolivie",
@@ -2865,7 +2825,7 @@
    "kickoff": "2026-12-06T20:00Z",
    "prio": 12,
    "live_score": "3-0",
-   "minute": "77'"
+   "minute": "86'"
   },
   {
    "league": "Liga Bolivie",
@@ -2885,7 +2845,7 @@
    "kickoff": "2026-12-06T20:00Z",
    "prio": 12,
    "live_score": "2-0",
-   "minute": "78'"
+   "minute": "85'"
   },
   {
    "league": "Liga Bolivie",
@@ -2905,7 +2865,7 @@
    "kickoff": "2026-12-06T20:00Z",
    "prio": 12,
    "live_score": "2-0",
-   "minute": "78'"
+   "minute": "86'"
   },
   {
    "league": "Liga Equateur",
@@ -2925,7 +2885,7 @@
    "kickoff": "2026-12-06T21:30Z",
    "prio": 12,
    "live_score": "0-0",
-   "minute": "5'"
+   "minute": "13'"
   },
   {
    "league": "Liga Chili",
@@ -2945,7 +2905,7 @@
    "kickoff": "2026-12-06T21:00Z",
    "prio": 12,
    "live_score": "0-0",
-   "minute": "35'"
+   "minute": "43'"
   },
   {
    "league": "Liga Chili",
@@ -2965,7 +2925,7 @@
    "kickoff": "2026-12-06T21:00Z",
    "prio": 12,
    "live_score": "1-0",
-   "minute": "35'"
+   "minute": "43'"
   },
   {
    "league": "Liga Chili",
@@ -2985,7 +2945,7 @@
    "kickoff": "2026-12-06T21:00Z",
    "prio": 12,
    "live_score": "0-0",
-   "minute": "33'"
+   "minute": "42'"
   },
   {
    "league": "Liga Argentina",
@@ -3706,6 +3666,46 @@
    "day": "2026-12-08",
    "kickoff": "2026-12-08T20:00Z",
    "prio": 0
+  },
+  {
+   "league": "Serie A",
+   "home": "AC Milan",
+   "away": "Parma",
+   "status": "finished",
+   "conf": 63,
+   "victoire": "Victoire AC Milan",
+   "score_exact": "2-1 (9%) · 3-1 (7%)",
+   "double_chance": "1X 82%",
+   "corner": "N/D",
+   "over": "Over 2.5 59%",
+   "btts": "BTTS OUI 52%",
+   "analyse": "Resultat 1-0 | 1X2 OK | DC OK | O/U RATE | BTTS RATE | Score RATE | pronostic fige avant match",
+   "contexte": "Face-à-face (4 confrontations) : AC Milan 1V · 1N · Parma 2V (scores : 1-2, 3-2, 2-2)  ||  AC Milan : 4e/20 (30 pts en 13 m.) | repos 6 j | match europeen proche : rotation possible | prochains : Sunderland (Ligue Europa, 4 j), Napoli (Serie A, 7 j), Como (Serie A, 13 j)  ||  Parma : 18e/20 (8 pts en 12 m.) | repos 8 j | prochains : Fiorentina (Serie A, 7 j), Sassuolo (Serie A, 13 j)",
+   "day": "2026-12-06",
+   "kickoff": "2026-12-06T19:45Z",
+   "prio": 3,
+   "live_score": "1-0",
+   "minute": "FT"
+  },
+  {
+   "league": "Ligue 1",
+   "home": "Marseille",
+   "away": "Nice",
+   "status": "finished",
+   "conf": 77,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "1-2 (8%) · 2-1 (8%)",
+   "double_chance": "12 77%",
+   "corner": "N/D",
+   "over": "Over 2.5 69%",
+   "btts": "BTTS OUI 69%",
+   "analyse": "Resultat 1-0 | 1X2 OK | DC OK | O/U RATE | BTTS RATE | Score RATE | pronostic fige avant match",
+   "contexte": "Face-à-face (8 confrontations) : Marseille 3V · 2N · Nice 3V (scores : 3-0, 1-3, 0-1)  ||  Marseille : 9e/18 (18 pts en 11 m.) | repos 7 j | match europeen proche : rotation possible | prochains : Celta Vigo (Ligue Europa, 4 j), Lyon (Ligue 1, 7 j), Castanet (Coupe de France, 14 j)  ||  Nice : 8e/18 (19 pts en 11 m.) | repos 8 j | prochains : Lens (Ligue 1, 6 j), Toulouse (Coupe de France, 12 j)",
+   "day": "2026-12-06",
+   "kickoff": "2026-12-06T19:45Z",
+   "prio": 3,
+   "live_score": "1-0",
+   "minute": "FT"
   },
   {
    "league": "Liga Equateur",
@@ -4465,46 +4465,6 @@
    "kickoff": "2026-12-06T14:00Z",
    "prio": 3,
    "live_score": "2-2",
-   "minute": "FT"
-  },
-  {
-   "league": "Serie B",
-   "home": "Cremonese",
-   "away": "Catanzaro",
-   "status": "finished",
-   "conf": 52,
-   "victoire": "Victoire Cremonese",
-   "score_exact": "2-1 (10%) · 3-1 (6%)",
-   "double_chance": "1X 82%",
-   "corner": "N/D",
-   "over": "Over 2.5 51%",
-   "btts": "BTTS OUI 56%",
-   "analyse": "Resultat 1-1 | 1X2 RATE | DC OK | O/U RATE | BTTS OK | Score RATE | pronostic fige avant match",
-   "contexte": "Face-à-face (6 confrontations) : Cremonese 3V · 3N · Catanzaro 0V (scores : 0-0 x2, 2-2, 4-1)  ||  Cremonese : 11e/20 (18 pts en 13 m.) | repos 4 j | prochains : Palermo (Serie B, 3 j), Carrarese (Serie B, 7 j), Hellas Verona (Serie B, 12 j)  ||  Catanzaro : 16e/20 (15 pts en 13 m.) | repos 6 j | prochains : Virtus Entella (Serie B, 3 j), Modena (Serie B, 7 j), Arezzo (Serie B, 14 j)",
-   "day": "2026-12-06",
-   "kickoff": "2026-12-06T14:00Z",
-   "prio": 9,
-   "live_score": "1-1",
-   "minute": "FT"
-  },
-  {
-   "league": "Serie B",
-   "home": "US Avellino",
-   "away": "Sudtirol",
-   "status": "finished",
-   "conf": 61,
-   "victoire": "Victoire US Avellino",
-   "score_exact": "1-0 (14%) · 2-0 (12%)",
-   "double_chance": "1X 84%",
-   "corner": "N/D",
-   "over": "Under 2.5 54%",
-   "btts": "BTTS NON 56%",
-   "analyse": "Resultat 1-1 | 1X2 RATE | DC OK | O/U OK | BTTS RATE | Score RATE | pronostic fige avant match",
-   "contexte": "Face-à-face (2 confrontations) : US Avellino 2V · 0N · Sudtirol 0V (scores : 1-0, 3-2) - trop peu pour influer  ||  US Avellino : 6e/20 (22 pts en 13 m.) | repos 6 j | prochains : Hellas Verona (Serie B, 3 j), Empoli (Serie B, 7 j), Carrarese (Serie B, 13 j)  ||  Sudtirol : 15e/20 (15 pts en 13 m.) | repos 7 j | prochains : Empoli (Serie B, 3 j), Hellas Verona (Serie B, 7 j), Vicenza (Serie B, 13 j)",
-   "day": "2026-12-06",
-   "kickoff": "2026-12-06T14:00Z",
-   "prio": 9,
-   "live_score": "1-1",
    "minute": "FT"
   }
  ]
