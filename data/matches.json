@@ -1,7 +1,7 @@
 {
- "date": "2026-12-06 16:34 UTC",
+ "date": "2026-12-06 16:42 UTC",
  "version": "V17",
- "ts": "2026-12-06T16:34:24.775511+00:00",
+ "ts": "2026-12-06T16:42:43.974327+00:00",
  "stats": {
   "n": 790,
   "n_avant": 407,
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:700~e:401879213\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 6 s"
+  "Durée du run : 5 s"
  ],
  "tickets": [
   {
@@ -2745,7 +2745,7 @@
    "kickoff": "2026-12-06T16:30Z",
    "prio": 3,
    "live_score": "0-0",
-   "minute": "4'"
+   "minute": "12'"
   },
   {
    "league": "La Liga",
@@ -2764,8 +2764,8 @@
    "day": "2026-12-06",
    "kickoff": "2026-12-06T15:15Z",
    "prio": 3,
-   "live_score": "1-0",
-   "minute": "57'"
+   "live_score": "1-1",
+   "minute": "65'"
   },
   {
    "league": "Bundesliga",
@@ -2785,7 +2785,7 @@
    "kickoff": "2026-12-06T16:30Z",
    "prio": 3,
    "live_score": "0-0",
-   "minute": "3'"
+   "minute": "12'"
   },
   {
    "league": "Ligue 1",
@@ -2804,8 +2804,8 @@
    "day": "2026-12-06",
    "kickoff": "2026-12-06T16:15Z",
    "prio": 3,
-   "live_score": "0-0",
-   "minute": "19'"
+   "live_score": "0-1",
+   "minute": "27'"
   },
   {
    "league": "La Liga 2",
@@ -2824,8 +2824,8 @@
    "day": "2026-12-06",
    "kickoff": "2026-12-06T15:15Z",
    "prio": 9,
-   "live_score": "0-0",
-   "minute": "61'"
+   "live_score": "1-0",
+   "minute": "70'"
   },
   {
    "league": "Serie B",
@@ -2844,8 +2844,8 @@
    "day": "2026-12-06",
    "kickoff": "2026-12-06T16:15Z",
    "prio": 9,
-   "live_score": "0-0",
-   "minute": "18'"
+   "live_score": "0-1",
+   "minute": "27'"
   },
   {
    "league": "Liga Portugal",
@@ -2865,7 +2865,7 @@
    "kickoff": "2026-12-06T15:30Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "HT"
+   "minute": "50'"
   },
   {
    "league": "Liga Portugal",
@@ -2885,7 +2885,7 @@
    "kickoff": "2026-12-06T15:30Z",
    "prio": 9,
    "live_score": "2-1",
-   "minute": "HT"
+   "minute": "50'"
   },
   {
    "league": "Super Lig",
@@ -2905,7 +2905,7 @@
    "kickoff": "2026-12-06T16:00Z",
    "prio": 9,
    "live_score": "2-0",
-   "minute": "34'"
+   "minute": "42'"
   },
   {
    "league": "Super League (GRE)",
@@ -2925,7 +2925,7 @@
    "kickoff": "2026-12-06T15:30Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "HT"
+   "minute": "48'"
   },
   {
    "league": "Super League (GRE)",
@@ -2945,7 +2945,7 @@
    "kickoff": "2026-12-06T16:00Z",
    "prio": 9,
    "live_score": "2-0",
-   "minute": "34'"
+   "minute": "42'"
   },
   {
    "league": "Bundesliga (AUT)",
@@ -2965,7 +2965,7 @@
    "kickoff": "2026-12-06T16:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "32'"
+   "minute": "40'"
   },
   {
    "league": "Superliga (DEN)",
@@ -2985,7 +2985,27 @@
    "kickoff": "2026-12-06T15:00Z",
    "prio": 9,
    "live_score": "1-2",
-   "minute": "78'"
+   "minute": "86'"
+  },
+  {
+   "league": "Russian Premier League",
+   "home": "Krasnodar",
+   "away": "Rubin Kazan",
+   "status": "live",
+   "conf": 74,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "2-1 (9%) · 1-2 (7%)",
+   "double_chance": "12 74%",
+   "corner": "N/D",
+   "over": "Over 2.5 52%",
+   "btts": "BTTS OUI 56%",
+   "analyse": "2026-12-06 | Buts attendus Krasnodar 1.4 - Rubin Kazan 1.4 | 1/N/2 : 42/26/32% | base sur 1 et 1 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "⚠️ Peu ou pas de données pour : Krasnodar, Rubin Kazan (estimation neutre, très incertaine). Face-à-face (7 confrontations) : Krasnodar 4V · 2N · Rubin Kazan 1V (scores : 1-1 x2, 2-0, 2-1)  ||  Krasnodar : repos 7 j  ||  Rubin Kazan : repos 8 j",
+   "day": "2026-12-06",
+   "kickoff": "2026-12-06T16:30Z",
+   "prio": 9,
+   "live_score": "0-0",
+   "minute": "4'"
   },
   {
    "league": "Norwegian Eliteserien",
@@ -3005,7 +3025,7 @@
    "kickoff": "2026-12-06T16:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "34'"
+   "minute": "42'"
   },
   {
    "league": "Norwegian Eliteserien",
@@ -3025,7 +3045,7 @@
    "kickoff": "2026-12-06T16:00Z",
    "prio": 9,
    "live_score": "2-0",
-   "minute": "34'"
+   "minute": "42'"
   },
   {
    "league": "Norwegian Eliteserien",
@@ -3045,7 +3065,7 @@
    "kickoff": "2026-12-06T16:00Z",
    "prio": 9,
    "live_score": "2-0",
-   "minute": "34'"
+   "minute": "42'"
   },
   {
    "league": "Dutch Keuken Kampioen Divisie",
@@ -3085,7 +3105,7 @@
    "kickoff": "2026-12-06T15:45Z",
    "prio": 10,
    "live_score": "0-0",
-   "minute": "45'+2'"
+   "minute": "HT"
   },
   {
    "league": "Liga Chili",
@@ -3105,7 +3125,7 @@
    "kickoff": "2026-12-06T15:00Z",
    "prio": 12,
    "live_score": "0-3",
-   "minute": "73'"
+   "minute": "81'"
   },
   {
    "league": "Serie A",
@@ -3429,24 +3449,6 @@
    "contexte": "Face-à-face (8 confrontations) : Vancouver Whitecaps 3V · 1N · San Jose Earthquakes 4V (scores : 1-2 x2, 0-1 x2, 2-0 x2)  ||  Vancouver Whitecaps : repos 9 j  ||  San Jose Earthquakes : repos 4 j",
    "day": "2026-12-06",
    "kickoff": "2026-12-06T23:30Z",
-   "prio": 9
-  },
-  {
-   "league": "Russian Premier League",
-   "home": "Krasnodar",
-   "away": "Rubin Kazan",
-   "status": "today",
-   "conf": 74,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "2-1 (9%) · 1-2 (7%)",
-   "double_chance": "12 74%",
-   "corner": "N/D",
-   "over": "Over 2.5 52%",
-   "btts": "BTTS OUI 56%",
-   "analyse": "2026-12-06 | Buts attendus Krasnodar 1.4 - Rubin Kazan 1.4 | 1/N/2 : 42/26/32% | base sur 1 et 1 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "⚠️ Peu ou pas de données pour : Krasnodar, Rubin Kazan (estimation neutre, très incertaine). Face-à-face (7 confrontations) : Krasnodar 4V · 2N · Rubin Kazan 1V (scores : 1-1 x2, 2-0, 2-1)  ||  Krasnodar : repos 7 j  ||  Rubin Kazan : repos 8 j",
-   "day": "2026-12-06",
-   "kickoff": "2026-12-06T16:30Z",
    "prio": 9
   },
   {
@@ -3825,6 +3827,24 @@
    "contexte": "Face-à-face (4 confrontations) : Burgos 1V · 3N · Cádiz 0V (scores : 1-1 x2, 2-2, 3-1)  ||  Burgos : 7e/22 (24 pts en 15 m.) | repos 4 j | prochains : Mallorca (La Liga 2, 6 j), Girona (La Liga 2, 12 j)  ||  Cádiz : 20e/22 (12 pts en 14 m.) | repos 5 j | prochains : CD Sabadell (La Liga 2, 5 j), Sporting Gijón (Coupe du Roi, 10 j), FC Andorra (La Liga 2, 13 j)",
    "day": "2026-12-07",
    "kickoff": "2026-12-07T15:15Z",
+   "prio": 9
+  },
+  {
+   "league": "Super Lig",
+   "home": "Kasimpasa",
+   "away": "Goztepe",
+   "status": "today",
+   "conf": 76,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "1-2 (9%) · 2-1 (8%)",
+   "double_chance": "12 76%",
+   "corner": "N/D",
+   "over": "Over 2.5 58%",
+   "btts": "BTTS OUI 60%",
+   "analyse": "2026-12-07 | Buts attendus Kasimpasa 1.7 - Goztepe 1.3 | 1/N/2 : 39/24/37% | base sur 11 et 12 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (4 confrontations) : Kasimpasa 0V · 1N · Goztepe 3V (scores : 0-5, 1-2, 0-2)  ||  Kasimpasa : 8e/18 (19 pts en 11 m.) | repos 10 j | prochains : Erzurum BB (Super Lig, 5 j), Fenerbahce (Super Lig, 11 j)  ||  Goztepe : 9e/18 (17 pts en 12 m.) | repos 7 j | prochains : Konyaspor (Super Lig, 6 j), Amed SFK (Super Lig, 11 j)",
+   "day": "2026-12-07",
+   "kickoff": "2026-12-07T17:00Z",
    "prio": 9
   },
   {
