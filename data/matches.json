@@ -1,10 +1,10 @@
 {
- "date": "2026-12-06 02:40 UTC",
+ "date": "2026-12-06 02:49 UTC",
  "version": "V17",
- "ts": "2026-12-06T02:40:53.201515+00:00",
+ "ts": "2026-12-06T02:49:09.663766+00:00",
  "stats": {
-  "n": 752,
-  "n_avant": 369,
+  "n": 753,
+  "n_avant": 370,
   "dc": 76,
   "over": 58,
   "btts": 57,
@@ -12,20 +12,20 @@
   "1x2": 55,
   "n_fav": 378,
   "serre": 75,
-  "n_serre": 374,
+  "n_serre": 375,
   "base_dom": 46,
   "n_euro": 21,
   "dc_euro": 81,
-  "n_ctx": 270,
+  "n_ctx": 271,
   "brier_ctx": 0.634,
   "brier_base": 0.639,
-  "n_h2h": 247,
+  "n_h2h": 248,
   "brier_h2h": 0.631,
   "brier_noh2h": 0.637
  },
  "diag": [
   "Compétitions suivies : 91 dont 15 découvertes automatiquement",
-  "Matchs trouvés aujourd'hui par compétition : esp.2 5, gre.1 5, nor.1 5, esp.1 4, ita.1 4, ita.2 4, ned.1 4, por.1 4, tur.1 4, den.1 4, usa.1 4, chi.1 4",
+  "Matchs trouvés aujourd'hui par compétition : esp.2 5, gre.1 5, nor.1 5, esp.1 4, ita.1 4, ita.2 4, ned.1 4, por.1 4, tur.1 4, den.1 4, chi.1 4, jpn.1 4",
   "Matchs ignorés car illisibles : 0",
   "Matchs sans données masqués (remplacés par d'autres) : 54",
   "Matchs africains affichés (à venir / live) : 0",
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:700~e:401879213\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 4 s"
+  "Durée du run : 8 s"
  ],
  "tickets": [
   {
@@ -2728,26 +2728,6 @@
  ],
  "matches": [
   {
-   "league": "MLS",
-   "home": "New England Revolution",
-   "away": "Columbus Crew",
-   "status": "live",
-   "conf": 79,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "1-2 (9%) · 2-1 (8%)",
-   "double_chance": "12 79%",
-   "corner": "N/D",
-   "over": "Over 2.5 59%",
-   "btts": "BTTS OUI 59%",
-   "analyse": "2026-12-06 | Buts attendus New England Revolution 1.5 - Columbus Crew 1.5 | 1/N/2 : 38/21/41% | base sur 17 et 16 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (8 confrontations) : New England Revolution 3V · 1N · Columbus Crew 4V (scores : 2-1 x2, 1-1, 1-2)  ||  New England Revolution : repos 3 j  ||  Columbus Crew : repos 8 j",
-   "day": "2026-12-06",
-   "kickoff": "2026-12-06T00:30Z",
-   "prio": 9,
-   "live_score": "2-1",
-   "minute": "90'+6'"
-  },
-  {
    "league": "Salvadoran Primera Division",
    "home": "CD FAS",
    "away": "Isidro Metapán",
@@ -2764,8 +2744,8 @@
    "day": "2026-12-06",
    "kickoff": "2026-12-06T02:00Z",
    "prio": 9,
-   "live_score": "0-0",
-   "minute": "39'"
+   "live_score": "1-0",
+   "minute": "45'+3'"
   },
   {
    "league": "Honduran Liga Nacional",
@@ -2785,7 +2765,27 @@
    "kickoff": "2026-12-06T01:00Z",
    "prio": 9,
    "live_score": "1-2",
-   "minute": "75'"
+   "minute": "83'"
+  },
+  {
+   "league": "Liga Colombia",
+   "home": "Deportivo Cali",
+   "away": "América de Cali",
+   "status": "live",
+   "conf": 69,
+   "victoire": "Serré : Nul ou Deportivo Cali",
+   "score_exact": "0-0 (14%) · 1-0 (13%)",
+   "double_chance": "1X 69%",
+   "corner": "N/D",
+   "over": "Under 2.5 68%",
+   "btts": "BTTS NON 60%",
+   "analyse": "2026-12-06 | Buts attendus Deportivo Cali 1.1 - América de Cali 0.9 | 1/N/2 : 37/32/31% | base sur 20 et 19 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (8 confrontations) : Deportivo Cali 2V · 3N · América de Cali 3V (scores : 1-0 x2, 0-2 x2, 0-0 x2)  ||  Deportivo Cali : repos 4 j  ||  América de Cali : repos 4 j",
+   "day": "2026-12-06",
+   "kickoff": "2026-12-06T00:00Z",
+   "prio": 12,
+   "live_score": "2-2",
+   "minute": "55'"
   },
   {
    "league": "A-League",
@@ -2805,7 +2805,7 @@
    "kickoff": "2026-12-06T02:00Z",
    "prio": 12,
    "live_score": "1-1",
-   "minute": "41'"
+   "minute": "HT"
   },
   {
    "league": "Serie A",
@@ -3526,6 +3526,26 @@
    "day": "2026-12-06",
    "kickoff": "2026-12-06T15:30Z",
    "prio": 9
+  },
+  {
+   "league": "MLS",
+   "home": "New England Revolution",
+   "away": "Columbus Crew",
+   "status": "finished",
+   "conf": 79,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "1-2 (9%) · 2-1 (8%)",
+   "double_chance": "12 79%",
+   "corner": "N/D",
+   "over": "Over 2.5 59%",
+   "btts": "BTTS OUI 59%",
+   "analyse": "Resultat 2-1 | 1X2 OK | DC OK | O/U OK | BTTS OK | Score OK | pronostic fige avant match",
+   "contexte": "Face-à-face (8 confrontations) : New England Revolution 3V · 1N · Columbus Crew 4V (scores : 2-1 x2, 1-1, 1-2)  ||  New England Revolution : repos 3 j  ||  Columbus Crew : repos 8 j",
+   "day": "2026-12-06",
+   "kickoff": "2026-12-06T00:30Z",
+   "prio": 9,
+   "live_score": "2-1",
+   "minute": "FT"
   },
   {
    "league": "Liga Colombia",
@@ -4305,26 +4325,6 @@
    "kickoff": "2026-12-05T17:30Z",
    "prio": 3,
    "live_score": "3-1",
-   "minute": "FT"
-  },
-  {
-   "league": "La Liga 2",
-   "home": "FC Andorra",
-   "away": "Real Oviedo",
-   "status": "finished",
-   "conf": 81,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "2-1 (9%) · 1-2 (8%)",
-   "double_chance": "12 81%",
-   "corner": "N/D",
-   "over": "Over 2.5 63%",
-   "btts": "BTTS OUI 62%",
-   "analyse": "Resultat 1-0 | 1X2 OK | DC OK | O/U RATE | BTTS RATE | Score RATE | pronostic fige avant match",
-   "contexte": "Face-à-face (4 confrontations) : FC Andorra 3V · 0N · Real Oviedo 1V (scores : 1-0 x2, 3-1, 0-3)  ||  FC Andorra : 21e/22 (8 pts en 14 m.) | repos 4 j | prochains : Mallorca (La Liga 2, 4 j), Eldense (La Liga 2, 9 j), Tenerife (Coupe du Roi, 11 j)  ||  Real Oviedo : 12e/22 (21 pts en 15 m.) | repos 5 j | prochains : Real Sociedad II (La Liga 2, 7 j)",
-   "day": "2026-12-05",
-   "kickoff": "2026-12-05T17:30Z",
-   "prio": 9,
-   "live_score": "1-0",
    "minute": "FT"
   }
  ]
