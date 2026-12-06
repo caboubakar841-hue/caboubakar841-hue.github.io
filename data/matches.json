@@ -1,7 +1,7 @@
 {
- "date": "2026-12-06 13:14 UTC",
+ "date": "2026-12-06 13:22 UTC",
  "version": "V17",
- "ts": "2026-12-06T13:14:14.320193+00:00",
+ "ts": "2026-12-06T13:22:32.860054+00:00",
  "stats": {
   "n": 763,
   "n_avant": 380,
@@ -25,7 +25,7 @@
  },
  "diag": [
   "Compétitions suivies : 91 dont 15 découvertes automatiquement",
-  "Matchs trouvés aujourd'hui par compétition : esp.2 5, gre.1 5, nor.1 5, esp.1 4, ita.1 4, ita.2 4, por.1 4, den.1 4, chi.1 4, eng.fa 4, ned.2 4, eng.1 3",
+  "Matchs trouvés aujourd'hui par compétition : esp.2 5, gre.1 5, nor.1 5, esp.1 4, ita.1 4, ita.2 4, ned.1 4, por.1 4, den.1 4, chi.1 4, eng.fa 4, ned.2 4",
   "Matchs ignorés car illisibles : 0",
   "Matchs sans données masqués (remplacés par d'autres) : 54",
   "Matchs africains affichés (à venir / live) : 0",
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:700~e:401879213\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 4 s"
+  "Durée du run : 5 s"
  ],
  "tickets": [
   {
@@ -2745,7 +2745,7 @@
    "kickoff": "2026-12-06T13:00Z",
    "prio": 3,
    "live_score": "1-0",
-   "minute": "13'"
+   "minute": "21'"
   },
   {
    "league": "Serie A",
@@ -2764,8 +2764,8 @@
    "day": "2026-12-06",
    "kickoff": "2026-12-06T11:30Z",
    "prio": 3,
-   "live_score": "2-1",
-   "minute": "85'"
+   "live_score": "2-2",
+   "minute": "90'+3'"
   },
   {
    "league": "Championship",
@@ -2785,7 +2785,7 @@
    "kickoff": "2026-12-06T12:00Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "53'"
+   "minute": "61'"
   },
   {
    "league": "La Liga 2",
@@ -2805,7 +2805,7 @@
    "kickoff": "2026-12-06T13:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "12'"
+   "minute": "21'"
   },
   {
    "league": "2. Bundesliga",
@@ -2825,7 +2825,7 @@
    "kickoff": "2026-12-06T12:30Z",
    "prio": 9,
    "live_score": "0-1",
-   "minute": "44'"
+   "minute": "HT"
   },
   {
    "league": "2. Bundesliga",
@@ -2845,7 +2845,7 @@
    "kickoff": "2026-12-06T12:30Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "44'"
+   "minute": "HT"
   },
   {
    "league": "2. Bundesliga",
@@ -2865,7 +2865,27 @@
    "kickoff": "2026-12-06T12:30Z",
    "prio": 9,
    "live_score": "0-2",
-   "minute": "44'"
+   "minute": "HT"
+  },
+  {
+   "league": "Eredivisie",
+   "home": "Heerenveen",
+   "away": "SC Cambuur",
+   "status": "live",
+   "conf": 80,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "2-1 (8%) · 1-2 (7%)",
+   "double_chance": "12 80%",
+   "corner": "N/D",
+   "over": "Over 2.5 77%",
+   "btts": "BTTS OUI 75%",
+   "analyse": "2026-12-06 | Buts attendus Heerenveen 2.2 - SC Cambuur 1.9 | 1/N/2 : 46/20/34% | base sur 11 et 12 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (2 confrontations) : Heerenveen 2V · 0N · SC Cambuur 0V (scores : 2-1 x2) - trop peu pour influer  ||  Heerenveen : 4e/18 (23 pts en 11 m.) | repos 7 j | prochains : Go Ahead Eagles (Eredivisie, 6 j), FC Utrecht (Eredivisie, 13 j)  ||  SC Cambuur : 7e/18 (19 pts en 12 m.) | repos 8 j | prochains : Ajax Amsterdam (Eredivisie, 7 j), FC Groningen (Eredivisie, 14 j)",
+   "day": "2026-12-06",
+   "kickoff": "2026-12-06T11:15Z",
+   "prio": 9,
+   "live_score": "2-1",
+   "minute": "90'+1'"
   },
   {
    "league": "Super Lig",
@@ -2884,8 +2904,8 @@
    "day": "2026-12-06",
    "kickoff": "2026-12-06T13:00Z",
    "prio": 9,
-   "live_score": "0-0",
-   "minute": "14'"
+   "live_score": "1-0",
+   "minute": "23'"
   },
   {
    "league": "Super Lig",
@@ -2905,7 +2925,7 @@
    "kickoff": "2026-12-06T13:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "15'"
+   "minute": "23'"
   },
   {
    "league": "Super League (GRE)",
@@ -2925,7 +2945,7 @@
    "kickoff": "2026-12-06T13:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "12'"
+   "minute": "20'"
   },
   {
    "league": "Superliga (DEN)",
@@ -2944,8 +2964,8 @@
    "day": "2026-12-06",
    "kickoff": "2026-12-06T13:00Z",
    "prio": 9,
-   "live_score": "0-1",
-   "minute": "12'"
+   "live_score": "1-1",
+   "minute": "21'"
   },
   {
    "league": "Superliga (DEN)",
@@ -2965,7 +2985,7 @@
    "kickoff": "2026-12-06T13:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "14'"
+   "minute": "23'"
   },
   {
    "league": "Russian Premier League",
@@ -2984,8 +3004,8 @@
    "day": "2026-12-06",
    "kickoff": "2026-12-06T11:30Z",
    "prio": 9,
-   "live_score": "1-2",
-   "minute": "81'"
+   "live_score": "2-2",
+   "minute": "89'"
   },
   {
    "league": "Indian Super League",
@@ -3004,8 +3024,8 @@
    "day": "2026-12-06",
    "kickoff": "2026-12-06T11:30Z",
    "prio": 9,
-   "live_score": "2-1",
-   "minute": "85'"
+   "live_score": "3-1",
+   "minute": "90'+3'"
   },
   {
    "league": "Premier League",
