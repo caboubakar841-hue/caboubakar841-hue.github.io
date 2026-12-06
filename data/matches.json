@@ -1,7 +1,7 @@
 {
- "date": "2026-12-06 21:18 UTC",
+ "date": "2026-12-06 21:26 UTC",
  "version": "V17",
- "ts": "2026-12-06T21:18:33.315453+00:00",
+ "ts": "2026-12-06T21:26:53.819704+00:00",
  "stats": {
   "n": 819,
   "n_avant": 436,
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:700~e:401879213\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 7 s"
+  "Durée du run : 3 s"
  ],
  "tickets": [
   {
@@ -2745,7 +2745,7 @@
    "kickoff": "2026-12-06T20:00Z",
    "prio": 3,
    "live_score": "2-4",
-   "minute": "55'"
+   "minute": "64'"
   },
   {
    "league": "Serie A",
@@ -2764,8 +2764,8 @@
    "day": "2026-12-06",
    "kickoff": "2026-12-06T19:45Z",
    "prio": 3,
-   "live_score": "0-0",
-   "minute": "76'"
+   "live_score": "1-0",
+   "minute": "84'"
   },
   {
    "league": "Ligue 1",
@@ -2785,7 +2785,7 @@
    "kickoff": "2026-12-06T19:45Z",
    "prio": 3,
    "live_score": "0-0",
-   "minute": "76'"
+   "minute": "84'"
   },
   {
    "league": "La Liga 2",
@@ -2805,7 +2805,7 @@
    "kickoff": "2026-12-06T20:00Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "61'"
+   "minute": "70'"
   },
   {
    "league": "Liga Portugal",
@@ -2825,7 +2825,7 @@
    "kickoff": "2026-12-06T20:30Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "45'+4'"
+   "minute": "HT"
   },
   {
    "league": "MLS",
@@ -2845,7 +2845,7 @@
    "kickoff": "2026-12-06T20:30Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "23'"
+   "minute": "31'"
   },
   {
    "league": "Liga Bolivie",
@@ -2864,8 +2864,8 @@
    "day": "2026-12-06",
    "kickoff": "2026-12-06T20:00Z",
    "prio": 12,
-   "live_score": "1-0",
-   "minute": "60'"
+   "live_score": "2-0",
+   "minute": "69'"
   },
   {
    "league": "Liga Bolivie",
@@ -2884,8 +2884,8 @@
    "day": "2026-12-06",
    "kickoff": "2026-12-06T20:00Z",
    "prio": 12,
-   "live_score": "1-0",
-   "minute": "60'"
+   "live_score": "2-0",
+   "minute": "69'"
   },
   {
    "league": "Liga Bolivie",
@@ -2905,7 +2905,7 @@
    "kickoff": "2026-12-06T20:00Z",
    "prio": 12,
    "live_score": "2-0",
-   "minute": "62'"
+   "minute": "69'"
   },
   {
    "league": "Liga Chili",
@@ -2925,7 +2925,7 @@
    "kickoff": "2026-12-06T21:00Z",
    "prio": 12,
    "live_score": "0-0",
-   "minute": "18'"
+   "minute": "26'"
   },
   {
    "league": "Liga Chili",
@@ -2944,8 +2944,8 @@
    "day": "2026-12-06",
    "kickoff": "2026-12-06T21:00Z",
    "prio": 12,
-   "live_score": "0-0",
-   "minute": "18'"
+   "live_score": "1-0",
+   "minute": "26'"
   },
   {
    "league": "Liga Chili",
@@ -2965,7 +2965,7 @@
    "kickoff": "2026-12-06T21:00Z",
    "prio": 12,
    "live_score": "0-0",
-   "minute": "16'"
+   "minute": "25'"
   },
   {
    "league": "Liga Argentina",
