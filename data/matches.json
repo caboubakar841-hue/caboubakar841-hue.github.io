@@ -1,31 +1,31 @@
 {
- "date": "2026-12-06 17:07 UTC",
+ "date": "2026-12-06 17:15 UTC",
  "version": "V17",
- "ts": "2026-12-06T17:07:41.007959+00:00",
+ "ts": "2026-12-06T17:15:58.994345+00:00",
  "stats": {
-  "n": 792,
-  "n_avant": 409,
+  "n": 794,
+  "n_avant": 411,
   "dc": 77,
   "over": 58,
   "btts": 57,
   "score": 19,
   "1x2": 54,
-  "n_fav": 394,
+  "n_fav": 396,
   "serre": 75,
   "n_serre": 398,
   "base_dom": 46,
   "n_euro": 21,
   "dc_euro": 81,
-  "n_ctx": 300,
+  "n_ctx": 302,
   "brier_ctx": 0.635,
-  "brier_base": 0.641,
-  "n_h2h": 273,
+  "brier_base": 0.64,
+  "n_h2h": 275,
   "brier_h2h": 0.633,
-  "brier_noh2h": 0.64
+  "brier_noh2h": 0.639
  },
  "diag": [
   "Compétitions suivies : 91 dont 15 découvertes automatiquement",
-  "Matchs trouvés aujourd'hui par compétition : esp.2 4, por.1 4, nor.1 4, esp.1 3, gre.1 3, usa.1 3, bol.1 3, ecu.1 3, chi.1 3, ita.1 2, ita.2 2, fra.1 2",
+  "Matchs trouvés aujourd'hui par compétition : por.1 4, nor.1 4, esp.2 3, gre.1 3, usa.1 3, bol.1 3, ecu.1 3, chi.1 3, esp.1 2, ita.1 2, ita.2 2, fra.1 2",
   "Matchs ignorés car illisibles : 0",
   "Matchs sans données masqués (remplacés par d'autres) : 54",
   "Matchs africains affichés (à venir / live) : 0",
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:700~e:401879213\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 4 s"
+  "Durée du run : 7 s"
  ],
  "tickets": [
   {
@@ -2744,28 +2744,8 @@
    "day": "2026-12-06",
    "kickoff": "2026-12-06T16:30Z",
    "prio": 3,
-   "live_score": "0-0",
-   "minute": "37'"
-  },
-  {
-   "league": "La Liga",
-   "home": "Athletic Club",
-   "away": "Real Madrid",
-   "status": "live",
-   "conf": 56,
-   "victoire": "Victoire Real Madrid",
-   "score_exact": "1-2 (11%) · 1-3 (6%)",
-   "double_chance": "12 78%",
-   "corner": "N/D",
-   "over": "Over 2.5 50%",
-   "btts": "BTTS OUI 51%",
-   "analyse": "2026-12-06 | Buts attendus Athletic Club 1.1 - Real Madrid 1.5 | 1/N/2 : 23/22/56% | base sur 12 et 14 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (8 confrontations) : Athletic Club 1V · 1N · Real Madrid 6V (scores : 0-2 x3, 1-1, 2-1)  ||  Athletic Club : 7e/20 (19 pts en 12 m.) | repos 5 j | prochains : Rayo Vallecano (La Liga, 3 j), Deportivo (La Liga, 7 j), Granada (Coupe du Roi, 11 j)  ||  Real Madrid : 2e/20 (33 pts en 14 m.) | repos 4 j | match europeen proche : rotation possible | prochains : Arsenal (Ligue des champions, 3 j), Osasuna (La Liga, 7 j), Real Ávila (Coupe du Roi, 11 j)",
-   "day": "2026-12-06",
-   "kickoff": "2026-12-06T15:15Z",
-   "prio": 3,
-   "live_score": "1-1",
-   "minute": "90'"
+   "live_score": "1-0",
+   "minute": "45'+1'"
   },
   {
    "league": "Serie A",
@@ -2785,7 +2765,7 @@
    "kickoff": "2026-12-06T17:00Z",
    "prio": 3,
    "live_score": "0-0",
-   "minute": "6'"
+   "minute": "15'"
   },
   {
    "league": "Bundesliga",
@@ -2804,8 +2784,8 @@
    "day": "2026-12-06",
    "kickoff": "2026-12-06T16:30Z",
    "prio": 3,
-   "live_score": "2-0",
-   "minute": "37'"
+   "live_score": "3-0",
+   "minute": "45'"
   },
   {
    "league": "Ligue 1",
@@ -2826,26 +2806,6 @@
    "prio": 3,
    "live_score": "2-1",
    "minute": "HT"
-  },
-  {
-   "league": "La Liga 2",
-   "home": "Castellón",
-   "away": "Almería",
-   "status": "live",
-   "conf": 55,
-   "victoire": "Victoire Castellón",
-   "score_exact": "1-0 (18%) · 2-0 (13%)",
-   "double_chance": "1X 80%",
-   "corner": "N/D",
-   "over": "Under 2.5 65%",
-   "btts": "BTTS NON 64%",
-   "analyse": "2026-12-06 | Buts attendus Castellón 1.4 - Almería 0.6 | 1/N/2 : 55/25/20% | base sur 14 et 15 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (6 confrontations) : Castellón 3V · 1N · Almería 2V (scores : 5-2, 4-1, 0-1)  ||  Castellón : 2e/22 (31 pts en 14 m.) | repos 4 j | prochains : Eibar (La Liga 2, 3 j), Córdoba (La Liga 2, 7 j), Albacete (Coupe du Roi, 10 j)  ||  Almería : 1e/22 (35 pts en 15 m.) | repos 4 j | prochains : Albacete (La Liga 2, 5 j), Real Valladolid (La Liga 2, 13 j)",
-   "day": "2026-12-06",
-   "kickoff": "2026-12-06T15:15Z",
-   "prio": 9,
-   "live_score": "2-0",
-   "minute": "90'+4'"
   },
   {
    "league": "Serie B",
@@ -2885,7 +2845,7 @@
    "kickoff": "2026-12-06T15:30Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "75'"
+   "minute": "83'"
   },
   {
    "league": "Liga Portugal",
@@ -2904,8 +2864,8 @@
    "day": "2026-12-06",
    "kickoff": "2026-12-06T15:30Z",
    "prio": 9,
-   "live_score": "2-1",
-   "minute": "75'"
+   "live_score": "2-2",
+   "minute": "83'"
   },
   {
    "league": "Super Lig",
@@ -2925,7 +2885,7 @@
    "kickoff": "2026-12-06T16:00Z",
    "prio": 9,
    "live_score": "2-0",
-   "minute": "49'"
+   "minute": "57'"
   },
   {
    "league": "Super League (GRE)",
@@ -2945,7 +2905,7 @@
    "kickoff": "2026-12-06T15:30Z",
    "prio": 9,
    "live_score": "2-0",
-   "minute": "73'"
+   "minute": "81'"
   },
   {
    "league": "Super League (GRE)",
@@ -2965,7 +2925,7 @@
    "kickoff": "2026-12-06T16:00Z",
    "prio": 9,
    "live_score": "2-0",
-   "minute": "49'"
+   "minute": "57'"
   },
   {
    "league": "Bundesliga (AUT)",
@@ -2985,7 +2945,7 @@
    "kickoff": "2026-12-06T16:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "49'"
+   "minute": "57'"
   },
   {
    "league": "Superliga (DEN)",
@@ -3001,6 +2961,26 @@
    "btts": "BTTS OUI 56%",
    "analyse": "2026-12-06 | Buts attendus AC Horsens 1.4 - F.C. København 1.4 | 1/N/2 : 37/22/40% | base sur 12 et 13 matchs joues | modele Poisson, aucun aleatoire",
    "contexte": "Face-à-face (3 confrontations) : AC Horsens 1V · 0N · F.C. København 2V (scores : 1-0, 1-4, 0-2)  ||  AC Horsens : 7e/12 (15 pts en 12 m.) | repos 7 j  ||  F.C. København : 2e/12 (24 pts en 13 m.) | repos 7 j | match europeen proche : rotation possible | prochains : FC Lugano (Conference League, 4 j), Universitatea Craiova (Conference League, 11 j)",
+   "day": "2026-12-06",
+   "kickoff": "2026-12-06T17:00Z",
+   "prio": 9,
+   "live_score": "0-0",
+   "minute": "13'"
+  },
+  {
+   "league": "MLS",
+   "home": "Charlotte FC",
+   "away": "FC Cincinnati",
+   "status": "live",
+   "conf": 54,
+   "victoire": "Victoire Charlotte FC",
+   "score_exact": "2-1 (8%) · 3-1 (7%)",
+   "double_chance": "1X 82%",
+   "corner": "N/D",
+   "over": "Over 2.5 67%",
+   "btts": "BTTS OUI 68%",
+   "analyse": "2026-12-06 | Buts attendus Charlotte FC 2.3 - FC Cincinnati 1.3 | 1/N/2 : 54/28/18% | base sur 15 et 16 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (8 confrontations) : Charlotte FC 3V · 4N · FC Cincinnati 1V (scores : 2-2 x2, 0-3, 1-1)  ||  Charlotte FC : repos 8 j  ||  FC Cincinnati : repos 8 j",
    "day": "2026-12-06",
    "kickoff": "2026-12-06T17:00Z",
    "prio": 9,
@@ -3025,7 +3005,7 @@
    "kickoff": "2026-12-06T17:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "6'"
+   "minute": "14'"
   },
   {
    "league": "Russian Premier League",
@@ -3044,8 +3024,8 @@
    "day": "2026-12-06",
    "kickoff": "2026-12-06T16:30Z",
    "prio": 9,
-   "live_score": "2-0",
-   "minute": "29'"
+   "live_score": "1-0",
+   "minute": "37'"
   },
   {
    "league": "Norwegian Eliteserien",
@@ -3064,8 +3044,8 @@
    "day": "2026-12-06",
    "kickoff": "2026-12-06T16:00Z",
    "prio": 9,
-   "live_score": "0-0",
-   "minute": "49'"
+   "live_score": "1-0",
+   "minute": "58'"
   },
   {
    "league": "Norwegian Eliteserien",
@@ -3085,7 +3065,7 @@
    "kickoff": "2026-12-06T16:00Z",
    "prio": 9,
    "live_score": "2-0",
-   "minute": "49'"
+   "minute": "58'"
   },
   {
    "league": "Norwegian Eliteserien",
@@ -3105,7 +3085,7 @@
    "kickoff": "2026-12-06T16:00Z",
    "prio": 9,
    "live_score": "2-0",
-   "minute": "49'"
+   "minute": "57'"
   },
   {
    "league": "Dutch Keuken Kampioen Divisie",
@@ -3124,8 +3104,8 @@
    "day": "2026-12-06",
    "kickoff": "2026-12-06T15:45Z",
    "prio": 10,
-   "live_score": "0-2",
-   "minute": "66'"
+   "live_score": "1-2",
+   "minute": "74'"
   },
   {
    "league": "Dutch Keuken Kampioen Divisie",
@@ -3145,7 +3125,7 @@
    "kickoff": "2026-12-06T15:45Z",
    "prio": 10,
    "live_score": "0-1",
-   "minute": "63'"
+   "minute": "71'"
   },
   {
    "league": "La Liga",
@@ -3218,24 +3198,6 @@
    "day": "2026-12-06",
    "kickoff": "2026-12-06T20:00Z",
    "prio": 3
-  },
-  {
-   "league": "MLS",
-   "home": "Charlotte FC",
-   "away": "FC Cincinnati",
-   "status": "today",
-   "conf": 54,
-   "victoire": "Victoire Charlotte FC",
-   "score_exact": "2-1 (8%) · 3-1 (7%)",
-   "double_chance": "1X 82%",
-   "corner": "N/D",
-   "over": "Over 2.5 67%",
-   "btts": "BTTS OUI 68%",
-   "analyse": "2026-12-06 | Buts attendus Charlotte FC 2.3 - FC Cincinnati 1.3 | 1/N/2 : 54/28/18% | base sur 15 et 16 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (8 confrontations) : Charlotte FC 3V · 4N · FC Cincinnati 1V (scores : 2-2 x2, 0-3, 1-1)  ||  Charlotte FC : repos 8 j  ||  FC Cincinnati : repos 8 j",
-   "day": "2026-12-06",
-   "kickoff": "2026-12-06T17:00Z",
-   "prio": 9
   },
   {
    "league": "La Liga 2",
@@ -3866,6 +3828,64 @@
    "day": "2026-12-07",
    "kickoff": "2026-12-07T18:00Z",
    "prio": 9
+  },
+  {
+   "league": "Ligue 2",
+   "home": "Rodez Aveyron",
+   "away": "Stade de Reims",
+   "status": "today",
+   "conf": 59,
+   "victoire": "Victoire Stade de Reims",
+   "score_exact": "1-2 (10%) · 1-3 (7%)",
+   "double_chance": "12 80%",
+   "corner": "N/D",
+   "over": "Over 2.5 65%",
+   "btts": "BTTS OUI 62%",
+   "analyse": "2026-12-07 | Buts attendus Rodez Aveyron 1.2 - Stade de Reims 2.1 | 1/N/2 : 21/20/59% | base sur 10 et 11 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (2 confrontations) : Rodez Aveyron 1V · 1N · Stade de Reims 0V (scores : 2-2, 2-1) - trop peu pour influer  ||  Rodez Aveyron : 15e/18 (10 pts en 10 m.) | repos 17 j | prochains : Boulogne (Ligue 2, 4 j)  ||  Stade de Reims : 3e/18 (19 pts en 11 m.) | repos 9 j | prochains : Metz (Ligue 2, 5 j), Rouen (Coupe de France, 12 j)",
+   "day": "2026-12-07",
+   "kickoff": "2026-12-07T19:45Z",
+   "prio": 9
+  },
+  {
+   "league": "La Liga",
+   "home": "Athletic Club",
+   "away": "Real Madrid",
+   "status": "finished",
+   "conf": 56,
+   "victoire": "Victoire Real Madrid",
+   "score_exact": "1-2 (11%) · 1-3 (6%)",
+   "double_chance": "12 78%",
+   "corner": "N/D",
+   "over": "Over 2.5 50%",
+   "btts": "BTTS OUI 51%",
+   "analyse": "Resultat 1-1 | 1X2 RATE | DC RATE | O/U RATE | BTTS OK | Score RATE | pronostic fige avant match",
+   "contexte": "Face-à-face (8 confrontations) : Athletic Club 1V · 1N · Real Madrid 6V (scores : 0-2 x3, 1-1, 2-1)  ||  Athletic Club : 7e/20 (19 pts en 12 m.) | repos 5 j | prochains : Rayo Vallecano (La Liga, 3 j), Deportivo (La Liga, 7 j), Granada (Coupe du Roi, 11 j)  ||  Real Madrid : 2e/20 (33 pts en 14 m.) | repos 4 j | match europeen proche : rotation possible | prochains : Arsenal (Ligue des champions, 3 j), Osasuna (La Liga, 7 j), Real Ávila (Coupe du Roi, 11 j)",
+   "day": "2026-12-06",
+   "kickoff": "2026-12-06T15:15Z",
+   "prio": 3,
+   "live_score": "1-1",
+   "minute": "FT"
+  },
+  {
+   "league": "La Liga 2",
+   "home": "Castellón",
+   "away": "Almería",
+   "status": "finished",
+   "conf": 55,
+   "victoire": "Victoire Castellón",
+   "score_exact": "1-0 (18%) · 2-0 (13%)",
+   "double_chance": "1X 80%",
+   "corner": "N/D",
+   "over": "Under 2.5 65%",
+   "btts": "BTTS NON 64%",
+   "analyse": "Resultat 2-0 | 1X2 OK | DC OK | O/U OK | BTTS OK | Score OK | pronostic fige avant match",
+   "contexte": "Face-à-face (6 confrontations) : Castellón 3V · 1N · Almería 2V (scores : 5-2, 4-1, 0-1)  ||  Castellón : 2e/22 (31 pts en 14 m.) | repos 4 j | prochains : Eibar (La Liga 2, 3 j), Córdoba (La Liga 2, 7 j), Albacete (Coupe du Roi, 10 j)  ||  Almería : 1e/22 (35 pts en 15 m.) | repos 4 j | prochains : Albacete (La Liga 2, 5 j), Real Valladolid (La Liga 2, 13 j)",
+   "day": "2026-12-06",
+   "kickoff": "2026-12-06T15:15Z",
+   "prio": 9,
+   "live_score": "2-0",
+   "minute": "FT"
   },
   {
    "league": "Superliga (DEN)",
@@ -4625,46 +4645,6 @@
    "kickoff": "2026-12-06T07:00Z",
    "prio": 12,
    "live_score": "1-1",
-   "minute": "FT"
-  },
-  {
-   "league": "J1 League",
-   "home": "Gamba Osaka",
-   "away": "Yokohama F. Marinos",
-   "status": "finished",
-   "conf": 80,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "0-1 (15%) · 1-0 (11%)",
-   "double_chance": "12 80%",
-   "corner": "N/D",
-   "over": "Under 2.5 57%",
-   "btts": "BTTS NON 57%",
-   "analyse": "Resultat 0-0 | 1X2 RATE | DC RATE | O/U OK | BTTS OK | Score RATE | pronostic fige avant match",
-   "contexte": "Face-à-face (8 confrontations) : Gamba Osaka 3V · 0N · Yokohama F. Marinos 5V (scores : 0-2 x3, 1-2 x2, 2-0)  ||  Gamba Osaka : repos 4 j | prochains : Tokyo Verdy 1969 (J1 League, 6 j), Kashiwa Reysol (J1 League, 10 j), Machida Zelvia (J1 League, 13 j)  ||  Yokohama F. Marinos : repos 7 j | prochains : V-Varen Nagasaki (J1 League, 7 j), Vissel Kobe (J1 League, 13 j)",
-   "day": "2026-12-06",
-   "kickoff": "2026-12-06T06:00Z",
-   "prio": 12,
-   "live_score": "0-0",
-   "minute": "FT"
-  },
-  {
-   "league": "A-League",
-   "home": "Sydney FC",
-   "away": "Melbourne Victory",
-   "status": "finished",
-   "conf": 50,
-   "victoire": "Victoire Sydney FC",
-   "score_exact": "1-0 (14%) · 2-0 (11%)",
-   "double_chance": "1X 76%",
-   "corner": "N/D",
-   "over": "Under 2.5 60%",
-   "btts": "BTTS NON 58%",
-   "analyse": "Resultat 2-2 | 1X2 RATE | DC OK | O/U RATE | BTTS RATE | Score RATE | pronostic fige avant match",
-   "contexte": "Face-à-face (8 confrontations) : Sydney FC 3V · 2N · Melbourne Victory 3V (scores : 3-0 x2, 0-3, 1-1)  ||  Sydney FC : repos 15 j | prochains : Auckland FC (A-League, 6 j), Perth Glory FC (A-League, 12 j)  ||  Melbourne Victory : repos 4 j | prochains : Newcastle Jets (A-League, 6 j), Melbourne City FC (A-League, 13 j)",
-   "day": "2026-12-06",
-   "kickoff": "2026-12-06T06:00Z",
-   "prio": 12,
-   "live_score": "2-2",
    "minute": "FT"
   }
  ]
