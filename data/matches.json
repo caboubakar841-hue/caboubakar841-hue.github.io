@@ -1,26 +1,26 @@
 {
- "date": "2026-12-06 03:30 UTC",
+ "date": "2026-12-06 03:39 UTC",
  "version": "V17",
- "ts": "2026-12-06T03:30:53.290587+00:00",
+ "ts": "2026-12-06T03:39:11.225798+00:00",
  "stats": {
-  "n": 753,
-  "n_avant": 370,
-  "dc": 76,
+  "n": 754,
+  "n_avant": 371,
+  "dc": 77,
   "over": 58,
   "btts": 57,
   "score": 19,
   "1x2": 55,
   "n_fav": 378,
   "serre": 75,
-  "n_serre": 375,
+  "n_serre": 376,
   "base_dom": 46,
   "n_euro": 21,
   "dc_euro": 81,
-  "n_ctx": 271,
+  "n_ctx": 272,
   "brier_ctx": 0.634,
-  "brier_base": 0.639,
-  "n_h2h": 248,
-  "brier_h2h": 0.631,
+  "brier_base": 0.64,
+  "n_h2h": 249,
+  "brier_h2h": 0.632,
   "brier_noh2h": 0.637
  },
  "diag": [
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:700~e:401879213\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 4 s"
+  "Durée du run : 6 s"
  ],
  "tickets": [
   {
@@ -2744,8 +2744,8 @@
    "day": "2026-12-06",
    "kickoff": "2026-12-06T02:00Z",
    "prio": 9,
-   "live_score": "2-0",
-   "minute": "64'"
+   "live_score": "3-0",
+   "minute": "73'"
   },
   {
    "league": "Liga MX",
@@ -2765,27 +2765,7 @@
    "kickoff": "2026-12-06T03:00Z",
    "prio": 12,
    "live_score": "0-0",
-   "minute": "31'"
-  },
-  {
-   "league": "Liga Colombia",
-   "home": "Deportivo Cali",
-   "away": "América de Cali",
-   "status": "live",
-   "conf": 69,
-   "victoire": "Serré : Nul ou Deportivo Cali",
-   "score_exact": "0-0 (14%) · 1-0 (13%)",
-   "double_chance": "1X 69%",
-   "corner": "N/D",
-   "over": "Under 2.5 68%",
-   "btts": "BTTS NON 60%",
-   "analyse": "2026-12-06 | Buts attendus Deportivo Cali 1.1 - América de Cali 0.9 | 1/N/2 : 37/32/31% | base sur 20 et 19 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (8 confrontations) : Deportivo Cali 2V · 3N · América de Cali 3V (scores : 1-0 x2, 0-2 x2, 0-0 x2)  ||  Deportivo Cali : repos 4 j  ||  América de Cali : repos 4 j",
-   "day": "2026-12-06",
-   "kickoff": "2026-12-06T00:00Z",
-   "prio": 12,
-   "live_score": "2-2",
-   "minute": "90'+7'"
+   "minute": "39'"
   },
   {
    "league": "A-League",
@@ -2805,7 +2785,7 @@
    "kickoff": "2026-12-06T02:00Z",
    "prio": 12,
    "live_score": "2-1",
-   "minute": "74'"
+   "minute": "82'"
   },
   {
    "league": "Serie A",
@@ -3569,6 +3549,26 @@
   },
   {
    "league": "Liga Colombia",
+   "home": "Deportivo Cali",
+   "away": "América de Cali",
+   "status": "finished",
+   "conf": 69,
+   "victoire": "Serré : Nul ou Deportivo Cali",
+   "score_exact": "0-0 (14%) · 1-0 (13%)",
+   "double_chance": "1X 69%",
+   "corner": "N/D",
+   "over": "Under 2.5 68%",
+   "btts": "BTTS NON 60%",
+   "analyse": "Resultat 2-2 | 1X2 OK | DC OK | O/U RATE | BTTS RATE | Score RATE | pronostic fige avant match",
+   "contexte": "Face-à-face (8 confrontations) : Deportivo Cali 2V · 3N · América de Cali 3V (scores : 1-0 x2, 0-2 x2, 0-0 x2)  ||  Deportivo Cali : repos 4 j  ||  América de Cali : repos 4 j",
+   "day": "2026-12-06",
+   "kickoff": "2026-12-06T00:00Z",
+   "prio": 12,
+   "live_score": "2-2",
+   "minute": "FT"
+  },
+  {
+   "league": "Liga Colombia",
    "home": "Atlético Bucaramanga",
    "away": "Millonarios",
    "status": "finished",
@@ -4305,26 +4305,6 @@
    "kickoff": "2026-12-05T17:45Z",
    "prio": 9,
    "live_score": "0-3",
-   "minute": "FT"
-  },
-  {
-   "league": "Premier League",
-   "home": "Nottingham Forest",
-   "away": "Brighton & Hove Albion",
-   "status": "finished",
-   "conf": 53,
-   "victoire": "Victoire Brighton & Hove Albion",
-   "score_exact": "0-1 (14%) · 0-2 (11%)",
-   "double_chance": "X2 79%",
-   "corner": "N/D",
-   "over": "Under 2.5 58%",
-   "btts": "BTTS NON 56%",
-   "analyse": "Resultat 0-0 | 1X2 RATE | DC OK | O/U OK | BTTS OK | Score RATE | pronostic fige avant match",
-   "contexte": "Face-à-face (8 confrontations) : Nottingham Forest 2V · 2N · Brighton & Hove Albion 4V (scores : 0-0, 3-1, 2-3)  ||  Nottingham Forest : 15e/20 (13 pts en 13 m.) | repos 3 j | prochains : Sunderland (Premier League, 8 j)  ||  Brighton & Hove Albion : 4e/20 (23 pts en 13 m.) | repos 3 j | prochains : AS Monaco (Conference League, 5 j), Everton (Premier League, 8 j), Panathinaikos (Conference League, 12 j)",
-   "day": "2026-12-05",
-   "kickoff": "2026-12-05T17:30Z",
-   "prio": 3,
-   "live_score": "0-0",
    "minute": "FT"
   }
  ]
