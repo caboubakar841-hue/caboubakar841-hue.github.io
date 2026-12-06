@@ -1,27 +1,27 @@
 {
- "date": "2026-12-06 08:56 UTC",
+ "date": "2026-12-06 09:04 UTC",
  "version": "V17",
- "ts": "2026-12-06T08:56:01.091134+00:00",
+ "ts": "2026-12-06T09:04:19.296069+00:00",
  "stats": {
-  "n": 761,
-  "n_avant": 378,
+  "n": 762,
+  "n_avant": 379,
   "dc": 77,
-  "over": 58,
+  "over": 57,
   "btts": 57,
   "score": 19,
   "1x2": 55,
-  "n_fav": 381,
+  "n_fav": 382,
   "serre": 75,
   "n_serre": 380,
   "base_dom": 46,
   "n_euro": 21,
   "dc_euro": 81,
-  "n_ctx": 278,
-  "brier_ctx": 0.634,
-  "brier_base": 0.639,
-  "n_h2h": 255,
-  "brier_h2h": 0.631,
-  "brier_noh2h": 0.636
+  "n_ctx": 279,
+  "brier_ctx": 0.632,
+  "brier_base": 0.637,
+  "n_h2h": 256,
+  "brier_h2h": 0.63,
+  "brier_noh2h": 0.634
  },
  "diag": [
   "Compétitions suivies : 91 dont 15 découvertes automatiquement",
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:700~e:401879213\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 4 s"
+  "Durée du run : 3 s"
  ],
  "tickets": [
   {
@@ -2728,26 +2728,6 @@
  ],
  "matches": [
   {
-   "league": "J1 League",
-   "home": "Kashiwa Reysol",
-   "away": "Avispa Fukuoka",
-   "status": "live",
-   "conf": 65,
-   "victoire": "Victoire Kashiwa Reysol",
-   "score_exact": "3-0 (9%) · 4-0 (6%)",
-   "double_chance": "12 89%",
-   "corner": "N/D",
-   "over": "Over 2.5 63%",
-   "btts": "BTTS NON 52%",
-   "analyse": "2026-12-06 | Buts attendus Kashiwa Reysol 2.5 - Avispa Fukuoka 0.7 | 1/N/2 : 65/11/24% | base sur 13 et 14 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (8 confrontations) : Kashiwa Reysol 3V · 0N · Avispa Fukuoka 5V (scores : 1-0 x2, 1-2 x2, 0-1)  ||  Kashiwa Reysol : repos 5 j | prochains : Fagiano Okayama (J1 League, 7 j), Gamba Osaka (J1 League, 10 j), Kawasaki Frontale (J1 League, 13 j)  ||  Avispa Fukuoka : repos 7 j | prochains : FC Tokyo (J1 League, 7 j), Shimizu S-Pulse (J1 League, 13 j)",
-   "day": "2026-12-06",
-   "kickoff": "2026-12-06T07:00Z",
-   "prio": 12,
-   "live_score": "1-0",
-   "minute": "90'+6'"
-  },
-  {
    "league": "Serie A",
    "home": "Genoa",
    "away": "Torino",
@@ -3466,6 +3446,26 @@
    "day": "2026-12-06",
    "kickoff": "2026-12-06T15:30Z",
    "prio": 9
+  },
+  {
+   "league": "J1 League",
+   "home": "Kashiwa Reysol",
+   "away": "Avispa Fukuoka",
+   "status": "finished",
+   "conf": 65,
+   "victoire": "Victoire Kashiwa Reysol",
+   "score_exact": "3-0 (9%) · 4-0 (6%)",
+   "double_chance": "12 89%",
+   "corner": "N/D",
+   "over": "Over 2.5 63%",
+   "btts": "BTTS NON 52%",
+   "analyse": "Resultat 1-0 | 1X2 OK | DC OK | O/U RATE | BTTS OK | Score RATE | pronostic fige avant match",
+   "contexte": "Face-à-face (8 confrontations) : Kashiwa Reysol 3V · 0N · Avispa Fukuoka 5V (scores : 1-0 x2, 1-2 x2, 0-1)  ||  Kashiwa Reysol : repos 5 j | prochains : Fagiano Okayama (J1 League, 7 j), Gamba Osaka (J1 League, 10 j), Kawasaki Frontale (J1 League, 13 j)  ||  Avispa Fukuoka : repos 7 j | prochains : FC Tokyo (J1 League, 7 j), Shimizu S-Pulse (J1 League, 13 j)",
+   "day": "2026-12-06",
+   "kickoff": "2026-12-06T07:00Z",
+   "prio": 12,
+   "live_score": "1-0",
+   "minute": "FT"
   },
   {
    "league": "J1 League",
@@ -4245,26 +4245,6 @@
    "kickoff": "2026-12-05T19:30Z",
    "prio": 12,
    "live_score": "0-1",
-   "minute": "FT"
-  },
-  {
-   "league": "Liga Bolivie",
-   "home": "Universitario de Vinto",
-   "away": "Oriente Petrolero",
-   "status": "finished",
-   "conf": 75,
-   "victoire": "Serré : Nul ou Universitario de Vinto",
-   "score_exact": "1-1 (15%) · 1-0 (9%)",
-   "double_chance": "1X 75%",
-   "corner": "N/D",
-   "over": "Under 2.5 50%",
-   "btts": "BTTS OUI 56%",
-   "analyse": "Resultat 0-0 | 1X2 OK | DC OK | O/U OK | BTTS RATE | Score RATE | pronostic fige avant match",
-   "contexte": "Face-à-face (8 confrontations) : Universitario de Vinto 2V · 4N · Oriente Petrolero 2V (scores : 0-0 x2, 1-1 x2, 1-2)  ||  Universitario de Vinto : repos 4 j | prochains : Real Tomayapo (Liga Bolivie, 7 j)  ||  Oriente Petrolero : repos 3 j | prochains : Real Oruro (Liga Bolivie, 6 j)",
-   "day": "2026-12-05",
-   "kickoff": "2026-12-05T19:30Z",
-   "prio": 12,
-   "live_score": "0-0",
    "minute": "FT"
   }
  ]
