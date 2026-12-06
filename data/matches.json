@@ -1,7 +1,7 @@
 {
- "date": "2026-12-06 21:43 UTC",
+ "date": "2026-12-06 21:51 UTC",
  "version": "V17",
- "ts": "2026-12-06T21:43:38.091626+00:00",
+ "ts": "2026-12-06T21:51:53.382962+00:00",
  "stats": {
   "n": 821,
   "n_avant": 438,
@@ -2744,8 +2744,8 @@
    "day": "2026-12-06",
    "kickoff": "2026-12-06T20:00Z",
    "prio": 3,
-   "live_score": "4-4",
-   "minute": "81'"
+   "live_score": "5-5",
+   "minute": "89'"
   },
   {
    "league": "La Liga 2",
@@ -2764,8 +2764,8 @@
    "day": "2026-12-06",
    "kickoff": "2026-12-06T20:00Z",
    "prio": 9,
-   "live_score": "1-0",
-   "minute": "86'"
+   "live_score": "2-0",
+   "minute": "90'+4'"
   },
   {
    "league": "Liga Portugal",
@@ -2785,7 +2785,7 @@
    "kickoff": "2026-12-06T20:30Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "54'"
+   "minute": "62'"
   },
   {
    "league": "MLS",
@@ -2805,7 +2805,7 @@
    "kickoff": "2026-12-06T20:30Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "45'+3'"
+   "minute": "HT"
   },
   {
    "league": "Liga Bolivie",
@@ -2824,8 +2824,8 @@
    "day": "2026-12-06",
    "kickoff": "2026-12-06T20:00Z",
    "prio": 12,
-   "live_score": "3-0",
-   "minute": "86'"
+   "live_score": "5-0",
+   "minute": "90'+4'"
   },
   {
    "league": "Liga Bolivie",
@@ -2844,8 +2844,8 @@
    "day": "2026-12-06",
    "kickoff": "2026-12-06T20:00Z",
    "prio": 12,
-   "live_score": "2-0",
-   "minute": "85'"
+   "live_score": "2-1",
+   "minute": "90'+4'"
   },
   {
    "league": "Liga Bolivie",
@@ -2865,7 +2865,7 @@
    "kickoff": "2026-12-06T20:00Z",
    "prio": 12,
    "live_score": "2-0",
-   "minute": "86'"
+   "minute": "90'+5'"
   },
   {
    "league": "Liga Equateur",
@@ -2885,7 +2885,7 @@
    "kickoff": "2026-12-06T21:30Z",
    "prio": 12,
    "live_score": "0-0",
-   "minute": "13'"
+   "minute": "21'"
   },
   {
    "league": "Liga Chili",
@@ -2905,7 +2905,7 @@
    "kickoff": "2026-12-06T21:00Z",
    "prio": 12,
    "live_score": "0-0",
-   "minute": "43'"
+   "minute": "HT"
   },
   {
    "league": "Liga Chili",
@@ -2925,7 +2925,7 @@
    "kickoff": "2026-12-06T21:00Z",
    "prio": 12,
    "live_score": "1-0",
-   "minute": "43'"
+   "minute": "HT"
   },
   {
    "league": "Liga Chili",
@@ -2945,7 +2945,7 @@
    "kickoff": "2026-12-06T21:00Z",
    "prio": 12,
    "live_score": "0-0",
-   "minute": "42'"
+   "minute": "45'+6'"
   },
   {
    "league": "Liga Argentina",
