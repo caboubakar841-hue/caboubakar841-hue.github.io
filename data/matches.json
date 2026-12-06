@@ -1,7 +1,7 @@
 {
- "date": "2026-12-06 03:05 UTC",
+ "date": "2026-12-06 03:14 UTC",
  "version": "V17",
- "ts": "2026-12-06T03:05:51.508853+00:00",
+ "ts": "2026-12-06T03:14:10.272220+00:00",
  "stats": {
   "n": 753,
   "n_avant": 370,
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:700~e:401879213\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 3 s"
+  "Durée du run : 4 s"
  ],
  "tickets": [
   {
@@ -2745,27 +2745,7 @@
    "kickoff": "2026-12-06T02:00Z",
    "prio": 9,
    "live_score": "2-0",
-   "minute": "HT"
-  },
-  {
-   "league": "Honduran Liga Nacional",
-   "home": "FC Motagua",
-   "away": "UPNFM",
-   "status": "live",
-   "conf": 56,
-   "victoire": "Victoire FC Motagua",
-   "score_exact": "2-1 (8%) · 3-1 (7%)",
-   "double_chance": "12 80%",
-   "corner": "N/D",
-   "over": "Over 2.5 70%",
-   "btts": "BTTS OUI 66%",
-   "analyse": "2026-12-06 | Buts attendus FC Motagua 2.4 - UPNFM 1.3 | 1/N/2 : 56/20/24% | base sur 2 et 2 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "⚠️ Peu ou pas de données pour : FC Motagua, UPNFM (estimation neutre, très incertaine). Face-à-face (8 confrontations) : FC Motagua 3V · 2N · UPNFM 3V (scores : 1-2 x2, 5-0, 3-3)  ||  FC Motagua : repos 3 j  ||  UPNFM : repos 3 j",
-   "day": "2026-12-06",
-   "kickoff": "2026-12-06T01:00Z",
-   "prio": 9,
-   "live_score": "1-2",
-   "minute": "90'+9'"
+   "minute": "48'"
   },
   {
    "league": "Liga MX",
@@ -2785,7 +2765,7 @@
    "kickoff": "2026-12-06T03:00Z",
    "prio": 12,
    "live_score": "0-0",
-   "minute": "5'"
+   "minute": "14'"
   },
   {
    "league": "Liga Colombia",
@@ -2805,7 +2785,7 @@
    "kickoff": "2026-12-06T00:00Z",
    "prio": 12,
    "live_score": "2-2",
-   "minute": "71'"
+   "minute": "80'"
   },
   {
    "league": "A-League",
@@ -2824,8 +2804,8 @@
    "day": "2026-12-06",
    "kickoff": "2026-12-06T02:00Z",
    "prio": 12,
-   "live_score": "1-1",
-   "minute": "49'"
+   "live_score": "2-1",
+   "minute": "57'"
   },
   {
    "league": "Serie A",
@@ -3546,6 +3526,26 @@
    "day": "2026-12-06",
    "kickoff": "2026-12-06T15:30Z",
    "prio": 9
+  },
+  {
+   "league": "Honduran Liga Nacional",
+   "home": "FC Motagua",
+   "away": "UPNFM",
+   "status": "finished",
+   "conf": 56,
+   "victoire": "Victoire FC Motagua",
+   "score_exact": "2-1 (8%) · 3-1 (7%)",
+   "double_chance": "12 80%",
+   "corner": "N/D",
+   "over": "Over 2.5 70%",
+   "btts": "BTTS OUI 66%",
+   "analyse": "Resultat 1-2 | 1X2 RATE | DC OK | O/U OK | BTTS OK | Score RATE | pronostic fige avant match",
+   "contexte": "⚠️ Peu ou pas de données pour : FC Motagua, UPNFM (estimation neutre, très incertaine). Face-à-face (8 confrontations) : FC Motagua 3V · 2N · UPNFM 3V (scores : 1-2 x2, 5-0, 3-3)  ||  FC Motagua : repos 3 j  ||  UPNFM : repos 3 j",
+   "day": "2026-12-06",
+   "kickoff": "2026-12-06T01:00Z",
+   "prio": 9,
+   "live_score": "1-2",
+   "minute": "FT"
   },
   {
    "league": "MLS",
@@ -4325,26 +4325,6 @@
    "kickoff": "2026-12-05T17:30Z",
    "prio": 3,
    "live_score": "0-0",
-   "minute": "FT"
-  },
-  {
-   "league": "La Liga",
-   "home": "Villarreal",
-   "away": "Real Sociedad",
-   "status": "finished",
-   "conf": 81,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "2-1 (9%) · 1-2 (7%)",
-   "double_chance": "12 81%",
-   "corner": "N/D",
-   "over": "Over 2.5 72%",
-   "btts": "BTTS OUI 69%",
-   "analyse": "Resultat 3-1 | 1X2 OK | DC OK | O/U OK | BTTS OK | Score RATE | pronostic fige avant match",
-   "contexte": "Face-à-face (8 confrontations) : Villarreal 4V · 1N · Real Sociedad 3V (scores : 0-1 x2, 3-1 x2, 2-0)  ||  Villarreal : 9e/20 (17 pts en 13 m.) | repos 3 j | match europeen proche : rotation possible | prochains : Sabah FK (Ligue des champions, 3 j), Rayo Vallecano (La Liga, 7 j), Antequera CF (Coupe du Roi, 11 j)  ||  Real Sociedad : 5e/20 (22 pts en 14 m.) | repos 3 j | prochains : Torreense (Ligue Europa, 5 j), Getafe (La Liga, 8 j), Reus FC Reddis (Coupe du Roi, 11 j)",
-   "day": "2026-12-05",
-   "kickoff": "2026-12-05T17:30Z",
-   "prio": 3,
-   "live_score": "3-1",
    "minute": "FT"
   }
  ]
