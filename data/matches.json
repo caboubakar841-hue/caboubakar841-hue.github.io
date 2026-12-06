@@ -1,7 +1,7 @@
 {
- "date": "2026-12-06 11:59 UTC",
+ "date": "2026-12-06 12:07 UTC",
  "version": "V17",
- "ts": "2026-12-06T11:59:26.524369+00:00",
+ "ts": "2026-12-06T12:07:44.957312+00:00",
  "stats": {
   "n": 762,
   "n_avant": 379,
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:700~e:401879213\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 4 s"
+  "Durée du run : 3 s"
  ],
  "tickets": [
   {
@@ -2745,7 +2745,27 @@
    "kickoff": "2026-12-06T11:30Z",
    "prio": 3,
    "live_score": "0-1",
-   "minute": "28'"
+   "minute": "36'"
+  },
+  {
+   "league": "Championship",
+   "home": "Burnley",
+   "away": "Preston North End",
+   "status": "live",
+   "conf": 76,
+   "victoire": "Serré : Nul ou Burnley",
+   "score_exact": "2-2 (9%) · 2-1 (8%)",
+   "double_chance": "1X 76%",
+   "corner": "N/D",
+   "over": "Over 2.5 57%",
+   "btts": "BTTS OUI 63%",
+   "analyse": "2026-12-06 | Buts attendus Burnley 1.8 - Preston North End 1.3 | 1/N/2 : 43/33/24% | base sur 17 et 16 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (3 confrontations) : Burnley 0V · 3N · Preston North End 0V (scores : 0-0 x2, 1-1)  ||  Burnley : 21e/24 (13 pts en 17 m.) | enjeu fort (proche d'une zone cle) | repos 8 j | prochains : Southampton (Championship, 3 j), Sheffield United (Championship, 6 j), Stoke City (Championship, 13 j)  ||  Preston North End : 22e/24 (13 pts en 16 m.) | enjeu fort (proche d'une zone cle) | repos 8 j | prochains : Portsmouth (Championship, 3 j), Middlesbrough (Championship, 6 j), Swansea City (Championship, 13 j)",
+   "day": "2026-12-06",
+   "kickoff": "2026-12-06T12:00Z",
+   "prio": 9,
+   "live_score": "0-0",
+   "minute": "6'"
   },
   {
    "league": "Eredivisie",
@@ -2765,7 +2785,7 @@
    "kickoff": "2026-12-06T11:15Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "41'"
+   "minute": "HT"
   },
   {
    "league": "Super Lig",
@@ -2785,7 +2805,7 @@
    "kickoff": "2026-12-06T10:30Z",
    "prio": 9,
    "live_score": "0-1",
-   "minute": "69'"
+   "minute": "77'"
   },
   {
    "league": "Russian Premier League",
@@ -2805,7 +2825,7 @@
    "kickoff": "2026-12-06T11:30Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "27'"
+   "minute": "36'"
   },
   {
    "league": "Indian Super League",
@@ -2825,7 +2845,7 @@
    "kickoff": "2026-12-06T11:30Z",
    "prio": 9,
    "live_score": "2-0",
-   "minute": "28'"
+   "minute": "37'"
   },
   {
    "league": "La Liga",
@@ -3096,24 +3116,6 @@
    "day": "2026-12-06",
    "kickoff": "2026-12-06T20:00Z",
    "prio": 3
-  },
-  {
-   "league": "Championship",
-   "home": "Burnley",
-   "away": "Preston North End",
-   "status": "today",
-   "conf": 76,
-   "victoire": "Serré : Nul ou Burnley",
-   "score_exact": "2-2 (9%) · 2-1 (8%)",
-   "double_chance": "1X 76%",
-   "corner": "N/D",
-   "over": "Over 2.5 57%",
-   "btts": "BTTS OUI 63%",
-   "analyse": "2026-12-06 | Buts attendus Burnley 1.8 - Preston North End 1.3 | 1/N/2 : 43/33/24% | base sur 17 et 16 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (3 confrontations) : Burnley 0V · 3N · Preston North End 0V (scores : 0-0 x2, 1-1)  ||  Burnley : 21e/24 (13 pts en 17 m.) | enjeu fort (proche d'une zone cle) | repos 8 j | prochains : Southampton (Championship, 3 j), Sheffield United (Championship, 6 j), Stoke City (Championship, 13 j)  ||  Preston North End : 22e/24 (13 pts en 16 m.) | enjeu fort (proche d'une zone cle) | repos 8 j | prochains : Portsmouth (Championship, 3 j), Middlesbrough (Championship, 6 j), Swansea City (Championship, 13 j)",
-   "day": "2026-12-06",
-   "kickoff": "2026-12-06T12:00Z",
-   "prio": 9
   },
   {
    "league": "2. Bundesliga",
@@ -3543,6 +3545,24 @@
    "btts": "BTTS NON 50%",
    "analyse": "2026-12-06 | Buts attendus OFI Crete 1.6 - Iraklis 1.0 | 1/N/2 : 51/25/24% | base sur 12 et 11 matchs joues | modele Poisson, aucun aleatoire",
    "contexte": "OFI Crete : 5e/14 (20 pts en 12 m.) | repos 7 j | match europeen proche : rotation possible | prochains : Benfica (Ligue Europa, 4 j), Kifisia (Super League (GRE), 8 j), Kalamata (Super League (GRE), 14 j)  ||  Iraklis : 8e/14 (13 pts en 11 m.) | repos 8 j | prochains : Aris (Super League (GRE), 6 j), Panathinaikos (Super League (GRE), 14 j)",
+   "day": "2026-12-06",
+   "kickoff": "2026-12-06T16:00Z",
+   "prio": 9
+  },
+  {
+   "league": "Bundesliga (AUT)",
+   "home": "SK Sturm Graz",
+   "away": "Austria Vienna",
+   "status": "today",
+   "conf": 77,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "1-2 (8%) · 2-1 (8%)",
+   "double_chance": "12 77%",
+   "corner": "N/D",
+   "over": "Over 2.5 64%",
+   "btts": "BTTS OUI 65%",
+   "analyse": "2026-12-06 | Buts attendus SK Sturm Graz 1.9 - Austria Vienna 1.4 | 1/N/2 : 43/23/34% | base sur 10 et 11 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (8 confrontations) : SK Sturm Graz 2V · 2N · Austria Vienna 4V (scores : 0-1 x2, 2-2, 1-2)  ||  SK Sturm Graz : 8e/12 (11 pts en 10 m.) | repos 7 j | match europeen proche : rotation possible | prochains : AZ Alkmaar (Ligue Europa, 4 j), Grazer AK (Bundesliga (AUT), 7 j)  ||  Austria Vienna : 9e/12 (11 pts en 11 m.) | repos 8 j | prochains : LASK Linz (Bundesliga (AUT), 7 j)",
    "day": "2026-12-06",
    "kickoff": "2026-12-06T16:00Z",
    "prio": 9
