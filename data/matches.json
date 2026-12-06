@@ -1,18 +1,18 @@
 {
- "date": "2026-12-06 13:39 UTC",
+ "date": "2026-12-06 13:47 UTC",
  "version": "V17",
- "ts": "2026-12-06T13:39:11.770974+00:00",
+ "ts": "2026-12-06T13:47:37.257678+00:00",
  "stats": {
-  "n": 765,
+  "n": 748,
   "n_avant": 382,
   "dc": 77,
   "over": 57,
   "btts": 57,
   "score": 19,
   "1x2": 55,
-  "n_fav": 382,
+  "n_fav": 371,
   "serre": 75,
-  "n_serre": 383,
+  "n_serre": 377,
   "base_dom": 46,
   "n_euro": 21,
   "dc_euro": 81,
@@ -27,14 +27,14 @@
   "Compétitions suivies : 91 dont 15 découvertes automatiquement",
   "Matchs trouvés aujourd'hui par compétition : esp.2 5, gre.1 5, nor.1 5, esp.1 4, ita.2 4, por.1 4, den.1 4, chi.1 4, eng.fa 4, ned.2 4, eng.1 3, ita.1 3",
   "Matchs ignorés car illisibles : 0",
-  "Matchs sans données masqués (remplacés par d'autres) : 54",
+  "Matchs sans données masqués (remplacés par d'autres) : 6",
   "Matchs africains affichés (à venir / live) : 0",
-  "Matchs ajoutés par le filet « tous les matchs ESPN » : 35",
+  "Matchs ajoutés par le filet « tous les matchs ESPN » : 0",
   "Cartes à venir affichées : 40 (jours : 2026-12-06, 2026-12-07, 2026-12-08)",
-  "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:700~e:401879213\"}",
+  "Filet ESPN - format reçu : {}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 6 s"
+  "Durée du run : 23 s"
  ],
  "tickets": [
   {
@@ -2745,7 +2745,7 @@
    "kickoff": "2026-12-06T13:00Z",
    "prio": 3,
    "live_score": "1-0",
-   "minute": "37'"
+   "minute": "45'+1'"
   },
   {
    "league": "Championship",
@@ -2765,7 +2765,7 @@
    "kickoff": "2026-12-06T12:00Z",
    "prio": 9,
    "live_score": "1-1",
-   "minute": "78'"
+   "minute": "86'"
   },
   {
    "league": "La Liga 2",
@@ -2785,7 +2785,7 @@
    "kickoff": "2026-12-06T13:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "37'"
+   "minute": "45'+1'"
   },
   {
    "league": "2. Bundesliga",
@@ -2805,7 +2805,7 @@
    "kickoff": "2026-12-06T12:30Z",
    "prio": 9,
    "live_score": "0-1",
-   "minute": "49'"
+   "minute": "58'"
   },
   {
    "league": "2. Bundesliga",
@@ -2825,7 +2825,7 @@
    "kickoff": "2026-12-06T12:30Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "50'"
+   "minute": "59'"
   },
   {
    "league": "2. Bundesliga",
@@ -2845,7 +2845,7 @@
    "kickoff": "2026-12-06T12:30Z",
    "prio": 9,
    "live_score": "0-3",
-   "minute": "51'"
+   "minute": "59'"
   },
   {
    "league": "Eredivisie",
@@ -2865,7 +2865,7 @@
    "kickoff": "2026-12-06T13:30Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "8'"
+   "minute": "16'"
   },
   {
    "league": "Eredivisie",
@@ -2885,7 +2885,7 @@
    "kickoff": "2026-12-06T13:30Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "8'"
+   "minute": "16'"
   },
   {
    "league": "Super Lig",
@@ -2905,7 +2905,7 @@
    "kickoff": "2026-12-06T13:00Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "39'"
+   "minute": "45'+2'"
   },
   {
    "league": "Super Lig",
@@ -2925,7 +2925,7 @@
    "kickoff": "2026-12-06T13:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "40'"
+   "minute": "HT"
   },
   {
    "league": "Super League (GRE)",
@@ -2945,7 +2945,7 @@
    "kickoff": "2026-12-06T13:00Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "37'"
+   "minute": "45'"
   },
   {
    "league": "Bundesliga (AUT)",
@@ -2965,7 +2965,7 @@
    "kickoff": "2026-12-06T13:30Z",
    "prio": 9,
    "live_score": "0-1",
-   "minute": "9'"
+   "minute": "17'"
   },
   {
    "league": "Bundesliga (AUT)",
@@ -2984,8 +2984,8 @@
    "day": "2026-12-06",
    "kickoff": "2026-12-06T13:30Z",
    "prio": 9,
-   "live_score": "0-0",
-   "minute": "9'"
+   "live_score": "0-1",
+   "minute": "17'"
   },
   {
    "league": "Superliga (DEN)",
@@ -3005,7 +3005,7 @@
    "kickoff": "2026-12-06T13:00Z",
    "prio": 9,
    "live_score": "3-1",
-   "minute": "37'"
+   "minute": "45'"
   },
   {
    "league": "Superliga (DEN)",
@@ -3025,7 +3025,7 @@
    "kickoff": "2026-12-06T13:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "39'"
+   "minute": "45'+2'"
   },
   {
    "league": "South African Premiership",
@@ -3045,7 +3045,7 @@
    "kickoff": "2026-12-06T13:30Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "9'"
+   "minute": "17'"
   },
   {
    "league": "Norwegian Eliteserien",
@@ -3065,7 +3065,7 @@
    "kickoff": "2026-12-06T13:30Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "6'"
+   "minute": "14'"
   },
   {
    "league": "Dutch Keuken Kampioen Divisie",
@@ -3085,7 +3085,7 @@
    "kickoff": "2026-12-06T13:30Z",
    "prio": 10,
    "live_score": "0-0",
-   "minute": "7'"
+   "minute": "15'"
   },
   {
    "league": "Dutch Keuken Kampioen Divisie",
@@ -3104,8 +3104,8 @@
    "day": "2026-12-06",
    "kickoff": "2026-12-06T13:30Z",
    "prio": 10,
-   "live_score": "0-0",
-   "minute": "8'"
+   "live_score": "1-0",
+   "minute": "16'"
   },
   {
    "league": "Premier League",
@@ -4203,7 +4203,7 @@
    "contexte": "Jamaica : repos 18 j | prochains : United States (Matchs amicaux internationaux, 8 j)  ||  Canada : repos 19 j",
    "day": "2026-12-05",
    "kickoff": "2026-12-05T23:30Z",
-   "prio": 13,
+   "prio": 9,
    "live_score": "1-3",
    "minute": "FT"
   },
@@ -4428,46 +4428,6 @@
    "minute": "FT"
   },
   {
-   "league": "FIFA Women's World Cup Qualifying - UEFA",
-   "home": "Italy",
-   "away": "Finland",
-   "status": "finished",
-   "conf": 80,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "1-2 (8%) · 2-1 (7%)",
-   "double_chance": "12 80%",
-   "corner": "N/D",
-   "over": "Over 2.5 76%",
-   "btts": "BTTS OUI 74%",
-   "analyse": "Resultat 2-0 | 1X2 OK | DC OK | O/U RATE | BTTS RATE | Score RATE | calcule apres coup, sans voir le match",
-   "contexte": "",
-   "day": "2026-12-05",
-   "kickoff": "2026-12-05T20:15Z",
-   "prio": 13,
-   "live_score": "2-0",
-   "minute": "FT"
-  },
-  {
-   "league": "Women's International Friendly",
-   "home": "France",
-   "away": "Morocco",
-   "status": "finished",
-   "conf": 52,
-   "victoire": "Victoire France",
-   "score_exact": "2-1 (10%) · 3-1 (6%)",
-   "double_chance": "12 76%",
-   "corner": "N/D",
-   "over": "Over 2.5 54%",
-   "btts": "BTTS OUI 55%",
-   "analyse": "Resultat 4-0 | 1X2 OK | DC OK | O/U OK | BTTS RATE | Score RATE | calcule apres coup, sans voir le match",
-   "contexte": "",
-   "day": "2026-12-05",
-   "kickoff": "2026-12-05T20:10Z",
-   "prio": -1,
-   "live_score": "4-0",
-   "minute": "FT"
-  },
-  {
    "league": "Premier League",
    "home": "Brentford",
    "away": "Manchester City",
@@ -4563,7 +4523,7 @@
    "contexte": "United States : repos 18 j | prochains : Jamaica (Matchs amicaux internationaux, 8 j)  ||  Mexico : repos 18 j",
    "day": "2026-12-05",
    "kickoff": "2026-12-05T20:00Z",
-   "prio": 13,
+   "prio": 9,
    "live_score": "3-1",
    "minute": "FT"
   },
@@ -4625,6 +4585,46 @@
    "kickoff": "2026-12-05T19:45Z",
    "prio": 3,
    "live_score": "0-1",
+   "minute": "FT"
+  },
+  {
+   "league": "Ligue 1",
+   "home": "Paris FC",
+   "away": "Le Mans",
+   "status": "finished",
+   "conf": 60,
+   "victoire": "Victoire Paris FC",
+   "score_exact": "2-1 (10%) · 3-1 (7%)",
+   "double_chance": "1X 81%",
+   "corner": "N/D",
+   "over": "Over 2.5 58%",
+   "btts": "BTTS OUI 55%",
+   "analyse": "Resultat 0-0 | 1X2 RATE | DC OK | O/U RATE | BTTS RATE | Score RATE | pronostic fige avant match",
+   "contexte": "Paris FC : 2e/18 (23 pts en 12 m.) | repos 8 j | prochains : Paris Saint-Germain (Ligue 1, 7 j)  ||  Le Mans : 13e/18 (14 pts en 12 m.) | repos 7 j | prochains : Le Havre AC (Ligue 1, 7 j), Lannion (Coupe de France, 14 j)",
+   "day": "2026-12-05",
+   "kickoff": "2026-12-05T19:45Z",
+   "prio": 3,
+   "live_score": "0-0",
+   "minute": "FT"
+  },
+  {
+   "league": "Ligue 1",
+   "home": "Strasbourg",
+   "away": "Lorient",
+   "status": "finished",
+   "conf": 71,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "1-0 (12%) · 0-1 (10%)",
+   "double_chance": "12 71%",
+   "corner": "N/D",
+   "over": "Under 2.5 58%",
+   "btts": "BTTS NON 52%",
+   "analyse": "Resultat 0-2 | 1X2 OK | DC OK | O/U OK | BTTS OK | Score RATE | pronostic fige avant match",
+   "contexte": "Face-à-face (6 confrontations) : Strasbourg 2V · 2N · Lorient 2V (scores : 1-1, 1-2, 2-1)  ||  Strasbourg : 14e/18 (13 pts en 11 m.) | repos 7 j | prochains : Angers (Ligue 1, 7 j), Oberlauterbach (Coupe de France, 13 j)  ||  Lorient : 12e/18 (16 pts en 12 m.) | repos 7 j | prochains : Lille (Ligue 1, 8 j), Stade Bordelais (Coupe de France, 13 j)",
+   "day": "2026-12-05",
+   "kickoff": "2026-12-05T19:45Z",
+   "prio": 3,
+   "live_score": "0-2",
    "minute": "FT"
   }
  ]
