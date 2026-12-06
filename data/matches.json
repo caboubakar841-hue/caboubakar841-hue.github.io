@@ -1,7 +1,7 @@
 {
- "date": "2026-12-06 15:11 UTC",
+ "date": "2026-12-06 15:19 UTC",
  "version": "V17",
- "ts": "2026-12-06T15:11:13.999842+00:00",
+ "ts": "2026-12-06T15:19:31.192395+00:00",
  "stats": {
   "n": 776,
   "n_avant": 393,
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:700~e:401879213\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 3 s"
+  "Durée du run : 5 s"
  ],
  "tickets": [
   {
@@ -2745,7 +2745,7 @@
    "kickoff": "2026-12-06T14:00Z",
    "prio": 3,
    "live_score": "1-1",
-   "minute": "52'"
+   "minute": "61'"
   },
   {
    "league": "Premier League",
@@ -2765,7 +2765,27 @@
    "kickoff": "2026-12-06T14:00Z",
    "prio": 3,
    "live_score": "0-1",
-   "minute": "47'"
+   "minute": "55'"
+  },
+  {
+   "league": "La Liga",
+   "home": "Athletic Club",
+   "away": "Real Madrid",
+   "status": "live",
+   "conf": 56,
+   "victoire": "Victoire Real Madrid",
+   "score_exact": "1-2 (11%) · 1-3 (6%)",
+   "double_chance": "12 78%",
+   "corner": "N/D",
+   "over": "Over 2.5 50%",
+   "btts": "BTTS OUI 51%",
+   "analyse": "2026-12-06 | Buts attendus Athletic Club 1.1 - Real Madrid 1.5 | 1/N/2 : 23/22/56% | base sur 12 et 14 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (8 confrontations) : Athletic Club 1V · 1N · Real Madrid 6V (scores : 0-2 x3, 1-1, 2-1)  ||  Athletic Club : 7e/20 (19 pts en 12 m.) | repos 5 j | prochains : Rayo Vallecano (La Liga, 3 j), Deportivo (La Liga, 7 j), Granada (Coupe du Roi, 11 j)  ||  Real Madrid : 2e/20 (33 pts en 14 m.) | repos 4 j | match europeen proche : rotation possible | prochains : Arsenal (Ligue des champions, 3 j), Osasuna (La Liga, 7 j), Real Ávila (Coupe du Roi, 11 j)",
+   "day": "2026-12-06",
+   "kickoff": "2026-12-06T15:15Z",
+   "prio": 3,
+   "live_score": "0-0",
+   "minute": "2'"
   },
   {
    "league": "Serie A",
@@ -2785,7 +2805,7 @@
    "kickoff": "2026-12-06T14:00Z",
    "prio": 3,
    "live_score": "2-2",
-   "minute": "54'"
+   "minute": "62'"
   },
   {
    "league": "Bundesliga",
@@ -2805,7 +2825,7 @@
    "kickoff": "2026-12-06T14:30Z",
    "prio": 3,
    "live_score": "0-1",
-   "minute": "41'"
+   "minute": "HT"
   },
   {
    "league": "Ligue 1",
@@ -2825,7 +2845,27 @@
    "kickoff": "2026-12-06T14:00Z",
    "prio": 3,
    "live_score": "0-2",
-   "minute": "51'"
+   "minute": "59'"
+  },
+  {
+   "league": "La Liga 2",
+   "home": "Castellón",
+   "away": "Almería",
+   "status": "live",
+   "conf": 55,
+   "victoire": "Victoire Castellón",
+   "score_exact": "1-0 (18%) · 2-0 (13%)",
+   "double_chance": "1X 80%",
+   "corner": "N/D",
+   "over": "Under 2.5 65%",
+   "btts": "BTTS NON 64%",
+   "analyse": "2026-12-06 | Buts attendus Castellón 1.4 - Almería 0.6 | 1/N/2 : 55/25/20% | base sur 14 et 15 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (6 confrontations) : Castellón 3V · 1N · Almería 2V (scores : 5-2, 4-1, 0-1)  ||  Castellón : 2e/22 (31 pts en 14 m.) | repos 4 j | prochains : Eibar (La Liga 2, 3 j), Córdoba (La Liga 2, 7 j), Albacete (Coupe du Roi, 10 j)  ||  Almería : 1e/22 (35 pts en 15 m.) | repos 4 j | prochains : Albacete (La Liga 2, 5 j), Real Valladolid (La Liga 2, 13 j)",
+   "day": "2026-12-06",
+   "kickoff": "2026-12-06T15:15Z",
+   "prio": 9,
+   "live_score": "0-0",
+   "minute": "2'"
   },
   {
    "league": "Serie B",
@@ -2845,7 +2885,7 @@
    "kickoff": "2026-12-06T14:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "55'"
+   "minute": "64'"
   },
   {
    "league": "Serie B",
@@ -2864,8 +2904,8 @@
    "day": "2026-12-06",
    "kickoff": "2026-12-06T14:00Z",
    "prio": 9,
-   "live_score": "0-0",
-   "minute": "49'"
+   "live_score": "0-1",
+   "minute": "57'"
   },
   {
    "league": "Eredivisie",
@@ -2885,7 +2925,7 @@
    "kickoff": "2026-12-06T13:30Z",
    "prio": 9,
    "live_score": "4-0",
-   "minute": "82'"
+   "minute": "90'"
   },
   {
    "league": "Eredivisie",
@@ -2905,7 +2945,7 @@
    "kickoff": "2026-12-06T13:30Z",
    "prio": 9,
    "live_score": "2-2",
-   "minute": "70'"
+   "minute": "78'"
   },
   {
    "league": "Super League (GRE)",
@@ -2924,8 +2964,8 @@
    "day": "2026-12-06",
    "kickoff": "2026-12-06T14:00Z",
    "prio": 9,
-   "live_score": "1-2",
-   "minute": "49'"
+   "live_score": "1-3",
+   "minute": "58'"
   },
   {
    "league": "Bundesliga (AUT)",
@@ -2945,7 +2985,7 @@
    "kickoff": "2026-12-06T13:30Z",
    "prio": 9,
    "live_score": "4-2",
-   "minute": "81'"
+   "minute": "89'"
   },
   {
    "league": "Bundesliga (AUT)",
@@ -2964,8 +3004,8 @@
    "day": "2026-12-06",
    "kickoff": "2026-12-06T13:30Z",
    "prio": 9,
-   "live_score": "3-1",
-   "minute": "83'"
+   "live_score": "4-1",
+   "minute": "90'+1'"
   },
   {
    "league": "Superliga (DEN)",
@@ -2985,7 +3025,7 @@
    "kickoff": "2026-12-06T15:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "11'"
+   "minute": "19'"
   },
   {
    "league": "Russian Premier League",
@@ -3004,8 +3044,8 @@
    "day": "2026-12-06",
    "kickoff": "2026-12-06T14:00Z",
    "prio": 9,
-   "live_score": "0-0",
-   "minute": "HT"
+   "live_score": "0-1",
+   "minute": "53'"
   },
   {
    "league": "South African Premiership",
@@ -3025,7 +3065,7 @@
    "kickoff": "2026-12-06T13:30Z",
    "prio": 9,
    "live_score": "1-1",
-   "minute": "83'"
+   "minute": "90'+1'"
   },
   {
    "league": "Indian Super League",
@@ -3045,7 +3085,7 @@
    "kickoff": "2026-12-06T14:00Z",
    "prio": 9,
    "live_score": "1-2",
-   "minute": "50'"
+   "minute": "58'"
   },
   {
    "league": "Norwegian Eliteserien",
@@ -3065,7 +3105,7 @@
    "kickoff": "2026-12-06T13:30Z",
    "prio": 9,
    "live_score": "3-2",
-   "minute": "78'"
+   "minute": "87'"
   },
   {
    "league": "Dutch Keuken Kampioen Divisie",
@@ -3085,7 +3125,7 @@
    "kickoff": "2026-12-06T13:30Z",
    "prio": 10,
    "live_score": "1-0",
-   "minute": "82'"
+   "minute": "89'"
   },
   {
    "league": "Dutch Keuken Kampioen Divisie",
@@ -3105,7 +3145,7 @@
    "kickoff": "2026-12-06T13:30Z",
    "prio": 10,
    "live_score": "7-0",
-   "minute": "82'"
+   "minute": "90'"
   },
   {
    "league": "Liga Chili",
@@ -3125,25 +3165,7 @@
    "kickoff": "2026-12-06T15:00Z",
    "prio": 12,
    "live_score": "0-1",
-   "minute": "10'"
-  },
-  {
-   "league": "La Liga",
-   "home": "Athletic Club",
-   "away": "Real Madrid",
-   "status": "today",
-   "conf": 56,
-   "victoire": "Victoire Real Madrid",
-   "score_exact": "1-2 (11%) · 1-3 (6%)",
-   "double_chance": "12 78%",
-   "corner": "N/D",
-   "over": "Over 2.5 50%",
-   "btts": "BTTS OUI 51%",
-   "analyse": "2026-12-06 | Buts attendus Athletic Club 1.1 - Real Madrid 1.5 | 1/N/2 : 23/22/56% | base sur 12 et 14 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (8 confrontations) : Athletic Club 1V · 1N · Real Madrid 6V (scores : 0-2 x3, 1-1, 2-1)  ||  Athletic Club : 7e/20 (19 pts en 12 m.) | repos 5 j | prochains : Rayo Vallecano (La Liga, 3 j), Deportivo (La Liga, 7 j), Granada (Coupe du Roi, 11 j)  ||  Real Madrid : 2e/20 (33 pts en 14 m.) | repos 4 j | match europeen proche : rotation possible | prochains : Arsenal (Ligue des champions, 3 j), Osasuna (La Liga, 7 j), Real Ávila (Coupe du Roi, 11 j)",
-   "day": "2026-12-06",
-   "kickoff": "2026-12-06T15:15Z",
-   "prio": 3
+   "minute": "18'"
   },
   {
    "league": "Ligue 1",
@@ -3288,24 +3310,6 @@
    "day": "2026-12-06",
    "kickoff": "2026-12-06T20:00Z",
    "prio": 3
-  },
-  {
-   "league": "La Liga 2",
-   "home": "Castellón",
-   "away": "Almería",
-   "status": "today",
-   "conf": 55,
-   "victoire": "Victoire Castellón",
-   "score_exact": "1-0 (18%) · 2-0 (13%)",
-   "double_chance": "1X 80%",
-   "corner": "N/D",
-   "over": "Under 2.5 65%",
-   "btts": "BTTS NON 64%",
-   "analyse": "2026-12-06 | Buts attendus Castellón 1.4 - Almería 0.6 | 1/N/2 : 55/25/20% | base sur 14 et 15 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (6 confrontations) : Castellón 3V · 1N · Almería 2V (scores : 5-2, 4-1, 0-1)  ||  Castellón : 2e/22 (31 pts en 14 m.) | repos 4 j | prochains : Eibar (La Liga 2, 3 j), Córdoba (La Liga 2, 7 j), Albacete (Coupe du Roi, 10 j)  ||  Almería : 1e/22 (35 pts en 15 m.) | repos 4 j | prochains : Albacete (La Liga 2, 5 j), Real Valladolid (La Liga 2, 13 j)",
-   "day": "2026-12-06",
-   "kickoff": "2026-12-06T15:15Z",
-   "prio": 9
   },
   {
    "league": "Liga Portugal",
@@ -3845,6 +3849,42 @@
    "contexte": "Face-à-face (8 confrontations) : Deportivo Cuenca 1V · 4N · Delfín 3V (scores : 0-0 x3, 1-1, 0-2)  ||  Deportivo Cuenca : repos 9 j | prochains : Mushuc Runa (Liga Equateur, 7 j)  ||  Delfín : repos 9 j | prochains : Técnico Universitario (Liga Equateur, 7 j)",
    "day": "2026-12-06",
    "kickoff": "2026-12-06T19:00Z",
+   "prio": 12
+  },
+  {
+   "league": "Liga Equateur",
+   "home": "Técnico Universitario",
+   "away": "Orense",
+   "status": "today",
+   "conf": 51,
+   "victoire": "Victoire Técnico Universitario",
+   "score_exact": "2-1 (10%) · 3-1 (5%)",
+   "double_chance": "1X 75%",
+   "corner": "N/D",
+   "over": "Over 2.5 51%",
+   "btts": "BTTS OUI 53%",
+   "analyse": "2026-12-06 | Buts attendus Técnico Universitario 1.7 - Orense 1.1 | 1/N/2 : 51/25/25% | base sur 12 et 13 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (8 confrontations) : Técnico Universitario 4V · 2N · Orense 2V (scores : 2-1 x2, 1-2 x2, 1-1 x2)  ||  Técnico Universitario : repos 6 j | prochains : Delfín (Liga Equateur, 7 j)  ||  Orense : repos 9 j | prochains : Manta F.C. (Liga Equateur, 7 j)",
+   "day": "2026-12-06",
+   "kickoff": "2026-12-06T19:00Z",
+   "prio": 12
+  },
+  {
+   "league": "Liga Bolivie",
+   "home": "Always Ready",
+   "away": "GV San José",
+   "status": "today",
+   "conf": 86,
+   "victoire": "Victoire Always Ready",
+   "score_exact": "4-1 (7%) · 5-1 (6%)",
+   "double_chance": "1X 94%",
+   "corner": "N/D",
+   "over": "Over 2.5 90%",
+   "btts": "BTTS OUI 62%",
+   "analyse": "2026-12-06 | Buts attendus Always Ready 4.5 - GV San José 1.0 | 1/N/2 : 86/8/6% | base sur 13 et 12 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (7 confrontations) : Always Ready 5V · 1N · GV San José 1V (scores : 1-0 x3, 1-1, 0-1)  ||  Always Ready : repos 4 j | prochains : Real Potosí (Liga Bolivie, 7 j)  ||  GV San José : repos 3 j | prochains : Independiente Petrolero (Liga Bolivie, 6 j)",
+   "day": "2026-12-06",
+   "kickoff": "2026-12-06T20:00Z",
    "prio": 12
   },
   {
