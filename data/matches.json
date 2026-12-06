@@ -1,31 +1,31 @@
 {
- "date": "2026-12-06 19:04 UTC",
+ "date": "2026-12-06 19:12 UTC",
  "version": "V17",
- "ts": "2026-12-06T19:04:33.729254+00:00",
+ "ts": "2026-12-06T19:12:50.740484+00:00",
  "stats": {
-  "n": 809,
-  "n_avant": 426,
+  "n": 810,
+  "n_avant": 427,
   "dc": 77,
   "over": 58,
   "btts": 57,
   "score": 19,
   "1x2": 55,
-  "n_fav": 404,
+  "n_fav": 405,
   "serre": 75,
   "n_serre": 405,
   "base_dom": 47,
   "n_euro": 21,
   "dc_euro": 81,
-  "n_ctx": 314,
-  "brier_ctx": 0.632,
-  "brier_base": 0.636,
-  "n_h2h": 284,
-  "brier_h2h": 0.634,
-  "brier_noh2h": 0.639
+  "n_ctx": 315,
+  "brier_ctx": 0.631,
+  "brier_base": 0.635,
+  "n_h2h": 285,
+  "brier_h2h": 0.633,
+  "brier_noh2h": 0.638
  },
  "diag": [
   "Compétitions suivies : 91 dont 15 découvertes automatiquement",
-  "Matchs trouvés aujourd'hui par compétition : esp.2 3, usa.1 3, bol.1 3, ecu.1 3, chi.1 3, esp.1 2, por.1 2, col.1 2, ita.1 1, ita.2 1, fra.1 1, gre.1 1",
+  "Matchs trouvés aujourd'hui par compétition : esp.2 3, bol.1 3, ecu.1 3, chi.1 3, esp.1 2, por.1 2, usa.1 2, col.1 2, ita.1 1, ita.2 1, fra.1 1, gre.1 1",
   "Matchs ignorés car illisibles : 0",
   "Matchs sans données masqués (remplacés par d'autres) : 54",
   "Matchs africains affichés (à venir / live) : 0",
@@ -2744,8 +2744,8 @@
    "day": "2026-12-06",
    "kickoff": "2026-12-06T17:30Z",
    "prio": 3,
-   "live_score": "0-2",
-   "minute": "75'"
+   "live_score": "0-3",
+   "minute": "83'"
   },
   {
    "league": "La Liga 2",
@@ -2765,7 +2765,7 @@
    "kickoff": "2026-12-06T17:30Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "76'"
+   "minute": "85'"
   },
   {
    "league": "La Liga 2",
@@ -2785,7 +2785,7 @@
    "kickoff": "2026-12-06T17:30Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "75'"
+   "minute": "83'"
   },
   {
    "league": "Serie B",
@@ -2805,7 +2805,7 @@
    "kickoff": "2026-12-06T18:30Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "33'"
+   "minute": "41'"
   },
   {
    "league": "Liga Portugal",
@@ -2825,7 +2825,7 @@
    "kickoff": "2026-12-06T18:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "HT"
+   "minute": "52'"
   },
   {
    "league": "Super League (GRE)",
@@ -2845,27 +2845,7 @@
    "kickoff": "2026-12-06T17:30Z",
    "prio": 9,
    "live_score": "2-0",
-   "minute": "74'"
-  },
-  {
-   "league": "MLS",
-   "home": "Charlotte FC",
-   "away": "FC Cincinnati",
-   "status": "live",
-   "conf": 54,
-   "victoire": "Victoire Charlotte FC",
-   "score_exact": "2-1 (8%) · 3-1 (7%)",
-   "double_chance": "1X 82%",
-   "corner": "N/D",
-   "over": "Over 2.5 67%",
-   "btts": "BTTS OUI 68%",
-   "analyse": "2026-12-06 | Buts attendus Charlotte FC 2.3 - FC Cincinnati 1.3 | 1/N/2 : 54/28/18% | base sur 15 et 16 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (8 confrontations) : Charlotte FC 3V · 4N · FC Cincinnati 1V (scores : 2-2 x2, 0-3, 1-1)  ||  Charlotte FC : repos 8 j  ||  FC Cincinnati : repos 8 j",
-   "day": "2026-12-06",
-   "kickoff": "2026-12-06T17:00Z",
-   "prio": 9,
-   "live_score": "3-0",
-   "minute": "90'+4'"
+   "minute": "83'"
   },
   {
    "league": "Norwegian Eliteserien",
@@ -2885,7 +2865,7 @@
    "kickoff": "2026-12-06T18:15Z",
    "prio": 9,
    "live_score": "1-2",
-   "minute": "45'+4'"
+   "minute": "HT"
   },
   {
    "league": "Liga Equateur",
@@ -2905,7 +2885,7 @@
    "kickoff": "2026-12-06T19:00Z",
    "prio": 12,
    "live_score": "0-0",
-   "minute": "4'"
+   "minute": "11'"
   },
   {
    "league": "Liga Equateur",
@@ -2925,7 +2905,7 @@
    "kickoff": "2026-12-06T19:00Z",
    "prio": 12,
    "live_score": "0-0",
-   "minute": "4'"
+   "minute": "12'"
   },
   {
    "league": "Copa do Brasil",
@@ -2945,7 +2925,7 @@
    "kickoff": "2026-12-06T19:00Z",
    "prio": 13,
    "live_score": "0-0",
-   "minute": "1'"
+   "minute": "9'"
   },
   {
    "league": "Serie A",
@@ -3708,6 +3688,26 @@
    "minute": "FT"
   },
   {
+   "league": "MLS",
+   "home": "Charlotte FC",
+   "away": "FC Cincinnati",
+   "status": "finished",
+   "conf": 54,
+   "victoire": "Victoire Charlotte FC",
+   "score_exact": "2-1 (8%) · 3-1 (7%)",
+   "double_chance": "1X 82%",
+   "corner": "N/D",
+   "over": "Over 2.5 67%",
+   "btts": "BTTS OUI 68%",
+   "analyse": "Resultat 3-1 | 1X2 OK | DC OK | O/U OK | BTTS OK | Score OK | pronostic fige avant match",
+   "contexte": "Face-à-face (8 confrontations) : Charlotte FC 3V · 4N · FC Cincinnati 1V (scores : 2-2 x2, 0-3, 1-1)  ||  Charlotte FC : repos 8 j  ||  FC Cincinnati : repos 8 j",
+   "day": "2026-12-06",
+   "kickoff": "2026-12-06T17:00Z",
+   "prio": 9,
+   "live_score": "3-1",
+   "minute": "FT"
+  },
+  {
    "league": "Guatemalan Liga Nacional",
    "home": "Deportivo Mixco",
    "away": "Deportivo San Pedro",
@@ -4445,26 +4445,6 @@
    "kickoff": "2026-12-06T13:30Z",
    "prio": 10,
    "live_score": "7-0",
-   "minute": "FT"
-  },
-  {
-   "league": "South African Premiership",
-   "home": "TS Galaxy FC",
-   "away": "Richards Bay FC",
-   "status": "finished",
-   "conf": 71,
-   "victoire": "Serré : Nul ou Richards Bay FC",
-   "score_exact": "0-0 (15%) · 0-1 (13%)",
-   "double_chance": "X2 71%",
-   "corner": "N/D",
-   "over": "Under 2.5 68%",
-   "btts": "BTTS NON 58%",
-   "analyse": "Resultat 1-1 | 1X2 OK | DC OK | O/U OK | BTTS RATE | Score RATE | pronostic fige avant match",
-   "contexte": "⚠️ Peu ou pas de données pour : TS Galaxy FC, Richards Bay FC (estimation neutre, très incertaine). Face-à-face (8 confrontations) : TS Galaxy FC 1V · 4N · Richards Bay FC 3V (scores : 0-1 x3, 0-0 x2, 1-1 x2)  ||  TS Galaxy FC : prochains : Kaizer Chiefs (South African Premiership, 9 j), Milford FC (South African Premiership, 14 j)  ||  Richards Bay FC : repos 7 j | prochains : Orlando Pirates (South African Premiership, 10 j), Siwelele (South African Premiership, 14 j)",
-   "day": "2026-12-06",
-   "kickoff": "2026-12-06T13:30Z",
-   "prio": 9,
-   "live_score": "1-1",
    "minute": "FT"
   }
  ]
