@@ -1,40 +1,40 @@
 {
- "date": "2026-12-06 22:58 UTC",
+ "date": "2026-12-06 23:07 UTC",
  "version": "V17",
- "ts": "2026-12-06T22:58:31.979402+00:00",
+ "ts": "2026-12-06T23:07:02.858826+00:00",
  "stats": {
-  "n": 830,
-  "n_avant": 447,
+  "n": 831,
+  "n_avant": 448,
   "dc": 77,
   "over": 58,
   "btts": 57,
   "score": 19,
   "1x2": 55,
-  "n_fav": 415,
+  "n_fav": 416,
   "serre": 75,
   "n_serre": 415,
   "base_dom": 47,
   "n_euro": 21,
   "dc_euro": 81,
-  "n_ctx": 330,
-  "brier_ctx": 0.627,
-  "brier_base": 0.629,
-  "n_h2h": 300,
-  "brier_h2h": 0.629,
-  "brier_noh2h": 0.632
+  "n_ctx": 331,
+  "brier_ctx": 0.629,
+  "brier_base": 0.631,
+  "n_h2h": 301,
+  "brier_h2h": 0.631,
+  "brier_noh2h": 0.634
  },
  "diag": [
   "Compétitions suivies : 91 dont 15 découvertes automatiquement",
-  "Matchs trouvés aujourd'hui par compétition : col.1 2, usa.1 1, arg.1 1, uru.1 1, ecu.1 1, chi.1 1, arg.2 1, hon.1 1",
+  "Matchs trouvés aujourd'hui par compétition : col.1 2, usa.1 1, arg.1 1, uru.1 1, ecu.1 1, arg.2 1, hon.1 1",
   "Matchs ignorés car illisibles : 0",
-  "Matchs sans données masqués (remplacés par d'autres) : 45",
+  "Matchs sans données masqués (remplacés par d'autres) : 53",
   "Matchs africains affichés (à venir / live) : 0",
-  "Matchs ajoutés par le filet « tous les matchs ESPN » : 24",
+  "Matchs ajoutés par le filet « tous les matchs ESPN » : 25",
   "Cartes à venir affichées : 40 (jours : 2026-12-06, 2026-12-07, 2026-12-08)",
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:700~e:401879213\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 17 s"
+  "Durée du run : 4 s"
  ],
  "tickets": [
   {
@@ -2785,7 +2785,7 @@
    "kickoff": "2026-12-06T22:00Z",
    "prio": 12,
    "live_score": "1-0",
-   "minute": "HT"
+   "minute": "48'"
   },
   {
    "league": "Liga Equateur",
@@ -2805,27 +2805,7 @@
    "kickoff": "2026-12-06T21:30Z",
    "prio": 12,
    "live_score": "2-0",
-   "minute": "66'"
-  },
-  {
-   "league": "Liga Chili",
-   "home": "Universidad de Chile",
-   "away": "Unión La Calera",
-   "status": "live",
-   "conf": 64,
-   "victoire": "Victoire Universidad de Chile",
-   "score_exact": "3-0 (8%) · 4-0 (4%)",
-   "double_chance": "1X 86%",
-   "corner": "N/D",
-   "over": "Over 2.5 52%",
-   "btts": "BTTS NON 52%",
-   "analyse": "2026-12-06 | Buts attendus Universidad de Chile 2.0 - Unión La Calera 0.8 | 1/N/2 : 64/22/14% | base sur 10 et 9 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (8 confrontations) : Universidad de Chile 5V · 2N · Unión La Calera 1V (scores : 1-0 x2, 2-1, 1-1)  ||  Universidad de Chile : repos 7 j  ||  Unión La Calera : repos 7 j",
-   "day": "2026-12-06",
-   "kickoff": "2026-12-06T21:00Z",
-   "prio": 12,
-   "live_score": "0-1",
-   "minute": "90'+4'"
+   "minute": "74'"
   },
   {
    "league": "MLS",
@@ -3588,6 +3568,26 @@
    "minute": "FT"
   },
   {
+   "league": "Liga Chili",
+   "home": "Universidad de Chile",
+   "away": "Unión La Calera",
+   "status": "finished",
+   "conf": 64,
+   "victoire": "Victoire Universidad de Chile",
+   "score_exact": "3-0 (8%) · 4-0 (4%)",
+   "double_chance": "1X 86%",
+   "corner": "N/D",
+   "over": "Over 2.5 52%",
+   "btts": "BTTS NON 52%",
+   "analyse": "Resultat 0-1 | 1X2 RATE | DC RATE | O/U RATE | BTTS OK | Score RATE | pronostic fige avant match",
+   "contexte": "Face-à-face (8 confrontations) : Universidad de Chile 5V · 2N · Unión La Calera 1V (scores : 1-0 x2, 2-1, 1-1)  ||  Universidad de Chile : repos 7 j  ||  Unión La Calera : repos 7 j",
+   "day": "2026-12-06",
+   "kickoff": "2026-12-06T21:00Z",
+   "prio": 12,
+   "live_score": "0-1",
+   "minute": "FT"
+  },
+  {
    "league": "Liga Portugal",
    "home": "FC Famalicao",
    "away": "Académico de Viseu",
@@ -4325,26 +4325,6 @@
    "kickoff": "2026-12-06T15:30Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "FT"
-  },
-  {
-   "league": "Liga Portugal",
-   "home": "Rio Ave",
-   "away": "Casa Pia",
-   "status": "finished",
-   "conf": 76,
-   "victoire": "Serré : Nul ou Casa Pia",
-   "score_exact": "0-1 (12%) · 0-0 (12%)",
-   "double_chance": "X2 76%",
-   "corner": "N/D",
-   "over": "Under 2.5 60%",
-   "btts": "BTTS NON 52%",
-   "analyse": "Resultat 2-2 | 1X2 OK | DC OK | O/U RATE | BTTS RATE | Score RATE | pronostic fige avant match",
-   "contexte": "Face-à-face (8 confrontations) : Rio Ave 2V · 4N · Casa Pia 2V (scores : 1-1 x3, 0-1, 1-0)  ||  Rio Ave : 16e/18 (5 pts en 9 m.) | repos 8 j | prochains : Maritimo (Liga Portugal, 6 j)  ||  Casa Pia : 14e/18 (9 pts en 10 m.) | repos 6 j | prochains : C.D. Nacional (Liga Portugal, 7 j), Arouca (Liga Portugal, 13 j)",
-   "day": "2026-12-06",
-   "kickoff": "2026-12-06T15:30Z",
-   "prio": 9,
-   "live_score": "2-2",
    "minute": "FT"
   }
  ]
