@@ -1,7 +1,7 @@
 {
- "date": "2026-12-06 23:40 UTC",
+ "date": "2026-12-06 23:48 UTC",
  "version": "V17",
- "ts": "2026-12-06T23:40:28.104305+00:00",
+ "ts": "2026-12-06T23:48:53.001547+00:00",
  "stats": {
   "n": 832,
   "n_avant": 449,
@@ -25,18 +25,210 @@
  },
  "diag": [
   "Compétitions suivies : 91 dont 15 découvertes automatiquement",
-  "Matchs trouvés aujourd'hui par compétition : col.1 2, usa.1 1, arg.1 1, uru.1 1, arg.2 1, hon.1 1",
+  "Matchs trouvés aujourd'hui par compétition : usa.1 1, arg.1 1, col.1 1, uru.1 1, arg.2 1, hon.1 1",
   "Matchs ignorés car illisibles : 0",
   "Matchs sans données masqués (remplacés par d'autres) : 53",
   "Matchs africains affichés (à venir / live) : 0",
   "Matchs ajoutés par le filet « tous les matchs ESPN » : 25",
-  "Cartes à venir affichées : 40 (jours : 2026-12-06, 2026-12-07, 2026-12-08)",
+  "Cartes à venir affichées : 40 (jours : 2026-12-07, 2026-12-08)",
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:700~e:401879213\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 10 s"
+  "Durée du run : 8 s"
  ],
  "tickets": [
+  {
+   "v": 2,
+   "day": "2026-12-07",
+   "eligible": 21,
+   "tickets": [
+    {
+     "name": "Ticket 10 matchs (risqué)",
+     "rule": "60 à 79 %",
+     "target": 10,
+     "n": 10,
+     "legs": [
+      {
+       "id": "401878317",
+       "match": "Hibernian vs Rangers",
+       "league": "Scottish Premiership",
+       "time": "20:00",
+       "pick": "Under 3.5 buts",
+       "code": "U35",
+       "p": 73,
+       "ok": null,
+       "score": null
+      },
+      {
+       "id": "401912580",
+       "match": "Pakhtakor vs Tractor",
+       "league": "AFC Champions League",
+       "time": "13:45",
+       "pick": "Double chance 1X (Pakhtakor ou nul)",
+       "code": "1X",
+       "p": 72,
+       "ok": null,
+       "score": null
+      },
+      {
+       "id": "401876068",
+       "match": "Jong PSV vs De Graafschap",
+       "league": "Dutch Keuken Kampioen Divisie",
+       "time": "19:00",
+       "pick": "Under 3.5 buts",
+       "code": "U35",
+       "p": 72,
+       "ok": null,
+       "score": null
+      },
+      {
+       "id": "401875834",
+       "match": "FC Dordrecht vs Vitesse",
+       "league": "Dutch Keuken Kampioen Divisie",
+       "time": "19:00",
+       "pick": "Double chance 12 (pas de nul)",
+       "code": "12",
+       "p": 71,
+       "ok": null,
+       "score": null
+      },
+      {
+       "id": "401875011",
+       "match": "Venezia vs Sassuolo",
+       "league": "Serie A",
+       "time": "17:30",
+       "pick": "Under 3.5 buts",
+       "code": "U35",
+       "p": 71,
+       "ok": null,
+       "score": null
+      },
+      {
+       "id": "401875107",
+       "match": "Fiorentina vs Cagliari",
+       "league": "Serie A",
+       "time": "19:45",
+       "pick": "Double chance 1X (Fiorentina ou nul)",
+       "code": "1X",
+       "p": 71,
+       "ok": null,
+       "score": null
+      },
+      {
+       "id": "401882293",
+       "match": "Burgos vs Cádiz",
+       "league": "La Liga 2",
+       "time": "15:15",
+       "pick": "Over 1.5 buts",
+       "code": "O15",
+       "p": 70,
+       "ok": null,
+       "score": null
+      },
+      {
+       "id": "401937614",
+       "match": "Once Caldas vs Independiente Santa Fe",
+       "league": "Liga Colombia",
+       "time": "00:00",
+       "pick": "Double chance 12 (pas de nul)",
+       "code": "12",
+       "p": 70,
+       "ok": null,
+       "score": null
+      },
+      {
+       "id": "401912568",
+       "match": "Al Sadd vs Al-Quwa Al-Jawiya",
+       "league": "AFC Champions League",
+       "time": "18:15",
+       "pick": "Double chance 1X (Al Sadd ou nul)",
+       "code": "1X",
+       "p": 70,
+       "ok": null,
+       "score": null
+      },
+      {
+       "id": "401896715",
+       "match": "Panetolikos vs Atromitos",
+       "league": "Super League (GRE)",
+       "time": "17:00",
+       "pick": "Over 1.5 buts",
+       "code": "O15",
+       "p": 70,
+       "ok": null,
+       "score": null
+      }
+     ],
+     "combined": 3.2,
+     "status": "en cours"
+    },
+    {
+     "name": "Ticket 5 matchs (sûr)",
+     "rule": "80 % ou plus",
+     "target": 5,
+     "n": 5,
+     "legs": [
+      {
+       "id": "401937353",
+       "match": "Tristán Suárez vs Colón (Santa Fe)",
+       "league": "Argentine Nacional B",
+       "time": "00:00",
+       "pick": "Under 3.5 buts",
+       "code": "U35",
+       "p": 98,
+       "ok": null,
+       "score": null
+      },
+      {
+       "id": "401912579",
+       "match": "Al Wasl vs Al Ittihad",
+       "league": "AFC Champions League",
+       "time": "16:00",
+       "pick": "Over 1.5 buts",
+       "code": "O15",
+       "p": 91,
+       "ok": null,
+       "score": null
+      },
+      {
+       "id": "401875831",
+       "match": "Jong FC Utrecht vs Almere City",
+       "league": "Dutch Keuken Kampioen Divisie",
+       "time": "19:00",
+       "pick": "Over 1.5 buts",
+       "code": "O15",
+       "p": 89,
+       "ok": null,
+       "score": null
+      },
+      {
+       "id": "401874729",
+       "match": "Viborg FF vs Sønderjyske Fodbold",
+       "league": "Superliga (DEN)",
+       "time": "18:00",
+       "pick": "Over 1.5 buts",
+       "code": "O15",
+       "p": 89,
+       "ok": null,
+       "score": null
+      },
+      {
+       "id": "401883098",
+       "match": "Córdoba vs Las Palmas",
+       "league": "La Liga 2",
+       "time": "17:30",
+       "pick": "Over 1.5 buts",
+       "code": "O15",
+       "p": 89,
+       "ok": null,
+       "score": null
+      }
+     ],
+     "combined": 62.4,
+     "status": "en cours"
+    }
+   ]
+  },
   {
    "v": 2,
    "day": "2026-12-06",
@@ -2532,201 +2724,29 @@
      "status": "perdu"
     }
    ]
-  },
-  {
-   "v": 2,
-   "day": "2026-11-23",
-   "eligible": 24,
-   "tickets": [
-    {
-     "name": "Ticket 10 matchs (risqué)",
-     "rule": "60 à 79 %",
-     "target": 10,
-     "n": 10,
-     "legs": [
-      {
-       "id": "401875835",
-       "match": "Jong PSV vs Jong FC Utrecht",
-       "league": "Dutch Keuken Kampioen Divisie",
-       "time": "19:00",
-       "pick": "Double chance 1X (Jong PSV ou nul)",
-       "code": "1X",
-       "p": 76,
-       "ok": true,
-       "score": "3-2"
-      },
-      {
-       "id": "401933729",
-       "match": "Vancouver Whitecaps vs Real Salt Lake",
-       "league": "MLS",
-       "time": "01:30",
-       "pick": "Double chance 1X (Vancouver Whitecaps ou nul)",
-       "code": "1X",
-       "p": 74,
-       "ok": true,
-       "score": "2-0"
-      },
-      {
-       "id": "401930689",
-       "match": "Real Kashmir vs Dempo Sports Club",
-       "league": "Indian Football League",
-       "time": "13:00",
-       "pick": "Double chance 12 (pas de nul)",
-       "code": "12",
-       "p": 74,
-       "ok": true,
-       "score": "3-1"
-      },
-      {
-       "id": "401912611",
-       "match": "Tractor vs Al Wasl",
-       "league": "AFC Champions League",
-       "time": "16:00",
-       "pick": "Double chance 1X (Tractor ou nul)",
-       "code": "1X",
-       "p": 73,
-       "ok": false,
-       "score": "1-5"
-      },
-      {
-       "id": "401934683",
-       "match": "Albion FC vs Danubio",
-       "league": "Liga Uruguay",
-       "time": "22:30",
-       "pick": "Double chance 12 (pas de nul)",
-       "code": "12",
-       "p": 72,
-       "ok": false,
-       "score": "1-1"
-      },
-      {
-       "id": "401933762",
-       "match": "Instituto (Córdoba) vs Huracán",
-       "league": "Liga Argentina",
-       "time": "01:00",
-       "pick": "Over 1.5 buts",
-       "code": "O15",
-       "p": 72,
-       "ok": true,
-       "score": "2-1"
-      },
-      {
-       "id": "401882802",
-       "match": "Levante vs Elche",
-       "league": "La Liga",
-       "time": "20:00",
-       "pick": "Double chance 1X (Levante ou nul)",
-       "code": "1X",
-       "p": 72,
-       "ok": true,
-       "score": "1-1"
-      },
-      {
-       "id": "401876686",
-       "match": "Nantes vs Grenoble",
-       "league": "Ligue 2",
-       "time": "19:45",
-       "pick": "Under 3.5 buts",
-       "code": "U35",
-       "p": 71,
-       "ok": true,
-       "score": "1-0"
-      },
-      {
-       "id": "401888562",
-       "match": "Nacional Asunción vs Cerro Porteño",
-       "league": "Primera Paraguay",
-       "time": "23:15",
-       "pick": "Under 2.5 buts",
-       "code": "U25",
-       "p": 71,
-       "ok": true,
-       "score": "2-0"
-      },
-      {
-       "id": "401912610",
-       "match": "Al-Shamal vs Al Ahli",
-       "league": "AFC Champions League",
-       "time": "16:00",
-       "pick": "Double chance 1X (Al-Shamal ou nul)",
-       "code": "1X",
-       "p": 71,
-       "ok": true,
-       "score": "3-2"
-      }
-     ],
-     "combined": 4.0,
-     "status": "perdu"
-    },
-    {
-     "name": "Ticket 5 matchs (sûr)",
-     "rule": "80 % ou plus",
-     "target": 5,
-     "n": 5,
-     "legs": [
-      {
-       "id": "401933216",
-       "match": "Gimnasia y Tiro (Salta) vs Tristán Suárez",
-       "league": "Argentine Nacional B",
-       "time": "00:00",
-       "pick": "Under 3.5 buts",
-       "code": "U35",
-       "p": 95,
-       "ok": true,
-       "score": "0-0"
-      },
-      {
-       "id": "401875836",
-       "match": "Jong Ajax vs Jong AZ",
-       "league": "Dutch Keuken Kampioen Divisie",
-       "time": "19:00",
-       "pick": "Over 1.5 buts",
-       "code": "O15",
-       "p": 94,
-       "ok": true,
-       "score": "3-0"
-      },
-      {
-       "id": "401875009",
-       "match": "Monza vs Fiorentina",
-       "league": "Serie A",
-       "time": "19:45",
-       "pick": "Over 1.5 buts",
-       "code": "O15",
-       "p": 92,
-       "ok": true,
-       "score": "3-0"
-      },
-      {
-       "id": "401930027",
-       "match": "Real Oruro vs Guabirá",
-       "league": "Liga Bolivie",
-       "time": "19:00",
-       "pick": "Over 1.5 buts",
-       "code": "O15",
-       "p": 90,
-       "ok": true,
-       "score": "0-3"
-      },
-      {
-       "id": "401883110",
-       "match": "Ceuta vs Almería",
-       "league": "La Liga 2",
-       "time": "19:30",
-       "pick": "Double chance X2 (nul ou Almería)",
-       "code": "X2",
-       "p": 90,
-       "ok": true,
-       "score": "2-3"
-      }
-     ],
-     "combined": 66.5,
-     "status": "gagné"
-    }
-   ]
   }
  ],
  "matches": [
+  {
+   "league": "MLS",
+   "home": "Vancouver Whitecaps",
+   "away": "San Jose Earthquakes",
+   "status": "live",
+   "conf": 61,
+   "victoire": "Victoire Vancouver Whitecaps",
+   "score_exact": "2-1 (8%) · 3-1 (7%)",
+   "double_chance": "12 84%",
+   "corner": "N/D",
+   "over": "Over 2.5 66%",
+   "btts": "BTTS OUI 57%",
+   "analyse": "2026-12-06 | Buts attendus Vancouver Whitecaps 2.5 - San Jose Earthquakes 1.0 | 1/N/2 : 61/16/24% | base sur 17 et 17 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (8 confrontations) : Vancouver Whitecaps 3V · 1N · San Jose Earthquakes 4V (scores : 1-2 x2, 0-1 x2, 2-0 x2)  ||  Vancouver Whitecaps : repos 9 j  ||  San Jose Earthquakes : repos 4 j",
+   "day": "2026-12-06",
+   "kickoff": "2026-12-06T23:30Z",
+   "prio": 9,
+   "live_score": "0-0",
+   "minute": "7'"
+  },
   {
    "league": "Liga Argentina",
    "home": "River Plate",
@@ -2745,7 +2765,7 @@
    "kickoff": "2026-12-06T22:00Z",
    "prio": 9,
    "live_score": "5-1",
-   "minute": "78'"
+   "minute": "86'"
   },
   {
    "league": "Honduran Liga Nacional",
@@ -2765,7 +2785,7 @@
    "kickoff": "2026-12-06T23:15Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "24'"
+   "minute": "32'"
   },
   {
    "league": "Argentine Nacional B",
@@ -2785,7 +2805,7 @@
    "kickoff": "2026-12-06T22:00Z",
    "prio": 10,
    "live_score": "1-1",
-   "minute": "73'"
+   "minute": "82'"
   },
   {
    "league": "Liga Colombia",
@@ -2805,7 +2825,7 @@
    "kickoff": "2026-12-06T23:30Z",
    "prio": 12,
    "live_score": "0-0",
-   "minute": "10'"
+   "minute": "18'"
   },
   {
    "league": "Liga Uruguay",
@@ -2825,43 +2845,7 @@
    "kickoff": "2026-12-06T22:00Z",
    "prio": 12,
    "live_score": "1-0",
-   "minute": "82'"
-  },
-  {
-   "league": "MLS",
-   "home": "Vancouver Whitecaps",
-   "away": "San Jose Earthquakes",
-   "status": "today",
-   "conf": 61,
-   "victoire": "Victoire Vancouver Whitecaps",
-   "score_exact": "2-1 (8%) · 3-1 (7%)",
-   "double_chance": "12 84%",
-   "corner": "N/D",
-   "over": "Over 2.5 66%",
-   "btts": "BTTS OUI 57%",
-   "analyse": "2026-12-06 | Buts attendus Vancouver Whitecaps 2.5 - San Jose Earthquakes 1.0 | 1/N/2 : 61/16/24% | base sur 17 et 17 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (8 confrontations) : Vancouver Whitecaps 3V · 1N · San Jose Earthquakes 4V (scores : 1-2 x2, 0-1 x2, 2-0 x2)  ||  Vancouver Whitecaps : repos 9 j  ||  San Jose Earthquakes : repos 4 j",
-   "day": "2026-12-06",
-   "kickoff": "2026-12-06T23:30Z",
-   "prio": 9
-  },
-  {
-   "league": "Liga Colombia",
-   "home": "Once Caldas",
-   "away": "Independiente Santa Fe",
-   "status": "today",
-   "conf": 77,
-   "victoire": "Serré : Nul ou Independiente Santa Fe",
-   "score_exact": "0-1 (19%) · 0-0 (14%)",
-   "double_chance": "X2 77%",
-   "corner": "N/D",
-   "over": "Under 2.5 70%",
-   "btts": "BTTS NON 64%",
-   "analyse": "2026-12-06 | Buts attendus Once Caldas 0.8 - Independiente Santa Fe 1.1 | 1/N/2 : 23/30/47% | base sur 19 et 19 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (8 confrontations) : Once Caldas 1V · 2N · Independiente Santa Fe 5V (scores : 1-2 x2, 0-1 x2, 2-1)  ||  Once Caldas : repos 4 j | prochains : Atlético Nacional (Liga Colombia, 3 j)  ||  Independiente Santa Fe : repos 4 j | prochains : Independiente Medellín (Liga Colombia, 3 j)",
-   "day": "2026-12-06",
-   "kickoff": "2026-12-06T23:30Z",
-   "prio": 12
+   "minute": "90'"
   },
   {
    "league": "Serie A",
@@ -3186,6 +3170,24 @@
    "day": "2026-12-07",
    "kickoff": "2026-12-07T19:00Z",
    "prio": 10
+  },
+  {
+   "league": "Liga Colombia",
+   "home": "Once Caldas",
+   "away": "Independiente Santa Fe",
+   "status": "today",
+   "conf": 77,
+   "victoire": "Serré : Nul ou Independiente Santa Fe",
+   "score_exact": "0-1 (19%) · 0-0 (14%)",
+   "double_chance": "X2 77%",
+   "corner": "N/D",
+   "over": "Under 2.5 70%",
+   "btts": "BTTS NON 64%",
+   "analyse": "2026-12-07 | Buts attendus Once Caldas 0.8 - Independiente Santa Fe 1.1 | 1/N/2 : 23/30/47% | base sur 19 et 19 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (8 confrontations) : Once Caldas 1V · 2N · Independiente Santa Fe 5V (scores : 1-2 x2, 0-1 x2, 2-1)  ||  Once Caldas : repos 4 j | prochains : Atlético Nacional (Liga Colombia, 3 j)  ||  Independiente Santa Fe : repos 4 j | prochains : Independiente Medellín (Liga Colombia, 3 j)",
+   "day": "2026-12-07",
+   "kickoff": "2026-12-07T00:00Z",
+   "prio": 12
   },
   {
    "league": "Liga MX",
@@ -3545,6 +3547,24 @@
    "contexte": "Benevento : 9e/20 (19 pts en 14 m.) | repos 3 j | prochains : Mantova (Serie B, 4 j), Pisa (Serie B, 11 j)  ||  Padova : 13e/20 (17 pts en 15 m.) | enjeu fort (proche d'une zone cle) | repos 3 j | prochains : Juve Stabia (Serie B, 4 j), Cesena (Serie B, 11 j)",
    "day": "2026-12-08",
    "kickoff": "2026-12-08T11:30Z",
+   "prio": 9
+  },
+  {
+   "league": "Serie B",
+   "home": "Carrarese",
+   "away": "Pisa",
+   "status": "today",
+   "conf": 71,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "1-0 (13%) · 0-1 (12%)",
+   "double_chance": "12 71%",
+   "corner": "N/D",
+   "over": "Under 2.5 62%",
+   "btts": "BTTS NON 55%",
+   "analyse": "2026-12-08 | Buts attendus Carrarese 1.2 - Pisa 1.1 | 1/N/2 : 38/29/33% | base sur 14 et 15 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (2 confrontations) : Carrarese 1V · 0N · Pisa 1V (scores : 1-0, 1-2) - trop peu pour influer  ||  Carrarese : 7e/20 (22 pts en 14 m.) | repos 3 j | prochains : Cremonese (Serie B, 5 j), US Avellino (Serie B, 11 j)  ||  Pisa : 6e/20 (23 pts en 15 m.) | enjeu fort (proche d'une zone cle) | repos 4 j | prochains : Ascoli (Serie B, 4 j), Benevento (Serie B, 11 j)",
+   "day": "2026-12-08",
+   "kickoff": "2026-12-08T14:00Z",
    "prio": 9
   },
   {
