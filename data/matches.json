@@ -1,19 +1,19 @@
 {
- "date": "2026-12-06 18:06 UTC",
+ "date": "2026-12-06 18:14 UTC",
  "version": "V17",
- "ts": "2026-12-06T18:06:24.910735+00:00",
+ "ts": "2026-12-06T18:14:43.906768+00:00",
  "stats": {
-  "n": 802,
-  "n_avant": 419,
-  "dc": 77,
+  "n": 803,
+  "n_avant": 420,
+  "dc": 76,
   "over": 58,
   "btts": 57,
   "score": 19,
   "1x2": 54,
   "n_fav": 401,
   "serre": 75,
-  "n_serre": 401,
-  "base_dom": 47,
+  "n_serre": 402,
+  "base_dom": 46,
   "n_euro": 21,
   "dc_euro": 81,
   "n_ctx": 309,
@@ -25,7 +25,7 @@
  },
  "diag": [
   "Compétitions suivies : 91 dont 15 découvertes automatiquement",
-  "Matchs trouvés aujourd'hui par compétition : esp.2 3, usa.1 3, bol.1 3, ecu.1 3, chi.1 3, esp.1 2, ita.1 2, ita.2 2, fra.1 2, por.1 2, col.1 2, eng.1 1",
+  "Matchs trouvés aujourd'hui par compétition : esp.2 3, usa.1 3, bol.1 3, ecu.1 3, chi.1 3, esp.1 2, ita.1 2, fra.1 2, por.1 2, col.1 2, eng.1 1, ita.2 1",
   "Matchs ignorés car illisibles : 0",
   "Matchs sans données masqués (remplacés par d'autres) : 54",
   "Matchs africains affichés (à venir / live) : 0",
@@ -2745,7 +2745,7 @@
    "kickoff": "2026-12-06T16:30Z",
    "prio": 3,
    "live_score": "1-1",
-   "minute": "78'"
+   "minute": "87'"
   },
   {
    "league": "La Liga",
@@ -2765,7 +2765,7 @@
    "kickoff": "2026-12-06T17:30Z",
    "prio": 3,
    "live_score": "0-0",
-   "minute": "33'"
+   "minute": "43'"
   },
   {
    "league": "Serie A",
@@ -2784,8 +2784,8 @@
    "day": "2026-12-06",
    "kickoff": "2026-12-06T17:00Z",
    "prio": 3,
-   "live_score": "1-0",
-   "minute": "49'"
+   "live_score": "2-0",
+   "minute": "57'"
   },
   {
    "league": "Bundesliga",
@@ -2804,8 +2804,8 @@
    "day": "2026-12-06",
    "kickoff": "2026-12-06T16:30Z",
    "prio": 3,
-   "live_score": "4-1",
-   "minute": "75'"
+   "live_score": "5-2",
+   "minute": "83'"
   },
   {
    "league": "Ligue 1",
@@ -2824,8 +2824,8 @@
    "day": "2026-12-06",
    "kickoff": "2026-12-06T16:15Z",
    "prio": 3,
-   "live_score": "3-2",
-   "minute": "90'"
+   "live_score": "4-3",
+   "minute": "90'+9'"
   },
   {
    "league": "La Liga 2",
@@ -2845,7 +2845,7 @@
    "kickoff": "2026-12-06T17:30Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "36'"
+   "minute": "44'"
   },
   {
    "league": "La Liga 2",
@@ -2865,27 +2865,7 @@
    "kickoff": "2026-12-06T17:30Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "36'"
-  },
-  {
-   "league": "Serie B",
-   "home": "Hellas Verona",
-   "away": "Palermo",
-   "status": "live",
-   "conf": 78,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "1-2 (9%) · 2-1 (7%)",
-   "double_chance": "12 78%",
-   "corner": "N/D",
-   "over": "Over 2.5 68%",
-   "btts": "BTTS OUI 68%",
-   "analyse": "2026-12-06 | Buts attendus Hellas Verona 1.6 - Palermo 1.9 | 1/N/2 : 33/22/45% | base sur 14 et 14 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Hellas Verona : 12e/20 (17 pts en 14 m.) | repos 8 j | prochains : US Avellino (Serie B, 3 j), Sudtirol (Serie B, 7 j), Cremonese (Serie B, 12 j)  ||  Palermo : 1e/20 (33 pts en 14 m.) | repos 8 j | prochains : Cremonese (Serie B, 3 j), Cesena (Serie B, 6 j), Bologna (Coupe d'Italie, 9 j)",
-   "day": "2026-12-06",
-   "kickoff": "2026-12-06T16:15Z",
-   "prio": 9,
-   "live_score": "2-2",
-   "minute": "90'+2'"
+   "minute": "45'"
   },
   {
    "league": "Liga Portugal",
@@ -2905,7 +2885,7 @@
    "kickoff": "2026-12-06T18:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "5'"
+   "minute": "13'"
   },
   {
    "league": "Super League (GRE)",
@@ -2925,7 +2905,7 @@
    "kickoff": "2026-12-06T17:30Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "34'"
+   "minute": "43'"
   },
   {
    "league": "Superliga (DEN)",
@@ -2944,8 +2924,8 @@
    "day": "2026-12-06",
    "kickoff": "2026-12-06T17:00Z",
    "prio": 9,
-   "live_score": "1-1",
-   "minute": "HT"
+   "live_score": "1-2",
+   "minute": "53'"
   },
   {
    "league": "MLS",
@@ -2985,7 +2965,7 @@
    "kickoff": "2026-12-06T17:00Z",
    "prio": 9,
    "live_score": "2-1",
-   "minute": "HT"
+   "minute": "49'"
   },
   {
    "league": "Russian Premier League",
@@ -3005,7 +2985,7 @@
    "kickoff": "2026-12-06T16:30Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "66'"
+   "minute": "74'"
   },
   {
    "league": "Serie A",
@@ -3726,6 +3706,26 @@
    "day": "2026-12-07",
    "kickoff": "2026-12-07T19:00Z",
    "prio": 10
+  },
+  {
+   "league": "Serie B",
+   "home": "Hellas Verona",
+   "away": "Palermo",
+   "status": "finished",
+   "conf": 78,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "1-2 (9%) · 2-1 (7%)",
+   "double_chance": "12 78%",
+   "corner": "N/D",
+   "over": "Over 2.5 68%",
+   "btts": "BTTS OUI 68%",
+   "analyse": "Resultat 2-2 | 1X2 RATE | DC RATE | O/U OK | BTTS OK | Score RATE | pronostic fige avant match",
+   "contexte": "Hellas Verona : 12e/20 (17 pts en 14 m.) | repos 8 j | prochains : US Avellino (Serie B, 3 j), Sudtirol (Serie B, 7 j), Cremonese (Serie B, 12 j)  ||  Palermo : 1e/20 (33 pts en 14 m.) | repos 8 j | prochains : Cremonese (Serie B, 3 j), Cesena (Serie B, 6 j), Bologna (Coupe d'Italie, 9 j)",
+   "day": "2026-12-06",
+   "kickoff": "2026-12-06T16:15Z",
+   "prio": 9,
+   "live_score": "2-2",
+   "minute": "FT"
   },
   {
    "league": "Super Lig",
@@ -4505,26 +4505,6 @@
    "kickoff": "2026-12-06T13:00Z",
    "prio": 9,
    "live_score": "3-1",
-   "minute": "FT"
-  },
-  {
-   "league": "Superliga (DEN)",
-   "home": "FC Nordsjælland",
-   "away": "Lyngby Boldklub",
-   "status": "finished",
-   "conf": 58,
-   "victoire": "Victoire FC Nordsjælland",
-   "score_exact": "2-1 (7%) · 3-1 (7%)",
-   "double_chance": "1X 85%",
-   "corner": "N/D",
-   "over": "Over 2.5 75%",
-   "btts": "BTTS OUI 72%",
-   "analyse": "Resultat 0-0 | 1X2 RATE | DC OK | O/U RATE | BTTS RATE | Score RATE | pronostic fige avant match",
-   "contexte": "Face-à-face (7 confrontations) : FC Nordsjælland 2V · 4N · Lyngby Boldklub 1V (scores : 1-1 x3, 2-1, 3-2)  ||  FC Nordsjælland : 6e/12 (19 pts en 13 m.) | repos 6 j | match europeen proche : rotation possible | prochains : Hajduk Split (Conference League, 4 j), KuPS Kuopio (Conference League, 11 j)  ||  Lyngby Boldklub : 11e/12 (9 pts en 12 m.) | repos 7 j",
-   "day": "2026-12-06",
-   "kickoff": "2026-12-06T13:00Z",
-   "prio": 9,
-   "live_score": "0-0",
    "minute": "FT"
   }
  ]
