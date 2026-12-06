@@ -1,10 +1,10 @@
 {
- "date": "2026-12-06 14:54 UTC",
+ "date": "2026-12-06 15:02 UTC",
  "version": "V17",
- "ts": "2026-12-06T14:54:35.912218+00:00",
+ "ts": "2026-12-06T15:02:53.592164+00:00",
  "stats": {
-  "n": 775,
-  "n_avant": 392,
+  "n": 776,
+  "n_avant": 393,
   "dc": 77,
   "over": 57,
   "btts": 57,
@@ -12,24 +12,24 @@
   "1x2": 55,
   "n_fav": 387,
   "serre": 76,
-  "n_serre": 388,
+  "n_serre": 389,
   "base_dom": 47,
   "n_euro": 21,
   "dc_euro": 81,
-  "n_ctx": 286,
+  "n_ctx": 287,
   "brier_ctx": 0.63,
-  "brier_base": 0.637,
+  "brier_base": 0.636,
   "n_h2h": 263,
   "brier_h2h": 0.628,
   "brier_noh2h": 0.634
  },
  "diag": [
   "Compétitions suivies : 91 dont 15 découvertes automatiquement",
-  "Matchs trouvés aujourd'hui par compétition : esp.2 5, nor.1 5, ita.2 4, por.1 4, gre.1 4, chi.1 4, ned.2 4, eng.1 3, esp.1 3, ita.1 3, fra.1 3, aut.1 3",
+  "Matchs trouvés aujourd'hui par compétition : nor.1 5, esp.2 4, ita.2 4, por.1 4, gre.1 4, chi.1 4, ned.2 4, eng.1 3, esp.1 3, ita.1 3, fra.1 3, aut.1 3",
   "Matchs ignorés car illisibles : 0",
   "Matchs sans données masqués (remplacés par d'autres) : 54",
   "Matchs africains affichés (à venir / live) : 0",
-  "Matchs ajoutés par le filet « tous les matchs ESPN » : 34",
+  "Matchs ajoutés par le filet « tous les matchs ESPN » : 33",
   "Cartes à venir affichées : 40 (jours : 2026-12-06, 2026-12-07, 2026-12-08)",
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:700~e:401879213\"}",
   "Compétitions sans nom : aucune",
@@ -2765,7 +2765,7 @@
    "kickoff": "2026-12-06T14:00Z",
    "prio": 3,
    "live_score": "0-1",
-   "minute": "45'+10'"
+   "minute": "HT"
   },
   {
    "league": "Serie A",
@@ -2805,7 +2805,7 @@
    "kickoff": "2026-12-06T14:30Z",
    "prio": 3,
    "live_score": "0-1",
-   "minute": "25'"
+   "minute": "33'"
   },
   {
    "league": "Ligue 1",
@@ -2828,26 +2828,6 @@
    "minute": "HT"
   },
   {
-   "league": "La Liga 2",
-   "home": "RC Celta Fortuna",
-   "away": "Mallorca",
-   "status": "live",
-   "conf": 73,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "0-1 (12%) · 1-0 (10%)",
-   "double_chance": "12 73%",
-   "corner": "N/D",
-   "over": "Under 2.5 56%",
-   "btts": "BTTS NON 51%",
-   "analyse": "2026-12-06 | Buts attendus RC Celta Fortuna 1.1 - Mallorca 1.3 | 1/N/2 : 31/27/42% | base sur 15 et 14 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "RC Celta Fortuna : 18e/22 (14 pts en 15 m.) | enjeu fort (proche d'une zone cle) | repos 6 j | prochains : Las Palmas (La Liga 2, 6 j)  ||  Mallorca : 8e/22 (22 pts en 14 m.) | repos 4 j | prochains : FC Andorra (La Liga 2, 3 j), Burgos (La Liga 2, 7 j), Albacete (La Liga 2, 14 j)",
-   "day": "2026-12-06",
-   "kickoff": "2026-12-06T13:00Z",
-   "prio": 9,
-   "live_score": "0-1",
-   "minute": "90'+6'"
-  },
-  {
    "league": "Serie B",
    "home": "Cremonese",
    "away": "Catanzaro",
@@ -2865,7 +2845,7 @@
    "kickoff": "2026-12-06T14:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "HT"
+   "minute": "47'"
   },
   {
    "league": "Serie B",
@@ -2904,28 +2884,8 @@
    "day": "2026-12-06",
    "kickoff": "2026-12-06T13:30Z",
    "prio": 9,
-   "live_score": "2-0",
-   "minute": "65'"
-  },
-  {
-   "league": "Eredivisie",
-   "home": "Go Ahead Eagles",
-   "away": "FC Twente",
-   "status": "live",
-   "conf": 71,
-   "victoire": "Victoire FC Twente",
-   "score_exact": "1-2 (8%) · 1-3 (8%)",
-   "double_chance": "X2 89%",
-   "corner": "N/D",
-   "over": "Over 2.5 72%",
-   "btts": "BTTS OUI 60%",
-   "analyse": "2026-12-06 | Buts attendus Go Ahead Eagles 1.0 - FC Twente 2.8 | 1/N/2 : 11/17/71% | base sur 12 et 12 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (8 confrontations) : Go Ahead Eagles 1V · 2N · FC Twente 5V (scores : 1-1, 2-0, 1-3)  ||  Go Ahead Eagles : 13e/18 (13 pts en 12 m.) | repos 8 j | prochains : Heerenveen (Eredivisie, 6 j), Ajax Amsterdam (Eredivisie, 14 j)  ||  FC Twente : 2e/18 (27 pts en 12 m.) | repos 7 j | match europeen proche : rotation possible | prochains : AGF (Conference League, 4 j), Kairat Almaty (Conference League, 11 j), Feyenoord Rotterdam (Eredivisie, 14 j)",
-   "day": "2026-12-06",
-   "kickoff": "2026-12-06T13:30Z",
-   "prio": 9,
-   "live_score": "1-1",
-   "minute": "63'"
+   "live_score": "3-0",
+   "minute": "74'"
   },
   {
    "league": "Super League (GRE)",
@@ -2964,8 +2924,8 @@
    "day": "2026-12-06",
    "kickoff": "2026-12-06T13:30Z",
    "prio": 9,
-   "live_score": "2-2",
-   "minute": "65'"
+   "live_score": "4-2",
+   "minute": "73'"
   },
   {
    "league": "Bundesliga (AUT)",
@@ -2985,7 +2945,27 @@
    "kickoff": "2026-12-06T13:30Z",
    "prio": 9,
    "live_score": "3-1",
-   "minute": "66'"
+   "minute": "75'"
+  },
+  {
+   "league": "Superliga (DEN)",
+   "home": "Brøndby IF",
+   "away": "Odense Boldklub",
+   "status": "live",
+   "conf": 78,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "2-1 (9%) · 1-2 (8%)",
+   "double_chance": "12 78%",
+   "corner": "N/D",
+   "over": "Over 2.5 59%",
+   "btts": "BTTS OUI 60%",
+   "analyse": "2026-12-06 | Buts attendus Brøndby IF 1.5 - Odense Boldklub 1.5 | 1/N/2 : 42/22/37% | base sur 12 et 12 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (7 confrontations) : Brøndby IF 4V · 1N · Odense Boldklub 2V (scores : 1-2 x2, 2-0, 1-1)  ||  Brøndby IF : 8e/12 (13 pts en 12 m.) | repos 9 j  ||  Odense Boldklub : 6e/12 (20 pts en 12 m.) | repos 6 j",
+   "day": "2026-12-06",
+   "kickoff": "2026-12-06T15:00Z",
+   "prio": 9,
+   "live_score": "0-0",
+   "minute": "3'"
   },
   {
    "league": "Russian Premier League",
@@ -3005,7 +2985,7 @@
    "kickoff": "2026-12-06T14:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "45'+2'"
+   "minute": "HT"
   },
   {
    "league": "South African Premiership",
@@ -3024,8 +3004,8 @@
    "day": "2026-12-06",
    "kickoff": "2026-12-06T13:30Z",
    "prio": 9,
-   "live_score": "1-0",
-   "minute": "66'"
+   "live_score": "1-1",
+   "minute": "74'"
   },
   {
    "league": "Indian Super League",
@@ -3064,8 +3044,8 @@
    "day": "2026-12-06",
    "kickoff": "2026-12-06T13:30Z",
    "prio": 9,
-   "live_score": "3-1",
-   "minute": "62'"
+   "live_score": "3-2",
+   "minute": "70'"
   },
   {
    "league": "Dutch Keuken Kampioen Divisie",
@@ -3084,8 +3064,8 @@
    "day": "2026-12-06",
    "kickoff": "2026-12-06T13:30Z",
    "prio": 10,
-   "live_score": "0-0",
-   "minute": "65'"
+   "live_score": "1-0",
+   "minute": "73'"
   },
   {
    "league": "Dutch Keuken Kampioen Divisie",
@@ -3104,8 +3084,28 @@
    "day": "2026-12-06",
    "kickoff": "2026-12-06T13:30Z",
    "prio": 10,
-   "live_score": "5-0",
-   "minute": "66'"
+   "live_score": "7-0",
+   "minute": "74'"
+  },
+  {
+   "league": "Liga Chili",
+   "home": "Universidad de Concepción",
+   "away": "Universidad Católica",
+   "status": "live",
+   "conf": 77,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "1-2 (9%) · 2-1 (7%)",
+   "double_chance": "12 77%",
+   "corner": "N/D",
+   "over": "Over 2.5 62%",
+   "btts": "BTTS OUI 63%",
+   "analyse": "2026-12-06 | Buts attendus Universidad de Concepción 1.4 - Universidad Católica 1.8 | 1/N/2 : 30/23/47% | base sur 11 et 11 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (1 confrontation) : Universidad de Concepción 0V · 0N · Universidad Católica 1V (scores : 1-5) - trop peu pour influer  ||  Universidad de Concepción : repos 7 j  ||  Universidad Católica : repos 7 j",
+   "day": "2026-12-06",
+   "kickoff": "2026-12-06T15:00Z",
+   "prio": 12,
+   "live_score": "0-0",
+   "minute": "1'"
   },
   {
    "league": "La Liga",
@@ -3268,24 +3268,6 @@
    "day": "2026-12-06",
    "kickoff": "2026-12-06T20:00Z",
    "prio": 3
-  },
-  {
-   "league": "Superliga (DEN)",
-   "home": "Brøndby IF",
-   "away": "Odense Boldklub",
-   "status": "today",
-   "conf": 78,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "2-1 (9%) · 1-2 (8%)",
-   "double_chance": "12 78%",
-   "corner": "N/D",
-   "over": "Over 2.5 59%",
-   "btts": "BTTS OUI 60%",
-   "analyse": "2026-12-06 | Buts attendus Brøndby IF 1.5 - Odense Boldklub 1.5 | 1/N/2 : 42/22/37% | base sur 12 et 12 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (7 confrontations) : Brøndby IF 4V · 1N · Odense Boldklub 2V (scores : 1-2 x2, 2-0, 1-1)  ||  Brøndby IF : 8e/12 (13 pts en 12 m.) | repos 9 j  ||  Odense Boldklub : 6e/12 (20 pts en 12 m.) | repos 6 j",
-   "day": "2026-12-06",
-   "kickoff": "2026-12-06T15:00Z",
-   "prio": 9
   },
   {
    "league": "La Liga 2",
@@ -3828,6 +3810,24 @@
    "prio": 10
   },
   {
+   "league": "Liga Equateur",
+   "home": "Deportivo Cuenca",
+   "away": "Delfín",
+   "status": "today",
+   "conf": 74,
+   "victoire": "Serré : Nul ou Deportivo Cuenca",
+   "score_exact": "0-0 (12%) · 1-0 (11%)",
+   "double_chance": "1X 74%",
+   "corner": "N/D",
+   "over": "Under 2.5 61%",
+   "btts": "BTTS NON 53%",
+   "analyse": "2026-12-06 | Buts attendus Deportivo Cuenca 1.5 - Delfín 0.9 | 1/N/2 : 41/33/26% | base sur 12 et 13 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (8 confrontations) : Deportivo Cuenca 1V · 4N · Delfín 3V (scores : 0-0 x3, 1-1, 0-2)  ||  Deportivo Cuenca : repos 9 j | prochains : Mushuc Runa (Liga Equateur, 7 j)  ||  Delfín : repos 9 j | prochains : Técnico Universitario (Liga Equateur, 7 j)",
+   "day": "2026-12-06",
+   "kickoff": "2026-12-06T19:00Z",
+   "prio": 12
+  },
+  {
    "league": "La Liga",
    "home": "Osasuna",
    "away": "Elche",
@@ -3845,6 +3845,26 @@
    "kickoff": "2026-12-06T13:00Z",
    "prio": 3,
    "live_score": "2-0",
+   "minute": "FT"
+  },
+  {
+   "league": "La Liga 2",
+   "home": "RC Celta Fortuna",
+   "away": "Mallorca",
+   "status": "finished",
+   "conf": 73,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "0-1 (12%) · 1-0 (10%)",
+   "double_chance": "12 73%",
+   "corner": "N/D",
+   "over": "Under 2.5 56%",
+   "btts": "BTTS NON 51%",
+   "analyse": "Resultat 0-1 | 1X2 OK | DC OK | O/U OK | BTTS OK | Score OK | pronostic fige avant match",
+   "contexte": "RC Celta Fortuna : 18e/22 (14 pts en 15 m.) | enjeu fort (proche d'une zone cle) | repos 6 j | prochains : Las Palmas (La Liga 2, 6 j)  ||  Mallorca : 8e/22 (22 pts en 14 m.) | repos 4 j | prochains : FC Andorra (La Liga 2, 3 j), Burgos (La Liga 2, 7 j), Albacete (La Liga 2, 14 j)",
+   "day": "2026-12-06",
+   "kickoff": "2026-12-06T13:00Z",
+   "prio": 9,
+   "live_score": "0-1",
    "minute": "FT"
   },
   {
@@ -4605,26 +4625,6 @@
    "kickoff": "2026-12-05T21:00Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "FT"
-  },
-  {
-   "league": "Liga Portugal",
-   "home": "Braga",
-   "away": "Arouca",
-   "status": "finished",
-   "conf": 75,
-   "victoire": "Serré : Nul ou Braga",
-   "score_exact": "1-0 (25%) · 0-0 (15%)",
-   "double_chance": "1X 75%",
-   "corner": "N/D",
-   "over": "Under 2.5 78%",
-   "btts": "BTTS NON 73%",
-   "analyse": "Resultat 3-2 | 1X2 OK | DC OK | O/U RATE | BTTS RATE | Score RATE | pronostic fige avant match",
-   "contexte": "Face-à-face (8 confrontations) : Braga 7V · 0N · Arouca 1V (scores : 1-0 x2, 2-1 x2, 6-0)  ||  Braga : 7e/18 (17 pts en 11 m.) | repos 5 j | prochains : SK Brann (Conference League, 5 j), Benfica (Liga Portugal, 9 j), Egnatia (Conference League, 12 j)  ||  Arouca : 8e/18 (15 pts en 10 m.) | repos 7 j | prochains : Académico de Viseu (Liga Portugal, 6 j), Casa Pia (Liga Portugal, 14 j)",
-   "day": "2026-12-05",
-   "kickoff": "2026-12-05T20:30Z",
-   "prio": 9,
-   "live_score": "3-2",
    "minute": "FT"
   }
  ]
