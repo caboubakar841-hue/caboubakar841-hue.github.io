@@ -1,10 +1,10 @@
 {
- "date": "2026-12-06 03:55 UTC",
+ "date": "2026-12-06 04:04 UTC",
  "version": "V17",
- "ts": "2026-12-06T03:55:57.408375+00:00",
+ "ts": "2026-12-06T04:04:15.827667+00:00",
  "stats": {
-  "n": 755,
-  "n_avant": 372,
+  "n": 756,
+  "n_avant": 373,
   "dc": 77,
   "over": 58,
   "btts": 57,
@@ -12,16 +12,16 @@
   "1x2": 55,
   "n_fav": 379,
   "serre": 75,
-  "n_serre": 376,
-  "base_dom": 46,
+  "n_serre": 377,
+  "base_dom": 47,
   "n_euro": 21,
   "dc_euro": 81,
-  "n_ctx": 273,
+  "n_ctx": 274,
   "brier_ctx": 0.632,
-  "brier_base": 0.638,
-  "n_h2h": 250,
-  "brier_h2h": 0.63,
-  "brier_noh2h": 0.635
+  "brier_base": 0.637,
+  "n_h2h": 251,
+  "brier_h2h": 0.629,
+  "brier_noh2h": 0.634
  },
  "diag": [
   "Compétitions suivies : 91 dont 15 découvertes automatiquement",
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:700~e:401879213\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 5 s"
+  "Durée du run : 7 s"
  ],
  "tickets": [
   {
@@ -2728,26 +2728,6 @@
  ],
  "matches": [
   {
-   "league": "Salvadoran Primera Division",
-   "home": "CD FAS",
-   "away": "Isidro Metapán",
-   "status": "live",
-   "conf": 78,
-   "victoire": "Serré : Nul ou CD FAS",
-   "score_exact": "1-0 (12%) · 0-0 (11%)",
-   "double_chance": "1X 78%",
-   "corner": "N/D",
-   "over": "Under 2.5 58%",
-   "btts": "BTTS NON 50%",
-   "analyse": "2026-12-06 | Buts attendus CD FAS 1.4 - Isidro Metapán 1.0 | 1/N/2 : 44/33/22% | base sur 19 et 17 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (8 confrontations) : CD FAS 3V · 4N · Isidro Metapán 1V (scores : 0-0 x3, 2-1, 1-3)  ||  CD FAS : repos 7 j | prochains : Isidro Metapán (Salvadoran Primera Division, 7 j)  ||  Isidro Metapán : repos 14 j | prochains : CD FAS (Salvadoran Primera Division, 7 j)",
-   "day": "2026-12-06",
-   "kickoff": "2026-12-06T02:00Z",
-   "prio": 9,
-   "live_score": "3-0",
-   "minute": "89'"
-  },
-  {
    "league": "Liga MX",
    "home": "Cruz Azul",
    "away": "Toluca",
@@ -3508,6 +3488,26 @@
    "minute": "FT"
   },
   {
+   "league": "Salvadoran Primera Division",
+   "home": "CD FAS",
+   "away": "Isidro Metapán",
+   "status": "finished",
+   "conf": 78,
+   "victoire": "Serré : Nul ou CD FAS",
+   "score_exact": "1-0 (12%) · 0-0 (11%)",
+   "double_chance": "1X 78%",
+   "corner": "N/D",
+   "over": "Under 2.5 58%",
+   "btts": "BTTS NON 50%",
+   "analyse": "Resultat 3-0 | 1X2 OK | DC OK | O/U RATE | BTTS OK | Score RATE | pronostic fige avant match",
+   "contexte": "Face-à-face (8 confrontations) : CD FAS 3V · 4N · Isidro Metapán 1V (scores : 0-0 x3, 2-1, 1-3)  ||  CD FAS : repos 7 j | prochains : Isidro Metapán (Salvadoran Primera Division, 7 j)  ||  Isidro Metapán : repos 14 j | prochains : CD FAS (Salvadoran Primera Division, 7 j)",
+   "day": "2026-12-06",
+   "kickoff": "2026-12-06T02:00Z",
+   "prio": 9,
+   "live_score": "3-0",
+   "minute": "FT"
+  },
+  {
    "league": "Honduran Liga Nacional",
    "home": "FC Motagua",
    "away": "UPNFM",
@@ -4265,26 +4265,6 @@
    "kickoff": "2026-12-05T18:00Z",
    "prio": 9,
    "live_score": "2-2",
-   "minute": "FT"
-  },
-  {
-   "league": "Women's International Friendly",
-   "home": "Malta",
-   "away": "Israel",
-   "status": "finished",
-   "conf": 55,
-   "victoire": "Victoire Malta",
-   "score_exact": "1-0 (15%) · 2-0 (11%)",
-   "double_chance": "1X 81%",
-   "corner": "N/D",
-   "over": "Under 2.5 57%",
-   "btts": "BTTS NON 56%",
-   "analyse": "Resultat 1-2 | 1X2 RATE | DC RATE | O/U RATE | BTTS RATE | Score RATE | calcule apres coup, sans voir le match",
-   "contexte": "",
-   "day": "2026-12-05",
-   "kickoff": "2026-12-05T18:00Z",
-   "prio": 13,
-   "live_score": "1-2",
    "minute": "FT"
   }
  ]
