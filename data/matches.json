@@ -1,7 +1,7 @@
 {
- "date": "2026-12-06 15:02 UTC",
+ "date": "2026-12-06 15:11 UTC",
  "version": "V17",
- "ts": "2026-12-06T15:02:53.592164+00:00",
+ "ts": "2026-12-06T15:11:13.999842+00:00",
  "stats": {
   "n": 776,
   "n_avant": 393,
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:700~e:401879213\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 4 s"
+  "Durée du run : 3 s"
  ],
  "tickets": [
   {
@@ -2745,7 +2745,7 @@
    "kickoff": "2026-12-06T14:00Z",
    "prio": 3,
    "live_score": "1-1",
-   "minute": "HT"
+   "minute": "52'"
   },
   {
    "league": "Premier League",
@@ -2765,7 +2765,7 @@
    "kickoff": "2026-12-06T14:00Z",
    "prio": 3,
    "live_score": "0-1",
-   "minute": "HT"
+   "minute": "47'"
   },
   {
    "league": "Serie A",
@@ -2784,8 +2784,8 @@
    "day": "2026-12-06",
    "kickoff": "2026-12-06T14:00Z",
    "prio": 3,
-   "live_score": "1-2",
-   "minute": "HT"
+   "live_score": "2-2",
+   "minute": "54'"
   },
   {
    "league": "Bundesliga",
@@ -2805,7 +2805,7 @@
    "kickoff": "2026-12-06T14:30Z",
    "prio": 3,
    "live_score": "0-1",
-   "minute": "33'"
+   "minute": "41'"
   },
   {
    "league": "Ligue 1",
@@ -2824,8 +2824,8 @@
    "day": "2026-12-06",
    "kickoff": "2026-12-06T14:00Z",
    "prio": 3,
-   "live_score": "0-1",
-   "minute": "HT"
+   "live_score": "0-2",
+   "minute": "51'"
   },
   {
    "league": "Serie B",
@@ -2845,7 +2845,7 @@
    "kickoff": "2026-12-06T14:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "47'"
+   "minute": "55'"
   },
   {
    "league": "Serie B",
@@ -2865,7 +2865,7 @@
    "kickoff": "2026-12-06T14:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "HT"
+   "minute": "49'"
   },
   {
    "league": "Eredivisie",
@@ -2884,8 +2884,28 @@
    "day": "2026-12-06",
    "kickoff": "2026-12-06T13:30Z",
    "prio": 9,
-   "live_score": "3-0",
-   "minute": "74'"
+   "live_score": "4-0",
+   "minute": "82'"
+  },
+  {
+   "league": "Eredivisie",
+   "home": "Go Ahead Eagles",
+   "away": "FC Twente",
+   "status": "live",
+   "conf": 71,
+   "victoire": "Victoire FC Twente",
+   "score_exact": "1-2 (8%) · 1-3 (8%)",
+   "double_chance": "X2 89%",
+   "corner": "N/D",
+   "over": "Over 2.5 72%",
+   "btts": "BTTS OUI 60%",
+   "analyse": "2026-12-06 | Buts attendus Go Ahead Eagles 1.0 - FC Twente 2.8 | 1/N/2 : 11/17/71% | base sur 12 et 12 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (8 confrontations) : Go Ahead Eagles 1V · 2N · FC Twente 5V (scores : 1-1, 2-0, 1-3)  ||  Go Ahead Eagles : 13e/18 (13 pts en 12 m.) | repos 8 j | prochains : Heerenveen (Eredivisie, 6 j), Ajax Amsterdam (Eredivisie, 14 j)  ||  FC Twente : 2e/18 (27 pts en 12 m.) | repos 7 j | match europeen proche : rotation possible | prochains : AGF (Conference League, 4 j), Kairat Almaty (Conference League, 11 j), Feyenoord Rotterdam (Eredivisie, 14 j)",
+   "day": "2026-12-06",
+   "kickoff": "2026-12-06T13:30Z",
+   "prio": 9,
+   "live_score": "2-2",
+   "minute": "70'"
   },
   {
    "league": "Super League (GRE)",
@@ -2905,7 +2925,7 @@
    "kickoff": "2026-12-06T14:00Z",
    "prio": 9,
    "live_score": "1-2",
-   "minute": "HT"
+   "minute": "49'"
   },
   {
    "league": "Bundesliga (AUT)",
@@ -2925,7 +2945,7 @@
    "kickoff": "2026-12-06T13:30Z",
    "prio": 9,
    "live_score": "4-2",
-   "minute": "73'"
+   "minute": "81'"
   },
   {
    "league": "Bundesliga (AUT)",
@@ -2945,7 +2965,7 @@
    "kickoff": "2026-12-06T13:30Z",
    "prio": 9,
    "live_score": "3-1",
-   "minute": "75'"
+   "minute": "83'"
   },
   {
    "league": "Superliga (DEN)",
@@ -2965,7 +2985,7 @@
    "kickoff": "2026-12-06T15:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "3'"
+   "minute": "11'"
   },
   {
    "league": "Russian Premier League",
@@ -3005,7 +3025,7 @@
    "kickoff": "2026-12-06T13:30Z",
    "prio": 9,
    "live_score": "1-1",
-   "minute": "74'"
+   "minute": "83'"
   },
   {
    "league": "Indian Super League",
@@ -3025,7 +3045,7 @@
    "kickoff": "2026-12-06T14:00Z",
    "prio": 9,
    "live_score": "1-2",
-   "minute": "HT"
+   "minute": "50'"
   },
   {
    "league": "Norwegian Eliteserien",
@@ -3045,7 +3065,7 @@
    "kickoff": "2026-12-06T13:30Z",
    "prio": 9,
    "live_score": "3-2",
-   "minute": "70'"
+   "minute": "78'"
   },
   {
    "league": "Dutch Keuken Kampioen Divisie",
@@ -3065,7 +3085,7 @@
    "kickoff": "2026-12-06T13:30Z",
    "prio": 10,
    "live_score": "1-0",
-   "minute": "73'"
+   "minute": "82'"
   },
   {
    "league": "Dutch Keuken Kampioen Divisie",
@@ -3085,7 +3105,7 @@
    "kickoff": "2026-12-06T13:30Z",
    "prio": 10,
    "live_score": "7-0",
-   "minute": "74'"
+   "minute": "82'"
   },
   {
    "league": "Liga Chili",
@@ -3104,8 +3124,8 @@
    "day": "2026-12-06",
    "kickoff": "2026-12-06T15:00Z",
    "prio": 12,
-   "live_score": "0-0",
-   "minute": "1'"
+   "live_score": "0-1",
+   "minute": "10'"
   },
   {
    "league": "La Liga",
