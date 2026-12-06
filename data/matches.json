@@ -1,31 +1,31 @@
 {
- "date": "2026-12-06 15:44 UTC",
+ "date": "2026-12-06 15:52 UTC",
  "version": "V17",
- "ts": "2026-12-06T15:44:25.685455+00:00",
+ "ts": "2026-12-06T15:52:46.475794+00:00",
  "stats": {
-  "n": 782,
-  "n_avant": 399,
+  "n": 783,
+  "n_avant": 400,
   "dc": 77,
   "over": 58,
   "btts": 57,
   "score": 19,
   "1x2": 55,
-  "n_fav": 390,
+  "n_fav": 391,
   "serre": 76,
   "n_serre": 392,
   "base_dom": 47,
   "n_euro": 21,
   "dc_euro": 81,
-  "n_ctx": 292,
-  "brier_ctx": 0.631,
-  "brier_base": 0.637,
-  "n_h2h": 268,
-  "brier_h2h": 0.629,
-  "brier_noh2h": 0.635
+  "n_ctx": 293,
+  "brier_ctx": 0.632,
+  "brier_base": 0.638,
+  "n_h2h": 269,
+  "brier_h2h": 0.63,
+  "brier_noh2h": 0.636
  },
  "diag": [
   "Compétitions suivies : 91 dont 15 découvertes automatiquement",
-  "Matchs trouvés aujourd'hui par compétition : esp.2 4, ita.2 4, por.1 4, gre.1 4, chi.1 4, nor.1 4, eng.1 3, esp.1 3, ita.1 3, fra.1 3, usa.1 3, bol.1 3",
+  "Matchs trouvés aujourd'hui par compétition : esp.2 4, por.1 4, gre.1 4, chi.1 4, nor.1 4, eng.1 3, esp.1 3, ita.1 3, ita.2 3, fra.1 3, usa.1 3, bol.1 3",
   "Matchs ignorés car illisibles : 0",
   "Matchs sans données masqués (remplacés par d'autres) : 54",
   "Matchs africains affichés (à venir / live) : 0",
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:700~e:401879213\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 5 s"
+  "Durée du run : 8 s"
  ],
  "tickets": [
   {
@@ -2745,7 +2745,7 @@
    "kickoff": "2026-12-06T14:00Z",
    "prio": 3,
    "live_score": "2-2",
-   "minute": "85'"
+   "minute": "90'+4'"
   },
   {
    "league": "Premier League",
@@ -2765,7 +2765,7 @@
    "kickoff": "2026-12-06T14:00Z",
    "prio": 3,
    "live_score": "0-1",
-   "minute": "80'"
+   "minute": "88'"
   },
   {
    "league": "La Liga",
@@ -2785,7 +2785,7 @@
    "kickoff": "2026-12-06T15:15Z",
    "prio": 3,
    "live_score": "0-0",
-   "minute": "27'"
+   "minute": "36'"
   },
   {
    "league": "Serie A",
@@ -2805,7 +2805,7 @@
    "kickoff": "2026-12-06T14:00Z",
    "prio": 3,
    "live_score": "2-2",
-   "minute": "87'"
+   "minute": "90'+5'"
   },
   {
    "league": "Bundesliga",
@@ -2825,7 +2825,7 @@
    "kickoff": "2026-12-06T14:30Z",
    "prio": 3,
    "live_score": "0-1",
-   "minute": "55'"
+   "minute": "63'"
   },
   {
    "league": "Ligue 1",
@@ -2845,7 +2845,7 @@
    "kickoff": "2026-12-06T14:00Z",
    "prio": 3,
    "live_score": "1-2",
-   "minute": "84'"
+   "minute": "90'+2'"
   },
   {
    "league": "La Liga 2",
@@ -2865,27 +2865,7 @@
    "kickoff": "2026-12-06T15:15Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "27'"
-  },
-  {
-   "league": "Serie B",
-   "home": "Cremonese",
-   "away": "Catanzaro",
-   "status": "live",
-   "conf": 52,
-   "victoire": "Victoire Cremonese",
-   "score_exact": "2-1 (10%) · 3-1 (6%)",
-   "double_chance": "1X 82%",
-   "corner": "N/D",
-   "over": "Over 2.5 51%",
-   "btts": "BTTS OUI 56%",
-   "analyse": "2026-12-06 | Buts attendus Cremonese 1.7 - Catanzaro 1.1 | 1/N/2 : 52/30/18% | base sur 13 et 13 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (6 confrontations) : Cremonese 3V · 3N · Catanzaro 0V (scores : 0-0 x2, 2-2, 4-1)  ||  Cremonese : 11e/20 (18 pts en 13 m.) | repos 4 j | prochains : Palermo (Serie B, 3 j), Carrarese (Serie B, 7 j), Hellas Verona (Serie B, 12 j)  ||  Catanzaro : 16e/20 (15 pts en 13 m.) | repos 6 j | prochains : Virtus Entella (Serie B, 3 j), Modena (Serie B, 7 j), Arezzo (Serie B, 14 j)",
-   "day": "2026-12-06",
-   "kickoff": "2026-12-06T14:00Z",
-   "prio": 9,
-   "live_score": "1-1",
-   "minute": "88'"
+   "minute": "36'"
   },
   {
    "league": "Serie B",
@@ -2905,7 +2885,7 @@
    "kickoff": "2026-12-06T14:00Z",
    "prio": 9,
    "live_score": "1-1",
-   "minute": "82'"
+   "minute": "90'"
   },
   {
    "league": "Liga Portugal",
@@ -2925,7 +2905,7 @@
    "kickoff": "2026-12-06T15:30Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "12'"
+   "minute": "20'"
   },
   {
    "league": "Liga Portugal",
@@ -2944,8 +2924,8 @@
    "day": "2026-12-06",
    "kickoff": "2026-12-06T15:30Z",
    "prio": 9,
-   "live_score": "0-0",
-   "minute": "10'"
+   "live_score": "0-1",
+   "minute": "18'"
   },
   {
    "league": "Super League (GRE)",
@@ -2964,8 +2944,8 @@
    "day": "2026-12-06",
    "kickoff": "2026-12-06T14:00Z",
    "prio": 9,
-   "live_score": "1-3",
-   "minute": "83'"
+   "live_score": "1-4",
+   "minute": "90'+1'"
   },
   {
    "league": "Super League (GRE)",
@@ -2985,7 +2965,7 @@
    "kickoff": "2026-12-06T15:30Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "12'"
+   "minute": "21'"
   },
   {
    "league": "Superliga (DEN)",
@@ -3005,7 +2985,7 @@
    "kickoff": "2026-12-06T15:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "44'"
+   "minute": "HT"
   },
   {
    "league": "Russian Premier League",
@@ -3024,8 +3004,8 @@
    "day": "2026-12-06",
    "kickoff": "2026-12-06T14:00Z",
    "prio": 9,
-   "live_score": "1-2",
-   "minute": "78'"
+   "live_score": "1-3",
+   "minute": "86'"
   },
   {
    "league": "Indian Super League",
@@ -3044,8 +3024,48 @@
    "day": "2026-12-06",
    "kickoff": "2026-12-06T14:00Z",
    "prio": 9,
-   "live_score": "1-2",
-   "minute": "83'"
+   "live_score": "1-3",
+   "minute": "90'+2'"
+  },
+  {
+   "league": "Dutch Keuken Kampioen Divisie",
+   "home": "FC Den Bosch",
+   "away": "Jong Ajax",
+   "status": "live",
+   "conf": 76,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "2-1 (10%) · 1-2 (7%)",
+   "double_chance": "12 76%",
+   "corner": "N/D",
+   "over": "Over 2.5 60%",
+   "btts": "BTTS OUI 63%",
+   "analyse": "2026-12-06 | Buts attendus FC Den Bosch 1.5 - Jong Ajax 1.6 | 1/N/2 : 44/24/31% | base sur 14 et 14 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (8 confrontations) : FC Den Bosch 5V · 2N · Jong Ajax 1V (scores : 2-0 x2, 4-4, 4-2)  ||  FC Den Bosch : repos 9 j | prochains : Roda JC Kerkrade (Dutch Keuken Kampioen Divisie, 5 j), FC Dordrecht (Dutch Keuken Kampioen Divisie, 12 j)  ||  Jong Ajax : repos 9 j | prochains : MVV Maastricht (Dutch Keuken Kampioen Divisie, 5 j), RKC Waalwijk (Dutch Keuken Kampioen Divisie, 12 j)",
+   "day": "2026-12-06",
+   "kickoff": "2026-12-06T15:45Z",
+   "prio": 10,
+   "live_score": "0-0",
+   "minute": "9'"
+  },
+  {
+   "league": "Dutch Keuken Kampioen Divisie",
+   "home": "NAC Breda",
+   "away": "FC Volendam",
+   "status": "live",
+   "conf": 62,
+   "victoire": "Victoire NAC Breda",
+   "score_exact": "2-1 (8%) · 3-1 (7%)",
+   "double_chance": "12 83%",
+   "corner": "N/D",
+   "over": "Over 2.5 81%",
+   "btts": "BTTS OUI 75%",
+   "analyse": "2026-12-06 | Buts attendus NAC Breda 2.8 - FC Volendam 1.6 | 1/N/2 : 62/17/21% | base sur 14 et 13 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "NAC Breda : repos 9 j | prochains : Jong AZ (Dutch Keuken Kampioen Divisie, 5 j), Roda JC Kerkrade (Dutch Keuken Kampioen Divisie, 12 j)  ||  FC Volendam : repos 16 j | prochains : Heracles Almelo (Dutch Keuken Kampioen Divisie, 5 j), FC Eindhoven (Dutch Keuken Kampioen Divisie, 8 j), FC Emmen (Dutch Keuken Kampioen Divisie, 12 j)",
+   "day": "2026-12-06",
+   "kickoff": "2026-12-06T15:45Z",
+   "prio": 10,
+   "live_score": "0-0",
+   "minute": "5'"
   },
   {
    "league": "Liga Chili",
@@ -3065,7 +3085,7 @@
    "kickoff": "2026-12-06T15:00Z",
    "prio": 12,
    "live_score": "0-1",
-   "minute": "43'"
+   "minute": "HT"
   },
   {
    "league": "Ligue 1",
@@ -3626,42 +3646,6 @@
    "prio": 9
   },
   {
-   "league": "Dutch Keuken Kampioen Divisie",
-   "home": "FC Den Bosch",
-   "away": "Jong Ajax",
-   "status": "today",
-   "conf": 76,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "2-1 (10%) · 1-2 (7%)",
-   "double_chance": "12 76%",
-   "corner": "N/D",
-   "over": "Over 2.5 60%",
-   "btts": "BTTS OUI 63%",
-   "analyse": "2026-12-06 | Buts attendus FC Den Bosch 1.5 - Jong Ajax 1.6 | 1/N/2 : 44/24/31% | base sur 14 et 14 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (8 confrontations) : FC Den Bosch 5V · 2N · Jong Ajax 1V (scores : 2-0 x2, 4-4, 4-2)  ||  FC Den Bosch : repos 9 j | prochains : Roda JC Kerkrade (Dutch Keuken Kampioen Divisie, 5 j), FC Dordrecht (Dutch Keuken Kampioen Divisie, 12 j)  ||  Jong Ajax : repos 9 j | prochains : MVV Maastricht (Dutch Keuken Kampioen Divisie, 5 j), RKC Waalwijk (Dutch Keuken Kampioen Divisie, 12 j)",
-   "day": "2026-12-06",
-   "kickoff": "2026-12-06T15:45Z",
-   "prio": 10
-  },
-  {
-   "league": "Dutch Keuken Kampioen Divisie",
-   "home": "NAC Breda",
-   "away": "FC Volendam",
-   "status": "today",
-   "conf": 62,
-   "victoire": "Victoire NAC Breda",
-   "score_exact": "2-1 (8%) · 3-1 (7%)",
-   "double_chance": "12 83%",
-   "corner": "N/D",
-   "over": "Over 2.5 81%",
-   "btts": "BTTS OUI 75%",
-   "analyse": "2026-12-06 | Buts attendus NAC Breda 2.8 - FC Volendam 1.6 | 1/N/2 : 62/17/21% | base sur 14 et 13 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "NAC Breda : repos 9 j | prochains : Jong AZ (Dutch Keuken Kampioen Divisie, 5 j), Roda JC Kerkrade (Dutch Keuken Kampioen Divisie, 12 j)  ||  FC Volendam : repos 16 j | prochains : Heracles Almelo (Dutch Keuken Kampioen Divisie, 5 j), FC Eindhoven (Dutch Keuken Kampioen Divisie, 8 j), FC Emmen (Dutch Keuken Kampioen Divisie, 12 j)",
-   "day": "2026-12-06",
-   "kickoff": "2026-12-06T15:45Z",
-   "prio": 10
-  },
-  {
    "league": "Argentine Nacional B",
    "home": "Atlanta",
    "away": "Deportivo Madryn",
@@ -3786,6 +3770,62 @@
    "day": "2026-12-06",
    "kickoff": "2026-12-06T21:00Z",
    "prio": 12
+  },
+  {
+   "league": "Liga Chili",
+   "home": "O'Higgins",
+   "away": "Coquimbo Unido",
+   "status": "today",
+   "conf": 75,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "1-2 (10%) · 2-1 (7%)",
+   "double_chance": "12 75%",
+   "corner": "N/D",
+   "over": "Over 2.5 52%",
+   "btts": "BTTS OUI 56%",
+   "analyse": "2026-12-06 | Buts attendus O'Higgins 1.3 - Coquimbo Unido 1.4 | 1/N/2 : 29/25/45% | base sur 10 et 12 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (8 confrontations) : O'Higgins 1V · 2N · Coquimbo Unido 5V (scores : 0-2 x3, 1-0, 1-2)  ||  O'Higgins : repos 7 j  ||  Coquimbo Unido : repos 8 j",
+   "day": "2026-12-06",
+   "kickoff": "2026-12-06T21:00Z",
+   "prio": 12
+  },
+  {
+   "league": "Liga Chili",
+   "home": "Universidad de Chile",
+   "away": "Unión La Calera",
+   "status": "today",
+   "conf": 64,
+   "victoire": "Victoire Universidad de Chile",
+   "score_exact": "3-0 (8%) · 4-0 (4%)",
+   "double_chance": "1X 86%",
+   "corner": "N/D",
+   "over": "Over 2.5 52%",
+   "btts": "BTTS NON 52%",
+   "analyse": "2026-12-06 | Buts attendus Universidad de Chile 2.0 - Unión La Calera 0.8 | 1/N/2 : 64/22/14% | base sur 10 et 9 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (8 confrontations) : Universidad de Chile 5V · 2N · Unión La Calera 1V (scores : 1-0 x2, 2-1, 1-1)  ||  Universidad de Chile : repos 7 j  ||  Unión La Calera : repos 7 j",
+   "day": "2026-12-06",
+   "kickoff": "2026-12-06T21:00Z",
+   "prio": 12
+  },
+  {
+   "league": "Serie B",
+   "home": "Cremonese",
+   "away": "Catanzaro",
+   "status": "finished",
+   "conf": 52,
+   "victoire": "Victoire Cremonese",
+   "score_exact": "2-1 (10%) · 3-1 (6%)",
+   "double_chance": "1X 82%",
+   "corner": "N/D",
+   "over": "Over 2.5 51%",
+   "btts": "BTTS OUI 56%",
+   "analyse": "Resultat 1-1 | 1X2 RATE | DC OK | O/U RATE | BTTS OK | Score RATE | pronostic fige avant match",
+   "contexte": "Face-à-face (6 confrontations) : Cremonese 3V · 3N · Catanzaro 0V (scores : 0-0 x2, 2-2, 4-1)  ||  Cremonese : 11e/20 (18 pts en 13 m.) | repos 4 j | prochains : Palermo (Serie B, 3 j), Carrarese (Serie B, 7 j), Hellas Verona (Serie B, 12 j)  ||  Catanzaro : 16e/20 (15 pts en 13 m.) | repos 6 j | prochains : Virtus Entella (Serie B, 3 j), Modena (Serie B, 7 j), Arezzo (Serie B, 14 j)",
+   "day": "2026-12-06",
+   "kickoff": "2026-12-06T14:00Z",
+   "prio": 9,
+   "live_score": "1-1",
+   "minute": "FT"
   },
   {
    "league": "Eredivisie",
@@ -4565,26 +4605,6 @@
    "kickoff": "2026-12-05T22:00Z",
    "prio": 12,
    "live_score": "0-1",
-   "minute": "FT"
-  },
-  {
-   "league": "Liga Equateur",
-   "home": "Aucas",
-   "away": "Universidad Católica (Quito)",
-   "status": "finished",
-   "conf": 69,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "1-0 (12%) · 0-1 (10%)",
-   "double_chance": "12 69%",
-   "corner": "N/D",
-   "over": "Under 2.5 60%",
-   "btts": "BTTS NON 52%",
-   "analyse": "Resultat 0-0 | 1X2 RATE | DC RATE | O/U OK | BTTS OK | Score RATE | pronostic fige avant match",
-   "contexte": "Face-à-face (8 confrontations) : Aucas 3V · 3N · Universidad Católica (Quito) 2V (scores : 2-1 x3, 2-2 x2, 2-3)  ||  Aucas : repos 7 j | prochains : Macará (Liga Equateur, 8 j)  ||  Universidad Católica (Quito) : repos 7 j | prochains : Liga de Quito (Liga Equateur, 8 j)",
-   "day": "2026-12-05",
-   "kickoff": "2026-12-05T21:30Z",
-   "prio": 12,
-   "live_score": "0-0",
    "minute": "FT"
   }
  ]
