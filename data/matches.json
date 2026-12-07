@@ -1,7 +1,7 @@
 {
- "date": "2026-12-07 13:44 UTC",
+ "date": "2026-12-07 13:53 UTC",
  "version": "V17",
- "ts": "2026-12-07T13:44:47.569543+00:00",
+ "ts": "2026-12-07T13:53:08.371442+00:00",
  "stats": {
   "n": 726,
   "n_avant": 438,
@@ -29,12 +29,12 @@
   "Matchs ignorés car illisibles : 0",
   "Matchs sans données masqués (remplacés par d'autres) : 33",
   "Matchs africains affichés (à venir / live) : 0",
-  "Matchs ajoutés par le filet « tous les matchs ESPN » : 32",
+  "Matchs ajoutés par le filet « tous les matchs ESPN » : 31",
   "Cartes à venir affichées : 40 (jours : 2026-12-07, 2026-12-08, 2026-12-09)",
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:700~e:401879212\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 5 s"
+  "Durée du run : 3 s"
  ],
  "tickets": [
   {
@@ -2745,7 +2745,27 @@
    "kickoff": "2026-12-07T12:30Z",
    "prio": 10,
    "live_score": "1-2",
-   "minute": "44'"
+   "minute": "HT"
+  },
+  {
+   "league": "AFC Champions League",
+   "home": "Pakhtakor",
+   "away": "Tractor",
+   "status": "live",
+   "conf": 75,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "2-1 (9%) · 1-2 (7%)",
+   "double_chance": "12 75%",
+   "corner": "N/D",
+   "over": "Under 2.5 50%",
+   "btts": "BTTS OUI 53%",
+   "analyse": "2026-12-07 | Buts attendus Pakhtakor 1.5 - Tractor 1.1 | 1/N/2 : 47/25/28% | base sur 5 et 5 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Pakhtakor : repos 14 j  ||  Tractor : repos 14 j",
+   "day": "2026-12-07",
+   "kickoff": "2026-12-07T13:45Z",
+   "prio": 12,
+   "live_score": "0-0",
+   "minute": "7'"
   },
   {
    "league": "Serie A",
@@ -3016,24 +3036,6 @@
    "day": "2026-12-07",
    "kickoff": "2026-12-07T19:00Z",
    "prio": 10
-  },
-  {
-   "league": "AFC Champions League",
-   "home": "Pakhtakor",
-   "away": "Tractor",
-   "status": "today",
-   "conf": 75,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "2-1 (9%) · 1-2 (7%)",
-   "double_chance": "12 75%",
-   "corner": "N/D",
-   "over": "Under 2.5 50%",
-   "btts": "BTTS OUI 53%",
-   "analyse": "2026-12-07 | Buts attendus Pakhtakor 1.5 - Tractor 1.1 | 1/N/2 : 47/25/28% | base sur 5 et 5 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Pakhtakor : repos 14 j  ||  Tractor : repos 14 j",
-   "day": "2026-12-07",
-   "kickoff": "2026-12-07T13:45Z",
-   "prio": 12
   },
   {
    "league": "AFC Champions League",
@@ -3463,6 +3465,24 @@
    "btts": "BTTS OUI 62%",
    "analyse": "2026-12-08 | Buts attendus Millwall 1.5 - Sheffield United 1.6 | 1/N/2 : 38/22/40% | base sur 17 et 17 matchs joues | modele Poisson, aucun aleatoire",
    "contexte": "Face-à-face (6 confrontations) : Millwall 3V · 1N · Sheffield United 2V (scores : 1-0 x2, 0-2, 3-2)  ||  Millwall : 20e/24 (15 pts en 17 m.) | enjeu fort (proche d'une zone cle) | repos 3 j | prochains : Wolverhampton Wanderers (Championship, 4 j), Charlton Athletic (Championship, 11 j)  ||  Sheffield United : 10e/24 (26 pts en 17 m.) | repos 4 j | prochains : Burnley (Championship, 4 j), West Bromwich Albion (Championship, 10 j)",
+   "day": "2026-12-08",
+   "kickoff": "2026-12-08T19:45Z",
+   "prio": 9
+  },
+  {
+   "league": "Championship",
+   "home": "Queens Park Rangers",
+   "away": "Wolverhampton Wanderers",
+   "status": "today",
+   "conf": 73,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "0-1 (11%) · 1-0 (11%)",
+   "double_chance": "12 73%",
+   "corner": "N/D",
+   "over": "Under 2.5 56%",
+   "btts": "BTTS NON 50%",
+   "analyse": "2026-12-08 | Buts attendus Queens Park Rangers 1.2 - Wolverhampton Wanderers 1.2 | 1/N/2 : 36/27/37% | base sur 17 et 17 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Queens Park Rangers : 11e/24 (25 pts en 17 m.) | repos 3 j | prochains : Watford (Championship, 4 j), Wrexham (Championship, 11 j)  ||  Wolverhampton Wanderers : 2e/24 (34 pts en 17 m.) | enjeu fort (proche d'une zone cle) | repos 3 j | prochains : Millwall (Championship, 4 j), Norwich City (Championship, 11 j)",
    "day": "2026-12-08",
    "kickoff": "2026-12-08T19:45Z",
    "prio": 9
