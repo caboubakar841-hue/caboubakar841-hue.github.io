@@ -1,7 +1,7 @@
 {
- "date": "2026-12-07 01:13 UTC",
+ "date": "2026-12-07 01:21 UTC",
  "version": "V17",
- "ts": "2026-12-07T01:13:07.965317+00:00",
+ "ts": "2026-12-07T01:21:28.809151+00:00",
  "stats": {
   "n": 720,
   "n_avant": 432,
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:700~e:401879212\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 5 s"
+  "Durée du run : 4 s"
  ],
  "tickets": [
   {
@@ -2744,8 +2744,8 @@
    "day": "2026-12-06",
    "kickoff": "2026-12-06T23:30Z",
    "prio": 9,
-   "live_score": "3-2",
-   "minute": "71'"
+   "live_score": "4-2",
+   "minute": "80'"
   },
   {
    "league": "Liga Argentina",
@@ -2765,27 +2765,7 @@
    "kickoff": "2026-12-07T01:00Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "13'"
-  },
-  {
-   "league": "Honduran Liga Nacional",
-   "home": "Real España",
-   "away": "CD Estrella Roja",
-   "status": "live",
-   "conf": 53,
-   "victoire": "Victoire Real España",
-   "score_exact": "2-1 (9%) · 3-1 (6%)",
-   "double_chance": "12 79%",
-   "corner": "N/D",
-   "over": "Over 2.5 67%",
-   "btts": "BTTS OUI 65%",
-   "analyse": "2026-12-06 | Buts attendus Real España 2.1 - CD Estrella Roja 1.4 | 1/N/2 : 53/21/25% | base sur 2 et 2 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "⚠️ Peu ou pas de données pour : Real España, CD Estrella Roja (estimation neutre, très incertaine). Face-à-face (1 confrontation) : Real España 1V · 0N · CD Estrella Roja 0V (scores : 1-0) - trop peu pour influer  ||  Real España : repos 3 j  ||  CD Estrella Roja : repos 3 j",
-   "day": "2026-12-06",
-   "kickoff": "2026-12-06T23:15Z",
-   "prio": 9,
-   "live_score": "2-1",
-   "minute": "90'+8'"
+   "minute": "22'"
   },
   {
    "league": "Argentine Nacional B",
@@ -2805,7 +2785,7 @@
    "kickoff": "2026-12-07T00:00Z",
    "prio": 10,
    "live_score": "1-0",
-   "minute": "49'"
+   "minute": "57'"
   },
   {
    "league": "Liga Colombia",
@@ -2825,7 +2805,7 @@
    "kickoff": "2026-12-06T23:30Z",
    "prio": 12,
    "live_score": "2-0",
-   "minute": "79'"
+   "minute": "87'"
   },
   {
    "league": "Liga Colombia",
@@ -2845,7 +2825,7 @@
    "kickoff": "2026-12-07T00:00Z",
    "prio": 12,
    "live_score": "0-1",
-   "minute": "53'"
+   "minute": "62'"
   },
   {
    "league": "Serie A",
@@ -3566,6 +3546,26 @@
    "day": "2026-12-08",
    "kickoff": "2026-12-08T18:30Z",
    "prio": 9
+  },
+  {
+   "league": "Honduran Liga Nacional",
+   "home": "Real España",
+   "away": "CD Estrella Roja",
+   "status": "finished",
+   "conf": 53,
+   "victoire": "Victoire Real España",
+   "score_exact": "2-1 (9%) · 3-1 (6%)",
+   "double_chance": "12 79%",
+   "corner": "N/D",
+   "over": "Over 2.5 67%",
+   "btts": "BTTS OUI 65%",
+   "analyse": "Resultat 2-1 | 1X2 OK | DC OK | O/U OK | BTTS OK | Score OK | pronostic fige avant match",
+   "contexte": "⚠️ Peu ou pas de données pour : Real España, CD Estrella Roja (estimation neutre, très incertaine). Face-à-face (1 confrontation) : Real España 1V · 0N · CD Estrella Roja 0V (scores : 1-0) - trop peu pour influer  ||  Real España : repos 3 j  ||  CD Estrella Roja : repos 3 j",
+   "day": "2026-12-06",
+   "kickoff": "2026-12-06T23:15Z",
+   "prio": 9,
+   "live_score": "2-1",
+   "minute": "FT"
   },
   {
    "league": "Liga Argentina",
@@ -4345,26 +4345,6 @@
    "kickoff": "2026-12-06T16:00Z",
    "prio": 9,
    "live_score": "2-1",
-   "minute": "FT"
-  },
-  {
-   "league": "Norwegian Eliteserien",
-   "home": "Kristiansund BK",
-   "away": "Lillestrom",
-   "status": "finished",
-   "conf": 58,
-   "victoire": "Victoire Kristiansund BK",
-   "score_exact": "2-1 (8%) · 3-1 (7%)",
-   "double_chance": "12 81%",
-   "corner": "N/D",
-   "over": "Over 2.5 78%",
-   "btts": "BTTS OUI 74%",
-   "analyse": "Resultat 4-0 | 1X2 OK | DC OK | O/U OK | BTTS RATE | Score RATE | pronostic fige avant match",
-   "contexte": "⚠️ Peu ou pas de données pour : Kristiansund BK, Lillestrom (estimation neutre, très incertaine). Face-à-face (5 confrontations) : Kristiansund BK 3V · 1N · Lillestrom 1V (scores : 2-1 x2, 1-3, 1-1)  ||  Kristiansund BK : repos 7 j | prochains : IK Start (Norwegian Eliteserien, 7 j)  ||  Lillestrom : repos 6 j | match europeen proche : rotation possible | prochains : Levski Sofia (Ligue Europa, 4 j), Tromso (Norwegian Eliteserien, 7 j)",
-   "day": "2026-12-06",
-   "kickoff": "2026-12-06T16:00Z",
-   "prio": 9,
-   "live_score": "4-0",
    "minute": "FT"
   }
  ]
