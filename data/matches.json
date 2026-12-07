@@ -1,7 +1,7 @@
 {
- "date": "2026-12-07 12:54 UTC",
+ "date": "2026-12-07 13:03 UTC",
  "version": "V17",
- "ts": "2026-12-07T12:54:48.914060+00:00",
+ "ts": "2026-12-07T13:03:07.657749+00:00",
  "stats": {
   "n": 726,
   "n_avant": 438,
@@ -2728,6 +2728,26 @@
  ],
  "matches": [
   {
+   "league": "Indian Football League",
+   "home": "Nagaland United SC",
+   "away": "Chanmari FC",
+   "status": "live",
+   "conf": 77,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "1-2 (8%) · 2-1 (8%)",
+   "double_chance": "12 77%",
+   "corner": "N/D",
+   "over": "Over 2.5 64%",
+   "btts": "BTTS OUI 65%",
+   "analyse": "2026-12-07 | Buts attendus Nagaland United SC 1.6 - Chanmari FC 1.7 | 1/N/2 : 37/23/40% | base sur 5 et 4 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Nagaland United SC : repos 7 j | prochains : Sreenidi Deccan FC (Indian Football League, 8 j)  ||  Chanmari FC : repos 13 j | prochains : Gokulam Kerala FC (Indian Football League, 8 j), Bengaluru United FC (Indian Football League, 14 j)",
+   "day": "2026-12-07",
+   "kickoff": "2026-12-07T12:30Z",
+   "prio": 10,
+   "live_score": "0-0",
+   "minute": "2'"
+  },
+  {
    "league": "Serie A",
    "home": "Venezia",
    "away": "Sassuolo",
@@ -2924,24 +2944,6 @@
    "day": "2026-12-07",
    "kickoff": "2026-12-07T20:15Z",
    "prio": 9
-  },
-  {
-   "league": "Indian Football League",
-   "home": "Nagaland United SC",
-   "away": "Chanmari FC",
-   "status": "today",
-   "conf": 77,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "1-2 (8%) · 2-1 (8%)",
-   "double_chance": "12 77%",
-   "corner": "N/D",
-   "over": "Over 2.5 64%",
-   "btts": "BTTS OUI 65%",
-   "analyse": "2026-12-07 | Buts attendus Nagaland United SC 1.6 - Chanmari FC 1.7 | 1/N/2 : 37/23/40% | base sur 5 et 4 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Nagaland United SC : repos 7 j | prochains : Sreenidi Deccan FC (Indian Football League, 8 j)  ||  Chanmari FC : repos 13 j | prochains : Gokulam Kerala FC (Indian Football League, 8 j), Bengaluru United FC (Indian Football League, 14 j)",
-   "day": "2026-12-07",
-   "kickoff": "2026-12-07T12:30Z",
-   "prio": 10
   },
   {
    "league": "Dutch Keuken Kampioen Divisie",
@@ -3443,6 +3445,24 @@
    "btts": "BTTS OUI 66%",
    "analyse": "2026-12-08 | Buts attendus Blackburn Rovers 1.5 - Norwich City 1.8 | 1/N/2 : 31/27/42% | base sur 17 et 17 matchs joues | modele Poisson, aucun aleatoire",
    "contexte": "Face-à-face (8 confrontations) : Blackburn Rovers 2V · 3N · Norwich City 3V (scores : 0-2 x3, 1-1 x2, 2-0)  ||  Blackburn Rovers : 13e/24 (24 pts en 17 m.) | repos 3 j | prochains : Derby County (Championship, 4 j), Southampton (Championship, 11 j)  ||  Norwich City : 9e/24 (27 pts en 17 m.) | repos 3 j | prochains : Lincoln City (Championship, 5 j), Wolverhampton Wanderers (Championship, 11 j)",
+   "day": "2026-12-08",
+   "kickoff": "2026-12-08T19:45Z",
+   "prio": 9
+  },
+  {
+   "league": "Championship",
+   "home": "Millwall",
+   "away": "Sheffield United",
+   "status": "today",
+   "conf": 78,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "2-1 (9%) · 1-2 (8%)",
+   "double_chance": "12 78%",
+   "corner": "N/D",
+   "over": "Over 2.5 61%",
+   "btts": "BTTS OUI 62%",
+   "analyse": "2026-12-08 | Buts attendus Millwall 1.5 - Sheffield United 1.6 | 1/N/2 : 38/22/40% | base sur 17 et 17 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (6 confrontations) : Millwall 3V · 1N · Sheffield United 2V (scores : 1-0 x2, 0-2, 3-2)  ||  Millwall : 20e/24 (15 pts en 17 m.) | enjeu fort (proche d'une zone cle) | repos 3 j | prochains : Wolverhampton Wanderers (Championship, 4 j), Charlton Athletic (Championship, 11 j)  ||  Sheffield United : 10e/24 (26 pts en 17 m.) | repos 4 j | prochains : Burnley (Championship, 4 j), West Bromwich Albion (Championship, 10 j)",
    "day": "2026-12-08",
    "kickoff": "2026-12-08T19:45Z",
    "prio": 9
