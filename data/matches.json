@@ -1,10 +1,10 @@
 {
- "date": "2026-12-07 14:52 UTC",
+ "date": "2026-12-07 15:00 UTC",
  "version": "V17",
- "ts": "2026-12-07T14:52:18.226608+00:00",
+ "ts": "2026-12-07T15:00:40.386729+00:00",
  "stats": {
-  "n": 726,
-  "n_avant": 437,
+  "n": 727,
+  "n_avant": 438,
   "dc": 76,
   "over": 57,
   "btts": 57,
@@ -12,7 +12,7 @@
   "1x2": 54,
   "n_fav": 341,
   "serre": 74,
-  "n_serre": 385,
+  "n_serre": 386,
   "base_dom": 46,
   "n_euro": 21,
   "dc_euro": 76,
@@ -29,12 +29,12 @@
   "Matchs ignorés car illisibles : 0",
   "Matchs sans données masqués (remplacés par d'autres) : 33",
   "Matchs africains affichés (à venir / live) : 0",
-  "Matchs ajoutés par le filet « tous les matchs ESPN » : 31",
+  "Matchs ajoutés par le filet « tous les matchs ESPN » : 30",
   "Cartes à venir affichées : 40 (jours : 2026-12-07, 2026-12-08, 2026-12-09)",
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:700~e:401879212\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 5 s"
+  "Durée du run : 7 s"
  ],
  "tickets": [
   {
@@ -2728,26 +2728,6 @@
  ],
  "matches": [
   {
-   "league": "Indian Football League",
-   "home": "Nagaland United SC",
-   "away": "Chanmari FC",
-   "status": "live",
-   "conf": 77,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "1-2 (8%) · 2-1 (8%)",
-   "double_chance": "12 77%",
-   "corner": "N/D",
-   "over": "Over 2.5 64%",
-   "btts": "BTTS OUI 65%",
-   "analyse": "2026-12-07 | Buts attendus Nagaland United SC 1.6 - Chanmari FC 1.7 | 1/N/2 : 37/23/40% | base sur 5 et 4 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Nagaland United SC : repos 7 j | prochains : Sreenidi Deccan FC (Indian Football League, 8 j)  ||  Chanmari FC : repos 13 j | prochains : Gokulam Kerala FC (Indian Football League, 8 j), Bengaluru United FC (Indian Football League, 14 j)",
-   "day": "2026-12-07",
-   "kickoff": "2026-12-07T12:30Z",
-   "prio": 10,
-   "live_score": "2-3",
-   "minute": "90'+2'"
-  },
-  {
    "league": "AFC Champions League",
    "home": "Pakhtakor",
    "away": "Tractor",
@@ -2765,7 +2745,7 @@
    "kickoff": "2026-12-07T13:45Z",
    "prio": 12,
    "live_score": "2-1",
-   "minute": "47'"
+   "minute": "56'"
   },
   {
    "league": "Serie A",
@@ -3486,6 +3466,26 @@
    "day": "2026-12-08",
    "kickoff": "2026-12-08T19:45Z",
    "prio": 9
+  },
+  {
+   "league": "Indian Football League",
+   "home": "Nagaland United SC",
+   "away": "Chanmari FC",
+   "status": "finished",
+   "conf": 77,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "1-2 (8%) · 2-1 (8%)",
+   "double_chance": "12 77%",
+   "corner": "N/D",
+   "over": "Over 2.5 64%",
+   "btts": "BTTS OUI 65%",
+   "analyse": "Resultat 2-3 | 1X2 OK | DC OK | O/U OK | BTTS OK | Score RATE | pronostic fige avant match",
+   "contexte": "Nagaland United SC : repos 7 j | prochains : Sreenidi Deccan FC (Indian Football League, 8 j)  ||  Chanmari FC : repos 13 j | prochains : Gokulam Kerala FC (Indian Football League, 8 j), Bengaluru United FC (Indian Football League, 14 j)",
+   "day": "2026-12-07",
+   "kickoff": "2026-12-07T12:30Z",
+   "prio": 10,
+   "live_score": "2-3",
+   "minute": "FT"
   },
   {
    "league": "Liga MX",
@@ -4265,26 +4265,6 @@
    "kickoff": "2026-12-06T16:30Z",
    "prio": 3,
    "live_score": "5-2",
-   "minute": "FT"
-  },
-  {
-   "league": "Russian Premier League",
-   "home": "Krasnodar",
-   "away": "Rubin Kazan",
-   "status": "finished",
-   "conf": 74,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "2-1 (9%) · 1-2 (7%)",
-   "double_chance": "12 74%",
-   "corner": "N/D",
-   "over": "Over 2.5 52%",
-   "btts": "BTTS OUI 56%",
-   "analyse": "Resultat 1-0 | 1X2 OK | DC OK | O/U RATE | BTTS RATE | Score RATE | pronostic fige avant match",
-   "contexte": "⚠️ Peu ou pas de données pour : Krasnodar, Rubin Kazan (estimation neutre, très incertaine). Face-à-face (7 confrontations) : Krasnodar 4V · 2N · Rubin Kazan 1V (scores : 1-1 x2, 2-0, 2-1)  ||  Krasnodar : repos 7 j  ||  Rubin Kazan : repos 8 j",
-   "day": "2026-12-06",
-   "kickoff": "2026-12-06T16:30Z",
-   "prio": 9,
-   "live_score": "1-0",
    "minute": "FT"
   }
  ]
