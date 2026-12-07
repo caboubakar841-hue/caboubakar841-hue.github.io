@@ -1,7 +1,7 @@
 {
- "date": "2026-12-07 01:04 UTC",
+ "date": "2026-12-07 01:13 UTC",
  "version": "V17",
- "ts": "2026-12-07T01:04:50.928227+00:00",
+ "ts": "2026-12-07T01:13:07.965317+00:00",
  "stats": {
   "n": 720,
   "n_avant": 432,
@@ -2745,7 +2745,7 @@
    "kickoff": "2026-12-06T23:30Z",
    "prio": 9,
    "live_score": "3-2",
-   "minute": "63'"
+   "minute": "71'"
   },
   {
    "league": "Liga Argentina",
@@ -2764,8 +2764,8 @@
    "day": "2026-12-07",
    "kickoff": "2026-12-07T01:00Z",
    "prio": 9,
-   "live_score": "0-0",
-   "minute": "5'"
+   "live_score": "1-0",
+   "minute": "13'"
   },
   {
    "league": "Honduran Liga Nacional",
@@ -2785,7 +2785,7 @@
    "kickoff": "2026-12-06T23:15Z",
    "prio": 9,
    "live_score": "2-1",
-   "minute": "90'"
+   "minute": "90'+8'"
   },
   {
    "league": "Argentine Nacional B",
@@ -2805,7 +2805,7 @@
    "kickoff": "2026-12-07T00:00Z",
    "prio": 10,
    "live_score": "1-0",
-   "minute": "HT"
+   "minute": "49'"
   },
   {
    "league": "Liga Colombia",
@@ -2825,7 +2825,7 @@
    "kickoff": "2026-12-06T23:30Z",
    "prio": 12,
    "live_score": "2-0",
-   "minute": "71'"
+   "minute": "79'"
   },
   {
    "league": "Liga Colombia",
@@ -2845,7 +2845,7 @@
    "kickoff": "2026-12-07T00:00Z",
    "prio": 12,
    "live_score": "0-1",
-   "minute": "HT"
+   "minute": "53'"
   },
   {
    "league": "Serie A",
