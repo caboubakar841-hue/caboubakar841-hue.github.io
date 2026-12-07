@@ -1,7 +1,7 @@
 {
- "date": "2026-12-07 18:12 UTC",
+ "date": "2026-12-07 18:21 UTC",
  "version": "V17",
- "ts": "2026-12-07T18:12:59.150703+00:00",
+ "ts": "2026-12-07T18:21:20.097887+00:00",
  "stats": {
   "n": 731,
   "n_avant": 442,
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:700~e:401879212\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 4 s"
+  "Durée du run : 8 s"
  ],
  "tickets": [
   {
@@ -2745,7 +2745,7 @@
    "kickoff": "2026-12-07T17:30Z",
    "prio": 3,
    "live_score": "0-1",
-   "minute": "42'"
+   "minute": "HT"
   },
   {
    "league": "La Liga 2",
@@ -2765,7 +2765,7 @@
    "kickoff": "2026-12-07T17:30Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "42'"
+   "minute": "HT"
   },
   {
    "league": "Super Lig",
@@ -2784,8 +2784,8 @@
    "day": "2026-12-07",
    "kickoff": "2026-12-07T17:00Z",
    "prio": 9,
-   "live_score": "0-0",
-   "minute": "56'"
+   "live_score": "1-0",
+   "minute": "64'"
   },
   {
    "league": "Super League (GRE)",
@@ -2805,7 +2805,7 @@
    "kickoff": "2026-12-07T17:00Z",
    "prio": 9,
    "live_score": "2-1",
-   "minute": "52'"
+   "minute": "60'"
   },
   {
    "league": "Superliga (DEN)",
@@ -2825,7 +2825,67 @@
    "kickoff": "2026-12-07T18:00Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "12'"
+   "minute": "20'"
+  },
+  {
+   "league": "AFC Champions League",
+   "home": "Al Hilal",
+   "away": "Al Ain",
+   "status": "live",
+   "conf": 80,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "1-2 (9%) · 2-1 (9%)",
+   "double_chance": "12 80%",
+   "corner": "N/D",
+   "over": "Over 2.5 65%",
+   "btts": "BTTS OUI 64%",
+   "analyse": "2026-12-07 | Buts attendus Al Hilal 1.5 - Al Ain 1.8 | 1/N/2 : 37/20/43% | base sur 5 et 5 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (3 confrontations) : Al Hilal 2V · 0N · Al Ain 1V (scores : 2-4, 2-1, 5-4)  ||  Al Hilal : repos 14 j  ||  Al Ain : repos 14 j",
+   "day": "2026-12-07",
+   "kickoff": "2026-12-07T18:15Z",
+   "prio": 12,
+   "live_score": "0-0",
+   "minute": "4'"
+  },
+  {
+   "league": "AFC Champions League",
+   "home": "Al Sadd",
+   "away": "Al-Quwa Al-Jawiya",
+   "status": "live",
+   "conf": 73,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "1-0 (12%) · 0-1 (9%)",
+   "double_chance": "12 73%",
+   "corner": "N/D",
+   "over": "Under 2.5 55%",
+   "btts": "BTTS NON 50%",
+   "analyse": "2026-12-07 | Buts attendus Al Sadd 1.4 - Al-Quwa Al-Jawiya 1.1 | 1/N/2 : 43/27/30% | base sur 5 et 5 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Al Sadd : repos 13 j  ||  Al-Quwa Al-Jawiya : repos 14 j",
+   "day": "2026-12-07",
+   "kickoff": "2026-12-07T18:15Z",
+   "prio": 12,
+   "live_score": "0-0",
+   "minute": "6'"
+  },
+  {
+   "league": "AFC Champions League",
+   "home": "Esteghlal FC",
+   "away": "Neftchi Fergana",
+   "status": "live",
+   "conf": 61,
+   "victoire": "Victoire Esteghlal FC",
+   "score_exact": "2-1 (10%) · 3-1 (6%)",
+   "double_chance": "1X 83%",
+   "corner": "N/D",
+   "over": "Over 2.5 54%",
+   "btts": "BTTS OUI 51%",
+   "analyse": "2026-12-07 | Buts attendus Esteghlal FC 1.9 - Neftchi Fergana 0.9 | 1/N/2 : 61/21/17% | base sur 5 et 5 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Esteghlal FC : repos 14 j  ||  Neftchi Fergana : repos 14 j",
+   "day": "2026-12-07",
+   "kickoff": "2026-12-07T18:15Z",
+   "prio": 12,
+   "live_score": "0-0",
+   "minute": "4'"
   },
   {
    "league": "Serie A",
@@ -2988,60 +3048,6 @@
    "day": "2026-12-07",
    "kickoff": "2026-12-07T19:00Z",
    "prio": 10
-  },
-  {
-   "league": "AFC Champions League",
-   "home": "Al Hilal",
-   "away": "Al Ain",
-   "status": "today",
-   "conf": 80,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "1-2 (9%) · 2-1 (9%)",
-   "double_chance": "12 80%",
-   "corner": "N/D",
-   "over": "Over 2.5 65%",
-   "btts": "BTTS OUI 64%",
-   "analyse": "2026-12-07 | Buts attendus Al Hilal 1.5 - Al Ain 1.8 | 1/N/2 : 37/20/43% | base sur 5 et 5 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (3 confrontations) : Al Hilal 2V · 0N · Al Ain 1V (scores : 2-4, 2-1, 5-4)  ||  Al Hilal : repos 14 j  ||  Al Ain : repos 14 j",
-   "day": "2026-12-07",
-   "kickoff": "2026-12-07T18:15Z",
-   "prio": 12
-  },
-  {
-   "league": "AFC Champions League",
-   "home": "Al Sadd",
-   "away": "Al-Quwa Al-Jawiya",
-   "status": "today",
-   "conf": 73,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "1-0 (12%) · 0-1 (9%)",
-   "double_chance": "12 73%",
-   "corner": "N/D",
-   "over": "Under 2.5 55%",
-   "btts": "BTTS NON 50%",
-   "analyse": "2026-12-07 | Buts attendus Al Sadd 1.4 - Al-Quwa Al-Jawiya 1.1 | 1/N/2 : 43/27/30% | base sur 5 et 5 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Al Sadd : repos 13 j  ||  Al-Quwa Al-Jawiya : repos 14 j",
-   "day": "2026-12-07",
-   "kickoff": "2026-12-07T18:15Z",
-   "prio": 12
-  },
-  {
-   "league": "AFC Champions League",
-   "home": "Esteghlal FC",
-   "away": "Neftchi Fergana",
-   "status": "today",
-   "conf": 61,
-   "victoire": "Victoire Esteghlal FC",
-   "score_exact": "2-1 (10%) · 3-1 (6%)",
-   "double_chance": "1X 83%",
-   "corner": "N/D",
-   "over": "Over 2.5 54%",
-   "btts": "BTTS OUI 51%",
-   "analyse": "2026-12-07 | Buts attendus Esteghlal FC 1.9 - Neftchi Fergana 0.9 | 1/N/2 : 61/21/17% | base sur 5 et 5 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Esteghlal FC : repos 14 j  ||  Neftchi Fergana : repos 14 j",
-   "day": "2026-12-07",
-   "kickoff": "2026-12-07T18:15Z",
-   "prio": 12
   },
   {
    "league": "Liga Bolivie",
@@ -3546,6 +3552,60 @@
    "day": "2026-12-08",
    "kickoff": "2026-12-08T13:00Z",
    "prio": 10
+  },
+  {
+   "league": "Dutch Keuken Kampioen Divisie",
+   "home": "VVV-Venlo",
+   "away": "RKC Waalwijk",
+   "status": "today",
+   "conf": 79,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "2-1 (8%) · 1-2 (7%)",
+   "double_chance": "12 79%",
+   "corner": "N/D",
+   "over": "Over 2.5 73%",
+   "btts": "BTTS OUI 71%",
+   "analyse": "2026-12-08 | Buts attendus VVV-Venlo 2.1 - RKC Waalwijk 1.7 | 1/N/2 : 48/21/31% | base sur 14 et 14 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (2 confrontations) : VVV-Venlo 1V · 0N · RKC Waalwijk 1V (scores : 2-1, 0-3) - trop peu pour influer  ||  VVV-Venlo : repos 4 j | prochains : Almere City (Dutch Keuken Kampioen Divisie, 3 j), Jong FC Utrecht (Dutch Keuken Kampioen Divisie, 11 j)  ||  RKC Waalwijk : repos 4 j | prochains : Jong FC Utrecht (Dutch Keuken Kampioen Divisie, 3 j), Jong Ajax (Dutch Keuken Kampioen Divisie, 10 j)",
+   "day": "2026-12-08",
+   "kickoff": "2026-12-08T17:45Z",
+   "prio": 10
+  },
+  {
+   "league": "Liga F (F)",
+   "home": "Athletic Club (F)",
+   "away": "Alavés (F)",
+   "status": "today",
+   "conf": 51,
+   "victoire": "Victoire Athletic Club (F)",
+   "score_exact": "1-0 (13%) · 2-0 (10%)",
+   "double_chance": "1X 77%",
+   "corner": "N/D",
+   "over": "Under 2.5 55%",
+   "btts": "BTTS NON 52%",
+   "analyse": "2026-12-08 | Buts attendus Athletic Club (F) 1.5 - Alavés (F) 0.9 | 1/N/2 : 51/26/23% | base sur 12 et 11 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (2 confrontations) : Athletic Club (F) 1V · 1N · Alavés (F) 0V (scores : 1-1, 1-0) - trop peu pour influer  ||  Athletic Club (F) : repos 16 j | prochains : Granada (F) (Liga F (F), 5 j)  ||  Alavés (F) : repos 17 j | prochains : Real Madrid (F) (Liga F (F), 4 j), Tenerife (F) (Liga F (F), 8 j)",
+   "day": "2026-12-08",
+   "kickoff": "2026-12-08T11:00Z",
+   "prio": 11
+  },
+  {
+   "league": "Liga F (F)",
+   "home": "FC Badalona (F)",
+   "away": "Valencia (F)",
+   "status": "today",
+   "conf": 77,
+   "victoire": "Serré : Nul ou FC Badalona (F)",
+   "score_exact": "1-1 (17%) · 1-0 (10%)",
+   "double_chance": "1X 77%",
+   "corner": "N/D",
+   "over": "Under 2.5 56%",
+   "btts": "BTTS OUI 53%",
+   "analyse": "2026-12-08 | Buts attendus FC Badalona (F) 1.6 - Valencia (F) 1.0 | 1/N/2 : 42/35/23% | base sur 12 et 12 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (6 confrontations) : FC Badalona (F) 1V · 4N · Valencia (F) 1V (scores : 1-1 x4, 0-3, 3-0)  ||  FC Badalona (F) : repos 17 j | prochains : Madrid CFF (F) (Liga F (F), 4 j)  ||  Valencia (F) : repos 15 j | prochains : Barcelona (F) (Liga F (F), 4 j)",
+   "day": "2026-12-08",
+   "kickoff": "2026-12-08T12:00Z",
+   "prio": 11
   },
   {
    "league": "AFC Champions League",
