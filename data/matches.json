@@ -1,14 +1,14 @@
 {
- "date": "2026-12-07 00:05 UTC",
+ "date": "2026-12-07 00:14 UTC",
  "version": "V17",
- "ts": "2026-12-07T00:05:47.136196+00:00",
+ "ts": "2026-12-07T00:14:14.520283+00:00",
  "stats": {
   "n": 720,
-  "n_avant": 452,
+  "n_avant": 432,
   "dc": 76,
   "over": 57,
   "btts": 57,
-  "score": 18,
+  "score": 19,
   "1x2": 54,
   "n_fav": 339,
   "serre": 74,
@@ -16,12 +16,12 @@
   "base_dom": 46,
   "n_euro": 21,
   "dc_euro": 76,
-  "n_ctx": 335,
-  "brier_ctx": 0.627,
-  "brier_base": 0.629,
-  "n_h2h": 305,
-  "brier_h2h": 0.629,
-  "brier_noh2h": 0.631
+  "n_ctx": 324,
+  "brier_ctx": 0.624,
+  "brier_base": 0.627,
+  "n_h2h": 294,
+  "brier_h2h": 0.625,
+  "brier_noh2h": 0.629
  },
  "diag": [
   "Compétitions suivies : 91 dont 15 découvertes automatiquement",
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:700~e:401879212\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 10 s"
+  "Durée du run : 5 s"
  ],
  "tickets": [
   {
@@ -2745,7 +2745,7 @@
    "kickoff": "2026-12-06T23:30Z",
    "prio": 9,
    "live_score": "1-1",
-   "minute": "25'"
+   "minute": "34'"
   },
   {
    "league": "Honduran Liga Nacional",
@@ -2785,7 +2785,7 @@
    "kickoff": "2026-12-07T00:00Z",
    "prio": 10,
    "live_score": "0-0",
-   "minute": "2'"
+   "minute": "11'"
   },
   {
    "league": "Liga Colombia",
@@ -2805,7 +2805,7 @@
    "kickoff": "2026-12-06T23:30Z",
    "prio": 12,
    "live_score": "1-0",
-   "minute": "35'"
+   "minute": "44'"
   },
   {
    "league": "Liga Colombia",
@@ -2825,7 +2825,7 @@
    "kickoff": "2026-12-07T00:00Z",
    "prio": 12,
    "live_score": "0-0",
-   "minute": "5'"
+   "minute": "14'"
   },
   {
    "league": "Serie A",
