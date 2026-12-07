@@ -1,7 +1,7 @@
 {
- "date": "2026-12-07 15:09 UTC",
+ "date": "2026-12-07 15:17 UTC",
  "version": "V17",
- "ts": "2026-12-07T15:09:02.464062+00:00",
+ "ts": "2026-12-07T15:17:28.122439+00:00",
  "stats": {
   "n": 727,
   "n_avant": 438,
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:700~e:401879212\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 4 s"
+  "Durée du run : 6 s"
  ],
  "tickets": [
   {
@@ -2728,6 +2728,26 @@
  ],
  "matches": [
   {
+   "league": "La Liga 2",
+   "home": "Burgos",
+   "away": "Cádiz",
+   "status": "live",
+   "conf": 79,
+   "victoire": "Serré : Nul ou Burgos",
+   "score_exact": "1-1 (16%) · 1-0 (11%)",
+   "double_chance": "1X 79%",
+   "corner": "N/D",
+   "over": "Under 2.5 56%",
+   "btts": "BTTS OUI 52%",
+   "analyse": "2026-12-07 | Buts attendus Burgos 1.5 - Cádiz 1.0 | 1/N/2 : 45/34/21% | base sur 14 et 14 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (4 confrontations) : Burgos 1V · 3N · Cádiz 0V (scores : 1-1 x2, 2-2, 3-1)  ||  Burgos : 7e/22 (24 pts en 14 m.) | repos 4 j | prochains : Mallorca (La Liga 2, 6 j), Girona (La Liga 2, 12 j)  ||  Cádiz : 20e/22 (12 pts en 14 m.) | repos 5 j | prochains : CD Sabadell (La Liga 2, 5 j), Sporting Gijón (Coupe du Roi, 10 j), FC Andorra (La Liga 2, 13 j)",
+   "day": "2026-12-07",
+   "kickoff": "2026-12-07T15:15Z",
+   "prio": 9,
+   "live_score": "0-0",
+   "minute": "2'"
+  },
+  {
    "league": "AFC Champions League",
    "home": "Pakhtakor",
    "away": "Tractor",
@@ -2744,8 +2764,8 @@
    "day": "2026-12-07",
    "kickoff": "2026-12-07T13:45Z",
    "prio": 12,
-   "live_score": "2-1",
-   "minute": "64'"
+   "live_score": "2-2",
+   "minute": "72'"
   },
   {
    "league": "Serie A",
@@ -2800,24 +2820,6 @@
    "day": "2026-12-07",
    "kickoff": "2026-12-07T20:00Z",
    "prio": 3
-  },
-  {
-   "league": "La Liga 2",
-   "home": "Burgos",
-   "away": "Cádiz",
-   "status": "today",
-   "conf": 79,
-   "victoire": "Serré : Nul ou Burgos",
-   "score_exact": "1-1 (16%) · 1-0 (11%)",
-   "double_chance": "1X 79%",
-   "corner": "N/D",
-   "over": "Under 2.5 56%",
-   "btts": "BTTS OUI 52%",
-   "analyse": "2026-12-07 | Buts attendus Burgos 1.5 - Cádiz 1.0 | 1/N/2 : 45/34/21% | base sur 14 et 14 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (4 confrontations) : Burgos 1V · 3N · Cádiz 0V (scores : 1-1 x2, 2-2, 3-1)  ||  Burgos : 7e/22 (24 pts en 14 m.) | repos 4 j | prochains : Mallorca (La Liga 2, 6 j), Girona (La Liga 2, 12 j)  ||  Cádiz : 20e/22 (12 pts en 14 m.) | repos 5 j | prochains : CD Sabadell (La Liga 2, 5 j), Sporting Gijón (Coupe du Roi, 10 j), FC Andorra (La Liga 2, 13 j)",
-   "day": "2026-12-07",
-   "kickoff": "2026-12-07T15:15Z",
-   "prio": 9
   },
   {
    "league": "Super Lig",
@@ -3463,6 +3465,24 @@
    "btts": "BTTS NON 50%",
    "analyse": "2026-12-08 | Buts attendus Queens Park Rangers 1.2 - Wolverhampton Wanderers 1.2 | 1/N/2 : 36/27/37% | base sur 17 et 17 matchs joues | modele Poisson, aucun aleatoire",
    "contexte": "Queens Park Rangers : 11e/24 (25 pts en 17 m.) | repos 3 j | prochains : Watford (Championship, 4 j), Wrexham (Championship, 11 j)  ||  Wolverhampton Wanderers : 2e/24 (34 pts en 17 m.) | enjeu fort (proche d'une zone cle) | repos 3 j | prochains : Millwall (Championship, 4 j), Norwich City (Championship, 11 j)",
+   "day": "2026-12-08",
+   "kickoff": "2026-12-08T19:45Z",
+   "prio": 9
+  },
+  {
+   "league": "Championship",
+   "home": "Swansea City",
+   "away": "Bolton Wanderers",
+   "status": "today",
+   "conf": 66,
+   "victoire": "Victoire Swansea City",
+   "score_exact": "2-1 (9%) · 3-1 (8%)",
+   "double_chance": "1X 83%",
+   "corner": "N/D",
+   "over": "Over 2.5 74%",
+   "btts": "BTTS OUI 67%",
+   "analyse": "2026-12-08 | Buts attendus Swansea City 2.6 - Bolton Wanderers 1.3 | 1/N/2 : 66/17/17% | base sur 17 et 17 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Swansea City : 7e/24 (29 pts en 17 m.) | enjeu fort (proche d'une zone cle) | repos 3 j | prochains : Charlton Athletic (Championship, 4 j), Preston North End (Championship, 11 j)  ||  Bolton Wanderers : 15e/24 (20 pts en 17 m.) | repos 3 j | prochains : Wrexham (Championship, 3 j), Watford (Championship, 11 j)",
    "day": "2026-12-08",
    "kickoff": "2026-12-08T19:45Z",
    "prio": 9
