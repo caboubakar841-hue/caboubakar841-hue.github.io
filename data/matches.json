@@ -1,7 +1,7 @@
 {
- "date": "2026-12-07 15:00 UTC",
+ "date": "2026-12-07 15:09 UTC",
  "version": "V17",
- "ts": "2026-12-07T15:00:40.386729+00:00",
+ "ts": "2026-12-07T15:09:02.464062+00:00",
  "stats": {
   "n": 727,
   "n_avant": 438,
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:700~e:401879212\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 7 s"
+  "Durée du run : 4 s"
  ],
  "tickets": [
   {
@@ -2745,7 +2745,7 @@
    "kickoff": "2026-12-07T13:45Z",
    "prio": 12,
    "live_score": "2-1",
-   "minute": "56'"
+   "minute": "64'"
   },
   {
    "league": "Serie A",
