@@ -1,10 +1,10 @@
 {
- "date": "2026-12-07 14:09 UTC",
+ "date": "2026-12-07 14:18 UTC",
  "version": "V17",
- "ts": "2026-12-07T14:09:40.661400+00:00",
+ "ts": "2026-12-07T14:18:31.034471+00:00",
  "stats": {
   "n": 726,
-  "n_avant": 438,
+  "n_avant": 437,
   "dc": 76,
   "over": 57,
   "btts": 57,
@@ -16,10 +16,10 @@
   "base_dom": 46,
   "n_euro": 21,
   "dc_euro": 76,
-  "n_ctx": 329,
+  "n_ctx": 328,
   "brier_ctx": 0.624,
   "brier_base": 0.626,
-  "n_h2h": 299,
+  "n_h2h": 298,
   "brier_h2h": 0.625,
   "brier_noh2h": 0.628
  },
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:700~e:401879212\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 34 s"
+  "Durée du run : 7 s"
  ],
  "tickets": [
   {
@@ -2745,7 +2745,7 @@
    "kickoff": "2026-12-07T12:30Z",
    "prio": 10,
    "live_score": "1-2",
-   "minute": "50'"
+   "minute": "58'"
   },
   {
    "league": "AFC Champions League",
@@ -2765,7 +2765,7 @@
    "kickoff": "2026-12-07T13:45Z",
    "prio": 12,
    "live_score": "2-0",
-   "minute": "24'"
+   "minute": "32'"
   },
   {
    "league": "Serie A",
