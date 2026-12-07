@@ -1,7 +1,7 @@
 {
- "date": "2026-12-07 12:12 UTC",
+ "date": "2026-12-07 12:21 UTC",
  "version": "V17",
- "ts": "2026-12-07T12:12:59.213792+00:00",
+ "ts": "2026-12-07T12:21:19.299196+00:00",
  "stats": {
   "n": 726,
   "n_avant": 438,
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:700~e:401879212\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 4 s"
+  "Durée du run : 6 s"
  ],
  "tickets": [
   {
@@ -2940,7 +2940,7 @@
    "analyse": "2026-12-07 | Buts attendus Nagaland United SC 1.6 - Chanmari FC 1.7 | 1/N/2 : 37/23/40% | base sur 5 et 4 matchs joues | modele Poisson, aucun aleatoire",
    "contexte": "Nagaland United SC : repos 7 j | prochains : Sreenidi Deccan FC (Indian Football League, 8 j)  ||  Chanmari FC : repos 13 j | prochains : Gokulam Kerala FC (Indian Football League, 8 j), Bengaluru United FC (Indian Football League, 14 j)",
    "day": "2026-12-07",
-   "kickoff": "2026-12-07T13:00Z",
+   "kickoff": "2026-12-07T12:30Z",
    "prio": 10
   },
   {
