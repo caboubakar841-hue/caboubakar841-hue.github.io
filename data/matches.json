@@ -1,7 +1,7 @@
 {
- "date": "2026-12-08 19:22 UTC",
+ "date": "2026-12-08 19:30 UTC",
  "version": "V17",
- "ts": "2026-12-08T19:22:04.778446+00:00",
+ "ts": "2026-12-08T19:30:36.829330+00:00",
  "stats": {
   "n": 729,
   "n_avant": 438,
@@ -25,7 +25,7 @@
  },
  "diag": [
   "Compétitions suivies : 91 dont 15 découvertes automatiquement",
-  "Matchs trouvés aujourd'hui par compétition : uefa.champions 9, eng.2 8, ita.2 1, esp.w.1 1, afc.champions 1, per.1 1, ned.2 1, rsa.1 1",
+  "Matchs trouvés aujourd'hui par compétition : uefa.champions 9, eng.2 8, ita.2 1, esp.w.1 1, afc.champions 1, per.1 1, ned.2 1",
   "Matchs ignorés car illisibles : 0",
   "Matchs sans données masqués (remplacés par d'autres) : 36",
   "Matchs africains affichés (à venir / live) : 0",
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:740~e:401882778\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 6 s"
+  "Durée du run : 3 s"
  ],
  "tickets": [
   {
@@ -2745,7 +2745,7 @@
    "kickoff": "2026-12-08T17:45Z",
    "prio": 0,
    "live_score": "3-1",
-   "minute": "79'"
+   "minute": "88'"
   },
   {
    "league": "Ligue des champions",
@@ -2765,7 +2765,7 @@
    "kickoff": "2026-12-08T17:45Z",
    "prio": 0,
    "live_score": "3-2",
-   "minute": "78'"
+   "minute": "86'"
   },
   {
    "league": "Serie B",
@@ -2788,26 +2788,6 @@
    "minute": "HT"
   },
   {
-   "league": "South African Premiership",
-   "home": "Siwelele",
-   "away": "Durban City",
-   "status": "live",
-   "conf": 71,
-   "victoire": "Serré : Nul ou Siwelele",
-   "score_exact": "1-0 (16%) · 0-0 (15%)",
-   "double_chance": "1X 71%",
-   "corner": "N/D",
-   "over": "Under 2.5 71%",
-   "btts": "BTTS NON 63%",
-   "analyse": "2026-12-08 | Buts attendus Siwelele 1.0 - Durban City 0.8 | 1/N/2 : 39/32/29% | base sur 1 et 0 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "⚠️ Peu ou pas de données pour : Siwelele, Durban City (estimation neutre, très incertaine). Face-à-face (2 confrontations) : Siwelele 0V · 1N · Durban City 1V (scores : 0-2, 2-2) - trop peu pour influer  ||  Siwelele : repos 9 j | prochains : Kruger United (South African Premiership, 7 j), Richards Bay FC (South African Premiership, 12 j)  ||  Durban City : prochains : Marumo Gallants (South African Premiership, 7 j), Chippa United (South African Premiership, 12 j)",
-   "day": "2026-12-08",
-   "kickoff": "2026-12-08T17:30Z",
-   "prio": 9,
-   "live_score": "2-0",
-   "minute": "90'+4'"
-  },
-  {
    "league": "Dutch Keuken Kampioen Divisie",
    "home": "VVV-Venlo",
    "away": "RKC Waalwijk",
@@ -2824,8 +2804,8 @@
    "day": "2026-12-08",
    "kickoff": "2026-12-08T17:45Z",
    "prio": 10,
-   "live_score": "0-1",
-   "minute": "76'"
+   "live_score": "0-3",
+   "minute": "85'"
   },
   {
    "league": "Liga F (F)",
@@ -2844,8 +2824,8 @@
    "day": "2026-12-08",
    "kickoff": "2026-12-08T18:00Z",
    "prio": 11,
-   "live_score": "3-0",
-   "minute": "60'"
+   "live_score": "5-0",
+   "minute": "68'"
   },
   {
    "league": "AFC Champions League",
@@ -2865,7 +2845,7 @@
    "kickoff": "2026-12-08T18:15Z",
    "prio": 12,
    "live_score": "1-0",
-   "minute": "46'"
+   "minute": "55'"
   },
   {
    "league": "English EFL Trophy",
@@ -2885,7 +2865,7 @@
    "kickoff": "2026-12-08T19:00Z",
    "prio": 13,
    "live_score": "0-1",
-   "minute": "21'"
+   "minute": "30'"
   },
   {
    "league": "English EFL Trophy",
@@ -2905,7 +2885,7 @@
    "kickoff": "2026-12-08T19:00Z",
    "prio": 13,
    "live_score": "0-0",
-   "minute": "22'"
+   "minute": "31'"
   },
   {
    "league": "English EFL Trophy",
@@ -2925,7 +2905,7 @@
    "kickoff": "2026-12-08T19:00Z",
    "prio": 13,
    "live_score": "0-0",
-   "minute": "22'"
+   "minute": "30'"
   },
   {
    "league": "English EFL Trophy",
@@ -2945,7 +2925,7 @@
    "kickoff": "2026-12-08T19:00Z",
    "prio": 13,
    "live_score": "1-0",
-   "minute": "22'"
+   "minute": "31'"
   },
   {
    "league": "English EFL Trophy",
@@ -2965,7 +2945,7 @@
    "kickoff": "2026-12-08T19:00Z",
    "prio": 13,
    "live_score": "1-1",
-   "minute": "21'"
+   "minute": "29'"
   },
   {
    "league": "English EFL Trophy",
@@ -2984,8 +2964,8 @@
    "day": "2026-12-08",
    "kickoff": "2026-12-08T19:00Z",
    "prio": 13,
-   "live_score": "0-0",
-   "minute": "22'"
+   "live_score": "2-0",
+   "minute": "31'"
   },
   {
    "league": "English EFL Trophy",
@@ -3004,8 +2984,8 @@
    "day": "2026-12-08",
    "kickoff": "2026-12-08T19:00Z",
    "prio": 13,
-   "live_score": "1-0",
-   "minute": "22'"
+   "live_score": "1-1",
+   "minute": "31'"
   },
   {
    "league": "English EFL Trophy",
@@ -3025,7 +3005,7 @@
    "kickoff": "2026-12-08T19:00Z",
    "prio": 13,
    "live_score": "0-1",
-   "minute": "22'"
+   "minute": "31'"
   },
   {
    "league": "English EFL Trophy",
@@ -3045,7 +3025,7 @@
    "kickoff": "2026-12-08T19:00Z",
    "prio": 13,
    "live_score": "0-0",
-   "minute": "22'"
+   "minute": "30'"
   },
   {
    "league": "Ligue des champions",
@@ -3766,6 +3746,26 @@
    "day": "2026-12-09",
    "kickoff": "2026-12-09T20:00Z",
    "prio": 9
+  },
+  {
+   "league": "South African Premiership",
+   "home": "Siwelele",
+   "away": "Durban City",
+   "status": "finished",
+   "conf": 71,
+   "victoire": "Serré : Nul ou Siwelele",
+   "score_exact": "1-0 (16%) · 0-0 (15%)",
+   "double_chance": "1X 71%",
+   "corner": "N/D",
+   "over": "Under 2.5 71%",
+   "btts": "BTTS NON 63%",
+   "analyse": "Resultat 2-0 | 1X2 OK | DC OK | O/U OK | BTTS OK | Score RATE | pronostic fige avant match",
+   "contexte": "⚠️ Peu ou pas de données pour : Siwelele, Durban City (estimation neutre, très incertaine). Face-à-face (2 confrontations) : Siwelele 0V · 1N · Durban City 1V (scores : 0-2, 2-2) - trop peu pour influer  ||  Siwelele : repos 9 j | prochains : Kruger United (South African Premiership, 7 j), Richards Bay FC (South African Premiership, 12 j)  ||  Durban City : prochains : Marumo Gallants (South African Premiership, 7 j), Chippa United (South African Premiership, 12 j)",
+   "day": "2026-12-08",
+   "kickoff": "2026-12-08T17:30Z",
+   "prio": 9,
+   "live_score": "2-0",
+   "minute": "FT"
   },
   {
    "league": "Liga F (F)",
@@ -4545,26 +4545,6 @@
    "kickoff": "2026-12-07T02:07Z",
    "prio": 12,
    "live_score": "1-1",
-   "minute": "FT"
-  },
-  {
-   "league": "Liga Argentina",
-   "home": "Rosario Central",
-   "away": "Boca Juniors",
-   "status": "finished",
-   "conf": 72,
-   "victoire": "Serré : Nul ou Boca Juniors",
-   "score_exact": "0-0 (12%) · 0-1 (12%)",
-   "double_chance": "X2 72%",
-   "corner": "N/D",
-   "over": "Under 2.5 61%",
-   "btts": "BTTS NON 51%",
-   "analyse": "Resultat 2-0 | 1X2 RATE | DC RATE | O/U OK | BTTS OK | Score RATE | pronostic fige avant match",
-   "contexte": "Face-à-face (5 confrontations) : Rosario Central 0V · 3N · Boca Juniors 2V (scores : 0-0, 2-2, 1-2)  ||  Rosario Central : repos 7 j  ||  Boca Juniors : repos 7 j",
-   "day": "2026-12-07",
-   "kickoff": "2026-12-07T01:00Z",
-   "prio": 9,
-   "live_score": "2-0",
    "minute": "FT"
   }
  ]
