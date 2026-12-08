@@ -1,16 +1,16 @@
 {
- "date": "2026-12-08 19:30 UTC",
+ "date": "2026-12-08 19:38 UTC",
  "version": "V17",
- "ts": "2026-12-08T19:30:36.829330+00:00",
+ "ts": "2026-12-08T19:38:54.442992+00:00",
  "stats": {
-  "n": 729,
-  "n_avant": 438,
+  "n": 730,
+  "n_avant": 439,
   "dc": 76,
   "over": 56,
   "btts": 57,
   "score": 18,
   "1x2": 55,
-  "n_fav": 345,
+  "n_fav": 346,
   "serre": 75,
   "n_serre": 384,
   "base_dom": 47,
@@ -25,7 +25,7 @@
  },
  "diag": [
   "Compétitions suivies : 91 dont 15 découvertes automatiquement",
-  "Matchs trouvés aujourd'hui par compétition : uefa.champions 9, eng.2 8, ita.2 1, esp.w.1 1, afc.champions 1, per.1 1, ned.2 1",
+  "Matchs trouvés aujourd'hui par compétition : uefa.champions 9, eng.2 8, ita.2 1, esp.w.1 1, afc.champions 1, per.1 1",
   "Matchs ignorés car illisibles : 0",
   "Matchs sans données masqués (remplacés par d'autres) : 36",
   "Matchs africains affichés (à venir / live) : 0",
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:740~e:401882778\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 3 s"
+  "Durée du run : 5 s"
  ],
  "tickets": [
   {
@@ -2744,8 +2744,8 @@
    "day": "2026-12-08",
    "kickoff": "2026-12-08T17:45Z",
    "prio": 0,
-   "live_score": "3-1",
-   "minute": "88'"
+   "live_score": "3-3",
+   "minute": "90'+6'"
   },
   {
    "league": "Ligue des champions",
@@ -2765,7 +2765,7 @@
    "kickoff": "2026-12-08T17:45Z",
    "prio": 0,
    "live_score": "3-2",
-   "minute": "86'"
+   "minute": "90'+5'"
   },
   {
    "league": "Serie B",
@@ -2785,27 +2785,7 @@
    "kickoff": "2026-12-08T18:30Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "HT"
-  },
-  {
-   "league": "Dutch Keuken Kampioen Divisie",
-   "home": "VVV-Venlo",
-   "away": "RKC Waalwijk",
-   "status": "live",
-   "conf": 51,
-   "victoire": "Victoire VVV-Venlo",
-   "score_exact": "2-1 (9%) · 3-1 (6%)",
-   "double_chance": "12 79%",
-   "corner": "N/D",
-   "over": "Over 2.5 73%",
-   "btts": "BTTS OUI 71%",
-   "analyse": "2026-12-08 | Buts attendus VVV-Venlo 2.2 - RKC Waalwijk 1.6 | 1/N/2 : 51/21/29% | base sur 14 et 14 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (2 confrontations) : VVV-Venlo 1V · 0N · RKC Waalwijk 1V (scores : 2-1, 0-3) - trop peu pour influer  ||  VVV-Venlo : repos 4 j | prochains : Almere City (Dutch Keuken Kampioen Divisie, 3 j), Jong FC Utrecht (Dutch Keuken Kampioen Divisie, 11 j)  ||  RKC Waalwijk : repos 4 j | prochains : Jong FC Utrecht (Dutch Keuken Kampioen Divisie, 3 j), Jong Ajax (Dutch Keuken Kampioen Divisie, 10 j)",
-   "day": "2026-12-08",
-   "kickoff": "2026-12-08T17:45Z",
-   "prio": 10,
-   "live_score": "0-3",
-   "minute": "85'"
+   "minute": "48'"
   },
   {
    "league": "Liga F (F)",
@@ -2824,8 +2804,8 @@
    "day": "2026-12-08",
    "kickoff": "2026-12-08T18:00Z",
    "prio": 11,
-   "live_score": "5-0",
-   "minute": "68'"
+   "live_score": "7-0",
+   "minute": "76'"
   },
   {
    "league": "AFC Champions League",
@@ -2844,8 +2824,8 @@
    "day": "2026-12-08",
    "kickoff": "2026-12-08T18:15Z",
    "prio": 12,
-   "live_score": "1-0",
-   "minute": "55'"
+   "live_score": "2-0",
+   "minute": "63'"
   },
   {
    "league": "English EFL Trophy",
@@ -2865,7 +2845,7 @@
    "kickoff": "2026-12-08T19:00Z",
    "prio": 13,
    "live_score": "0-1",
-   "minute": "30'"
+   "minute": "38'"
   },
   {
    "league": "English EFL Trophy",
@@ -2885,7 +2865,7 @@
    "kickoff": "2026-12-08T19:00Z",
    "prio": 13,
    "live_score": "0-0",
-   "minute": "31'"
+   "minute": "39'"
   },
   {
    "league": "English EFL Trophy",
@@ -2905,7 +2885,7 @@
    "kickoff": "2026-12-08T19:00Z",
    "prio": 13,
    "live_score": "0-0",
-   "minute": "30'"
+   "minute": "39'"
   },
   {
    "league": "English EFL Trophy",
@@ -2925,7 +2905,7 @@
    "kickoff": "2026-12-08T19:00Z",
    "prio": 13,
    "live_score": "1-0",
-   "minute": "31'"
+   "minute": "39'"
   },
   {
    "league": "English EFL Trophy",
@@ -2944,8 +2924,8 @@
    "day": "2026-12-08",
    "kickoff": "2026-12-08T19:00Z",
    "prio": 13,
-   "live_score": "1-1",
-   "minute": "29'"
+   "live_score": "2-1",
+   "minute": "38'"
   },
   {
    "league": "English EFL Trophy",
@@ -2964,8 +2944,8 @@
    "day": "2026-12-08",
    "kickoff": "2026-12-08T19:00Z",
    "prio": 13,
-   "live_score": "2-0",
-   "minute": "31'"
+   "live_score": "3-0",
+   "minute": "39'"
   },
   {
    "league": "English EFL Trophy",
@@ -2985,7 +2965,7 @@
    "kickoff": "2026-12-08T19:00Z",
    "prio": 13,
    "live_score": "1-1",
-   "minute": "31'"
+   "minute": "39'"
   },
   {
    "league": "English EFL Trophy",
@@ -3005,7 +2985,7 @@
    "kickoff": "2026-12-08T19:00Z",
    "prio": 13,
    "live_score": "0-1",
-   "minute": "31'"
+   "minute": "39'"
   },
   {
    "league": "English EFL Trophy",
@@ -3025,7 +3005,27 @@
    "kickoff": "2026-12-08T19:00Z",
    "prio": 13,
    "live_score": "0-0",
-   "minute": "30'"
+   "minute": "39'"
+  },
+  {
+   "league": "English EFL Trophy",
+   "home": "Bradford City",
+   "away": "Nottingham Forest U21",
+   "status": "live",
+   "conf": 56,
+   "victoire": "Victoire Bradford City",
+   "score_exact": "1-0 (14%) · 2-0 (11%)",
+   "double_chance": "1X 80%",
+   "corner": "N/D",
+   "over": "Under 2.5 55%",
+   "btts": "BTTS NON 54%",
+   "analyse": "2026-12-08 | Buts attendus Bradford City 1.6 - Nottingham Forest U21 0.9 | 1/N/2 : 56/25/20% | base sur 15 et 0 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "⚠️ Peu ou pas de données pour : Nottingham Forest U21 (estimation neutre, très incertaine). Bradford City : 12e/24 (22 pts en 15 m.) | repos 4 j | prochains : AFC Wimbledon (League One, 4 j), Manchester City (Coupe de la Ligue (ENG), 7 j), Bromley (League One, 11 j)  ||  Nottingham Forest U21",
+   "day": "2026-12-08",
+   "kickoff": "2026-12-08T19:30Z",
+   "prio": 13,
+   "live_score": "0-0",
+   "minute": "9'"
   },
   {
    "league": "Ligue des champions",
@@ -3314,24 +3314,6 @@
    "day": "2026-12-08",
    "kickoff": "2026-12-08T23:00Z",
    "prio": 12
-  },
-  {
-   "league": "English EFL Trophy",
-   "home": "Bradford City",
-   "away": "Nottingham Forest U21",
-   "status": "today",
-   "conf": 56,
-   "victoire": "Victoire Bradford City",
-   "score_exact": "1-0 (14%) · 2-0 (11%)",
-   "double_chance": "1X 80%",
-   "corner": "N/D",
-   "over": "Under 2.5 55%",
-   "btts": "BTTS NON 54%",
-   "analyse": "2026-12-08 | Buts attendus Bradford City 1.6 - Nottingham Forest U21 0.9 | 1/N/2 : 56/25/20% | base sur 15 et 0 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "⚠️ Peu ou pas de données pour : Nottingham Forest U21 (estimation neutre, très incertaine). Bradford City : 12e/24 (22 pts en 15 m.) | repos 4 j | prochains : AFC Wimbledon (League One, 4 j), Manchester City (Coupe de la Ligue (ENG), 7 j), Bromley (League One, 11 j)  ||  Nottingham Forest U21",
-   "day": "2026-12-08",
-   "kickoff": "2026-12-08T19:30Z",
-   "prio": 13
   },
   {
    "league": "Ligue des champions",
@@ -3746,6 +3728,44 @@
    "day": "2026-12-09",
    "kickoff": "2026-12-09T20:00Z",
    "prio": 9
+  },
+  {
+   "league": "Indian Super League",
+   "home": "Odisha FC",
+   "away": "FC GOA",
+   "status": "today",
+   "conf": 75,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "1-2 (10%) · 2-1 (7%)",
+   "double_chance": "12 75%",
+   "corner": "N/D",
+   "over": "Over 2.5 59%",
+   "btts": "BTTS OUI 62%",
+   "analyse": "2026-12-09 | Buts attendus Odisha FC 1.6 - FC GOA 1.5 | 1/N/2 : 31/25/44% | base sur 1 et 2 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "⚠️ Peu ou pas de données pour : Odisha FC, FC GOA (estimation neutre, très incertaine). Face-à-face (7 confrontations) : Odisha FC 0V · 2N · FC GOA 5V (scores : 1-1 x2, 0-3, 2-3)  ||  Odisha FC : repos 5 j | prochains : Sporting Club Delhi (Indian Super League, 7 j), Kerala Blasters FC (Indian Super League, 11 j)  ||  FC GOA : repos 4 j | prochains : Churchill Brothers (Indian Super League, 4 j), Mohun Bagan Super Giant (Indian Super League, 13 j)",
+   "day": "2026-12-09",
+   "kickoff": "2026-12-09T11:30Z",
+   "prio": 9
+  },
+  {
+   "league": "Dutch Keuken Kampioen Divisie",
+   "home": "VVV-Venlo",
+   "away": "RKC Waalwijk",
+   "status": "finished",
+   "conf": 51,
+   "victoire": "Victoire VVV-Venlo",
+   "score_exact": "2-1 (9%) · 3-1 (6%)",
+   "double_chance": "12 79%",
+   "corner": "N/D",
+   "over": "Over 2.5 73%",
+   "btts": "BTTS OUI 71%",
+   "analyse": "Resultat 0-3 | 1X2 RATE | DC OK | O/U OK | BTTS RATE | Score RATE | pronostic fige avant match",
+   "contexte": "Face-à-face (2 confrontations) : VVV-Venlo 1V · 0N · RKC Waalwijk 1V (scores : 2-1, 0-3) - trop peu pour influer  ||  VVV-Venlo : repos 4 j | prochains : Almere City (Dutch Keuken Kampioen Divisie, 3 j), Jong FC Utrecht (Dutch Keuken Kampioen Divisie, 11 j)  ||  RKC Waalwijk : repos 4 j | prochains : Jong FC Utrecht (Dutch Keuken Kampioen Divisie, 3 j), Jong Ajax (Dutch Keuken Kampioen Divisie, 10 j)",
+   "day": "2026-12-08",
+   "kickoff": "2026-12-08T17:45Z",
+   "prio": 10,
+   "live_score": "0-3",
+   "minute": "FT"
   },
   {
    "league": "South African Premiership",
@@ -4525,26 +4545,6 @@
    "kickoff": "2026-12-07T12:30Z",
    "prio": 10,
    "live_score": "2-3",
-   "minute": "FT"
-  },
-  {
-   "league": "Liga MX",
-   "home": "Guadalajara",
-   "away": "Monterrey",
-   "status": "finished",
-   "conf": 52,
-   "victoire": "Victoire Guadalajara",
-   "score_exact": "1-0 (16%) · 2-0 (11%)",
-   "double_chance": "12 76%",
-   "corner": "N/D",
-   "over": "Under 2.5 60%",
-   "btts": "BTTS NON 58%",
-   "analyse": "Resultat 1-1 | 1X2 RATE | DC RATE | O/U OK | BTTS RATE | Score RATE | pronostic fige avant match",
-   "contexte": "Face-à-face (8 confrontations) : Guadalajara 5V · 1N · Monterrey 2V (scores : 1-0 x2, 1-2, 2-0)  ||  Guadalajara : repos 3 j  ||  Monterrey : repos 3 j",
-   "day": "2026-12-07",
-   "kickoff": "2026-12-07T02:07Z",
-   "prio": 12,
-   "live_score": "1-1",
    "minute": "FT"
   }
  ]
