@@ -1,7 +1,7 @@
 {
- "date": "2026-12-08 23:32 UTC",
+ "date": "2026-12-08 23:41 UTC",
  "version": "V17",
- "ts": "2026-12-08T23:32:36.868161+00:00",
+ "ts": "2026-12-08T23:41:00.003509+00:00",
  "stats": {
   "n": 754,
   "n_avant": 463,
@@ -27,14 +27,14 @@
   "Compétitions suivies : 91 dont 15 découvertes automatiquement",
   "Matchs trouvés aujourd'hui par compétition : per.1 1",
   "Matchs ignorés car illisibles : 0",
-  "Matchs sans données masqués (remplacés par d'autres) : 36",
+  "Matchs sans données masqués (remplacés par d'autres) : 23",
   "Matchs africains affichés (à venir / live) : 0",
-  "Matchs ajoutés par le filet « tous les matchs ESPN » : 18",
+  "Matchs ajoutés par le filet « tous les matchs ESPN » : 10",
   "Cartes à venir affichées : 40 (jours : 2026-12-09, 2026-12-10)",
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:740~e:401882778\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 6 s"
+  "Durée du run : 13 s"
  ],
  "tickets": [
   {
@@ -2745,7 +2745,7 @@
    "kickoff": "2026-12-08T23:00Z",
    "prio": 12,
    "live_score": "0-0",
-   "minute": "31'"
+   "minute": "39'"
   },
   {
    "league": "Ligue des champions",
@@ -3414,42 +3414,6 @@
    "prio": 12
   },
   {
-   "league": "FIFA Intercontinental Cup",
-   "home": "Palmeiras",
-   "away": "Toluca",
-   "status": "today",
-   "conf": 79,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "2-1 (8%) · 1-2 (8%)",
-   "double_chance": "12 79%",
-   "corner": "N/D",
-   "over": "Over 2.5 72%",
-   "btts": "BTTS OUI 72%",
-   "analyse": "2026-12-09 | Buts attendus Palmeiras 1.9 - Toluca 1.9 | 1/N/2 : 39/21/39% | base sur 5 et 16 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Palmeiras : repos 7 j  ||  Toluca : repos 4 j",
-   "day": "2026-12-09",
-   "kickoff": "2026-12-09T17:00Z",
-   "prio": 13
-  },
-  {
-   "league": "English EFL Trophy",
-   "home": "Plymouth Argyle",
-   "away": "Peterborough United",
-   "status": "today",
-   "conf": 53,
-   "victoire": "Victoire Plymouth Argyle",
-   "score_exact": "2-1 (10%) · 3-1 (6%)",
-   "double_chance": "12 77%",
-   "corner": "N/D",
-   "over": "Over 2.5 59%",
-   "btts": "BTTS OUI 59%",
-   "analyse": "2026-12-09 | Buts attendus Plymouth Argyle 1.9 - Peterborough United 1.2 | 1/N/2 : 53/23/24% | base sur 16 et 15 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Plymouth Argyle : 8e/24 (24 pts en 16 m.) | enjeu fort (proche d'une zone cle) | repos 3 j | prochains : Notts County (League One, 3 j), Mansfield Town (League One, 10 j)  ||  Peterborough United : 21e/24 (11 pts en 15 m.) | enjeu fort (proche d'une zone cle) | repos 4 j | prochains : Barnsley (League One, 3 j), Notts County (League One, 6 j), Wigan Athletic (League One, 10 j)",
-   "day": "2026-12-09",
-   "kickoff": "2026-12-09T19:00Z",
-   "prio": 13
-  },
-  {
    "league": "Ligue Europa",
    "home": "Anderlecht",
    "away": "TSG Hoffenheim",
@@ -3463,6 +3427,42 @@
    "btts": "BTTS OUI 51%",
    "analyse": "2026-12-10 | Buts attendus Anderlecht 1.4 - TSG Hoffenheim 1.1 | 1/N/2 : 44/26/29% | base sur 11 et 12 matchs joues | modele Poisson, aucun aleatoire",
    "contexte": "⚠️ Coupe d'Europe : forces comparées via des coefficients de championnat estimés (moins fiable). Face-à-face (1 confrontation) : Anderlecht 0V · 0N · TSG Hoffenheim 1V (scores : 3-4) - trop peu pour influer  ||  Anderlecht : 2e/18 (23 pts en 11 m.) | repos 11 j | prochains : Royal Charleroi SC (Pro League, 3 j), Standard Liege (Pro League, 10 j)  ||  TSG Hoffenheim : 15e/18 (13 pts en 12 m.) | repos 5 j | prochains : Bayern Munich (Bundesliga, 3 j), 1. FC Union Berlin (Bundesliga, 10 j)",
+   "day": "2026-12-10",
+   "kickoff": "2026-12-10T17:45Z",
+   "prio": 1
+  },
+  {
+   "league": "Ligue Europa",
+   "home": "AZ Alkmaar",
+   "away": "SK Sturm Graz",
+   "status": "today",
+   "conf": 57,
+   "victoire": "Victoire AZ Alkmaar",
+   "score_exact": "2-1 (10%) · 3-1 (7%)",
+   "double_chance": "12 78%",
+   "corner": "N/D",
+   "over": "Over 2.5 61%",
+   "btts": "BTTS OUI 59%",
+   "analyse": "2026-12-10 | Buts attendus AZ Alkmaar 2.0 - SK Sturm Graz 1.2 | 1/N/2 : 57/22/22% | base sur 12 et 11 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "⚠️ Coupe d'Europe : forces comparées via des coefficients de championnat estimés (moins fiable). AZ Alkmaar : 8e/18 (18 pts en 12 m.) | repos 5 j | prochains : NEC Nijmegen (Eredivisie, 3 j), Excelsior (Eredivisie, 9 j)  ||  SK Sturm Graz : 7e/12 (14 pts en 11 m.) | repos 4 j | prochains : Grazer AK (Bundesliga (AUT), 3 j)",
+   "day": "2026-12-10",
+   "kickoff": "2026-12-10T17:45Z",
+   "prio": 1
+  },
+  {
+   "league": "Ligue Europa",
+   "home": "Marseille",
+   "away": "Celta Vigo",
+   "status": "today",
+   "conf": 50,
+   "victoire": "Victoire Marseille",
+   "score_exact": "2-1 (9%) · 1-0 (11%)",
+   "double_chance": "1X 75%",
+   "corner": "N/D",
+   "over": "Under 2.5 51%",
+   "btts": "BTTS OUI 52%",
+   "analyse": "2026-12-10 | Buts attendus Marseille 1.6 - Celta Vigo 1.0 | 1/N/2 : 50/25/25% | base sur 12 et 14 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "⚠️ Coupe d'Europe : forces comparées via des coefficients de championnat estimés (moins fiable). Marseille : 3e/18 (21 pts en 12 m.) | repos 4 j | prochains : Lyon (Ligue 1, 3 j), Castanet (Coupe de France, 10 j)  ||  Celta Vigo : 16e/20 (12 pts en 14 m.) | repos 5 j | prochains : Espanyol (La Liga, 4 j), Atlético Madrid (La Liga, 10 j)",
    "day": "2026-12-10",
    "kickoff": "2026-12-10T17:45Z",
    "prio": 1
@@ -3783,7 +3783,7 @@
    "contexte": "⚠️ Peu ou pas de données pour : Nottingham Forest U21 (estimation neutre, très incertaine). Bradford City : 12e/24 (22 pts en 15 m.) | repos 4 j | prochains : AFC Wimbledon (League One, 4 j), Manchester City (Coupe de la Ligue (ENG), 7 j), Bromley (League One, 11 j)  ||  Nottingham Forest U21",
    "day": "2026-12-08",
    "kickoff": "2026-12-08T19:30Z",
-   "prio": 13,
+   "prio": 9,
    "live_score": "4-2",
    "minute": "FT"
   },
@@ -3803,7 +3803,7 @@
    "contexte": "Accrington Stanley : 15e/24 (20 pts en 16 m.) | repos 7 j | prochains : Bristol Rovers (League Two, 4 j), Chesterfield (League Two, 11 j)  ||  Tranmere Rovers : 7e/24 (24 pts en 16 m.) | enjeu fort (proche d'une zone cle) | repos 3 j | prochains : York City (League Two, 4 j), Swindon Town (League Two, 11 j)",
    "day": "2026-12-08",
    "kickoff": "2026-12-08T19:00Z",
-   "prio": 13,
+   "prio": 9,
    "live_score": "0-3",
    "minute": "FT"
   },
@@ -3823,7 +3823,7 @@
    "contexte": "Cambridge United : 10e/24 (23 pts en 15 m.) | repos 7 j | prochains : Milton Keynes Dons (League One, 4 j), Stevenage (League One, 10 j)  ||  Exeter City : 10e/24 (21 pts en 16 m.) | repos 3 j | prochains : Rochdale (League Two, 4 j), Northampton Town (League Two, 11 j)",
    "day": "2026-12-08",
    "kickoff": "2026-12-08T19:00Z",
-   "prio": 13,
+   "prio": 9,
    "live_score": "1-0",
    "minute": "FT"
   },
@@ -3843,7 +3843,7 @@
    "contexte": "Chesterfield : 2e/24 (28 pts en 16 m.) | enjeu fort (proche d'une zone cle) | repos 3 j | prochains : Grimsby Town (League Two, 4 j), Accrington Stanley (League Two, 11 j)  ||  Oldham Athletic : 24e/24 (14 pts en 16 m.) | enjeu fort (proche d'une zone cle) | repos 3 j | prochains : Gillingham (League Two, 4 j), Newport County (League Two, 11 j)",
    "day": "2026-12-08",
    "kickoff": "2026-12-08T19:00Z",
-   "prio": 13,
+   "prio": 9,
    "live_score": "0-1",
    "minute": "FT"
   },
@@ -3863,7 +3863,7 @@
    "contexte": "⚠️ Peu ou pas de données pour : Newcastle United U21 (estimation neutre, très incertaine). Huddersfield Town : 2e/24 (31 pts en 15 m.) | repos 7 j | prochains : Leyton Orient (League One, 4 j), Barnsley (League One, 11 j)  ||  Newcastle United U21",
    "day": "2026-12-08",
    "kickoff": "2026-12-08T19:00Z",
-   "prio": 13,
+   "prio": 9,
    "live_score": "3-0",
    "minute": "FT"
   },
@@ -3883,7 +3883,7 @@
    "contexte": "⚠️ Peu ou pas de données pour : Chelsea U21 (estimation neutre, très incertaine). Milton Keynes Dons : 11e/24 (22 pts en 15 m.) | repos 4 j | prochains : Cambridge United (League One, 4 j), Barnsley (League One, 7 j), Stockport County (League One, 11 j)  ||  Chelsea U21",
    "day": "2026-12-08",
    "kickoff": "2026-12-08T19:00Z",
-   "prio": 13,
+   "prio": 9,
    "live_score": "4-1",
    "minute": "FT"
   },
@@ -3903,7 +3903,7 @@
    "contexte": "⚠️ Peu ou pas de données pour : Brentford U21 (estimation neutre, très incertaine). Oxford United : 3e/24 (30 pts en 15 m.) | enjeu fort (proche d'une zone cle) | repos 3 j | prochains : Blackpool (League One, 4 j), Doncaster Rovers (League One, 7 j), AFC Wimbledon (League One, 11 j)  ||  Brentford U21",
    "day": "2026-12-08",
    "kickoff": "2026-12-08T19:00Z",
-   "prio": 13,
+   "prio": 9,
    "live_score": "5-1",
    "minute": "FT"
   },
@@ -3923,7 +3923,7 @@
    "contexte": "Stevenage : 13e/24 (20 pts en 14 m.) | repos 3 j | prochains : Stockport County (League One, 4 j), Cambridge United (League One, 10 j)  ||  Gillingham : 5e/24 (26 pts en 16 m.) | enjeu fort (proche d'une zone cle) | repos 7 j | prochains : Oldham Athletic (League Two, 4 j), Cheltenham Town (League Two, 11 j)",
    "day": "2026-12-08",
    "kickoff": "2026-12-08T19:00Z",
-   "prio": 13,
+   "prio": 9,
    "live_score": "4-2",
    "minute": "FT"
   },
@@ -3943,7 +3943,7 @@
    "contexte": "Stockport County : 1e/24 (32 pts en 16 m.) | repos 3 j | prochains : Stevenage (League One, 4 j), Milton Keynes Dons (League One, 11 j)  ||  Port Vale : 6e/24 (24 pts en 15 m.) | enjeu fort (proche d'une zone cle) | repos 3 j | prochains : Shrewsbury Town (League Two, 4 j), Colchester United (League Two, 7 j), Rotherham United (League Two, 11 j)",
    "day": "2026-12-08",
    "kickoff": "2026-12-08T19:00Z",
-   "prio": 13,
+   "prio": 9,
    "live_score": "4-1",
    "minute": "FT"
   },
@@ -3963,7 +3963,7 @@
    "contexte": "Wigan Athletic : 15e/24 (19 pts en 16 m.) | repos 3 j | prochains : Luton Town (League One, 4 j), Peterborough United (League One, 11 j)  ||  Doncaster Rovers : 19e/24 (15 pts en 14 m.) | repos 7 j | prochains : Bromley (League One, 4 j), Oxford United (League One, 7 j), Wycombe Wanderers (League One, 11 j)",
    "day": "2026-12-08",
    "kickoff": "2026-12-08T19:00Z",
-   "prio": 13,
+   "prio": 9,
    "live_score": "0-2",
    "minute": "FT"
   },
