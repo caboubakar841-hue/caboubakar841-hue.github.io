@@ -1,7 +1,7 @@
 {
- "date": "2026-12-08 05:23 UTC",
+ "date": "2026-12-08 05:32 UTC",
  "version": "V17",
- "ts": "2026-12-08T05:23:57.302485+00:00",
+ "ts": "2026-12-08T05:32:23.253318+00:00",
  "stats": {
   "n": 716,
   "n_avant": 425,
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:740~e:401882778\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 7 s"
+  "Durée du run : 15 s"
  ],
  "tickets": [
   {
@@ -2776,7 +2776,7 @@
    "over": "Over 2.5 73%",
    "btts": "BTTS OUI 64%",
    "analyse": "2026-12-08 | Buts attendus AS Roma 2.6 - Sporting CP 1.2 | 1/N/2 : 67/17/16% | base sur 13 et 10 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "⚠️ Coupe d'Europe : forces comparées via des coefficients de championnat estimés (moins fiable). AS Roma : 2e/20 (30 pts en 13 m.) | repos 4 j | prochains : Lazio (Serie A, 5 j), Juventus (Serie A, 11 j)  ||  Sporting CP : 3e/18 (20 pts en 10 m.) | repos 4 j | prochains : Gil Vicente (Liga Portugal, 4 j)",
+   "contexte": "⚠️ Coupe d'Europe : forces comparées via des coefficients de championnat estimés (moins fiable). AS Roma : 2e/20 (30 pts en 13 m.) | repos 4 j | prochains : Lazio (Serie A, 5 j), Juventus (Serie A, 11 j)  ||  Sporting CP : 3e/18 (20 pts en 10 m.) | repos 4 j | prochains : Gil Vicente (Liga Portugal, 4 j), Estoril (Liga Portugal, 14 j)",
    "day": "2026-12-08",
    "kickoff": "2026-12-08T20:00Z",
    "prio": 0
