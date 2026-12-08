@@ -1,7 +1,7 @@
 {
- "date": "2026-12-08 20:29 UTC",
+ "date": "2026-12-08 20:37 UTC",
  "version": "V17",
- "ts": "2026-12-08T20:29:10.161319+00:00",
+ "ts": "2026-12-08T20:37:35.379218+00:00",
  "stats": {
   "n": 734,
   "n_avant": 443,
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:740~e:401882778\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 8 s"
+  "Durée du run : 7 s"
  ],
  "tickets": [
   {
@@ -2745,7 +2745,7 @@
    "kickoff": "2026-12-08T20:00Z",
    "prio": 0,
    "live_score": "1-0",
-   "minute": "29'"
+   "minute": "37'"
   },
   {
    "league": "Ligue des champions",
@@ -2765,7 +2765,7 @@
    "kickoff": "2026-12-08T20:00Z",
    "prio": 0,
    "live_score": "0-0",
-   "minute": "27'"
+   "minute": "36'"
   },
   {
    "league": "Ligue des champions",
@@ -2784,8 +2784,8 @@
    "day": "2026-12-08",
    "kickoff": "2026-12-08T20:00Z",
    "prio": 0,
-   "live_score": "0-0",
-   "minute": "29'"
+   "live_score": "1-0",
+   "minute": "37'"
   },
   {
    "league": "Ligue des champions",
@@ -2804,8 +2804,8 @@
    "day": "2026-12-08",
    "kickoff": "2026-12-08T20:00Z",
    "prio": 0,
-   "live_score": "0-0",
-   "minute": "28'"
+   "live_score": "1-0",
+   "minute": "37'"
   },
   {
    "league": "Ligue des champions",
@@ -2825,7 +2825,7 @@
    "kickoff": "2026-12-08T20:00Z",
    "prio": 0,
    "live_score": "1-1",
-   "minute": "28'"
+   "minute": "38'"
   },
   {
    "league": "Ligue des champions",
@@ -2844,8 +2844,8 @@
    "day": "2026-12-08",
    "kickoff": "2026-12-08T20:00Z",
    "prio": 0,
-   "live_score": "0-0",
-   "minute": "27'"
+   "live_score": "1-0",
+   "minute": "36'"
   },
   {
    "league": "Ligue des champions",
@@ -2865,7 +2865,7 @@
    "kickoff": "2026-12-08T20:00Z",
    "prio": 0,
    "live_score": "1-0",
-   "minute": "28'"
+   "minute": "36'"
   },
   {
    "league": "Championship",
@@ -2885,7 +2885,7 @@
    "kickoff": "2026-12-08T19:45Z",
    "prio": 9,
    "live_score": "0-1",
-   "minute": "44'"
+   "minute": "HT"
   },
   {
    "league": "Championship",
@@ -2905,7 +2905,7 @@
    "kickoff": "2026-12-08T19:45Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "44'"
+   "minute": "HT"
   },
   {
    "league": "Championship",
@@ -2925,7 +2925,7 @@
    "kickoff": "2026-12-08T19:45Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "44'"
+   "minute": "HT"
   },
   {
    "league": "Championship",
@@ -2945,7 +2945,7 @@
    "kickoff": "2026-12-08T19:45Z",
    "prio": 9,
    "live_score": "0-1",
-   "minute": "44'"
+   "minute": "HT"
   },
   {
    "league": "Championship",
@@ -2965,7 +2965,7 @@
    "kickoff": "2026-12-08T19:45Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "43'"
+   "minute": "HT"
   },
   {
    "league": "Championship",
@@ -2985,7 +2985,7 @@
    "kickoff": "2026-12-08T19:45Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "44'"
+   "minute": "HT"
   },
   {
    "league": "Championship",
@@ -3005,7 +3005,7 @@
    "kickoff": "2026-12-08T20:00Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "29'"
+   "minute": "37'"
   },
   {
    "league": "Championship",
@@ -3025,7 +3025,7 @@
    "kickoff": "2026-12-08T20:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "29'"
+   "minute": "37'"
   },
   {
    "league": "English EFL Trophy",
@@ -3045,7 +3045,7 @@
    "kickoff": "2026-12-08T19:00Z",
    "prio": 13,
    "live_score": "0-3",
-   "minute": "68'"
+   "minute": "77'"
   },
   {
    "league": "English EFL Trophy",
@@ -3065,7 +3065,7 @@
    "kickoff": "2026-12-08T19:00Z",
    "prio": 13,
    "live_score": "0-0",
-   "minute": "71'"
+   "minute": "80'"
   },
   {
    "league": "English EFL Trophy",
@@ -3085,7 +3085,7 @@
    "kickoff": "2026-12-08T19:00Z",
    "prio": 13,
    "live_score": "0-1",
-   "minute": "72'"
+   "minute": "81'"
   },
   {
    "league": "English EFL Trophy",
@@ -3104,8 +3104,8 @@
    "day": "2026-12-08",
    "kickoff": "2026-12-08T19:00Z",
    "prio": 13,
-   "live_score": "1-0",
-   "minute": "71'"
+   "live_score": "2-0",
+   "minute": "79'"
   },
   {
    "league": "English EFL Trophy",
@@ -3125,7 +3125,7 @@
    "kickoff": "2026-12-08T19:00Z",
    "prio": 13,
    "live_score": "4-1",
-   "minute": "70'"
+   "minute": "78'"
   },
   {
    "league": "English EFL Trophy",
@@ -3145,7 +3145,7 @@
    "kickoff": "2026-12-08T19:00Z",
    "prio": 13,
    "live_score": "5-1",
-   "minute": "72'"
+   "minute": "80'"
   },
   {
    "league": "English EFL Trophy",
@@ -3165,7 +3165,7 @@
    "kickoff": "2026-12-08T19:00Z",
    "prio": 13,
    "live_score": "2-2",
-   "minute": "73'"
+   "minute": "81'"
   },
   {
    "league": "English EFL Trophy",
@@ -3185,7 +3185,7 @@
    "kickoff": "2026-12-08T19:00Z",
    "prio": 13,
    "live_score": "0-1",
-   "minute": "72'"
+   "minute": "80'"
   },
   {
    "league": "English EFL Trophy",
@@ -3205,7 +3205,7 @@
    "kickoff": "2026-12-08T19:00Z",
    "prio": 13,
    "live_score": "0-2",
-   "minute": "72'"
+   "minute": "81'"
   },
   {
    "league": "English EFL Trophy",
@@ -3225,7 +3225,7 @@
    "kickoff": "2026-12-08T19:30Z",
    "prio": 13,
    "live_score": "3-0",
-   "minute": "HT"
+   "minute": "51'"
   },
   {
    "league": "Liga Perou",
