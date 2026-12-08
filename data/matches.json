@@ -1,7 +1,7 @@
 {
- "date": "2026-12-08 00:14 UTC",
+ "date": "2026-12-08 00:22 UTC",
  "version": "V17",
- "ts": "2026-12-08T00:14:30.350343+00:00",
+ "ts": "2026-12-08T00:22:47.402846+00:00",
  "stats": {
   "n": 713,
   "n_avant": 422,
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:740~e:401882778\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 4 s"
+  "Durée du run : 3 s"
  ],
  "tickets": [
   {
@@ -2744,8 +2744,8 @@
    "day": "2026-12-07",
    "kickoff": "2026-12-07T23:00Z",
    "prio": 12,
-   "live_score": "0-0",
-   "minute": "53'"
+   "live_score": "0-1",
+   "minute": "61'"
   },
   {
    "league": "Liga Bolivie",
@@ -2764,8 +2764,8 @@
    "day": "2026-12-07",
    "kickoff": "2026-12-07T23:00Z",
    "prio": 12,
-   "live_score": "2-1",
-   "minute": "54'"
+   "live_score": "2-2",
+   "minute": "62'"
   },
   {
    "league": "Liga Bolivie",
@@ -2784,8 +2784,8 @@
    "day": "2026-12-07",
    "kickoff": "2026-12-07T23:00Z",
    "prio": 12,
-   "live_score": "0-0",
-   "minute": "50'"
+   "live_score": "1-0",
+   "minute": "58'"
   },
   {
    "league": "Ligue des champions",
