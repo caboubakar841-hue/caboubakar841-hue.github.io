@@ -1,16 +1,16 @@
 {
- "date": "2026-12-08 18:06 UTC",
+ "date": "2026-12-08 18:14 UTC",
  "version": "V17",
- "ts": "2026-12-08T18:06:17.661449+00:00",
+ "ts": "2026-12-08T18:14:55.605801+00:00",
  "stats": {
-  "n": 727,
-  "n_avant": 436,
+  "n": 728,
+  "n_avant": 437,
   "dc": 76,
   "over": 56,
   "btts": 57,
   "score": 18,
   "1x2": 55,
-  "n_fav": 343,
+  "n_fav": 344,
   "serre": 75,
   "n_serre": 384,
   "base_dom": 47,
@@ -25,7 +25,7 @@
  },
  "diag": [
   "Compétitions suivies : 91 dont 15 découvertes automatiquement",
-  "Matchs trouvés aujourd'hui par compétition : uefa.champions 9, eng.2 8, ita.2 2, esp.w.1 2, afc.champions 1, per.1 1, ned.2 1, rsa.1 1",
+  "Matchs trouvés aujourd'hui par compétition : uefa.champions 9, eng.2 8, esp.w.1 2, ita.2 1, afc.champions 1, per.1 1, ned.2 1, rsa.1 1",
   "Matchs ignorés car illisibles : 0",
   "Matchs sans données masqués (remplacés par d'autres) : 36",
   "Matchs africains affichés (à venir / live) : 0",
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:740~e:401882778\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 3 s"
+  "Durée du run : 7 s"
  ],
  "tickets": [
   {
@@ -56,8 +56,8 @@
        "pick": "Under 3.5 buts",
        "code": "U35",
        "p": 73,
-       "ok": null,
-       "score": null
+       "ok": false,
+       "score": "3-3"
       },
       {
        "id": "401936454",
@@ -160,7 +160,7 @@
       }
      ],
      "combined": 3.9,
-     "status": "en cours"
+     "status": "perdu"
     },
     {
      "name": "Ticket 5 matchs (sûr)",
@@ -2744,8 +2744,8 @@
    "day": "2026-12-08",
    "kickoff": "2026-12-08T17:45Z",
    "prio": 0,
-   "live_score": "2-0",
-   "minute": "21'"
+   "live_score": "2-1",
+   "minute": "30'"
   },
   {
    "league": "Ligue des champions",
@@ -2764,28 +2764,8 @@
    "day": "2026-12-08",
    "kickoff": "2026-12-08T17:45Z",
    "prio": 0,
-   "live_score": "2-0",
-   "minute": "21'"
-  },
-  {
-   "league": "Serie B",
-   "home": "Ascoli",
-   "away": "Juve Stabia",
-   "status": "live",
-   "conf": 55,
-   "victoire": "Victoire Ascoli",
-   "score_exact": "1-0 (12%) · 2-0 (10%)",
-   "double_chance": "1X 79%",
-   "corner": "N/D",
-   "over": "Under 2.5 51%",
-   "btts": "BTTS NON 51%",
-   "analyse": "2026-12-08 | Buts attendus Ascoli 1.7 - Juve Stabia 0.9 | 1/N/2 : 55/24/21% | base sur 14 et 14 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Ascoli : 7e/20 (22 pts en 14 m.) | repos 3 j | prochains : Pisa (Serie B, 4 j), Modena (Serie B, 11 j)  ||  Juve Stabia : 11e/20 (19 pts en 14 m.) | repos 3 j | prochains : Padova (Serie B, 4 j), Mantova (Serie B, 11 j)",
-   "day": "2026-12-08",
-   "kickoff": "2026-12-08T16:15Z",
-   "prio": 9,
-   "live_score": "3-3",
-   "minute": "90'+3'"
+   "live_score": "2-1",
+   "minute": "30'"
   },
   {
    "league": "South African Premiership",
@@ -2804,8 +2784,8 @@
    "day": "2026-12-08",
    "kickoff": "2026-12-08T17:30Z",
    "prio": 9,
-   "live_score": "1-0",
-   "minute": "36'"
+   "live_score": "2-0",
+   "minute": "45'"
   },
   {
    "league": "Dutch Keuken Kampioen Divisie",
@@ -2824,8 +2804,8 @@
    "day": "2026-12-08",
    "kickoff": "2026-12-08T17:45Z",
    "prio": 10,
-   "live_score": "0-0",
-   "minute": "19'"
+   "live_score": "0-1",
+   "minute": "28'"
   },
   {
    "league": "Liga F (F)",
@@ -2845,7 +2825,7 @@
    "kickoff": "2026-12-08T17:00Z",
    "prio": 11,
    "live_score": "2-0",
-   "minute": "HT"
+   "minute": "52'"
   },
   {
    "league": "Liga F (F)",
@@ -2865,7 +2845,7 @@
    "kickoff": "2026-12-08T18:00Z",
    "prio": 11,
    "live_score": "0-0",
-   "minute": "5'"
+   "minute": "14'"
   },
   {
    "league": "Ligue des champions",
@@ -3586,6 +3566,26 @@
    "day": "2026-12-09",
    "kickoff": "2026-12-09T18:00Z",
    "prio": 9
+  },
+  {
+   "league": "Serie B",
+   "home": "Ascoli",
+   "away": "Juve Stabia",
+   "status": "finished",
+   "conf": 55,
+   "victoire": "Victoire Ascoli",
+   "score_exact": "1-0 (12%) · 2-0 (10%)",
+   "double_chance": "1X 79%",
+   "corner": "N/D",
+   "over": "Under 2.5 51%",
+   "btts": "BTTS NON 51%",
+   "analyse": "Resultat 3-3 | 1X2 RATE | DC OK | O/U RATE | BTTS RATE | Score RATE | pronostic fige avant match",
+   "contexte": "Ascoli : 7e/20 (22 pts en 14 m.) | repos 3 j | prochains : Pisa (Serie B, 4 j), Modena (Serie B, 11 j)  ||  Juve Stabia : 11e/20 (19 pts en 14 m.) | repos 3 j | prochains : Padova (Serie B, 4 j), Mantova (Serie B, 11 j)",
+   "day": "2026-12-08",
+   "kickoff": "2026-12-08T16:15Z",
+   "prio": 9,
+   "live_score": "3-3",
+   "minute": "FT"
   },
   {
    "league": "AFC Champions League",
@@ -4365,26 +4365,6 @@
    "kickoff": "2026-12-07T00:00Z",
    "prio": 10,
    "live_score": "1-1",
-   "minute": "FT"
-  },
-  {
-   "league": "Liga Colombia",
-   "home": "Once Caldas",
-   "away": "Independiente Santa Fe",
-   "status": "finished",
-   "conf": 77,
-   "victoire": "Serré : Nul ou Independiente Santa Fe",
-   "score_exact": "0-1 (19%) · 0-0 (14%)",
-   "double_chance": "X2 77%",
-   "corner": "N/D",
-   "over": "Under 2.5 70%",
-   "btts": "BTTS NON 64%",
-   "analyse": "Resultat 0-1 | 1X2 OK | DC OK | O/U OK | BTTS OK | Score OK | pronostic fige avant match",
-   "contexte": "Face-à-face (8 confrontations) : Once Caldas 1V · 2N · Independiente Santa Fe 5V (scores : 1-2 x2, 0-1 x2, 2-1)  ||  Once Caldas : repos 4 j | prochains : Atlético Nacional (Liga Colombia, 3 j)  ||  Independiente Santa Fe : repos 4 j | prochains : Independiente Medellín (Liga Colombia, 3 j)",
-   "day": "2026-12-07",
-   "kickoff": "2026-12-07T00:00Z",
-   "prio": 12,
-   "live_score": "0-1",
    "minute": "FT"
   }
  ]
