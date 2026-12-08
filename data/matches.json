@@ -1,10 +1,10 @@
 {
- "date": "2026-12-08 13:54 UTC",
+ "date": "2026-12-08 14:02 UTC",
  "version": "V17",
- "ts": "2026-12-08T13:54:16.908084+00:00",
+ "ts": "2026-12-08T14:02:37.922685+00:00",
  "stats": {
-  "n": 719,
-  "n_avant": 428,
+  "n": 720,
+  "n_avant": 429,
   "dc": 76,
   "over": 56,
   "btts": 57,
@@ -12,20 +12,20 @@
   "1x2": 55,
   "n_fav": 340,
   "serre": 74,
-  "n_serre": 379,
+  "n_serre": 380,
   "base_dom": 47,
   "n_euro": 21,
   "dc_euro": 76,
-  "n_ctx": 312,
-  "brier_ctx": 0.62,
+  "n_ctx": 313,
+  "brier_ctx": 0.619,
   "brier_base": 0.617,
-  "n_h2h": 282,
+  "n_h2h": 283,
   "brier_h2h": 0.62,
   "brier_noh2h": 0.618
  },
  "diag": [
   "Compétitions suivies : 91 dont 15 découvertes automatiquement",
-  "Matchs trouvés aujourd'hui par compétition : uefa.champions 9, eng.2 8, ita.2 4, esp.w.1 4, afc.champions 2, afc.cup 2, per.1 1, ned.2 1, ind.2 1, rsa.1 1",
+  "Matchs trouvés aujourd'hui par compétition : uefa.champions 9, eng.2 8, ita.2 4, esp.w.1 3, afc.champions 2, afc.cup 2, per.1 1, ned.2 1, ind.2 1, rsa.1 1",
   "Matchs ignorés car illisibles : 0",
   "Matchs sans données masqués (remplacés par d'autres) : 36",
   "Matchs africains affichés (à venir / live) : 0",
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:740~e:401882778\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 8 s"
+  "Durée du run : 7 s"
  ],
  "tickets": [
   {
@@ -111,8 +111,8 @@
        "pick": "Over 1.5 buts",
        "code": "O15",
        "p": 72,
-       "ok": null,
-       "score": null
+       "ok": true,
+       "score": "3-2"
       },
       {
        "id": "401930677",
@@ -2728,6 +2728,26 @@
  ],
  "matches": [
   {
+   "league": "Serie B",
+   "home": "Vicenza",
+   "away": "Mantova",
+   "status": "live",
+   "conf": 75,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "1-2 (9%) · 2-1 (7%)",
+   "double_chance": "12 75%",
+   "corner": "N/D",
+   "over": "Over 2.5 53%",
+   "btts": "BTTS OUI 55%",
+   "analyse": "2026-12-08 | Buts attendus Vicenza 1.2 - Mantova 1.6 | 1/N/2 : 28/25/47% | base sur 14 et 14 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Vicenza : 19e/20 (9 pts en 14 m.) | repos 3 j | prochains : Sampdoria (Serie B, 4 j), Sudtirol (Serie B, 11 j)  ||  Mantova : 5e/20 (23 pts en 14 m.) | repos 3 j | prochains : Benevento (Serie B, 4 j), Juve Stabia (Serie B, 11 j)",
+   "day": "2026-12-08",
+   "kickoff": "2026-12-08T14:00Z",
+   "prio": 9,
+   "live_score": "0-0",
+   "minute": "2'"
+  },
+  {
    "league": "Indian Football League",
    "home": "Gokulam Kerala FC",
    "away": "Real Kashmir",
@@ -2746,26 +2766,6 @@
    "prio": 10,
    "live_score": "0-1",
    "minute": "HT"
-  },
-  {
-   "league": "Liga F (F)",
-   "home": "FC Badalona (F)",
-   "away": "Valencia (F)",
-   "status": "live",
-   "conf": 77,
-   "victoire": "Serré : Nul ou FC Badalona (F)",
-   "score_exact": "1-1 (17%) · 1-0 (10%)",
-   "double_chance": "1X 77%",
-   "corner": "N/D",
-   "over": "Under 2.5 56%",
-   "btts": "BTTS OUI 53%",
-   "analyse": "2026-12-08 | Buts attendus FC Badalona (F) 1.6 - Valencia (F) 1.0 | 1/N/2 : 42/35/23% | base sur 12 et 12 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (6 confrontations) : FC Badalona (F) 1V · 4N · Valencia (F) 1V (scores : 1-1 x4, 0-3, 3-0)  ||  FC Badalona (F) : repos 17 j | prochains : Madrid CFF (F) (Liga F (F), 4 j)  ||  Valencia (F) : repos 15 j | prochains : Barcelona (F) (Liga F (F), 4 j)",
-   "day": "2026-12-08",
-   "kickoff": "2026-12-08T12:00Z",
-   "prio": 11,
-   "live_score": "3-2",
-   "minute": "90'+4'"
   },
   {
    "league": "Ligue des champions",
@@ -2943,24 +2943,6 @@
    "btts": "BTTS NON 54%",
    "analyse": "2026-12-08 | Buts attendus Carrarese 1.2 - Pisa 1.1 | 1/N/2 : 38/29/33% | base sur 14 et 14 matchs joues | modele Poisson, aucun aleatoire",
    "contexte": "Face-à-face (2 confrontations) : Carrarese 1V · 0N · Pisa 1V (scores : 1-0, 1-2) - trop peu pour influer  ||  Carrarese : 8e/20 (22 pts en 14 m.) | repos 3 j | prochains : Cremonese (Serie B, 5 j), US Avellino (Serie B, 11 j)  ||  Pisa : 4e/20 (23 pts en 14 m.) | repos 4 j | prochains : Ascoli (Serie B, 4 j), Benevento (Serie B, 11 j)",
-   "day": "2026-12-08",
-   "kickoff": "2026-12-08T14:00Z",
-   "prio": 9
-  },
-  {
-   "league": "Serie B",
-   "home": "Vicenza",
-   "away": "Mantova",
-   "status": "today",
-   "conf": 75,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "1-2 (9%) · 2-1 (7%)",
-   "double_chance": "12 75%",
-   "corner": "N/D",
-   "over": "Over 2.5 53%",
-   "btts": "BTTS OUI 55%",
-   "analyse": "2026-12-08 | Buts attendus Vicenza 1.2 - Mantova 1.6 | 1/N/2 : 28/25/47% | base sur 14 et 14 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Vicenza : 19e/20 (9 pts en 14 m.) | repos 3 j | prochains : Sampdoria (Serie B, 4 j), Sudtirol (Serie B, 11 j)  ||  Mantova : 5e/20 (23 pts en 14 m.) | repos 3 j | prochains : Benevento (Serie B, 4 j), Juve Stabia (Serie B, 11 j)",
    "day": "2026-12-08",
    "kickoff": "2026-12-08T14:00Z",
    "prio": 9
@@ -3486,6 +3468,44 @@
    "day": "2026-12-08",
    "kickoff": "2026-12-08T19:00Z",
    "prio": 13
+  },
+  {
+   "league": "English EFL Trophy",
+   "home": "Bradford City",
+   "away": "Nottingham Forest U21",
+   "status": "today",
+   "conf": 56,
+   "victoire": "Victoire Bradford City",
+   "score_exact": "1-0 (14%) · 2-0 (11%)",
+   "double_chance": "1X 80%",
+   "corner": "N/D",
+   "over": "Under 2.5 55%",
+   "btts": "BTTS NON 54%",
+   "analyse": "2026-12-08 | Buts attendus Bradford City 1.6 - Nottingham Forest U21 0.9 | 1/N/2 : 56/25/20% | base sur 15 et 0 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "⚠️ Peu ou pas de données pour : Nottingham Forest U21 (estimation neutre, très incertaine). Bradford City : 12e/24 (22 pts en 15 m.) | repos 4 j | prochains : AFC Wimbledon (League One, 4 j), Manchester City (Coupe de la Ligue (ENG), 7 j), Bromley (League One, 11 j)  ||  Nottingham Forest U21",
+   "day": "2026-12-08",
+   "kickoff": "2026-12-08T19:30Z",
+   "prio": 13
+  },
+  {
+   "league": "Liga F (F)",
+   "home": "FC Badalona (F)",
+   "away": "Valencia (F)",
+   "status": "finished",
+   "conf": 77,
+   "victoire": "Serré : Nul ou FC Badalona (F)",
+   "score_exact": "1-1 (17%) · 1-0 (10%)",
+   "double_chance": "1X 77%",
+   "corner": "N/D",
+   "over": "Under 2.5 56%",
+   "btts": "BTTS OUI 53%",
+   "analyse": "Resultat 3-2 | 1X2 OK | DC OK | O/U RATE | BTTS OK | Score RATE | pronostic fige avant match",
+   "contexte": "Face-à-face (6 confrontations) : FC Badalona (F) 1V · 4N · Valencia (F) 1V (scores : 1-1 x4, 0-3, 3-0)  ||  FC Badalona (F) : repos 17 j | prochains : Madrid CFF (F) (Liga F (F), 4 j)  ||  Valencia (F) : repos 15 j | prochains : Barcelona (F) (Liga F (F), 4 j)",
+   "day": "2026-12-08",
+   "kickoff": "2026-12-08T12:00Z",
+   "prio": 11,
+   "live_score": "3-2",
+   "minute": "FT"
   },
   {
    "league": "Serie B",
@@ -4265,26 +4285,6 @@
    "kickoff": "2026-12-06T21:30Z",
    "prio": 12,
    "live_score": "2-1",
-   "minute": "FT"
-  },
-  {
-   "league": "Liga Chili",
-   "home": "Cobresal",
-   "away": "Colo Colo",
-   "status": "finished",
-   "conf": 52,
-   "victoire": "Victoire Colo Colo",
-   "score_exact": "1-2 (9%) · 1-3 (6%)",
-   "double_chance": "12 81%",
-   "corner": "N/D",
-   "over": "Over 2.5 73%",
-   "btts": "BTTS OUI 71%",
-   "analyse": "Resultat 1-0 | 1X2 RATE | DC OK | O/U RATE | BTTS RATE | Score RATE | pronostic fige avant match",
-   "contexte": "Face-à-face (8 confrontations) : Cobresal 2V · 1N · Colo Colo 5V (scores : 0-2 x2, 3-1, 0-6)  ||  Cobresal : repos 7 j  ||  Colo Colo : repos 8 j",
-   "day": "2026-12-06",
-   "kickoff": "2026-12-06T21:00Z",
-   "prio": 12,
-   "live_score": "1-0",
    "minute": "FT"
   }
  ]
