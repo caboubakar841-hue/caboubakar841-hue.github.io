@@ -1,10 +1,10 @@
 {
- "date": "2026-12-09 18:47 UTC",
+ "date": "2026-12-09 18:55 UTC",
  "version": "V17",
- "ts": "2026-12-09T18:47:42.107252+00:00",
+ "ts": "2026-12-09T18:55:59.017395+00:00",
  "stats": {
-  "n": 719,
-  "n_avant": 431,
+  "n": 720,
+  "n_avant": 432,
   "dc": 76,
   "over": 56,
   "btts": 57,
@@ -12,7 +12,7 @@
   "1x2": 53,
   "n_fav": 344,
   "serre": 75,
-  "n_serre": 375,
+  "n_serre": 376,
   "base_dom": 46,
   "n_euro": 21,
   "dc_euro": 67,
@@ -29,12 +29,12 @@
   "Matchs ignorés car illisibles : 0",
   "Matchs sans données masqués (remplacés par d'autres) : 38",
   "Matchs africains affichés (à venir / live) : 0",
-  "Matchs ajoutés par le filet « tous les matchs ESPN » : 30",
+  "Matchs ajoutés par le filet « tous les matchs ESPN » : 29",
   "Cartes à venir affichées : 40 (jours : 2026-12-09, 2026-12-10, 2026-12-11)",
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:775~e:401915290\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 4 s"
+  "Durée du run : 5 s"
  ],
  "tickets": [
   {
@@ -2745,7 +2745,7 @@
    "kickoff": "2026-12-09T17:45Z",
    "prio": 0,
    "live_score": "0-0",
-   "minute": "HT"
+   "minute": "54'"
   },
   {
    "league": "Serie B",
@@ -2764,8 +2764,8 @@
    "day": "2026-12-09",
    "kickoff": "2026-12-09T18:00Z",
    "prio": 9,
-   "live_score": "0-0",
-   "minute": "45'"
+   "live_score": "1-0",
+   "minute": "HT"
   },
   {
    "league": "Guatemalan Liga Nacional",
@@ -2785,7 +2785,7 @@
    "kickoff": "2026-12-09T17:00Z",
    "prio": 9,
    "live_score": "2-2",
-   "minute": "85'"
+   "minute": "90'+3'"
   },
   {
    "league": "South African Premiership",
@@ -2805,7 +2805,7 @@
    "kickoff": "2026-12-09T17:30Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "60'"
+   "minute": "69'"
   },
   {
    "league": "Liga F (F)",
@@ -2825,7 +2825,7 @@
    "kickoff": "2026-12-09T17:00Z",
    "prio": 11,
    "live_score": "2-2",
-   "minute": "88'"
+   "minute": "90'+7'"
   },
   {
    "league": "Liga F (F)",
@@ -2845,27 +2845,7 @@
    "kickoff": "2026-12-09T18:00Z",
    "prio": 11,
    "live_score": "0-1",
-   "minute": "45'+3'"
-  },
-  {
-   "league": "FIFA Intercontinental Cup",
-   "home": "Palmeiras",
-   "away": "Toluca",
-   "status": "live",
-   "conf": 79,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "2-1 (8%) · 1-2 (8%)",
-   "double_chance": "12 79%",
-   "corner": "N/D",
-   "over": "Over 2.5 72%",
-   "btts": "BTTS OUI 72%",
-   "analyse": "2026-12-09 | Buts attendus Palmeiras 1.9 - Toluca 1.9 | 1/N/2 : 39/21/39% | base sur 5 et 16 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Palmeiras : repos 7 j  ||  Toluca : repos 4 j",
-   "day": "2026-12-09",
-   "kickoff": "2026-12-09T17:00Z",
-   "prio": 13,
-   "live_score": "2-1",
-   "minute": "89'"
+   "minute": "HT"
   },
   {
    "league": "Ligue des champions",
@@ -3586,6 +3566,26 @@
    "day": "2026-12-10",
    "kickoff": "2026-12-10T17:45Z",
    "prio": 2
+  },
+  {
+   "league": "FIFA Intercontinental Cup",
+   "home": "Palmeiras",
+   "away": "Toluca",
+   "status": "finished",
+   "conf": 79,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "2-1 (8%) · 1-2 (8%)",
+   "double_chance": "12 79%",
+   "corner": "N/D",
+   "over": "Over 2.5 72%",
+   "btts": "BTTS OUI 72%",
+   "analyse": "Resultat 2-1 | 1X2 OK | DC OK | O/U OK | BTTS OK | Score OK | pronostic fige avant match",
+   "contexte": "Palmeiras : repos 7 j  ||  Toluca : repos 4 j",
+   "day": "2026-12-09",
+   "kickoff": "2026-12-09T17:00Z",
+   "prio": 13,
+   "live_score": "2-1",
+   "minute": "FT"
   },
   {
    "league": "AFC Champions League Two",
@@ -4365,26 +4365,6 @@
    "kickoff": "2026-12-08T18:15Z",
    "prio": 12,
    "live_score": "4-0",
-   "minute": "FT"
-  },
-  {
-   "league": "Liga F (F)",
-   "home": "Real Madrid (F)",
-   "away": "Madrid CFF (F)",
-   "status": "finished",
-   "conf": 72,
-   "victoire": "Victoire Real Madrid (F)",
-   "score_exact": "3-1 (7%) · 2-1 (7%)",
-   "double_chance": "12 88%",
-   "corner": "N/D",
-   "over": "Over 2.5 89%",
-   "btts": "BTTS OUI 80%",
-   "analyse": "Resultat 8-0 | 1X2 OK | DC OK | O/U OK | BTTS RATE | Score RATE | pronostic fige avant match",
-   "contexte": "Face-à-face (8 confrontations) : Real Madrid (F) 8V · 0N · Madrid CFF (F) 0V (scores : 2-1 x2, 1-0 x2, 4-0)  ||  Real Madrid (F) : repos 16 j | prochains : Alavés (F) (Liga F (F), 4 j)  ||  Madrid CFF (F) : repos 16 j | prochains : FC Badalona (F) (Liga F (F), 4 j)",
-   "day": "2026-12-08",
-   "kickoff": "2026-12-08T18:00Z",
-   "prio": 11,
-   "live_score": "8-0",
    "minute": "FT"
   }
  ]
