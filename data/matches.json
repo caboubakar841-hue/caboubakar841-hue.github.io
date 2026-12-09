@@ -1,7 +1,7 @@
 {
- "date": "2026-12-09 11:24 UTC",
+ "date": "2026-12-09 11:32 UTC",
  "version": "V17",
- "ts": "2026-12-09T11:24:02.923358+00:00",
+ "ts": "2026-12-09T11:32:24.365230+00:00",
  "stats": {
   "n": 712,
   "n_avant": 425,
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:775~e:401915290\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 2 s"
+  "Durée du run : 4 s"
  ],
  "tickets": [
   {
@@ -2728,6 +2728,26 @@
  ],
  "matches": [
   {
+   "league": "Indian Super League",
+   "home": "Odisha FC",
+   "away": "FC GOA",
+   "status": "live",
+   "conf": 75,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "1-2 (10%) · 2-1 (7%)",
+   "double_chance": "12 75%",
+   "corner": "N/D",
+   "over": "Over 2.5 59%",
+   "btts": "BTTS OUI 62%",
+   "analyse": "2026-12-09 | Buts attendus Odisha FC 1.6 - FC GOA 1.5 | 1/N/2 : 31/25/44% | base sur 1 et 2 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "⚠️ Peu ou pas de données pour : Odisha FC, FC GOA (estimation neutre, très incertaine). Face-à-face (7 confrontations) : Odisha FC 0V · 2N · FC GOA 5V (scores : 1-1 x2, 0-3, 2-3)  ||  Odisha FC : repos 5 j | prochains : Sporting Club Delhi (Indian Super League, 7 j), Kerala Blasters FC (Indian Super League, 11 j)  ||  FC GOA : repos 4 j | prochains : Churchill Brothers (Indian Super League, 4 j), Mohun Bagan Super Giant (Indian Super League, 13 j)",
+   "day": "2026-12-09",
+   "kickoff": "2026-12-09T11:30Z",
+   "prio": 9,
+   "live_score": "0-0",
+   "minute": "1'"
+  },
+  {
    "league": "Indian Football League",
    "home": "Bengaluru United FC",
    "away": "Shillong Lajong FC",
@@ -2745,7 +2765,7 @@
    "kickoff": "2026-12-09T10:00Z",
    "prio": 10,
    "live_score": "1-0",
-   "minute": "66'"
+   "minute": "74'"
   },
   {
    "league": "Ligue des champions",
@@ -3163,24 +3183,6 @@
   },
   {
    "league": "Indian Super League",
-   "home": "Odisha FC",
-   "away": "FC GOA",
-   "status": "today",
-   "conf": 75,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "1-2 (10%) · 2-1 (7%)",
-   "double_chance": "12 75%",
-   "corner": "N/D",
-   "over": "Over 2.5 59%",
-   "btts": "BTTS OUI 62%",
-   "analyse": "2026-12-09 | Buts attendus Odisha FC 1.6 - FC GOA 1.5 | 1/N/2 : 31/25/44% | base sur 1 et 2 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "⚠️ Peu ou pas de données pour : Odisha FC, FC GOA (estimation neutre, très incertaine). Face-à-face (7 confrontations) : Odisha FC 0V · 2N · FC GOA 5V (scores : 1-1 x2, 0-3, 2-3)  ||  Odisha FC : repos 5 j | prochains : Sporting Club Delhi (Indian Super League, 7 j), Kerala Blasters FC (Indian Super League, 11 j)  ||  FC GOA : repos 4 j | prochains : Churchill Brothers (Indian Super League, 4 j), Mohun Bagan Super Giant (Indian Super League, 13 j)",
-   "day": "2026-12-09",
-   "kickoff": "2026-12-09T11:30Z",
-   "prio": 9
-  },
-  {
-   "league": "Indian Super League",
    "home": "Mohun Bagan Super Giant",
    "away": "Bengaluru FC",
    "status": "today",
@@ -3463,6 +3465,24 @@
    "btts": "BTTS NON 51%",
    "analyse": "2026-12-10 | Buts attendus AC Milan 2.1 - Sunderland 0.8 | 1/N/2 : 66/20/14% | base sur 13 et 13 matchs joues | modele Poisson, aucun aleatoire",
    "contexte": "⚠️ Coupe d'Europe : forces comparées via des coefficients de championnat estimés (moins fiable). AC Milan : 4e/20 (30 pts en 13 m.) | repos 4 j | prochains : Napoli (Serie A, 3 j), Como (Serie A, 9 j)  ||  Sunderland : 17e/20 (12 pts en 13 m.) | repos 4 j | prochains : Nottingham Forest (Premier League, 3 j), Crystal Palace (Coupe de la Ligue (ENG), 6 j), Crystal Palace (Premier League, 10 j)",
+   "day": "2026-12-10",
+   "kickoff": "2026-12-10T20:00Z",
+   "prio": 1
+  },
+  {
+   "league": "Ligue Europa",
+   "home": "Bayer Leverkusen",
+   "away": "Besiktas",
+   "status": "today",
+   "conf": 52,
+   "victoire": "Victoire Bayer Leverkusen",
+   "score_exact": "2-1 (8%) · 3-1 (6%)",
+   "double_chance": "12 81%",
+   "corner": "N/D",
+   "over": "Over 2.5 79%",
+   "btts": "BTTS OUI 76%",
+   "analyse": "2026-12-10 | Buts attendus Bayer Leverkusen 2.4 - Besiktas 1.8 | 1/N/2 : 52/19/28% | base sur 12 et 12 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "⚠️ Coupe d'Europe : forces comparées via des coefficients de championnat estimés (moins fiable). Bayer Leverkusen : 3e/18 (25 pts en 12 m.) | repos 5 j | prochains : Werder Bremen (Bundesliga, 3 j), Eintracht Frankfurt (Bundesliga, 9 j)  ||  Besiktas : 3e/18 (26 pts en 12 m.) | repos 4 j | prochains : Gaziantep FK (Super Lig, 4 j), Caykur Rizespor (Super Lig, 10 j)",
    "day": "2026-12-10",
    "kickoff": "2026-12-10T20:00Z",
    "prio": 1
