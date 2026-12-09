@@ -1,7 +1,7 @@
 {
- "date": "2026-12-09 22:59 UTC",
+ "date": "2026-12-09 23:07 UTC",
  "version": "V17",
- "ts": "2026-12-09T22:59:10.589046+00:00",
+ "ts": "2026-12-09T23:07:28.847142+00:00",
  "stats": {
   "n": 746,
   "n_avant": 458,
@@ -30,13 +30,205 @@
   "Matchs sans données masqués (remplacés par d'autres) : 38",
   "Matchs africains affichés (à venir / live) : 0",
   "Matchs ajoutés par le filet « tous les matchs ESPN » : 24",
-  "Cartes à venir affichées : 40 (jours : 2026-12-09, 2026-12-10, 2026-12-11)",
+  "Cartes à venir affichées : 40 (jours : 2026-12-10, 2026-12-11)",
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:775~e:401915290\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
   "Durée du run : 3 s"
  ],
  "tickets": [
+  {
+   "v": 2,
+   "day": "2026-12-10",
+   "eligible": 10,
+   "tickets": [
+    {
+     "name": "Ticket 10 matchs (risqué)",
+     "rule": "60 à 79 %",
+     "target": 10,
+     "n": 10,
+     "legs": [
+      {
+       "id": "401915494",
+       "match": "AZ Alkmaar vs SK Sturm Graz",
+       "league": "Ligue Europa",
+       "time": "17:45",
+       "pick": "Double chance 1X (AZ Alkmaar ou nul)",
+       "code": "1X",
+       "p": 78,
+       "ok": null,
+       "score": null
+      },
+      {
+       "id": "401915495",
+       "match": "Marseille vs Celta Vigo",
+       "league": "Ligue Europa",
+       "time": "17:45",
+       "pick": "Under 3.5 buts",
+       "code": "U35",
+       "p": 73,
+       "ok": null,
+       "score": null
+      },
+      {
+       "id": "401938818",
+       "match": "Xelajú MC vs Antigua GFC",
+       "league": "Guatemalan Liga Nacional",
+       "time": "21:00",
+       "pick": "Under 3.5 buts",
+       "code": "U35",
+       "p": 73,
+       "ok": null,
+       "score": null
+      },
+      {
+       "id": "401937813",
+       "match": "Atlético Nacional vs Once Caldas",
+       "league": "Liga Colombia",
+       "time": "00:30",
+       "pick": "Double chance 12 (pas de nul)",
+       "code": "12",
+       "p": 72,
+       "ok": null,
+       "score": null
+      },
+      {
+       "id": "401937810",
+       "match": "Independiente Santa Fe vs Independiente Medellín",
+       "league": "Liga Colombia",
+       "time": "00:30",
+       "pick": "Over 1.5 buts",
+       "code": "O15",
+       "p": 71,
+       "ok": null,
+       "score": null
+      },
+      {
+       "id": "401915797",
+       "match": "SK Brann vs Braga",
+       "league": "Conference League",
+       "time": "17:45",
+       "pick": "Under 3.5 buts",
+       "code": "U35",
+       "p": 71,
+       "ok": null,
+       "score": null
+      },
+      {
+       "id": "401915511",
+       "match": "Anderlecht vs TSG Hoffenheim",
+       "league": "Ligue Europa",
+       "time": "17:45",
+       "pick": "Double chance 1X (Anderlecht ou nul)",
+       "code": "1X",
+       "p": 70,
+       "ok": null,
+       "score": null
+      },
+      {
+       "id": "401915733",
+       "match": "SC Freiburg vs Panathinaikos",
+       "league": "Conference League",
+       "time": "17:45",
+       "pick": "Over 1.5 buts",
+       "code": "O15",
+       "p": 70,
+       "ok": null,
+       "score": null
+      },
+      {
+       "id": "401915485",
+       "match": "Lyon vs Union St.-Gilloise",
+       "league": "Ligue Europa",
+       "time": "20:00",
+       "pick": "Under 3.5 buts",
+       "code": "U35",
+       "p": 70,
+       "ok": null,
+       "score": null
+      },
+      {
+       "id": "401932061",
+       "match": "Guadalajara vs Monterrey",
+       "league": "Mexican Liga BBVA MX Femenil",
+       "time": "02:07",
+       "pick": "Over 1.5 buts",
+       "code": "O15",
+       "p": 69,
+       "ok": null,
+       "score": null
+      }
+     ],
+     "combined": 3.6,
+     "status": "en cours"
+    },
+    {
+     "name": "Ticket 5 matchs (sûr)",
+     "rule": "80 % ou plus",
+     "target": 5,
+     "n": 5,
+     "legs": [
+      {
+       "id": "401936513",
+       "match": "Universidad de Chile vs Coquimbo Unido",
+       "league": "Copa Chile",
+       "time": "21:00",
+       "pick": "Over 1.5 buts",
+       "code": "O15",
+       "p": 93,
+       "ok": null,
+       "score": null
+      },
+      {
+       "id": "401915492",
+       "match": "Bayer Leverkusen vs Besiktas",
+       "league": "Ligue Europa",
+       "time": "20:00",
+       "pick": "Over 1.5 buts",
+       "code": "O15",
+       "p": 92,
+       "ok": null,
+       "score": null
+      },
+      {
+       "id": "401915491",
+       "match": "Benfica vs OFI Crete",
+       "league": "Ligue Europa",
+       "time": "20:00",
+       "pick": "Double chance 1X (Benfica ou nul)",
+       "code": "1X",
+       "p": 91,
+       "ok": null,
+       "score": null
+      },
+      {
+       "id": "401936533",
+       "match": "Colo Colo vs O'Higgins",
+       "league": "Copa Chile",
+       "time": "21:00",
+       "pick": "Over 1.5 buts",
+       "code": "O15",
+       "p": 91,
+       "ok": null,
+       "score": null
+      },
+      {
+       "id": "401915630",
+       "match": "Sint-Truidense vs Ajax Amsterdam",
+       "league": "Conference League",
+       "time": "20:00",
+       "pick": "Over 1.5 buts",
+       "code": "O15",
+       "p": 90,
+       "ok": null,
+       "score": null
+      }
+     ],
+     "combined": 64.6,
+     "status": "en cours"
+    }
+   ]
+  },
   {
    "v": 2,
    "day": "2026-12-09",
@@ -2532,198 +2724,6 @@
      "status": "gagné"
     }
    ]
-  },
-  {
-   "v": 2,
-   "day": "2026-11-26",
-   "eligible": 12,
-   "tickets": [
-    {
-     "name": "Ticket 10 matchs (risqué)",
-     "rule": "60 à 79 %",
-     "target": 10,
-     "n": 10,
-     "legs": [
-      {
-       "id": "401915807",
-       "match": "FC Nordsjælland vs Panathinaikos",
-       "league": "Conference League",
-       "time": "20:00",
-       "pick": "Double chance X2 (nul ou Panathinaikos)",
-       "code": "X2",
-       "p": 74,
-       "ok": false,
-       "score": "3-2"
-      },
-      {
-       "id": "401841329",
-       "match": "São Paulo vs Remo",
-       "league": "Brasileirao",
-       "time": "23:00",
-       "pick": "Double chance 12 (pas de nul)",
-       "code": "12",
-       "p": 72,
-       "ok": true,
-       "score": "3-1"
-      },
-      {
-       "id": "401936456",
-       "match": "C.D. Platense vs CD FAS",
-       "league": "Salvadoran Primera Division",
-       "time": "01:00",
-       "pick": "Double chance X2 (nul ou CD FAS)",
-       "code": "X2",
-       "p": 71,
-       "ok": true,
-       "score": "0-1"
-      },
-      {
-       "id": "401934705",
-       "match": "Atlético Nacional vs Independiente Medellín",
-       "league": "Liga Colombia",
-       "time": "01:30",
-       "pick": "Double chance 12 (pas de nul)",
-       "code": "12",
-       "p": 71,
-       "ok": true,
-       "score": "3-1"
-      },
-      {
-       "id": "401915519",
-       "match": "Celta Vigo vs AFC Bournemouth",
-       "league": "Ligue Europa",
-       "time": "17:45",
-       "pick": "Double chance X2 (nul ou AFC Bournemouth)",
-       "code": "X2",
-       "p": 70,
-       "ok": true,
-       "score": "1-2"
-      },
-      {
-       "id": "401921355",
-       "match": "Barcelona SC vs Independiente del Valle",
-       "league": "Liga Equateur",
-       "time": "00:00",
-       "pick": "Under 3.5 buts",
-       "code": "U35",
-       "p": 69,
-       "ok": true,
-       "score": "1-1"
-      },
-      {
-       "id": "401915801",
-       "match": "SC Freiburg vs FC Twente",
-       "league": "Conference League",
-       "time": "20:00",
-       "pick": "Double chance 1X (SC Freiburg ou nul)",
-       "code": "1X",
-       "p": 69,
-       "ok": true,
-       "score": "2-1"
-      },
-      {
-       "id": "401915503",
-       "match": "OFI Crete vs Anderlecht",
-       "league": "Ligue Europa",
-       "time": "20:00",
-       "pick": "Over 1.5 buts",
-       "code": "O15",
-       "p": 68,
-       "ok": true,
-       "score": "1-3"
-      },
-      {
-       "id": "401880728",
-       "match": "Doncaster Rovers vs Huddersfield Town",
-       "league": "League One",
-       "time": "20:00",
-       "pick": "Under 3.5 buts",
-       "code": "U35",
-       "p": 68,
-       "ok": false,
-       "score": "2-3"
-      },
-      {
-       "id": "401915515",
-       "match": "TSG Hoffenheim vs SK Sturm Graz",
-       "league": "Ligue Europa",
-       "time": "20:00",
-       "pick": "Over 2.5 buts",
-       "code": "O25",
-       "p": 67,
-       "ok": true,
-       "score": "3-1"
-      }
-     ],
-     "combined": 2.8,
-     "status": "perdu"
-    },
-    {
-     "name": "Ticket 5 matchs (sûr)",
-     "rule": "80 % ou plus",
-     "target": 5,
-     "n": 5,
-     "legs": [
-      {
-       "id": "401915504",
-       "match": "Crystal Palace vs Real Sociedad",
-       "league": "Ligue Europa",
-       "time": "20:00",
-       "pick": "Over 1.5 buts",
-       "code": "O15",
-       "p": 94,
-       "ok": true,
-       "score": "2-1"
-      },
-      {
-       "id": "401931986",
-       "match": "Toluca vs Atlas",
-       "league": "Liga MX",
-       "time": "01:00",
-       "pick": "Over 1.5 buts",
-       "code": "O15",
-       "p": 93,
-       "ok": true,
-       "score": "2-0"
-      },
-      {
-       "id": "401915505",
-       "match": "NEC Nijmegen vs Stade Rennais",
-       "league": "Ligue Europa",
-       "time": "20:00",
-       "pick": "Over 1.5 buts",
-       "code": "O15",
-       "p": 88,
-       "ok": true,
-       "score": "3-1"
-      },
-      {
-       "id": "401915811",
-       "match": "Heart of Midlothian vs AS Monaco",
-       "league": "Conference League",
-       "time": "17:45",
-       "pick": "Over 1.5 buts",
-       "code": "O15",
-       "p": 88,
-       "ok": true,
-       "score": "2-3"
-      },
-      {
-       "id": "401933757",
-       "match": "Boca Juniors vs Independiente Rivadavia",
-       "league": "Liga Argentina",
-       "time": "00:00",
-       "pick": "Double chance 1X (Boca Juniors ou nul)",
-       "code": "1X",
-       "p": 88,
-       "ok": true,
-       "score": "2-0"
-      }
-     ],
-     "combined": 59.9,
-     "status": "gagné"
-    }
-   ]
   }
  ],
  "matches": [
@@ -2731,7 +2731,7 @@
    "league": "Matchs amicaux internationaux",
    "home": "Peru",
    "away": "Panama",
-   "status": "today",
+   "status": "live",
    "conf": 72,
    "victoire": "Serré : Nul ou Panama",
    "score_exact": "0-1 (14%) · 0-0 (11%)",
@@ -2743,7 +2743,9 @@
    "contexte": "Face-à-face (1 confrontation) : Peru 0V · 1N · Panama 0V (scores : 1-1) - trop peu pour influer  ||  Peru : repos 26 j  ||  Panama : repos 24 j",
    "day": "2026-12-09",
    "kickoff": "2026-12-09T23:00Z",
-   "prio": 2
+   "prio": 2,
+   "live_score": "0-0",
+   "minute": "3'"
   },
   {
    "league": "Ligue Europa",
@@ -3443,6 +3445,24 @@
    "btts": "BTTS OUI 71%",
    "analyse": "2026-12-10 | Buts attendus Colo Colo 2.6 - O'Higgins 1.4 | 1/N/2 : 63/18/20% | base sur 10 et 10 matchs joues | modele Poisson, aucun aleatoire",
    "contexte": "Colo Colo : repos 4 j  ||  O'Higgins : repos 4 j",
+   "day": "2026-12-10",
+   "kickoff": "2026-12-10T21:00Z",
+   "prio": 13
+  },
+  {
+   "league": "Copa Chile",
+   "home": "Universidad de Chile",
+   "away": "Coquimbo Unido",
+   "status": "today",
+   "conf": 71,
+   "victoire": "Victoire Universidad de Chile",
+   "score_exact": "3-1 (8%) · 2-1 (8%)",
+   "double_chance": "1X 86%",
+   "corner": "N/D",
+   "over": "Over 2.5 81%",
+   "btts": "BTTS OUI 70%",
+   "analyse": "2026-12-10 | Buts attendus Universidad de Chile 3.0 - Coquimbo Unido 1.3 | 1/N/2 : 71/15/14% | base sur 10 et 12 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Universidad de Chile : repos 4 j  ||  Coquimbo Unido : repos 4 j",
    "day": "2026-12-10",
    "kickoff": "2026-12-10T21:00Z",
    "prio": 13
