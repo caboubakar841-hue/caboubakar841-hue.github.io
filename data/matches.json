@@ -1,10 +1,10 @@
 {
- "date": "2026-12-09 21:27 UTC",
+ "date": "2026-12-09 21:35 UTC",
  "version": "V17",
- "ts": "2026-12-09T21:27:04.049018+00:00",
+ "ts": "2026-12-09T21:35:28.632455+00:00",
  "stats": {
-  "n": 732,
-  "n_avant": 444,
+  "n": 733,
+  "n_avant": 445,
   "dc": 76,
   "over": 56,
   "btts": 56,
@@ -12,20 +12,20 @@
   "1x2": 53,
   "n_fav": 348,
   "serre": 75,
-  "n_serre": 384,
+  "n_serre": 385,
   "base_dom": 46,
   "n_euro": 22,
   "dc_euro": 64,
-  "n_ctx": 304,
-  "brier_ctx": 0.619,
+  "n_ctx": 305,
+  "brier_ctx": 0.618,
   "brier_base": 0.617,
-  "n_h2h": 265,
+  "n_h2h": 266,
   "brier_h2h": 0.615,
   "brier_noh2h": 0.614
  },
  "diag": [
   "Compétitions suivies : 91 dont 15 découvertes automatiquement",
-  "Matchs trouvés aujourd'hui par compétition : uefa.champions 7, eng.2 4, esp.2 3, fifa.friendly 1",
+  "Matchs trouvés aujourd'hui par compétition : uefa.champions 7, eng.2 3, esp.2 3, fifa.friendly 1",
   "Matchs ignorés car illisibles : 0",
   "Matchs sans données masqués (remplacés par d'autres) : 38",
   "Matchs africains affichés (à venir / live) : 0",
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:775~e:401915290\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 6 s"
+  "Durée du run : 4 s"
  ],
  "tickets": [
   {
@@ -2745,7 +2745,7 @@
    "kickoff": "2026-12-09T20:00Z",
    "prio": 0,
    "live_score": "2-4",
-   "minute": "66'"
+   "minute": "74'"
   },
   {
    "league": "Ligue des champions",
@@ -2765,7 +2765,7 @@
    "kickoff": "2026-12-09T20:00Z",
    "prio": 0,
    "live_score": "1-1",
-   "minute": "65'"
+   "minute": "73'"
   },
   {
    "league": "Ligue des champions",
@@ -2784,8 +2784,8 @@
    "day": "2026-12-09",
    "kickoff": "2026-12-09T20:00Z",
    "prio": 0,
-   "live_score": "1-1",
-   "minute": "69'"
+   "live_score": "1-2",
+   "minute": "77'"
   },
   {
    "league": "Ligue des champions",
@@ -2804,8 +2804,8 @@
    "day": "2026-12-09",
    "kickoff": "2026-12-09T20:00Z",
    "prio": 0,
-   "live_score": "3-0",
-   "minute": "68'"
+   "live_score": "4-0",
+   "minute": "77'"
   },
   {
    "league": "Ligue des champions",
@@ -2825,7 +2825,7 @@
    "kickoff": "2026-12-09T20:00Z",
    "prio": 0,
    "live_score": "1-0",
-   "minute": "68'"
+   "minute": "77'"
   },
   {
    "league": "Ligue des champions",
@@ -2845,7 +2845,7 @@
    "kickoff": "2026-12-09T20:00Z",
    "prio": 0,
    "live_score": "0-1",
-   "minute": "67'"
+   "minute": "75'"
   },
   {
    "league": "Ligue des champions",
@@ -2865,27 +2865,7 @@
    "kickoff": "2026-12-09T20:00Z",
    "prio": 0,
    "live_score": "0-1",
-   "minute": "71'"
-  },
-  {
-   "league": "Championship",
-   "home": "Derby County",
-   "away": "Bristol City",
-   "status": "live",
-   "conf": 72,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "1-0 (13%) · 0-1 (11%)",
-   "double_chance": "12 72%",
-   "corner": "N/D",
-   "over": "Under 2.5 59%",
-   "btts": "BTTS NON 53%",
-   "analyse": "2026-12-09 | Buts attendus Derby County 1.2 - Bristol City 1.1 | 1/N/2 : 40/28/32% | base sur 17 et 17 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (4 confrontations) : Derby County 2V · 1N · Bristol City 1V (scores : 3-0, 0-1, 1-1)  ||  Derby County : 24e/24 (11 pts en 17 m.) | enjeu fort (proche d'une zone cle) | repos 4 j | prochains : Blackburn Rovers (Championship, 3 j), Lincoln City (Championship, 10 j)  ||  Bristol City : 17e/24 (18 pts en 17 m.) | repos 4 j | prochains : West Ham United (Championship, 3 j), Cardiff City (Championship, 10 j)",
-   "day": "2026-12-09",
-   "kickoff": "2026-12-09T19:45Z",
-   "prio": 9,
-   "live_score": "2-0",
-   "minute": "86'"
+   "minute": "79'"
   },
   {
    "league": "Championship",
@@ -2905,7 +2885,7 @@
    "kickoff": "2026-12-09T19:45Z",
    "prio": 9,
    "live_score": "2-0",
-   "minute": "83'"
+   "minute": "90'+2'"
   },
   {
    "league": "Championship",
@@ -2924,8 +2904,8 @@
    "day": "2026-12-09",
    "kickoff": "2026-12-09T19:45Z",
    "prio": 9,
-   "live_score": "0-0",
-   "minute": "83'"
+   "live_score": "0-1",
+   "minute": "90'+2'"
   },
   {
    "league": "Championship",
@@ -2945,7 +2925,7 @@
    "kickoff": "2026-12-09T20:00Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "68'"
+   "minute": "76'"
   },
   {
    "league": "La Liga 2",
@@ -2965,7 +2945,7 @@
    "kickoff": "2026-12-09T20:00Z",
    "prio": 9,
    "live_score": "2-0",
-   "minute": "64'"
+   "minute": "72'"
   },
   {
    "league": "La Liga 2",
@@ -2985,7 +2965,7 @@
    "kickoff": "2026-12-09T20:00Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "67'"
+   "minute": "75'"
   },
   {
    "league": "La Liga 2",
@@ -3005,7 +2985,7 @@
    "kickoff": "2026-12-09T20:00Z",
    "prio": 9,
    "live_score": "0-1",
-   "minute": "70'"
+   "minute": "78'"
   },
   {
    "league": "Matchs amicaux internationaux",
@@ -3726,6 +3706,26 @@
    "day": "2026-12-10",
    "kickoff": "2026-12-10T21:00Z",
    "prio": 13
+  },
+  {
+   "league": "Championship",
+   "home": "Derby County",
+   "away": "Bristol City",
+   "status": "finished",
+   "conf": 72,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "1-0 (13%) · 0-1 (11%)",
+   "double_chance": "12 72%",
+   "corner": "N/D",
+   "over": "Under 2.5 59%",
+   "btts": "BTTS NON 53%",
+   "analyse": "Resultat 3-0 | 1X2 OK | DC OK | O/U RATE | BTTS OK | Score RATE | pronostic fige avant match",
+   "contexte": "Face-à-face (4 confrontations) : Derby County 2V · 1N · Bristol City 1V (scores : 3-0, 0-1, 1-1)  ||  Derby County : 24e/24 (11 pts en 17 m.) | enjeu fort (proche d'une zone cle) | repos 4 j | prochains : Blackburn Rovers (Championship, 3 j), Lincoln City (Championship, 10 j)  ||  Bristol City : 17e/24 (18 pts en 17 m.) | repos 4 j | prochains : West Ham United (Championship, 3 j), Cardiff City (Championship, 10 j)",
+   "day": "2026-12-09",
+   "kickoff": "2026-12-09T19:45Z",
+   "prio": 9,
+   "live_score": "3-0",
+   "minute": "FT"
   },
   {
    "league": "La Liga",
@@ -4505,26 +4505,6 @@
    "kickoff": "2026-12-08T19:45Z",
    "prio": 9,
    "live_score": "1-2",
-   "minute": "FT"
-  },
-  {
-   "league": "Championship",
-   "home": "West Bromwich Albion",
-   "away": "Cardiff City",
-   "status": "finished",
-   "conf": 60,
-   "victoire": "Victoire West Bromwich Albion",
-   "score_exact": "2-1 (9%) · 3-1 (7%)",
-   "double_chance": "1X 89%",
-   "corner": "N/D",
-   "over": "Over 2.5 61%",
-   "btts": "BTTS OUI 60%",
-   "analyse": "Resultat 1-1 | 1X2 RATE | DC OK | O/U RATE | BTTS OK | Score RATE | pronostic fige avant match",
-   "contexte": "Face-à-face (6 confrontations) : West Bromwich Albion 2V · 4N · Cardiff City 0V (scores : 0-0 x3, 1-1, 1-0)  ||  West Bromwich Albion : 5e/24 (32 pts en 17 m.) | enjeu fort (proche d'une zone cle) | repos 3 j | prochains : Stoke City (Championship, 4 j), Sheffield United (Championship, 10 j)  ||  Cardiff City : 16e/24 (19 pts en 17 m.) | repos 3 j | prochains : Southampton (Championship, 4 j), Bristol City (Championship, 11 j)",
-   "day": "2026-12-08",
-   "kickoff": "2026-12-08T19:45Z",
-   "prio": 9,
-   "live_score": "1-1",
    "minute": "FT"
   }
  ]
