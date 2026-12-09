@@ -1,27 +1,27 @@
 {
- "date": "2026-12-09 00:06 UTC",
+ "date": "2026-12-09 00:14 UTC",
  "version": "V17",
- "ts": "2026-12-09T00:06:13.914644+00:00",
+ "ts": "2026-12-09T00:14:31.257286+00:00",
  "stats": {
   "n": 709,
-  "n_avant": 463,
+  "n_avant": 422,
   "dc": 76,
   "over": 57,
   "btts": 57,
   "score": 18,
   "1x2": 54,
-  "n_fav": 338,
+  "n_fav": 343,
   "serre": 75,
-  "n_serre": 371,
+  "n_serre": 366,
   "base_dom": 46,
   "n_euro": 21,
   "dc_euro": 67,
-  "n_ctx": 329,
-  "brier_ctx": 0.622,
-  "brier_base": 0.622,
-  "n_h2h": 291,
-  "brier_h2h": 0.62,
-  "brier_noh2h": 0.621
+  "n_ctx": 296,
+  "brier_ctx": 0.614,
+  "brier_base": 0.612,
+  "n_h2h": 258,
+  "brier_h2h": 0.611,
+  "brier_noh2h": 0.61
  },
  "diag": [
   "Compétitions suivies : 91 dont 15 découvertes automatiquement",
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:775~e:401915290\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 4 s"
+  "Durée du run : 3 s"
  ],
  "tickets": [
   {
@@ -2745,7 +2745,7 @@
    "kickoff": "2026-12-08T23:00Z",
    "prio": 12,
    "live_score": "0-0",
-   "minute": "HT"
+   "minute": "47'"
   },
   {
    "league": "Ligue des champions",
