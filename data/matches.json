@@ -1,10 +1,10 @@
 {
- "date": "2026-12-09 17:57 UTC",
+ "date": "2026-12-09 18:05 UTC",
  "version": "V17",
- "ts": "2026-12-09T17:57:11.788441+00:00",
+ "ts": "2026-12-09T18:05:46.578825+00:00",
  "stats": {
-  "n": 718,
-  "n_avant": 430,
+  "n": 719,
+  "n_avant": 431,
   "dc": 76,
   "over": 56,
   "btts": 57,
@@ -12,7 +12,7 @@
   "1x2": 53,
   "n_fav": 344,
   "serre": 75,
-  "n_serre": 374,
+  "n_serre": 375,
   "base_dom": 46,
   "n_euro": 21,
   "dc_euro": 67,
@@ -25,7 +25,7 @@
  },
  "diag": [
   "Compétitions suivies : 91 dont 15 découvertes automatiquement",
-  "Matchs trouvés aujourd'hui par compétition : uefa.champions 9, ita.2 5, eng.2 4, esp.2 3, esp.w.1 3, afc.cup 1, fifa.friendly 1, gua.1 1, rsa.1 1",
+  "Matchs trouvés aujourd'hui par compétition : uefa.champions 9, ita.2 5, eng.2 4, esp.2 3, esp.w.1 3, fifa.friendly 1, gua.1 1, rsa.1 1",
   "Matchs ignorés car illisibles : 0",
   "Matchs sans données masqués (remplacés par d'autres) : 38",
   "Matchs africains affichés (à venir / live) : 0",
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:775~e:401915290\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 16 s"
+  "Durée du run : 4 s"
  ],
  "tickets": [
   {
@@ -2745,7 +2745,27 @@
    "kickoff": "2026-12-09T17:45Z",
    "prio": 0,
    "live_score": "0-0",
-   "minute": "12'"
+   "minute": "21'"
+  },
+  {
+   "league": "Serie B",
+   "home": "Hellas Verona",
+   "away": "US Avellino",
+   "status": "live",
+   "conf": 74,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "1-2 (8%) · 2-1 (8%)",
+   "double_chance": "12 74%",
+   "corner": "N/D",
+   "over": "Under 2.5 51%",
+   "btts": "BTTS OUI 54%",
+   "analyse": "2026-12-09 | Buts attendus Hellas Verona 1.3 - US Avellino 1.4 | 1/N/2 : 35/26/39% | base sur 14 et 14 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Hellas Verona : 13e/20 (18 pts en 14 m.) | repos 3 j | prochains : Sudtirol (Serie B, 4 j), Cremonese (Serie B, 9 j)  ||  US Avellino : 5e/20 (23 pts en 14 m.) | repos 3 j | prochains : Empoli (Serie B, 4 j), Carrarese (Serie B, 10 j)",
+   "day": "2026-12-09",
+   "kickoff": "2026-12-09T18:00Z",
+   "prio": 9,
+   "live_score": "0-0",
+   "minute": "3'"
   },
   {
    "league": "Guatemalan Liga Nacional",
@@ -2805,27 +2825,27 @@
    "kickoff": "2026-12-09T17:00Z",
    "prio": 11,
    "live_score": "2-0",
-   "minute": "HT"
+   "minute": "47'"
   },
   {
-   "league": "AFC Champions League Two",
-   "home": "Al-Khaldiya SC",
-   "away": "Kuwait SC",
+   "league": "Liga F (F)",
+   "home": "Eibar (F)",
+   "away": "Dux Logroño (F)",
    "status": "live",
-   "conf": 75,
+   "conf": 73,
    "victoire": "Serré : pas de nul (12)",
-   "score_exact": "1-2 (9%) · 2-1 (8%)",
-   "double_chance": "12 75%",
+   "score_exact": "1-2 (9%) · 2-1 (7%)",
+   "double_chance": "12 73%",
    "corner": "N/D",
-   "over": "Over 2.5 54%",
-   "btts": "BTTS OUI 57%",
-   "analyse": "2026-12-09 | Buts attendus Al-Khaldiya SC 1.3 - Kuwait SC 1.5 | 1/N/2 : 34/25/41% | base sur 5 et 5 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (1 confrontation) : Al-Khaldiya SC 0V · 0N · Kuwait SC 1V (scores : 1-3) - trop peu pour influer  ||  Al-Khaldiya SC : repos 14 j  ||  Kuwait SC : repos 14 j",
+   "over": "Under 2.5 54%",
+   "btts": "BTTS OUI 51%",
+   "analyse": "2026-12-09 | Buts attendus Eibar (F) 1.2 - Dux Logroño (F) 1.4 | 1/N/2 : 32/27/41% | base sur 12 et 12 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (2 confrontations) : Eibar (F) 2V · 0N · Dux Logroño (F) 0V (scores : 1-0, 2-1) - trop peu pour influer  ||  Eibar (F) : repos 18 j | prochains : Tenerife (F) (Liga F (F), 4 j)  ||  Dux Logroño (F) : repos 18 j | prochains : Deportivo (F) (Liga F (F), 4 j)",
    "day": "2026-12-09",
-   "kickoff": "2026-12-09T16:00Z",
-   "prio": 12,
+   "kickoff": "2026-12-09T18:00Z",
+   "prio": 11,
    "live_score": "0-0",
-   "minute": "90'+4'"
+   "minute": "6'"
   },
   {
    "league": "FIFA Intercontinental Cup",
@@ -2845,7 +2865,7 @@
    "kickoff": "2026-12-09T17:00Z",
    "prio": 13,
    "live_score": "1-1",
-   "minute": "HT"
+   "minute": "47'"
   },
   {
    "league": "Ligue des champions",
@@ -2990,24 +3010,6 @@
    "day": "2026-12-09",
    "kickoff": "2026-12-09T23:00Z",
    "prio": 2
-  },
-  {
-   "league": "Serie B",
-   "home": "Hellas Verona",
-   "away": "US Avellino",
-   "status": "today",
-   "conf": 74,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "1-2 (8%) · 2-1 (8%)",
-   "double_chance": "12 74%",
-   "corner": "N/D",
-   "over": "Under 2.5 51%",
-   "btts": "BTTS OUI 54%",
-   "analyse": "2026-12-09 | Buts attendus Hellas Verona 1.3 - US Avellino 1.4 | 1/N/2 : 35/26/39% | base sur 14 et 14 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Hellas Verona : 13e/20 (18 pts en 14 m.) | repos 3 j | prochains : Sudtirol (Serie B, 4 j), Cremonese (Serie B, 9 j)  ||  US Avellino : 5e/20 (23 pts en 14 m.) | repos 3 j | prochains : Empoli (Serie B, 4 j), Carrarese (Serie B, 10 j)",
-   "day": "2026-12-09",
-   "kickoff": "2026-12-09T18:00Z",
-   "prio": 9
   },
   {
    "league": "Serie B",
@@ -3206,24 +3208,6 @@
    "day": "2026-12-09",
    "kickoff": "2026-12-09T20:00Z",
    "prio": 9
-  },
-  {
-   "league": "Liga F (F)",
-   "home": "Eibar (F)",
-   "away": "Dux Logroño (F)",
-   "status": "today",
-   "conf": 73,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "1-2 (9%) · 2-1 (7%)",
-   "double_chance": "12 73%",
-   "corner": "N/D",
-   "over": "Under 2.5 54%",
-   "btts": "BTTS OUI 51%",
-   "analyse": "2026-12-09 | Buts attendus Eibar (F) 1.2 - Dux Logroño (F) 1.4 | 1/N/2 : 32/27/41% | base sur 12 et 12 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (2 confrontations) : Eibar (F) 2V · 0N · Dux Logroño (F) 0V (scores : 1-0, 2-1) - trop peu pour influer  ||  Eibar (F) : repos 18 j | prochains : Tenerife (F) (Liga F (F), 4 j)  ||  Dux Logroño (F) : repos 18 j | prochains : Deportivo (F) (Liga F (F), 4 j)",
-   "day": "2026-12-09",
-   "kickoff": "2026-12-09T18:00Z",
-   "prio": 11
   },
   {
    "league": "Liga F (F)",
@@ -3568,6 +3552,42 @@
    "prio": 1
   },
   {
+   "league": "Conference League",
+   "home": "SC Freiburg",
+   "away": "Panathinaikos",
+   "status": "today",
+   "conf": 73,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "0-1 (11%) · 1-0 (10%)",
+   "double_chance": "12 73%",
+   "corner": "N/D",
+   "over": "Under 2.5 56%",
+   "btts": "BTTS NON 50%",
+   "analyse": "2026-12-10 | Buts attendus SC Freiburg 1.2 - Panathinaikos 1.2 | 1/N/2 : 36/27/37% | base sur 12 et 13 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "⚠️ Coupe d'Europe : forces comparées via des coefficients de championnat estimés (moins fiable). SC Freiburg : 4e/18 (24 pts en 12 m.) | repos 5 j | prochains : Mainz (Bundesliga, 3 j), Kauno Zalgiris (Conference League, 7 j), VfB Stuttgart (Bundesliga, 10 j)  ||  Panathinaikos : 1e/14 (36 pts en 13 m.) | repos 4 j | prochains : PAOK (Super League (GRE), 3 j), Brighton & Hove Albion (Conference League, 7 j), Iraklis (Super League (GRE), 10 j)",
+   "day": "2026-12-10",
+   "kickoff": "2026-12-10T17:45Z",
+   "prio": 2
+  },
+  {
+   "league": "Conference League",
+   "home": "SK Brann",
+   "away": "Braga",
+   "status": "today",
+   "conf": 75,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "1-2 (9%) · 2-1 (7%)",
+   "double_chance": "12 75%",
+   "corner": "N/D",
+   "over": "Over 2.5 52%",
+   "btts": "BTTS OUI 55%",
+   "analyse": "2026-12-10 | Buts attendus SK Brann 1.2 - Braga 1.5 | 1/N/2 : 31/25/43% | base sur 2 et 12 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "⚠️ Coupe d'Europe : forces comparées via des coefficients de championnat estimés (moins fiable). SK Brann : repos 4 j | prochains : Aalesund (Norwegian Eliteserien, 3 j), KAA Gent (Conference League, 7 j)  ||  Braga : 4e/18 (20 pts en 12 m.) | repos 5 j | prochains : Benfica (Liga Portugal, 4 j), Egnatia (Conference League, 7 j), Académico de Viseu (Liga Portugal, 12 j)",
+   "day": "2026-12-10",
+   "kickoff": "2026-12-10T17:45Z",
+   "prio": 2
+  },
+  {
    "league": "AFC Champions League Two",
    "home": "Al Wahda FC",
    "away": "FC Nasaf",
@@ -3585,6 +3605,26 @@
    "kickoff": "2026-12-09T16:00Z",
    "prio": 12,
    "live_score": "2-1",
+   "minute": "FT"
+  },
+  {
+   "league": "AFC Champions League Two",
+   "home": "Al-Khaldiya SC",
+   "away": "Kuwait SC",
+   "status": "finished",
+   "conf": 75,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "1-2 (9%) · 2-1 (8%)",
+   "double_chance": "12 75%",
+   "corner": "N/D",
+   "over": "Over 2.5 54%",
+   "btts": "BTTS OUI 57%",
+   "analyse": "Resultat 0-0 | 1X2 RATE | DC RATE | O/U RATE | BTTS RATE | Score RATE | pronostic fige avant match",
+   "contexte": "Face-à-face (1 confrontation) : Al-Khaldiya SC 0V · 0N · Kuwait SC 1V (scores : 1-3) - trop peu pour influer  ||  Al-Khaldiya SC : repos 14 j  ||  Kuwait SC : repos 14 j",
+   "day": "2026-12-09",
+   "kickoff": "2026-12-09T16:00Z",
+   "prio": 12,
+   "live_score": "0-0",
    "minute": "FT"
   },
   {
@@ -4345,26 +4385,6 @@
    "kickoff": "2026-12-08T18:00Z",
    "prio": 11,
    "live_score": "8-0",
-   "minute": "FT"
-  },
-  {
-   "league": "Ligue des champions",
-   "home": "Viking FK",
-   "away": "Feyenoord Rotterdam",
-   "status": "finished",
-   "conf": 51,
-   "victoire": "Victoire Feyenoord Rotterdam",
-   "score_exact": "1-2 (8%) · 1-3 (6%)",
-   "double_chance": "12 80%",
-   "corner": "N/D",
-   "over": "Over 2.5 77%",
-   "btts": "BTTS OUI 74%",
-   "analyse": "Resultat 3-2 | 1X2 RATE | DC OK | O/U OK | BTTS OK | Score RATE | pronostic fige avant match",
-   "contexte": "⚠️ Coupe d'Europe : forces comparées via des coefficients de championnat estimés (moins fiable). Viking FK : repos 4 j | prochains : Hamarkameratene (Norwegian Eliteserien, 5 j)  ||  Feyenoord Rotterdam : 6e/18 (19 pts en 12 m.) | repos 3 j | prochains : FC Groningen (Eredivisie, 5 j), FC Twente (Eredivisie, 12 j)",
-   "day": "2026-12-08",
-   "kickoff": "2026-12-08T17:45Z",
-   "prio": 0,
-   "live_score": "3-2",
    "minute": "FT"
   }
  ]
