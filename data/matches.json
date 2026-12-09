@@ -1,7 +1,7 @@
 {
- "date": "2026-12-09 02:03 UTC",
+ "date": "2026-12-09 02:11 UTC",
  "version": "V17",
- "ts": "2026-12-09T02:03:03.935672+00:00",
+ "ts": "2026-12-09T02:11:24.390495+00:00",
  "stats": {
   "n": 710,
   "n_avant": 423,
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:775~e:401915290\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 6 s"
+  "Durée du run : 4 s"
  ],
  "tickets": [
   {
@@ -2744,8 +2744,8 @@
    "day": "2026-12-09",
    "kickoff": "2026-12-09T01:15Z",
    "prio": 12,
-   "live_score": "0-0",
-   "minute": "45'+3'"
+   "live_score": "0-1",
+   "minute": "HT"
   },
   {
    "league": "Liga Colombia",
@@ -2764,8 +2764,8 @@
    "day": "2026-12-09",
    "kickoff": "2026-12-09T01:15Z",
    "prio": 12,
-   "live_score": "1-1",
-   "minute": "45'+2'"
+   "live_score": "1-2",
+   "minute": "HT"
   },
   {
    "league": "Ligue des champions",
