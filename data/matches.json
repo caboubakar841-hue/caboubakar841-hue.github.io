@@ -1,7 +1,7 @@
 {
- "date": "2026-12-09 19:29 UTC",
+ "date": "2026-12-09 19:37 UTC",
  "version": "V17",
- "ts": "2026-12-09T19:29:27.881109+00:00",
+ "ts": "2026-12-09T19:37:47.417429+00:00",
  "stats": {
   "n": 722,
   "n_avant": 434,
@@ -25,7 +25,7 @@
  },
  "diag": [
   "Compétitions suivies : 91 dont 15 découvertes automatiquement",
-  "Matchs trouvés aujourd'hui par compétition : uefa.champions 9, ita.2 5, eng.2 4, esp.2 3, esp.w.1 2, esp.1 1, fifa.friendly 1",
+  "Matchs trouvés aujourd'hui par compétition : uefa.champions 8, ita.2 5, eng.2 4, esp.2 3, esp.w.1 2, esp.1 1, fifa.friendly 1",
   "Matchs ignorés car illisibles : 0",
   "Matchs sans données masqués (remplacés par d'autres) : 38",
   "Matchs africains affichés (à venir / live) : 0",
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:775~e:401915290\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 4 s"
+  "Durée du run : 5 s"
  ],
  "tickets": [
   {
@@ -2745,7 +2745,7 @@
    "kickoff": "2026-12-09T17:45Z",
    "prio": 0,
    "live_score": "0-0",
-   "minute": "86'"
+   "minute": "90'+5'"
   },
   {
    "league": "La Liga",
@@ -2765,7 +2765,7 @@
    "kickoff": "2026-12-09T19:00Z",
    "prio": 3,
    "live_score": "0-2",
-   "minute": "45'+9'"
+   "minute": "HT"
   },
   {
    "league": "Serie B",
@@ -2785,7 +2785,7 @@
    "kickoff": "2026-12-09T18:00Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "69'"
+   "minute": "77'"
   },
   {
    "league": "Serie B",
@@ -2804,8 +2804,8 @@
    "day": "2026-12-09",
    "kickoff": "2026-12-09T19:00Z",
    "prio": 9,
-   "live_score": "0-0",
-   "minute": "28'"
+   "live_score": "1-1",
+   "minute": "37'"
   },
   {
    "league": "Serie B",
@@ -2825,7 +2825,7 @@
    "kickoff": "2026-12-09T19:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "28'"
+   "minute": "37'"
   },
   {
    "league": "Serie B",
@@ -2845,7 +2845,7 @@
    "kickoff": "2026-12-09T19:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "28'"
+   "minute": "36'"
   },
   {
    "league": "Serie B",
@@ -2865,7 +2865,7 @@
    "kickoff": "2026-12-09T19:00Z",
    "prio": 9,
    "live_score": "1-1",
-   "minute": "28'"
+   "minute": "36'"
   },
   {
    "league": "Liga F (F)",
@@ -2885,7 +2885,7 @@
    "kickoff": "2026-12-09T18:00Z",
    "prio": 11,
    "live_score": "0-1",
-   "minute": "70'"
+   "minute": "79'"
   },
   {
    "league": "Liga F (F)",
@@ -2905,7 +2905,7 @@
    "kickoff": "2026-12-09T19:00Z",
    "prio": 11,
    "live_score": "0-0",
-   "minute": "29'"
+   "minute": "37'"
   },
   {
    "league": "English EFL Trophy",
@@ -2925,7 +2925,7 @@
    "kickoff": "2026-12-09T19:00Z",
    "prio": 13,
    "live_score": "0-1",
-   "minute": "29'"
+   "minute": "38'"
   },
   {
    "league": "Ligue des champions",
@@ -3209,7 +3209,7 @@
    "corner": "N/D",
    "over": "Under 2.5 53%",
    "btts": "BTTS OUI 51%",
-   "analyse": "2026-12-10 | Buts attendus Anderlecht 1.4 - TSG Hoffenheim 1.1 | 1/N/2 : 44/26/29% | base sur 11 et 12 matchs joues | modele Poisson, aucun aleatoire",
+   "analyse": "2026-12-10 | Buts attendus Anderlecht 1.4 - TSG Hoffenheim 1.1 | 1/N/2 : 44/26/30% | base sur 11 et 12 matchs joues | modele Poisson, aucun aleatoire",
    "contexte": "⚠️ Coupe d'Europe : forces comparées via des coefficients de championnat estimés (moins fiable). Face-à-face (1 confrontation) : Anderlecht 0V · 0N · TSG Hoffenheim 1V (scores : 3-4) - trop peu pour influer  ||  Anderlecht : 2e/18 (23 pts en 11 m.) | repos 11 j | prochains : Royal Charleroi SC (Pro League, 3 j), Standard Liege (Pro League, 10 j)  ||  TSG Hoffenheim : 15e/18 (13 pts en 12 m.) | repos 5 j | prochains : Bayern Munich (Bundesliga, 3 j), 1. FC Union Berlin (Bundesliga, 10 j)",
    "day": "2026-12-10",
    "kickoff": "2026-12-10T17:45Z",
@@ -3220,14 +3220,14 @@
    "home": "AZ Alkmaar",
    "away": "SK Sturm Graz",
    "status": "today",
-   "conf": 57,
+   "conf": 56,
    "victoire": "Victoire AZ Alkmaar",
    "score_exact": "2-1 (10%) · 3-1 (7%)",
    "double_chance": "12 78%",
    "corner": "N/D",
    "over": "Over 2.5 61%",
    "btts": "BTTS OUI 59%",
-   "analyse": "2026-12-10 | Buts attendus AZ Alkmaar 2.0 - SK Sturm Graz 1.2 | 1/N/2 : 57/22/22% | base sur 12 et 11 matchs joues | modele Poisson, aucun aleatoire",
+   "analyse": "2026-12-10 | Buts attendus AZ Alkmaar 2.0 - SK Sturm Graz 1.2 | 1/N/2 : 56/22/22% | base sur 12 et 11 matchs joues | modele Poisson, aucun aleatoire",
    "contexte": "⚠️ Coupe d'Europe : forces comparées via des coefficients de championnat estimés (moins fiable). AZ Alkmaar : 8e/18 (18 pts en 12 m.) | repos 5 j | prochains : NEC Nijmegen (Eredivisie, 3 j), Excelsior (Eredivisie, 9 j)  ||  SK Sturm Graz : 7e/12 (14 pts en 11 m.) | repos 4 j | prochains : Grazer AK (Bundesliga (AUT), 3 j)",
    "day": "2026-12-10",
    "kickoff": "2026-12-10T17:45Z",
@@ -3331,11 +3331,11 @@
    "conf": 52,
    "victoire": "Victoire NEC Nijmegen",
    "score_exact": "1-2 (10%) · 1-3 (6%)",
-   "double_chance": "12 76%",
+   "double_chance": "12 77%",
    "corner": "N/D",
-   "over": "Over 2.5 55%",
+   "over": "Over 2.5 56%",
    "btts": "BTTS OUI 56%",
-   "analyse": "2026-12-10 | Buts attendus Ararat-Armenia 1.1 - NEC Nijmegen 1.8 | 1/N/2 : 25/24/52% | base sur 0 et 13 matchs joues | modele Poisson, aucun aleatoire",
+   "analyse": "2026-12-10 | Buts attendus Ararat-Armenia 1.1 - NEC Nijmegen 1.8 | 1/N/2 : 25/23/52% | base sur 0 et 13 matchs joues | modele Poisson, aucun aleatoire",
    "contexte": "⚠️ Coupe d'Europe : forces comparées via des coefficients de championnat estimés (moins fiable). ⚠️ Peu ou pas de données pour : Ararat-Armenia (estimation neutre, très incertaine). Ararat-Armenia : repos 14 j  ||  NEC Nijmegen : 9e/18 (14 pts en 13 m.) | repos 5 j | prochains : AZ Alkmaar (Eredivisie, 3 j), ADO Den Haag (Eredivisie, 10 j)",
    "day": "2026-12-10",
    "kickoff": "2026-12-10T17:45Z",
@@ -3371,7 +3371,7 @@
    "corner": "N/D",
    "over": "Over 2.5 80%",
    "btts": "BTTS OUI 76%",
-   "analyse": "2026-12-10 | Buts attendus Jagiellonia Bialystok 1.7 - Crystal Palace 2.5 | 1/N/2 : 25/19/56% | base sur 0 et 13 matchs joues | modele Poisson, aucun aleatoire",
+   "analyse": "2026-12-10 | Buts attendus Jagiellonia Bialystok 1.7 - Crystal Palace 2.6 | 1/N/2 : 25/19/56% | base sur 0 et 13 matchs joues | modele Poisson, aucun aleatoire",
    "contexte": "⚠️ Coupe d'Europe : forces comparées via des coefficients de championnat estimés (moins fiable). ⚠️ Peu ou pas de données pour : Jagiellonia Bialystok (estimation neutre, très incertaine). Jagiellonia Bialystok : repos 14 j  ||  Crystal Palace : 20e/20 (8 pts en 13 m.) | repos 5 j | prochains : Manchester United (Premier League, 3 j), Sunderland (Coupe de la Ligue (ENG), 6 j), Sunderland (Premier League, 10 j)",
    "day": "2026-12-10",
    "kickoff": "2026-12-10T17:45Z",
@@ -3389,7 +3389,7 @@
    "corner": "N/D",
    "over": "Over 2.5 68%",
    "btts": "BTTS OUI 57%",
-   "analyse": "2026-12-10 | Buts attendus NK Celje 1.0 - Olympiacos 2.5 | 1/N/2 : 12/16/72% | base sur 0 et 11 matchs joues | modele Poisson, aucun aleatoire",
+   "analyse": "2026-12-10 | Buts attendus NK Celje 1.0 - Olympiacos 2.6 | 1/N/2 : 12/16/72% | base sur 0 et 11 matchs joues | modele Poisson, aucun aleatoire",
    "contexte": "⚠️ Coupe d'Europe : forces comparées via des coefficients de championnat estimés (moins fiable). ⚠️ Peu ou pas de données pour : NK Celje (estimation neutre, très incertaine). NK Celje : repos 14 j  ||  Olympiacos : 2e/14 (26 pts en 11 m.) | repos 11 j | prochains : Atromitos (Super League (GRE), 3 j), Panetolikos (Super League (GRE), 10 j), AEK Athens (Super League (GRE), 13 j)",
    "day": "2026-12-10",
    "kickoff": "2026-12-10T17:45Z",
@@ -3400,14 +3400,14 @@
    "home": "Omonia Nicosia",
    "away": "Celtic",
    "status": "today",
-   "conf": 65,
+   "conf": 66,
    "victoire": "Victoire Celtic",
-   "score_exact": "1-2 (10%) · 1-3 (7%)",
+   "score_exact": "1-2 (10%) · 1-3 (8%)",
    "double_chance": "X2 84%",
    "corner": "N/D",
    "over": "Over 2.5 65%",
    "btts": "BTTS OUI 59%",
-   "analyse": "2026-12-10 | Buts attendus Omonia Nicosia 1.1 - Celtic 2.3 | 1/N/2 : 16/19/65% | base sur 0 et 15 matchs joues | modele Poisson, aucun aleatoire",
+   "analyse": "2026-12-10 | Buts attendus Omonia Nicosia 1.1 - Celtic 2.3 | 1/N/2 : 16/19/66% | base sur 0 et 15 matchs joues | modele Poisson, aucun aleatoire",
    "contexte": "⚠️ Coupe d'Europe : forces comparées via des coefficients de championnat estimés (moins fiable). ⚠️ Peu ou pas de données pour : Omonia Nicosia (estimation neutre, très incertaine). Omonia Nicosia : repos 14 j  ||  Celtic : 2e/12 (34 pts en 15 m.) | repos 5 j | prochains : Aberdeen (Scottish Premiership, 10 j)",
    "day": "2026-12-10",
    "kickoff": "2026-12-10T17:45Z",
@@ -3496,8 +3496,8 @@
    "double_chance": "1X 91%",
    "corner": "N/D",
    "over": "Over 2.5 83%",
-   "btts": "BTTS OUI 66%",
-   "analyse": "2026-12-10 | Buts attendus Real Sociedad 3.4 - Torreense 1.2 | 1/N/2 : 79/12/9% | base sur 15 et 0 matchs joues | modele Poisson, aucun aleatoire",
+   "btts": "BTTS OUI 67%",
+   "analyse": "2026-12-10 | Buts attendus Real Sociedad 3.3 - Torreense 1.2 | 1/N/2 : 79/12/9% | base sur 15 et 0 matchs joues | modele Poisson, aucun aleatoire",
    "contexte": "⚠️ Coupe d'Europe : forces comparées via des coefficients de championnat estimés (moins fiable). ⚠️ Peu ou pas de données pour : Torreense (estimation neutre, très incertaine). Real Sociedad : 5e/20 (22 pts en 15 m.) | enjeu fort (proche d'une zone cle) | repos 5 j | prochains : Getafe (La Liga, 3 j), Reus FC Reddis (Coupe du Roi, 6 j), Barcelona (La Liga, 9 j)  ||  Torreense : repos 14 j",
    "day": "2026-12-10",
    "kickoff": "2026-12-10T20:00Z",
@@ -3515,7 +3515,7 @@
    "corner": "N/D",
    "over": "Under 2.5 56%",
    "btts": "BTTS NON 50%",
-   "analyse": "2026-12-10 | Buts attendus SC Freiburg 1.2 - Panathinaikos 1.2 | 1/N/2 : 36/27/37% | base sur 12 et 13 matchs joues | modele Poisson, aucun aleatoire",
+   "analyse": "2026-12-10 | Buts attendus SC Freiburg 1.2 - Panathinaikos 1.2 | 1/N/2 : 35/27/37% | base sur 12 et 13 matchs joues | modele Poisson, aucun aleatoire",
    "contexte": "⚠️ Coupe d'Europe : forces comparées via des coefficients de championnat estimés (moins fiable). SC Freiburg : 4e/18 (24 pts en 12 m.) | repos 5 j | prochains : Mainz (Bundesliga, 3 j), Kauno Zalgiris (Conference League, 7 j), VfB Stuttgart (Bundesliga, 10 j)  ||  Panathinaikos : 1e/14 (36 pts en 13 m.) | repos 4 j | prochains : PAOK (Super League (GRE), 3 j), Brighton & Hove Albion (Conference League, 7 j), Iraklis (Super League (GRE), 10 j)",
    "day": "2026-12-10",
    "kickoff": "2026-12-10T17:45Z",
@@ -3533,7 +3533,7 @@
    "corner": "N/D",
    "over": "Over 2.5 52%",
    "btts": "BTTS OUI 55%",
-   "analyse": "2026-12-10 | Buts attendus SK Brann 1.2 - Braga 1.5 | 1/N/2 : 31/25/43% | base sur 2 et 12 matchs joues | modele Poisson, aucun aleatoire",
+   "analyse": "2026-12-10 | Buts attendus SK Brann 1.2 - Braga 1.5 | 1/N/2 : 31/25/44% | base sur 2 et 12 matchs joues | modele Poisson, aucun aleatoire",
    "contexte": "⚠️ Coupe d'Europe : forces comparées via des coefficients de championnat estimés (moins fiable). SK Brann : repos 4 j | prochains : Aalesund (Norwegian Eliteserien, 3 j), KAA Gent (Conference League, 7 j)  ||  Braga : 4e/18 (20 pts en 12 m.) | repos 5 j | prochains : Benfica (Liga Portugal, 4 j), Egnatia (Conference League, 7 j), Académico de Viseu (Liga Portugal, 12 j)",
    "day": "2026-12-10",
    "kickoff": "2026-12-10T17:45Z",
@@ -3580,14 +3580,14 @@
    "home": "Sint-Truidense",
    "away": "Ajax Amsterdam",
    "status": "today",
-   "conf": 63,
+   "conf": 64,
    "victoire": "Victoire Ajax Amsterdam",
    "score_exact": "1-2 (9%) · 1-3 (8%)",
    "double_chance": "12 82%",
    "corner": "N/D",
    "over": "Over 2.5 75%",
    "btts": "BTTS OUI 69%",
-   "analyse": "2026-12-10 | Buts attendus Sint-Truidense 1.4 - Ajax Amsterdam 2.6 | 1/N/2 : 19/18/63% | base sur 11 et 13 matchs joues | modele Poisson, aucun aleatoire",
+   "analyse": "2026-12-10 | Buts attendus Sint-Truidense 1.4 - Ajax Amsterdam 2.6 | 1/N/2 : 19/18/64% | base sur 11 et 13 matchs joues | modele Poisson, aucun aleatoire",
    "contexte": "⚠️ Coupe d'Europe : forces comparées via des coefficients de championnat estimés (moins fiable). Sint-Truidense : 12e/18 (11 pts en 11 m.) | repos 11 j | prochains : KAA Gent (Pro League, 3 j), FC Lugano (Conference League, 7 j), KV Kortrijk (Pro League, 10 j)  ||  Ajax Amsterdam : 2e/18 (28 pts en 13 m.) | repos 4 j | prochains : SC Cambuur (Eredivisie, 3 j), Getafe (Conference League, 7 j), Go Ahead Eagles (Eredivisie, 10 j)",
    "day": "2026-12-10",
    "kickoff": "2026-12-10T20:00Z",
@@ -3598,14 +3598,14 @@
    "home": "F.C. København",
    "away": "FC Lugano",
    "status": "today",
-   "conf": 68,
+   "conf": 67,
    "victoire": "Victoire F.C. København",
    "score_exact": "3-0 (8%) · 4-0 (4%)",
    "double_chance": "1X 87%",
    "corner": "N/D",
-   "over": "Over 2.5 57%",
+   "over": "Over 2.5 56%",
    "btts": "BTTS NON 51%",
-   "analyse": "2026-12-10 | Buts attendus F.C. København 2.1 - FC Lugano 0.8 | 1/N/2 : 68/19/13% | base sur 13 et 0 matchs joues | modele Poisson, aucun aleatoire",
+   "analyse": "2026-12-10 | Buts attendus F.C. København 2.1 - FC Lugano 0.8 | 1/N/2 : 67/19/13% | base sur 13 et 0 matchs joues | modele Poisson, aucun aleatoire",
    "contexte": "⚠️ Coupe d'Europe : forces comparées via des coefficients de championnat estimés (moins fiable). ⚠️ Peu ou pas de données pour : FC Lugano (estimation neutre, très incertaine). F.C. København : 2e/12 (25 pts en 13 m.) | repos 4 j | prochains : Universitatea Craiova (Conference League, 7 j)  ||  FC Lugano : repos 14 j | prochains : Sint-Truidense (Conference League, 7 j)",
    "day": "2026-12-10",
    "kickoff": "2026-12-10T17:45Z",
@@ -3616,14 +3616,14 @@
    "home": "Getafe",
    "away": "Inter D'Escaldes",
    "status": "today",
-   "conf": 53,
+   "conf": 52,
    "victoire": "Victoire Getafe",
    "score_exact": "1-0 (13%) · 2-0 (10%)",
    "double_chance": "1X 78%",
    "corner": "N/D",
    "over": "Under 2.5 55%",
    "btts": "BTTS NON 53%",
-   "analyse": "2026-12-10 | Buts attendus Getafe 1.6 - Inter D'Escaldes 0.9 | 1/N/2 : 53/25/22% | base sur 13 et 0 matchs joues | modele Poisson, aucun aleatoire",
+   "analyse": "2026-12-10 | Buts attendus Getafe 1.6 - Inter D'Escaldes 0.9 | 1/N/2 : 52/25/22% | base sur 13 et 0 matchs joues | modele Poisson, aucun aleatoire",
    "contexte": "⚠️ Coupe d'Europe : forces comparées via des coefficients de championnat estimés (moins fiable). ⚠️ Peu ou pas de données pour : Inter D'Escaldes (estimation neutre, très incertaine). Getafe : 19e/20 (10 pts en 13 m.) | repos 4 j | prochains : Real Sociedad (La Liga, 3 j), Ajax Amsterdam (Conference League, 7 j), Levante (La Liga, 10 j)  ||  Inter D'Escaldes : repos 14 j | prochains : AGF (Conference League, 7 j)",
    "day": "2026-12-10",
    "kickoff": "2026-12-10T17:45Z",
