@@ -1,10 +1,10 @@
 {
- "date": "2026-12-09 20:45 UTC",
+ "date": "2026-12-09 20:53 UTC",
  "version": "V17",
- "ts": "2026-12-09T20:45:10.479865+00:00",
+ "ts": "2026-12-09T20:53:32.706586+00:00",
  "stats": {
-  "n": 726,
-  "n_avant": 438,
+  "n": 728,
+  "n_avant": 440,
   "dc": 76,
   "over": 56,
   "btts": 56,
@@ -12,7 +12,7 @@
   "1x2": 54,
   "n_fav": 345,
   "serre": 75,
-  "n_serre": 381,
+  "n_serre": 383,
   "base_dom": 46,
   "n_euro": 22,
   "dc_euro": 64,
@@ -25,7 +25,7 @@
  },
  "diag": [
   "Compétitions suivies : 91 dont 15 découvertes automatiquement",
-  "Matchs trouvés aujourd'hui par compétition : uefa.champions 7, eng.2 4, ita.2 4, esp.2 3, esp.w.1 1, fifa.friendly 1",
+  "Matchs trouvés aujourd'hui par compétition : uefa.champions 7, eng.2 4, esp.2 3, ita.2 2, esp.w.1 1, fifa.friendly 1",
   "Matchs ignorés car illisibles : 0",
   "Matchs sans données masqués (remplacés par d'autres) : 38",
   "Matchs africains affichés (à venir / live) : 0",
@@ -2744,8 +2744,8 @@
    "day": "2026-12-09",
    "kickoff": "2026-12-09T20:00Z",
    "prio": 0,
-   "live_score": "2-3",
-   "minute": "44'"
+   "live_score": "2-4",
+   "minute": "HT"
   },
   {
    "league": "Ligue des champions",
@@ -2764,8 +2764,8 @@
    "day": "2026-12-09",
    "kickoff": "2026-12-09T20:00Z",
    "prio": 0,
-   "live_score": "0-0",
-   "minute": "43'"
+   "live_score": "0-1",
+   "minute": "HT"
   },
   {
    "league": "Ligue des champions",
@@ -2785,7 +2785,7 @@
    "kickoff": "2026-12-09T20:00Z",
    "prio": 0,
    "live_score": "0-1",
-   "minute": "45'"
+   "minute": "HT"
   },
   {
    "league": "Ligue des champions",
@@ -2805,7 +2805,7 @@
    "kickoff": "2026-12-09T20:00Z",
    "prio": 0,
    "live_score": "2-0",
-   "minute": "44'"
+   "minute": "HT"
   },
   {
    "league": "Ligue des champions",
@@ -2825,7 +2825,7 @@
    "kickoff": "2026-12-09T20:00Z",
    "prio": 0,
    "live_score": "0-0",
-   "minute": "43'"
+   "minute": "HT"
   },
   {
    "league": "Ligue des champions",
@@ -2845,7 +2845,7 @@
    "kickoff": "2026-12-09T20:00Z",
    "prio": 0,
    "live_score": "0-1",
-   "minute": "44'"
+   "minute": "HT"
   },
   {
    "league": "Ligue des champions",
@@ -2865,7 +2865,7 @@
    "kickoff": "2026-12-09T20:00Z",
    "prio": 0,
    "live_score": "0-1",
-   "minute": "45'"
+   "minute": "HT"
   },
   {
    "league": "Championship",
@@ -2885,7 +2885,7 @@
    "kickoff": "2026-12-09T19:45Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "HT"
+   "minute": "52'"
   },
   {
    "league": "Championship",
@@ -2905,7 +2905,7 @@
    "kickoff": "2026-12-09T19:45Z",
    "prio": 9,
    "live_score": "2-0",
-   "minute": "HT"
+   "minute": "50'"
   },
   {
    "league": "Championship",
@@ -2925,7 +2925,7 @@
    "kickoff": "2026-12-09T19:45Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "HT"
+   "minute": "49'"
   },
   {
    "league": "Championship",
@@ -2945,7 +2945,7 @@
    "kickoff": "2026-12-09T20:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "44'"
+   "minute": "HT"
   },
   {
    "league": "La Liga 2",
@@ -2965,7 +2965,7 @@
    "kickoff": "2026-12-09T20:00Z",
    "prio": 9,
    "live_score": "2-0",
-   "minute": "44'"
+   "minute": "HT"
   },
   {
    "league": "La Liga 2",
@@ -2985,7 +2985,7 @@
    "kickoff": "2026-12-09T20:00Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "44'"
+   "minute": "HT"
   },
   {
    "league": "La Liga 2",
@@ -3005,7 +3005,7 @@
    "kickoff": "2026-12-09T20:00Z",
    "prio": 9,
    "live_score": "0-1",
-   "minute": "45'"
+   "minute": "HT"
   },
   {
    "league": "Serie B",
@@ -3024,48 +3024,8 @@
    "day": "2026-12-09",
    "kickoff": "2026-12-09T19:00Z",
    "prio": 9,
-   "live_score": "1-1",
-   "minute": "84'"
-  },
-  {
-   "league": "Serie B",
-   "home": "Catanzaro",
-   "away": "Virtus Entella",
-   "status": "live",
-   "conf": 74,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "2-1 (9%) · 1-2 (7%)",
-   "double_chance": "12 74%",
-   "corner": "N/D",
-   "over": "Under 2.5 52%",
-   "btts": "BTTS OUI 52%",
-   "analyse": "2026-12-09 | Buts attendus Catanzaro 1.5 - Virtus Entella 1.1 | 1/N/2 : 46/26/28% | base sur 14 et 14 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (2 confrontations) : Catanzaro 2V · 0N · Virtus Entella 0V (scores : 3-2, 3-1) - trop peu pour influer  ||  Catanzaro : 15e/20 (16 pts en 14 m.) | repos 3 j | prochains : Modena (Serie B, 4 j), Arezzo (Serie B, 11 j)  ||  Virtus Entella : 16e/20 (14 pts en 14 m.) | repos 3 j | prochains : Arezzo (Serie B, 4 j), Palermo (Serie B, 11 j)",
-   "day": "2026-12-09",
-   "kickoff": "2026-12-09T19:00Z",
-   "prio": 9,
-   "live_score": "3-1",
-   "minute": "89'"
-  },
-  {
-   "league": "Serie B",
-   "home": "Empoli",
-   "away": "Sudtirol",
-   "status": "live",
-   "conf": 73,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "1-2 (9%) · 2-1 (8%)",
-   "double_chance": "12 73%",
-   "corner": "N/D",
-   "over": "Under 2.5 53%",
-   "btts": "BTTS OUI 52%",
-   "analyse": "2026-12-09 | Buts attendus Empoli 1.2 - Sudtirol 1.4 | 1/N/2 : 33/27/41% | base sur 14 et 14 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (2 confrontations) : Empoli 1V · 0N · Sudtirol 1V (scores : 2-1, 0-1) - trop peu pour influer  ||  Empoli : 20e/20 (8 pts en 14 m.) | repos 3 j | prochains : US Avellino (Serie B, 4 j), Sampdoria (Serie B, 10 j)  ||  Sudtirol : 14e/20 (16 pts en 14 m.) | repos 3 j | prochains : Hellas Verona (Serie B, 4 j), Vicenza (Serie B, 10 j)",
-   "day": "2026-12-09",
-   "kickoff": "2026-12-09T19:00Z",
-   "prio": 9,
-   "live_score": "0-2",
-   "minute": "88'"
+   "live_score": "2-1",
+   "minute": "90'+2'"
   },
   {
    "league": "Serie B",
@@ -3084,8 +3044,8 @@
    "day": "2026-12-09",
    "kickoff": "2026-12-09T19:00Z",
    "prio": 9,
-   "live_score": "2-1",
-   "minute": "87'"
+   "live_score": "2-2",
+   "minute": "90'+5'"
   },
   {
    "league": "Liga F (F)",
@@ -3105,7 +3065,7 @@
    "kickoff": "2026-12-09T19:00Z",
    "prio": 11,
    "live_score": "1-0",
-   "minute": "90'"
+   "minute": "90'+8'"
   },
   {
    "league": "English EFL Trophy",
@@ -3124,8 +3084,8 @@
    "day": "2026-12-09",
    "kickoff": "2026-12-09T19:00Z",
    "prio": 13,
-   "live_score": "2-3",
-   "minute": "87'"
+   "live_score": "3-3",
+   "minute": "90'+5'"
   },
   {
    "league": "Matchs amicaux internationaux",
@@ -3869,6 +3829,46 @@
   },
   {
    "league": "Serie B",
+   "home": "Catanzaro",
+   "away": "Virtus Entella",
+   "status": "finished",
+   "conf": 74,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "2-1 (9%) · 1-2 (7%)",
+   "double_chance": "12 74%",
+   "corner": "N/D",
+   "over": "Under 2.5 52%",
+   "btts": "BTTS OUI 52%",
+   "analyse": "Resultat 3-1 | 1X2 OK | DC OK | O/U RATE | BTTS OK | Score RATE | pronostic fige avant match",
+   "contexte": "Face-à-face (2 confrontations) : Catanzaro 2V · 0N · Virtus Entella 0V (scores : 3-2, 3-1) - trop peu pour influer  ||  Catanzaro : 15e/20 (16 pts en 14 m.) | repos 3 j | prochains : Modena (Serie B, 4 j), Arezzo (Serie B, 11 j)  ||  Virtus Entella : 16e/20 (14 pts en 14 m.) | repos 3 j | prochains : Arezzo (Serie B, 4 j), Palermo (Serie B, 11 j)",
+   "day": "2026-12-09",
+   "kickoff": "2026-12-09T19:00Z",
+   "prio": 9,
+   "live_score": "3-1",
+   "minute": "FT"
+  },
+  {
+   "league": "Serie B",
+   "home": "Empoli",
+   "away": "Sudtirol",
+   "status": "finished",
+   "conf": 73,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "1-2 (9%) · 2-1 (8%)",
+   "double_chance": "12 73%",
+   "corner": "N/D",
+   "over": "Under 2.5 53%",
+   "btts": "BTTS OUI 52%",
+   "analyse": "Resultat 0-2 | 1X2 OK | DC OK | O/U OK | BTTS RATE | Score RATE | pronostic fige avant match",
+   "contexte": "Face-à-face (2 confrontations) : Empoli 1V · 0N · Sudtirol 1V (scores : 2-1, 0-1) - trop peu pour influer  ||  Empoli : 20e/20 (8 pts en 14 m.) | repos 3 j | prochains : US Avellino (Serie B, 4 j), Sampdoria (Serie B, 10 j)  ||  Sudtirol : 14e/20 (16 pts en 14 m.) | repos 3 j | prochains : Hellas Verona (Serie B, 4 j), Vicenza (Serie B, 10 j)",
+   "day": "2026-12-09",
+   "kickoff": "2026-12-09T19:00Z",
+   "prio": 9,
+   "live_score": "0-2",
+   "minute": "FT"
+  },
+  {
+   "league": "Serie B",
    "home": "Hellas Verona",
    "away": "US Avellino",
    "status": "finished",
@@ -4605,46 +4605,6 @@
    "kickoff": "2026-12-08T19:00Z",
    "prio": 13,
    "live_score": "1-0",
-   "minute": "FT"
-  },
-  {
-   "league": "English EFL Trophy",
-   "home": "Chesterfield",
-   "away": "Oldham Athletic",
-   "status": "finished",
-   "conf": 71,
-   "victoire": "Victoire Chesterfield",
-   "score_exact": "2-1 (9%) · 3-1 (8%)",
-   "double_chance": "1X 87%",
-   "corner": "N/D",
-   "over": "Over 2.5 72%",
-   "btts": "BTTS OUI 61%",
-   "analyse": "Resultat 0-1 | 1X2 RATE | DC RATE | O/U RATE | BTTS RATE | Score RATE | pronostic fige avant match",
-   "contexte": "Chesterfield : 2e/24 (28 pts en 16 m.) | enjeu fort (proche d'une zone cle) | repos 3 j | prochains : Grimsby Town (League Two, 4 j), Accrington Stanley (League Two, 11 j)  ||  Oldham Athletic : 24e/24 (14 pts en 16 m.) | enjeu fort (proche d'une zone cle) | repos 3 j | prochains : Gillingham (League Two, 4 j), Newport County (League Two, 11 j)",
-   "day": "2026-12-08",
-   "kickoff": "2026-12-08T19:00Z",
-   "prio": 13,
-   "live_score": "0-1",
-   "minute": "FT"
-  },
-  {
-   "league": "English EFL Trophy",
-   "home": "Huddersfield Town",
-   "away": "Newcastle United U21",
-   "status": "finished",
-   "conf": 72,
-   "victoire": "Victoire Huddersfield Town",
-   "score_exact": "2-1 (9%) · 3-1 (8%)",
-   "double_chance": "1X 88%",
-   "corner": "N/D",
-   "over": "Over 2.5 69%",
-   "btts": "BTTS OUI 58%",
-   "analyse": "Resultat 3-0 | 1X2 OK | DC OK | O/U OK | BTTS RATE | Score RATE | pronostic fige avant match",
-   "contexte": "⚠️ Peu ou pas de données pour : Newcastle United U21 (estimation neutre, très incertaine). Huddersfield Town : 2e/24 (31 pts en 15 m.) | repos 7 j | prochains : Leyton Orient (League One, 4 j), Barnsley (League One, 11 j)  ||  Newcastle United U21",
-   "day": "2026-12-08",
-   "kickoff": "2026-12-08T19:00Z",
-   "prio": 13,
-   "live_score": "3-0",
    "minute": "FT"
   }
  ]
