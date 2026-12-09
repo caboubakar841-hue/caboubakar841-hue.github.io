@@ -1,40 +1,40 @@
 {
- "date": "2026-12-09 21:35 UTC",
+ "date": "2026-12-09 21:43 UTC",
  "version": "V17",
- "ts": "2026-12-09T21:35:28.632455+00:00",
+ "ts": "2026-12-09T21:43:47.705493+00:00",
  "stats": {
-  "n": 733,
-  "n_avant": 445,
+  "n": 735,
+  "n_avant": 447,
   "dc": 76,
   "over": 56,
-  "btts": 56,
+  "btts": 57,
   "score": 18,
   "1x2": 53,
-  "n_fav": 348,
+  "n_fav": 349,
   "serre": 75,
-  "n_serre": 385,
+  "n_serre": 386,
   "base_dom": 46,
   "n_euro": 22,
   "dc_euro": 64,
-  "n_ctx": 305,
-  "brier_ctx": 0.618,
-  "brier_base": 0.617,
-  "n_h2h": 266,
+  "n_ctx": 307,
+  "brier_ctx": 0.619,
+  "brier_base": 0.618,
+  "n_h2h": 267,
   "brier_h2h": 0.615,
   "brier_noh2h": 0.614
  },
  "diag": [
   "Compétitions suivies : 91 dont 15 découvertes automatiquement",
-  "Matchs trouvés aujourd'hui par compétition : uefa.champions 7, eng.2 3, esp.2 3, fifa.friendly 1",
+  "Matchs trouvés aujourd'hui par compétition : uefa.champions 7, esp.2 3, eng.2 1, fifa.friendly 1",
   "Matchs ignorés car illisibles : 0",
   "Matchs sans données masqués (remplacés par d'autres) : 38",
   "Matchs africains affichés (à venir / live) : 0",
-  "Matchs ajoutés par le filet « tous les matchs ESPN » : 28",
+  "Matchs ajoutés par le filet « tous les matchs ESPN » : 25",
   "Cartes à venir affichées : 40 (jours : 2026-12-09, 2026-12-10, 2026-12-11)",
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:775~e:401915290\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 4 s"
+  "Durée du run : 8 s"
  ],
  "tickets": [
   {
@@ -78,8 +78,8 @@
        "pick": "Double chance 12 (pas de nul)",
        "code": "12",
        "p": 75,
-       "ok": null,
-       "score": null
+       "ok": true,
+       "score": "0-1"
       },
       {
        "id": "401930676",
@@ -100,8 +100,8 @@
        "pick": "Double chance 12 (pas de nul)",
        "code": "12",
        "p": 73,
-       "ok": null,
-       "score": null
+       "ok": true,
+       "score": "2-0"
       },
       {
        "id": "401882849",
@@ -2745,7 +2745,7 @@
    "kickoff": "2026-12-09T20:00Z",
    "prio": 0,
    "live_score": "2-4",
-   "minute": "74'"
+   "minute": "83'"
   },
   {
    "league": "Ligue des champions",
@@ -2765,7 +2765,7 @@
    "kickoff": "2026-12-09T20:00Z",
    "prio": 0,
    "live_score": "1-1",
-   "minute": "73'"
+   "minute": "82'"
   },
   {
    "league": "Ligue des champions",
@@ -2784,8 +2784,8 @@
    "day": "2026-12-09",
    "kickoff": "2026-12-09T20:00Z",
    "prio": 0,
-   "live_score": "1-2",
-   "minute": "77'"
+   "live_score": "2-2",
+   "minute": "86'"
   },
   {
    "league": "Ligue des champions",
@@ -2805,7 +2805,7 @@
    "kickoff": "2026-12-09T20:00Z",
    "prio": 0,
    "live_score": "4-0",
-   "minute": "77'"
+   "minute": "85'"
   },
   {
    "league": "Ligue des champions",
@@ -2824,8 +2824,8 @@
    "day": "2026-12-09",
    "kickoff": "2026-12-09T20:00Z",
    "prio": 0,
-   "live_score": "1-0",
-   "minute": "77'"
+   "live_score": "1-1",
+   "minute": "85'"
   },
   {
    "league": "Ligue des champions",
@@ -2845,7 +2845,7 @@
    "kickoff": "2026-12-09T20:00Z",
    "prio": 0,
    "live_score": "0-1",
-   "minute": "75'"
+   "minute": "83'"
   },
   {
    "league": "Ligue des champions",
@@ -2865,47 +2865,7 @@
    "kickoff": "2026-12-09T20:00Z",
    "prio": 0,
    "live_score": "0-1",
-   "minute": "79'"
-  },
-  {
-   "league": "Championship",
-   "home": "Lincoln City",
-   "away": "Stoke City",
-   "status": "live",
-   "conf": 51,
-   "victoire": "Victoire Stoke City",
-   "score_exact": "0-1 (15%) · 0-2 (11%)",
-   "double_chance": "X2 78%",
-   "corner": "N/D",
-   "over": "Under 2.5 61%",
-   "btts": "BTTS NON 57%",
-   "analyse": "2026-12-09 | Buts attendus Lincoln City 0.8 - Stoke City 1.4 | 1/N/2 : 22/27/51% | base sur 17 et 17 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Lincoln City : 20e/24 (16 pts en 17 m.) | enjeu fort (proche d'une zone cle) | repos 4 j | prochains : Norwich City (Championship, 4 j), Derby County (Championship, 10 j)  ||  Stoke City : 1e/24 (38 pts en 17 m.) | repos 4 j | prochains : West Bromwich Albion (Championship, 3 j), Burnley (Championship, 10 j)",
-   "day": "2026-12-09",
-   "kickoff": "2026-12-09T19:45Z",
-   "prio": 9,
-   "live_score": "2-0",
-   "minute": "90'+2'"
-  },
-  {
-   "league": "Championship",
-   "home": "Preston North End",
-   "away": "Portsmouth",
-   "status": "live",
-   "conf": 75,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "0-1 (14%) · 1-0 (14%)",
-   "double_chance": "12 75%",
-   "corner": "N/D",
-   "over": "Under 2.5 64%",
-   "btts": "BTTS NON 59%",
-   "analyse": "2026-12-09 | Buts attendus Preston North End 1.0 - Portsmouth 1.1 | 1/N/2 : 37/25/38% | base sur 17 et 17 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (4 confrontations) : Preston North End 2V · 0N · Portsmouth 2V (scores : 1-3, 2-1, 0-1)  ||  Preston North End : 22e/24 (14 pts en 17 m.) | enjeu fort (proche d'une zone cle) | repos 3 j | prochains : Middlesbrough (Championship, 3 j), Swansea City (Championship, 10 j)  ||  Portsmouth : 14e/24 (23 pts en 17 m.) | repos 4 j | prochains : Birmingham City (Championship, 3 j), Middlesbrough (Championship, 10 j)",
-   "day": "2026-12-09",
-   "kickoff": "2026-12-09T19:45Z",
-   "prio": 9,
-   "live_score": "0-1",
-   "minute": "90'+2'"
+   "minute": "87'"
   },
   {
    "league": "Championship",
@@ -2925,7 +2885,7 @@
    "kickoff": "2026-12-09T20:00Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "76'"
+   "minute": "85'"
   },
   {
    "league": "La Liga 2",
@@ -2945,7 +2905,7 @@
    "kickoff": "2026-12-09T20:00Z",
    "prio": 9,
    "live_score": "2-0",
-   "minute": "72'"
+   "minute": "80'"
   },
   {
    "league": "La Liga 2",
@@ -2965,7 +2925,7 @@
    "kickoff": "2026-12-09T20:00Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "75'"
+   "minute": "84'"
   },
   {
    "league": "La Liga 2",
@@ -2985,7 +2945,7 @@
    "kickoff": "2026-12-09T20:00Z",
    "prio": 9,
    "live_score": "0-1",
-   "minute": "78'"
+   "minute": "86'"
   },
   {
    "league": "Matchs amicaux internationaux",
@@ -3728,6 +3688,46 @@
    "minute": "FT"
   },
   {
+   "league": "Championship",
+   "home": "Lincoln City",
+   "away": "Stoke City",
+   "status": "finished",
+   "conf": 51,
+   "victoire": "Victoire Stoke City",
+   "score_exact": "0-1 (15%) · 0-2 (11%)",
+   "double_chance": "X2 78%",
+   "corner": "N/D",
+   "over": "Under 2.5 61%",
+   "btts": "BTTS NON 57%",
+   "analyse": "Resultat 2-0 | 1X2 RATE | DC RATE | O/U OK | BTTS OK | Score RATE | pronostic fige avant match",
+   "contexte": "Lincoln City : 20e/24 (16 pts en 17 m.) | enjeu fort (proche d'une zone cle) | repos 4 j | prochains : Norwich City (Championship, 4 j), Derby County (Championship, 10 j)  ||  Stoke City : 1e/24 (38 pts en 17 m.) | repos 4 j | prochains : West Bromwich Albion (Championship, 3 j), Burnley (Championship, 10 j)",
+   "day": "2026-12-09",
+   "kickoff": "2026-12-09T19:45Z",
+   "prio": 9,
+   "live_score": "2-0",
+   "minute": "FT"
+  },
+  {
+   "league": "Championship",
+   "home": "Preston North End",
+   "away": "Portsmouth",
+   "status": "finished",
+   "conf": 75,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "0-1 (14%) · 1-0 (14%)",
+   "double_chance": "12 75%",
+   "corner": "N/D",
+   "over": "Under 2.5 64%",
+   "btts": "BTTS NON 59%",
+   "analyse": "Resultat 0-1 | 1X2 OK | DC OK | O/U OK | BTTS OK | Score OK | pronostic fige avant match",
+   "contexte": "Face-à-face (4 confrontations) : Preston North End 2V · 0N · Portsmouth 2V (scores : 1-3, 2-1, 0-1)  ||  Preston North End : 22e/24 (14 pts en 17 m.) | enjeu fort (proche d'une zone cle) | repos 3 j | prochains : Middlesbrough (Championship, 3 j), Swansea City (Championship, 10 j)  ||  Portsmouth : 14e/24 (23 pts en 17 m.) | repos 4 j | prochains : Birmingham City (Championship, 3 j), Middlesbrough (Championship, 10 j)",
+   "day": "2026-12-09",
+   "kickoff": "2026-12-09T19:45Z",
+   "prio": 9,
+   "live_score": "0-1",
+   "minute": "FT"
+  },
+  {
    "league": "La Liga",
    "home": "Rayo Vallecano",
    "away": "Athletic Club",
@@ -4465,46 +4465,6 @@
    "kickoff": "2026-12-08T19:45Z",
    "prio": 9,
    "live_score": "2-2",
-   "minute": "FT"
-  },
-  {
-   "league": "Championship",
-   "home": "Queens Park Rangers",
-   "away": "Wolverhampton Wanderers",
-   "status": "finished",
-   "conf": 73,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "0-1 (11%) · 1-0 (11%)",
-   "double_chance": "12 73%",
-   "corner": "N/D",
-   "over": "Under 2.5 56%",
-   "btts": "BTTS NON 50%",
-   "analyse": "Resultat 0-1 | 1X2 OK | DC OK | O/U OK | BTTS OK | Score OK | pronostic fige avant match",
-   "contexte": "Queens Park Rangers : 11e/24 (25 pts en 17 m.) | repos 3 j | prochains : Watford (Championship, 4 j), Wrexham (Championship, 11 j)  ||  Wolverhampton Wanderers : 2e/24 (34 pts en 17 m.) | enjeu fort (proche d'une zone cle) | repos 3 j | prochains : Millwall (Championship, 4 j), Norwich City (Championship, 11 j)",
-   "day": "2026-12-08",
-   "kickoff": "2026-12-08T19:45Z",
-   "prio": 9,
-   "live_score": "0-1",
-   "minute": "FT"
-  },
-  {
-   "league": "Championship",
-   "home": "Swansea City",
-   "away": "Bolton Wanderers",
-   "status": "finished",
-   "conf": 66,
-   "victoire": "Victoire Swansea City",
-   "score_exact": "2-1 (9%) · 3-1 (8%)",
-   "double_chance": "1X 83%",
-   "corner": "N/D",
-   "over": "Over 2.5 74%",
-   "btts": "BTTS OUI 67%",
-   "analyse": "Resultat 1-2 | 1X2 RATE | DC RATE | O/U OK | BTTS OK | Score RATE | pronostic fige avant match",
-   "contexte": "Swansea City : 7e/24 (29 pts en 17 m.) | enjeu fort (proche d'une zone cle) | repos 3 j | prochains : Charlton Athletic (Championship, 4 j), Preston North End (Championship, 11 j)  ||  Bolton Wanderers : 15e/24 (20 pts en 17 m.) | repos 3 j | prochains : Wrexham (Championship, 3 j), Watford (Championship, 11 j)",
-   "day": "2026-12-08",
-   "kickoff": "2026-12-08T19:45Z",
-   "prio": 9,
-   "live_score": "1-2",
    "minute": "FT"
   }
  ]
