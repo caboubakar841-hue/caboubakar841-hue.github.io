@@ -1,7 +1,7 @@
 {
- "date": "2026-12-10 14:44 UTC",
+ "date": "2026-12-10 14:53 UTC",
  "version": "V17",
- "ts": "2026-12-10T14:44:52.887141+00:00",
+ "ts": "2026-12-10T14:53:12.431363+00:00",
  "stats": {
   "n": 705,
   "n_avant": 339,
@@ -27,14 +27,14 @@
   "Compétitions suivies : 91 dont 15 découvertes automatiquement",
   "Matchs trouvés aujourd'hui par compétition : uefa.europa 18, uefa.europa.conf 18, eng.3 1, gua.1 1, ind.1 1",
   "Matchs ignorés car illisibles : 0",
-  "Matchs sans données masqués (remplacés par d'autres) : 25",
+  "Matchs sans données masqués (remplacés par d'autres) : 39",
   "Matchs africains affichés (à venir / live) : 0",
-  "Matchs ajoutés par le filet « tous les matchs ESPN » : 25",
+  "Matchs ajoutés par le filet « tous les matchs ESPN » : 40",
   "Cartes à venir affichées : 40 (jours : 2026-12-10, 2026-12-11, 2026-12-12)",
-  "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:740~e:401882773\"}",
+  "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:775~e:401915283\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 4 s"
+  "Durée du run : 7 s"
  ],
  "tickets": [
   {
@@ -2745,7 +2745,7 @@
    "kickoff": "2026-12-10T14:00Z",
    "prio": 9,
    "live_score": "2-0",
-   "minute": "44'"
+   "minute": "HT"
   },
   {
    "league": "Ligue Europa",
@@ -3324,6 +3324,42 @@
    "prio": 9
   },
   {
+   "league": "Copa Chile",
+   "home": "Colo Colo",
+   "away": "O'Higgins",
+   "status": "today",
+   "conf": 63,
+   "victoire": "Victoire Colo Colo",
+   "score_exact": "2-1 (9%) · 3-1 (7%)",
+   "double_chance": "12 82%",
+   "corner": "N/D",
+   "over": "Over 2.5 77%",
+   "btts": "BTTS OUI 71%",
+   "analyse": "2026-12-10 | Buts attendus Colo Colo 2.6 - O'Higgins 1.4 | 1/N/2 : 63/18/20% | base sur 10 et 10 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Colo Colo : repos 4 j  ||  O'Higgins : repos 4 j",
+   "day": "2026-12-10",
+   "kickoff": "2026-12-10T21:00Z",
+   "prio": 13
+  },
+  {
+   "league": "Copa Chile",
+   "home": "Universidad de Chile",
+   "away": "Coquimbo Unido",
+   "status": "today",
+   "conf": 70,
+   "victoire": "Victoire Universidad de Chile",
+   "score_exact": "2-1 (8%) · 3-1 (8%)",
+   "double_chance": "1X 85%",
+   "corner": "N/D",
+   "over": "Over 2.5 81%",
+   "btts": "BTTS OUI 71%",
+   "analyse": "2026-12-10 | Buts attendus Universidad de Chile 3.0 - Coquimbo Unido 1.4 | 1/N/2 : 70/15/15% | base sur 10 et 11 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Universidad de Chile : repos 4 j  ||  Coquimbo Unido : repos 4 j",
+   "day": "2026-12-10",
+   "kickoff": "2026-12-10T21:00Z",
+   "prio": 13
+  },
+  {
    "league": "Bundesliga",
    "home": "Hamburg SV",
    "away": "Schalke 04",
@@ -3429,42 +3465,6 @@
    "contexte": "Face-à-face (7 confrontations) : 1. FC Magdeburg 3V · 1N · 1. FC Nürnberg 3V (scores : 0-1 x2, 2-1, 2-2)  ||  1. FC Magdeburg : 2e/18 (26 pts en 12 m.) | repos 5 j | prochains : VfL Bochum (2. Bundesliga, 8 j)  ||  1. FC Nürnberg : 6e/18 (18 pts en 12 m.) | repos 6 j | prochains : VfL Osnabruck (2. Bundesliga, 7 j)",
    "day": "2026-12-11",
    "kickoff": "2026-12-11T17:30Z",
-   "prio": 9
-  },
-  {
-   "league": "2. Bundesliga",
-   "home": "Arminia Bielefeld",
-   "away": "Kaiserslautern",
-   "status": "today",
-   "conf": 73,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "1-0 (12%) · 0-1 (10%)",
-   "double_chance": "12 73%",
-   "corner": "N/D",
-   "over": "Under 2.5 56%",
-   "btts": "BTTS NON 52%",
-   "analyse": "2026-12-11 | Buts attendus Arminia Bielefeld 1.4 - Kaiserslautern 1.0 | 1/N/2 : 42/27/31% | base sur 12 et 12 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (4 confrontations) : Arminia Bielefeld 1V · 1N · Kaiserslautern 2V (scores : 2-3, 2-1, 0-0)  ||  Arminia Bielefeld : 9e/18 (16 pts en 12 m.) | repos 7 j | prochains : VfL Wolfsburg (2. Bundesliga, 8 j)  ||  Kaiserslautern : 3e/18 (23 pts en 12 m.) | repos 6 j | prochains : Hannover 96 (2. Bundesliga, 9 j)",
-   "day": "2026-12-11",
-   "kickoff": "2026-12-11T17:30Z",
-   "prio": 9
-  },
-  {
-   "league": "Bundesliga (AUT)",
-   "home": "Austria Lustenau",
-   "away": "TSV Hartberg",
-   "status": "today",
-   "conf": 79,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "1-2 (7%) · 2-1 (6%)",
-   "double_chance": "12 79%",
-   "corner": "N/D",
-   "over": "Over 2.5 76%",
-   "btts": "BTTS OUI 74%",
-   "analyse": "2026-12-11 | Buts attendus Austria Lustenau 1.6 - TSV Hartberg 2.5 | 1/N/2 : 29/21/50% | base sur 11 et 11 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (7 confrontations) : Austria Lustenau 3V · 2N · TSV Hartberg 2V (scores : 4-1, 1-1, 1-0)  ||  Austria Lustenau : 11e/12 (9 pts en 11 m.) | repos 5 j  ||  TSV Hartberg : 5e/12 (18 pts en 11 m.) | repos 6 j",
-   "day": "2026-12-11",
-   "kickoff": "2026-12-11T18:30Z",
    "prio": 9
   },
   {
@@ -4003,7 +4003,7 @@
    "contexte": "Plymouth Argyle : 8e/24 (24 pts en 16 m.) | enjeu fort (proche d'une zone cle) | repos 3 j | prochains : Notts County (League One, 3 j), Mansfield Town (League One, 10 j)  ||  Peterborough United : 21e/24 (11 pts en 15 m.) | enjeu fort (proche d'une zone cle) | repos 4 j | prochains : Barnsley (League One, 3 j), Notts County (League One, 6 j), Wigan Athletic (League One, 10 j)",
    "day": "2026-12-09",
    "kickoff": "2026-12-09T19:00Z",
-   "prio": 9,
+   "prio": 13,
    "live_score": "3-3",
    "minute": "FT"
   },
