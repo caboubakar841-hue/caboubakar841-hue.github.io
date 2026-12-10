@@ -1,7 +1,7 @@
 {
- "date": "2026-12-10 13:20 UTC",
+ "date": "2026-12-10 13:29 UTC",
  "version": "V17",
- "ts": "2026-12-10T13:20:58.313215+00:00",
+ "ts": "2026-12-10T13:29:24.396664+00:00",
  "stats": {
   "n": 705,
   "n_avant": 339,
@@ -25,7 +25,7 @@
  },
  "diag": [
   "Compétitions suivies : 91 dont 15 découvertes automatiquement",
-  "Matchs trouvés aujourd'hui par compétition : uefa.europa 18, uefa.europa.conf 18, ind.1 2, eng.3 1, gua.1 1",
+  "Matchs trouvés aujourd'hui par compétition : uefa.europa 18, uefa.europa.conf 18, eng.3 1, gua.1 1, ind.1 1",
   "Matchs ignorés car illisibles : 0",
   "Matchs sans données masqués (remplacés par d'autres) : 39",
   "Matchs africains affichés (à venir / live) : 0",
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:775~e:401915283\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 6 s"
+  "Durée du run : 4 s"
  ],
  "tickets": [
   {
@@ -2728,26 +2728,6 @@
  ],
  "matches": [
   {
-   "league": "Indian Super League",
-   "home": "Kerala Blasters FC",
-   "away": "Sporting Club Delhi",
-   "status": "live",
-   "conf": 52,
-   "victoire": "Victoire Kerala Blasters FC",
-   "score_exact": "2-1 (9%) · 3-1 (6%)",
-   "double_chance": "12 79%",
-   "corner": "N/D",
-   "over": "Over 2.5 70%",
-   "btts": "BTTS OUI 68%",
-   "analyse": "2026-12-10 | Buts attendus Kerala Blasters FC 2.1 - Sporting Club Delhi 1.5 | 1/N/2 : 52/21/27% | base sur 2 et 0 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "⚠️ Peu ou pas de données pour : Kerala Blasters FC, Sporting Club Delhi (estimation neutre, très incertaine). Face-à-face (1 confrontation) : Kerala Blasters FC 0V · 0N · Sporting Club Delhi 1V (scores : 0-2) - trop peu pour influer  ||  Kerala Blasters FC : repos 4 j | prochains : Punjab FC (Indian Super League, 4 j), Odisha FC (Indian Super League, 10 j)  ||  Sporting Club Delhi : prochains : Odisha FC (Indian Super League, 6 j), Churchill Brothers (Indian Super League, 10 j)",
-   "day": "2026-12-10",
-   "kickoff": "2026-12-10T11:30Z",
-   "prio": 9,
-   "live_score": "1-1",
-   "minute": "90'+2'"
-  },
-  {
    "league": "Ligue Europa",
    "home": "Anderlecht",
    "away": "TSG Hoffenheim",
@@ -3466,6 +3446,26 @@
    "day": "2026-12-11",
    "kickoff": "2026-12-11T17:00Z",
    "prio": 9
+  },
+  {
+   "league": "Indian Super League",
+   "home": "Kerala Blasters FC",
+   "away": "Sporting Club Delhi",
+   "status": "finished",
+   "conf": 52,
+   "victoire": "Victoire Kerala Blasters FC",
+   "score_exact": "2-1 (9%) · 3-1 (6%)",
+   "double_chance": "12 79%",
+   "corner": "N/D",
+   "over": "Over 2.5 70%",
+   "btts": "BTTS OUI 68%",
+   "analyse": "Resultat 1-1 | 1X2 RATE | DC RATE | O/U RATE | BTTS OK | Score RATE | pronostic fige avant match",
+   "contexte": "⚠️ Peu ou pas de données pour : Kerala Blasters FC, Sporting Club Delhi (estimation neutre, très incertaine). Face-à-face (1 confrontation) : Kerala Blasters FC 0V · 0N · Sporting Club Delhi 1V (scores : 0-2) - trop peu pour influer  ||  Kerala Blasters FC : repos 4 j | prochains : Punjab FC (Indian Super League, 4 j), Odisha FC (Indian Super League, 10 j)  ||  Sporting Club Delhi : prochains : Odisha FC (Indian Super League, 6 j), Churchill Brothers (Indian Super League, 10 j)",
+   "day": "2026-12-10",
+   "kickoff": "2026-12-10T11:30Z",
+   "prio": 9,
+   "live_score": "1-1",
+   "minute": "FT"
   },
   {
    "league": "Mexican Liga BBVA MX Femenil",
@@ -4245,26 +4245,6 @@
    "kickoff": "2026-12-09T13:45Z",
    "prio": 12,
    "live_score": "1-2",
-   "minute": "FT"
-  },
-  {
-   "league": "AFC Champions League Two",
-   "home": "Gol Gohar Sirjan FC",
-   "away": "Al-Muharraq SC",
-   "status": "finished",
-   "conf": 69,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "1-0 (14%) · 0-1 (13%)",
-   "double_chance": "12 69%",
-   "corner": "N/D",
-   "over": "Under 2.5 67%",
-   "btts": "BTTS NON 60%",
-   "analyse": "Resultat 0-0 | 1X2 RATE | DC RATE | O/U OK | BTTS OK | Score RATE | pronostic fige avant match",
-   "contexte": "Face-à-face (1 confrontation) : Gol Gohar Sirjan FC 0V · 0N · Al-Muharraq SC 1V (scores : 0-2) - trop peu pour influer  ||  Gol Gohar Sirjan FC : repos 14 j  ||  Al-Muharraq SC : repos 14 j",
-   "day": "2026-12-09",
-   "kickoff": "2026-12-09T13:45Z",
-   "prio": 12,
-   "live_score": "0-0",
    "minute": "FT"
   }
  ]
