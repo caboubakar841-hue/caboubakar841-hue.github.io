@@ -1,7 +1,7 @@
 {
- "date": "2026-12-10 18:14 UTC",
+ "date": "2026-12-10 18:23 UTC",
  "version": "V17",
- "ts": "2026-12-10T18:14:26.988803+00:00",
+ "ts": "2026-12-10T18:23:17.336612+00:00",
  "stats": {
   "n": 705,
   "n_avant": 339,
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:775~e:401915283\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 34 s"
+  "Durée du run : 4 s"
  ],
  "tickets": [
   {
@@ -2744,8 +2744,8 @@
    "day": "2026-12-10",
    "kickoff": "2026-12-10T17:45Z",
    "prio": 1,
-   "live_score": "0-1",
-   "minute": "29'"
+   "live_score": "0-2",
+   "minute": "38'"
   },
   {
    "league": "Ligue Europa",
@@ -2764,8 +2764,8 @@
    "day": "2026-12-10",
    "kickoff": "2026-12-10T17:45Z",
    "prio": 1,
-   "live_score": "1-0",
-   "minute": "29'"
+   "live_score": "2-1",
+   "minute": "38'"
   },
   {
    "league": "Ligue Europa",
@@ -2785,7 +2785,7 @@
    "kickoff": "2026-12-10T17:45Z",
    "prio": 1,
    "live_score": "0-0",
-   "minute": "29'"
+   "minute": "38'"
   },
   {
    "league": "Ligue Europa",
@@ -2804,8 +2804,8 @@
    "day": "2026-12-10",
    "kickoff": "2026-12-10T17:45Z",
    "prio": 1,
-   "live_score": "0-2",
-   "minute": "27'"
+   "live_score": "0-3",
+   "minute": "36'"
   },
   {
    "league": "Ligue Europa",
@@ -2825,7 +2825,7 @@
    "kickoff": "2026-12-10T17:45Z",
    "prio": 1,
    "live_score": "1-1",
-   "minute": "29'"
+   "minute": "38'"
   },
   {
    "league": "Ligue Europa",
@@ -2845,7 +2845,7 @@
    "kickoff": "2026-12-10T17:45Z",
    "prio": 1,
    "live_score": "0-0",
-   "minute": "28'"
+   "minute": "37'"
   },
   {
    "league": "Ligue Europa",
@@ -2865,7 +2865,7 @@
    "kickoff": "2026-12-10T17:45Z",
    "prio": 1,
    "live_score": "1-0",
-   "minute": "29'"
+   "minute": "38'"
   },
   {
    "league": "Ligue Europa",
@@ -2884,8 +2884,8 @@
    "day": "2026-12-10",
    "kickoff": "2026-12-10T17:45Z",
    "prio": 1,
-   "live_score": "1-1",
-   "minute": "29'"
+   "live_score": "2-1",
+   "minute": "38'"
   },
   {
    "league": "Ligue Europa",
@@ -2905,7 +2905,7 @@
    "kickoff": "2026-12-10T17:45Z",
    "prio": 1,
    "live_score": "0-1",
-   "minute": "28'"
+   "minute": "37'"
   },
   {
    "league": "Conference League",
@@ -2925,7 +2925,7 @@
    "kickoff": "2026-12-10T17:45Z",
    "prio": 2,
    "live_score": "1-1",
-   "minute": "28'"
+   "minute": "37'"
   },
   {
    "league": "Conference League",
@@ -2945,7 +2945,7 @@
    "kickoff": "2026-12-10T17:45Z",
    "prio": 2,
    "live_score": "0-1",
-   "minute": "28'"
+   "minute": "37'"
   },
   {
    "league": "Conference League",
@@ -2965,7 +2965,7 @@
    "kickoff": "2026-12-10T17:45Z",
    "prio": 2,
    "live_score": "0-1",
-   "minute": "29'"
+   "minute": "37'"
   },
   {
    "league": "Conference League",
@@ -2985,7 +2985,7 @@
    "kickoff": "2026-12-10T17:45Z",
    "prio": 2,
    "live_score": "0-1",
-   "minute": "28'"
+   "minute": "36'"
   },
   {
    "league": "Conference League",
@@ -3004,8 +3004,8 @@
    "day": "2026-12-10",
    "kickoff": "2026-12-10T17:45Z",
    "prio": 2,
-   "live_score": "0-0",
-   "minute": "29'"
+   "live_score": "0-1",
+   "minute": "37'"
   },
   {
    "league": "Conference League",
@@ -3025,7 +3025,7 @@
    "kickoff": "2026-12-10T17:45Z",
    "prio": 2,
    "live_score": "0-0",
-   "minute": "29'"
+   "minute": "37'"
   },
   {
    "league": "Conference League",
@@ -3044,8 +3044,8 @@
    "day": "2026-12-10",
    "kickoff": "2026-12-10T17:45Z",
    "prio": 2,
-   "live_score": "0-0",
-   "minute": "29'"
+   "live_score": "1-0",
+   "minute": "37'"
   },
   {
    "league": "Ligue Europa",
