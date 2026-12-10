@@ -1,7 +1,7 @@
 {
- "date": "2026-12-10 11:23 UTC",
+ "date": "2026-12-10 11:31 UTC",
  "version": "V17",
- "ts": "2026-12-10T11:23:21.634068+00:00",
+ "ts": "2026-12-10T11:31:41.792308+00:00",
  "stats": {
   "n": 705,
   "n_avant": 339,
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:775~e:401915283\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 6 s"
+  "Durée du run : 5 s"
  ],
  "tickets": [
   {
@@ -2728,6 +2728,26 @@
  ],
  "matches": [
   {
+   "league": "Indian Super League",
+   "home": "Kerala Blasters FC",
+   "away": "Sporting Club Delhi",
+   "status": "live",
+   "conf": 52,
+   "victoire": "Victoire Kerala Blasters FC",
+   "score_exact": "2-1 (9%) · 3-1 (6%)",
+   "double_chance": "12 79%",
+   "corner": "N/D",
+   "over": "Over 2.5 70%",
+   "btts": "BTTS OUI 68%",
+   "analyse": "2026-12-10 | Buts attendus Kerala Blasters FC 2.1 - Sporting Club Delhi 1.5 | 1/N/2 : 52/21/27% | base sur 2 et 0 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "⚠️ Peu ou pas de données pour : Kerala Blasters FC, Sporting Club Delhi (estimation neutre, très incertaine). Face-à-face (1 confrontation) : Kerala Blasters FC 0V · 0N · Sporting Club Delhi 1V (scores : 0-2) - trop peu pour influer  ||  Kerala Blasters FC : repos 4 j | prochains : Punjab FC (Indian Super League, 4 j), Odisha FC (Indian Super League, 10 j)  ||  Sporting Club Delhi : prochains : Odisha FC (Indian Super League, 6 j), Churchill Brothers (Indian Super League, 10 j)",
+   "day": "2026-12-10",
+   "kickoff": "2026-12-10T11:30Z",
+   "prio": 9,
+   "live_score": "0-0",
+   "minute": "1'"
+  },
+  {
    "league": "Ligue Europa",
    "home": "Anderlecht",
    "away": "TSG Hoffenheim",
@@ -3305,24 +3325,6 @@
   },
   {
    "league": "Indian Super League",
-   "home": "Kerala Blasters FC",
-   "away": "Sporting Club Delhi",
-   "status": "today",
-   "conf": 52,
-   "victoire": "Victoire Kerala Blasters FC",
-   "score_exact": "2-1 (9%) · 3-1 (6%)",
-   "double_chance": "12 79%",
-   "corner": "N/D",
-   "over": "Over 2.5 70%",
-   "btts": "BTTS OUI 68%",
-   "analyse": "2026-12-10 | Buts attendus Kerala Blasters FC 2.1 - Sporting Club Delhi 1.5 | 1/N/2 : 52/21/27% | base sur 2 et 0 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "⚠️ Peu ou pas de données pour : Kerala Blasters FC, Sporting Club Delhi (estimation neutre, très incertaine). Face-à-face (1 confrontation) : Kerala Blasters FC 0V · 0N · Sporting Club Delhi 1V (scores : 0-2) - trop peu pour influer  ||  Kerala Blasters FC : repos 4 j | prochains : Punjab FC (Indian Super League, 4 j), Odisha FC (Indian Super League, 10 j)  ||  Sporting Club Delhi : prochains : Odisha FC (Indian Super League, 6 j), Churchill Brothers (Indian Super League, 10 j)",
-   "day": "2026-12-10",
-   "kickoff": "2026-12-10T11:30Z",
-   "prio": 9
-  },
-  {
-   "league": "Indian Super League",
    "home": "Chennaiyin FC",
    "away": "Churchill Brothers",
    "status": "today",
@@ -3446,6 +3448,24 @@
    "day": "2026-12-11",
    "kickoff": "2026-12-11T20:00Z",
    "prio": 3
+  },
+  {
+   "league": "Super Lig",
+   "home": "Çorum FK",
+   "away": "Amed SFK",
+   "status": "today",
+   "conf": 80,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "1-2 (8%) · 2-1 (6%)",
+   "double_chance": "12 80%",
+   "corner": "N/D",
+   "over": "Over 2.5 78%",
+   "btts": "BTTS OUI 76%",
+   "analyse": "2026-12-11 | Buts attendus Çorum FK 1.9 - Amed SFK 2.2 | 1/N/2 : 34/20/46% | base sur 12 et 12 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Çorum FK : 12e/18 (15 pts en 12 m.) | repos 5 j | prochains : Genclerbirligi (Super Lig, 9 j)  ||  Amed SFK : 4e/18 (24 pts en 12 m.) | repos 6 j | prochains : Goztepe (Super Lig, 7 j)",
+   "day": "2026-12-11",
+   "kickoff": "2026-12-11T17:00Z",
+   "prio": 9
   },
   {
    "league": "Mexican Liga BBVA MX Femenil",
