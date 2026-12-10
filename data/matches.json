@@ -1,31 +1,31 @@
 {
- "date": "2026-12-10 02:20 UTC",
+ "date": "2026-12-10 02:28 UTC",
  "version": "V17",
- "ts": "2026-12-10T02:20:38.021900+00:00",
+ "ts": "2026-12-10T02:28:58.075889+00:00",
  "stats": {
-  "n": 702,
-  "n_avant": 336,
+  "n": 704,
+  "n_avant": 338,
   "dc": 76,
   "over": 57,
   "btts": 57,
   "score": 18,
   "1x2": 53,
-  "n_fav": 330,
+  "n_fav": 332,
   "serre": 74,
   "n_serre": 372,
   "base_dom": 46,
   "n_euro": 24,
   "dc_euro": 75,
-  "n_ctx": 220,
+  "n_ctx": 222,
   "brier_ctx": 0.633,
   "brier_base": 0.634,
-  "n_h2h": 192,
+  "n_h2h": 194,
   "brier_h2h": 0.628,
   "brier_noh2h": 0.63
  },
  "diag": [
   "Compétitions suivies : 91 dont 15 découvertes automatiquement",
-  "Matchs trouvés aujourd'hui par compétition : uefa.europa 18, uefa.europa.conf 18, ind.1 2, col.1 2, eng.3 1, gua.1 1, hon.1 1",
+  "Matchs trouvés aujourd'hui par compétition : uefa.europa 18, uefa.europa.conf 18, ind.1 2, eng.3 1, gua.1 1, hon.1 1",
   "Matchs ignorés car illisibles : 0",
   "Matchs sans données masqués (remplacés par d'autres) : 39",
   "Matchs africains affichés (à venir / live) : 0",
@@ -89,8 +89,8 @@
        "pick": "Double chance 12 (pas de nul)",
        "code": "12",
        "p": 72,
-       "ok": null,
-       "score": null
+       "ok": false,
+       "score": "2-2"
       },
       {
        "id": "401937810",
@@ -100,8 +100,8 @@
        "pick": "Over 1.5 buts",
        "code": "O15",
        "p": 71,
-       "ok": null,
-       "score": null
+       "ok": true,
+       "score": "2-0"
       },
       {
        "id": "401915797",
@@ -160,7 +160,7 @@
       }
      ],
      "combined": 3.6,
-     "status": "en cours"
+     "status": "perdu"
     },
     {
      "name": "Ticket 5 matchs (sûr)",
@@ -2745,47 +2745,7 @@
    "kickoff": "2026-12-10T01:30Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "45'+5'"
-  },
-  {
-   "league": "Liga Colombia",
-   "home": "Atlético Nacional",
-   "away": "Once Caldas",
-   "status": "live",
-   "conf": 53,
-   "victoire": "Victoire Atlético Nacional",
-   "score_exact": "1-0 (14%) · 2-0 (12%)",
-   "double_chance": "1X 82%",
-   "corner": "N/D",
-   "over": "Under 2.5 61%",
-   "btts": "BTTS NON 59%",
-   "analyse": "2026-12-10 | Buts attendus Atlético Nacional 1.6 - Once Caldas 0.7 | 1/N/2 : 53/28/18% | base sur 21 et 19 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (8 confrontations) : Atlético Nacional 3V · 3N · Once Caldas 2V (scores : 0-0 x2, 0-2, 4-0)  ||  Atlético Nacional : repos 3 j  ||  Once Caldas : repos 3 j",
-   "day": "2026-12-10",
-   "kickoff": "2026-12-10T00:30Z",
-   "prio": 12,
-   "live_score": "1-2",
-   "minute": "89'"
-  },
-  {
-   "league": "Liga Colombia",
-   "home": "Independiente Santa Fe",
-   "away": "Independiente Medellín",
-   "status": "live",
-   "conf": 50,
-   "victoire": "Victoire Independiente Santa Fe",
-   "score_exact": "1-0 (12%) · 2-0 (10%)",
-   "double_chance": "1X 79%",
-   "corner": "N/D",
-   "over": "Under 2.5 55%",
-   "btts": "BTTS NON 52%",
-   "analyse": "2026-12-10 | Buts attendus Independiente Santa Fe 1.6 - Independiente Medellín 0.9 | 1/N/2 : 50/28/21% | base sur 20 et 20 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (8 confrontations) : Independiente Santa Fe 3V · 3N · Independiente Medellín 2V (scores : 1-1 x2, 2-1 x2, 1-2)  ||  Independiente Santa Fe : repos 3 j  ||  Independiente Medellín : repos 3 j",
-   "day": "2026-12-10",
-   "kickoff": "2026-12-10T00:30Z",
-   "prio": 12,
-   "live_score": "1-0",
-   "minute": "88'"
+   "minute": "45'+13'"
   },
   {
    "league": "Mexican Liga BBVA MX Femenil",
@@ -2805,7 +2765,7 @@
    "kickoff": "2026-12-10T02:07Z",
    "prio": 13,
    "live_score": "0-0",
-   "minute": "14'"
+   "minute": "22'"
   },
   {
    "league": "Ligue Europa",
@@ -3526,6 +3486,46 @@
    "day": "2026-12-11",
    "kickoff": "2026-12-11T20:00Z",
    "prio": 3
+  },
+  {
+   "league": "Liga Colombia",
+   "home": "Atlético Nacional",
+   "away": "Once Caldas",
+   "status": "finished",
+   "conf": 53,
+   "victoire": "Victoire Atlético Nacional",
+   "score_exact": "1-0 (14%) · 2-0 (12%)",
+   "double_chance": "1X 82%",
+   "corner": "N/D",
+   "over": "Under 2.5 61%",
+   "btts": "BTTS NON 59%",
+   "analyse": "Resultat 2-2 | 1X2 RATE | DC OK | O/U RATE | BTTS RATE | Score RATE | pronostic fige avant match",
+   "contexte": "Face-à-face (8 confrontations) : Atlético Nacional 3V · 3N · Once Caldas 2V (scores : 0-0 x2, 0-2, 4-0)  ||  Atlético Nacional : repos 3 j  ||  Once Caldas : repos 3 j",
+   "day": "2026-12-10",
+   "kickoff": "2026-12-10T00:30Z",
+   "prio": 12,
+   "live_score": "2-2",
+   "minute": "FT"
+  },
+  {
+   "league": "Liga Colombia",
+   "home": "Independiente Santa Fe",
+   "away": "Independiente Medellín",
+   "status": "finished",
+   "conf": 50,
+   "victoire": "Victoire Independiente Santa Fe",
+   "score_exact": "1-0 (12%) · 2-0 (10%)",
+   "double_chance": "1X 79%",
+   "corner": "N/D",
+   "over": "Under 2.5 55%",
+   "btts": "BTTS NON 52%",
+   "analyse": "Resultat 2-0 | 1X2 OK | DC OK | O/U OK | BTTS OK | Score OK | pronostic fige avant match",
+   "contexte": "Face-à-face (8 confrontations) : Independiente Santa Fe 3V · 3N · Independiente Medellín 2V (scores : 1-1 x2, 2-1 x2, 1-2)  ||  Independiente Santa Fe : repos 3 j  ||  Independiente Medellín : repos 3 j",
+   "day": "2026-12-10",
+   "kickoff": "2026-12-10T00:30Z",
+   "prio": 12,
+   "live_score": "2-0",
+   "minute": "FT"
   },
   {
    "league": "Matchs amicaux internationaux",
@@ -4285,46 +4285,6 @@
    "kickoff": "2026-12-09T10:00Z",
    "prio": 10,
    "live_score": "1-0",
-   "minute": "FT"
-  },
-  {
-   "league": "Liga Colombia",
-   "home": "América de Cali",
-   "away": "Atlético Bucaramanga",
-   "status": "finished",
-   "conf": 75,
-   "victoire": "Serré : Nul ou América de Cali",
-   "score_exact": "1-1 (15%) · 1-0 (10%)",
-   "double_chance": "1X 75%",
-   "corner": "N/D",
-   "over": "Under 2.5 52%",
-   "btts": "BTTS OUI 56%",
-   "analyse": "Resultat 1-2 | 1X2 RATE | DC RATE | O/U RATE | BTTS OK | Score RATE | pronostic fige avant match",
-   "contexte": "Face-à-face (8 confrontations) : América de Cali 3V · 4N · Atlético Bucaramanga 1V (scores : 0-0 x2, 1-2, 2-1)  ||  América de Cali : repos 3 j  ||  Atlético Bucaramanga : repos 3 j",
-   "day": "2026-12-09",
-   "kickoff": "2026-12-09T01:15Z",
-   "prio": 12,
-   "live_score": "1-2",
-   "minute": "FT"
-  },
-  {
-   "league": "Liga Colombia",
-   "home": "Millonarios",
-   "away": "Deportivo Cali",
-   "status": "finished",
-   "conf": 79,
-   "victoire": "Serré : Nul ou Millonarios",
-   "score_exact": "0-0 (20%) · 1-0 (13%)",
-   "double_chance": "1X 79%",
-   "corner": "N/D",
-   "over": "Under 2.5 72%",
-   "btts": "BTTS NON 59%",
-   "analyse": "Resultat 2-2 | 1X2 OK | DC OK | O/U RATE | BTTS RATE | Score RATE | pronostic fige avant match",
-   "contexte": "Face-à-face (8 confrontations) : Millonarios 1V · 6N · Deportivo Cali 1V (scores : 0-0 x3, 1-1 x2, 1-0)  ||  Millonarios : repos 3 j  ||  Deportivo Cali : repos 3 j",
-   "day": "2026-12-09",
-   "kickoff": "2026-12-09T01:15Z",
-   "prio": 12,
-   "live_score": "2-2",
    "minute": "FT"
   }
  ]
