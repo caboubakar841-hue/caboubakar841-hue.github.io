@@ -1,7 +1,7 @@
 {
- "date": "2026-12-10 00:23 UTC",
+ "date": "2026-12-10 00:31 UTC",
  "version": "V17",
- "ts": "2026-12-10T00:23:08.600368+00:00",
+ "ts": "2026-12-10T00:31:30.009153+00:00",
  "stats": {
   "n": 701,
   "n_avant": 335,
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:775~e:401915283\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 6 s"
+  "Durée du run : 5 s"
  ],
  "tickets": [
   {
@@ -2744,8 +2744,28 @@
    "day": "2026-12-09",
    "kickoff": "2026-12-09T23:00Z",
    "prio": 2,
-   "live_score": "2-0",
-   "minute": "61'"
+   "live_score": "3-0",
+   "minute": "69'"
+  },
+  {
+   "league": "Liga Colombia",
+   "home": "Atlético Nacional",
+   "away": "Once Caldas",
+   "status": "live",
+   "conf": 53,
+   "victoire": "Victoire Atlético Nacional",
+   "score_exact": "1-0 (14%) · 2-0 (12%)",
+   "double_chance": "1X 82%",
+   "corner": "N/D",
+   "over": "Under 2.5 61%",
+   "btts": "BTTS NON 59%",
+   "analyse": "2026-12-10 | Buts attendus Atlético Nacional 1.6 - Once Caldas 0.7 | 1/N/2 : 53/28/18% | base sur 21 et 19 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (8 confrontations) : Atlético Nacional 3V · 3N · Once Caldas 2V (scores : 0-0 x2, 0-2, 4-0)  ||  Atlético Nacional : repos 3 j  ||  Once Caldas : repos 3 j",
+   "day": "2026-12-10",
+   "kickoff": "2026-12-10T00:30Z",
+   "prio": 12,
+   "live_score": "0-0",
+   "minute": "1'"
   },
   {
    "league": "Ligue Europa",
@@ -3379,24 +3399,6 @@
   },
   {
    "league": "Liga Colombia",
-   "home": "Atlético Nacional",
-   "away": "Once Caldas",
-   "status": "today",
-   "conf": 53,
-   "victoire": "Victoire Atlético Nacional",
-   "score_exact": "1-0 (14%) · 2-0 (12%)",
-   "double_chance": "1X 82%",
-   "corner": "N/D",
-   "over": "Under 2.5 61%",
-   "btts": "BTTS NON 59%",
-   "analyse": "2026-12-10 | Buts attendus Atlético Nacional 1.6 - Once Caldas 0.7 | 1/N/2 : 53/28/18% | base sur 21 et 19 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (8 confrontations) : Atlético Nacional 3V · 3N · Once Caldas 2V (scores : 0-0 x2, 0-2, 4-0)  ||  Atlético Nacional : repos 3 j  ||  Once Caldas : repos 3 j",
-   "day": "2026-12-10",
-   "kickoff": "2026-12-10T00:30Z",
-   "prio": 12
-  },
-  {
-   "league": "Liga Colombia",
    "home": "Independiente Santa Fe",
    "away": "Independiente Medellín",
    "status": "today",
@@ -3466,6 +3468,24 @@
    "day": "2026-12-10",
    "kickoff": "2026-12-10T21:00Z",
    "prio": 13
+  },
+  {
+   "league": "Bundesliga",
+   "home": "Hamburg SV",
+   "away": "Schalke 04",
+   "status": "today",
+   "conf": 53,
+   "victoire": "Victoire Hamburg SV",
+   "score_exact": "1-0 (15%) · 2-0 (11%)",
+   "double_chance": "1X 80%",
+   "corner": "N/D",
+   "over": "Under 2.5 61%",
+   "btts": "BTTS NON 58%",
+   "analyse": "2026-12-11 | Buts attendus Hamburg SV 1.5 - Schalke 04 0.8 | 1/N/2 : 53/27/20% | base sur 12 et 12 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Hamburg SV : 11e/18 (16 pts en 12 m.) | repos 6 j | prochains : SV Elversberg (Bundesliga, 8 j)  ||  Schalke 04 : 16e/18 (7 pts en 12 m.) | repos 5 j | prochains : Borussia Mönchengladbach (Bundesliga, 9 j)",
+   "day": "2026-12-11",
+   "kickoff": "2026-12-11T19:30Z",
+   "prio": 3
   },
   {
    "league": "Championship",
