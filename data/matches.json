@@ -1,31 +1,31 @@
 {
- "date": "2026-12-10 22:59 UTC",
+ "date": "2026-12-10 23:08 UTC",
  "version": "V17",
- "ts": "2026-12-10T22:59:50.137784+00:00",
+ "ts": "2026-12-10T23:08:07.335030+00:00",
  "stats": {
-  "n": 720,
-  "n_avant": 354,
+  "n": 721,
+  "n_avant": 355,
   "dc": 76,
   "over": 57,
   "btts": 57,
   "score": 18,
   "1x2": 54,
-  "n_fav": 342,
+  "n_fav": 343,
   "serre": 75,
   "n_serre": 378,
   "base_dom": 47,
   "n_euro": 36,
   "dc_euro": 78,
-  "n_ctx": 223,
-  "brier_ctx": 0.632,
-  "brier_base": 0.634,
-  "n_h2h": 194,
-  "brier_h2h": 0.628,
-  "brier_noh2h": 0.63
+  "n_ctx": 224,
+  "brier_ctx": 0.631,
+  "brier_base": 0.632,
+  "n_h2h": 195,
+  "brier_h2h": 0.626,
+  "brier_noh2h": 0.628
  },
  "diag": [
   "Compétitions suivies : 91 dont 15 découvertes automatiquement",
-  "Matchs trouvés aujourd'hui par compétition : gua.1 1",
+  "Matchs trouvés aujourd'hui par compétition : aucun",
   "Matchs ignorés car illisibles : 0",
   "Matchs sans données masqués (remplacés par d'autres) : 39",
   "Matchs africains affichés (à venir / live) : 0",
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:775~e:401915283\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 3 s"
+  "Durée du run : 7 s"
  ],
  "tickets": [
   {
@@ -270,8 +270,8 @@
        "pick": "Under 3.5 buts",
        "code": "U35",
        "p": 73,
-       "ok": null,
-       "score": null
+       "ok": true,
+       "score": "3-0"
       },
       {
        "id": "401937813",
@@ -2728,26 +2728,6 @@
  ],
  "matches": [
   {
-   "league": "Guatemalan Liga Nacional",
-   "home": "Xelajú MC",
-   "away": "Antigua GFC",
-   "status": "live",
-   "conf": 51,
-   "victoire": "Victoire Xelajú MC",
-   "score_exact": "1-0 (11%) · 2-0 (10%)",
-   "double_chance": "12 77%",
-   "corner": "N/D",
-   "over": "Under 2.5 51%",
-   "btts": "BTTS NON 52%",
-   "analyse": "2026-12-10 | Buts attendus Xelajú MC 1.9 - Antigua GFC 0.8 | 1/N/2 : 51/23/26% | base sur 20 et 18 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (8 confrontations) : Xelajú MC 2V · 2N · Antigua GFC 4V (scores : 0-2 x2, 1-1 x2, 1-2)  ||  Xelajú MC : repos 5 j | prochains : Antigua GFC (Guatemalan Liga Nacional, 3 j)  ||  Antigua GFC : repos 12 j | prochains : Xelajú MC (Guatemalan Liga Nacional, 3 j)",
-   "day": "2026-12-10",
-   "kickoff": "2026-12-10T21:00Z",
-   "prio": 9,
-   "live_score": "3-0",
-   "minute": "90'+1'"
-  },
-  {
    "league": "Bundesliga",
    "home": "Hamburg SV",
    "away": "Schalke 04",
@@ -3466,6 +3446,26 @@
    "day": "2026-12-11",
    "kickoff": "2026-12-11T11:40Z",
    "prio": 13
+  },
+  {
+   "league": "Guatemalan Liga Nacional",
+   "home": "Xelajú MC",
+   "away": "Antigua GFC",
+   "status": "finished",
+   "conf": 51,
+   "victoire": "Victoire Xelajú MC",
+   "score_exact": "1-0 (11%) · 2-0 (10%)",
+   "double_chance": "12 77%",
+   "corner": "N/D",
+   "over": "Under 2.5 51%",
+   "btts": "BTTS NON 52%",
+   "analyse": "Resultat 3-0 | 1X2 OK | DC OK | O/U RATE | BTTS OK | Score RATE | pronostic fige avant match",
+   "contexte": "Face-à-face (8 confrontations) : Xelajú MC 2V · 2N · Antigua GFC 4V (scores : 0-2 x2, 1-1 x2, 1-2)  ||  Xelajú MC : repos 5 j | prochains : Antigua GFC (Guatemalan Liga Nacional, 3 j)  ||  Antigua GFC : repos 12 j | prochains : Xelajú MC (Guatemalan Liga Nacional, 3 j)",
+   "day": "2026-12-10",
+   "kickoff": "2026-12-10T21:00Z",
+   "prio": 9,
+   "live_score": "3-0",
+   "minute": "FT"
   },
   {
    "league": "Copa Chile",
@@ -4245,26 +4245,6 @@
    "kickoff": "2026-12-10T00:30Z",
    "prio": 12,
    "live_score": "2-0",
-   "minute": "FT"
-  },
-  {
-   "league": "Matchs amicaux internationaux",
-   "home": "Peru",
-   "away": "Panama",
-   "status": "finished",
-   "conf": 72,
-   "victoire": "Serré : Nul ou Panama",
-   "score_exact": "0-1 (14%) · 0-0 (11%)",
-   "double_chance": "X2 72%",
-   "corner": "N/D",
-   "over": "Under 2.5 63%",
-   "btts": "BTTS NON 56%",
-   "analyse": "Resultat 4-0 | 1X2 RATE | DC RATE | O/U RATE | BTTS OK | Score RATE | pronostic fige avant match",
-   "contexte": "Face-à-face (1 confrontation) : Peru 0V · 1N · Panama 0V (scores : 1-1) - trop peu pour influer  ||  Peru : repos 26 j  ||  Panama : repos 24 j",
-   "day": "2026-12-09",
-   "kickoff": "2026-12-09T23:00Z",
-   "prio": 2,
-   "live_score": "4-0",
    "minute": "FT"
   }
  ]
