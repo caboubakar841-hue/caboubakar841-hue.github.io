@@ -1,7 +1,7 @@
 {
- "date": "2026-12-10 02:03 UTC",
+ "date": "2026-12-10 02:12 UTC",
  "version": "V17",
- "ts": "2026-12-10T02:03:45.779051+00:00",
+ "ts": "2026-12-10T02:12:19.384180+00:00",
  "stats": {
   "n": 702,
   "n_avant": 336,
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:775~e:401915283\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 7 s"
+  "Durée du run : 2 s"
  ],
  "tickets": [
   {
@@ -2745,7 +2745,7 @@
    "kickoff": "2026-12-10T01:30Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "33'"
+   "minute": "42'"
   },
   {
    "league": "Liga Colombia",
@@ -2764,8 +2764,8 @@
    "day": "2026-12-10",
    "kickoff": "2026-12-10T00:30Z",
    "prio": 12,
-   "live_score": "1-1",
-   "minute": "72'"
+   "live_score": "1-2",
+   "minute": "80'"
   },
   {
    "league": "Liga Colombia",
@@ -2785,7 +2785,27 @@
    "kickoff": "2026-12-10T00:30Z",
    "prio": 12,
    "live_score": "1-0",
-   "minute": "72'"
+   "minute": "80'"
+  },
+  {
+   "league": "Mexican Liga BBVA MX Femenil",
+   "home": "Guadalajara",
+   "away": "Monterrey",
+   "status": "live",
+   "conf": 51,
+   "victoire": "Victoire Guadalajara",
+   "score_exact": "1-0 (13%) · 2-0 (10%)",
+   "double_chance": "1X 77%",
+   "corner": "N/D",
+   "over": "Under 2.5 57%",
+   "btts": "BTTS NON 54%",
+   "analyse": "2026-12-10 | Buts attendus Guadalajara 1.5 - Monterrey 0.9 | 1/N/2 : 51/26/23% | base sur 16 et 16 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Guadalajara : repos 3 j | prochains : Cruz Azul (Liga MX, 1 j), Cruz Azul (Liga MX, 4 j)  ||  Monterrey : repos 3 j",
+   "day": "2026-12-10",
+   "kickoff": "2026-12-10T02:07Z",
+   "prio": 13,
+   "live_score": "0-0",
+   "minute": "5'"
   },
   {
    "league": "Ligue Europa",
@@ -3400,24 +3420,6 @@
    "prio": 9
   },
   {
-   "league": "Mexican Liga BBVA MX Femenil",
-   "home": "Guadalajara",
-   "away": "Monterrey",
-   "status": "today",
-   "conf": 51,
-   "victoire": "Victoire Guadalajara",
-   "score_exact": "1-0 (13%) · 2-0 (10%)",
-   "double_chance": "1X 77%",
-   "corner": "N/D",
-   "over": "Under 2.5 57%",
-   "btts": "BTTS NON 54%",
-   "analyse": "2026-12-10 | Buts attendus Guadalajara 1.5 - Monterrey 0.9 | 1/N/2 : 51/26/23% | base sur 16 et 16 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Guadalajara : repos 3 j | prochains : Cruz Azul (Liga MX, 1 j), Cruz Azul (Liga MX, 4 j)  ||  Monterrey : repos 3 j",
-   "day": "2026-12-10",
-   "kickoff": "2026-12-10T02:07Z",
-   "prio": 13
-  },
-  {
    "league": "Copa Chile",
    "home": "Colo Colo",
    "away": "O'Higgins",
@@ -3505,6 +3507,24 @@
    "contexte": "Face-à-face (6 confrontations) : AJ Auxerre 1V · 3N · Toulouse 2V (scores : 0-5, 1-1, 0-2)  ||  AJ Auxerre : 15e/18 (12 pts en 12 m.) | repos 6 j | prochains : Union Cosnoise (Coupe de France, 8 j)  ||  Toulouse : 11e/18 (17 pts en 12 m.) | repos 7 j | prochains : Nice (Coupe de France, 7 j)",
    "day": "2026-12-11",
    "kickoff": "2026-12-11T19:45Z",
+   "prio": 3
+  },
+  {
+   "league": "La Liga",
+   "home": "Elche",
+   "away": "Sevilla",
+   "status": "today",
+   "conf": 72,
+   "victoire": "Serré : Nul ou Sevilla",
+   "score_exact": "2-2 (9%) · 1-2 (8%)",
+   "double_chance": "X2 72%",
+   "corner": "N/D",
+   "over": "Over 2.5 56%",
+   "btts": "BTTS OUI 63%",
+   "analyse": "2026-12-11 | Buts attendus Elche 1.4 - Sevilla 1.6 | 1/N/2 : 28/32/39% | base sur 13 et 13 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (4 confrontations) : Elche 0V · 3N · Sevilla 1V (scores : 2-2 x2, 0-3, 1-1)  ||  Elche : 18e/20 (10 pts en 13 m.) | repos 5 j | prochains : Alavés (La Liga, 9 j)  ||  Sevilla : 8e/20 (19 pts en 13 m.) | repos 4 j | prochains : FC Cartagena (Coupe du Roi, 4 j), Racing Santander (La Liga, 8 j)",
+   "day": "2026-12-11",
+   "kickoff": "2026-12-11T20:00Z",
    "prio": 3
   },
   {
