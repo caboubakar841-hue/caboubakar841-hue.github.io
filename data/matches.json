@@ -1,7 +1,7 @@
 {
- "date": "2026-12-10 03:27 UTC",
+ "date": "2026-12-10 03:35 UTC",
  "version": "V17",
- "ts": "2026-12-10T03:27:28.103276+00:00",
+ "ts": "2026-12-10T03:35:46.966415+00:00",
  "stats": {
   "n": 704,
   "n_avant": 338,
@@ -25,7 +25,7 @@
  },
  "diag": [
   "Compétitions suivies : 91 dont 15 découvertes automatiquement",
-  "Matchs trouvés aujourd'hui par compétition : uefa.europa 18, uefa.europa.conf 18, ind.1 2, eng.3 1, gua.1 1, hon.1 1",
+  "Matchs trouvés aujourd'hui par compétition : uefa.europa 18, uefa.europa.conf 18, ind.1 2, eng.3 1, gua.1 1",
   "Matchs ignorés car illisibles : 0",
   "Matchs sans données masqués (remplacés par d'autres) : 39",
   "Matchs africains affichés (à venir / live) : 0",
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:775~e:401915283\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 4 s"
+  "Durée du run : 3 s"
  ],
  "tickets": [
   {
@@ -2728,26 +2728,6 @@
  ],
  "matches": [
   {
-   "league": "Honduran Liga Nacional",
-   "home": "Real España",
-   "away": "Club Deportivo Olimpia",
-   "status": "live",
-   "conf": 81,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "1-2 (9%) · 2-1 (8%)",
-   "double_chance": "12 81%",
-   "corner": "N/D",
-   "over": "Over 2.5 68%",
-   "btts": "BTTS OUI 66%",
-   "analyse": "2026-12-10 | Buts attendus Real España 2.0 - Club Deportivo Olimpia 1.5 | 1/N/2 : 42/19/39% | base sur 3 et 1 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "⚠️ Peu ou pas de données pour : Club Deportivo Olimpia (estimation neutre, très incertaine). Face-à-face (8 confrontations) : Real España 2V · 1N · Club Deportivo Olimpia 5V (scores : 1-2 x2, 0-1 x2, 1-1)  ||  Real España : repos 3 j | prochains : Club Deportivo Olimpia (Honduran Liga Nacional, 3 j)  ||  Club Deportivo Olimpia : repos 11 j | prochains : Real España (Honduran Liga Nacional, 3 j)",
-   "day": "2026-12-10",
-   "kickoff": "2026-12-10T01:30Z",
-   "prio": 9,
-   "live_score": "3-4",
-   "minute": "90'+1'"
-  },
-  {
    "league": "Mexican Liga BBVA MX Femenil",
    "home": "Guadalajara",
    "away": "Monterrey",
@@ -2765,7 +2745,7 @@
    "kickoff": "2026-12-10T02:07Z",
    "prio": 13,
    "live_score": "0-1",
-   "minute": "59'"
+   "minute": "67'"
   },
   {
    "league": "Ligue Europa",
@@ -3486,6 +3466,26 @@
    "day": "2026-12-11",
    "kickoff": "2026-12-11T20:00Z",
    "prio": 3
+  },
+  {
+   "league": "Honduran Liga Nacional",
+   "home": "Real España",
+   "away": "Club Deportivo Olimpia",
+   "status": "finished",
+   "conf": 81,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "1-2 (9%) · 2-1 (8%)",
+   "double_chance": "12 81%",
+   "corner": "N/D",
+   "over": "Over 2.5 68%",
+   "btts": "BTTS OUI 66%",
+   "analyse": "Resultat 3-4 | 1X2 OK | DC OK | O/U OK | BTTS OK | Score RATE | pronostic fige avant match",
+   "contexte": "⚠️ Peu ou pas de données pour : Club Deportivo Olimpia (estimation neutre, très incertaine). Face-à-face (8 confrontations) : Real España 2V · 1N · Club Deportivo Olimpia 5V (scores : 1-2 x2, 0-1 x2, 1-1)  ||  Real España : repos 3 j | prochains : Club Deportivo Olimpia (Honduran Liga Nacional, 3 j)  ||  Club Deportivo Olimpia : repos 11 j | prochains : Real España (Honduran Liga Nacional, 3 j)",
+   "day": "2026-12-10",
+   "kickoff": "2026-12-10T01:30Z",
+   "prio": 9,
+   "live_score": "3-4",
+   "minute": "FT"
   },
   {
    "league": "Liga Colombia",
@@ -4265,26 +4265,6 @@
    "kickoff": "2026-12-09T11:30Z",
    "prio": 9,
    "live_score": "3-5",
-   "minute": "FT"
-  },
-  {
-   "league": "Indian Football League",
-   "home": "Bengaluru United FC",
-   "away": "Shillong Lajong FC",
-   "status": "finished",
-   "conf": 76,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "1-2 (9%) · 2-1 (7%)",
-   "double_chance": "12 76%",
-   "corner": "N/D",
-   "over": "Over 2.5 58%",
-   "btts": "BTTS OUI 60%",
-   "analyse": "Resultat 1-0 | 1X2 OK | DC OK | O/U RATE | BTTS RATE | Score RATE | pronostic fige avant match",
-   "contexte": "Bengaluru United FC : repos 15 j | prochains : Rajasthan United FC (Indian Football League, 5 j), Chanmari FC (Indian Football League, 12 j)  ||  Shillong Lajong FC : repos 10 j | prochains : Samaleswari SC (Indian Football League, 4 j), Gokulam Kerala FC (Indian Football League, 10 j)",
-   "day": "2026-12-09",
-   "kickoff": "2026-12-09T10:00Z",
-   "prio": 10,
-   "live_score": "1-0",
    "minute": "FT"
   }
  ]
