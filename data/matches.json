@@ -1,7 +1,7 @@
 {
- "date": "2026-12-10 15:51 UTC",
+ "date": "2026-12-10 16:00 UTC",
  "version": "V17",
- "ts": "2026-12-10T15:51:41.410098+00:00",
+ "ts": "2026-12-10T16:00:21.504026+00:00",
  "stats": {
   "n": 705,
   "n_avant": 339,
@@ -25,7 +25,7 @@
  },
  "diag": [
   "Compétitions suivies : 91 dont 15 découvertes automatiquement",
-  "Matchs trouvés aujourd'hui par compétition : uefa.europa 18, uefa.europa.conf 18, eng.3 1, gua.1 1, ind.1 1",
+  "Matchs trouvés aujourd'hui par compétition : uefa.europa 18, uefa.europa.conf 18, eng.3 1, gua.1 1",
   "Matchs ignorés car illisibles : 0",
   "Matchs sans données masqués (remplacés par d'autres) : 39",
   "Matchs africains affichés (à venir / live) : 0",
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:775~e:401915283\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 3 s"
+  "Durée du run : 5 s"
  ],
  "tickets": [
   {
@@ -2728,26 +2728,6 @@
  ],
  "matches": [
   {
-   "league": "Indian Super League",
-   "home": "Chennaiyin FC",
-   "away": "Churchill Brothers",
-   "status": "live",
-   "conf": 61,
-   "victoire": "Victoire Chennaiyin FC",
-   "score_exact": "2-1 (10%) · 3-1 (7%)",
-   "double_chance": "12 81%",
-   "corner": "N/D",
-   "over": "Over 2.5 68%",
-   "btts": "BTTS OUI 64%",
-   "analyse": "2026-12-10 | Buts attendus Chennaiyin FC 2.3 - Churchill Brothers 1.2 | 1/N/2 : 61/19/20% | base sur 2 et 1 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "⚠️ Peu ou pas de données pour : Chennaiyin FC, Churchill Brothers (estimation neutre, très incertaine). Chennaiyin FC : repos 4 j | prochains : Inter Kashi (Indian Super League, 6 j)  ||  Churchill Brothers : repos 4 j | prochains : FC GOA (Indian Super League, 3 j), Sporting Club Delhi (Indian Super League, 10 j)",
-   "day": "2026-12-10",
-   "kickoff": "2026-12-10T14:00Z",
-   "prio": 9,
-   "live_score": "4-0",
-   "minute": "90'+2'"
-  },
-  {
    "league": "Ligue Europa",
    "home": "Anderlecht",
    "away": "TSG Hoffenheim",
@@ -3466,6 +3446,26 @@
    "day": "2026-12-11",
    "kickoff": "2026-12-11T17:30Z",
    "prio": 9
+  },
+  {
+   "league": "Indian Super League",
+   "home": "Chennaiyin FC",
+   "away": "Churchill Brothers",
+   "status": "finished",
+   "conf": 61,
+   "victoire": "Victoire Chennaiyin FC",
+   "score_exact": "2-1 (10%) · 3-1 (7%)",
+   "double_chance": "12 81%",
+   "corner": "N/D",
+   "over": "Over 2.5 68%",
+   "btts": "BTTS OUI 64%",
+   "analyse": "Resultat 4-0 | 1X2 OK | DC OK | O/U OK | BTTS RATE | Score RATE | pronostic fige avant match",
+   "contexte": "⚠️ Peu ou pas de données pour : Chennaiyin FC, Churchill Brothers (estimation neutre, très incertaine). Chennaiyin FC : repos 4 j | prochains : Inter Kashi (Indian Super League, 6 j)  ||  Churchill Brothers : repos 4 j | prochains : FC GOA (Indian Super League, 3 j), Sporting Club Delhi (Indian Super League, 10 j)",
+   "day": "2026-12-10",
+   "kickoff": "2026-12-10T14:00Z",
+   "prio": 9,
+   "live_score": "4-0",
+   "minute": "FT"
   },
   {
    "league": "Indian Super League",
@@ -4245,26 +4245,6 @@
    "kickoff": "2026-12-09T14:00Z",
    "prio": 9,
    "live_score": "0-1",
-   "minute": "FT"
-  },
-  {
-   "league": "AFC Champions League Two",
-   "home": "Arkadag FK",
-   "away": "Al Jazira Club",
-   "status": "finished",
-   "conf": 73,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "0-1 (11%) · 1-0 (10%)",
-   "double_chance": "12 73%",
-   "corner": "N/D",
-   "over": "Under 2.5 56%",
-   "btts": "BTTS NON 51%",
-   "analyse": "Resultat 1-2 | 1X2 OK | DC OK | O/U RATE | BTTS RATE | Score RATE | pronostic fige avant match",
-   "contexte": "Face-à-face (1 confrontation) : Arkadag FK 0V · 0N · Al Jazira Club 1V (scores : 1-2) - trop peu pour influer  ||  Arkadag FK : repos 14 j  ||  Al Jazira Club : repos 14 j",
-   "day": "2026-12-09",
-   "kickoff": "2026-12-09T13:45Z",
-   "prio": 12,
-   "live_score": "1-2",
    "minute": "FT"
   }
  ]
