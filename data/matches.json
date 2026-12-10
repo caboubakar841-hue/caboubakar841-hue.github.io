@@ -1,7 +1,7 @@
 {
- "date": "2026-12-10 21:02 UTC",
+ "date": "2026-12-10 21:11 UTC",
  "version": "V17",
- "ts": "2026-12-10T21:02:53.799630+00:00",
+ "ts": "2026-12-10T21:11:15.857165+00:00",
  "stats": {
   "n": 710,
   "n_avant": 344,
@@ -30,13 +30,205 @@
   "Matchs sans données masqués (remplacés par d'autres) : 39",
   "Matchs africains affichés (à venir / live) : 0",
   "Matchs ajoutés par le filet « tous les matchs ESPN » : 35",
-  "Cartes à venir affichées : 40 (jours : 2026-12-10, 2026-12-11, 2026-12-12)",
+  "Cartes à venir affichées : 40 (jours : 2026-12-11, 2026-12-12)",
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:775~e:401915283\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 3 s"
+  "Durée du run : 6 s"
  ],
  "tickets": [
+  {
+   "v": 2,
+   "day": "2026-12-11",
+   "eligible": 26,
+   "tickets": [
+    {
+     "name": "Ticket 10 matchs (risqué)",
+     "rule": "60 à 79 %",
+     "target": 10,
+     "n": 10,
+     "legs": [
+      {
+       "id": "401938065",
+       "match": "The Strongest vs Guabirá",
+       "league": "Liga Bolivie",
+       "time": "22:30",
+       "pick": "Over 2.5 buts",
+       "code": "O25",
+       "p": 75,
+       "ok": null,
+       "score": null
+      },
+      {
+       "id": "401884704",
+       "match": "Hamburg SV vs Schalke 04",
+       "league": "Bundesliga",
+       "time": "19:30",
+       "pick": "Double chance 12 (pas de nul)",
+       "code": "12",
+       "p": 73,
+       "ok": null,
+       "score": null
+      },
+      {
+       "id": "401883094",
+       "match": "Almería vs Albacete",
+       "league": "La Liga 2",
+       "time": "19:30",
+       "pick": "Under 3.5 buts",
+       "code": "U35",
+       "p": 73,
+       "ok": null,
+       "score": null
+      },
+      {
+       "id": "401875485",
+       "match": "De Graafschap vs FC Dordrecht",
+       "league": "Dutch Keuken Kampioen Divisie",
+       "time": "19:00",
+       "pick": "Double chance 12 (pas de nul)",
+       "code": "12",
+       "p": 72,
+       "ok": null,
+       "score": null
+      },
+      {
+       "id": "401874775",
+       "match": "Udinese vs Frosinone",
+       "league": "Serie A",
+       "time": "19:45",
+       "pick": "BTTS OUI",
+       "code": "BY",
+       "p": 72,
+       "ok": null,
+       "score": null
+      },
+      {
+       "id": "401938064",
+       "match": "Aurora vs Blooming",
+       "league": "Liga Bolivie",
+       "time": "22:30",
+       "pick": "Over 1.5 buts",
+       "code": "O15",
+       "p": 72,
+       "ok": null,
+       "score": null
+      },
+      {
+       "id": "401882773",
+       "match": "Elche vs Sevilla",
+       "league": "La Liga",
+       "time": "20:00",
+       "pick": "Double chance X2 (nul ou Sevilla)",
+       "code": "X2",
+       "p": 72,
+       "ok": null,
+       "score": null
+      },
+      {
+       "id": "401900860",
+       "match": "Al Ittihad vs Al Ahli",
+       "league": "Saudi Pro League",
+       "time": "17:30",
+       "pick": "Double chance X2 (nul ou Al Ahli)",
+       "code": "X2",
+       "p": 71,
+       "ok": null,
+       "score": null
+      },
+      {
+       "id": "401892127",
+       "match": "Perth Glory FC vs Melbourne City FC",
+       "league": "A-League",
+       "time": "10:45",
+       "pick": "Over 1.5 buts",
+       "code": "O15",
+       "p": 71,
+       "ok": null,
+       "score": null
+      },
+      {
+       "id": "401881726",
+       "match": "Austria Lustenau vs TSV Hartberg",
+       "league": "Bundesliga (AUT)",
+       "time": "18:30",
+       "pick": "Double chance X2 (nul ou TSV Hartberg)",
+       "code": "X2",
+       "p": 71,
+       "ok": null,
+       "score": null
+      }
+     ],
+     "combined": 3.9,
+     "status": "en cours"
+    },
+    {
+     "name": "Ticket 5 matchs (sûr)",
+     "rule": "80 % ou plus",
+     "target": 5,
+     "n": 5,
+     "legs": [
+      {
+       "id": "401902846",
+       "match": "Tottenham Hotspur (F) vs Charlton Athletic (F)",
+       "league": "Women's Super League (F)",
+       "time": "19:00",
+       "pick": "Double chance 1X (Tottenham Hotspur (F) ou nul)",
+       "code": "1X",
+       "p": 95,
+       "ok": null,
+       "score": null
+      },
+      {
+       "id": "401875484",
+       "match": "Heracles Almelo vs FC Volendam",
+       "league": "Dutch Keuken Kampioen Divisie",
+       "time": "19:00",
+       "pick": "Over 1.5 buts",
+       "code": "O15",
+       "p": 93,
+       "ok": null,
+       "score": null
+      },
+      {
+       "id": "401902851",
+       "match": "Everton (F) vs Arsenal (F)",
+       "league": "Women's Super League (F)",
+       "time": "19:00",
+       "pick": "Under 3.5 buts",
+       "code": "U35",
+       "p": 93,
+       "ok": null,
+       "score": null
+      },
+      {
+       "id": "401888364",
+       "match": "Çorum FK vs Amed SFK",
+       "league": "Super Lig",
+       "time": "17:00",
+       "pick": "Over 1.5 buts",
+       "code": "O15",
+       "p": 92,
+       "ok": null,
+       "score": null
+      },
+      {
+       "id": "401875482",
+       "match": "Jong AZ vs NAC Breda",
+       "league": "Dutch Keuken Kampioen Divisie",
+       "time": "19:00",
+       "pick": "Over 1.5 buts",
+       "code": "O15",
+       "p": 91,
+       "ok": null,
+       "score": null
+      }
+     ],
+     "combined": 68.6,
+     "status": "en cours"
+    }
+   ]
+  },
   {
    "v": 2,
    "day": "2026-12-10",
@@ -2532,198 +2724,6 @@
      "status": "perdu"
     }
    ]
-  },
-  {
-   "v": 2,
-   "day": "2026-11-27",
-   "eligible": 25,
-   "tickets": [
-    {
-     "name": "Ticket 10 matchs (risqué)",
-     "rule": "60 à 79 %",
-     "target": 10,
-     "n": 10,
-     "legs": [
-      {
-       "id": "401912683",
-       "match": "Vila Nova vs Atlético Goianiense",
-       "league": "Brazilian Serie B",
-       "time": "23:00",
-       "pick": "Double chance 12 (pas de nul)",
-       "code": "12",
-       "p": 74,
-       "ok": true,
-       "score": "2-0"
-      },
-      {
-       "id": "401885045",
-       "match": "VfL Bochum vs SV Darmstadt 98",
-       "league": "2. Bundesliga",
-       "time": "17:30",
-       "pick": "Double chance 12 (pas de nul)",
-       "code": "12",
-       "p": 74,
-       "ok": true,
-       "score": "2-0"
-      },
-      {
-       "id": "401878930",
-       "match": "OH Leuven vs KV Kortrijk",
-       "league": "Pro League",
-       "time": "19:45",
-       "pick": "Double chance 12 (pas de nul)",
-       "code": "12",
-       "p": 73,
-       "ok": false,
-       "score": "2-2"
-      },
-      {
-       "id": "401936607",
-       "match": "Ivory Coast vs Senegal",
-       "league": "Women's International Friendly",
-       "time": "16:00",
-       "pick": "Under 3.5 buts",
-       "code": "U35",
-       "p": 73,
-       "ok": null,
-       "score": null
-      },
-      {
-       "id": "401875833",
-       "match": "Jong Ajax vs Heracles Almelo",
-       "league": "Dutch Keuken Kampioen Divisie",
-       "time": "19:00",
-       "pick": "Over 2.5 buts",
-       "code": "O25",
-       "p": 73,
-       "ok": true,
-       "score": "4-4"
-      },
-      {
-       "id": "401888643",
-       "match": "Nacional Asunción vs Rubio Ñú",
-       "league": "Primera Paraguay",
-       "time": "20:30",
-       "pick": "Over 1.5 buts",
-       "code": "O15",
-       "p": 73,
-       "ok": true,
-       "score": "3-1"
-      },
-      {
-       "id": "401930037",
-       "match": "Independiente Petrolero vs Real Oruro",
-       "league": "Liga Bolivie",
-       "time": "23:00",
-       "pick": "Double chance 1X (Independiente Petrolero ou nul)",
-       "code": "1X",
-       "p": 73,
-       "ok": true,
-       "score": "4-1"
-      },
-      {
-       "id": "401875832",
-       "match": "Jong AZ vs TOP Oss",
-       "league": "Dutch Keuken Kampioen Divisie",
-       "time": "19:00",
-       "pick": "Over 2.5 buts",
-       "code": "O25",
-       "p": 72,
-       "ok": false,
-       "score": "1-0"
-      },
-      {
-       "id": "401892133",
-       "match": "Macarthur FC vs Melbourne City FC",
-       "league": "A-League",
-       "time": "08:40",
-       "pick": "Double chance 12 (pas de nul)",
-       "code": "12",
-       "p": 72,
-       "ok": true,
-       "score": "2-0"
-      },
-      {
-       "id": "401879225",
-       "match": "Nottingham Forest vs Chelsea",
-       "league": "Premier League",
-       "time": "20:00",
-       "pick": "Double chance 12 (pas de nul)",
-       "code": "12",
-       "p": 72,
-       "ok": true,
-       "score": "3-2"
-      }
-     ],
-     "combined": 4.2,
-     "status": "perdu"
-    },
-    {
-     "name": "Ticket 5 matchs (sûr)",
-     "rule": "80 % ou plus",
-     "target": 5,
-     "n": 5,
-     "legs": [
-      {
-       "id": "401875536",
-       "match": "FC Groningen vs Willem II",
-       "league": "Eredivisie",
-       "time": "19:00",
-       "pick": "Over 1.5 buts",
-       "code": "O15",
-       "p": 95,
-       "ok": true,
-       "score": "1-1"
-      },
-      {
-       "id": "401888557",
-       "match": "Sportivo Luqueño vs Club Olimpia",
-       "league": "Primera Paraguay",
-       "time": "23:00",
-       "pick": "Double chance X2 (nul ou Club Olimpia)",
-       "code": "X2",
-       "p": 91,
-       "ok": true,
-       "score": "1-2"
-      },
-      {
-       "id": "401884720",
-       "match": "Werder Bremen vs Borussia Mönchengladbach",
-       "league": "Bundesliga",
-       "time": "19:30",
-       "pick": "Over 1.5 buts",
-       "code": "O15",
-       "p": 91,
-       "ok": true,
-       "score": "3-3"
-      },
-      {
-       "id": "401874563",
-       "match": "Sønderjyske Fodbold vs Brøndby IF",
-       "league": "Superliga (DEN)",
-       "time": "18:00",
-       "pick": "Over 1.5 buts",
-       "code": "O15",
-       "p": 91,
-       "ok": true,
-       "score": "1-1"
-      },
-      {
-       "id": "401875831",
-       "match": "Jong FC Utrecht vs Almere City",
-       "league": "Dutch Keuken Kampioen Divisie",
-       "time": "19:00",
-       "pick": "Over 1.5 buts",
-       "code": "O15",
-       "p": 91,
-       "ok": true,
-       "score": "3-1"
-      }
-     ],
-     "combined": 65.1,
-     "status": "gagné"
-    }
-   ]
   }
  ],
  "matches": [
@@ -2745,7 +2745,7 @@
    "kickoff": "2026-12-10T20:00Z",
    "prio": 1,
    "live_score": "3-0",
-   "minute": "HT"
+   "minute": "49'"
   },
   {
    "league": "Ligue Europa",
@@ -2764,8 +2764,8 @@
    "day": "2026-12-10",
    "kickoff": "2026-12-10T20:00Z",
    "prio": 1,
-   "live_score": "2-1",
-   "minute": "HT"
+   "live_score": "2-2",
+   "minute": "53'"
   },
   {
    "league": "Ligue Europa",
@@ -2804,8 +2804,8 @@
    "day": "2026-12-10",
    "kickoff": "2026-12-10T20:00Z",
    "prio": 1,
-   "live_score": "3-0",
-   "minute": "HT"
+   "live_score": "4-0",
+   "minute": "52'"
   },
   {
    "league": "Ligue Europa",
@@ -2824,8 +2824,8 @@
    "day": "2026-12-10",
    "kickoff": "2026-12-10T20:00Z",
    "prio": 1,
-   "live_score": "1-1",
-   "minute": "HT"
+   "live_score": "2-1",
+   "minute": "53'"
   },
   {
    "league": "Ligue Europa",
@@ -2845,7 +2845,7 @@
    "kickoff": "2026-12-10T20:00Z",
    "prio": 1,
    "live_score": "1-1",
-   "minute": "HT"
+   "minute": "51'"
   },
   {
    "league": "Ligue Europa",
@@ -2865,7 +2865,7 @@
    "kickoff": "2026-12-10T20:00Z",
    "prio": 1,
    "live_score": "1-0",
-   "minute": "HT"
+   "minute": "52'"
   },
   {
    "league": "Ligue Europa",
@@ -2885,7 +2885,7 @@
    "kickoff": "2026-12-10T20:00Z",
    "prio": 1,
    "live_score": "0-1",
-   "minute": "HT"
+   "minute": "53'"
   },
   {
    "league": "Conference League",
@@ -2905,7 +2905,7 @@
    "kickoff": "2026-12-10T20:00Z",
    "prio": 2,
    "live_score": "0-0",
-   "minute": "HT"
+   "minute": "54'"
   },
   {
    "league": "Conference League",
@@ -2925,7 +2925,7 @@
    "kickoff": "2026-12-10T20:00Z",
    "prio": 2,
    "live_score": "1-0",
-   "minute": "HT"
+   "minute": "52'"
   },
   {
    "league": "Conference League",
@@ -2945,7 +2945,7 @@
    "kickoff": "2026-12-10T20:00Z",
    "prio": 2,
    "live_score": "2-2",
-   "minute": "HT"
+   "minute": "52'"
   },
   {
    "league": "Conference League",
@@ -2965,7 +2965,7 @@
    "kickoff": "2026-12-10T20:00Z",
    "prio": 2,
    "live_score": "0-2",
-   "minute": "HT"
+   "minute": "50'"
   },
   {
    "league": "Conference League",
@@ -2985,7 +2985,7 @@
    "kickoff": "2026-12-10T20:00Z",
    "prio": 2,
    "live_score": "0-0",
-   "minute": "46'"
+   "minute": "55'"
   },
   {
    "league": "Conference League",
@@ -3004,8 +3004,8 @@
    "day": "2026-12-10",
    "kickoff": "2026-12-10T20:00Z",
    "prio": 2,
-   "live_score": "0-0",
-   "minute": "HT"
+   "live_score": "1-0",
+   "minute": "53'"
   },
   {
    "league": "League One",
@@ -3024,8 +3024,28 @@
    "day": "2026-12-10",
    "kickoff": "2026-12-10T20:00Z",
    "prio": 9,
+   "live_score": "1-0",
+   "minute": "55'"
+  },
+  {
+   "league": "Guatemalan Liga Nacional",
+   "home": "Xelajú MC",
+   "away": "Antigua GFC",
+   "status": "live",
+   "conf": 51,
+   "victoire": "Victoire Xelajú MC",
+   "score_exact": "1-0 (11%) · 2-0 (10%)",
+   "double_chance": "12 77%",
+   "corner": "N/D",
+   "over": "Under 2.5 51%",
+   "btts": "BTTS NON 52%",
+   "analyse": "2026-12-10 | Buts attendus Xelajú MC 1.9 - Antigua GFC 0.8 | 1/N/2 : 51/23/26% | base sur 20 et 18 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (8 confrontations) : Xelajú MC 2V · 2N · Antigua GFC 4V (scores : 0-2 x2, 1-1 x2, 1-2)  ||  Xelajú MC : repos 5 j | prochains : Antigua GFC (Guatemalan Liga Nacional, 3 j)  ||  Antigua GFC : repos 12 j | prochains : Xelajú MC (Guatemalan Liga Nacional, 3 j)",
+   "day": "2026-12-10",
+   "kickoff": "2026-12-10T21:00Z",
+   "prio": 9,
    "live_score": "0-0",
-   "minute": "47'"
+   "minute": "7'"
   },
   {
    "league": "Copa Chile",
@@ -3045,7 +3065,7 @@
    "kickoff": "2026-12-10T21:00Z",
    "prio": 13,
    "live_score": "0-0",
-   "minute": "1'"
+   "minute": "9'"
   },
   {
    "league": "Copa Chile",
@@ -3065,25 +3085,7 @@
    "kickoff": "2026-12-10T21:00Z",
    "prio": 13,
    "live_score": "0-0",
-   "minute": "3'"
-  },
-  {
-   "league": "Guatemalan Liga Nacional",
-   "home": "Xelajú MC",
-   "away": "Antigua GFC",
-   "status": "today",
-   "conf": 51,
-   "victoire": "Victoire Xelajú MC",
-   "score_exact": "1-0 (11%) · 2-0 (10%)",
-   "double_chance": "12 77%",
-   "corner": "N/D",
-   "over": "Under 2.5 51%",
-   "btts": "BTTS NON 52%",
-   "analyse": "2026-12-10 | Buts attendus Xelajú MC 1.9 - Antigua GFC 0.8 | 1/N/2 : 51/23/26% | base sur 20 et 18 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (8 confrontations) : Xelajú MC 2V · 2N · Antigua GFC 4V (scores : 0-2 x2, 1-1 x2, 1-2)  ||  Xelajú MC : repos 5 j | prochains : Antigua GFC (Guatemalan Liga Nacional, 3 j)  ||  Antigua GFC : repos 12 j | prochains : Xelajú MC (Guatemalan Liga Nacional, 3 j)",
-   "day": "2026-12-10",
-   "kickoff": "2026-12-10T21:00Z",
-   "prio": 9
+   "minute": "12'"
   },
   {
    "league": "Bundesliga",
@@ -3785,6 +3787,24 @@
    "contexte": "Al Ittihad : repos 4 j  ||  Al Ahli : repos 3 j",
    "day": "2026-12-11",
    "kickoff": "2026-12-11T17:30Z",
+   "prio": 13
+  },
+  {
+   "league": "Saudi Pro League",
+   "home": "Al Qadsiah",
+   "away": "Al Fateh",
+   "status": "today",
+   "conf": 72,
+   "victoire": "Victoire Al Qadsiah",
+   "score_exact": "2-1 (9%) · 3-1 (8%)",
+   "double_chance": "1X 88%",
+   "corner": "N/D",
+   "over": "Over 2.5 73%",
+   "btts": "BTTS OUI 61%",
+   "analyse": "2026-12-11 | Buts attendus Al Qadsiah 2.7 - Al Fateh 1.1 | 1/N/2 : 72/15/12% | base sur 6 et 0 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "⚠️ Peu ou pas de données pour : Al Fateh (estimation neutre, très incertaine). Al Qadsiah : repos 4 j  ||  Al Fateh",
+   "day": "2026-12-11",
+   "kickoff": "2026-12-11T11:40Z",
    "prio": 13
   },
   {
