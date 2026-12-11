@@ -1,10 +1,10 @@
 {
- "date": "2026-12-11 10:26 UTC",
+ "date": "2026-12-11 10:35 UTC",
  "version": "V17",
- "ts": "2026-12-11T10:26:59.644245+00:00",
+ "ts": "2026-12-11T10:35:17.810734+00:00",
  "stats": {
-  "n": 693,
-  "n_avant": 260,
+  "n": 694,
+  "n_avant": 261,
   "dc": 76,
   "over": 57,
   "btts": 56,
@@ -12,20 +12,20 @@
   "1x2": 53,
   "n_fav": 329,
   "serre": 74,
-  "n_serre": 364,
+  "n_serre": 365,
   "base_dom": 47,
   "n_euro": 27,
   "dc_euro": 70,
-  "n_ctx": 162,
+  "n_ctx": 163,
   "brier_ctx": 0.642,
   "brier_base": 0.639,
-  "n_h2h": 140,
-  "brier_h2h": 0.631,
+  "n_h2h": 141,
+  "brier_h2h": 0.63,
   "brier_noh2h": 0.629
  },
  "diag": [
   "Compétitions suivies : 91 dont 15 découvertes automatiquement",
-  "Matchs trouvés aujourd'hui par compétition : ned.2 10, fra.2 5, ger.2 2, eng.w.1 2, bol.1 2, aus.1 2, eng.2 1, esp.1 1, esp.2 1, ita.1 1, ger.1 1, fra.1 1",
+  "Matchs trouvés aujourd'hui par compétition : ned.2 10, fra.2 5, ger.2 2, eng.w.1 2, bol.1 2, eng.2 1, esp.1 1, esp.2 1, ita.1 1, ger.1 1, fra.1 1, por.1 1",
   "Matchs ignorés car illisibles : 0",
   "Matchs sans données masqués (remplacés par d'autres) : 40",
   "Matchs africains affichés (à venir / live) : 0",
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:776~e:401915511\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 3 s"
+  "Durée du run : 4 s"
  ],
  "tickets": [
   {
@@ -2728,26 +2728,6 @@
  ],
  "matches": [
   {
-   "league": "A-League",
-   "home": "Adelaide United FC",
-   "away": "Macarthur FC",
-   "status": "live",
-   "conf": 75,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "1-2 (9%) · 2-1 (8%)",
-   "double_chance": "12 75%",
-   "corner": "N/D",
-   "over": "Over 2.5 57%",
-   "btts": "BTTS OUI 60%",
-   "analyse": "2026-12-11 | Buts attendus Adelaide United FC 1.5 - Macarthur FC 1.5 | 1/N/2 : 34/25/41% | base sur 5 et 6 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (8 confrontations) : Adelaide United FC 2V · 2N · Macarthur FC 4V (scores : 1-1 x2, 1-2 x2, 3-4)  ||  Adelaide United FC : repos 5 j | prochains : Brisbane Roar FC (A-League, 4 j), Newcastle Jets (A-League, 9 j)  ||  Macarthur FC : repos 14 j | prochains : Central Coast Mariners FC (A-League, 10 j)",
-   "day": "2026-12-11",
-   "kickoff": "2026-12-11T08:40Z",
-   "prio": 12,
-   "live_score": "0-1",
-   "minute": "90'"
-  },
-  {
    "league": "Bundesliga",
    "home": "Hamburg SV",
    "away": "Schalke 04",
@@ -3466,6 +3446,26 @@
    "day": "2026-12-12",
    "kickoff": "2026-12-12T13:00Z",
    "prio": 3
+  },
+  {
+   "league": "A-League",
+   "home": "Adelaide United FC",
+   "away": "Macarthur FC",
+   "status": "finished",
+   "conf": 75,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "1-2 (9%) · 2-1 (8%)",
+   "double_chance": "12 75%",
+   "corner": "N/D",
+   "over": "Over 2.5 57%",
+   "btts": "BTTS OUI 60%",
+   "analyse": "Resultat 0-1 | 1X2 OK | DC OK | O/U RATE | BTTS RATE | Score RATE | pronostic fige avant match",
+   "contexte": "Face-à-face (8 confrontations) : Adelaide United FC 2V · 2N · Macarthur FC 4V (scores : 1-1 x2, 1-2 x2, 3-4)  ||  Adelaide United FC : repos 5 j | prochains : Brisbane Roar FC (A-League, 4 j), Newcastle Jets (A-League, 9 j)  ||  Macarthur FC : repos 14 j | prochains : Central Coast Mariners FC (A-League, 10 j)",
+   "day": "2026-12-11",
+   "kickoff": "2026-12-11T08:40Z",
+   "prio": 12,
+   "live_score": "0-1",
+   "minute": "FT"
   },
   {
    "league": "Liga MX",
@@ -4245,26 +4245,6 @@
    "kickoff": "2026-12-10T02:07Z",
    "prio": 13,
    "live_score": "1-1",
-   "minute": "FT"
-  },
-  {
-   "league": "Honduran Liga Nacional",
-   "home": "Real España",
-   "away": "Club Deportivo Olimpia",
-   "status": "finished",
-   "conf": 81,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "1-2 (9%) · 2-1 (8%)",
-   "double_chance": "12 81%",
-   "corner": "N/D",
-   "over": "Over 2.5 68%",
-   "btts": "BTTS OUI 66%",
-   "analyse": "Resultat 3-4 | 1X2 OK | DC OK | O/U OK | BTTS OK | Score RATE | pronostic fige avant match",
-   "contexte": "⚠️ Peu ou pas de données pour : Club Deportivo Olimpia (estimation neutre, très incertaine). Face-à-face (8 confrontations) : Real España 2V · 1N · Club Deportivo Olimpia 5V (scores : 1-2 x2, 0-1 x2, 1-1)  ||  Real España : repos 3 j | prochains : Club Deportivo Olimpia (Honduran Liga Nacional, 3 j)  ||  Club Deportivo Olimpia : repos 11 j | prochains : Real España (Honduran Liga Nacional, 3 j)",
-   "day": "2026-12-10",
-   "kickoff": "2026-12-10T01:30Z",
-   "prio": 9,
-   "live_score": "3-4",
    "minute": "FT"
   }
  ]
