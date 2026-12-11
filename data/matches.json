@@ -1,7 +1,7 @@
 {
- "date": "2026-12-11 03:28 UTC",
+ "date": "2026-12-11 03:37 UTC",
  "version": "V17",
- "ts": "2026-12-11T03:28:57.745920+00:00",
+ "ts": "2026-12-11T03:37:23.025057+00:00",
  "stats": {
   "n": 692,
   "n_avant": 259,
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:776~e:401915511\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 10 s"
+  "Durée du run : 5 s"
  ],
  "tickets": [
   {
@@ -2728,26 +2728,6 @@
  ],
  "matches": [
   {
-   "league": "Honduran Liga Nacional",
-   "home": "FC Motagua",
-   "away": "Club Deportivo Marathón",
-   "status": "live",
-   "conf": 68,
-   "victoire": "Serré : Nul ou FC Motagua",
-   "score_exact": "2-2 (11%) · 2-1 (6%)",
-   "double_chance": "1X 68%",
-   "corner": "N/D",
-   "over": "Over 2.5 69%",
-   "btts": "BTTS OUI 75%",
-   "analyse": "2026-12-11 | Buts attendus FC Motagua 2.0 - Club Deportivo Marathón 1.8 | 1/N/2 : 34/33/32% | base sur 3 et 1 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "⚠️ Peu ou pas de données pour : Club Deportivo Marathón (estimation neutre, très incertaine). Face-à-face (8 confrontations) : FC Motagua 1V · 5N · Club Deportivo Marathón 2V (scores : 1-1 x3, 0-1 x2, 3-3)  ||  FC Motagua : repos 5 j | prochains : Club Deportivo Marathón (Honduran Liga Nacional, 3 j)  ||  Club Deportivo Marathón : repos 12 j | prochains : FC Motagua (Honduran Liga Nacional, 3 j)",
-   "day": "2026-12-11",
-   "kickoff": "2026-12-11T01:30Z",
-   "prio": 9,
-   "live_score": "3-2",
-   "minute": "90'"
-  },
-  {
    "league": "Liga MX",
    "home": "Cruz Azul",
    "away": "Guadalajara",
@@ -2764,8 +2744,8 @@
    "day": "2026-12-11",
    "kickoff": "2026-12-11T02:00Z",
    "prio": 12,
-   "live_score": "0-1",
-   "minute": "56'"
+   "live_score": "1-1",
+   "minute": "64'"
   },
   {
    "league": "Bundesliga",
@@ -3486,6 +3466,26 @@
    "day": "2026-12-11",
    "kickoff": "2026-12-11T18:00Z",
    "prio": 13
+  },
+  {
+   "league": "Honduran Liga Nacional",
+   "home": "FC Motagua",
+   "away": "Club Deportivo Marathón",
+   "status": "finished",
+   "conf": 68,
+   "victoire": "Serré : Nul ou FC Motagua",
+   "score_exact": "2-2 (11%) · 2-1 (6%)",
+   "double_chance": "1X 68%",
+   "corner": "N/D",
+   "over": "Over 2.5 69%",
+   "btts": "BTTS OUI 75%",
+   "analyse": "Resultat 3-2 | 1X2 OK | DC OK | O/U OK | BTTS OK | Score RATE | pronostic fige avant match",
+   "contexte": "⚠️ Peu ou pas de données pour : Club Deportivo Marathón (estimation neutre, très incertaine). Face-à-face (8 confrontations) : FC Motagua 1V · 5N · Club Deportivo Marathón 2V (scores : 1-1 x3, 0-1 x2, 3-3)  ||  FC Motagua : repos 5 j | prochains : Club Deportivo Marathón (Honduran Liga Nacional, 3 j)  ||  Club Deportivo Marathón : repos 12 j | prochains : FC Motagua (Honduran Liga Nacional, 3 j)",
+   "day": "2026-12-11",
+   "kickoff": "2026-12-11T01:30Z",
+   "prio": 9,
+   "live_score": "3-2",
+   "minute": "FT"
   },
   {
    "league": "Guatemalan Liga Nacional",
@@ -4265,26 +4265,6 @@
    "kickoff": "2026-12-10T00:30Z",
    "prio": 12,
    "live_score": "2-2",
-   "minute": "FT"
-  },
-  {
-   "league": "Liga Colombia",
-   "home": "Independiente Santa Fe",
-   "away": "Independiente Medellín",
-   "status": "finished",
-   "conf": 50,
-   "victoire": "Victoire Independiente Santa Fe",
-   "score_exact": "1-0 (12%) · 2-0 (10%)",
-   "double_chance": "1X 79%",
-   "corner": "N/D",
-   "over": "Under 2.5 55%",
-   "btts": "BTTS NON 52%",
-   "analyse": "Resultat 2-0 | 1X2 OK | DC OK | O/U OK | BTTS OK | Score OK | pronostic fige avant match",
-   "contexte": "Face-à-face (8 confrontations) : Independiente Santa Fe 3V · 3N · Independiente Medellín 2V (scores : 1-1 x2, 2-1 x2, 1-2)  ||  Independiente Santa Fe : repos 3 j  ||  Independiente Medellín : repos 3 j",
-   "day": "2026-12-10",
-   "kickoff": "2026-12-10T00:30Z",
-   "prio": 12,
-   "live_score": "2-0",
    "minute": "FT"
   }
  ]
