@@ -1,42 +1,234 @@
 {
- "date": "2026-12-11 22:26 UTC",
+ "date": "2026-12-11 22:34 UTC",
  "version": "V17",
- "ts": "2026-12-11T22:26:03.638971+00:00",
+ "ts": "2026-12-11T22:34:34.574030+00:00",
  "stats": {
-  "n": 726,
-  "n_avant": 292,
+  "n": 727,
+  "n_avant": 293,
   "dc": 76,
   "over": 57,
   "btts": 56,
-  "score": 17,
+  "score": 18,
   "1x2": 53,
   "n_fav": 343,
   "serre": 74,
-  "n_serre": 383,
+  "n_serre": 384,
   "base_dom": 46,
   "n_euro": 27,
   "dc_euro": 70,
-  "n_ctx": 181,
+  "n_ctx": 182,
   "brier_ctx": 0.636,
-  "brier_base": 0.637,
-  "n_h2h": 159,
+  "brier_base": 0.638,
+  "n_h2h": 160,
   "brier_h2h": 0.625,
-  "brier_noh2h": 0.628
+  "brier_noh2h": 0.629
  },
  "diag": [
   "Compétitions suivies : 91 dont 15 découvertes automatiquement",
-  "Matchs trouvés aujourd'hui par compétition : bol.1 2, ecu.1 1",
+  "Matchs trouvés aujourd'hui par compétition : bol.1 2",
   "Matchs ignorés car illisibles : 0",
   "Matchs sans données masqués (remplacés par d'autres) : 39",
   "Matchs africains affichés (à venir / live) : 0",
   "Matchs ajoutés par le filet « tous les matchs ESPN » : 51",
-  "Cartes à venir affichées : 40 (jours : 2026-12-11, 2026-12-12, 2026-12-13)",
+  "Cartes à venir affichées : 40 (jours : 2026-12-12, 2026-12-13)",
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:776~e:401915511\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 7 s"
+  "Durée du run : 2 s"
  ],
  "tickets": [
+  {
+   "v": 2,
+   "day": "2026-12-12",
+   "eligible": 27,
+   "tickets": [
+    {
+     "name": "Ticket 10 matchs (risqué)",
+     "rule": "60 à 79 %",
+     "target": 10,
+     "n": 10,
+     "legs": [
+      {
+       "id": "401878744",
+       "match": "Ipswich Town vs Newcastle United",
+       "league": "Premier League",
+       "time": "15:00",
+       "pick": "Double chance 12 (pas de nul)",
+       "code": "12",
+       "p": 76,
+       "ok": null,
+       "score": null
+      },
+      {
+       "id": "401899496",
+       "match": "Juve Stabia vs Padova",
+       "league": "Serie B",
+       "time": "14:00",
+       "pick": "Over 1.5 buts",
+       "code": "O15",
+       "p": 73,
+       "ok": null,
+       "score": null
+      },
+      {
+       "id": "401876371",
+       "match": "Nice vs Lens",
+       "league": "Ligue 1",
+       "time": "19:45",
+       "pick": "Double chance 12 (pas de nul)",
+       "code": "12",
+       "p": 73,
+       "ok": null,
+       "score": null
+      },
+      {
+       "id": "401884703",
+       "match": "FC Cologne vs RB Leipzig",
+       "league": "Bundesliga",
+       "time": "14:30",
+       "pick": "Double chance X2 (nul ou RB Leipzig)",
+       "code": "X2",
+       "p": 73,
+       "ok": null,
+       "score": null
+      },
+      {
+       "id": "401885026",
+       "match": "Holstein Kiel vs Hannover 96",
+       "league": "2. Bundesliga",
+       "time": "12:00",
+       "pick": "Double chance 1X (Holstein Kiel ou nul)",
+       "code": "1X",
+       "p": 72,
+       "ok": null,
+       "score": null
+      },
+      {
+       "id": "401880091",
+       "match": "Stoke City vs West Bromwich Albion",
+       "league": "Championship",
+       "time": "12:30",
+       "pick": "Double chance X2 (nul ou West Bromwich Albion)",
+       "code": "X2",
+       "p": 72,
+       "ok": null,
+       "score": null
+      },
+      {
+       "id": "401876373",
+       "match": "Le Havre AC vs Le Mans",
+       "league": "Ligue 1",
+       "time": "19:45",
+       "pick": "Double chance X2 (nul ou Le Mans)",
+       "code": "X2",
+       "p": 72,
+       "ok": null,
+       "score": null
+      },
+      {
+       "id": "401876370",
+       "match": "Paris Saint-Germain vs Paris FC",
+       "league": "Ligue 1",
+       "time": "16:15",
+       "pick": "Under 3.5 buts",
+       "code": "U35",
+       "p": 72,
+       "ok": null,
+       "score": null
+      },
+      {
+       "id": "401880094",
+       "match": "Preston North End vs Middlesbrough",
+       "league": "Championship",
+       "time": "12:30",
+       "pick": "Under 3.5 buts",
+       "code": "U35",
+       "p": 71,
+       "ok": null,
+       "score": null
+      },
+      {
+       "id": "401878743",
+       "match": "Liverpool vs Leeds United",
+       "league": "Premier League",
+       "time": "15:00",
+       "pick": "Double chance 1X (Liverpool ou nul)",
+       "code": "1X",
+       "p": 71,
+       "ok": null,
+       "score": null
+      }
+     ],
+     "combined": 4.0,
+     "status": "en cours"
+    },
+    {
+     "name": "Ticket 5 matchs (sûr)",
+     "rule": "80 % ou plus",
+     "target": 5,
+     "n": 5,
+     "legs": [
+      {
+       "id": "401882770",
+       "match": "Málaga vs Barcelona",
+       "league": "La Liga",
+       "time": "17:30",
+       "pick": "Over 1.5 buts",
+       "code": "O15",
+       "p": 97,
+       "ok": null,
+       "score": null
+      },
+      {
+       "id": "401882775",
+       "match": "Real Betis vs Racing Santander",
+       "league": "La Liga",
+       "time": "20:00",
+       "pick": "Over 1.5 buts",
+       "code": "O15",
+       "p": 94,
+       "ok": null,
+       "score": null
+      },
+      {
+       "id": "401885029",
+       "match": "Hertha Berlin vs SV Darmstadt 98",
+       "league": "2. Bundesliga",
+       "time": "12:00",
+       "pick": "Double chance 1X (Hertha Berlin ou nul)",
+       "code": "1X",
+       "p": 92,
+       "ok": null,
+       "score": null
+      },
+      {
+       "id": "401878742",
+       "match": "Manchester City vs Chelsea",
+       "league": "Premier League",
+       "time": "17:30",
+       "pick": "Over 1.5 buts",
+       "code": "O15",
+       "p": 89,
+       "ok": null,
+       "score": null
+      },
+      {
+       "id": "401884705",
+       "match": "Borussia Mönchengladbach vs Eintracht Frankfurt",
+       "league": "Bundesliga",
+       "time": "17:30",
+       "pick": "Over 1.5 buts",
+       "code": "O15",
+       "p": 89,
+       "ok": null,
+       "score": null
+      }
+     ],
+     "combined": 67.0,
+     "status": "en cours"
+    }
+   ]
+  },
   {
    "v": 2,
    "day": "2026-12-11",
@@ -2532,226 +2724,14 @@
      "status": "gagné"
     }
    ]
-  },
-  {
-   "v": 2,
-   "day": "2026-11-28",
-   "eligible": 26,
-   "tickets": [
-    {
-     "name": "Ticket 10 matchs (risqué)",
-     "rule": "60 à 79 %",
-     "target": 10,
-     "n": 10,
-     "legs": [
-      {
-       "id": "401874977",
-       "match": "Internazionale vs Genoa",
-       "league": "Serie A",
-       "time": "19:45",
-       "pick": "Double chance 12 (pas de nul)",
-       "code": "12",
-       "p": 77,
-       "ok": true,
-       "score": "4-0"
-      },
-      {
-       "id": "401883101",
-       "match": "Las Palmas vs FC Andorra",
-       "league": "La Liga 2",
-       "time": "13:00",
-       "pick": "Double chance 12 (pas de nul)",
-       "code": "12",
-       "p": 74,
-       "ok": true,
-       "score": "4-1"
-      },
-      {
-       "id": "401885044",
-       "match": "Dynamo Dresden vs St. Pauli",
-       "league": "2. Bundesliga",
-       "time": "12:00",
-       "pick": "Double chance 1X (Dynamo Dresden ou nul)",
-       "code": "1X",
-       "p": 74,
-       "ok": true,
-       "score": "2-1"
-      },
-      {
-       "id": "401882793",
-       "match": "Elche vs Atlético Madrid",
-       "league": "La Liga",
-       "time": "17:30",
-       "pick": "Under 3.5 buts",
-       "code": "U35",
-       "p": 73,
-       "ok": false,
-       "score": "2-3"
-      },
-      {
-       "id": "401880135",
-       "match": "Blackburn Rovers vs Charlton Athletic",
-       "league": "Championship",
-       "time": "12:30",
-       "pick": "Under 3.5 buts",
-       "code": "U35",
-       "p": 73,
-       "ok": true,
-       "score": "1-0"
-      },
-      {
-       "id": "401881252",
-       "match": "Bristol Rovers vs Tranmere Rovers",
-       "league": "League Two",
-       "time": "12:30",
-       "pick": "Over 1.5 buts",
-       "code": "O15",
-       "p": 73,
-       "ok": true,
-       "score": "1-3"
-      },
-      {
-       "id": "401882790",
-       "match": "Málaga vs Athletic Club",
-       "league": "La Liga",
-       "time": "15:15",
-       "pick": "Double chance 12 (pas de nul)",
-       "code": "12",
-       "p": 73,
-       "ok": true,
-       "score": "3-4"
-      },
-      {
-       "id": "401880131",
-       "match": "Preston North End vs Norwich City",
-       "league": "Championship",
-       "time": "12:30",
-       "pick": "Double chance X2 (nul ou Norwich City)",
-       "code": "X2",
-       "p": 72,
-       "ok": true,
-       "score": "1-1"
-      },
-      {
-       "id": "401880724",
-       "match": "Peterborough United vs Cambridge United",
-       "league": "League One",
-       "time": "12:30",
-       "pick": "Under 3.5 buts",
-       "code": "U35",
-       "p": 72,
-       "ok": true,
-       "score": "1-2"
-      },
-      {
-       "id": "401879227",
-       "match": "Leeds United vs Coventry City",
-       "league": "Premier League",
-       "time": "15:00",
-       "pick": "Under 3.5 buts",
-       "code": "U35",
-       "p": 72,
-       "ok": true,
-       "score": "3-0"
-      }
-     ],
-     "combined": 4.4,
-     "status": "perdu"
-    },
-    {
-     "name": "Ticket 5 matchs (sûr)",
-     "rule": "80 % ou plus",
-     "target": 5,
-     "n": 5,
-     "legs": [
-      {
-       "id": "401885046",
-       "match": "Hertha Berlin vs Karlsruher SC",
-       "league": "2. Bundesliga",
-       "time": "12:00",
-       "pick": "Double chance 1X (Hertha Berlin ou nul)",
-       "code": "1X",
-       "p": 97,
-       "ok": true,
-       "score": "4-0"
-      },
-      {
-       "id": "401885043",
-       "match": "Holstein Kiel vs Kaiserslautern",
-       "league": "2. Bundesliga",
-       "time": "12:00",
-       "pick": "Under 3.5 buts",
-       "code": "U35",
-       "p": 92,
-       "ok": true,
-       "score": "3-0"
-      },
-      {
-       "id": "401884719",
-       "match": "SC Paderborn 07 vs Schalke 04",
-       "league": "Bundesliga",
-       "time": "14:30",
-       "pick": "Under 3.5 buts",
-       "code": "U35",
-       "p": 92,
-       "ok": false,
-       "score": "8-1"
-      },
-      {
-       "id": "401882789",
-       "match": "Real Madrid vs Alavés",
-       "league": "La Liga",
-       "time": "20:00",
-       "pick": "Double chance 1X (Real Madrid ou nul)",
-       "code": "1X",
-       "p": 92,
-       "ok": false,
-       "score": "1-2"
-      },
-      {
-       "id": "401933727",
-       "match": "Columbus Crew vs Inter Miami CF",
-       "league": "MLS",
-       "time": "01:00",
-       "pick": "Over 1.5 buts",
-       "code": "O15",
-       "p": 90,
-       "ok": false,
-       "score": "1-0"
-      }
-     ],
-     "combined": 67.7,
-     "status": "perdu"
-    }
-   ]
   }
  ],
  "matches": [
   {
-   "league": "Liga Equateur",
-   "home": "Mushuc Runa",
-   "away": "Deportivo Cuenca",
-   "status": "live",
-   "conf": 69,
-   "victoire": "Serré : Nul ou Deportivo Cuenca",
-   "score_exact": "1-1 (16%) · 0-1 (10%)",
-   "double_chance": "X2 69%",
-   "corner": "N/D",
-   "over": "Under 2.5 57%",
-   "btts": "BTTS OUI 52%",
-   "analyse": "2026-12-11 | Buts attendus Mushuc Runa 1.2 - Deportivo Cuenca 1.3 | 1/N/2 : 31/34/36% | base sur 13 et 13 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (8 confrontations) : Mushuc Runa 2V · 4N · Deportivo Cuenca 2V (scores : 1-1 x3, 0-5, 3-1)  ||  Mushuc Runa : repos 6 j  ||  Deportivo Cuenca : repos 5 j",
-   "day": "2026-12-11",
-   "kickoff": "2026-12-11T20:30Z",
-   "prio": 12,
-   "live_score": "1-1",
-   "minute": "90'+1'"
-  },
-  {
    "league": "Liga Bolivie",
    "home": "Aurora",
    "away": "Blooming",
-   "status": "today",
+   "status": "live",
    "conf": 55,
    "victoire": "Victoire Aurora",
    "score_exact": "1-0 (13%) · 2-0 (11%)",
@@ -2763,13 +2743,15 @@
    "contexte": "Face-à-face (8 confrontations) : Aurora 4V · 1N · Blooming 3V (scores : 3-1, 0-1, 4-2)  ||  Aurora : repos 5 j  ||  Blooming : repos 4 j",
    "day": "2026-12-11",
    "kickoff": "2026-12-11T22:30Z",
-   "prio": 12
+   "prio": 12,
+   "live_score": "1-0",
+   "minute": "4'"
   },
   {
    "league": "Liga Bolivie",
    "home": "The Strongest",
    "away": "Guabirá",
-   "status": "today",
+   "status": "live",
    "conf": 62,
    "victoire": "Victoire The Strongest",
    "score_exact": "2-1 (8%) · 3-1 (7%)",
@@ -2781,7 +2763,9 @@
    "contexte": "Face-à-face (8 confrontations) : The Strongest 3V · 1N · Guabirá 4V (scores : 0-0, 1-0, 1-4)  ||  The Strongest : repos 4 j  ||  Guabirá : repos 5 j",
    "day": "2026-12-11",
    "kickoff": "2026-12-11T22:30Z",
-   "prio": 12
+   "prio": 12,
+   "live_score": "0-0",
+   "minute": "4'"
   },
   {
    "league": "La Liga",
@@ -3466,6 +3450,62 @@
    "day": "2026-12-12",
    "kickoff": "2026-12-12T14:00Z",
    "prio": 9
+  },
+  {
+   "league": "Serie B",
+   "home": "Pisa",
+   "away": "Ascoli",
+   "status": "today",
+   "conf": 80,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "2-1 (9%) · 1-2 (8%)",
+   "double_chance": "12 80%",
+   "corner": "N/D",
+   "over": "Over 2.5 59%",
+   "btts": "BTTS OUI 59%",
+   "analyse": "2026-12-12 | Buts attendus Pisa 1.6 - Ascoli 1.3 | 1/N/2 : 46/20/34% | base sur 15 et 15 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (4 confrontations) : Pisa 2V · 0N · Ascoli 2V (scores : 1-2 x2, 2-0, 1-0)  ||  Pisa : 7e/20 (23 pts en 15 m.) | enjeu fort (proche d'une zone cle) | repos 4 j | prochains : Benevento (Serie B, 7 j)  ||  Ascoli : 6e/20 (23 pts en 15 m.) | enjeu fort (proche d'une zone cle) | repos 4 j | prochains : Modena (Serie B, 7 j)",
+   "day": "2026-12-12",
+   "kickoff": "2026-12-12T14:00Z",
+   "prio": 9
+  },
+  {
+   "league": "Championship",
+   "home": "Blackburn Rovers",
+   "away": "Derby County",
+   "status": "today",
+   "conf": 51,
+   "victoire": "Victoire Blackburn Rovers",
+   "score_exact": "3-0 (5%) · 4-0 (2%)",
+   "double_chance": "12 80%",
+   "corner": "N/D",
+   "over": "Over 2.5 51%",
+   "btts": "BTTS NON 50%",
+   "analyse": "2026-12-12 | Buts attendus Blackburn Rovers 1.7 - Derby County 1.0 | 1/N/2 : 51/20/30% | base sur 18 et 18 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (4 confrontations) : Blackburn Rovers 1V · 0N · Derby County 3V (scores : 1-2 x2, 4-2, 1-3)  ||  Blackburn Rovers : 15e/24 (25 pts en 18 m.) | repos 4 j | prochains : Southampton (Championship, 7 j)  ||  Derby County : 23e/24 (14 pts en 18 m.) | enjeu fort (proche d'une zone cle) | repos 3 j | prochains : Lincoln City (Championship, 7 j)",
+   "day": "2026-12-12",
+   "kickoff": "2026-12-12T15:00Z",
+   "prio": 9
+  },
+  {
+   "league": "Liga Equateur",
+   "home": "Mushuc Runa",
+   "away": "Deportivo Cuenca",
+   "status": "finished",
+   "conf": 69,
+   "victoire": "Serré : Nul ou Deportivo Cuenca",
+   "score_exact": "1-1 (16%) · 0-1 (10%)",
+   "double_chance": "X2 69%",
+   "corner": "N/D",
+   "over": "Under 2.5 57%",
+   "btts": "BTTS OUI 52%",
+   "analyse": "Resultat 1-1 | 1X2 OK | DC OK | O/U OK | BTTS OK | Score OK | pronostic fige avant match",
+   "contexte": "Face-à-face (8 confrontations) : Mushuc Runa 2V · 4N · Deportivo Cuenca 2V (scores : 1-1 x3, 0-5, 3-1)  ||  Mushuc Runa : repos 6 j  ||  Deportivo Cuenca : repos 5 j",
+   "day": "2026-12-11",
+   "kickoff": "2026-12-11T20:30Z",
+   "prio": 12,
+   "live_score": "1-1",
+   "minute": "FT"
   },
   {
    "league": "Liga Portugal",
@@ -4245,26 +4285,6 @@
    "kickoff": "2026-12-11T01:30Z",
    "prio": 9,
    "live_score": "3-2",
-   "minute": "FT"
-  },
-  {
-   "league": "Guatemalan Liga Nacional",
-   "home": "Xelajú MC",
-   "away": "Antigua GFC",
-   "status": "finished",
-   "conf": 51,
-   "victoire": "Victoire Xelajú MC",
-   "score_exact": "1-0 (11%) · 2-0 (10%)",
-   "double_chance": "12 77%",
-   "corner": "N/D",
-   "over": "Under 2.5 51%",
-   "btts": "BTTS NON 52%",
-   "analyse": "Resultat 3-0 | 1X2 OK | DC OK | O/U RATE | BTTS OK | Score RATE | pronostic fige avant match",
-   "contexte": "Face-à-face (8 confrontations) : Xelajú MC 2V · 2N · Antigua GFC 4V (scores : 0-2 x2, 1-1 x2, 1-2)  ||  Xelajú MC : repos 5 j | prochains : Antigua GFC (Guatemalan Liga Nacional, 3 j)  ||  Antigua GFC : repos 12 j | prochains : Xelajú MC (Guatemalan Liga Nacional, 3 j)",
-   "day": "2026-12-10",
-   "kickoff": "2026-12-10T21:00Z",
-   "prio": 9,
-   "live_score": "3-0",
    "minute": "FT"
   }
  ]
