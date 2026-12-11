@@ -1,31 +1,31 @@
 {
- "date": "2026-12-11 21:27 UTC",
+ "date": "2026-12-11 21:35 UTC",
  "version": "V17",
- "ts": "2026-12-11T21:27:20.694216+00:00",
+ "ts": "2026-12-11T21:35:42.426423+00:00",
  "stats": {
-  "n": 718,
-  "n_avant": 284,
+  "n": 720,
+  "n_avant": 286,
   "dc": 76,
   "over": 57,
   "btts": 56,
   "score": 18,
   "1x2": 53,
-  "n_fav": 339,
+  "n_fav": 340,
   "serre": 74,
-  "n_serre": 379,
+  "n_serre": 380,
   "base_dom": 46,
   "n_euro": 27,
   "dc_euro": 70,
-  "n_ctx": 177,
-  "brier_ctx": 0.631,
-  "brier_base": 0.629,
-  "n_h2h": 155,
-  "brier_h2h": 0.619,
-  "brier_noh2h": 0.619
+  "n_ctx": 179,
+  "brier_ctx": 0.634,
+  "brier_base": 0.633,
+  "n_h2h": 157,
+  "brier_h2h": 0.622,
+  "brier_noh2h": 0.624
  },
  "diag": [
   "Compétitions suivies : 91 dont 15 découvertes automatiquement",
-  "Matchs trouvés aujourd'hui par compétition : bol.1 2, eng.2 1, esp.1 1, esp.2 1, ita.1 1, fra.1 1, por.1 1, bel.1 1, fra.w.1 1, ecu.1 1",
+  "Matchs trouvés aujourd'hui par compétition : bol.1 2, eng.2 1, esp.1 1, ita.1 1, por.1 1, bel.1 1, fra.w.1 1, ecu.1 1",
   "Matchs ignorés car illisibles : 0",
   "Matchs sans données masqués (remplacés par d'autres) : 39",
   "Matchs africains affichés (à venir / live) : 0",
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:776~e:401915511\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 5 s"
+  "Durée du run : 8 s"
  ],
  "tickets": [
   {
@@ -78,8 +78,8 @@
        "pick": "Under 3.5 buts",
        "code": "U35",
        "p": 73,
-       "ok": null,
-       "score": null
+       "ok": false,
+       "score": "3-3"
       },
       {
        "id": "401875485",
@@ -2745,7 +2745,7 @@
    "kickoff": "2026-12-11T20:00Z",
    "prio": 3,
    "live_score": "0-0",
-   "minute": "67'"
+   "minute": "75'"
   },
   {
    "league": "Serie A",
@@ -2765,27 +2765,7 @@
    "kickoff": "2026-12-11T19:45Z",
    "prio": 3,
    "live_score": "2-2",
-   "minute": "83'"
-  },
-  {
-   "league": "Ligue 1",
-   "home": "AJ Auxerre",
-   "away": "Toulouse",
-   "status": "live",
-   "conf": 75,
-   "victoire": "Serré : Nul ou Toulouse",
-   "score_exact": "1-2 (9%) · 2-2 (7%)",
-   "double_chance": "X2 75%",
-   "corner": "N/D",
-   "over": "Over 2.5 54%",
-   "btts": "BTTS OUI 59%",
-   "analyse": "2026-12-11 | Buts attendus AJ Auxerre 1.2 - Toulouse 1.7 | 1/N/2 : 25/30/45% | base sur 12 et 12 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (6 confrontations) : AJ Auxerre 1V · 3N · Toulouse 2V (scores : 0-5, 1-1, 0-2)  ||  AJ Auxerre : 15e/18 (12 pts en 12 m.) | repos 6 j | prochains : Union Cosnoise (Coupe de France, 8 j)  ||  Toulouse : 11e/18 (17 pts en 12 m.) | repos 7 j | prochains : Nice (Coupe de France, 7 j)",
-   "day": "2026-12-11",
-   "kickoff": "2026-12-11T19:45Z",
-   "prio": 3,
-   "live_score": "1-1",
-   "minute": "86'"
+   "minute": "90'+1'"
   },
   {
    "league": "Championship",
@@ -2805,27 +2785,7 @@
    "kickoff": "2026-12-11T20:00Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "70'"
-  },
-  {
-   "league": "La Liga 2",
-   "home": "Almería",
-   "away": "Albacete",
-   "status": "live",
-   "conf": 59,
-   "victoire": "Victoire Almería",
-   "score_exact": "1-0 (12%) · 2-0 (12%)",
-   "double_chance": "1X 85%",
-   "corner": "N/D",
-   "over": "Under 2.5 52%",
-   "btts": "BTTS NON 54%",
-   "analyse": "2026-12-11 | Buts attendus Almería 2.0 - Albacete 0.7 | 1/N/2 : 59/26/15% | base sur 15 et 15 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (4 confrontations) : Almería 1V · 2N · Albacete 1V (scores : 3-1, 1-2, 4-4)  ||  Almería : 2e/22 (35 pts en 15 m.) | repos 5 j | prochains : Real Valladolid (La Liga 2, 8 j)  ||  Albacete : 15e/22 (17 pts en 15 m.) | repos 5 j | prochains : Castellón (Coupe du Roi, 5 j), Mallorca (La Liga 2, 9 j)",
-   "day": "2026-12-11",
-   "kickoff": "2026-12-11T19:30Z",
-   "prio": 9,
-   "live_score": "3-3",
-   "minute": "90'+4'"
+   "minute": "78'"
   },
   {
    "league": "Liga Portugal",
@@ -2845,7 +2805,7 @@
    "kickoff": "2026-12-11T20:15Z",
    "prio": 9,
    "live_score": "0-1",
-   "minute": "50'"
+   "minute": "58'"
   },
   {
    "league": "Pro League",
@@ -2865,7 +2825,7 @@
    "kickoff": "2026-12-11T19:45Z",
    "prio": 9,
    "live_score": "0-1",
-   "minute": "85'"
+   "minute": "90'+3'"
   },
   {
    "league": "Première Ligue féminine (F)",
@@ -2884,8 +2844,8 @@
    "day": "2026-12-11",
    "kickoff": "2026-12-11T20:00Z",
    "prio": 11,
-   "live_score": "4-1",
-   "minute": "68'"
+   "live_score": "5-1",
+   "minute": "76'"
   },
   {
    "league": "Liga Equateur",
@@ -3626,6 +3586,46 @@
    "day": "2026-12-12",
    "kickoff": "2026-12-12T14:00Z",
    "prio": 9
+  },
+  {
+   "league": "Ligue 1",
+   "home": "AJ Auxerre",
+   "away": "Toulouse",
+   "status": "finished",
+   "conf": 75,
+   "victoire": "Serré : Nul ou Toulouse",
+   "score_exact": "1-2 (9%) · 2-2 (7%)",
+   "double_chance": "X2 75%",
+   "corner": "N/D",
+   "over": "Over 2.5 54%",
+   "btts": "BTTS OUI 59%",
+   "analyse": "Resultat 1-1 | 1X2 OK | DC OK | O/U RATE | BTTS OK | Score RATE | pronostic fige avant match",
+   "contexte": "Face-à-face (6 confrontations) : AJ Auxerre 1V · 3N · Toulouse 2V (scores : 0-5, 1-1, 0-2)  ||  AJ Auxerre : 15e/18 (12 pts en 12 m.) | repos 6 j | prochains : Union Cosnoise (Coupe de France, 8 j)  ||  Toulouse : 11e/18 (17 pts en 12 m.) | repos 7 j | prochains : Nice (Coupe de France, 7 j)",
+   "day": "2026-12-11",
+   "kickoff": "2026-12-11T19:45Z",
+   "prio": 3,
+   "live_score": "1-1",
+   "minute": "FT"
+  },
+  {
+   "league": "La Liga 2",
+   "home": "Almería",
+   "away": "Albacete",
+   "status": "finished",
+   "conf": 59,
+   "victoire": "Victoire Almería",
+   "score_exact": "1-0 (12%) · 2-0 (12%)",
+   "double_chance": "1X 85%",
+   "corner": "N/D",
+   "over": "Under 2.5 52%",
+   "btts": "BTTS NON 54%",
+   "analyse": "Resultat 3-3 | 1X2 RATE | DC OK | O/U RATE | BTTS RATE | Score RATE | pronostic fige avant match",
+   "contexte": "Face-à-face (4 confrontations) : Almería 1V · 2N · Albacete 1V (scores : 3-1, 1-2, 4-4)  ||  Almería : 2e/22 (35 pts en 15 m.) | repos 5 j | prochains : Real Valladolid (La Liga 2, 8 j)  ||  Albacete : 15e/22 (17 pts en 15 m.) | repos 5 j | prochains : Castellón (Coupe du Roi, 5 j), Mallorca (La Liga 2, 9 j)",
+   "day": "2026-12-11",
+   "kickoff": "2026-12-11T19:30Z",
+   "prio": 9,
+   "live_score": "3-3",
+   "minute": "FT"
   },
   {
    "league": "Bundesliga",
@@ -4385,46 +4385,6 @@
    "kickoff": "2026-12-10T20:00Z",
    "prio": 1,
    "live_score": "4-0",
-   "minute": "FT"
-  },
-  {
-   "league": "Ligue Europa",
-   "home": "Benfica",
-   "away": "OFI Crete",
-   "status": "finished",
-   "conf": 77,
-   "victoire": "Victoire Benfica",
-   "score_exact": "2-1 (9%) · 3-1 (8%)",
-   "double_chance": "1X 91%",
-   "corner": "N/D",
-   "over": "Over 2.5 70%",
-   "btts": "BTTS OUI 54%",
-   "analyse": "Resultat 6-1 | 1X2 OK | DC OK | O/U OK | BTTS OK | Score RATE | pronostic fige avant match",
-   "contexte": "⚠️ Coupe d'Europe : forces comparées via des coefficients de championnat estimés (moins fiable). Benfica : 1e/18 (30 pts en 11 m.) | repos 5 j | prochains : Braga (Liga Portugal, 4 j), Rio Ave (Liga Portugal, 11 j)  ||  OFI Crete : 5e/14 (20 pts en 12 m.) | repos 4 j | prochains : Kifisia (Super League (GRE), 4 j), Kalamata (Super League (GRE), 10 j)",
-   "day": "2026-12-10",
-   "kickoff": "2026-12-10T20:00Z",
-   "prio": 1,
-   "live_score": "6-1",
-   "minute": "FT"
-  },
-  {
-   "league": "Ligue Europa",
-   "home": "Levski Sofia",
-   "away": "Lillestrom",
-   "status": "finished",
-   "conf": 75,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "1-2 (9%) · 2-1 (8%)",
-   "double_chance": "12 75%",
-   "corner": "N/D",
-   "over": "Over 2.5 56%",
-   "btts": "BTTS OUI 59%",
-   "analyse": "Resultat 3-3 | 1X2 RATE | DC RATE | O/U OK | BTTS OK | Score RATE | pronostic fige avant match",
-   "contexte": "⚠️ Coupe d'Europe : forces comparées via des coefficients de championnat estimés (moins fiable). ⚠️ Peu ou pas de données pour : Levski Sofia (estimation neutre, très incertaine). Levski Sofia : repos 14 j  ||  Lillestrom : repos 4 j | prochains : Tromso (Norwegian Eliteserien, 3 j)",
-   "day": "2026-12-10",
-   "kickoff": "2026-12-10T20:00Z",
-   "prio": 1,
-   "live_score": "3-3",
    "minute": "FT"
   }
  ]
