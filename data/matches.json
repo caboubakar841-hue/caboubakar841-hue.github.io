@@ -1,31 +1,31 @@
 {
- "date": "2026-12-11 21:35 UTC",
+ "date": "2026-12-11 21:44 UTC",
  "version": "V17",
- "ts": "2026-12-11T21:35:42.426423+00:00",
+ "ts": "2026-12-11T21:44:13.289055+00:00",
  "stats": {
-  "n": 720,
-  "n_avant": 286,
+  "n": 722,
+  "n_avant": 288,
   "dc": 76,
   "over": 57,
   "btts": 56,
   "score": 18,
   "1x2": 53,
-  "n_fav": 340,
+  "n_fav": 342,
   "serre": 74,
   "n_serre": 380,
   "base_dom": 46,
   "n_euro": 27,
   "dc_euro": 70,
-  "n_ctx": 179,
-  "brier_ctx": 0.634,
-  "brier_base": 0.633,
-  "n_h2h": 157,
-  "brier_h2h": 0.622,
-  "brier_noh2h": 0.624
+  "n_ctx": 180,
+  "brier_ctx": 0.636,
+  "brier_base": 0.636,
+  "n_h2h": 158,
+  "brier_h2h": 0.625,
+  "brier_noh2h": 0.627
  },
  "diag": [
   "Compétitions suivies : 91 dont 15 découvertes automatiquement",
-  "Matchs trouvés aujourd'hui par compétition : bol.1 2, eng.2 1, esp.1 1, ita.1 1, por.1 1, bel.1 1, fra.w.1 1, ecu.1 1",
+  "Matchs trouvés aujourd'hui par compétition : bol.1 2, eng.2 1, esp.1 1, por.1 1, fra.w.1 1, ecu.1 1",
   "Matchs ignorés car illisibles : 0",
   "Matchs sans données masqués (remplacés par d'autres) : 39",
   "Matchs africains affichés (à venir / live) : 0",
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:776~e:401915511\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 8 s"
+  "Durée du run : 5 s"
  ],
  "tickets": [
   {
@@ -100,8 +100,8 @@
        "pick": "BTTS OUI",
        "code": "BY",
        "p": 72,
-       "ok": null,
-       "score": null
+       "ok": true,
+       "score": "2-3"
       },
       {
        "id": "401938064",
@@ -2745,27 +2745,7 @@
    "kickoff": "2026-12-11T20:00Z",
    "prio": 3,
    "live_score": "0-0",
-   "minute": "75'"
-  },
-  {
-   "league": "Serie A",
-   "home": "Udinese",
-   "away": "Frosinone",
-   "status": "live",
-   "conf": 59,
-   "victoire": "Victoire Frosinone",
-   "score_exact": "1-2 (8%) · 1-3 (7%)",
-   "double_chance": "12 82%",
-   "corner": "N/D",
-   "over": "Over 2.5 77%",
-   "btts": "BTTS OUI 72%",
-   "analyse": "2026-12-11 | Buts attendus Udinese 1.5 - Frosinone 2.5 | 1/N/2 : 22/18/59% | base sur 13 et 13 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (2 confrontations) : Udinese 1V · 1N · Frosinone 0V (scores : 0-0, 1-0) - trop peu pour influer  ||  Udinese : 20e/20 (8 pts en 13 m.) | repos 5 j | prochains : Genoa (Serie A, 9 j)  ||  Frosinone : 6e/20 (24 pts en 13 m.) | repos 6 j | prochains : Lazio (Serie A, 7 j)",
-   "day": "2026-12-11",
-   "kickoff": "2026-12-11T19:45Z",
-   "prio": 3,
-   "live_score": "2-2",
-   "minute": "90'+1'"
+   "minute": "84'"
   },
   {
    "league": "Championship",
@@ -2785,7 +2765,7 @@
    "kickoff": "2026-12-11T20:00Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "78'"
+   "minute": "86'"
   },
   {
    "league": "Liga Portugal",
@@ -2805,27 +2785,7 @@
    "kickoff": "2026-12-11T20:15Z",
    "prio": 9,
    "live_score": "0-1",
-   "minute": "58'"
-  },
-  {
-   "league": "Pro League",
-   "home": "Racing Genk",
-   "away": "OH Leuven",
-   "status": "live",
-   "conf": 59,
-   "victoire": "Victoire Racing Genk",
-   "score_exact": "1-0 (14%) · 2-0 (12%)",
-   "double_chance": "1X 80%",
-   "corner": "N/D",
-   "over": "Under 2.5 54%",
-   "btts": "BTTS NON 56%",
-   "analyse": "2026-12-11 | Buts attendus Racing Genk 1.7 - OH Leuven 0.8 | 1/N/2 : 59/21/20% | base sur 10 et 11 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (8 confrontations) : Racing Genk 5V · 1N · OH Leuven 2V (scores : 2-0 x2, 2-1 x2, 3-1)  ||  Racing Genk : 7e/18 (15 pts en 10 m.) | repos 12 j | prochains : Royal Charleroi SC (Pro League, 8 j)  ||  OH Leuven : 9e/18 (13 pts en 11 m.) | repos 14 j | prochains : Antwerp (Pro League, 7 j)",
-   "day": "2026-12-11",
-   "kickoff": "2026-12-11T19:45Z",
-   "prio": 9,
-   "live_score": "0-1",
-   "minute": "90'+3'"
+   "minute": "67'"
   },
   {
    "league": "Première Ligue féminine (F)",
@@ -2845,7 +2805,7 @@
    "kickoff": "2026-12-11T20:00Z",
    "prio": 11,
    "live_score": "5-1",
-   "minute": "76'"
+   "minute": "84'"
   },
   {
    "league": "Liga Equateur",
@@ -2865,7 +2825,7 @@
    "kickoff": "2026-12-11T20:30Z",
    "prio": 12,
    "live_score": "1-1",
-   "minute": "HT"
+   "minute": "49'"
   },
   {
    "league": "Liga Bolivie",
@@ -3588,6 +3548,26 @@
    "prio": 9
   },
   {
+   "league": "Serie A",
+   "home": "Udinese",
+   "away": "Frosinone",
+   "status": "finished",
+   "conf": 59,
+   "victoire": "Victoire Frosinone",
+   "score_exact": "1-2 (8%) · 1-3 (7%)",
+   "double_chance": "12 82%",
+   "corner": "N/D",
+   "over": "Over 2.5 77%",
+   "btts": "BTTS OUI 72%",
+   "analyse": "Resultat 2-3 | 1X2 OK | DC OK | O/U OK | BTTS OK | Score RATE | pronostic fige avant match",
+   "contexte": "Face-à-face (2 confrontations) : Udinese 1V · 1N · Frosinone 0V (scores : 0-0, 1-0) - trop peu pour influer  ||  Udinese : 20e/20 (8 pts en 13 m.) | repos 5 j | prochains : Genoa (Serie A, 9 j)  ||  Frosinone : 6e/20 (24 pts en 13 m.) | repos 6 j | prochains : Lazio (Serie A, 7 j)",
+   "day": "2026-12-11",
+   "kickoff": "2026-12-11T19:45Z",
+   "prio": 3,
+   "live_score": "2-3",
+   "minute": "FT"
+  },
+  {
    "league": "Ligue 1",
    "home": "AJ Auxerre",
    "away": "Toulouse",
@@ -3605,6 +3585,26 @@
    "kickoff": "2026-12-11T19:45Z",
    "prio": 3,
    "live_score": "1-1",
+   "minute": "FT"
+  },
+  {
+   "league": "Pro League",
+   "home": "Racing Genk",
+   "away": "OH Leuven",
+   "status": "finished",
+   "conf": 59,
+   "victoire": "Victoire Racing Genk",
+   "score_exact": "1-0 (14%) · 2-0 (12%)",
+   "double_chance": "1X 80%",
+   "corner": "N/D",
+   "over": "Under 2.5 54%",
+   "btts": "BTTS NON 56%",
+   "analyse": "Resultat 0-2 | 1X2 RATE | DC RATE | O/U OK | BTTS OK | Score RATE | pronostic fige avant match",
+   "contexte": "Face-à-face (8 confrontations) : Racing Genk 5V · 1N · OH Leuven 2V (scores : 2-0 x2, 2-1 x2, 3-1)  ||  Racing Genk : 7e/18 (15 pts en 10 m.) | repos 12 j | prochains : Royal Charleroi SC (Pro League, 8 j)  ||  OH Leuven : 9e/18 (13 pts en 11 m.) | repos 14 j | prochains : Antwerp (Pro League, 7 j)",
+   "day": "2026-12-11",
+   "kickoff": "2026-12-11T19:45Z",
+   "prio": 9,
+   "live_score": "0-2",
    "minute": "FT"
   },
   {
@@ -4345,46 +4345,6 @@
    "kickoff": "2026-12-10T20:00Z",
    "prio": 1,
    "live_score": "3-0",
-   "minute": "FT"
-  },
-  {
-   "league": "Ligue Europa",
-   "home": "AFC Bournemouth",
-   "away": "Viktoria Plzen",
-   "status": "finished",
-   "conf": 81,
-   "victoire": "Victoire AFC Bournemouth",
-   "score_exact": "3-1 (8%) · 2-1 (8%)",
-   "double_chance": "1X 93%",
-   "corner": "N/D",
-   "over": "Over 2.5 74%",
-   "btts": "BTTS OUI 54%",
-   "analyse": "Resultat 2-3 | 1X2 RATE | DC RATE | O/U OK | BTTS OK | Score RATE | pronostic fige avant match",
-   "contexte": "⚠️ Coupe d'Europe : forces comparées via des coefficients de championnat estimés (moins fiable). ⚠️ Peu ou pas de données pour : Viktoria Plzen (estimation neutre, très incertaine). AFC Bournemouth : 4e/20 (22 pts en 13 m.) | repos 5 j | prochains : Arsenal (Premier League, 3 j), Liverpool (Coupe de la Ligue (ENG), 6 j), Coventry City (Premier League, 9 j)  ||  Viktoria Plzen : repos 14 j",
-   "day": "2026-12-10",
-   "kickoff": "2026-12-10T20:00Z",
-   "prio": 1,
-   "live_score": "2-3",
-   "minute": "FT"
-  },
-  {
-   "league": "Ligue Europa",
-   "home": "Bayer Leverkusen",
-   "away": "Besiktas",
-   "status": "finished",
-   "conf": 50,
-   "victoire": "Victoire Bayer Leverkusen",
-   "score_exact": "2-1 (8%) · 3-1 (6%)",
-   "double_chance": "12 80%",
-   "corner": "N/D",
-   "over": "Over 2.5 79%",
-   "btts": "BTTS OUI 76%",
-   "analyse": "Resultat 4-0 | 1X2 OK | DC OK | O/U OK | BTTS RATE | Score RATE | pronostic fige avant match",
-   "contexte": "⚠️ Coupe d'Europe : forces comparées via des coefficients de championnat estimés (moins fiable). Bayer Leverkusen : 3e/18 (25 pts en 12 m.) | repos 5 j | prochains : Werder Bremen (Bundesliga, 3 j), Eintracht Frankfurt (Bundesliga, 9 j)  ||  Besiktas : 3e/18 (26 pts en 12 m.) | repos 4 j | prochains : Gaziantep FK (Super Lig, 4 j), Caykur Rizespor (Super Lig, 10 j)",
-   "day": "2026-12-10",
-   "kickoff": "2026-12-10T20:00Z",
-   "prio": 1,
-   "live_score": "4-0",
    "minute": "FT"
   }
  ]
