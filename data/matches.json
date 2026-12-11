@@ -1,7 +1,7 @@
 {
- "date": "2026-12-11 10:10 UTC",
+ "date": "2026-12-11 10:18 UTC",
  "version": "V17",
- "ts": "2026-12-11T10:10:17.222203+00:00",
+ "ts": "2026-12-11T10:18:44.677709+00:00",
  "stats": {
   "n": 693,
   "n_avant": 260,
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:776~e:401915511\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 5 s"
+  "Durée du run : 2 s"
  ],
  "tickets": [
   {
@@ -2745,7 +2745,7 @@
    "kickoff": "2026-12-11T08:40Z",
    "prio": 12,
    "live_score": "0-1",
-   "minute": "74'"
+   "minute": "82'"
   },
   {
    "league": "Bundesliga",
