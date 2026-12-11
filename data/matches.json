@@ -1,7 +1,7 @@
 {
- "date": "2026-12-11 08:38 UTC",
+ "date": "2026-12-11 08:46 UTC",
  "version": "V17",
- "ts": "2026-12-11T08:38:28.165414+00:00",
+ "ts": "2026-12-11T08:46:44.814756+00:00",
  "stats": {
   "n": 693,
   "n_avant": 260,
@@ -2728,6 +2728,26 @@
  ],
  "matches": [
   {
+   "league": "A-League",
+   "home": "Adelaide United FC",
+   "away": "Macarthur FC",
+   "status": "live",
+   "conf": 75,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "1-2 (9%) · 2-1 (8%)",
+   "double_chance": "12 75%",
+   "corner": "N/D",
+   "over": "Over 2.5 57%",
+   "btts": "BTTS OUI 60%",
+   "analyse": "2026-12-11 | Buts attendus Adelaide United FC 1.5 - Macarthur FC 1.5 | 1/N/2 : 34/25/41% | base sur 5 et 6 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (8 confrontations) : Adelaide United FC 2V · 2N · Macarthur FC 4V (scores : 1-1 x2, 1-2 x2, 3-4)  ||  Adelaide United FC : repos 5 j | prochains : Brisbane Roar FC (A-League, 4 j), Newcastle Jets (A-League, 9 j)  ||  Macarthur FC : repos 14 j | prochains : Central Coast Mariners FC (A-League, 10 j)",
+   "day": "2026-12-11",
+   "kickoff": "2026-12-11T08:40Z",
+   "prio": 12,
+   "live_score": "0-0",
+   "minute": "6'"
+  },
+  {
    "league": "Bundesliga",
    "home": "Hamburg SV",
    "away": "Schalke 04",
@@ -3287,24 +3307,6 @@
   },
   {
    "league": "A-League",
-   "home": "Adelaide United FC",
-   "away": "Macarthur FC",
-   "status": "today",
-   "conf": 75,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "1-2 (9%) · 2-1 (8%)",
-   "double_chance": "12 75%",
-   "corner": "N/D",
-   "over": "Over 2.5 57%",
-   "btts": "BTTS OUI 60%",
-   "analyse": "2026-12-11 | Buts attendus Adelaide United FC 1.5 - Macarthur FC 1.5 | 1/N/2 : 34/25/41% | base sur 5 et 6 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (8 confrontations) : Adelaide United FC 2V · 2N · Macarthur FC 4V (scores : 1-1 x2, 1-2 x2, 3-4)  ||  Adelaide United FC : repos 5 j | prochains : Brisbane Roar FC (A-League, 4 j), Newcastle Jets (A-League, 9 j)  ||  Macarthur FC : repos 14 j | prochains : Central Coast Mariners FC (A-League, 10 j)",
-   "day": "2026-12-11",
-   "kickoff": "2026-12-11T08:40Z",
-   "prio": 12
-  },
-  {
-   "league": "A-League",
    "home": "Perth Glory FC",
    "away": "Melbourne City FC",
    "status": "today",
@@ -3446,6 +3448,24 @@
    "day": "2026-12-11",
    "kickoff": "2026-12-11T18:00Z",
    "prio": 13
+  },
+  {
+   "league": "La Liga",
+   "home": "Levante",
+   "away": "Alavés",
+   "status": "today",
+   "conf": 76,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "1-2 (9%) · 2-1 (8%)",
+   "double_chance": "12 76%",
+   "corner": "N/D",
+   "over": "Over 2.5 57%",
+   "btts": "BTTS OUI 60%",
+   "analyse": "2026-12-12 | Buts attendus Levante 1.5 - Alavés 1.5 | 1/N/2 : 37/24/39% | base sur 13 et 13 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (2 confrontations) : Levante 1V · 0N · Alavés 1V (scores : 1-2, 2-0) - trop peu pour influer  ||  Levante : 17e/20 (11 pts en 13 m.) | repos 7 j | prochains : Getafe (La Liga, 8 j)  ||  Alavés : 11e/20 (16 pts en 13 m.) | repos 8 j | prochains : Girona (Coupe du Roi, 4 j), Elche (La Liga, 8 j)",
+   "day": "2026-12-12",
+   "kickoff": "2026-12-12T13:00Z",
+   "prio": 3
   },
   {
    "league": "Liga MX",
