@@ -1,7 +1,7 @@
 {
- "date": "2026-12-11 15:27 UTC",
+ "date": "2026-12-11 15:36 UTC",
  "version": "V17",
- "ts": "2026-12-11T15:27:45.871773+00:00",
+ "ts": "2026-12-11T15:36:09.278042+00:00",
  "stats": {
   "n": 695,
   "n_avant": 261,
@@ -27,9 +27,9 @@
   "Compétitions suivies : 91 dont 15 découvertes automatiquement",
   "Matchs trouvés aujourd'hui par compétition : ned.2 10, fra.2 5, ger.2 2, eng.w.1 2, bol.1 2, eng.2 1, esp.1 1, esp.2 1, ita.1 1, ger.1 1, fra.1 1, por.1 1",
   "Matchs ignorés car illisibles : 0",
-  "Matchs sans données masqués (remplacés par d'autres) : 39",
+  "Matchs sans données masqués (remplacés par d'autres) : 40",
   "Matchs africains affichés (à venir / live) : 0",
-  "Matchs ajoutés par le filet « tous les matchs ESPN » : 52",
+  "Matchs ajoutés par le filet « tous les matchs ESPN » : 55",
   "Cartes à venir affichées : 40 (jours : 2026-12-11, 2026-12-12, 2026-12-13)",
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:776~e:401915511\"}",
   "Compétitions sans nom : aucune",
@@ -2745,7 +2745,7 @@
    "kickoff": "2026-12-11T14:50Z",
    "prio": 13,
    "live_score": "1-0",
-   "minute": "35'"
+   "minute": "44'"
   },
   {
    "league": "Bundesliga",
