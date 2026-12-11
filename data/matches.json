@@ -1,10 +1,10 @@
 {
- "date": "2026-12-11 12:31 UTC",
+ "date": "2026-12-11 12:40 UTC",
  "version": "V17",
- "ts": "2026-12-11T12:31:57.804650+00:00",
+ "ts": "2026-12-11T12:40:17.064085+00:00",
  "stats": {
-  "n": 694,
-  "n_avant": 261,
+  "n": 695,
+  "n_avant": 262,
   "dc": 76,
   "over": 57,
   "btts": 56,
@@ -12,16 +12,16 @@
   "1x2": 53,
   "n_fav": 329,
   "serre": 74,
-  "n_serre": 365,
-  "base_dom": 47,
+  "n_serre": 366,
+  "base_dom": 46,
   "n_euro": 27,
   "dc_euro": 70,
-  "n_ctx": 163,
+  "n_ctx": 164,
   "brier_ctx": 0.642,
-  "brier_base": 0.639,
-  "n_h2h": 141,
-  "brier_h2h": 0.63,
-  "brier_noh2h": 0.629
+  "brier_base": 0.641,
+  "n_h2h": 142,
+  "brier_h2h": 0.631,
+  "brier_noh2h": 0.632
  },
  "diag": [
   "Compétitions suivies : 91 dont 15 découvertes automatiquement",
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:776~e:401915511\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 5 s"
+  "Durée du run : 3 s"
  ],
  "tickets": [
   {
@@ -144,8 +144,8 @@
        "pick": "Over 1.5 buts",
        "code": "O15",
        "p": 71,
-       "ok": null,
-       "score": null
+       "ok": false,
+       "score": "0-1"
       },
       {
        "id": "401881726",
@@ -160,7 +160,7 @@
       }
      ],
      "combined": 3.9,
-     "status": "en cours"
+     "status": "perdu"
     },
     {
      "name": "Ticket 5 matchs (sûr)",
@@ -2728,26 +2728,6 @@
  ],
  "matches": [
   {
-   "league": "A-League",
-   "home": "Perth Glory FC",
-   "away": "Melbourne City FC",
-   "status": "live",
-   "conf": 79,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "0-1 (11%) · 1-0 (11%)",
-   "double_chance": "12 79%",
-   "corner": "N/D",
-   "over": "Under 2.5 53%",
-   "btts": "BTTS NON 53%",
-   "analyse": "2026-12-11 | Buts attendus Perth Glory FC 1.7 - Melbourne City FC 0.9 | 1/N/2 : 48/21/31% | base sur 6 et 5 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (8 confrontations) : Perth Glory FC 2V · 1N · Melbourne City FC 5V (scores : 1-2, 4-2, 0-8)  ||  Perth Glory FC : repos 6 j | prochains : Sydney FC (A-League, 7 j)  ||  Melbourne City FC : repos 14 j | prochains : Melbourne Victory (A-League, 8 j)",
-   "day": "2026-12-11",
-   "kickoff": "2026-12-11T10:45Z",
-   "prio": 12,
-   "live_score": "0-1",
-   "minute": "88'"
-  },
-  {
    "league": "Saudi Pro League",
    "home": "Al Qadsiah",
    "away": "Al Fateh",
@@ -3486,6 +3466,26 @@
    "day": "2026-12-12",
    "kickoff": "2026-12-12T14:30Z",
    "prio": 3
+  },
+  {
+   "league": "A-League",
+   "home": "Perth Glory FC",
+   "away": "Melbourne City FC",
+   "status": "finished",
+   "conf": 79,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "0-1 (11%) · 1-0 (11%)",
+   "double_chance": "12 79%",
+   "corner": "N/D",
+   "over": "Under 2.5 53%",
+   "btts": "BTTS NON 53%",
+   "analyse": "Resultat 0-1 | 1X2 OK | DC OK | O/U OK | BTTS OK | Score OK | pronostic fige avant match",
+   "contexte": "Face-à-face (8 confrontations) : Perth Glory FC 2V · 1N · Melbourne City FC 5V (scores : 1-2, 4-2, 0-8)  ||  Perth Glory FC : repos 6 j | prochains : Sydney FC (A-League, 7 j)  ||  Melbourne City FC : repos 14 j | prochains : Melbourne Victory (A-League, 8 j)",
+   "day": "2026-12-11",
+   "kickoff": "2026-12-11T10:45Z",
+   "prio": 12,
+   "live_score": "0-1",
+   "minute": "FT"
   },
   {
    "league": "A-League",
@@ -4264,26 +4264,6 @@
    "day": "2026-12-10",
    "kickoff": "2026-12-10T11:30Z",
    "prio": 9,
-   "live_score": "1-1",
-   "minute": "FT"
-  },
-  {
-   "league": "Mexican Liga BBVA MX Femenil",
-   "home": "Guadalajara",
-   "away": "Monterrey",
-   "status": "finished",
-   "conf": 51,
-   "victoire": "Victoire Guadalajara",
-   "score_exact": "1-0 (13%) · 2-0 (10%)",
-   "double_chance": "1X 77%",
-   "corner": "N/D",
-   "over": "Under 2.5 57%",
-   "btts": "BTTS NON 54%",
-   "analyse": "Resultat 1-1 | 1X2 RATE | DC OK | O/U OK | BTTS RATE | Score RATE | pronostic fige avant match",
-   "contexte": "Guadalajara : repos 3 j | prochains : Cruz Azul (Liga MX, 1 j), Cruz Azul (Liga MX, 4 j)  ||  Monterrey : repos 3 j",
-   "day": "2026-12-10",
-   "kickoff": "2026-12-10T02:07Z",
-   "prio": 13,
    "live_score": "1-1",
    "minute": "FT"
   }
