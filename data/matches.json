@@ -1,7 +1,7 @@
 {
- "date": "2026-12-11 20:12 UTC",
+ "date": "2026-12-11 20:20 UTC",
  "version": "V17",
- "ts": "2026-12-11T20:12:21.081270+00:00",
+ "ts": "2026-12-11T20:20:44.952580+00:00",
  "stats": {
   "n": 699,
   "n_avant": 265,
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:776~e:401915511\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 8 s"
+  "Durée du run : 7 s"
  ],
  "tickets": [
   {
@@ -2745,7 +2745,7 @@
    "kickoff": "2026-12-11T20:00Z",
    "prio": 3,
    "live_score": "0-0",
-   "minute": "9'"
+   "minute": "17'"
   },
   {
    "league": "Serie A",
@@ -2764,8 +2764,8 @@
    "day": "2026-12-11",
    "kickoff": "2026-12-11T19:45Z",
    "prio": 3,
-   "live_score": "0-2",
-   "minute": "25'"
+   "live_score": "1-2",
+   "minute": "34'"
   },
   {
    "league": "Bundesliga",
@@ -2784,8 +2784,8 @@
    "day": "2026-12-11",
    "kickoff": "2026-12-11T19:30Z",
    "prio": 3,
-   "live_score": "0-2",
-   "minute": "42'"
+   "live_score": "0-3",
+   "minute": "HT"
   },
   {
    "league": "Ligue 1",
@@ -2805,7 +2805,7 @@
    "kickoff": "2026-12-11T19:45Z",
    "prio": 3,
    "live_score": "0-0",
-   "minute": "27'"
+   "minute": "35'"
   },
   {
    "league": "Championship",
@@ -2825,7 +2825,7 @@
    "kickoff": "2026-12-11T20:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "12'"
+   "minute": "21'"
   },
   {
    "league": "La Liga 2",
@@ -2844,8 +2844,8 @@
    "day": "2026-12-11",
    "kickoff": "2026-12-11T19:30Z",
    "prio": 9,
-   "live_score": "1-1",
-   "minute": "42'"
+   "live_score": "2-1",
+   "minute": "45'+6'"
   },
   {
    "league": "Ligue 2",
@@ -2865,7 +2865,7 @@
    "kickoff": "2026-12-11T19:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "52'"
+   "minute": "61'"
   },
   {
    "league": "Ligue 2",
@@ -2884,8 +2884,8 @@
    "day": "2026-12-11",
    "kickoff": "2026-12-11T19:00Z",
    "prio": 9,
-   "live_score": "2-1",
-   "minute": "53'"
+   "live_score": "2-2",
+   "minute": "61'"
   },
   {
    "league": "Ligue 2",
@@ -2905,7 +2905,7 @@
    "kickoff": "2026-12-11T19:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "55'"
+   "minute": "63'"
   },
   {
    "league": "Ligue 2",
@@ -2925,7 +2925,7 @@
    "kickoff": "2026-12-11T19:00Z",
    "prio": 9,
    "live_score": "2-2",
-   "minute": "51'"
+   "minute": "60'"
   },
   {
    "league": "Ligue 2",
@@ -2944,8 +2944,28 @@
    "day": "2026-12-11",
    "kickoff": "2026-12-11T19:00Z",
    "prio": 9,
-   "live_score": "2-1",
-   "minute": "53'"
+   "live_score": "2-3",
+   "minute": "62'"
+  },
+  {
+   "league": "Liga Portugal",
+   "home": "Académico de Viseu",
+   "away": "Arouca",
+   "status": "live",
+   "conf": 69,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "0-1 (14%) · 1-0 (13%)",
+   "double_chance": "12 69%",
+   "corner": "N/D",
+   "over": "Under 2.5 67%",
+   "btts": "BTTS NON 59%",
+   "analyse": "2026-12-11 | Buts attendus Académico de Viseu 1.0 - Arouca 1.0 | 1/N/2 : 34/31/36% | base sur 10 et 10 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Académico de Viseu : 6e/18 (18 pts en 10 m.) | repos 5 j | prochains : Braga (Liga Portugal, 11 j)  ||  Arouca : 8e/18 (15 pts en 10 m.) | repos 6 j | prochains : Casa Pia (Liga Portugal, 8 j)",
+   "day": "2026-12-11",
+   "kickoff": "2026-12-11T20:15Z",
+   "prio": 9,
+   "live_score": "0-0",
+   "minute": "3'"
   },
   {
    "league": "Pro League",
@@ -2965,7 +2985,7 @@
    "kickoff": "2026-12-11T19:45Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "26'"
+   "minute": "34'"
   },
   {
    "league": "Bundesliga (AUT)",
@@ -2985,7 +3005,7 @@
    "kickoff": "2026-12-11T18:30Z",
    "prio": 9,
    "live_score": "0-5",
-   "minute": "84'"
+   "minute": "90'+2'"
   },
   {
    "league": "Dutch Keuken Kampioen Divisie",
@@ -3004,8 +3024,8 @@
    "day": "2026-12-11",
    "kickoff": "2026-12-11T19:00Z",
    "prio": 10,
-   "live_score": "3-1",
-   "minute": "54'"
+   "live_score": "4-1",
+   "minute": "62'"
   },
   {
    "league": "Dutch Keuken Kampioen Divisie",
@@ -3025,7 +3045,7 @@
    "kickoff": "2026-12-11T19:00Z",
    "prio": 10,
    "live_score": "1-0",
-   "minute": "55'"
+   "minute": "63'"
   },
   {
    "league": "Dutch Keuken Kampioen Divisie",
@@ -3044,8 +3064,8 @@
    "day": "2026-12-11",
    "kickoff": "2026-12-11T19:00Z",
    "prio": 10,
-   "live_score": "3-0",
-   "minute": "55'"
+   "live_score": "4-0",
+   "minute": "63'"
   },
   {
    "league": "Dutch Keuken Kampioen Divisie",
@@ -3065,7 +3085,7 @@
    "kickoff": "2026-12-11T19:00Z",
    "prio": 10,
    "live_score": "3-0",
-   "minute": "52'"
+   "minute": "60'"
   },
   {
    "league": "Dutch Keuken Kampioen Divisie",
@@ -3084,8 +3104,8 @@
    "day": "2026-12-11",
    "kickoff": "2026-12-11T19:00Z",
    "prio": 10,
-   "live_score": "2-0",
-   "minute": "53'"
+   "live_score": "3-0",
+   "minute": "61'"
   },
   {
    "league": "Dutch Keuken Kampioen Divisie",
@@ -3105,7 +3125,7 @@
    "kickoff": "2026-12-11T19:00Z",
    "prio": 10,
    "live_score": "0-2",
-   "minute": "54'"
+   "minute": "62'"
   },
   {
    "league": "Dutch Keuken Kampioen Divisie",
@@ -3125,7 +3145,7 @@
    "kickoff": "2026-12-11T19:00Z",
    "prio": 10,
    "live_score": "0-1",
-   "minute": "52'"
+   "minute": "60'"
   },
   {
    "league": "Dutch Keuken Kampioen Divisie",
@@ -3144,8 +3164,8 @@
    "day": "2026-12-11",
    "kickoff": "2026-12-11T19:00Z",
    "prio": 10,
-   "live_score": "2-0",
-   "minute": "52'"
+   "live_score": "3-0",
+   "minute": "61'"
   },
   {
    "league": "Dutch Keuken Kampioen Divisie",
@@ -3165,7 +3185,7 @@
    "kickoff": "2026-12-11T19:00Z",
    "prio": 10,
    "live_score": "2-0",
-   "minute": "52'"
+   "minute": "61'"
   },
   {
    "league": "Dutch Keuken Kampioen Divisie",
@@ -3185,7 +3205,7 @@
    "kickoff": "2026-12-11T19:00Z",
    "prio": 10,
    "live_score": "3-0",
-   "minute": "55'"
+   "minute": "63'"
   },
   {
    "league": "Scottish Championship",
@@ -3205,7 +3225,7 @@
    "kickoff": "2026-12-11T19:30Z",
    "prio": 10,
    "live_score": "1-3",
-   "minute": "42'"
+   "minute": "HT"
   },
   {
    "league": "Women's Super League (F)",
@@ -3224,8 +3244,8 @@
    "day": "2026-12-11",
    "kickoff": "2026-12-11T19:00Z",
    "prio": 11,
-   "live_score": "0-1",
-   "minute": "53'"
+   "live_score": "0-2",
+   "minute": "61'"
   },
   {
    "league": "Women's Super League (F)",
@@ -3245,7 +3265,7 @@
    "kickoff": "2026-12-11T19:00Z",
    "prio": 11,
    "live_score": "1-0",
-   "minute": "56'"
+   "minute": "65'"
   },
   {
    "league": "Première Ligue féminine (F)",
@@ -3265,25 +3285,7 @@
    "kickoff": "2026-12-11T20:00Z",
    "prio": 11,
    "live_score": "1-0",
-   "minute": "12'"
-  },
-  {
-   "league": "Liga Portugal",
-   "home": "Académico de Viseu",
-   "away": "Arouca",
-   "status": "today",
-   "conf": 69,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "0-1 (14%) · 1-0 (13%)",
-   "double_chance": "12 69%",
-   "corner": "N/D",
-   "over": "Under 2.5 67%",
-   "btts": "BTTS NON 59%",
-   "analyse": "2026-12-11 | Buts attendus Académico de Viseu 1.0 - Arouca 1.0 | 1/N/2 : 34/31/36% | base sur 10 et 10 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Académico de Viseu : 6e/18 (18 pts en 10 m.) | repos 5 j | prochains : Braga (Liga Portugal, 11 j)  ||  Arouca : 8e/18 (15 pts en 10 m.) | repos 6 j | prochains : Casa Pia (Liga Portugal, 8 j)",
-   "day": "2026-12-11",
-   "kickoff": "2026-12-11T20:15Z",
-   "prio": 9
+   "minute": "20'"
   },
   {
    "league": "Liga Equateur",
@@ -3985,6 +3987,24 @@
    "contexte": "Face-à-face (6 confrontations) : Alanyaspor 2V · 3N · Samsunspor 1V (scores : 1-1 x3, 3-1, 1-0)  ||  Alanyaspor : 14e/18 (9 pts en 12 m.) | repos 7 j | prochains : Galatasaray (Super Lig, 7 j)  ||  Samsunspor : 16e/18 (6 pts en 12 m.) | repos 6 j | prochains : Gaziantep FK (Super Lig, 8 j)",
    "day": "2026-12-12",
    "kickoff": "2026-12-12T13:00Z",
+   "prio": 9
+  },
+  {
+   "league": "Serie B",
+   "home": "Juve Stabia",
+   "away": "Padova",
+   "status": "today",
+   "conf": 74,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "2-1 (9%) · 1-2 (7%)",
+   "double_chance": "12 74%",
+   "corner": "N/D",
+   "over": "Under 2.5 52%",
+   "btts": "BTTS OUI 51%",
+   "analyse": "2026-12-12 | Buts attendus Juve Stabia 1.5 - Padova 1.1 | 1/N/2 : 48/26/27% | base sur 15 et 15 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (2 confrontations) : Juve Stabia 0V · 2N · Padova 0V (scores : 2-2, 3-3) - trop peu pour influer  ||  Juve Stabia : 12e/20 (20 pts en 15 m.) | repos 4 j | prochains : Mantova (Serie B, 7 j)  ||  Padova : 18e/20 (14 pts en 15 m.) | enjeu fort (proche d'une zone cle) | repos 4 j | prochains : Cesena (Serie B, 7 j)",
+   "day": "2026-12-12",
+   "kickoff": "2026-12-12T14:00Z",
    "prio": 9
   },
   {
