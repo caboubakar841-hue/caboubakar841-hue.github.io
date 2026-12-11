@@ -1,16 +1,16 @@
 {
- "date": "2026-12-11 21:18 UTC",
+ "date": "2026-12-11 21:27 UTC",
  "version": "V17",
- "ts": "2026-12-11T21:18:56.082807+00:00",
+ "ts": "2026-12-11T21:27:20.694216+00:00",
  "stats": {
-  "n": 717,
-  "n_avant": 283,
+  "n": 718,
+  "n_avant": 284,
   "dc": 76,
   "over": 57,
   "btts": 56,
   "score": 18,
-  "1x2": 54,
-  "n_fav": 338,
+  "1x2": 53,
+  "n_fav": 339,
   "serre": 74,
   "n_serre": 379,
   "base_dom": 46,
@@ -25,7 +25,7 @@
  },
  "diag": [
   "Compétitions suivies : 91 dont 15 découvertes automatiquement",
-  "Matchs trouvés aujourd'hui par compétition : bol.1 2, eng.2 1, esp.1 1, esp.2 1, ita.1 1, ger.1 1, fra.1 1, por.1 1, bel.1 1, fra.w.1 1, ecu.1 1, sco.2 1",
+  "Matchs trouvés aujourd'hui par compétition : bol.1 2, eng.2 1, esp.1 1, esp.2 1, ita.1 1, fra.1 1, por.1 1, bel.1 1, fra.w.1 1, ecu.1 1",
   "Matchs ignorés car illisibles : 0",
   "Matchs sans données masqués (remplacés par d'autres) : 39",
   "Matchs africains affichés (à venir / live) : 0",
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:776~e:401915511\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 4 s"
+  "Durée du run : 5 s"
  ],
  "tickets": [
   {
@@ -67,8 +67,8 @@
        "pick": "Double chance 12 (pas de nul)",
        "code": "12",
        "p": 73,
-       "ok": null,
-       "score": null
+       "ok": true,
+       "score": "1-3"
       },
       {
        "id": "401883094",
@@ -2745,7 +2745,7 @@
    "kickoff": "2026-12-11T20:00Z",
    "prio": 3,
    "live_score": "0-0",
-   "minute": "59'"
+   "minute": "67'"
   },
   {
    "league": "Serie A",
@@ -2764,28 +2764,8 @@
    "day": "2026-12-11",
    "kickoff": "2026-12-11T19:45Z",
    "prio": 3,
-   "live_score": "1-2",
-   "minute": "75'"
-  },
-  {
-   "league": "Bundesliga",
-   "home": "Hamburg SV",
-   "away": "Schalke 04",
-   "status": "live",
-   "conf": 53,
-   "victoire": "Victoire Hamburg SV",
-   "score_exact": "1-0 (15%) · 2-0 (11%)",
-   "double_chance": "1X 80%",
-   "corner": "N/D",
-   "over": "Under 2.5 61%",
-   "btts": "BTTS NON 58%",
-   "analyse": "2026-12-11 | Buts attendus Hamburg SV 1.5 - Schalke 04 0.8 | 1/N/2 : 53/27/20% | base sur 12 et 12 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Hamburg SV : 11e/18 (16 pts en 12 m.) | repos 6 j | prochains : SV Elversberg (Bundesliga, 8 j)  ||  Schalke 04 : 16e/18 (7 pts en 12 m.) | repos 5 j | prochains : Borussia Mönchengladbach (Bundesliga, 9 j)",
-   "day": "2026-12-11",
-   "kickoff": "2026-12-11T19:30Z",
-   "prio": 3,
-   "live_score": "1-3",
-   "minute": "88'"
+   "live_score": "2-2",
+   "minute": "83'"
   },
   {
    "league": "Ligue 1",
@@ -2804,8 +2784,8 @@
    "day": "2026-12-11",
    "kickoff": "2026-12-11T19:45Z",
    "prio": 3,
-   "live_score": "0-1",
-   "minute": "78'"
+   "live_score": "1-1",
+   "minute": "86'"
   },
   {
    "league": "Championship",
@@ -2825,7 +2805,7 @@
    "kickoff": "2026-12-11T20:00Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "61'"
+   "minute": "70'"
   },
   {
    "league": "La Liga 2",
@@ -2845,7 +2825,7 @@
    "kickoff": "2026-12-11T19:30Z",
    "prio": 9,
    "live_score": "3-3",
-   "minute": "86'"
+   "minute": "90'+4'"
   },
   {
    "league": "Liga Portugal",
@@ -2865,7 +2845,7 @@
    "kickoff": "2026-12-11T20:15Z",
    "prio": 9,
    "live_score": "0-1",
-   "minute": "HT"
+   "minute": "50'"
   },
   {
    "league": "Pro League",
@@ -2884,28 +2864,8 @@
    "day": "2026-12-11",
    "kickoff": "2026-12-11T19:45Z",
    "prio": 9,
-   "live_score": "0-0",
-   "minute": "76'"
-  },
-  {
-   "league": "Scottish Championship",
-   "home": "Arbroath",
-   "away": "Partick Thistle",
-   "status": "live",
-   "conf": 72,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "1-2 (9%) · 2-1 (7%)",
-   "double_chance": "12 72%",
-   "corner": "N/D",
-   "over": "Over 2.5 53%",
-   "btts": "BTTS OUI 58%",
-   "analyse": "2026-12-11 | Buts attendus Arbroath 1.6 - Partick Thistle 1.3 | 1/N/2 : 35/28/37% | base sur 1 et 1 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "⚠️ Peu ou pas de données pour : Arbroath, Partick Thistle (estimation neutre, très incertaine). Face-à-face (8 confrontations) : Arbroath 1V · 3N · Partick Thistle 4V (scores : 0-0 x2, 1-3, 0-4)  ||  Arbroath : repos 6 j | prochains : Greenock Morton (Scottish Championship, 8 j), Inverness Caledonian Thistle (Scottish Championship, 12 j)  ||  Partick Thistle : repos 6 j | prochains : Ayr United (Scottish Championship, 8 j)",
-   "day": "2026-12-11",
-   "kickoff": "2026-12-11T19:30Z",
-   "prio": 10,
-   "live_score": "1-4",
-   "minute": "90'+2'"
+   "live_score": "0-1",
+   "minute": "85'"
   },
   {
    "league": "Première Ligue féminine (F)",
@@ -2925,7 +2885,7 @@
    "kickoff": "2026-12-11T20:00Z",
    "prio": 11,
    "live_score": "4-1",
-   "minute": "59'"
+   "minute": "68'"
   },
   {
    "league": "Liga Equateur",
@@ -2944,8 +2904,8 @@
    "day": "2026-12-11",
    "kickoff": "2026-12-11T20:30Z",
    "prio": 12,
-   "live_score": "0-1",
-   "minute": "45'+4'"
+   "live_score": "1-1",
+   "minute": "HT"
   },
   {
    "league": "Liga Bolivie",
@@ -3666,6 +3626,46 @@
    "day": "2026-12-12",
    "kickoff": "2026-12-12T14:00Z",
    "prio": 9
+  },
+  {
+   "league": "Bundesliga",
+   "home": "Hamburg SV",
+   "away": "Schalke 04",
+   "status": "finished",
+   "conf": 53,
+   "victoire": "Victoire Hamburg SV",
+   "score_exact": "1-0 (15%) · 2-0 (11%)",
+   "double_chance": "1X 80%",
+   "corner": "N/D",
+   "over": "Under 2.5 61%",
+   "btts": "BTTS NON 58%",
+   "analyse": "Resultat 1-3 | 1X2 RATE | DC RATE | O/U RATE | BTTS RATE | Score RATE | pronostic fige avant match",
+   "contexte": "Hamburg SV : 11e/18 (16 pts en 12 m.) | repos 6 j | prochains : SV Elversberg (Bundesliga, 8 j)  ||  Schalke 04 : 16e/18 (7 pts en 12 m.) | repos 5 j | prochains : Borussia Mönchengladbach (Bundesliga, 9 j)",
+   "day": "2026-12-11",
+   "kickoff": "2026-12-11T19:30Z",
+   "prio": 3,
+   "live_score": "1-3",
+   "minute": "FT"
+  },
+  {
+   "league": "Scottish Championship",
+   "home": "Arbroath",
+   "away": "Partick Thistle",
+   "status": "finished",
+   "conf": 72,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "1-2 (9%) · 2-1 (7%)",
+   "double_chance": "12 72%",
+   "corner": "N/D",
+   "over": "Over 2.5 53%",
+   "btts": "BTTS OUI 58%",
+   "analyse": "Resultat 1-4 | 1X2 OK | DC OK | O/U OK | BTTS OK | Score RATE | pronostic fige avant match",
+   "contexte": "⚠️ Peu ou pas de données pour : Arbroath, Partick Thistle (estimation neutre, très incertaine). Face-à-face (8 confrontations) : Arbroath 1V · 3N · Partick Thistle 4V (scores : 0-0 x2, 1-3, 0-4)  ||  Arbroath : repos 6 j | prochains : Greenock Morton (Scottish Championship, 8 j), Inverness Caledonian Thistle (Scottish Championship, 12 j)  ||  Partick Thistle : repos 6 j | prochains : Ayr United (Scottish Championship, 8 j)",
+   "day": "2026-12-11",
+   "kickoff": "2026-12-11T19:30Z",
+   "prio": 10,
+   "live_score": "1-4",
+   "minute": "FT"
   },
   {
    "league": "Ligue 2",
@@ -4425,46 +4425,6 @@
    "kickoff": "2026-12-10T20:00Z",
    "prio": 1,
    "live_score": "3-3",
-   "minute": "FT"
-  },
-  {
-   "league": "Ligue Europa",
-   "home": "Lyon",
-   "away": "Union St.-Gilloise",
-   "status": "finished",
-   "conf": 75,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "1-2 (9%) · 2-1 (7%)",
-   "double_chance": "12 75%",
-   "corner": "N/D",
-   "over": "Over 2.5 53%",
-   "btts": "BTTS OUI 55%",
-   "analyse": "Resultat 2-2 | 1X2 RATE | DC RATE | O/U OK | BTTS OK | Score RATE | pronostic fige avant match",
-   "contexte": "⚠️ Coupe d'Europe : forces comparées via des coefficients de championnat estimés (moins fiable). Lyon : 6e/18 (20 pts en 12 m.) | repos 4 j | prochains : Marseille (Ligue 1, 3 j), AS Nancy Lorraine (Coupe de France, 10 j)  ||  Union St.-Gilloise : 1e/18 (31 pts en 11 m.) | repos 11 j | prochains : KV Mechelen (Pro League, 3 j), Club Brugge (Pro League, 10 j)",
-   "day": "2026-12-10",
-   "kickoff": "2026-12-10T20:00Z",
-   "prio": 1,
-   "live_score": "2-2",
-   "minute": "FT"
-  },
-  {
-   "league": "Ligue Europa",
-   "home": "RB Salzburg",
-   "away": "Sparta Prague",
-   "status": "finished",
-   "conf": 83,
-   "victoire": "Victoire RB Salzburg",
-   "score_exact": "3-1 (8%) · 2-1 (8%)",
-   "double_chance": "1X 94%",
-   "corner": "N/D",
-   "over": "Over 2.5 77%",
-   "btts": "BTTS OUI 54%",
-   "analyse": "Resultat 1-0 | 1X2 OK | DC OK | O/U RATE | BTTS RATE | Score RATE | pronostic fige avant match",
-   "contexte": "⚠️ Coupe d'Europe : forces comparées via des coefficients de championnat estimés (moins fiable). ⚠️ Peu ou pas de données pour : Sparta Prague (estimation neutre, très incertaine). RB Salzburg : 2e/12 (27 pts en 12 m.) | repos 6 j | prochains : Wolfsberger (Bundesliga (AUT), 3 j)  ||  Sparta Prague : repos 14 j",
-   "day": "2026-12-10",
-   "kickoff": "2026-12-10T20:00Z",
-   "prio": 1,
-   "live_score": "1-0",
    "minute": "FT"
   }
  ]
