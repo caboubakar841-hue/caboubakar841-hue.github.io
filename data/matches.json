@@ -1,40 +1,40 @@
 {
- "date": "2026-12-11 19:22 UTC",
+ "date": "2026-12-11 19:30 UTC",
  "version": "V17",
- "ts": "2026-12-11T19:22:03.934273+00:00",
+ "ts": "2026-12-11T19:30:23.697177+00:00",
  "stats": {
-  "n": 696,
-  "n_avant": 262,
+  "n": 699,
+  "n_avant": 265,
   "dc": 76,
   "over": 57,
   "btts": 56,
   "score": 18,
   "1x2": 53,
-  "n_fav": 329,
+  "n_fav": 330,
   "serre": 74,
-  "n_serre": 367,
+  "n_serre": 369,
   "base_dom": 46,
   "n_euro": 27,
   "dc_euro": 70,
-  "n_ctx": 164,
-  "brier_ctx": 0.642,
-  "brier_base": 0.641,
-  "n_h2h": 142,
-  "brier_h2h": 0.631,
-  "brier_noh2h": 0.632
+  "n_ctx": 166,
+  "brier_ctx": 0.647,
+  "brier_base": 0.646,
+  "n_h2h": 144,
+  "brier_h2h": 0.636,
+  "brier_noh2h": 0.638
  },
  "diag": [
   "Compétitions suivies : 91 dont 15 découvertes automatiquement",
-  "Matchs trouvés aujourd'hui par compétition : ned.2 10, fra.2 5, ger.2 2, eng.w.1 2, bol.1 2, eng.2 1, esp.1 1, esp.2 1, ita.1 1, ger.1 1, fra.1 1, por.1 1",
+  "Matchs trouvés aujourd'hui par compétition : ned.2 10, fra.2 5, eng.w.1 2, bol.1 2, eng.2 1, esp.1 1, esp.2 1, ita.1 1, ger.1 1, fra.1 1, por.1 1, bel.1 1",
   "Matchs ignorés car illisibles : 0",
   "Matchs sans données masqués (remplacés par d'autres) : 40",
   "Matchs africains affichés (à venir / live) : 0",
-  "Matchs ajoutés par le filet « tous les matchs ESPN » : 54",
+  "Matchs ajoutés par le filet « tous les matchs ESPN » : 53",
   "Cartes à venir affichées : 40 (jours : 2026-12-11, 2026-12-12, 2026-12-13)",
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:776~e:401915511\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 4 s"
+  "Durée du run : 5 s"
  ],
  "tickets": [
   {
@@ -2728,46 +2728,6 @@
  ],
  "matches": [
   {
-   "league": "2. Bundesliga",
-   "home": "1. FC Magdeburg",
-   "away": "1. FC Nürnberg",
-   "status": "live",
-   "conf": 68,
-   "victoire": "Victoire 1. FC Magdeburg",
-   "score_exact": "2-1 (8%) · 3-1 (7%)",
-   "double_chance": "12 86%",
-   "corner": "N/D",
-   "over": "Over 2.5 70%",
-   "btts": "BTTS OUI 57%",
-   "analyse": "2026-12-11 | Buts attendus 1. FC Magdeburg 2.8 - 1. FC Nürnberg 0.9 | 1/N/2 : 68/14/18% | base sur 12 et 12 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (7 confrontations) : 1. FC Magdeburg 3V · 1N · 1. FC Nürnberg 3V (scores : 0-1 x2, 2-1, 2-2)  ||  1. FC Magdeburg : 2e/18 (26 pts en 12 m.) | repos 5 j | prochains : VfL Bochum (2. Bundesliga, 8 j)  ||  1. FC Nürnberg : 6e/18 (18 pts en 12 m.) | repos 6 j | prochains : VfL Osnabruck (2. Bundesliga, 7 j)",
-   "day": "2026-12-11",
-   "kickoff": "2026-12-11T17:30Z",
-   "prio": 9,
-   "live_score": "1-1",
-   "minute": "90'+2'"
-  },
-  {
-   "league": "2. Bundesliga",
-   "home": "Arminia Bielefeld",
-   "away": "Kaiserslautern",
-   "status": "live",
-   "conf": 73,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "1-0 (12%) · 0-1 (10%)",
-   "double_chance": "12 73%",
-   "corner": "N/D",
-   "over": "Under 2.5 56%",
-   "btts": "BTTS NON 52%",
-   "analyse": "2026-12-11 | Buts attendus Arminia Bielefeld 1.4 - Kaiserslautern 1.0 | 1/N/2 : 42/27/31% | base sur 12 et 12 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (4 confrontations) : Arminia Bielefeld 1V · 1N · Kaiserslautern 2V (scores : 2-3, 2-1, 0-0)  ||  Arminia Bielefeld : 9e/18 (16 pts en 12 m.) | repos 7 j | prochains : VfL Wolfsburg (2. Bundesliga, 8 j)  ||  Kaiserslautern : 3e/18 (23 pts en 12 m.) | repos 6 j | prochains : Hannover 96 (2. Bundesliga, 9 j)",
-   "day": "2026-12-11",
-   "kickoff": "2026-12-11T17:30Z",
-   "prio": 9,
-   "live_score": "2-2",
-   "minute": "90'+1'"
-  },
-  {
    "league": "Ligue 2",
    "home": "AS Nancy Lorraine",
    "away": "Clermont Foot",
@@ -2785,7 +2745,7 @@
    "kickoff": "2026-12-11T19:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "22'"
+   "minute": "30'"
   },
   {
    "league": "Ligue 2",
@@ -2804,8 +2764,8 @@
    "day": "2026-12-11",
    "kickoff": "2026-12-11T19:00Z",
    "prio": 9,
-   "live_score": "1-0",
-   "minute": "22'"
+   "live_score": "2-0",
+   "minute": "30'"
   },
   {
    "league": "Ligue 2",
@@ -2825,7 +2785,7 @@
    "kickoff": "2026-12-11T19:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "22'"
+   "minute": "30'"
   },
   {
    "league": "Ligue 2",
@@ -2844,8 +2804,8 @@
    "day": "2026-12-11",
    "kickoff": "2026-12-11T19:00Z",
    "prio": 9,
-   "live_score": "0-0",
-   "minute": "22'"
+   "live_score": "1-1",
+   "minute": "31'"
   },
   {
    "league": "Ligue 2",
@@ -2865,7 +2825,7 @@
    "kickoff": "2026-12-11T19:00Z",
    "prio": 9,
    "live_score": "2-0",
-   "minute": "22'"
+   "minute": "31'"
   },
   {
    "league": "Bundesliga (AUT)",
@@ -2905,7 +2865,7 @@
    "kickoff": "2026-12-11T19:00Z",
    "prio": 10,
    "live_score": "1-1",
-   "minute": "22'"
+   "minute": "30'"
   },
   {
    "league": "Dutch Keuken Kampioen Divisie",
@@ -2925,7 +2885,7 @@
    "kickoff": "2026-12-11T19:00Z",
    "prio": 10,
    "live_score": "0-0",
-   "minute": "20'"
+   "minute": "29'"
   },
   {
    "league": "Dutch Keuken Kampioen Divisie",
@@ -2945,7 +2905,7 @@
    "kickoff": "2026-12-11T19:00Z",
    "prio": 10,
    "live_score": "2-0",
-   "minute": "21'"
+   "minute": "30'"
   },
   {
    "league": "Dutch Keuken Kampioen Divisie",
@@ -2964,8 +2924,8 @@
    "day": "2026-12-11",
    "kickoff": "2026-12-11T19:00Z",
    "prio": 10,
-   "live_score": "1-0",
-   "minute": "20'"
+   "live_score": "2-0",
+   "minute": "28'"
   },
   {
    "league": "Dutch Keuken Kampioen Divisie",
@@ -2984,8 +2944,8 @@
    "day": "2026-12-11",
    "kickoff": "2026-12-11T19:00Z",
    "prio": 10,
-   "live_score": "0-0",
-   "minute": "21'"
+   "live_score": "1-0",
+   "minute": "30'"
   },
   {
    "league": "Dutch Keuken Kampioen Divisie",
@@ -3005,7 +2965,7 @@
    "kickoff": "2026-12-11T19:00Z",
    "prio": 10,
    "live_score": "0-0",
-   "minute": "21'"
+   "minute": "29'"
   },
   {
    "league": "Dutch Keuken Kampioen Divisie",
@@ -3025,7 +2985,7 @@
    "kickoff": "2026-12-11T19:00Z",
    "prio": 10,
    "live_score": "0-0",
-   "minute": "20'"
+   "minute": "29'"
   },
   {
    "league": "Dutch Keuken Kampioen Divisie",
@@ -3045,7 +3005,7 @@
    "kickoff": "2026-12-11T19:00Z",
    "prio": 10,
    "live_score": "2-0",
-   "minute": "19'"
+   "minute": "28'"
   },
   {
    "league": "Dutch Keuken Kampioen Divisie",
@@ -3065,7 +3025,7 @@
    "kickoff": "2026-12-11T19:00Z",
    "prio": 10,
    "live_score": "0-0",
-   "minute": "20'"
+   "minute": "28'"
   },
   {
    "league": "Dutch Keuken Kampioen Divisie",
@@ -3085,7 +3045,7 @@
    "kickoff": "2026-12-11T19:00Z",
    "prio": 10,
    "live_score": "1-0",
-   "minute": "21'"
+   "minute": "30'"
   },
   {
    "league": "Women's Super League (F)",
@@ -3105,7 +3065,7 @@
    "kickoff": "2026-12-11T19:00Z",
    "prio": 11,
    "live_score": "0-1",
-   "minute": "22'"
+   "minute": "31'"
   },
   {
    "league": "Women's Super League (F)",
@@ -3125,27 +3085,7 @@
    "kickoff": "2026-12-11T19:00Z",
    "prio": 11,
    "live_score": "1-0",
-   "minute": "22'"
-  },
-  {
-   "league": "Saudi Pro League",
-   "home": "Al Ittihad",
-   "away": "Al Ahli",
-   "status": "live",
-   "conf": 77,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "1-2 (9%) · 2-1 (7%)",
-   "double_chance": "12 77%",
-   "corner": "N/D",
-   "over": "Over 2.5 59%",
-   "btts": "BTTS OUI 61%",
-   "analyse": "2026-12-11 | Buts attendus Al Ittihad 1.3 - Al Ahli 1.7 | 1/N/2 : 29/23/47% | base sur 6 et 6 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Al Ittihad : repos 4 j  ||  Al Ahli : repos 3 j",
-   "day": "2026-12-11",
-   "kickoff": "2026-12-11T17:30Z",
-   "prio": 13,
-   "live_score": "1-1",
-   "minute": "89'"
+   "minute": "31'"
   },
   {
    "league": "Dutch KNVB Beker Vrouwen",
@@ -3165,7 +3105,7 @@
    "kickoff": "2026-12-11T18:00Z",
    "prio": 13,
    "live_score": "0-3",
-   "minute": "53'"
+   "minute": "61'"
   },
   {
    "league": "Bundesliga",
@@ -3828,7 +3768,7 @@
    "over": "Under 2.5 61%",
    "btts": "BTTS NON 57%",
    "analyse": "2026-12-12 | Buts attendus Holstein Kiel 1.3 - Hannover 96 0.9 | 1/N/2 : 46/26/28% | base sur 12 et 12 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (5 confrontations) : Holstein Kiel 2V · 1N · Hannover 96 2V (scores : 1-1, 5-1, 2-1)  ||  Holstein Kiel : 13e/18 (12 pts en 12 m.) | repos 7 j | prochains : Energie Cottbus (2. Bundesliga, 6 j)  ||  Hannover 96 : 5e/18 (19 pts en 12 m.) | repos 7 j | prochains : Kaiserslautern (2. Bundesliga, 8 j)",
+   "contexte": "Face-à-face (5 confrontations) : Holstein Kiel 2V · 1N · Hannover 96 2V (scores : 1-1, 5-1, 2-1)  ||  Holstein Kiel : 13e/18 (12 pts en 12 m.) | repos 7 j | prochains : Energie Cottbus (2. Bundesliga, 6 j)  ||  Hannover 96 : 6e/18 (19 pts en 12 m.) | repos 7 j | prochains : Kaiserslautern (2. Bundesliga, 8 j)",
    "day": "2026-12-12",
    "kickoff": "2026-12-12T12:00Z",
    "prio": 9
@@ -3886,6 +3826,66 @@
    "day": "2026-12-12",
    "kickoff": "2026-12-12T12:30Z",
    "prio": 9
+  },
+  {
+   "league": "2. Bundesliga",
+   "home": "1. FC Magdeburg",
+   "away": "1. FC Nürnberg",
+   "status": "finished",
+   "conf": 68,
+   "victoire": "Victoire 1. FC Magdeburg",
+   "score_exact": "2-1 (8%) · 3-1 (7%)",
+   "double_chance": "12 86%",
+   "corner": "N/D",
+   "over": "Over 2.5 70%",
+   "btts": "BTTS OUI 57%",
+   "analyse": "Resultat 1-1 | 1X2 RATE | DC RATE | O/U RATE | BTTS OK | Score RATE | pronostic fige avant match",
+   "contexte": "Face-à-face (7 confrontations) : 1. FC Magdeburg 3V · 1N · 1. FC Nürnberg 3V (scores : 0-1 x2, 2-1, 2-2)  ||  1. FC Magdeburg : 2e/18 (26 pts en 12 m.) | repos 5 j | prochains : VfL Bochum (2. Bundesliga, 8 j)  ||  1. FC Nürnberg : 6e/18 (18 pts en 12 m.) | repos 6 j | prochains : VfL Osnabruck (2. Bundesliga, 7 j)",
+   "day": "2026-12-11",
+   "kickoff": "2026-12-11T17:30Z",
+   "prio": 9,
+   "live_score": "1-1",
+   "minute": "FT"
+  },
+  {
+   "league": "2. Bundesliga",
+   "home": "Arminia Bielefeld",
+   "away": "Kaiserslautern",
+   "status": "finished",
+   "conf": 73,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "1-0 (12%) · 0-1 (10%)",
+   "double_chance": "12 73%",
+   "corner": "N/D",
+   "over": "Under 2.5 56%",
+   "btts": "BTTS NON 52%",
+   "analyse": "Resultat 2-2 | 1X2 RATE | DC RATE | O/U RATE | BTTS RATE | Score RATE | pronostic fige avant match",
+   "contexte": "Face-à-face (4 confrontations) : Arminia Bielefeld 1V · 1N · Kaiserslautern 2V (scores : 2-3, 2-1, 0-0)  ||  Arminia Bielefeld : 9e/18 (16 pts en 12 m.) | repos 7 j | prochains : VfL Wolfsburg (2. Bundesliga, 8 j)  ||  Kaiserslautern : 3e/18 (23 pts en 12 m.) | repos 6 j | prochains : Hannover 96 (2. Bundesliga, 9 j)",
+   "day": "2026-12-11",
+   "kickoff": "2026-12-11T17:30Z",
+   "prio": 9,
+   "live_score": "2-2",
+   "minute": "FT"
+  },
+  {
+   "league": "Saudi Pro League",
+   "home": "Al Ittihad",
+   "away": "Al Ahli",
+   "status": "finished",
+   "conf": 77,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "1-2 (9%) · 2-1 (7%)",
+   "double_chance": "12 77%",
+   "corner": "N/D",
+   "over": "Over 2.5 59%",
+   "btts": "BTTS OUI 61%",
+   "analyse": "Resultat 1-1 | 1X2 RATE | DC RATE | O/U RATE | BTTS OK | Score RATE | pronostic fige avant match",
+   "contexte": "Al Ittihad : repos 4 j  ||  Al Ahli : repos 3 j",
+   "day": "2026-12-11",
+   "kickoff": "2026-12-11T17:30Z",
+   "prio": 13,
+   "live_score": "1-1",
+   "minute": "FT"
   },
   {
    "league": "Super Lig",
@@ -4625,66 +4625,6 @@
    "kickoff": "2026-12-10T17:45Z",
    "prio": 2,
    "live_score": "0-4",
-   "minute": "FT"
-  },
-  {
-   "league": "Conference League",
-   "home": "Riga FC",
-   "away": "Atalanta",
-   "status": "finished",
-   "conf": 66,
-   "victoire": "Victoire Atalanta",
-   "score_exact": "1-2 (9%) · 1-3 (8%)",
-   "double_chance": "X2 83%",
-   "corner": "N/D",
-   "over": "Over 2.5 74%",
-   "btts": "BTTS OUI 66%",
-   "analyse": "Resultat 1-6 | 1X2 OK | DC OK | O/U OK | BTTS OK | Score RATE | pronostic fige avant match",
-   "contexte": "⚠️ Coupe d'Europe : forces comparées via des coefficients de championnat estimés (moins fiable). ⚠️ Peu ou pas de données pour : Riga FC (estimation neutre, très incertaine). Riga FC : repos 14 j | prochains : Borac Banja Luka (Conference League, 7 j)  ||  Atalanta : 11e/20 (16 pts en 13 m.) | repos 4 j | prochains : Genoa (Serie A, 4 j), Mjällby AIF (Conference League, 7 j), Napoli (Serie A, 10 j)",
-   "day": "2026-12-10",
-   "kickoff": "2026-12-10T17:45Z",
-   "prio": 2,
-   "live_score": "1-6",
-   "minute": "FT"
-  },
-  {
-   "league": "Conference League",
-   "home": "SC Freiburg",
-   "away": "Panathinaikos",
-   "status": "finished",
-   "conf": 73,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "0-1 (11%) · 1-0 (10%)",
-   "double_chance": "12 73%",
-   "corner": "N/D",
-   "over": "Under 2.5 56%",
-   "btts": "BTTS NON 50%",
-   "analyse": "Resultat 2-1 | 1X2 OK | DC OK | O/U RATE | BTTS RATE | Score RATE | pronostic fige avant match",
-   "contexte": "⚠️ Coupe d'Europe : forces comparées via des coefficients de championnat estimés (moins fiable). SC Freiburg : 4e/18 (24 pts en 12 m.) | repos 5 j | prochains : Mainz (Bundesliga, 3 j), Kauno Zalgiris (Conference League, 7 j), VfB Stuttgart (Bundesliga, 10 j)  ||  Panathinaikos : 1e/14 (36 pts en 13 m.) | repos 4 j | prochains : PAOK (Super League (GRE), 3 j), Brighton & Hove Albion (Conference League, 7 j), Iraklis (Super League (GRE), 10 j)",
-   "day": "2026-12-10",
-   "kickoff": "2026-12-10T17:45Z",
-   "prio": 2,
-   "live_score": "2-1",
-   "minute": "FT"
-  },
-  {
-   "league": "Conference League",
-   "home": "SK Brann",
-   "away": "Braga",
-   "status": "finished",
-   "conf": 75,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "1-2 (9%) · 2-1 (7%)",
-   "double_chance": "12 75%",
-   "corner": "N/D",
-   "over": "Over 2.5 52%",
-   "btts": "BTTS OUI 55%",
-   "analyse": "Resultat 1-0 | 1X2 OK | DC OK | O/U RATE | BTTS RATE | Score RATE | pronostic fige avant match",
-   "contexte": "⚠️ Coupe d'Europe : forces comparées via des coefficients de championnat estimés (moins fiable). SK Brann : repos 4 j | prochains : Aalesund (Norwegian Eliteserien, 3 j), KAA Gent (Conference League, 7 j)  ||  Braga : 4e/18 (20 pts en 12 m.) | repos 5 j | prochains : Benfica (Liga Portugal, 4 j), Egnatia (Conference League, 7 j), Académico de Viseu (Liga Portugal, 12 j)",
-   "day": "2026-12-10",
-   "kickoff": "2026-12-10T17:45Z",
-   "prio": 2,
-   "live_score": "1-0",
    "minute": "FT"
   }
  ]
