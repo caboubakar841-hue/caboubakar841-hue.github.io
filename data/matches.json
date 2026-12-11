@@ -1,7 +1,7 @@
 {
- "date": "2026-12-11 19:13 UTC",
+ "date": "2026-12-11 19:22 UTC",
  "version": "V17",
- "ts": "2026-12-11T19:13:34.346984+00:00",
+ "ts": "2026-12-11T19:22:03.934273+00:00",
  "stats": {
   "n": 696,
   "n_avant": 262,
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:776~e:401915511\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 8 s"
+  "Durée du run : 4 s"
  ],
  "tickets": [
   {
@@ -2744,8 +2744,8 @@
    "day": "2026-12-11",
    "kickoff": "2026-12-11T17:30Z",
    "prio": 9,
-   "live_score": "0-0",
-   "minute": "84'"
+   "live_score": "1-1",
+   "minute": "90'+2'"
   },
   {
    "league": "2. Bundesliga",
@@ -2764,8 +2764,8 @@
    "day": "2026-12-11",
    "kickoff": "2026-12-11T17:30Z",
    "prio": 9,
-   "live_score": "2-1",
-   "minute": "82'"
+   "live_score": "2-2",
+   "minute": "90'+1'"
   },
   {
    "league": "Ligue 2",
@@ -2785,7 +2785,7 @@
    "kickoff": "2026-12-11T19:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "13'"
+   "minute": "22'"
   },
   {
    "league": "Ligue 2",
@@ -2805,7 +2805,7 @@
    "kickoff": "2026-12-11T19:00Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "14'"
+   "minute": "22'"
   },
   {
    "league": "Ligue 2",
@@ -2825,7 +2825,7 @@
    "kickoff": "2026-12-11T19:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "14'"
+   "minute": "22'"
   },
   {
    "league": "Ligue 2",
@@ -2845,7 +2845,7 @@
    "kickoff": "2026-12-11T19:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "13'"
+   "minute": "22'"
   },
   {
    "league": "Ligue 2",
@@ -2865,7 +2865,7 @@
    "kickoff": "2026-12-11T19:00Z",
    "prio": 9,
    "live_score": "2-0",
-   "minute": "13'"
+   "minute": "22'"
   },
   {
    "league": "Bundesliga (AUT)",
@@ -2884,8 +2884,8 @@
    "day": "2026-12-11",
    "kickoff": "2026-12-11T18:30Z",
    "prio": 9,
-   "live_score": "0-2",
-   "minute": "43'"
+   "live_score": "0-3",
+   "minute": "HT"
   },
   {
    "league": "Dutch Keuken Kampioen Divisie",
@@ -2904,8 +2904,8 @@
    "day": "2026-12-11",
    "kickoff": "2026-12-11T19:00Z",
    "prio": 10,
-   "live_score": "0-1",
-   "minute": "13'"
+   "live_score": "1-1",
+   "minute": "22'"
   },
   {
    "league": "Dutch Keuken Kampioen Divisie",
@@ -2925,7 +2925,7 @@
    "kickoff": "2026-12-11T19:00Z",
    "prio": 10,
    "live_score": "0-0",
-   "minute": "12'"
+   "minute": "20'"
   },
   {
    "league": "Dutch Keuken Kampioen Divisie",
@@ -2944,8 +2944,8 @@
    "day": "2026-12-11",
    "kickoff": "2026-12-11T19:00Z",
    "prio": 10,
-   "live_score": "1-0",
-   "minute": "13'"
+   "live_score": "2-0",
+   "minute": "21'"
   },
   {
    "league": "Dutch Keuken Kampioen Divisie",
@@ -2964,8 +2964,8 @@
    "day": "2026-12-11",
    "kickoff": "2026-12-11T19:00Z",
    "prio": 10,
-   "live_score": "0-0",
-   "minute": "11'"
+   "live_score": "1-0",
+   "minute": "20'"
   },
   {
    "league": "Dutch Keuken Kampioen Divisie",
@@ -2985,7 +2985,7 @@
    "kickoff": "2026-12-11T19:00Z",
    "prio": 10,
    "live_score": "0-0",
-   "minute": "13'"
+   "minute": "21'"
   },
   {
    "league": "Dutch Keuken Kampioen Divisie",
@@ -3005,7 +3005,7 @@
    "kickoff": "2026-12-11T19:00Z",
    "prio": 10,
    "live_score": "0-0",
-   "minute": "12'"
+   "minute": "21'"
   },
   {
    "league": "Dutch Keuken Kampioen Divisie",
@@ -3025,7 +3025,7 @@
    "kickoff": "2026-12-11T19:00Z",
    "prio": 10,
    "live_score": "0-0",
-   "minute": "12'"
+   "minute": "20'"
   },
   {
    "league": "Dutch Keuken Kampioen Divisie",
@@ -3044,8 +3044,8 @@
    "day": "2026-12-11",
    "kickoff": "2026-12-11T19:00Z",
    "prio": 10,
-   "live_score": "1-0",
-   "minute": "11'"
+   "live_score": "2-0",
+   "minute": "19'"
   },
   {
    "league": "Dutch Keuken Kampioen Divisie",
@@ -3065,7 +3065,7 @@
    "kickoff": "2026-12-11T19:00Z",
    "prio": 10,
    "live_score": "0-0",
-   "minute": "12'"
+   "minute": "20'"
   },
   {
    "league": "Dutch Keuken Kampioen Divisie",
@@ -3084,8 +3084,8 @@
    "day": "2026-12-11",
    "kickoff": "2026-12-11T19:00Z",
    "prio": 10,
-   "live_score": "0-0",
-   "minute": "13'"
+   "live_score": "1-0",
+   "minute": "21'"
   },
   {
    "league": "Women's Super League (F)",
@@ -3105,7 +3105,7 @@
    "kickoff": "2026-12-11T19:00Z",
    "prio": 11,
    "live_score": "0-1",
-   "minute": "13'"
+   "minute": "22'"
   },
   {
    "league": "Women's Super League (F)",
@@ -3125,7 +3125,7 @@
    "kickoff": "2026-12-11T19:00Z",
    "prio": 11,
    "live_score": "1-0",
-   "minute": "13'"
+   "minute": "22'"
   },
   {
    "league": "Saudi Pro League",
@@ -3145,7 +3145,7 @@
    "kickoff": "2026-12-11T17:30Z",
    "prio": 13,
    "live_score": "1-1",
-   "minute": "81'"
+   "minute": "89'"
   },
   {
    "league": "Dutch KNVB Beker Vrouwen",
@@ -3165,7 +3165,7 @@
    "kickoff": "2026-12-11T18:00Z",
    "prio": 13,
    "live_score": "0-3",
-   "minute": "HT"
+   "minute": "53'"
   },
   {
    "league": "Bundesliga",
