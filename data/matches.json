@@ -1,10 +1,10 @@
 {
- "date": "2026-12-11 04:10 UTC",
+ "date": "2026-12-11 04:18 UTC",
  "version": "V17",
- "ts": "2026-12-11T04:10:39.651078+00:00",
+ "ts": "2026-12-11T04:18:55.183029+00:00",
  "stats": {
-  "n": 692,
-  "n_avant": 259,
+  "n": 693,
+  "n_avant": 260,
   "dc": 76,
   "over": 57,
   "btts": 56,
@@ -12,16 +12,16 @@
   "1x2": 53,
   "n_fav": 329,
   "serre": 74,
-  "n_serre": 363,
+  "n_serre": 364,
   "base_dom": 47,
   "n_euro": 27,
   "dc_euro": 70,
-  "n_ctx": 161,
-  "brier_ctx": 0.644,
-  "brier_base": 0.64,
-  "n_h2h": 139,
-  "brier_h2h": 0.633,
-  "brier_noh2h": 0.63
+  "n_ctx": 162,
+  "brier_ctx": 0.642,
+  "brier_base": 0.639,
+  "n_h2h": 140,
+  "brier_h2h": 0.631,
+  "brier_noh2h": 0.629
  },
  "diag": [
   "Compétitions suivies : 91 dont 15 découvertes automatiquement",
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:776~e:401915511\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 4 s"
+  "Durée du run : 7 s"
  ],
  "tickets": [
   {
@@ -2728,26 +2728,6 @@
  ],
  "matches": [
   {
-   "league": "Liga MX",
-   "home": "Cruz Azul",
-   "away": "Guadalajara",
-   "status": "live",
-   "conf": 75,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "2-1 (10%) · 1-2 (6%)",
-   "double_chance": "12 75%",
-   "corner": "N/D",
-   "over": "Over 2.5 55%",
-   "btts": "BTTS OUI 58%",
-   "analyse": "2026-12-11 | Buts attendus Cruz Azul 1.5 - Guadalajara 1.3 | 1/N/2 : 48/25/27% | base sur 16 et 16 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (8 confrontations) : Cruz Azul 5V · 2N · Guadalajara 1V (scores : 2-1 x3, 1-0, 0-0)  ||  Cruz Azul : repos 5 j | prochains : Guadalajara (Liga MX, 3 j)  ||  Guadalajara : repos 4 j | prochains : Cruz Azul (Liga MX, 3 j)",
-   "day": "2026-12-11",
-   "kickoff": "2026-12-11T02:00Z",
-   "prio": 12,
-   "live_score": "2-1",
-   "minute": "90'+7'"
-  },
-  {
    "league": "Bundesliga",
    "home": "Hamburg SV",
    "away": "Schalke 04",
@@ -3466,6 +3446,26 @@
    "day": "2026-12-11",
    "kickoff": "2026-12-11T18:00Z",
    "prio": 13
+  },
+  {
+   "league": "Liga MX",
+   "home": "Cruz Azul",
+   "away": "Guadalajara",
+   "status": "finished",
+   "conf": 75,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "2-1 (10%) · 1-2 (6%)",
+   "double_chance": "12 75%",
+   "corner": "N/D",
+   "over": "Over 2.5 55%",
+   "btts": "BTTS OUI 58%",
+   "analyse": "Resultat 2-1 | 1X2 OK | DC OK | O/U OK | BTTS OK | Score OK | pronostic fige avant match",
+   "contexte": "Face-à-face (8 confrontations) : Cruz Azul 5V · 2N · Guadalajara 1V (scores : 2-1 x3, 1-0, 0-0)  ||  Cruz Azul : repos 5 j | prochains : Guadalajara (Liga MX, 3 j)  ||  Guadalajara : repos 4 j | prochains : Cruz Azul (Liga MX, 3 j)",
+   "day": "2026-12-11",
+   "kickoff": "2026-12-11T02:00Z",
+   "prio": 12,
+   "live_score": "2-1",
+   "minute": "FT"
   },
   {
    "league": "Honduran Liga Nacional",
@@ -4245,26 +4245,6 @@
    "kickoff": "2026-12-10T01:30Z",
    "prio": 9,
    "live_score": "3-4",
-   "minute": "FT"
-  },
-  {
-   "league": "Liga Colombia",
-   "home": "Atlético Nacional",
-   "away": "Once Caldas",
-   "status": "finished",
-   "conf": 53,
-   "victoire": "Victoire Atlético Nacional",
-   "score_exact": "1-0 (14%) · 2-0 (12%)",
-   "double_chance": "1X 82%",
-   "corner": "N/D",
-   "over": "Under 2.5 61%",
-   "btts": "BTTS NON 59%",
-   "analyse": "Resultat 2-2 | 1X2 RATE | DC OK | O/U RATE | BTTS RATE | Score RATE | pronostic fige avant match",
-   "contexte": "Face-à-face (8 confrontations) : Atlético Nacional 3V · 3N · Once Caldas 2V (scores : 0-0 x2, 0-2, 4-0)  ||  Atlético Nacional : repos 3 j  ||  Once Caldas : repos 3 j",
-   "day": "2026-12-10",
-   "kickoff": "2026-12-10T00:30Z",
-   "prio": 12,
-   "live_score": "2-2",
    "minute": "FT"
   }
  ]
