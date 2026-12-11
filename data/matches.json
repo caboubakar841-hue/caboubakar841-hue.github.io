@@ -1,7 +1,7 @@
 {
- "date": "2026-12-11 18:06 UTC",
+ "date": "2026-12-11 18:14 UTC",
  "version": "V17",
- "ts": "2026-12-11T18:06:37.482105+00:00",
+ "ts": "2026-12-11T18:14:58.791088+00:00",
  "stats": {
   "n": 695,
   "n_avant": 261,
@@ -27,9 +27,9 @@
   "Compétitions suivies : 91 dont 15 découvertes automatiquement",
   "Matchs trouvés aujourd'hui par compétition : ned.2 10, fra.2 5, ger.2 2, eng.w.1 2, bol.1 2, eng.2 1, esp.1 1, esp.2 1, ita.1 1, ger.1 1, fra.1 1, por.1 1",
   "Matchs ignorés car illisibles : 0",
-  "Matchs sans données masqués (remplacés par d'autres) : 15",
+  "Matchs sans données masqués (remplacés par d'autres) : 40",
   "Matchs africains affichés (à venir / live) : 0",
-  "Matchs ajoutés par le filet « tous les matchs ESPN » : 0",
+  "Matchs ajoutés par le filet « tous les matchs ESPN » : 54",
   "Cartes à venir affichées : 40 (jours : 2026-12-11, 2026-12-12, 2026-12-13)",
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:776~e:401915511\"}",
   "Compétitions sans nom : aucune",
@@ -2745,7 +2745,7 @@
    "kickoff": "2026-12-11T17:30Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "37'"
+   "minute": "45'"
   },
   {
    "league": "2. Bundesliga",
@@ -2765,7 +2765,7 @@
    "kickoff": "2026-12-11T17:30Z",
    "prio": 9,
    "live_score": "0-1",
-   "minute": "36'"
+   "minute": "45'"
   },
   {
    "league": "Super Lig",
@@ -2784,8 +2784,48 @@
    "day": "2026-12-11",
    "kickoff": "2026-12-11T17:00Z",
    "prio": 9,
-   "live_score": "0-2",
-   "minute": "HT"
+   "live_score": "0-3",
+   "minute": "53'"
+  },
+  {
+   "league": "Saudi Pro League",
+   "home": "Al Ittihad",
+   "away": "Al Ahli",
+   "status": "live",
+   "conf": 77,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "1-2 (9%) · 2-1 (7%)",
+   "double_chance": "12 77%",
+   "corner": "N/D",
+   "over": "Over 2.5 59%",
+   "btts": "BTTS OUI 61%",
+   "analyse": "2026-12-11 | Buts attendus Al Ittihad 1.3 - Al Ahli 1.7 | 1/N/2 : 29/23/47% | base sur 6 et 6 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Al Ittihad : repos 4 j  ||  Al Ahli : repos 3 j",
+   "day": "2026-12-11",
+   "kickoff": "2026-12-11T17:30Z",
+   "prio": 13,
+   "live_score": "0-1",
+   "minute": "44'"
+  },
+  {
+   "league": "Dutch KNVB Beker Vrouwen",
+   "home": "Excelsior",
+   "away": "HERA United",
+   "status": "live",
+   "conf": 51,
+   "victoire": "Victoire Excelsior",
+   "score_exact": "2-1 (10%) · 3-1 (6%)",
+   "double_chance": "12 77%",
+   "corner": "N/D",
+   "over": "Over 2.5 61%",
+   "btts": "BTTS OUI 61%",
+   "analyse": "2026-12-11 | Buts attendus Excelsior 1.9 - HERA United 1.3 | 1/N/2 : 51/23/26% | base sur 12 et 0 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "⚠️ Peu ou pas de données pour : HERA United (estimation neutre, très incertaine). Excelsior : 12e/18 (14 pts en 12 m.) | repos 13 j | prochains : PEC Zwolle (Eredivisie, 1 j), AZ Alkmaar (Eredivisie, 8 j)  ||  HERA United",
+   "day": "2026-12-11",
+   "kickoff": "2026-12-11T18:00Z",
+   "prio": 13,
+   "live_score": "0-0",
+   "minute": "9'"
   },
   {
    "league": "Bundesliga",
