@@ -1,7 +1,7 @@
 {
- "date": "2026-12-11 13:30 UTC",
+ "date": "2026-12-11 13:39 UTC",
  "version": "V17",
- "ts": "2026-12-11T13:30:50.057826+00:00",
+ "ts": "2026-12-11T13:39:14.104619+00:00",
  "stats": {
   "n": 695,
   "n_avant": 262,
@@ -29,12 +29,12 @@
   "Matchs ignorés car illisibles : 0",
   "Matchs sans données masqués (remplacés par d'autres) : 40",
   "Matchs africains affichés (à venir / live) : 0",
-  "Matchs ajoutés par le filet « tous les matchs ESPN » : 55",
+  "Matchs ajoutés par le filet « tous les matchs ESPN » : 54",
   "Cartes à venir affichées : 40 (jours : 2026-12-11, 2026-12-12, 2026-12-13)",
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:776~e:401915511\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 5 s"
+  "Durée du run : 12 s"
  ],
  "tickets": [
   {
@@ -2728,26 +2728,6 @@
  ],
  "matches": [
   {
-   "league": "Saudi Pro League",
-   "home": "Al Qadsiah",
-   "away": "Al Fateh",
-   "status": "live",
-   "conf": 73,
-   "victoire": "Victoire Al Qadsiah",
-   "score_exact": "2-1 (9%) · 3-1 (8%)",
-   "double_chance": "1X 88%",
-   "corner": "N/D",
-   "over": "Over 2.5 73%",
-   "btts": "BTTS OUI 61%",
-   "analyse": "2026-12-11 | Buts attendus Al Qadsiah 2.8 - Al Fateh 1.1 | 1/N/2 : 73/15/12% | base sur 6 et 0 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "⚠️ Peu ou pas de données pour : Al Fateh (estimation neutre, très incertaine). Al Qadsiah : repos 4 j  ||  Al Fateh",
-   "day": "2026-12-11",
-   "kickoff": "2026-12-11T11:40Z",
-   "prio": 13,
-   "live_score": "1-1",
-   "minute": "90'+1'"
-  },
-  {
    "league": "Bundesliga",
    "home": "Hamburg SV",
    "away": "Schalke 04",
@@ -3466,6 +3446,26 @@
    "day": "2026-12-12",
    "kickoff": "2026-12-12T14:30Z",
    "prio": 3
+  },
+  {
+   "league": "Saudi Pro League",
+   "home": "Al Qadsiah",
+   "away": "Al Fateh",
+   "status": "finished",
+   "conf": 73,
+   "victoire": "Victoire Al Qadsiah",
+   "score_exact": "2-1 (9%) · 3-1 (8%)",
+   "double_chance": "1X 88%",
+   "corner": "N/D",
+   "over": "Over 2.5 73%",
+   "btts": "BTTS OUI 61%",
+   "analyse": "Resultat 2-1 | 1X2 OK | DC OK | O/U OK | BTTS OK | Score OK | pronostic fige avant match",
+   "contexte": "⚠️ Peu ou pas de données pour : Al Fateh (estimation neutre, très incertaine). Al Qadsiah : repos 4 j  ||  Al Fateh",
+   "day": "2026-12-11",
+   "kickoff": "2026-12-11T11:40Z",
+   "prio": 13,
+   "live_score": "2-1",
+   "minute": "FT"
   },
   {
    "league": "A-League",
@@ -4245,26 +4245,6 @@
    "kickoff": "2026-12-10T14:00Z",
    "prio": 9,
    "live_score": "4-0",
-   "minute": "FT"
-  },
-  {
-   "league": "Indian Super League",
-   "home": "Kerala Blasters FC",
-   "away": "Sporting Club Delhi",
-   "status": "finished",
-   "conf": 52,
-   "victoire": "Victoire Kerala Blasters FC",
-   "score_exact": "2-1 (9%) · 3-1 (6%)",
-   "double_chance": "12 79%",
-   "corner": "N/D",
-   "over": "Over 2.5 70%",
-   "btts": "BTTS OUI 68%",
-   "analyse": "Resultat 1-1 | 1X2 RATE | DC RATE | O/U RATE | BTTS OK | Score RATE | pronostic fige avant match",
-   "contexte": "⚠️ Peu ou pas de données pour : Kerala Blasters FC, Sporting Club Delhi (estimation neutre, très incertaine). Face-à-face (1 confrontation) : Kerala Blasters FC 0V · 0N · Sporting Club Delhi 1V (scores : 0-2) - trop peu pour influer  ||  Kerala Blasters FC : repos 4 j | prochains : Punjab FC (Indian Super League, 4 j), Odisha FC (Indian Super League, 10 j)  ||  Sporting Club Delhi : prochains : Odisha FC (Indian Super League, 6 j), Churchill Brothers (Indian Super League, 10 j)",
-   "day": "2026-12-10",
-   "kickoff": "2026-12-10T11:30Z",
-   "prio": 9,
-   "live_score": "1-1",
    "minute": "FT"
   }
  ]
