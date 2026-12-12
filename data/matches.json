@@ -1,7 +1,7 @@
 {
- "date": "2026-12-12 00:15 UTC",
+ "date": "2026-12-12 00:23 UTC",
  "version": "V17",
- "ts": "2026-12-12T00:15:32.821936+00:00",
+ "ts": "2026-12-12T00:23:54.760547+00:00",
  "stats": {
   "n": 695,
   "n_avant": 282,
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:740~e:401882773\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 7 s"
+  "Durée du run : 33 s"
  ],
  "tickets": [
   {
@@ -2745,7 +2745,7 @@
    "kickoff": "2026-12-11T22:30Z",
    "prio": 12,
    "live_score": "2-1",
-   "minute": "86'"
+   "minute": "90'+6'"
   },
   {
    "league": "Liga Bolivie",
@@ -2765,7 +2765,7 @@
    "kickoff": "2026-12-11T22:30Z",
    "prio": 12,
    "live_score": "1-2",
-   "minute": "83'"
+   "minute": "90'+2'"
   },
   {
    "league": "La Liga",
@@ -2888,7 +2888,7 @@
    "over": "Under 2.5 60%",
    "btts": "BTTS NON 55%",
    "analyse": "2026-12-12 | Buts attendus Fulham 0.9 - Brentford 1.4 | 1/N/2 : 33/27/40% | base sur 13 et 13 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (8 confrontations) : Fulham 4V · 2N · Brentford 2V (scores : 3-2 x2, 0-0 x2, 2-3)  ||  Fulham : 16e/20 (13 pts en 13 m.) | repos 6 j | prochains : Leeds United (Premier League, 7 j)  ||  Brentford : 8e/20 (19 pts en 13 m.) | repos 7 j | prochains : Newcastle United (Premier League, 7 j)",
+   "contexte": "Face-à-face (8 confrontations) : Fulham 4V · 2N · Brentford 2V (scores : 3-2 x2, 0-0 x2, 2-3)  ||  Fulham : 16e/20 (13 pts en 13 m.) | repos 6 j | prochains : Leeds United (Premier League, 7 j), Brighton & Hove Albion (Premier League, 14 j)  ||  Brentford : 8e/20 (19 pts en 13 m.) | repos 7 j | prochains : Newcastle United (Premier League, 7 j), Ipswich Town (Premier League, 14 j)",
    "day": "2026-12-12",
    "kickoff": "2026-12-12T15:00Z",
    "prio": 3
@@ -2906,7 +2906,7 @@
    "over": "Over 2.5 59%",
    "btts": "BTTS OUI 61%",
    "analyse": "2026-12-12 | Buts attendus Ipswich Town 1.5 - Newcastle United 1.6 | 1/N/2 : 37/24/39% | base sur 13 et 13 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (2 confrontations) : Ipswich Town 0V · 0N · Newcastle United 2V (scores : 0-4, 0-3) - trop peu pour influer  ||  Ipswich Town : 19e/20 (9 pts en 13 m.) | repos 7 j | prochains : Brighton & Hove Albion (Premier League, 8 j)  ||  Newcastle United : 12e/20 (18 pts en 13 m.) | repos 6 j | prochains : Brentford (Premier League, 7 j)",
+   "contexte": "Face-à-face (2 confrontations) : Ipswich Town 0V · 0N · Newcastle United 2V (scores : 0-4, 0-3) - trop peu pour influer  ||  Ipswich Town : 19e/20 (9 pts en 13 m.) | repos 7 j | prochains : Brighton & Hove Albion (Premier League, 8 j), Brentford (Premier League, 14 j)  ||  Newcastle United : 12e/20 (18 pts en 13 m.) | repos 6 j | prochains : Brentford (Premier League, 7 j), Manchester City (Premier League, 14 j)",
    "day": "2026-12-12",
    "kickoff": "2026-12-12T15:00Z",
    "prio": 3
@@ -2924,7 +2924,7 @@
    "over": "Under 2.5 66%",
    "btts": "BTTS NON 58%",
    "analyse": "2026-12-12 | Buts attendus Liverpool 1.2 - Leeds United 0.9 | 1/N/2 : 39/33/28% | base sur 13 et 13 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (4 confrontations) : Liverpool 1V · 2N · Leeds United 1V (scores : 1-2, 6-1, 3-3)  ||  Liverpool : repos 3 j | prochains : AFC Bournemouth (Coupe de la Ligue (ENG), 4 j), Tottenham Hotspur (Premier League, 7 j)  ||  Leeds United : 6e/20 (20 pts en 13 m.) | repos 7 j | prochains : Fulham (Premier League, 7 j)",
+   "contexte": "Face-à-face (4 confrontations) : Liverpool 1V · 2N · Leeds United 1V (scores : 1-2, 6-1, 3-3)  ||  Liverpool : repos 3 j | prochains : AFC Bournemouth (Coupe de la Ligue (ENG), 4 j), Tottenham Hotspur (Premier League, 7 j), Hull City (Premier League, 14 j)  ||  Leeds United : 6e/20 (20 pts en 13 m.) | repos 7 j | prochains : Fulham (Premier League, 7 j), Aston Villa (Premier League, 14 j)",
    "day": "2026-12-12",
    "kickoff": "2026-12-12T15:00Z",
    "prio": 3
@@ -2996,7 +2996,7 @@
    "over": "Over 2.5 70%",
    "btts": "BTTS OUI 70%",
    "analyse": "2026-12-12 | Buts attendus Manchester City 2.2 - Chelsea 1.5 | 1/N/2 : 57/25/18% | base sur 12 et 13 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (8 confrontations) : Manchester City 5V · 3N · Chelsea 0V (scores : 1-0 x2, 1-1 x2, 4-4)  ||  Manchester City : 5e/20 (21 pts en 12 m.) | repos 4 j | prochains : Bradford City (Coupe de la Ligue (ENG), 3 j), Hull City (Premier League, 7 j)  ||  Chelsea : 10e/20 (19 pts en 13 m.) | repos 7 j | prochains : Aston Villa (Premier League, 9 j)",
+   "contexte": "Face-à-face (8 confrontations) : Manchester City 5V · 3N · Chelsea 0V (scores : 1-0 x2, 1-1 x2, 4-4)  ||  Manchester City : 5e/20 (21 pts en 12 m.) | repos 4 j | prochains : Bradford City (Coupe de la Ligue (ENG), 3 j), Hull City (Premier League, 7 j), Newcastle United (Premier League, 14 j)  ||  Chelsea : 10e/20 (19 pts en 13 m.) | repos 7 j | prochains : Aston Villa (Premier League, 9 j)",
    "day": "2026-12-12",
    "kickoff": "2026-12-12T17:30Z",
    "prio": 3
@@ -3230,7 +3230,7 @@
    "over": "Over 2.5 51%",
    "btts": "BTTS OUI 53%",
    "analyse": "2026-12-12 | Buts attendus Preston North End 1.0 - Middlesbrough 1.7 | 1/N/2 : 27/24/49% | base sur 18 et 18 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (8 confrontations) : Preston North End 3V · 2N · Middlesbrough 3V (scores : 2-1 x3, 0-4 x3, 1-1)  ||  Preston North End : 22e/24 (14 pts en 18 m.) | enjeu fort (proche d'une zone cle) | repos 3 j | prochains : Swansea City (Championship, 7 j)  ||  Middlesbrough : 3e/24 (36 pts en 18 m.) | enjeu fort (proche d'une zone cle) | repos 4 j | prochains : Portsmouth (Championship, 7 j)",
+   "contexte": "Face-à-face (8 confrontations) : Preston North End 3V · 2N · Middlesbrough 3V (scores : 2-1 x3, 0-4 x3, 1-1)  ||  Preston North End : 22e/24 (14 pts en 18 m.) | enjeu fort (proche d'une zone cle) | repos 3 j | prochains : Swansea City (Championship, 7 j), Derby County (Championship, 14 j)  ||  Middlesbrough : 3e/24 (36 pts en 18 m.) | enjeu fort (proche d'une zone cle) | repos 4 j | prochains : Portsmouth (Championship, 7 j), Sheffield United (Championship, 14 j)",
    "day": "2026-12-12",
    "kickoff": "2026-12-12T12:30Z",
    "prio": 9
@@ -3248,7 +3248,7 @@
    "over": "Under 2.5 58%",
    "btts": "BTTS NON 61%",
    "analyse": "2026-12-12 | Buts attendus Queens Park Rangers 1.7 - Watford 0.7 | 1/N/2 : 59/20/21% | base sur 18 et 18 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (8 confrontations) : Queens Park Rangers 4V · 1N · Watford 3V (scores : 1-2 x2, 3-2, 1-0)  ||  Queens Park Rangers : 14e/24 (25 pts en 18 m.) | repos 4 j | prochains : Wrexham (Championship, 7 j)  ||  Watford : 24e/24 (13 pts en 18 m.) | enjeu fort (proche d'une zone cle) | repos 4 j | prochains : Bolton Wanderers (Championship, 7 j)",
+   "contexte": "Face-à-face (8 confrontations) : Queens Park Rangers 4V · 1N · Watford 3V (scores : 1-2 x2, 3-2, 1-0)  ||  Queens Park Rangers : 14e/24 (25 pts en 18 m.) | repos 4 j | prochains : Wrexham (Championship, 7 j), Bristol City (Championship, 14 j)  ||  Watford : 24e/24 (13 pts en 18 m.) | enjeu fort (proche d'une zone cle) | repos 4 j | prochains : Bolton Wanderers (Championship, 7 j), Portsmouth (Championship, 14 j)",
    "day": "2026-12-12",
    "kickoff": "2026-12-12T12:30Z",
    "prio": 9
@@ -3266,7 +3266,7 @@
    "over": "Under 2.5 66%",
    "btts": "BTTS NON 56%",
    "analyse": "2026-12-12 | Buts attendus Stoke City 1.2 - West Bromwich Albion 1.0 | 1/N/2 : 28/35/36% | base sur 18 et 18 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (8 confrontations) : Stoke City 0V · 4N · West Bromwich Albion 4V (scores : 1-2 x2, 1-1 x2, 0-2)  ||  Stoke City : 1e/24 (38 pts en 18 m.) | repos 3 j | prochains : Burnley (Championship, 7 j)  ||  West Bromwich Albion : 5e/24 (33 pts en 18 m.) | enjeu fort (proche d'une zone cle) | repos 4 j | prochains : Sheffield United (Championship, 6 j)",
+   "contexte": "Face-à-face (8 confrontations) : Stoke City 0V · 4N · West Bromwich Albion 4V (scores : 1-2 x2, 1-1 x2, 0-2)  ||  Stoke City : 1e/24 (38 pts en 18 m.) | repos 3 j | prochains : Burnley (Championship, 7 j), Wrexham (Championship, 14 j)  ||  West Bromwich Albion : 5e/24 (33 pts en 18 m.) | enjeu fort (proche d'une zone cle) | repos 4 j | prochains : Sheffield United (Championship, 6 j), Lincoln City (Championship, 14 j)",
    "day": "2026-12-12",
    "kickoff": "2026-12-12T12:30Z",
    "prio": 9
@@ -3284,7 +3284,7 @@
    "over": "Over 2.5 59%",
    "btts": "BTTS OUI 60%",
    "analyse": "2026-12-12 | Buts attendus Burton Albion 1.3 - Reading 1.8 | 1/N/2 : 29/22/49% | base sur 16 et 16 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (6 confrontations) : Burton Albion 2V · 1N · Reading 3V (scores : 3-2 x2, 0-0, 1-3)  ||  Burton Albion : 18e/24 (17 pts en 16 m.) | repos 7 j | prochains : Blackpool (League One, 7 j)  ||  Reading : 6e/24 (24 pts en 16 m.) | repos 7 j | prochains : Leicester City (League One, 7 j)",
+   "contexte": "Face-à-face (6 confrontations) : Burton Albion 2V · 1N · Reading 3V (scores : 3-2 x2, 0-0, 1-3)  ||  Burton Albion : 18e/24 (17 pts en 16 m.) | repos 7 j | prochains : Blackpool (League One, 7 j), Sheffield Wednesday (League One, 14 j)  ||  Reading : 6e/24 (24 pts en 16 m.) | repos 7 j | prochains : Leicester City (League One, 7 j), Stevenage (League One, 14 j)",
    "day": "2026-12-12",
    "kickoff": "2026-12-12T12:30Z",
    "prio": 9
@@ -3302,7 +3302,7 @@
    "over": "Under 2.5 64%",
    "btts": "BTTS NON 61%",
    "analyse": "2026-12-12 | Buts attendus Stevenage 1.0 - Stockport County 1.1 | 1/N/2 : 36/23/41% | base sur 14 et 16 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (6 confrontations) : Stevenage 3V · 0N · Stockport County 3V (scores : 2-1 x2, 0-3, 3-1)  ||  Stevenage : 13e/24 (20 pts en 14 m.) | repos 7 j | prochains : Cambridge United (League One, 6 j)  ||  Stockport County : 1e/24 (32 pts en 16 m.) | repos 7 j | prochains : Milton Keynes Dons (League One, 7 j)",
+   "contexte": "Face-à-face (6 confrontations) : Stevenage 3V · 0N · Stockport County 3V (scores : 2-1 x2, 0-3, 3-1)  ||  Stevenage : 13e/24 (20 pts en 14 m.) | repos 7 j | prochains : Cambridge United (League One, 6 j), Reading (League One, 14 j)  ||  Stockport County : 1e/24 (32 pts en 16 m.) | repos 7 j | prochains : Milton Keynes Dons (League One, 7 j), Bradford City (League One, 14 j)",
    "day": "2026-12-12",
    "kickoff": "2026-12-12T12:30Z",
    "prio": 9
@@ -3320,7 +3320,7 @@
    "over": "Over 2.5 72%",
    "btts": "BTTS OUI 70%",
    "analyse": "2026-12-12 | Buts attendus Chesterfield 2.2 - Grimsby Town 1.6 | 1/N/2 : 56/21/23% | base sur 16 et 16 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (4 confrontations) : Chesterfield 3V · 1N · Grimsby Town 0V (scores : 2-1 x2, 1-1, 1-0)  ||  Chesterfield : 2e/24 (28 pts en 16 m.) | enjeu fort (proche d'une zone cle) | repos 7 j | prochains : Accrington Stanley (League Two, 7 j)  ||  Grimsby Town : 4e/24 (26 pts en 16 m.) | enjeu fort (proche d'une zone cle) | repos 7 j | prochains : Barnet (League Two, 7 j)",
+   "contexte": "Face-à-face (4 confrontations) : Chesterfield 3V · 1N · Grimsby Town 0V (scores : 2-1 x2, 1-1, 1-0)  ||  Chesterfield : 2e/24 (28 pts en 16 m.) | enjeu fort (proche d'une zone cle) | repos 7 j | prochains : Accrington Stanley (League Two, 7 j), Northampton Town (League Two, 14 j)  ||  Grimsby Town : 4e/24 (26 pts en 16 m.) | enjeu fort (proche d'une zone cle) | repos 7 j | prochains : Barnet (League Two, 7 j), Salford City (League Two, 14 j)",
    "day": "2026-12-12",
    "kickoff": "2026-12-12T12:30Z",
    "prio": 9
@@ -3338,7 +3338,7 @@
    "over": "Over 2.5 54%",
    "btts": "BTTS OUI 57%",
    "analyse": "2026-12-12 | Buts attendus Tranmere Rovers 1.6 - York City 1.3 | 1/N/2 : 43/25/32% | base sur 16 et 16 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Tranmere Rovers : 7e/24 (24 pts en 16 m.) | enjeu fort (proche d'une zone cle) | repos 7 j | prochains : Swindon Town (League Two, 7 j)  ||  York City : 9e/24 (23 pts en 16 m.) | enjeu fort (proche d'une zone cle) | repos 7 j | prochains : Crawley Town (League Two, 7 j)",
+   "contexte": "Tranmere Rovers : 7e/24 (24 pts en 16 m.) | enjeu fort (proche d'une zone cle) | repos 7 j | prochains : Swindon Town (League Two, 7 j), Accrington Stanley (League Two, 14 j)  ||  York City : 9e/24 (23 pts en 16 m.) | enjeu fort (proche d'une zone cle) | repos 7 j | prochains : Crawley Town (League Two, 7 j), Oldham Athletic (League Two, 14 j)",
    "day": "2026-12-12",
    "kickoff": "2026-12-12T12:30Z",
    "prio": 9
@@ -3428,7 +3428,7 @@
    "over": "Under 2.5 52%",
    "btts": "BTTS OUI 51%",
    "analyse": "2026-12-12 | Buts attendus Juve Stabia 1.5 - Padova 1.1 | 1/N/2 : 48/26/26% | base sur 15 et 15 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (2 confrontations) : Juve Stabia 0V · 2N · Padova 0V (scores : 2-2, 3-3) - trop peu pour influer  ||  Juve Stabia : 12e/20 (20 pts en 15 m.) | repos 4 j | prochains : Mantova (Serie B, 7 j)  ||  Padova : 18e/20 (14 pts en 15 m.) | enjeu fort (proche d'une zone cle) | repos 4 j | prochains : Cesena (Serie B, 7 j)",
+   "contexte": "Face-à-face (2 confrontations) : Juve Stabia 0V · 2N · Padova 0V (scores : 2-2, 3-3) - trop peu pour influer  ||  Juve Stabia : 12e/20 (20 pts en 15 m.) | repos 4 j | prochains : Mantova (Serie B, 7 j), US Avellino (Serie B, 14 j)  ||  Padova : 18e/20 (14 pts en 15 m.) | enjeu fort (proche d'une zone cle) | repos 4 j | prochains : Cesena (Serie B, 7 j)",
    "day": "2026-12-12",
    "kickoff": "2026-12-12T14:00Z",
    "prio": 9
@@ -3482,7 +3482,7 @@
    "over": "Over 2.5 51%",
    "btts": "BTTS NON 50%",
    "analyse": "2026-12-12 | Buts attendus Blackburn Rovers 1.7 - Derby County 1.0 | 1/N/2 : 51/20/30% | base sur 18 et 18 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (4 confrontations) : Blackburn Rovers 1V · 0N · Derby County 3V (scores : 1-2 x2, 4-2, 1-3)  ||  Blackburn Rovers : 15e/24 (25 pts en 18 m.) | repos 4 j | prochains : Southampton (Championship, 7 j)  ||  Derby County : 23e/24 (14 pts en 18 m.) | enjeu fort (proche d'une zone cle) | repos 3 j | prochains : Lincoln City (Championship, 7 j)",
+   "contexte": "Face-à-face (4 confrontations) : Blackburn Rovers 1V · 0N · Derby County 3V (scores : 1-2 x2, 4-2, 1-3)  ||  Blackburn Rovers : 15e/24 (25 pts en 18 m.) | repos 4 j | prochains : Southampton (Championship, 7 j), Birmingham City (Championship, 14 j)  ||  Derby County : 23e/24 (14 pts en 18 m.) | enjeu fort (proche d'une zone cle) | repos 3 j | prochains : Lincoln City (Championship, 7 j), Preston North End (Championship, 14 j)",
    "day": "2026-12-12",
    "kickoff": "2026-12-12T15:00Z",
    "prio": 9
