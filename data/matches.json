@@ -1,7 +1,7 @@
 {
- "date": "2026-12-12 20:00 UTC",
+ "date": "2026-12-12 20:08 UTC",
  "version": "V17",
- "ts": "2026-12-12T20:00:32.815968+00:00",
+ "ts": "2026-12-12T20:08:55.214972+00:00",
  "stats": {
   "n": 791,
   "n_avant": 377,
@@ -29,12 +29,12 @@
   "Matchs ignorés car illisibles : 0",
   "Matchs sans données masqués (remplacés par d'autres) : 33",
   "Matchs africains affichés (à venir / live) : 0",
-  "Matchs ajoutés par le filet « tous les matchs ESPN » : 37",
+  "Matchs ajoutés par le filet « tous les matchs ESPN » : 36",
   "Cartes à venir affichées : 40 (jours : 2026-12-12, 2026-12-13, 2026-12-14)",
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:740~e:401882773\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 3 s"
+  "Durée du run : 6 s"
  ],
  "tickets": [
   {
@@ -2728,6 +2728,26 @@
  ],
  "matches": [
   {
+   "league": "La Liga",
+   "home": "Real Betis",
+   "away": "Racing Santander",
+   "status": "live",
+   "conf": 63,
+   "victoire": "Victoire Real Betis",
+   "score_exact": "2-1 (8%) · 3-1 (7%)",
+   "double_chance": "12 83%",
+   "corner": "N/D",
+   "over": "Over 2.5 81%",
+   "btts": "BTTS OUI 74%",
+   "analyse": "2026-12-12 | Buts attendus Real Betis 2.8 - Racing Santander 1.6 | 1/N/2 : 63/17/20% | base sur 13 et 12 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Real Betis : 4e/20 (24 pts en 13 m.) | repos 3 j | prochains : Zamora CF (Coupe du Roi, 3 j), Athletic Club (La Liga, 9 j)  ||  Racing Santander : 11e/20 (16 pts en 12 m.) | repos 7 j | prochains : Sevilla (La Liga, 7 j)",
+   "day": "2026-12-12",
+   "kickoff": "2026-12-12T20:00Z",
+   "prio": 3,
+   "live_score": "0-0",
+   "minute": "5'"
+  },
+  {
    "league": "Serie A",
    "home": "Como",
    "away": "Bologna",
@@ -2745,7 +2765,7 @@
    "kickoff": "2026-12-12T19:45Z",
    "prio": 3,
    "live_score": "0-0",
-   "minute": "14'"
+   "minute": "22'"
   },
   {
    "league": "Ligue 1",
@@ -2765,7 +2785,7 @@
    "kickoff": "2026-12-12T19:45Z",
    "prio": 3,
    "live_score": "0-0",
-   "minute": "16'"
+   "minute": "24'"
   },
   {
    "league": "Ligue 1",
@@ -2785,7 +2805,7 @@
    "kickoff": "2026-12-12T19:45Z",
    "prio": 3,
    "live_score": "0-0",
-   "minute": "15'"
+   "minute": "23'"
   },
   {
    "league": "Ligue 1",
@@ -2804,8 +2824,8 @@
    "day": "2026-12-12",
    "kickoff": "2026-12-12T19:45Z",
    "prio": 3,
-   "live_score": "0-0",
-   "minute": "15'"
+   "live_score": "1-0",
+   "minute": "23'"
   },
   {
    "league": "Ligue 1",
@@ -2825,7 +2845,27 @@
    "kickoff": "2026-12-12T19:45Z",
    "prio": 3,
    "live_score": "0-1",
-   "minute": "16'"
+   "minute": "25'"
+  },
+  {
+   "league": "La Liga 2",
+   "home": "Las Palmas",
+   "away": "RC Celta Fortuna",
+   "status": "live",
+   "conf": 56,
+   "victoire": "Victoire Las Palmas",
+   "score_exact": "2-1 (10%) · 3-1 (7%)",
+   "double_chance": "12 79%",
+   "corner": "N/D",
+   "over": "Over 2.5 66%",
+   "btts": "BTTS OUI 64%",
+   "analyse": "2026-12-12 | Buts attendus Las Palmas 2.1 - RC Celta Fortuna 1.3 | 1/N/2 : 56/21/23% | base sur 15 et 15 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Las Palmas : 13e/22 (20 pts en 15 m.) | repos 5 j | prochains : CD Sabadell (La Liga 2, 7 j)  ||  RC Celta Fortuna : 21e/22 (11 pts en 15 m.) | enjeu fort (proche d'une zone cle) | repos 6 j | prochains : Eldense (La Liga 2, 9 j)",
+   "day": "2026-12-12",
+   "kickoff": "2026-12-12T20:00Z",
+   "prio": 9,
+   "live_score": "0-0",
+   "minute": "8'"
   },
   {
    "league": "Serie B",
@@ -2845,7 +2885,7 @@
    "kickoff": "2026-12-12T18:30Z",
    "prio": 9,
    "live_score": "1-1",
-   "minute": "66'"
+   "minute": "74'"
   },
   {
    "league": "2. Bundesliga",
@@ -2865,7 +2905,7 @@
    "kickoff": "2026-12-12T19:30Z",
    "prio": 9,
    "live_score": "2-0",
-   "minute": "31'"
+   "minute": "39'"
   },
   {
    "league": "Ligue 2",
@@ -2885,7 +2925,27 @@
    "kickoff": "2026-12-12T19:00Z",
    "prio": 9,
    "live_score": "1-1",
-   "minute": "HT"
+   "minute": "49'"
+  },
+  {
+   "league": "Eredivisie",
+   "home": "PEC Zwolle",
+   "away": "Excelsior",
+   "status": "live",
+   "conf": 76,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "2-1 (9%) · 1-2 (8%)",
+   "double_chance": "12 76%",
+   "corner": "N/D",
+   "over": "Over 2.5 57%",
+   "btts": "BTTS OUI 60%",
+   "analyse": "2026-12-12 | Buts attendus PEC Zwolle 1.5 - Excelsior 1.5 | 1/N/2 : 41/24/34% | base sur 12 et 12 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (4 confrontations) : PEC Zwolle 2V · 1N · Excelsior 1V (scores : 4-2, 2-1, 1-2)  ||  PEC Zwolle : 11e/18 (14 pts en 12 m.) | repos 7 j | prochains : PSV Eindhoven (Eredivisie, 8 j)  ||  Excelsior : 12e/18 (14 pts en 12 m.) | repos 14 j | prochains : AZ Alkmaar (Eredivisie, 7 j)",
+   "day": "2026-12-12",
+   "kickoff": "2026-12-12T20:00Z",
+   "prio": 9,
+   "live_score": "0-1",
+   "minute": "6'"
   },
   {
    "league": "Pro League",
@@ -2905,7 +2965,7 @@
    "kickoff": "2026-12-12T19:45Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "15'"
+   "minute": "24'"
   },
   {
    "league": "Pro League",
@@ -2924,8 +2984,8 @@
    "day": "2026-12-12",
    "kickoff": "2026-12-12T19:45Z",
    "prio": 9,
-   "live_score": "2-0",
-   "minute": "14'"
+   "live_score": "2-1",
+   "minute": "22'"
   },
   {
    "league": "Bundesliga (AUT)",
@@ -2945,7 +3005,7 @@
    "kickoff": "2026-12-12T18:30Z",
    "prio": 9,
    "live_score": "4-0",
-   "minute": "73'"
+   "minute": "82'"
   },
   {
    "league": "Liga F (F)",
@@ -2965,7 +3025,27 @@
    "kickoff": "2026-12-12T19:30Z",
    "prio": 11,
    "live_score": "2-1",
-   "minute": "30'"
+   "minute": "39'"
+  },
+  {
+   "league": "Première Ligue féminine (F)",
+   "home": "Nantes (F)",
+   "away": "OL Lyonnes (F)",
+   "status": "live",
+   "conf": 77,
+   "victoire": "Victoire OL Lyonnes (F)",
+   "score_exact": "1-3 (8%) · 1-2 (8%)",
+   "double_chance": "X2 91%",
+   "corner": "N/D",
+   "over": "Over 2.5 79%",
+   "btts": "BTTS OUI 65%",
+   "analyse": "2026-12-12 | Buts attendus Nantes (F) 1.1 - OL Lyonnes (F) 3.1 | 1/N/2 : 9/15/77% | base sur 10 et 10 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (5 confrontations) : Nantes (F) 0V · 1N · OL Lyonnes (F) 4V (scores : 1-5, 0-2, 1-6)  ||  Nantes (F) : repos 21 j | prochains : Saint-Malo (F) (Première Ligue féminine (F), 7 j)  ||  OL Lyonnes (F) : repos 20 j | prochains : FC Fleury 91 (F) (Première Ligue féminine (F), 7 j)",
+   "day": "2026-12-12",
+   "kickoff": "2026-12-12T20:00Z",
+   "prio": 11,
+   "live_score": "0-0",
+   "minute": "8'"
   },
   {
    "league": "Liga Bolivie",
@@ -2985,7 +3065,7 @@
    "kickoff": "2026-12-12T19:00Z",
    "prio": 12,
    "live_score": "0-0",
-   "minute": "HT"
+   "minute": "50'"
   },
   {
    "league": "Liga Bolivie",
@@ -3005,7 +3085,7 @@
    "kickoff": "2026-12-12T19:00Z",
    "prio": 12,
    "live_score": "2-1",
-   "minute": "HT"
+   "minute": "48'"
   },
   {
    "league": "Liga Bolivie",
@@ -3025,61 +3105,7 @@
    "kickoff": "2026-12-12T19:00Z",
    "prio": 12,
    "live_score": "0-0",
-   "minute": "HT"
-  },
-  {
-   "league": "La Liga",
-   "home": "Real Betis",
-   "away": "Racing Santander",
-   "status": "today",
-   "conf": 63,
-   "victoire": "Victoire Real Betis",
-   "score_exact": "2-1 (8%) · 3-1 (7%)",
-   "double_chance": "12 83%",
-   "corner": "N/D",
-   "over": "Over 2.5 81%",
-   "btts": "BTTS OUI 74%",
-   "analyse": "2026-12-12 | Buts attendus Real Betis 2.8 - Racing Santander 1.6 | 1/N/2 : 63/17/20% | base sur 13 et 12 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Real Betis : 4e/20 (24 pts en 13 m.) | repos 3 j | prochains : Zamora CF (Coupe du Roi, 3 j), Athletic Club (La Liga, 9 j)  ||  Racing Santander : 11e/20 (16 pts en 12 m.) | repos 7 j | prochains : Sevilla (La Liga, 7 j)",
-   "day": "2026-12-12",
-   "kickoff": "2026-12-12T20:00Z",
-   "prio": 3
-  },
-  {
-   "league": "La Liga 2",
-   "home": "Las Palmas",
-   "away": "RC Celta Fortuna",
-   "status": "today",
-   "conf": 56,
-   "victoire": "Victoire Las Palmas",
-   "score_exact": "2-1 (10%) · 3-1 (7%)",
-   "double_chance": "12 79%",
-   "corner": "N/D",
-   "over": "Over 2.5 66%",
-   "btts": "BTTS OUI 64%",
-   "analyse": "2026-12-12 | Buts attendus Las Palmas 2.1 - RC Celta Fortuna 1.3 | 1/N/2 : 56/21/23% | base sur 15 et 15 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Las Palmas : 13e/22 (20 pts en 15 m.) | repos 5 j | prochains : CD Sabadell (La Liga 2, 7 j)  ||  RC Celta Fortuna : 21e/22 (11 pts en 15 m.) | enjeu fort (proche d'une zone cle) | repos 6 j | prochains : Eldense (La Liga 2, 9 j)",
-   "day": "2026-12-12",
-   "kickoff": "2026-12-12T20:00Z",
-   "prio": 9
-  },
-  {
-   "league": "Eredivisie",
-   "home": "PEC Zwolle",
-   "away": "Excelsior",
-   "status": "today",
-   "conf": 76,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "2-1 (9%) · 1-2 (8%)",
-   "double_chance": "12 76%",
-   "corner": "N/D",
-   "over": "Over 2.5 57%",
-   "btts": "BTTS OUI 60%",
-   "analyse": "2026-12-12 | Buts attendus PEC Zwolle 1.5 - Excelsior 1.5 | 1/N/2 : 41/24/34% | base sur 12 et 12 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (4 confrontations) : PEC Zwolle 2V · 1N · Excelsior 1V (scores : 4-2, 2-1, 1-2)  ||  PEC Zwolle : 11e/18 (14 pts en 12 m.) | repos 7 j | prochains : PSV Eindhoven (Eredivisie, 8 j)  ||  Excelsior : 12e/18 (14 pts en 12 m.) | repos 14 j | prochains : AZ Alkmaar (Eredivisie, 7 j)",
-   "day": "2026-12-12",
-   "kickoff": "2026-12-12T20:00Z",
-   "prio": 9
+   "minute": "50'"
   },
   {
    "league": "Liga Portugal",
@@ -3134,24 +3160,6 @@
    "day": "2026-12-12",
    "kickoff": "2026-12-12T23:30Z",
    "prio": 9
-  },
-  {
-   "league": "Première Ligue féminine (F)",
-   "home": "Nantes (F)",
-   "away": "OL Lyonnes (F)",
-   "status": "today",
-   "conf": 77,
-   "victoire": "Victoire OL Lyonnes (F)",
-   "score_exact": "1-3 (8%) · 1-2 (8%)",
-   "double_chance": "X2 91%",
-   "corner": "N/D",
-   "over": "Over 2.5 79%",
-   "btts": "BTTS OUI 65%",
-   "analyse": "2026-12-12 | Buts attendus Nantes (F) 1.1 - OL Lyonnes (F) 3.1 | 1/N/2 : 9/15/77% | base sur 10 et 10 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (5 confrontations) : Nantes (F) 0V · 1N · OL Lyonnes (F) 4V (scores : 1-5, 0-2, 1-6)  ||  Nantes (F) : repos 21 j | prochains : Saint-Malo (F) (Première Ligue féminine (F), 7 j)  ||  OL Lyonnes (F) : repos 20 j | prochains : FC Fleury 91 (F) (Première Ligue féminine (F), 7 j)",
-   "day": "2026-12-12",
-   "kickoff": "2026-12-12T20:00Z",
-   "prio": 11
   },
   {
    "league": "Liga Equateur",
@@ -3745,6 +3753,78 @@
    "contexte": "Face-à-face (8 confrontations) : Anderlecht 4V · 1N · Royal Charleroi SC 3V (scores : 0-1 x2, 1-0 x2, 2-1)  ||  Anderlecht : 2e/18 (23 pts en 11 m.) | repos 3 j | prochains : Standard Liege (Pro League, 7 j)  ||  Royal Charleroi SC : 5e/18 (20 pts en 10 m.) | repos 15 j | prochains : Racing Genk (Pro League, 6 j), Club Brugge (Pro League, 13 j)",
    "day": "2026-12-13",
    "kickoff": "2026-12-13T12:30Z",
+   "prio": 9
+  },
+  {
+   "league": "La Liga 2",
+   "home": "Eibar",
+   "away": "Sporting Gijón",
+   "status": "today",
+   "conf": 52,
+   "victoire": "Victoire Eibar",
+   "score_exact": "1-0 (10%) · 2-0 (10%)",
+   "double_chance": "1X 81%",
+   "corner": "N/D",
+   "over": "Under 2.5 54%",
+   "btts": "BTTS NON 54%",
+   "analyse": "2026-12-13 | Buts attendus Eibar 2.0 - Sporting Gijón 0.7 | 1/N/2 : 52/29/19% | base sur 15 et 14 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (8 confrontations) : Eibar 1V · 4N · Sporting Gijón 3V (scores : 1-1 x2, 0-2, 2-2)  ||  Eibar : 7e/22 (25 pts en 15 m.) | enjeu fort (proche d'une zone cle) | repos 4 j | prochains : Ceuta (La Liga 2, 6 j)  ||  Sporting Gijón : 16e/22 (17 pts en 14 m.) | repos 7 j | prochains : Cádiz (Coupe du Roi, 4 j), Leganés (La Liga 2, 7 j)",
+   "day": "2026-12-13",
+   "kickoff": "2026-12-13T13:00Z",
+   "prio": 9
+  },
+  {
+   "league": "Super Lig",
+   "home": "Caykur Rizespor",
+   "away": "Istanbul Basaksehir",
+   "status": "today",
+   "conf": 72,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "1-2 (7%) · 2-1 (7%)",
+   "double_chance": "12 72%",
+   "corner": "N/D",
+   "over": "Over 2.5 69%",
+   "btts": "BTTS OUI 72%",
+   "analyse": "2026-12-13 | Buts attendus Caykur Rizespor 1.9 - Istanbul Basaksehir 1.7 | 1/N/2 : 37/28/35% | base sur 12 et 12 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (6 confrontations) : Caykur Rizespor 1V · 3N · Istanbul Basaksehir 2V (scores : 0-2 x2, 3-2, 1-1)  ||  Caykur Rizespor : 10e/18 (17 pts en 12 m.) | repos 9 j | prochains : Besiktas (Super Lig, 7 j)  ||  Istanbul Basaksehir : 7e/18 (21 pts en 12 m.) | repos 8 j | prochains : Erzurum BB (Super Lig, 6 j)",
+   "day": "2026-12-13",
+   "kickoff": "2026-12-13T13:00Z",
+   "prio": 9
+  },
+  {
+   "league": "Super Lig",
+   "home": "Goztepe",
+   "away": "Konyaspor",
+   "status": "today",
+   "conf": 78,
+   "victoire": "Serré : Nul ou Goztepe",
+   "score_exact": "1-0 (12%) · 0-0 (10%)",
+   "double_chance": "1X 78%",
+   "corner": "N/D",
+   "over": "Under 2.5 56%",
+   "btts": "BTTS NON 52%",
+   "analyse": "2026-12-13 | Buts attendus Goztepe 1.6 - Konyaspor 0.9 | 1/N/2 : 49/29/22% | base sur 12 et 12 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (4 confrontations) : Goztepe 1V · 2N · Konyaspor 1V (scores : 2-0, 0-1, 1-1)  ||  Goztepe : 9e/18 (18 pts en 12 m.) | repos 6 j | prochains : Amed SFK (Super Lig, 5 j)  ||  Konyaspor : 12e/18 (14 pts en 12 m.) | repos 8 j | prochains : Eyupspor (Super Lig, 6 j)",
+   "day": "2026-12-13",
+   "kickoff": "2026-12-13T13:00Z",
+   "prio": 9
+  },
+  {
+   "league": "Eredivisie",
+   "home": "FC Groningen",
+   "away": "Feyenoord Rotterdam",
+   "status": "today",
+   "conf": 66,
+   "victoire": "Victoire Feyenoord Rotterdam",
+   "score_exact": "1-2 (8%) · 1-3 (7%)",
+   "double_chance": "X2 83%",
+   "corner": "N/D",
+   "over": "Over 2.5 83%",
+   "btts": "BTTS OUI 77%",
+   "analyse": "2026-12-13 | Buts attendus FC Groningen 1.7 - Feyenoord Rotterdam 2.8 | 1/N/2 : 17/17/66% | base sur 11 et 12 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (6 confrontations) : FC Groningen 0V · 1N · Feyenoord Rotterdam 5V (scores : 0-1 x2, 0-3, 2-2)  ||  FC Groningen : 14e/18 (11 pts en 11 m.) | repos 9 j | prochains : SC Cambuur (Eredivisie, 7 j)  ||  Feyenoord Rotterdam : 5e/18 (19 pts en 12 m.) | repos 5 j | prochains : FC Twente (Eredivisie, 7 j)",
+   "day": "2026-12-13",
+   "kickoff": "2026-12-13T13:30Z",
    "prio": 9
   },
   {
