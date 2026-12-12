@@ -1,7 +1,7 @@
 {
- "date": "2026-12-12 15:33 UTC",
+ "date": "2026-12-12 15:41 UTC",
  "version": "V17",
- "ts": "2026-12-12T15:33:37.963256+00:00",
+ "ts": "2026-12-12T15:41:57.916889+00:00",
  "stats": {
   "n": 723,
   "n_avant": 309,
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:740~e:401882773\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 6 s"
+  "Durée du run : 3 s"
  ],
  "tickets": [
   {
@@ -2745,7 +2745,7 @@
    "kickoff": "2026-12-12T15:00Z",
    "prio": 3,
    "live_score": "0-2",
-   "minute": "33'"
+   "minute": "41'"
   },
   {
    "league": "Premier League",
@@ -2765,7 +2765,7 @@
    "kickoff": "2026-12-12T15:00Z",
    "prio": 3,
    "live_score": "0-3",
-   "minute": "33'"
+   "minute": "42'"
   },
   {
    "league": "Premier League",
@@ -2785,7 +2785,7 @@
    "kickoff": "2026-12-12T15:00Z",
    "prio": 3,
    "live_score": "0-0",
-   "minute": "34'"
+   "minute": "42'"
   },
   {
    "league": "La Liga",
@@ -2805,7 +2805,7 @@
    "kickoff": "2026-12-12T15:15Z",
    "prio": 3,
    "live_score": "1-0",
-   "minute": "19'"
+   "minute": "27'"
   },
   {
    "league": "Serie A",
@@ -2825,7 +2825,7 @@
    "kickoff": "2026-12-12T14:00Z",
    "prio": 3,
    "live_score": "0-0",
-   "minute": "78'"
+   "minute": "86'"
   },
   {
    "league": "Bundesliga",
@@ -2844,8 +2844,8 @@
    "day": "2026-12-12",
    "kickoff": "2026-12-12T14:30Z",
    "prio": 3,
-   "live_score": "4-0",
-   "minute": "HT"
+   "live_score": "4-1",
+   "minute": "51'"
   },
   {
    "league": "Bundesliga",
@@ -2865,7 +2865,7 @@
    "kickoff": "2026-12-12T14:30Z",
    "prio": 3,
    "live_score": "3-1",
-   "minute": "HT"
+   "minute": "53'"
   },
   {
    "league": "Bundesliga",
@@ -2885,7 +2885,7 @@
    "kickoff": "2026-12-12T14:30Z",
    "prio": 3,
    "live_score": "0-2",
-   "minute": "HT"
+   "minute": "49'"
   },
   {
    "league": "Bundesliga",
@@ -2905,7 +2905,7 @@
    "kickoff": "2026-12-12T14:30Z",
    "prio": 3,
    "live_score": "1-0",
-   "minute": "HT"
+   "minute": "52'"
   },
   {
    "league": "Championship",
@@ -2925,7 +2925,7 @@
    "kickoff": "2026-12-12T15:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "33'"
+   "minute": "41'"
   },
   {
    "league": "Championship",
@@ -2945,7 +2945,7 @@
    "kickoff": "2026-12-12T15:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "33'"
+   "minute": "41'"
   },
   {
    "league": "Championship",
@@ -2964,8 +2964,8 @@
    "day": "2026-12-12",
    "kickoff": "2026-12-12T15:00Z",
    "prio": 9,
-   "live_score": "0-0",
-   "minute": "33'"
+   "live_score": "1-0",
+   "minute": "41'"
   },
   {
    "league": "Championship",
@@ -2985,7 +2985,7 @@
    "kickoff": "2026-12-12T15:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "34'"
+   "minute": "42'"
   },
   {
    "league": "Championship",
@@ -3004,8 +3004,8 @@
    "day": "2026-12-12",
    "kickoff": "2026-12-12T15:00Z",
    "prio": 9,
-   "live_score": "2-0",
-   "minute": "33'"
+   "live_score": "3-0",
+   "minute": "41'"
   },
   {
    "league": "Championship",
@@ -3025,7 +3025,7 @@
    "kickoff": "2026-12-12T15:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "34'"
+   "minute": "42'"
   },
   {
    "league": "Championship",
@@ -3045,7 +3045,7 @@
    "kickoff": "2026-12-12T15:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "34'"
+   "minute": "42'"
   },
   {
    "league": "League One",
@@ -3065,7 +3065,7 @@
    "kickoff": "2026-12-12T15:00Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "33'"
+   "minute": "41'"
   },
   {
    "league": "League One",
@@ -3084,8 +3084,8 @@
    "day": "2026-12-12",
    "kickoff": "2026-12-12T15:00Z",
    "prio": 9,
-   "live_score": "0-0",
-   "minute": "34'"
+   "live_score": "0-1",
+   "minute": "42'"
   },
   {
    "league": "League One",
@@ -3105,7 +3105,7 @@
    "kickoff": "2026-12-12T15:00Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "34'"
+   "minute": "42'"
   },
   {
    "league": "League One",
@@ -3125,7 +3125,7 @@
    "kickoff": "2026-12-12T15:00Z",
    "prio": 9,
    "live_score": "0-1",
-   "minute": "34'"
+   "minute": "42'"
   },
   {
    "league": "League One",
@@ -3145,7 +3145,7 @@
    "kickoff": "2026-12-12T15:00Z",
    "prio": 9,
    "live_score": "0-1",
-   "minute": "33'"
+   "minute": "41'"
   },
   {
    "league": "League One",
@@ -3164,8 +3164,8 @@
    "day": "2026-12-12",
    "kickoff": "2026-12-12T15:00Z",
    "prio": 9,
-   "live_score": "0-0",
-   "minute": "33'"
+   "live_score": "0-1",
+   "minute": "41'"
   },
   {
    "league": "League One",
@@ -3185,7 +3185,7 @@
    "kickoff": "2026-12-12T15:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "34'"
+   "minute": "42'"
   },
   {
    "league": "League One",
@@ -3205,7 +3205,7 @@
    "kickoff": "2026-12-12T15:00Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "33'"
+   "minute": "41'"
   },
   {
    "league": "League One",
@@ -3225,7 +3225,7 @@
    "kickoff": "2026-12-12T15:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "34'"
+   "minute": "42'"
   },
   {
    "league": "League Two",
@@ -3245,7 +3245,7 @@
    "kickoff": "2026-12-12T15:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "33'"
+   "minute": "41'"
   },
   {
    "league": "League Two",
@@ -3265,7 +3265,7 @@
    "kickoff": "2026-12-12T15:00Z",
    "prio": 9,
    "live_score": "0-1",
-   "minute": "33'"
+   "minute": "41'"
   },
   {
    "league": "League Two",
@@ -3284,8 +3284,8 @@
    "day": "2026-12-12",
    "kickoff": "2026-12-12T15:00Z",
    "prio": 9,
-   "live_score": "1-0",
-   "minute": "34'"
+   "live_score": "1-1",
+   "minute": "42'"
   },
   {
    "league": "League Two",
@@ -3305,7 +3305,7 @@
    "kickoff": "2026-12-12T15:00Z",
    "prio": 9,
    "live_score": "0-1",
-   "minute": "33'"
+   "minute": "41'"
   },
   {
    "league": "League Two",
@@ -3324,8 +3324,8 @@
    "day": "2026-12-12",
    "kickoff": "2026-12-12T15:00Z",
    "prio": 9,
-   "live_score": "0-0",
-   "minute": "33'"
+   "live_score": "1-0",
+   "minute": "41'"
   },
   {
    "league": "League Two",
@@ -3345,7 +3345,7 @@
    "kickoff": "2026-12-12T15:00Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "33'"
+   "minute": "41'"
   },
   {
    "league": "League Two",
@@ -3365,7 +3365,7 @@
    "kickoff": "2026-12-12T15:00Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "34'"
+   "minute": "42'"
   },
   {
    "league": "League Two",
@@ -3384,8 +3384,8 @@
    "day": "2026-12-12",
    "kickoff": "2026-12-12T15:00Z",
    "prio": 9,
-   "live_score": "0-0",
-   "minute": "34'"
+   "live_score": "0-1",
+   "minute": "42'"
   },
   {
    "league": "League Two",
@@ -3405,7 +3405,7 @@
    "kickoff": "2026-12-12T15:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "33'"
+   "minute": "41'"
   },
   {
    "league": "League Two",
@@ -3425,7 +3425,7 @@
    "kickoff": "2026-12-12T15:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "34'"
+   "minute": "42'"
   },
   {
    "league": "La Liga 2",
@@ -3445,7 +3445,7 @@
    "kickoff": "2026-12-12T15:15Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "17'"
+   "minute": "26'"
   },
   {
    "league": "Serie B",
@@ -3465,7 +3465,7 @@
    "kickoff": "2026-12-12T14:00Z",
    "prio": 9,
    "live_score": "1-1",
-   "minute": "69'"
+   "minute": "77'"
   },
   {
    "league": "Serie B",
@@ -3485,7 +3485,7 @@
    "kickoff": "2026-12-12T14:00Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "75'"
+   "minute": "84'"
   },
   {
    "league": "Serie B",
@@ -3505,7 +3505,27 @@
    "kickoff": "2026-12-12T14:00Z",
    "prio": 9,
    "live_score": "1-1",
-   "minute": "75'"
+   "minute": "83'"
+  },
+  {
+   "league": "Eredivisie",
+   "home": "FC Utrecht",
+   "away": "Fortuna Sittard",
+   "status": "live",
+   "conf": 78,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "1-2 (8%) · 2-1 (7%)",
+   "double_chance": "12 78%",
+   "corner": "N/D",
+   "over": "Over 2.5 70%",
+   "btts": "BTTS OUI 69%",
+   "analyse": "2026-12-12 | Buts attendus FC Utrecht 1.5 - Fortuna Sittard 2.1 | 1/N/2 : 30/22/48% | base sur 12 et 11 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (8 confrontations) : FC Utrecht 3V · 2N · Fortuna Sittard 3V (scores : 0-0 x2, 4-3, 1-2)  ||  FC Utrecht : 11e/18 (14 pts en 12 m.) | repos 6 j | prochains : Heerenveen (Eredivisie, 7 j)  ||  Fortuna Sittard : 8e/18 (17 pts en 11 m.) | repos 7 j | prochains : Sparta Rotterdam (Eredivisie, 7 j)",
+   "day": "2026-12-12",
+   "kickoff": "2026-12-12T15:30Z",
+   "prio": 9,
+   "live_score": "1-0",
+   "minute": "9'"
   },
   {
    "league": "Liga Portugal",
@@ -3525,7 +3545,7 @@
    "kickoff": "2026-12-12T15:30Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "2'"
+   "minute": "10'"
   },
   {
    "league": "Pro League",
@@ -3544,8 +3564,8 @@
    "day": "2026-12-12",
    "kickoff": "2026-12-12T15:00Z",
    "prio": 9,
-   "live_score": "0-0",
-   "minute": "32'"
+   "live_score": "0-1",
+   "minute": "40'"
   },
   {
    "league": "Scottish Premiership",
@@ -3565,7 +3585,7 @@
    "kickoff": "2026-12-12T15:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "33'"
+   "minute": "41'"
   },
   {
    "league": "Scottish Premiership",
@@ -3585,7 +3605,7 @@
    "kickoff": "2026-12-12T15:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "32'"
+   "minute": "40'"
   },
   {
    "league": "Scottish Premiership",
@@ -3604,8 +3624,8 @@
    "day": "2026-12-12",
    "kickoff": "2026-12-12T15:00Z",
    "prio": 9,
-   "live_score": "0-0",
-   "minute": "33'"
+   "live_score": "0-1",
+   "minute": "41'"
   },
   {
    "league": "Super League (GRE)",
@@ -3624,8 +3644,8 @@
    "day": "2026-12-12",
    "kickoff": "2026-12-12T15:00Z",
    "prio": 9,
-   "live_score": "1-0",
-   "minute": "33'"
+   "live_score": "2-0",
+   "minute": "41'"
   },
   {
    "league": "Super League (GRE)",
@@ -3645,7 +3665,7 @@
    "kickoff": "2026-12-12T15:30Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "3'"
+   "minute": "11'"
   },
   {
    "league": "Indian Super League",
@@ -3664,8 +3684,8 @@
    "day": "2026-12-12",
    "kickoff": "2026-12-12T14:00Z",
    "prio": 9,
-   "live_score": "0-2",
-   "minute": "74'"
+   "live_score": "0-3",
+   "minute": "82'"
   },
   {
    "league": "Scottish Championship",
@@ -3685,7 +3705,7 @@
    "kickoff": "2026-12-12T15:00Z",
    "prio": 10,
    "live_score": "2-0",
-   "minute": "35'"
+   "minute": "43'"
   },
   {
    "league": "Scottish Championship",
@@ -3705,7 +3725,7 @@
    "kickoff": "2026-12-12T15:00Z",
    "prio": 10,
    "live_score": "3-0",
-   "minute": "32'"
+   "minute": "40'"
   },
   {
    "league": "Scottish Championship",
@@ -3725,7 +3745,7 @@
    "kickoff": "2026-12-12T15:00Z",
    "prio": 10,
    "live_score": "0-0",
-   "minute": "31'"
+   "minute": "39'"
   },
   {
    "league": "Scottish Championship",
@@ -3745,7 +3765,7 @@
    "kickoff": "2026-12-12T15:00Z",
    "prio": 10,
    "live_score": "0-0",
-   "minute": "32'"
+   "minute": "40'"
   },
   {
    "league": "Liga F (F)",
@@ -3765,7 +3785,7 @@
    "kickoff": "2026-12-12T14:30Z",
    "prio": 11,
    "live_score": "1-1",
-   "minute": "HT"
+   "minute": "54'"
   },
   {
    "league": "Liga F (F)",
@@ -3785,7 +3805,7 @@
    "kickoff": "2026-12-12T15:30Z",
    "prio": 11,
    "live_score": "0-0",
-   "minute": "3'"
+   "minute": "12'"
   },
   {
    "league": "Dutch KNVB Beker Vrouwen",
@@ -3804,8 +3824,28 @@
    "day": "2026-12-12",
    "kickoff": "2026-12-12T15:30Z",
    "prio": 13,
+   "live_score": "1-0",
+   "minute": "13'"
+  },
+  {
+   "league": "Dutch KNVB Beker Vrouwen",
+   "home": "Feyenoord Rotterdam",
+   "away": "NAC Breda",
+   "status": "live",
+   "conf": 59,
+   "victoire": "Victoire Feyenoord Rotterdam",
+   "score_exact": "2-1 (9%) · 3-1 (7%)",
+   "double_chance": "12 80%",
+   "corner": "N/D",
+   "over": "Over 2.5 69%",
+   "btts": "BTTS OUI 65%",
+   "analyse": "2026-12-12 | Buts attendus Feyenoord Rotterdam 2.3 - NAC Breda 1.3 | 1/N/2 : 59/20/21% | base sur 12 et 15 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Feyenoord Rotterdam : 5e/18 (19 pts en 12 m.) | repos 4 j | prochains : FC Groningen (Eredivisie, 1 j), FC Twente (Eredivisie, 8 j)  ||  NAC Breda : repos 1 j | prochains : Roda JC Kerkrade (Dutch Keuken Kampioen Divisie, 6 j)",
+   "day": "2026-12-12",
+   "kickoff": "2026-12-12T15:30Z",
+   "prio": 13,
    "live_score": "0-0",
-   "minute": "5'"
+   "minute": "8'"
   },
   {
    "league": "Ligue 1",
@@ -4004,24 +4044,6 @@
    "day": "2026-12-12",
    "kickoff": "2026-12-12T20:00Z",
    "prio": 3
-  },
-  {
-   "league": "Eredivisie",
-   "home": "FC Utrecht",
-   "away": "Fortuna Sittard",
-   "status": "today",
-   "conf": 78,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "1-2 (8%) · 2-1 (7%)",
-   "double_chance": "12 78%",
-   "corner": "N/D",
-   "over": "Over 2.5 70%",
-   "btts": "BTTS OUI 69%",
-   "analyse": "2026-12-12 | Buts attendus FC Utrecht 1.5 - Fortuna Sittard 2.1 | 1/N/2 : 30/22/48% | base sur 12 et 11 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (8 confrontations) : FC Utrecht 3V · 2N · Fortuna Sittard 3V (scores : 0-0 x2, 4-3, 1-2)  ||  FC Utrecht : 11e/18 (14 pts en 12 m.) | repos 6 j | prochains : Heerenveen (Eredivisie, 7 j)  ||  Fortuna Sittard : 8e/18 (17 pts en 11 m.) | repos 7 j | prochains : Sparta Rotterdam (Eredivisie, 7 j)",
-   "day": "2026-12-12",
-   "kickoff": "2026-12-12T15:30Z",
-   "prio": 9
   },
   {
    "league": "Super Lig",
@@ -4525,6 +4547,24 @@
    "contexte": "Face-à-face (8 confrontations) : Real Tomayapo 2V · 2N · Universitario de Vinto 4V (scores : 1-1 x2, 1-0 x2, 0-1 x2)  ||  Real Tomayapo : repos 7 j  ||  Universitario de Vinto : repos 7 j",
    "day": "2026-12-12",
    "kickoff": "2026-12-12T19:00Z",
+   "prio": 12
+  },
+  {
+   "league": "Liga Equateur",
+   "home": "Delfín",
+   "away": "Técnico Universitario",
+   "status": "today",
+   "conf": 74,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "2-1 (9%) · 1-2 (8%)",
+   "double_chance": "12 74%",
+   "corner": "N/D",
+   "over": "Under 2.5 52%",
+   "btts": "BTTS OUI 52%",
+   "analyse": "2026-12-12 | Buts attendus Delfín 1.2 - Técnico Universitario 1.4 | 1/N/2 : 37/26/37% | base sur 12 et 13 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (8 confrontations) : Delfín 4V · 2N · Técnico Universitario 2V (scores : 1-0 x2, 2-2, 2-0)  ||  Delfín : repos 6 j  ||  Técnico Universitario : repos 6 j",
+   "day": "2026-12-12",
+   "kickoff": "2026-12-12T21:30Z",
    "prio": 12
   },
   {
