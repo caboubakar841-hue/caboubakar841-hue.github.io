@@ -1,31 +1,31 @@
 {
- "date": "2026-12-12 19:27 UTC",
+ "date": "2026-12-12 19:35 UTC",
  "version": "V17",
- "ts": "2026-12-12T19:27:12.017395+00:00",
+ "ts": "2026-12-12T19:35:33.149776+00:00",
  "stats": {
-  "n": 787,
-  "n_avant": 373,
+  "n": 788,
+  "n_avant": 374,
   "dc": 76,
   "over": 57,
   "btts": 56,
   "score": 18,
   "1x2": 55,
-  "n_fav": 372,
+  "n_fav": 373,
   "serre": 74,
   "n_serre": 415,
   "base_dom": 46,
   "n_euro": 27,
   "dc_euro": 70,
-  "n_ctx": 243,
-  "brier_ctx": 0.619,
-  "brier_base": 0.62,
-  "n_h2h": 206,
-  "brier_h2h": 0.611,
-  "brier_noh2h": 0.615
+  "n_ctx": 244,
+  "brier_ctx": 0.62,
+  "brier_base": 0.621,
+  "n_h2h": 207,
+  "brier_h2h": 0.613,
+  "brier_noh2h": 0.617
  },
  "diag": [
   "Compétitions suivies : 91 dont 15 découvertes automatiquement",
-  "Matchs trouvés aujourd'hui par compétition : fra.1 4, bol.1 3, ned.1 2, por.1 2, bel.1 2, ecu.1 2, eng.1 1, esp.1 1, esp.2 1, ita.1 1, ita.2 1, ger.2 1",
+  "Matchs trouvés aujourd'hui par compétition : fra.1 4, bol.1 3, ned.1 2, por.1 2, bel.1 2, ecu.1 2, esp.1 1, esp.2 1, ita.1 1, ita.2 1, ger.2 1, fra.2 1",
   "Matchs ignorés car illisibles : 0",
   "Matchs sans données masqués (remplacés par d'autres) : 33",
   "Matchs africains affichés (à venir / live) : 0",
@@ -209,8 +209,8 @@
        "pick": "Over 1.5 buts",
        "code": "O15",
        "p": 89,
-       "ok": null,
-       "score": null
+       "ok": true,
+       "score": "3-3"
       },
       {
        "id": "401884705",
@@ -2728,26 +2728,6 @@
  ],
  "matches": [
   {
-   "league": "Premier League",
-   "home": "Manchester City",
-   "away": "Chelsea",
-   "status": "live",
-   "conf": 57,
-   "victoire": "Victoire Manchester City",
-   "score_exact": "2-1 (9%) · 3-1 (7%)",
-   "double_chance": "1X 82%",
-   "corner": "N/D",
-   "over": "Over 2.5 70%",
-   "btts": "BTTS OUI 70%",
-   "analyse": "2026-12-12 | Buts attendus Manchester City 2.2 - Chelsea 1.5 | 1/N/2 : 57/25/18% | base sur 12 et 13 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (8 confrontations) : Manchester City 5V · 3N · Chelsea 0V (scores : 1-0 x2, 1-1 x2, 4-4)  ||  Manchester City : 7e/20 (21 pts en 12 m.) | repos 4 j | prochains : Bradford City (Coupe de la Ligue (ENG), 3 j), Hull City (Premier League, 7 j), Newcastle United (Premier League, 14 j)  ||  Chelsea : 11e/20 (19 pts en 13 m.) | repos 7 j | prochains : Aston Villa (Premier League, 9 j)",
-   "day": "2026-12-12",
-   "kickoff": "2026-12-12T17:30Z",
-   "prio": 3,
-   "live_score": "3-3",
-   "minute": "90'+4'"
-  },
-  {
    "league": "Serie B",
    "home": "Sampdoria",
    "away": "Vicenza",
@@ -2768,6 +2748,26 @@
    "minute": "HT"
   },
   {
+   "league": "2. Bundesliga",
+   "home": "Dynamo Dresden",
+   "away": "Energie Cottbus",
+   "status": "live",
+   "conf": 62,
+   "victoire": "Victoire Dynamo Dresden",
+   "score_exact": "2-1 (9%) · 3-1 (7%)",
+   "double_chance": "12 81%",
+   "corner": "N/D",
+   "over": "Over 2.5 73%",
+   "btts": "BTTS OUI 67%",
+   "analyse": "2026-12-12 | Buts attendus Dynamo Dresden 2.4 - Energie Cottbus 1.3 | 1/N/2 : 62/19/20% | base sur 12 et 12 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Dynamo Dresden : 14e/18 (13 pts en 12 m.) | repos 8 j | prochains : Karlsruher SC (2. Bundesliga, 7 j)  ||  Energie Cottbus : 16e/18 (11 pts en 12 m.) | repos 8 j | prochains : Holstein Kiel (2. Bundesliga, 6 j)",
+   "day": "2026-12-12",
+   "kickoff": "2026-12-12T19:30Z",
+   "prio": 9,
+   "live_score": "1-0",
+   "minute": "5'"
+  },
+  {
    "league": "Ligue 2",
    "home": "Metz",
    "away": "Stade de Reims",
@@ -2785,7 +2785,7 @@
    "kickoff": "2026-12-12T19:00Z",
    "prio": 9,
    "live_score": "0-1",
-   "minute": "27'"
+   "minute": "35'"
   },
   {
    "league": "Eredivisie",
@@ -2805,7 +2805,7 @@
    "kickoff": "2026-12-12T17:45Z",
    "prio": 9,
    "live_score": "2-0",
-   "minute": "79'"
+   "minute": "88'"
   },
   {
    "league": "Liga Portugal",
@@ -2825,7 +2825,7 @@
    "kickoff": "2026-12-12T18:00Z",
    "prio": 9,
    "live_score": "1-1",
-   "minute": "68'"
+   "minute": "76'"
   },
   {
    "league": "Bundesliga (AUT)",
@@ -2845,7 +2845,27 @@
    "kickoff": "2026-12-12T18:30Z",
    "prio": 9,
    "live_score": "2-0",
-   "minute": "HT"
+   "minute": "49'"
+  },
+  {
+   "league": "Liga F (F)",
+   "home": "Alavés (F)",
+   "away": "Real Madrid (F)",
+   "status": "live",
+   "conf": 62,
+   "victoire": "Victoire Real Madrid (F)",
+   "score_exact": "1-2 (9%) · 1-3 (7%)",
+   "double_chance": "12 82%",
+   "corner": "N/D",
+   "over": "Over 2.5 73%",
+   "btts": "BTTS OUI 67%",
+   "analyse": "2026-12-12 | Buts attendus Alavés (F) 1.3 - Real Madrid (F) 2.5 | 1/N/2 : 19/18/62% | base sur 12 et 13 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (2 confrontations) : Alavés (F) 0V · 0N · Real Madrid (F) 2V (scores : 1-7, 1-3) - trop peu pour influer  ||  Alavés (F) : repos 4 j | prochains : Tenerife (F) (Liga F (F), 4 j)  ||  Real Madrid (F) : repos 4 j",
+   "day": "2026-12-12",
+   "kickoff": "2026-12-12T19:30Z",
+   "prio": 11,
+   "live_score": "0-0",
+   "minute": "5'"
   },
   {
    "league": "Liga Bolivie",
@@ -2865,7 +2885,7 @@
    "kickoff": "2026-12-12T19:00Z",
    "prio": 12,
    "live_score": "0-0",
-   "minute": "27'"
+   "minute": "35'"
   },
   {
    "league": "Liga Bolivie",
@@ -2884,8 +2904,8 @@
    "day": "2026-12-12",
    "kickoff": "2026-12-12T19:00Z",
    "prio": 12,
-   "live_score": "1-0",
-   "minute": "24'"
+   "live_score": "1-1",
+   "minute": "33'"
   },
   {
    "league": "Liga Bolivie",
@@ -2905,7 +2925,7 @@
    "kickoff": "2026-12-12T19:00Z",
    "prio": 12,
    "live_score": "0-0",
-   "minute": "27'"
+   "minute": "35'"
   },
   {
    "league": "FIFA Intercontinental Cup",
@@ -2925,7 +2945,7 @@
    "kickoff": "2026-12-12T17:00Z",
    "prio": 13,
    "live_score": "0-0",
-   "minute": "117'"
+   "minute": "AET-pens"
   },
   {
    "league": "Serie A",
@@ -3034,24 +3054,6 @@
    "day": "2026-12-12",
    "kickoff": "2026-12-12T20:00Z",
    "prio": 3
-  },
-  {
-   "league": "2. Bundesliga",
-   "home": "Dynamo Dresden",
-   "away": "Energie Cottbus",
-   "status": "today",
-   "conf": 62,
-   "victoire": "Victoire Dynamo Dresden",
-   "score_exact": "2-1 (9%) · 3-1 (7%)",
-   "double_chance": "12 81%",
-   "corner": "N/D",
-   "over": "Over 2.5 73%",
-   "btts": "BTTS OUI 67%",
-   "analyse": "2026-12-12 | Buts attendus Dynamo Dresden 2.4 - Energie Cottbus 1.3 | 1/N/2 : 62/19/20% | base sur 12 et 12 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Dynamo Dresden : 14e/18 (13 pts en 12 m.) | repos 8 j | prochains : Karlsruher SC (2. Bundesliga, 7 j)  ||  Energie Cottbus : 16e/18 (11 pts en 12 m.) | repos 8 j | prochains : Holstein Kiel (2. Bundesliga, 6 j)",
-   "day": "2026-12-12",
-   "kickoff": "2026-12-12T19:30Z",
-   "prio": 9
   },
   {
    "league": "Pro League",
@@ -3178,24 +3180,6 @@
    "day": "2026-12-12",
    "kickoff": "2026-12-12T23:30Z",
    "prio": 9
-  },
-  {
-   "league": "Liga F (F)",
-   "home": "Alavés (F)",
-   "away": "Real Madrid (F)",
-   "status": "today",
-   "conf": 62,
-   "victoire": "Victoire Real Madrid (F)",
-   "score_exact": "1-2 (9%) · 1-3 (7%)",
-   "double_chance": "12 82%",
-   "corner": "N/D",
-   "over": "Over 2.5 73%",
-   "btts": "BTTS OUI 67%",
-   "analyse": "2026-12-12 | Buts attendus Alavés (F) 1.3 - Real Madrid (F) 2.5 | 1/N/2 : 19/18/62% | base sur 12 et 13 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (2 confrontations) : Alavés (F) 0V · 0N · Real Madrid (F) 2V (scores : 1-7, 1-3) - trop peu pour influer  ||  Alavés (F) : repos 4 j | prochains : Tenerife (F) (Liga F (F), 4 j)  ||  Real Madrid (F) : repos 4 j",
-   "day": "2026-12-12",
-   "kickoff": "2026-12-12T19:30Z",
-   "prio": 11
   },
   {
    "league": "Première Ligue féminine (F)",
@@ -3336,7 +3320,7 @@
    "over": "Under 2.5 54%",
    "btts": "BTTS NON 55%",
    "analyse": "2026-12-13 | Buts attendus Arsenal 1.5 - AFC Bournemouth 0.9 | 1/N/2 : 55/18/27% | base sur 13 et 13 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (8 confrontations) : Arsenal 5V · 0N · AFC Bournemouth 3V (scores : 3-0 x2, 3-2 x2, 1-2 x2)  ||  Arsenal : 1e/20 (28 pts en 13 m.) | repos 4 j | prochains : Manchester United (Premier League, 7 j)  ||  AFC Bournemouth : 4e/20 (22 pts en 13 m.) | repos 3 j | prochains : Liverpool (Coupe de la Ligue (ENG), 3 j), Coventry City (Premier League, 6 j), Tottenham Hotspur (Premier League, 13 j)",
+   "contexte": "Face-à-face (8 confrontations) : Arsenal 5V · 0N · AFC Bournemouth 3V (scores : 3-0 x2, 3-2 x2, 1-2 x2)  ||  Arsenal : 1e/20 (28 pts en 13 m.) | repos 4 j | prochains : Manchester United (Premier League, 7 j)  ||  AFC Bournemouth : 5e/20 (22 pts en 13 m.) | repos 3 j | prochains : Liverpool (Coupe de la Ligue (ENG), 3 j), Coventry City (Premier League, 6 j), Tottenham Hotspur (Premier League, 13 j)",
    "day": "2026-12-13",
    "kickoff": "2026-12-13T14:00Z",
    "prio": 3
@@ -3354,7 +3338,7 @@
    "over": "Under 2.5 57%",
    "btts": "BTTS NON 56%",
    "analyse": "2026-12-13 | Buts attendus Brighton & Hove Albion 1.8 - Everton 0.7 | 1/N/2 : 53/27/21% | base sur 13 et 13 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (8 confrontations) : Brighton & Hove Albion 2V · 3N · Everton 3V (scores : 1-1 x3, 4-1, 1-5)  ||  Brighton & Hove Albion : 5e/20 (21 pts en 13 m.) | repos 3 j | match europeen proche : rotation possible | prochains : Panathinaikos (Conference League, 4 j), Ipswich Town (Premier League, 7 j), Fulham (Premier League, 13 j)  ||  Everton : 13e/20 (15 pts en 13 m.) | repos 7 j | prochains : Fleetwood Town (Coupe de la Ligue (ENG), 4 j), Nottingham Forest (Premier League, 7 j), Sunderland (Premier League, 13 j)",
+   "contexte": "Face-à-face (8 confrontations) : Brighton & Hove Albion 2V · 3N · Everton 3V (scores : 1-1 x3, 4-1, 1-5)  ||  Brighton & Hove Albion : 6e/20 (21 pts en 13 m.) | repos 3 j | match europeen proche : rotation possible | prochains : Panathinaikos (Conference League, 4 j), Ipswich Town (Premier League, 7 j), Fulham (Premier League, 13 j)  ||  Everton : 13e/20 (15 pts en 13 m.) | repos 7 j | prochains : Fleetwood Town (Coupe de la Ligue (ENG), 4 j), Nottingham Forest (Premier League, 7 j), Sunderland (Premier League, 13 j)",
    "day": "2026-12-13",
    "kickoff": "2026-12-13T14:00Z",
    "prio": 3
@@ -3480,7 +3464,7 @@
    "over": "Over 2.5 64%",
    "btts": "BTTS OUI 65%",
    "analyse": "2026-12-13 | Buts attendus Coventry City 1.5 - Aston Villa 1.8 | 1/N/2 : 34/23/43% | base sur 13 et 13 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Coventry City : 14e/20 (15 pts en 13 m.) | repos 8 j | prochains : AFC Bournemouth (Premier League, 6 j)  ||  Aston Villa : 10e/20 (19 pts en 13 m.) | repos 5 j | prochains : Chelsea (Premier League, 8 j), Leeds United (Premier League, 13 j)",
+   "contexte": "Coventry City : 14e/20 (15 pts en 13 m.) | repos 8 j | prochains : AFC Bournemouth (Premier League, 6 j)  ||  Aston Villa : 11e/20 (19 pts en 13 m.) | repos 5 j | prochains : Chelsea (Premier League, 8 j), Leeds United (Premier League, 13 j)",
    "day": "2026-12-13",
    "kickoff": "2026-12-13T16:30Z",
    "prio": 3
@@ -3646,6 +3630,62 @@
    "day": "2026-12-13",
    "kickoff": "2026-12-13T00:00Z",
    "prio": 9
+  },
+  {
+   "league": "Guatemalan Liga Nacional",
+   "home": "Municipal",
+   "away": "Deportivo Mixco",
+   "status": "today",
+   "conf": 59,
+   "victoire": "Victoire Municipal",
+   "score_exact": "1-0 (15%) · 2-0 (12%)",
+   "double_chance": "1X 80%",
+   "corner": "N/D",
+   "over": "Under 2.5 55%",
+   "btts": "BTTS NON 57%",
+   "analyse": "2026-12-13 | Buts attendus Municipal 1.6 - Deportivo Mixco 0.8 | 1/N/2 : 59/21/20% | base sur 18 et 20 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (8 confrontations) : Municipal 5V · 1N · Deportivo Mixco 2V (scores : 0-1 x2, 2-0 x2, 3-1)  ||  Municipal : repos 3 j  ||  Deportivo Mixco : repos 3 j",
+   "day": "2026-12-13",
+   "kickoff": "2026-12-13T00:00Z",
+   "prio": 9
+  },
+  {
+   "league": "MLS",
+   "home": "Vancouver Whitecaps",
+   "away": "St. Louis CITY SC",
+   "status": "today",
+   "conf": 54,
+   "victoire": "Victoire Vancouver Whitecaps",
+   "score_exact": "2-1 (9%) · 3-1 (7%)",
+   "double_chance": "12 78%",
+   "corner": "N/D",
+   "over": "Over 2.5 66%",
+   "btts": "BTTS OUI 65%",
+   "analyse": "2026-12-13 | Buts attendus Vancouver Whitecaps 2.1 - St. Louis CITY SC 1.3 | 1/N/2 : 54/22/24% | base sur 17 et 17 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (8 confrontations) : Vancouver Whitecaps 4V · 2N · St. Louis CITY SC 2V (scores : 1-3 x2, 0-0 x2, 3-0)  ||  Vancouver Whitecaps : repos 6 j  ||  St. Louis CITY SC : repos 6 j",
+   "day": "2026-12-13",
+   "kickoff": "2026-12-13T02:00Z",
+   "prio": 9
+  },
+  {
+   "league": "Premier League",
+   "home": "Manchester City",
+   "away": "Chelsea",
+   "status": "finished",
+   "conf": 57,
+   "victoire": "Victoire Manchester City",
+   "score_exact": "2-1 (9%) · 3-1 (7%)",
+   "double_chance": "1X 82%",
+   "corner": "N/D",
+   "over": "Over 2.5 70%",
+   "btts": "BTTS OUI 70%",
+   "analyse": "Resultat 3-3 | 1X2 RATE | DC OK | O/U OK | BTTS OK | Score RATE | pronostic fige avant match",
+   "contexte": "Face-à-face (8 confrontations) : Manchester City 5V · 3N · Chelsea 0V (scores : 1-0 x2, 1-1 x2, 4-4)  ||  Manchester City : 7e/20 (21 pts en 12 m.) | repos 4 j | prochains : Bradford City (Coupe de la Ligue (ENG), 3 j), Hull City (Premier League, 7 j), Newcastle United (Premier League, 14 j)  ||  Chelsea : 11e/20 (19 pts en 13 m.) | repos 7 j | prochains : Aston Villa (Premier League, 9 j)",
+   "day": "2026-12-12",
+   "kickoff": "2026-12-12T17:30Z",
+   "prio": 3,
+   "live_score": "3-3",
+   "minute": "FT"
   },
   {
    "league": "La Liga",
@@ -4425,26 +4465,6 @@
    "kickoff": "2026-12-12T15:00Z",
    "prio": 9,
    "live_score": "4-1",
-   "minute": "FT"
-  },
-  {
-   "league": "League One",
-   "home": "Notts County",
-   "away": "Plymouth Argyle",
-   "status": "finished",
-   "conf": 72,
-   "victoire": "Serré : Nul ou Notts County",
-   "score_exact": "1-0 (14%) · 0-0 (12%)",
-   "double_chance": "1X 72%",
-   "corner": "N/D",
-   "over": "Under 2.5 64%",
-   "btts": "BTTS NON 57%",
-   "analyse": "Resultat 1-0 | 1X2 OK | DC OK | O/U OK | BTTS OK | Score OK | pronostic fige avant match",
-   "contexte": "Notts County : 20e/24 (14 pts en 13 m.) | repos 5 j | prochains : Peterborough United (League One, 3 j), Leyton Orient (League One, 7 j), Cambridge United (League One, 14 j)  ||  Plymouth Argyle : 8e/24 (24 pts en 16 m.) | repos 6 j | prochains : Mansfield Town (League One, 7 j), Oxford United (League One, 14 j)",
-   "day": "2026-12-12",
-   "kickoff": "2026-12-12T15:00Z",
-   "prio": 9,
-   "live_score": "1-0",
    "minute": "FT"
   }
  ]
