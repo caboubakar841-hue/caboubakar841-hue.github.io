@@ -1,7 +1,7 @@
 {
- "date": "2026-12-12 00:57 UTC",
+ "date": "2026-12-12 01:06 UTC",
  "version": "V17",
- "ts": "2026-12-12T00:57:52.167716+00:00",
+ "ts": "2026-12-12T01:06:12.590793+00:00",
  "stats": {
   "n": 697,
   "n_avant": 284,
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:740~e:401882773\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 6 s"
+  "Durée du run : 4 s"
  ],
  "tickets": [
   {
@@ -2745,7 +2745,27 @@
    "kickoff": "2026-12-12T00:30Z",
    "prio": 12,
    "live_score": "0-0",
-   "minute": "26'"
+   "minute": "34'"
+  },
+  {
+   "league": "Mexican Liga BBVA MX Femenil",
+   "home": "Pumas UNAM",
+   "away": "América",
+   "status": "live",
+   "conf": 80,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "1-2 (8%) · 2-1 (6%)",
+   "double_chance": "12 80%",
+   "corner": "N/D",
+   "over": "Over 2.5 79%",
+   "btts": "BTTS OUI 76%",
+   "analyse": "2026-12-12 | Buts attendus Pumas UNAM 1.9 - América 2.3 | 1/N/2 : 32/20/48% | base sur 12 et 14 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Pumas UNAM : repos 20 j  ||  América : repos 13 j",
+   "day": "2026-12-12",
+   "kickoff": "2026-12-12T01:00Z",
+   "prio": 13,
+   "live_score": "0-0",
+   "minute": "3'"
   },
   {
    "league": "La Liga",
