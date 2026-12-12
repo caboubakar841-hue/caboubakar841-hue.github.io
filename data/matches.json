@@ -1,31 +1,31 @@
 {
- "date": "2026-12-12 17:47 UTC",
+ "date": "2026-12-12 17:55 UTC",
  "version": "V17",
- "ts": "2026-12-12T17:47:06.941914+00:00",
+ "ts": "2026-12-12T17:55:25.187296+00:00",
  "stats": {
-  "n": 773,
-  "n_avant": 359,
+  "n": 775,
+  "n_avant": 361,
   "dc": 76,
   "over": 57,
   "btts": 56,
   "score": 18,
   "1x2": 54,
-  "n_fav": 366,
+  "n_fav": 367,
   "serre": 74,
-  "n_serre": 407,
+  "n_serre": 408,
   "base_dom": 46,
   "n_euro": 27,
   "dc_euro": 70,
-  "n_ctx": 234,
-  "brier_ctx": 0.623,
-  "brier_base": 0.624,
-  "n_h2h": 198,
-  "brier_h2h": 0.614,
-  "brier_noh2h": 0.617
+  "n_ctx": 236,
+  "brier_ctx": 0.622,
+  "brier_base": 0.622,
+  "n_h2h": 200,
+  "brier_h2h": 0.613,
+  "brier_noh2h": 0.616
  },
  "diag": [
   "Compétitions suivies : 91 dont 15 découvertes automatiquement",
-  "Matchs trouvés aujourd'hui par compétition : fra.1 5, fra.w.1 5, bel.1 3, bol.1 3, esp.1 2, esp.2 2, ita.1 2, ita.2 2, ned.1 2, por.1 2, aut.1 2, ecu.1 2",
+  "Matchs trouvés aujourd'hui par compétition : fra.1 5, fra.w.1 5, bel.1 3, bol.1 3, esp.1 2, esp.2 2, ita.1 2, ita.2 2, ned.1 2, por.1 2, ecu.1 2, eng.1 1",
   "Matchs ignorés car illisibles : 0",
   "Matchs sans données masqués (remplacés par d'autres) : 33",
   "Matchs africains affichés (à venir / live) : 0",
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:740~e:401882773\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 4 s"
+  "Durée du run : 6 s"
  ],
  "tickets": [
   {
@@ -2744,8 +2744,8 @@
    "day": "2026-12-12",
    "kickoff": "2026-12-12T17:30Z",
    "prio": 3,
-   "live_score": "0-0",
-   "minute": "16'"
+   "live_score": "0-1",
+   "minute": "24'"
   },
   {
    "league": "La Liga",
@@ -2764,8 +2764,8 @@
    "day": "2026-12-12",
    "kickoff": "2026-12-12T17:30Z",
    "prio": 3,
-   "live_score": "0-0",
-   "minute": "15'"
+   "live_score": "0-1",
+   "minute": "23'"
   },
   {
    "league": "Serie A",
@@ -2785,7 +2785,7 @@
    "kickoff": "2026-12-12T17:00Z",
    "prio": 3,
    "live_score": "0-1",
-   "minute": "45'+1'"
+   "minute": "HT"
   },
   {
    "league": "Bundesliga",
@@ -2805,7 +2805,7 @@
    "kickoff": "2026-12-12T17:30Z",
    "prio": 3,
    "live_score": "1-0",
-   "minute": "17'"
+   "minute": "25'"
   },
   {
    "league": "Ligue 1",
@@ -2825,7 +2825,7 @@
    "kickoff": "2026-12-12T16:15Z",
    "prio": 3,
    "live_score": "2-0",
-   "minute": "70'"
+   "minute": "78'"
   },
   {
    "league": "La Liga 2",
@@ -2845,7 +2845,7 @@
    "kickoff": "2026-12-12T17:30Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "17'"
+   "minute": "25'"
   },
   {
    "league": "Serie B",
@@ -2864,8 +2864,28 @@
    "day": "2026-12-12",
    "kickoff": "2026-12-12T16:15Z",
    "prio": 9,
+   "live_score": "0-1",
+   "minute": "81'"
+  },
+  {
+   "league": "Eredivisie",
+   "home": "Heerenveen",
+   "away": "Go Ahead Eagles",
+   "status": "live",
+   "conf": 58,
+   "victoire": "Victoire Heerenveen",
+   "score_exact": "2-1 (8%) · 3-1 (7%)",
+   "double_chance": "12 81%",
+   "corner": "N/D",
+   "over": "Over 2.5 74%",
+   "btts": "BTTS OUI 68%",
+   "analyse": "2026-12-12 | Buts attendus Heerenveen 2.6 - Go Ahead Eagles 1.3 | 1/N/2 : 58/19/23% | base sur 12 et 12 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (8 confrontations) : Heerenveen 3V · 2N · Go Ahead Eagles 3V (scores : 1-1, 2-0, 2-3)  ||  Heerenveen : 4e/18 (26 pts en 12 m.) | repos 6 j | prochains : FC Utrecht (Eredivisie, 7 j)  ||  Go Ahead Eagles : 13e/18 (13 pts en 12 m.) | repos 6 j | prochains : Ajax Amsterdam (Eredivisie, 8 j)",
+   "day": "2026-12-12",
+   "kickoff": "2026-12-12T17:45Z",
+   "prio": 9,
    "live_score": "0-0",
-   "minute": "72'"
+   "minute": "7'"
   },
   {
    "league": "Pro League",
@@ -2885,27 +2905,7 @@
    "kickoff": "2026-12-12T17:15Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "31'"
-  },
-  {
-   "league": "Super Lig",
-   "home": "Eyupspor",
-   "away": "Galatasaray",
-   "status": "live",
-   "conf": 81,
-   "victoire": "Victoire Galatasaray",
-   "score_exact": "0-3 (11%) · 0-4 (8%)",
-   "double_chance": "X2 95%",
-   "corner": "N/D",
-   "over": "Over 2.5 69%",
-   "btts": "BTTS NON 51%",
-   "analyse": "2026-12-12 | Buts attendus Eyupspor 0.7 - Galatasaray 2.9 | 1/N/2 : 5/14/81% | base sur 12 et 12 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (4 confrontations) : Eyupspor 0V · 1N · Galatasaray 3V (scores : 1-5 x2, 2-2, 0-2)  ||  Eyupspor : 18e/18 (4 pts en 12 m.) | repos 6 j | prochains : Konyaspor (Super Lig, 7 j)  ||  Galatasaray : 1e/18 (31 pts en 12 m.) | repos 4 j | prochains : Alanyaspor (Super Lig, 7 j)",
-   "day": "2026-12-12",
-   "kickoff": "2026-12-12T16:00Z",
-   "prio": 9,
-   "live_score": "0-4",
-   "minute": "88'"
+   "minute": "39'"
   },
   {
    "league": "Super League (GRE)",
@@ -2925,27 +2925,7 @@
    "kickoff": "2026-12-12T16:30Z",
    "prio": 9,
    "live_score": "0-1",
-   "minute": "59'"
-  },
-  {
-   "league": "Bundesliga (AUT)",
-   "home": "WSG Swarovski Tirol",
-   "away": "SC Rheindorf Altach",
-   "status": "live",
-   "conf": 72,
-   "victoire": "Serré : Nul ou WSG Swarovski Tirol",
-   "score_exact": "1-1 (13%) · 1-0 (9%)",
-   "double_chance": "1X 72%",
-   "corner": "N/D",
-   "over": "Under 2.5 51%",
-   "btts": "BTTS OUI 54%",
-   "analyse": "2026-12-12 | Buts attendus WSG Swarovski Tirol 1.7 - SC Rheindorf Altach 1.0 | 1/N/2 : 44/28/28% | base sur 11 et 11 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (8 confrontations) : WSG Swarovski Tirol 2V · 3N · SC Rheindorf Altach 3V (scores : 1-0 x2, 0-3 x2, 1-1)  ||  WSG Swarovski Tirol : 8e/12 (12 pts en 11 m.) | repos 6 j  ||  SC Rheindorf Altach : 7e/12 (13 pts en 11 m.) | repos 8 j",
-   "day": "2026-12-12",
-   "kickoff": "2026-12-12T16:00Z",
-   "prio": 9,
-   "live_score": "0-3",
-   "minute": "90'+2'"
+   "minute": "67'"
   },
   {
    "league": "Première Ligue féminine (F)",
@@ -2965,7 +2945,7 @@
    "kickoff": "2026-12-12T17:00Z",
    "prio": 11,
    "live_score": "2-1",
-   "minute": "44'"
+   "minute": "HT"
   },
   {
    "league": "Première Ligue féminine (F)",
@@ -2985,7 +2965,7 @@
    "kickoff": "2026-12-12T17:00Z",
    "prio": 11,
    "live_score": "1-1",
-   "minute": "45'+1'"
+   "minute": "HT"
   },
   {
    "league": "Première Ligue féminine (F)",
@@ -3025,7 +3005,7 @@
    "kickoff": "2026-12-12T17:00Z",
    "prio": 11,
    "live_score": "0-1",
-   "minute": "45'+1'"
+   "minute": "HT"
   },
   {
    "league": "Saudi Pro League",
@@ -3045,7 +3025,7 @@
    "kickoff": "2026-12-12T16:00Z",
    "prio": 13,
    "live_score": "2-1",
-   "minute": "86'"
+   "minute": "90'+4'"
   },
   {
    "league": "FIFA Intercontinental Cup",
@@ -3065,7 +3045,7 @@
    "kickoff": "2026-12-12T17:00Z",
    "prio": 13,
    "live_score": "0-0",
-   "minute": "45'+2'"
+   "minute": "HT"
   },
   {
    "league": "Serie A",
@@ -3174,24 +3154,6 @@
    "day": "2026-12-12",
    "kickoff": "2026-12-12T20:00Z",
    "prio": 3
-  },
-  {
-   "league": "Eredivisie",
-   "home": "Heerenveen",
-   "away": "Go Ahead Eagles",
-   "status": "today",
-   "conf": 58,
-   "victoire": "Victoire Heerenveen",
-   "score_exact": "2-1 (8%) · 3-1 (7%)",
-   "double_chance": "12 81%",
-   "corner": "N/D",
-   "over": "Over 2.5 74%",
-   "btts": "BTTS OUI 68%",
-   "analyse": "2026-12-12 | Buts attendus Heerenveen 2.6 - Go Ahead Eagles 1.3 | 1/N/2 : 58/19/23% | base sur 12 et 12 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (8 confrontations) : Heerenveen 3V · 2N · Go Ahead Eagles 3V (scores : 1-1, 2-0, 2-3)  ||  Heerenveen : 4e/18 (26 pts en 12 m.) | repos 6 j | prochains : FC Utrecht (Eredivisie, 7 j)  ||  Go Ahead Eagles : 13e/18 (13 pts en 12 m.) | repos 6 j | prochains : Ajax Amsterdam (Eredivisie, 8 j)",
-   "day": "2026-12-12",
-   "kickoff": "2026-12-12T17:45Z",
-   "prio": 9
   },
   {
    "league": "Liga Portugal",
@@ -3786,6 +3748,64 @@
    "day": "2026-12-13",
    "kickoff": "2026-12-13T16:30Z",
    "prio": 3
+  },
+  {
+   "league": "Serie A",
+   "home": "Parma",
+   "away": "Fiorentina",
+   "status": "today",
+   "conf": 68,
+   "victoire": "Serré : Nul ou Parma",
+   "score_exact": "2-2 (8%) · 2-1 (8%)",
+   "double_chance": "1X 68%",
+   "corner": "N/D",
+   "over": "Over 2.5 51%",
+   "btts": "BTTS OUI 59%",
+   "analyse": "2026-12-13 | Buts attendus Parma 1.4 - Fiorentina 1.4 | 1/N/2 : 34/33/32% | base sur 13 et 13 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (4 confrontations) : Parma 1V · 3N · Fiorentina 0V (scores : 0-0 x2, 1-1, 1-0)  ||  Parma : 19e/20 (8 pts en 13 m.) | repos 7 j | prochains : Sassuolo (Serie A, 6 j)  ||  Fiorentina : 15e/20 (12 pts en 13 m.) | repos 6 j | prochains : Napoli (Coupe d'Italie, 3 j), Bologna (Serie A, 7 j)",
+   "day": "2026-12-13",
+   "kickoff": "2026-12-13T17:00Z",
+   "prio": 3
+  },
+  {
+   "league": "Super Lig",
+   "home": "Eyupspor",
+   "away": "Galatasaray",
+   "status": "finished",
+   "conf": 81,
+   "victoire": "Victoire Galatasaray",
+   "score_exact": "0-3 (11%) · 0-4 (8%)",
+   "double_chance": "X2 95%",
+   "corner": "N/D",
+   "over": "Over 2.5 69%",
+   "btts": "BTTS NON 51%",
+   "analyse": "Resultat 0-4 | 1X2 OK | DC OK | O/U OK | BTTS OK | Score OK | pronostic fige avant match",
+   "contexte": "Face-à-face (4 confrontations) : Eyupspor 0V · 1N · Galatasaray 3V (scores : 1-5 x2, 2-2, 0-2)  ||  Eyupspor : 18e/18 (4 pts en 12 m.) | repos 6 j | prochains : Konyaspor (Super Lig, 7 j)  ||  Galatasaray : 1e/18 (31 pts en 12 m.) | repos 4 j | prochains : Alanyaspor (Super Lig, 7 j)",
+   "day": "2026-12-12",
+   "kickoff": "2026-12-12T16:00Z",
+   "prio": 9,
+   "live_score": "0-4",
+   "minute": "FT"
+  },
+  {
+   "league": "Bundesliga (AUT)",
+   "home": "WSG Swarovski Tirol",
+   "away": "SC Rheindorf Altach",
+   "status": "finished",
+   "conf": 72,
+   "victoire": "Serré : Nul ou WSG Swarovski Tirol",
+   "score_exact": "1-1 (13%) · 1-0 (9%)",
+   "double_chance": "1X 72%",
+   "corner": "N/D",
+   "over": "Under 2.5 51%",
+   "btts": "BTTS OUI 54%",
+   "analyse": "Resultat 0-3 | 1X2 RATE | DC RATE | O/U RATE | BTTS RATE | Score RATE | pronostic fige avant match",
+   "contexte": "Face-à-face (8 confrontations) : WSG Swarovski Tirol 2V · 3N · SC Rheindorf Altach 3V (scores : 1-0 x2, 0-3 x2, 1-1)  ||  WSG Swarovski Tirol : 8e/12 (12 pts en 11 m.) | repos 6 j  ||  SC Rheindorf Altach : 7e/12 (13 pts en 11 m.) | repos 8 j",
+   "day": "2026-12-12",
+   "kickoff": "2026-12-12T16:00Z",
+   "prio": 9,
+   "live_score": "0-3",
+   "minute": "FT"
   },
   {
    "league": "Eredivisie",
@@ -4545,46 +4565,6 @@
    "kickoff": "2026-12-12T15:00Z",
    "prio": 9,
    "live_score": "1-1",
-   "minute": "FT"
-  },
-  {
-   "league": "Scottish Premiership",
-   "home": "Dundee United",
-   "away": "St Mirren",
-   "status": "finished",
-   "conf": 59,
-   "victoire": "Victoire Dundee United",
-   "score_exact": "2-1 (10%) · 3-1 (7%)",
-   "double_chance": "12 82%",
-   "corner": "N/D",
-   "over": "Over 2.5 70%",
-   "btts": "BTTS OUI 65%",
-   "analyse": "Resultat 0-2 | 1X2 RATE | DC OK | O/U RATE | BTTS RATE | Score RATE | pronostic fige avant match",
-   "contexte": "Face-à-face (8 confrontations) : Dundee United 5V · 1N · St Mirren 2V (scores : 0-2 x2, 2-0, 1-0)  ||  Dundee United : 5e/12 (22 pts en 13 m.) | repos 7 j | prochains : Kilmarnock (Scottish Premiership, 7 j), Falkirk (Scottish Premiership, 14 j)  ||  St Mirren : 12e/12 (11 pts en 15 m.) | enjeu fort (proche d'une zone cle) | repos 7 j | prochains : Falkirk (Scottish Premiership, 7 j), Dundee (Scottish Premiership, 14 j)",
-   "day": "2026-12-12",
-   "kickoff": "2026-12-12T15:00Z",
-   "prio": 9,
-   "live_score": "0-2",
-   "minute": "FT"
-  },
-  {
-   "league": "Scottish Premiership",
-   "home": "Falkirk",
-   "away": "Aberdeen",
-   "status": "finished",
-   "conf": 56,
-   "victoire": "Victoire Falkirk",
-   "score_exact": "2-1 (10%) · 3-1 (6%)",
-   "double_chance": "1X 80%",
-   "corner": "N/D",
-   "over": "Over 2.5 52%",
-   "btts": "BTTS OUI 53%",
-   "analyse": "Resultat 0-0 | 1X2 RATE | DC OK | O/U RATE | BTTS RATE | Score RATE | pronostic fige avant match",
-   "contexte": "Face-à-face (4 confrontations) : Falkirk 3V · 1N · Aberdeen 0V (scores : 1-0 x3, 1-1)  ||  Falkirk : 4e/12 (24 pts en 15 m.) | enjeu fort (proche d'une zone cle) | repos 7 j | prochains : St Mirren (Scottish Premiership, 7 j), Dundee United (Scottish Premiership, 14 j)  ||  Aberdeen : 8e/12 (14 pts en 15 m.) | enjeu fort (proche d'une zone cle) | repos 7 j | prochains : Celtic (Scottish Premiership, 8 j), St Johnstone (Scottish Premiership, 14 j)",
-   "day": "2026-12-12",
-   "kickoff": "2026-12-12T15:00Z",
-   "prio": 9,
-   "live_score": "0-0",
    "minute": "FT"
   }
  ]
