@@ -1,31 +1,31 @@
 {
- "date": "2026-12-12 17:30 UTC",
+ "date": "2026-12-12 17:38 UTC",
  "version": "V17",
- "ts": "2026-12-12T17:30:21.581737+00:00",
+ "ts": "2026-12-12T17:38:45.216052+00:00",
  "stats": {
-  "n": 772,
-  "n_avant": 358,
+  "n": 773,
+  "n_avant": 359,
   "dc": 76,
   "over": 57,
   "btts": 56,
   "score": 18,
   "1x2": 54,
-  "n_fav": 365,
+  "n_fav": 366,
   "serre": 74,
   "n_serre": 407,
-  "base_dom": 47,
+  "base_dom": 46,
   "n_euro": 27,
   "dc_euro": 70,
-  "n_ctx": 233,
-  "brier_ctx": 0.626,
-  "brier_base": 0.626,
-  "n_h2h": 197,
-  "brier_h2h": 0.617,
-  "brier_noh2h": 0.62
+  "n_ctx": 234,
+  "brier_ctx": 0.623,
+  "brier_base": 0.624,
+  "n_h2h": 198,
+  "brier_h2h": 0.614,
+  "brier_noh2h": 0.617
  },
  "diag": [
   "Compétitions suivies : 91 dont 15 découvertes automatiquement",
-  "Matchs trouvés aujourd'hui par compétition : fra.1 5, fra.w.1 5, bel.1 3, bol.1 3, esp.1 2, esp.2 2, ita.1 2, ita.2 2, ned.1 2, por.1 2, aut.1 2, esp.w.1 2",
+  "Matchs trouvés aujourd'hui par compétition : fra.1 5, fra.w.1 5, bel.1 3, bol.1 3, esp.1 2, esp.2 2, ita.1 2, ita.2 2, ned.1 2, por.1 2, aut.1 2, ecu.1 2",
   "Matchs ignorés car illisibles : 0",
   "Matchs sans données masqués (remplacés par d'autres) : 33",
   "Matchs africains affichés (à venir / live) : 0",
@@ -2728,6 +2728,46 @@
  ],
  "matches": [
   {
+   "league": "Premier League",
+   "home": "Manchester City",
+   "away": "Chelsea",
+   "status": "live",
+   "conf": 57,
+   "victoire": "Victoire Manchester City",
+   "score_exact": "2-1 (9%) · 3-1 (7%)",
+   "double_chance": "1X 82%",
+   "corner": "N/D",
+   "over": "Over 2.5 70%",
+   "btts": "BTTS OUI 70%",
+   "analyse": "2026-12-12 | Buts attendus Manchester City 2.2 - Chelsea 1.5 | 1/N/2 : 57/25/18% | base sur 12 et 13 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (8 confrontations) : Manchester City 5V · 3N · Chelsea 0V (scores : 1-0 x2, 1-1 x2, 4-4)  ||  Manchester City : 7e/20 (21 pts en 12 m.) | repos 4 j | prochains : Bradford City (Coupe de la Ligue (ENG), 3 j), Hull City (Premier League, 7 j), Newcastle United (Premier League, 14 j)  ||  Chelsea : 11e/20 (19 pts en 13 m.) | repos 7 j | prochains : Aston Villa (Premier League, 9 j)",
+   "day": "2026-12-12",
+   "kickoff": "2026-12-12T17:30Z",
+   "prio": 3,
+   "live_score": "0-0",
+   "minute": "8'"
+  },
+  {
+   "league": "La Liga",
+   "home": "Málaga",
+   "away": "Barcelona",
+   "status": "live",
+   "conf": 91,
+   "victoire": "Victoire Barcelona",
+   "score_exact": "1-4 (7%) · 1-5 (7%)",
+   "double_chance": "X2 97%",
+   "corner": "N/D",
+   "over": "Over 2.5 91%",
+   "btts": "BTTS OUI 63%",
+   "analyse": "2026-12-12 | Buts attendus Málaga 1.0 - Barcelona 4.6 | 1/N/2 : 3/6/91% | base sur 13 et 14 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Málaga : 20e/20 (4 pts en 13 m.) | repos 5 j | prochains : CE Europa (Coupe du Roi, 3 j), Rayo Vallecano (La Liga, 8 j)  ||  Barcelona : 1e/20 (39 pts en 14 m.) | repos 4 j | prochains : Real Zaragoza (Coupe du Roi, 3 j), Real Sociedad (La Liga, 7 j)",
+   "day": "2026-12-12",
+   "kickoff": "2026-12-12T17:30Z",
+   "prio": 3,
+   "live_score": "0-0",
+   "minute": "6'"
+  },
+  {
    "league": "Serie A",
    "home": "Lecce",
    "away": "Sassuolo",
@@ -2744,8 +2784,28 @@
    "day": "2026-12-12",
    "kickoff": "2026-12-12T17:00Z",
    "prio": 3,
-   "live_score": "0-0",
-   "minute": "30'"
+   "live_score": "0-1",
+   "minute": "38'"
+  },
+  {
+   "league": "Bundesliga",
+   "home": "Borussia Mönchengladbach",
+   "away": "Eintracht Frankfurt",
+   "status": "live",
+   "conf": 74,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "1-2 (9%) · 2-1 (6%)",
+   "double_chance": "12 74%",
+   "corner": "N/D",
+   "over": "Over 2.5 72%",
+   "btts": "BTTS OUI 73%",
+   "analyse": "2026-12-12 | Buts attendus Borussia Mönchengladbach 2.0 - Eintracht Frankfurt 1.8 | 1/N/2 : 31/26/43% | base sur 12 et 12 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (8 confrontations) : Borussia Mönchengladbach 0V · 3N · Eintracht Frankfurt 5V (scores : 1-1 x3, 1-3, 1-2)  ||  Borussia Mönchengladbach : 18e/18 (5 pts en 12 m.) | repos 7 j | prochains : Schalke 04 (Bundesliga, 8 j)  ||  Eintracht Frankfurt : 8e/18 (19 pts en 12 m.) | repos 7 j | prochains : Bayer Leverkusen (Bundesliga, 7 j)",
+   "day": "2026-12-12",
+   "kickoff": "2026-12-12T17:30Z",
+   "prio": 3,
+   "live_score": "1-0",
+   "minute": "9'"
   },
   {
    "league": "Ligue 1",
@@ -2765,7 +2825,27 @@
    "kickoff": "2026-12-12T16:15Z",
    "prio": 3,
    "live_score": "2-0",
-   "minute": "53'"
+   "minute": "62'"
+  },
+  {
+   "league": "La Liga 2",
+   "home": "Real Oviedo",
+   "away": "Real Sociedad II",
+   "status": "live",
+   "conf": 61,
+   "victoire": "Victoire Real Oviedo",
+   "score_exact": "2-1 (10%) · 3-1 (7%)",
+   "double_chance": "1X 81%",
+   "corner": "N/D",
+   "over": "Over 2.5 64%",
+   "btts": "BTTS OUI 60%",
+   "analyse": "2026-12-12 | Buts attendus Real Oviedo 2.2 - Real Sociedad II 1.1 | 1/N/2 : 61/20/19% | base sur 15 et 15 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Real Oviedo : 10e/22 (21 pts en 15 m.) | repos 7 j | prochains : Tenerife (La Liga 2, 8 j)  ||  Real Sociedad II : 20e/22 (13 pts en 15 m.) | enjeu fort (proche d'une zone cle) | repos 7 j | prochains : Córdoba (La Liga 2, 7 j)",
+   "day": "2026-12-12",
+   "kickoff": "2026-12-12T17:30Z",
+   "prio": 9,
+   "live_score": "0-0",
+   "minute": "9'"
   },
   {
    "league": "Serie B",
@@ -2785,7 +2865,7 @@
    "kickoff": "2026-12-12T16:15Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "56'"
+   "minute": "64'"
   },
   {
    "league": "Pro League",
@@ -2804,8 +2884,8 @@
    "day": "2026-12-12",
    "kickoff": "2026-12-12T17:15Z",
    "prio": 9,
-   "live_score": "0-0",
-   "minute": "14'"
+   "live_score": "1-0",
+   "minute": "23'"
   },
   {
    "league": "Super Lig",
@@ -2824,8 +2904,8 @@
    "day": "2026-12-12",
    "kickoff": "2026-12-12T16:00Z",
    "prio": 9,
-   "live_score": "0-3",
-   "minute": "71'"
+   "live_score": "0-4",
+   "minute": "79'"
   },
   {
    "league": "Super League (GRE)",
@@ -2845,7 +2925,7 @@
    "kickoff": "2026-12-12T16:30Z",
    "prio": 9,
    "live_score": "0-1",
-   "minute": "HT"
+   "minute": "50'"
   },
   {
    "league": "Bundesliga (AUT)",
@@ -2865,27 +2945,7 @@
    "kickoff": "2026-12-12T16:00Z",
    "prio": 9,
    "live_score": "0-3",
-   "minute": "75'"
-  },
-  {
-   "league": "Liga F (F)",
-   "home": "Valencia (F)",
-   "away": "Barcelona (F)",
-   "status": "live",
-   "conf": 92,
-   "victoire": "Victoire Barcelona (F)",
-   "score_exact": "0-3 (13%) · 0-4 (11%)",
-   "double_chance": "X2 98%",
-   "corner": "N/D",
-   "over": "Over 2.5 77%",
-   "btts": "BTTS NON 58%",
-   "analyse": "2026-12-12 | Buts attendus Valencia (F) 0.6 - Barcelona (F) 3.4 | 1/N/2 : 2/6/92% | base sur 13 et 13 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (6 confrontations) : Valencia (F) 0V · 0N · Barcelona (F) 6V (scores : 0-4, 1-5, 0-6)  ||  Valencia (F) : repos 4 j  ||  Barcelona (F) : repos 4 j",
-   "day": "2026-12-12",
-   "kickoff": "2026-12-12T15:30Z",
-   "prio": 11,
-   "live_score": "1-2",
-   "minute": "90'+8'"
+   "minute": "83'"
   },
   {
    "league": "Première Ligue féminine (F)",
@@ -2905,7 +2965,7 @@
    "kickoff": "2026-12-12T17:00Z",
    "prio": 11,
    "live_score": "2-1",
-   "minute": "28'"
+   "minute": "36'"
   },
   {
    "league": "Première Ligue féminine (F)",
@@ -2924,8 +2984,8 @@
    "day": "2026-12-12",
    "kickoff": "2026-12-12T17:00Z",
    "prio": 11,
-   "live_score": "1-0",
-   "minute": "30'"
+   "live_score": "1-1",
+   "minute": "38'"
   },
   {
    "league": "Première Ligue féminine (F)",
@@ -2945,7 +3005,7 @@
    "kickoff": "2026-12-12T17:00Z",
    "prio": 11,
    "live_score": "0-0",
-   "minute": "31'"
+   "minute": "40'"
   },
   {
    "league": "Première Ligue féminine (F)",
@@ -2965,7 +3025,7 @@
    "kickoff": "2026-12-12T17:00Z",
    "prio": 11,
    "live_score": "0-1",
-   "minute": "30'"
+   "minute": "38'"
   },
   {
    "league": "Saudi Pro League",
@@ -2985,7 +3045,7 @@
    "kickoff": "2026-12-12T16:00Z",
    "prio": 13,
    "live_score": "1-1",
-   "minute": "69'"
+   "minute": "77'"
   },
   {
    "league": "FIFA Intercontinental Cup",
@@ -3005,61 +3065,7 @@
    "kickoff": "2026-12-12T17:00Z",
    "prio": 13,
    "live_score": "0-0",
-   "minute": "30'"
-  },
-  {
-   "league": "Premier League",
-   "home": "Manchester City",
-   "away": "Chelsea",
-   "status": "today",
-   "conf": 57,
-   "victoire": "Victoire Manchester City",
-   "score_exact": "2-1 (9%) · 3-1 (7%)",
-   "double_chance": "1X 82%",
-   "corner": "N/D",
-   "over": "Over 2.5 70%",
-   "btts": "BTTS OUI 70%",
-   "analyse": "2026-12-12 | Buts attendus Manchester City 2.2 - Chelsea 1.5 | 1/N/2 : 57/25/18% | base sur 12 et 13 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (8 confrontations) : Manchester City 5V · 3N · Chelsea 0V (scores : 1-0 x2, 1-1 x2, 4-4)  ||  Manchester City : 7e/20 (21 pts en 12 m.) | repos 4 j | prochains : Bradford City (Coupe de la Ligue (ENG), 3 j), Hull City (Premier League, 7 j), Newcastle United (Premier League, 14 j)  ||  Chelsea : 11e/20 (19 pts en 13 m.) | repos 7 j | prochains : Aston Villa (Premier League, 9 j)",
-   "day": "2026-12-12",
-   "kickoff": "2026-12-12T17:30Z",
-   "prio": 3
-  },
-  {
-   "league": "La Liga",
-   "home": "Málaga",
-   "away": "Barcelona",
-   "status": "today",
-   "conf": 91,
-   "victoire": "Victoire Barcelona",
-   "score_exact": "1-4 (7%) · 1-5 (7%)",
-   "double_chance": "X2 97%",
-   "corner": "N/D",
-   "over": "Over 2.5 91%",
-   "btts": "BTTS OUI 63%",
-   "analyse": "2026-12-12 | Buts attendus Málaga 1.0 - Barcelona 4.6 | 1/N/2 : 3/6/91% | base sur 13 et 14 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Málaga : 20e/20 (4 pts en 13 m.) | repos 5 j | prochains : CE Europa (Coupe du Roi, 3 j), Rayo Vallecano (La Liga, 8 j)  ||  Barcelona : 1e/20 (39 pts en 14 m.) | repos 4 j | prochains : Real Zaragoza (Coupe du Roi, 3 j), Real Sociedad (La Liga, 7 j)",
-   "day": "2026-12-12",
-   "kickoff": "2026-12-12T17:30Z",
-   "prio": 3
-  },
-  {
-   "league": "Bundesliga",
-   "home": "Borussia Mönchengladbach",
-   "away": "Eintracht Frankfurt",
-   "status": "today",
-   "conf": 74,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "1-2 (9%) · 2-1 (6%)",
-   "double_chance": "12 74%",
-   "corner": "N/D",
-   "over": "Over 2.5 72%",
-   "btts": "BTTS OUI 73%",
-   "analyse": "2026-12-12 | Buts attendus Borussia Mönchengladbach 2.0 - Eintracht Frankfurt 1.8 | 1/N/2 : 31/26/43% | base sur 12 et 12 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (8 confrontations) : Borussia Mönchengladbach 0V · 3N · Eintracht Frankfurt 5V (scores : 1-1 x3, 1-3, 1-2)  ||  Borussia Mönchengladbach : 18e/18 (5 pts en 12 m.) | repos 7 j | prochains : Schalke 04 (Bundesliga, 8 j)  ||  Eintracht Frankfurt : 8e/18 (19 pts en 12 m.) | repos 7 j | prochains : Bayer Leverkusen (Bundesliga, 7 j)",
-   "day": "2026-12-12",
-   "kickoff": "2026-12-12T17:30Z",
-   "prio": 3
+   "minute": "39'"
   },
   {
    "league": "Serie A",
@@ -3168,24 +3174,6 @@
    "day": "2026-12-12",
    "kickoff": "2026-12-12T20:00Z",
    "prio": 3
-  },
-  {
-   "league": "La Liga 2",
-   "home": "Real Oviedo",
-   "away": "Real Sociedad II",
-   "status": "today",
-   "conf": 61,
-   "victoire": "Victoire Real Oviedo",
-   "score_exact": "2-1 (10%) · 3-1 (7%)",
-   "double_chance": "1X 81%",
-   "corner": "N/D",
-   "over": "Over 2.5 64%",
-   "btts": "BTTS OUI 60%",
-   "analyse": "2026-12-12 | Buts attendus Real Oviedo 2.2 - Real Sociedad II 1.1 | 1/N/2 : 61/20/19% | base sur 15 et 15 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Real Oviedo : 10e/22 (21 pts en 15 m.) | repos 7 j | prochains : Tenerife (La Liga 2, 8 j)  ||  Real Sociedad II : 20e/22 (13 pts en 15 m.) | enjeu fort (proche d'une zone cle) | repos 7 j | prochains : Córdoba (La Liga 2, 7 j)",
-   "day": "2026-12-12",
-   "kickoff": "2026-12-12T17:30Z",
-   "prio": 9
   },
   {
    "league": "Eredivisie",
@@ -3728,6 +3716,78 @@
    "prio": 3
   },
   {
+   "league": "La Liga",
+   "home": "Deportivo",
+   "away": "Athletic Club",
+   "status": "today",
+   "conf": 52,
+   "victoire": "Victoire Athletic Club",
+   "score_exact": "1-2 (10%) · 1-3 (5%)",
+   "double_chance": "X2 76%",
+   "corner": "N/D",
+   "over": "Over 2.5 51%",
+   "btts": "BTTS OUI 53%",
+   "analyse": "2026-12-13 | Buts attendus Deportivo 1.0 - Athletic Club 1.7 | 1/N/2 : 24/24/52% | base sur 13 et 13 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Deportivo : 10e/20 (16 pts en 13 m.) | repos 8 j | prochains : Mirandés (Coupe du Roi, 3 j), Real Madrid (La Liga, 7 j)  ||  Athletic Club : 5e/20 (23 pts en 13 m.) | repos 4 j | prochains : Granada (Coupe du Roi, 4 j), Real Betis (La Liga, 8 j)",
+   "day": "2026-12-13",
+   "kickoff": "2026-12-13T15:15Z",
+   "prio": 3
+  },
+  {
+   "league": "Ligue 1",
+   "home": "Stade Rennais",
+   "away": "AS Monaco",
+   "status": "today",
+   "conf": 81,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "1-2 (9%) · 2-1 (7%)",
+   "double_chance": "12 81%",
+   "corner": "N/D",
+   "over": "Over 2.5 74%",
+   "btts": "BTTS OUI 72%",
+   "analyse": "2026-12-13 | Buts attendus Stade Rennais 2.0 - AS Monaco 1.8 | 1/N/2 : 37/19/44% | base sur 12 et 12 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (8 confrontations) : Stade Rennais 2V · 1N · AS Monaco 5V (scores : 1-2 x2, 1-1, 2-0)  ||  Stade Rennais : 8e/18 (19 pts en 12 m.) | repos 3 j | prochains : Sablé FC (Coupe de France, 7 j)  ||  AS Monaco : 5e/18 (20 pts en 12 m.) | repos 3 j | match europeen proche : rotation possible | prochains : Lincoln Red Imps (Conference League, 4 j), Riviera (Coupe de France, 7 j)",
+   "day": "2026-12-13",
+   "kickoff": "2026-12-13T16:15Z",
+   "prio": 3
+  },
+  {
+   "league": "Premier League",
+   "home": "Coventry City",
+   "away": "Aston Villa",
+   "status": "today",
+   "conf": 77,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "1-2 (9%) · 2-1 (8%)",
+   "double_chance": "12 77%",
+   "corner": "N/D",
+   "over": "Over 2.5 64%",
+   "btts": "BTTS OUI 65%",
+   "analyse": "2026-12-13 | Buts attendus Coventry City 1.5 - Aston Villa 1.8 | 1/N/2 : 34/23/43% | base sur 13 et 13 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Coventry City : 14e/20 (15 pts en 13 m.) | repos 8 j | prochains : AFC Bournemouth (Premier League, 6 j)  ||  Aston Villa : 10e/20 (19 pts en 13 m.) | repos 5 j | prochains : Chelsea (Premier League, 8 j), Leeds United (Premier League, 13 j)",
+   "day": "2026-12-13",
+   "kickoff": "2026-12-13T16:30Z",
+   "prio": 3
+  },
+  {
+   "league": "Bundesliga",
+   "home": "TSG Hoffenheim",
+   "away": "Bayern Munich",
+   "status": "today",
+   "conf": 61,
+   "victoire": "Victoire Bayern Munich",
+   "score_exact": "1-2 (11%) · 1-3 (7%)",
+   "double_chance": "12 81%",
+   "corner": "N/D",
+   "over": "Over 2.5 63%",
+   "btts": "BTTS OUI 60%",
+   "analyse": "2026-12-13 | Buts attendus TSG Hoffenheim 1.2 - Bayern Munich 2.0 | 1/N/2 : 20/19/61% | base sur 12 et 11 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (8 confrontations) : TSG Hoffenheim 1V · 1N · Bayern Munich 6V (scores : 0-2, 1-1, 0-3)  ||  TSG Hoffenheim : 15e/18 (13 pts en 12 m.) | repos 3 j | prochains : 1. FC Union Berlin (Bundesliga, 7 j)  ||  Bayern Munich : 4e/18 (23 pts en 11 m.) | repos 5 j | prochains : Werder Bremen (Bundesliga, 5 j)",
+   "day": "2026-12-13",
+   "kickoff": "2026-12-13T16:30Z",
+   "prio": 3
+  },
+  {
    "league": "Eredivisie",
    "home": "FC Utrecht",
    "away": "Fortuna Sittard",
@@ -3784,6 +3844,26 @@
    "day": "2026-12-12",
    "kickoff": "2026-12-12T15:30Z",
    "prio": 9,
+   "live_score": "1-2",
+   "minute": "FT"
+  },
+  {
+   "league": "Liga F (F)",
+   "home": "Valencia (F)",
+   "away": "Barcelona (F)",
+   "status": "finished",
+   "conf": 92,
+   "victoire": "Victoire Barcelona (F)",
+   "score_exact": "0-3 (13%) · 0-4 (11%)",
+   "double_chance": "X2 98%",
+   "corner": "N/D",
+   "over": "Over 2.5 77%",
+   "btts": "BTTS NON 58%",
+   "analyse": "Resultat 1-2 | 1X2 OK | DC OK | O/U OK | BTTS RATE | Score RATE | pronostic fige avant match",
+   "contexte": "Face-à-face (6 confrontations) : Valencia (F) 0V · 0N · Barcelona (F) 6V (scores : 0-4, 1-5, 0-6)  ||  Valencia (F) : repos 4 j  ||  Barcelona (F) : repos 4 j",
+   "day": "2026-12-12",
+   "kickoff": "2026-12-12T15:30Z",
+   "prio": 11,
    "live_score": "1-2",
    "minute": "FT"
   },
@@ -4505,26 +4585,6 @@
    "kickoff": "2026-12-12T15:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "FT"
-  },
-  {
-   "league": "Scottish Premiership",
-   "home": "Kilmarnock",
-   "away": "Dundee",
-   "status": "finished",
-   "conf": 72,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "1-2 (8%) · 2-1 (8%)",
-   "double_chance": "12 72%",
-   "corner": "N/D",
-   "over": "Over 2.5 56%",
-   "btts": "BTTS OUI 61%",
-   "analyse": "Resultat 3-1 | 1X2 OK | DC OK | O/U OK | BTTS OK | Score RATE | pronostic fige avant match",
-   "contexte": "Face-à-face (8 confrontations) : Kilmarnock 2V · 3N · Dundee 3V (scores : 2-3, 1-1, 3-2)  ||  Kilmarnock : 7e/12 (15 pts en 15 m.) | enjeu fort (proche d'une zone cle) | repos 7 j | prochains : Dundee United (Scottish Premiership, 7 j), Rangers (Scottish Premiership, 14 j)  ||  Dundee : 10e/12 (14 pts en 14 m.) | repos 7 j | prochains : Motherwell (Scottish Premiership, 7 j), St Mirren (Scottish Premiership, 14 j)",
-   "day": "2026-12-12",
-   "kickoff": "2026-12-12T15:00Z",
-   "prio": 9,
-   "live_score": "3-1",
    "minute": "FT"
   }
  ]
