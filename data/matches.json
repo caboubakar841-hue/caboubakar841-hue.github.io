@@ -1,27 +1,27 @@
 {
- "date": "2026-12-12 10:41 UTC",
+ "date": "2026-12-12 10:49 UTC",
  "version": "V17",
- "ts": "2026-12-12T10:41:22.702537+00:00",
+ "ts": "2026-12-12T10:49:40.975217+00:00",
  "stats": {
-  "n": 704,
-  "n_avant": 291,
+  "n": 705,
+  "n_avant": 292,
   "dc": 76,
   "over": 57,
   "btts": 56,
   "score": 18,
-  "1x2": 53,
-  "n_fav": 335,
+  "1x2": 54,
+  "n_fav": 336,
   "serre": 75,
   "n_serre": 369,
   "base_dom": 46,
   "n_euro": 27,
   "dc_euro": 70,
-  "n_ctx": 181,
-  "brier_ctx": 0.624,
-  "brier_base": 0.627,
-  "n_h2h": 162,
-  "brier_h2h": 0.619,
-  "brier_noh2h": 0.625
+  "n_ctx": 182,
+  "brier_ctx": 0.623,
+  "brier_base": 0.625,
+  "n_h2h": 163,
+  "brier_h2h": 0.618,
+  "brier_noh2h": 0.622
  },
  "diag": [
   "Compétitions suivies : 91 dont 15 découvertes automatiquement",
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:740~e:401882773\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 3 s"
+  "Durée du run : 7 s"
  ],
  "tickets": [
   {
@@ -2745,27 +2745,7 @@
    "kickoff": "2026-12-12T10:30Z",
    "prio": 9,
    "live_score": "0-1",
-   "minute": "11'"
-  },
-  {
-   "league": "A-League",
-   "home": "Melbourne Victory",
-   "away": "Newcastle Jets",
-   "status": "live",
-   "conf": 50,
-   "victoire": "Victoire Melbourne Victory",
-   "score_exact": "2-1 (8%) · 3-1 (6%)",
-   "double_chance": "1X 76%",
-   "corner": "N/D",
-   "over": "Over 2.5 56%",
-   "btts": "BTTS OUI 57%",
-   "analyse": "2026-12-12 | Buts attendus Melbourne Victory 2.0 - Newcastle Jets 1.0 | 1/N/2 : 50/26/24% | base sur 6 et 4 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (8 confrontations) : Melbourne Victory 2V · 3N · Newcastle Jets 3V (scores : 1-1 x2, 4-0, 1-2)  ||  Melbourne Victory : repos 6 j | prochains : Melbourne City FC (A-League, 7 j)  ||  Newcastle Jets : repos 11 j | prochains : Adelaide United FC (A-League, 8 j), Western Sydney Wanderers FC (A-League, 14 j)",
-   "day": "2026-12-12",
-   "kickoff": "2026-12-12T08:40Z",
-   "prio": 12,
-   "live_score": "2-1",
-   "minute": "90'+5'"
+   "minute": "19'"
   },
   {
    "league": "La Liga",
@@ -3486,6 +3466,26 @@
    "day": "2026-12-12",
    "kickoff": "2026-12-12T15:00Z",
    "prio": 9
+  },
+  {
+   "league": "A-League",
+   "home": "Melbourne Victory",
+   "away": "Newcastle Jets",
+   "status": "finished",
+   "conf": 50,
+   "victoire": "Victoire Melbourne Victory",
+   "score_exact": "2-1 (8%) · 3-1 (6%)",
+   "double_chance": "1X 76%",
+   "corner": "N/D",
+   "over": "Over 2.5 56%",
+   "btts": "BTTS OUI 57%",
+   "analyse": "Resultat 2-1 | 1X2 OK | DC OK | O/U OK | BTTS OK | Score OK | pronostic fige avant match",
+   "contexte": "Face-à-face (8 confrontations) : Melbourne Victory 2V · 3N · Newcastle Jets 3V (scores : 1-1 x2, 4-0, 1-2)  ||  Melbourne Victory : repos 6 j | prochains : Melbourne City FC (A-League, 7 j)  ||  Newcastle Jets : repos 11 j | prochains : Adelaide United FC (A-League, 8 j), Western Sydney Wanderers FC (A-League, 14 j)",
+   "day": "2026-12-12",
+   "kickoff": "2026-12-12T08:40Z",
+   "prio": 12,
+   "live_score": "2-1",
+   "minute": "FT"
   },
   {
    "league": "J1 League",
@@ -4265,26 +4265,6 @@
    "kickoff": "2026-12-11T18:30Z",
    "prio": 9,
    "live_score": "0-5",
-   "minute": "FT"
-  },
-  {
-   "league": "Dutch KNVB Beker Vrouwen",
-   "home": "Excelsior",
-   "away": "HERA United",
-   "status": "finished",
-   "conf": 51,
-   "victoire": "Victoire Excelsior",
-   "score_exact": "2-1 (10%) · 3-1 (6%)",
-   "double_chance": "12 77%",
-   "corner": "N/D",
-   "over": "Over 2.5 61%",
-   "btts": "BTTS OUI 61%",
-   "analyse": "Resultat 1-4 | 1X2 RATE | DC OK | O/U OK | BTTS OK | Score RATE | pronostic fige avant match",
-   "contexte": "⚠️ Peu ou pas de données pour : HERA United (estimation neutre, très incertaine). Excelsior : 12e/18 (14 pts en 12 m.) | repos 13 j | prochains : PEC Zwolle (Eredivisie, 1 j), AZ Alkmaar (Eredivisie, 8 j)  ||  HERA United",
-   "day": "2026-12-11",
-   "kickoff": "2026-12-11T18:00Z",
-   "prio": 13,
-   "live_score": "1-4",
    "minute": "FT"
   }
  ]
