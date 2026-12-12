@@ -1,31 +1,31 @@
 {
- "date": "2026-12-12 18:03 UTC",
+ "date": "2026-12-12 18:12 UTC",
  "version": "V17",
- "ts": "2026-12-12T18:03:45.111630+00:00",
+ "ts": "2026-12-12T18:12:01.761431+00:00",
  "stats": {
-  "n": 775,
-  "n_avant": 361,
+  "n": 777,
+  "n_avant": 363,
   "dc": 76,
   "over": 57,
   "btts": 56,
   "score": 18,
   "1x2": 54,
-  "n_fav": 367,
+  "n_fav": 368,
   "serre": 74,
-  "n_serre": 408,
+  "n_serre": 409,
   "base_dom": 46,
   "n_euro": 27,
   "dc_euro": 70,
-  "n_ctx": 236,
-  "brier_ctx": 0.622,
+  "n_ctx": 237,
+  "brier_ctx": 0.621,
   "brier_base": 0.622,
-  "n_h2h": 200,
-  "brier_h2h": 0.613,
-  "brier_noh2h": 0.616
+  "n_h2h": 201,
+  "brier_h2h": 0.612,
+  "brier_noh2h": 0.615
  },
  "diag": [
   "Compétitions suivies : 91 dont 15 découvertes automatiquement",
-  "Matchs trouvés aujourd'hui par compétition : fra.1 5, fra.w.1 5, bel.1 3, bol.1 3, esp.1 2, esp.2 2, ita.1 2, ita.2 2, ned.1 2, por.1 2, ecu.1 2, eng.1 1",
+  "Matchs trouvés aujourd'hui par compétition : fra.w.1 5, fra.1 4, bel.1 3, bol.1 3, esp.1 2, esp.2 2, ita.1 2, ned.1 2, por.1 2, ecu.1 2, eng.1 1, ita.2 1",
   "Matchs ignorés car illisibles : 0",
   "Matchs sans données masqués (remplacés par d'autres) : 33",
   "Matchs africains affichés (à venir / live) : 0",
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:740~e:401882773\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 4 s"
+  "Durée du run : 5 s"
  ],
  "tickets": [
   {
@@ -133,8 +133,8 @@
        "pick": "Under 3.5 buts",
        "code": "U35",
        "p": 72,
-       "ok": null,
-       "score": null
+       "ok": true,
+       "score": "2-0"
       },
       {
        "id": "401880094",
@@ -2745,7 +2745,7 @@
    "kickoff": "2026-12-12T17:30Z",
    "prio": 3,
    "live_score": "0-1",
-   "minute": "33'"
+   "minute": "41'"
   },
   {
    "league": "La Liga",
@@ -2764,8 +2764,8 @@
    "day": "2026-12-12",
    "kickoff": "2026-12-12T17:30Z",
    "prio": 3,
-   "live_score": "0-1",
-   "minute": "31'"
+   "live_score": "0-2",
+   "minute": "39'"
   },
   {
    "league": "Serie A",
@@ -2785,7 +2785,7 @@
    "kickoff": "2026-12-12T17:00Z",
    "prio": 3,
    "live_score": "0-1",
-   "minute": "HT"
+   "minute": "52'"
   },
   {
    "league": "Bundesliga",
@@ -2804,28 +2804,8 @@
    "day": "2026-12-12",
    "kickoff": "2026-12-12T17:30Z",
    "prio": 3,
-   "live_score": "1-0",
-   "minute": "34'"
-  },
-  {
-   "league": "Ligue 1",
-   "home": "Paris Saint-Germain",
-   "away": "Paris FC",
-   "status": "live",
-   "conf": 52,
-   "victoire": "Victoire Paris Saint-Germain",
-   "score_exact": "1-0 (12%) · 2-0 (10%)",
-   "double_chance": "1X 77%",
-   "corner": "N/D",
-   "over": "Under 2.5 52%",
-   "btts": "BTTS NON 50%",
-   "analyse": "2026-12-12 | Buts attendus Paris Saint-Germain 1.6 - Paris FC 1.0 | 1/N/2 : 52/25/23% | base sur 11 et 12 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (2 confrontations) : Paris Saint-Germain 1V · 0N · Paris FC 1V (scores : 2-1, 1-2) - trop peu pour influer  ||  Paris Saint-Germain : 1e/18 (30 pts en 11 m.) | repos 4 j | prochains : Saint-Pierre Milizac (Coupe de France, 7 j)  ||  Paris FC : 2e/18 (23 pts en 12 m.) | repos 7 j | prochains : Sochaux (Coupe de France, 8 j)",
-   "day": "2026-12-12",
-   "kickoff": "2026-12-12T16:15Z",
-   "prio": 3,
-   "live_score": "2-0",
-   "minute": "87'"
+   "live_score": "1-1",
+   "minute": "42'"
   },
   {
    "league": "La Liga 2",
@@ -2845,27 +2825,7 @@
    "kickoff": "2026-12-12T17:30Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "34'"
-  },
-  {
-   "league": "Serie B",
-   "home": "Cesena",
-   "away": "Palermo",
-   "status": "live",
-   "conf": 73,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "1-2 (8%) · 2-1 (7%)",
-   "double_chance": "12 73%",
-   "corner": "N/D",
-   "over": "Over 2.5 65%",
-   "btts": "BTTS OUI 68%",
-   "analyse": "2026-12-12 | Buts attendus Cesena 1.6 - Palermo 1.8 | 1/N/2 : 32/27/41% | base sur 15 et 15 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (4 confrontations) : Cesena 1V · 2N · Palermo 1V (scores : 0-0, 2-1, 1-1)  ||  Cesena : 11e/20 (21 pts en 15 m.) | repos 3 j | prochains : Padova (Serie B, 7 j)  ||  Palermo : 1e/20 (32 pts en 15 m.) | repos 3 j | prochains : Bologna (Coupe d'Italie, 3 j), Virtus Entella (Serie B, 8 j)",
-   "day": "2026-12-12",
-   "kickoff": "2026-12-12T16:15Z",
-   "prio": 9,
-   "live_score": "0-1",
-   "minute": "89'"
+   "minute": "42'"
   },
   {
    "league": "Eredivisie",
@@ -2885,7 +2845,7 @@
    "kickoff": "2026-12-12T17:45Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "15'"
+   "minute": "23'"
   },
   {
    "league": "Liga Portugal",
@@ -2905,7 +2865,7 @@
    "kickoff": "2026-12-12T18:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "4'"
+   "minute": "13'"
   },
   {
    "league": "Pro League",
@@ -2925,7 +2885,7 @@
    "kickoff": "2026-12-12T17:15Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "45'+2'"
+   "minute": "HT"
   },
   {
    "league": "Super League (GRE)",
@@ -2945,7 +2905,7 @@
    "kickoff": "2026-12-12T16:30Z",
    "prio": 9,
    "live_score": "0-1",
-   "minute": "75'"
+   "minute": "83'"
   },
   {
    "league": "Première Ligue féminine (F)",
@@ -2965,7 +2925,7 @@
    "kickoff": "2026-12-12T17:00Z",
    "prio": 11,
    "live_score": "2-1",
-   "minute": "HT"
+   "minute": "47'"
   },
   {
    "league": "Première Ligue féminine (F)",
@@ -2985,7 +2945,7 @@
    "kickoff": "2026-12-12T17:00Z",
    "prio": 11,
    "live_score": "1-1",
-   "minute": "HT"
+   "minute": "53'"
   },
   {
    "league": "Première Ligue féminine (F)",
@@ -3005,7 +2965,7 @@
    "kickoff": "2026-12-12T17:00Z",
    "prio": 11,
    "live_score": "0-0",
-   "minute": "48'"
+   "minute": "56'"
   },
   {
    "league": "Première Ligue féminine (F)",
@@ -3025,7 +2985,7 @@
    "kickoff": "2026-12-12T17:00Z",
    "prio": 11,
    "live_score": "0-1",
-   "minute": "HT"
+   "minute": "49'"
   },
   {
    "league": "FIFA Intercontinental Cup",
@@ -3045,7 +3005,7 @@
    "kickoff": "2026-12-12T17:00Z",
    "prio": 13,
    "live_score": "0-0",
-   "minute": "46'"
+   "minute": "54'"
   },
   {
    "league": "Serie A",
@@ -3766,6 +3726,46 @@
    "day": "2026-12-13",
    "kickoff": "2026-12-13T17:30Z",
    "prio": 3
+  },
+  {
+   "league": "Serie B",
+   "home": "Cesena",
+   "away": "Palermo",
+   "status": "finished",
+   "conf": 73,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "1-2 (8%) · 2-1 (7%)",
+   "double_chance": "12 73%",
+   "corner": "N/D",
+   "over": "Over 2.5 65%",
+   "btts": "BTTS OUI 68%",
+   "analyse": "Resultat 0-1 | 1X2 OK | DC OK | O/U RATE | BTTS RATE | Score RATE | pronostic fige avant match",
+   "contexte": "Face-à-face (4 confrontations) : Cesena 1V · 2N · Palermo 1V (scores : 0-0, 2-1, 1-1)  ||  Cesena : 11e/20 (21 pts en 15 m.) | repos 3 j | prochains : Padova (Serie B, 7 j)  ||  Palermo : 1e/20 (32 pts en 15 m.) | repos 3 j | prochains : Bologna (Coupe d'Italie, 3 j), Virtus Entella (Serie B, 8 j)",
+   "day": "2026-12-12",
+   "kickoff": "2026-12-12T16:15Z",
+   "prio": 9,
+   "live_score": "0-1",
+   "minute": "FT"
+  },
+  {
+   "league": "Ligue 1",
+   "home": "Paris Saint-Germain",
+   "away": "Paris FC",
+   "status": "finished",
+   "conf": 52,
+   "victoire": "Victoire Paris Saint-Germain",
+   "score_exact": "1-0 (12%) · 2-0 (10%)",
+   "double_chance": "1X 77%",
+   "corner": "N/D",
+   "over": "Under 2.5 52%",
+   "btts": "BTTS NON 50%",
+   "analyse": "Resultat 2-0 | 1X2 OK | DC OK | O/U OK | BTTS OK | Score OK | pronostic fige avant match",
+   "contexte": "Face-à-face (2 confrontations) : Paris Saint-Germain 1V · 0N · Paris FC 1V (scores : 2-1, 1-2) - trop peu pour influer  ||  Paris Saint-Germain : 1e/18 (30 pts en 11 m.) | repos 4 j | prochains : Saint-Pierre Milizac (Coupe de France, 7 j)  ||  Paris FC : 2e/18 (23 pts en 12 m.) | repos 7 j | prochains : Sochaux (Coupe de France, 8 j)",
+   "day": "2026-12-12",
+   "kickoff": "2026-12-12T16:15Z",
+   "prio": 3,
+   "live_score": "2-0",
+   "minute": "FT"
   },
   {
    "league": "Saudi Pro League",
@@ -4525,46 +4525,6 @@
    "kickoff": "2026-12-12T15:00Z",
    "prio": 9,
    "live_score": "0-2",
-   "minute": "FT"
-  },
-  {
-   "league": "League Two",
-   "home": "Salford City",
-   "away": "Colchester United",
-   "status": "finished",
-   "conf": 60,
-   "victoire": "Victoire Salford City",
-   "score_exact": "3-0 (7%) · 4-0 (3%)",
-   "double_chance": "1X 82%",
-   "corner": "N/D",
-   "over": "Over 2.5 50%",
-   "btts": "BTTS NON 52%",
-   "analyse": "Resultat 1-0 | 1X2 OK | DC OK | O/U RATE | BTTS OK | Score RATE | pronostic fige avant match",
-   "contexte": "Face-à-face (8 confrontations) : Salford City 4V · 2N · Colchester United 2V (scores : 1-1 x2, 0-1, 1-2)  ||  Salford City : 1e/24 (33 pts en 16 m.) | repos 7 j | prochains : Crewe Alexandra (League Two, 5 j), Grimsby Town (League Two, 14 j)  ||  Colchester United : 22e/24 (14 pts en 15 m.) | enjeu fort (proche d'une zone cle) | repos 7 j | prochains : Port Vale (League Two, 3 j), Fleetwood Town (League Two, 8 j), Barnet (League Two, 14 j)",
-   "day": "2026-12-12",
-   "kickoff": "2026-12-12T15:00Z",
-   "prio": 9,
-   "live_score": "1-0",
-   "minute": "FT"
-  },
-  {
-   "league": "League Two",
-   "home": "Shrewsbury Town",
-   "away": "Port Vale",
-   "status": "finished",
-   "conf": 75,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "1-2 (9%) · 2-1 (8%)",
-   "double_chance": "12 75%",
-   "corner": "N/D",
-   "over": "Over 2.5 55%",
-   "btts": "BTTS OUI 58%",
-   "analyse": "Resultat 2-3 | 1X2 OK | DC OK | O/U OK | BTTS OK | Score RATE | pronostic fige avant match",
-   "contexte": "Shrewsbury Town : 14e/24 (21 pts en 16 m.) | repos 7 j | prochains : Walsall (League Two, 7 j), Swindon Town (League Two, 14 j)  ||  Port Vale : 7e/24 (24 pts en 15 m.) | enjeu fort (proche d'une zone cle) | repos 7 j | prochains : Colchester United (League Two, 3 j), Rotherham United (League Two, 7 j), Cheltenham Town (League Two, 14 j)",
-   "day": "2026-12-12",
-   "kickoff": "2026-12-12T15:00Z",
-   "prio": 9,
-   "live_score": "2-3",
    "minute": "FT"
   }
  ]
