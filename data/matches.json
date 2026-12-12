@@ -1,7 +1,7 @@
 {
- "date": "2026-12-12 05:08 UTC",
+ "date": "2026-12-12 05:16 UTC",
  "version": "V17",
- "ts": "2026-12-12T05:08:21.380769+00:00",
+ "ts": "2026-12-12T05:16:38.165951+00:00",
  "stats": {
   "n": 699,
   "n_avant": 286,
@@ -27,7 +27,7 @@
   "Compétitions suivies : 91 dont 15 découvertes automatiquement",
   "Matchs trouvés aujourd'hui par compétition : eng.4 12, eng.3 11, eng.2 10, ita.2 5, ger.1 5, fra.1 5, fra.w.1 5, eng.1 4, esp.1 4, esp.2 4, ger.2 4, bel.1 4",
   "Matchs ignorés car illisibles : 0",
-  "Matchs sans données masqués (remplacés par d'autres) : 33",
+  "Matchs sans données masqués (remplacés par d'autres) : 32",
   "Matchs africains affichés (à venir / live) : 0",
   "Matchs ajoutés par le filet « tous les matchs ESPN » : 50",
   "Cartes à venir affichées : 40 (jours : 2026-12-12, 2026-12-13, 2026-12-14)",
@@ -2744,8 +2744,8 @@
    "day": "2026-12-12",
    "kickoff": "2026-12-12T05:00Z",
    "prio": 12,
-   "live_score": "0-0",
-   "minute": "5'"
+   "live_score": "1-0",
+   "minute": "14'"
   },
   {
    "league": "J1 League",
@@ -2764,8 +2764,8 @@
    "day": "2026-12-12",
    "kickoff": "2026-12-12T05:00Z",
    "prio": 12,
-   "live_score": "0-0",
-   "minute": "5'"
+   "live_score": "0-1",
+   "minute": "13'"
   },
   {
    "league": "A-League",
@@ -2785,7 +2785,7 @@
    "kickoff": "2026-12-12T04:00Z",
    "prio": 12,
    "live_score": "0-0",
-   "minute": "49'"
+   "minute": "58'"
   },
   {
    "league": "La Liga",
