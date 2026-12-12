@@ -1,7 +1,7 @@
 {
- "date": "2026-12-12 20:08 UTC",
+ "date": "2026-12-12 20:17 UTC",
  "version": "V17",
- "ts": "2026-12-12T20:08:55.214972+00:00",
+ "ts": "2026-12-12T20:17:16.257124+00:00",
  "stats": {
   "n": 791,
   "n_avant": 377,
@@ -2745,7 +2745,7 @@
    "kickoff": "2026-12-12T20:00Z",
    "prio": 3,
    "live_score": "0-0",
-   "minute": "5'"
+   "minute": "13'"
   },
   {
    "league": "Serie A",
@@ -2765,7 +2765,7 @@
    "kickoff": "2026-12-12T19:45Z",
    "prio": 3,
    "live_score": "0-0",
-   "minute": "22'"
+   "minute": "31'"
   },
   {
    "league": "Ligue 1",
@@ -2785,7 +2785,7 @@
    "kickoff": "2026-12-12T19:45Z",
    "prio": 3,
    "live_score": "0-0",
-   "minute": "24'"
+   "minute": "32'"
   },
   {
    "league": "Ligue 1",
@@ -2805,7 +2805,7 @@
    "kickoff": "2026-12-12T19:45Z",
    "prio": 3,
    "live_score": "0-0",
-   "minute": "23'"
+   "minute": "32'"
   },
   {
    "league": "Ligue 1",
@@ -2825,7 +2825,7 @@
    "kickoff": "2026-12-12T19:45Z",
    "prio": 3,
    "live_score": "1-0",
-   "minute": "23'"
+   "minute": "32'"
   },
   {
    "league": "Ligue 1",
@@ -2845,7 +2845,7 @@
    "kickoff": "2026-12-12T19:45Z",
    "prio": 3,
    "live_score": "0-1",
-   "minute": "25'"
+   "minute": "33'"
   },
   {
    "league": "La Liga 2",
@@ -2865,7 +2865,7 @@
    "kickoff": "2026-12-12T20:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "8'"
+   "minute": "16'"
   },
   {
    "league": "Serie B",
@@ -2884,8 +2884,8 @@
    "day": "2026-12-12",
    "kickoff": "2026-12-12T18:30Z",
    "prio": 9,
-   "live_score": "1-1",
-   "minute": "74'"
+   "live_score": "2-1",
+   "minute": "83'"
   },
   {
    "league": "2. Bundesliga",
@@ -2905,7 +2905,7 @@
    "kickoff": "2026-12-12T19:30Z",
    "prio": 9,
    "live_score": "2-0",
-   "minute": "39'"
+   "minute": "45'+2'"
   },
   {
    "league": "Ligue 2",
@@ -2925,7 +2925,7 @@
    "kickoff": "2026-12-12T19:00Z",
    "prio": 9,
    "live_score": "1-1",
-   "minute": "49'"
+   "minute": "58'"
   },
   {
    "league": "Eredivisie",
@@ -2945,7 +2945,7 @@
    "kickoff": "2026-12-12T20:00Z",
    "prio": 9,
    "live_score": "0-1",
-   "minute": "6'"
+   "minute": "15'"
   },
   {
    "league": "Pro League",
@@ -2965,7 +2965,7 @@
    "kickoff": "2026-12-12T19:45Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "24'"
+   "minute": "32'"
   },
   {
    "league": "Pro League",
@@ -2984,8 +2984,8 @@
    "day": "2026-12-12",
    "kickoff": "2026-12-12T19:45Z",
    "prio": 9,
-   "live_score": "2-1",
-   "minute": "22'"
+   "live_score": "3-1",
+   "minute": "30'"
   },
   {
    "league": "Bundesliga (AUT)",
@@ -3005,7 +3005,7 @@
    "kickoff": "2026-12-12T18:30Z",
    "prio": 9,
    "live_score": "4-0",
-   "minute": "82'"
+   "minute": "90'+1'"
   },
   {
    "league": "Liga F (F)",
@@ -3025,7 +3025,7 @@
    "kickoff": "2026-12-12T19:30Z",
    "prio": 11,
    "live_score": "2-1",
-   "minute": "39'"
+   "minute": "45'+2'"
   },
   {
    "league": "Première Ligue féminine (F)",
@@ -3045,7 +3045,7 @@
    "kickoff": "2026-12-12T20:00Z",
    "prio": 11,
    "live_score": "0-0",
-   "minute": "8'"
+   "minute": "17'"
   },
   {
    "league": "Liga Bolivie",
@@ -3064,8 +3064,8 @@
    "day": "2026-12-12",
    "kickoff": "2026-12-12T19:00Z",
    "prio": 12,
-   "live_score": "0-0",
-   "minute": "50'"
+   "live_score": "1-0",
+   "minute": "58'"
   },
   {
    "league": "Liga Bolivie",
@@ -3084,8 +3084,8 @@
    "day": "2026-12-12",
    "kickoff": "2026-12-12T19:00Z",
    "prio": 12,
-   "live_score": "2-1",
-   "minute": "48'"
+   "live_score": "2-4",
+   "minute": "56'"
   },
   {
    "league": "Liga Bolivie",
@@ -3105,7 +3105,7 @@
    "kickoff": "2026-12-12T19:00Z",
    "prio": 12,
    "live_score": "0-0",
-   "minute": "50'"
+   "minute": "58'"
   },
   {
    "league": "Liga Portugal",
