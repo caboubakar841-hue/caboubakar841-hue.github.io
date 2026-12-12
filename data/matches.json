@@ -1,10 +1,10 @@
 {
- "date": "2026-12-12 18:20 UTC",
+ "date": "2026-12-12 18:28 UTC",
  "version": "V17",
- "ts": "2026-12-12T18:20:21.508610+00:00",
+ "ts": "2026-12-12T18:28:38.093957+00:00",
  "stats": {
-  "n": 777,
-  "n_avant": 363,
+  "n": 778,
+  "n_avant": 364,
   "dc": 76,
   "over": 57,
   "btts": 56,
@@ -12,14 +12,14 @@
   "1x2": 54,
   "n_fav": 368,
   "serre": 74,
-  "n_serre": 409,
+  "n_serre": 410,
   "base_dom": 46,
   "n_euro": 27,
   "dc_euro": 70,
-  "n_ctx": 237,
+  "n_ctx": 238,
   "brier_ctx": 0.621,
   "brier_base": 0.622,
-  "n_h2h": 201,
+  "n_h2h": 202,
   "brier_h2h": 0.612,
   "brier_noh2h": 0.615
  },
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:740~e:401882773\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 5 s"
+  "Durée du run : 3 s"
  ],
  "tickets": [
   {
@@ -2745,7 +2745,7 @@
    "kickoff": "2026-12-12T17:30Z",
    "prio": 3,
    "live_score": "0-1",
-   "minute": "45'+4'"
+   "minute": "HT"
   },
   {
    "league": "La Liga",
@@ -2764,8 +2764,8 @@
    "day": "2026-12-12",
    "kickoff": "2026-12-12T17:30Z",
    "prio": 3,
-   "live_score": "0-2",
-   "minute": "45'+2'"
+   "live_score": "0-3",
+   "minute": "HT"
   },
   {
    "league": "Serie A",
@@ -2785,7 +2785,7 @@
    "kickoff": "2026-12-12T17:00Z",
    "prio": 3,
    "live_score": "0-1",
-   "minute": "60'"
+   "minute": "69'"
   },
   {
    "league": "Bundesliga",
@@ -2845,7 +2845,7 @@
    "kickoff": "2026-12-12T17:45Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "32'"
+   "minute": "40'"
   },
   {
    "league": "Liga Portugal",
@@ -2865,7 +2865,7 @@
    "kickoff": "2026-12-12T18:00Z",
    "prio": 9,
    "live_score": "0-1",
-   "minute": "21'"
+   "minute": "29'"
   },
   {
    "league": "Pro League",
@@ -2885,27 +2885,7 @@
    "kickoff": "2026-12-12T17:15Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "46'"
-  },
-  {
-   "league": "Super League (GRE)",
-   "home": "Levadiakos",
-   "away": "Asteras Tripoli",
-   "status": "live",
-   "conf": 82,
-   "victoire": "Serré : Nul ou Levadiakos",
-   "score_exact": "0-0 (23%) · 1-0 (17%)",
-   "double_chance": "1X 82%",
-   "corner": "N/D",
-   "over": "Under 2.5 78%",
-   "btts": "BTTS NON 68%",
-   "analyse": "2026-12-12 | Buts attendus Levadiakos 1.1 - Asteras Tripoli 0.6 | 1/N/2 : 40/41/18% | base sur 12 et 12 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (8 confrontations) : Levadiakos 2V · 5N · Asteras Tripoli 1V (scores : 1-1 x3, 0-0 x2, 1-0)  ||  Levadiakos : 13e/14 (7 pts en 12 m.) | repos 6 j | prochains : Volos NFC (Super League (GRE), 7 j)  ||  Asteras Tripoli : 11e/14 (8 pts en 12 m.) | repos 6 j | prochains : PAOK (Super League (GRE), 7 j)",
-   "day": "2026-12-12",
-   "kickoff": "2026-12-12T16:30Z",
-   "prio": 9,
-   "live_score": "1-1",
-   "minute": "90'+2'"
+   "minute": "54'"
   },
   {
    "league": "Première Ligue féminine (F)",
@@ -2925,7 +2905,7 @@
    "kickoff": "2026-12-12T17:00Z",
    "prio": 11,
    "live_score": "3-2",
-   "minute": "55'"
+   "minute": "64'"
   },
   {
    "league": "Première Ligue féminine (F)",
@@ -2945,7 +2925,7 @@
    "kickoff": "2026-12-12T17:00Z",
    "prio": 11,
    "live_score": "1-1",
-   "minute": "61'"
+   "minute": "70'"
   },
   {
    "league": "Première Ligue féminine (F)",
@@ -2965,7 +2945,7 @@
    "kickoff": "2026-12-12T17:00Z",
    "prio": 11,
    "live_score": "0-0",
-   "minute": "64'"
+   "minute": "73'"
   },
   {
    "league": "Première Ligue féminine (F)",
@@ -2985,7 +2965,7 @@
    "kickoff": "2026-12-12T17:00Z",
    "prio": 11,
    "live_score": "0-1",
-   "minute": "57'"
+   "minute": "65'"
   },
   {
    "league": "FIFA Intercontinental Cup",
@@ -3005,7 +2985,7 @@
    "kickoff": "2026-12-12T17:00Z",
    "prio": 13,
    "live_score": "0-0",
-   "minute": "62'"
+   "minute": "71'"
   },
   {
    "league": "Serie A",
@@ -3726,6 +3706,26 @@
    "day": "2026-12-13",
    "kickoff": "2026-12-13T17:30Z",
    "prio": 3
+  },
+  {
+   "league": "Super League (GRE)",
+   "home": "Levadiakos",
+   "away": "Asteras Tripoli",
+   "status": "finished",
+   "conf": 82,
+   "victoire": "Serré : Nul ou Levadiakos",
+   "score_exact": "0-0 (23%) · 1-0 (17%)",
+   "double_chance": "1X 82%",
+   "corner": "N/D",
+   "over": "Under 2.5 78%",
+   "btts": "BTTS NON 68%",
+   "analyse": "Resultat 1-1 | 1X2 OK | DC OK | O/U OK | BTTS RATE | Score RATE | pronostic fige avant match",
+   "contexte": "Face-à-face (8 confrontations) : Levadiakos 2V · 5N · Asteras Tripoli 1V (scores : 1-1 x3, 0-0 x2, 1-0)  ||  Levadiakos : 13e/14 (7 pts en 12 m.) | repos 6 j | prochains : Volos NFC (Super League (GRE), 7 j)  ||  Asteras Tripoli : 11e/14 (8 pts en 12 m.) | repos 6 j | prochains : PAOK (Super League (GRE), 7 j)",
+   "day": "2026-12-12",
+   "kickoff": "2026-12-12T16:30Z",
+   "prio": 9,
+   "live_score": "1-1",
+   "minute": "FT"
   },
   {
    "league": "Serie B",
@@ -4505,26 +4505,6 @@
    "kickoff": "2026-12-12T15:00Z",
    "prio": 9,
    "live_score": "3-1",
-   "minute": "FT"
-  },
-  {
-   "league": "League Two",
-   "home": "Rotherham United",
-   "away": "Walsall",
-   "status": "finished",
-   "conf": 76,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "1-2 (8%) · 2-1 (8%)",
-   "double_chance": "12 76%",
-   "corner": "N/D",
-   "over": "Over 2.5 57%",
-   "btts": "BTTS OUI 60%",
-   "analyse": "Resultat 0-2 | 1X2 OK | DC OK | O/U RATE | BTTS RATE | Score RATE | pronostic fige avant match",
-   "contexte": "Rotherham United : 20e/24 (15 pts en 15 m.) | enjeu fort (proche d'une zone cle) | repos 7 j | prochains : Port Vale (League Two, 7 j), Rochdale (League Two, 14 j)  ||  Walsall : 8e/24 (23 pts en 15 m.) | repos 7 j | prochains : Shrewsbury Town (League Two, 7 j), Bristol Rovers (League Two, 14 j)",
-   "day": "2026-12-12",
-   "kickoff": "2026-12-12T15:00Z",
-   "prio": 9,
-   "live_score": "0-2",
    "minute": "FT"
   }
  ]
