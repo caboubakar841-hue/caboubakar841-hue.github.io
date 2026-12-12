@@ -1,7 +1,7 @@
 {
- "date": "2026-12-12 06:06 UTC",
+ "date": "2026-12-12 06:14 UTC",
  "version": "V17",
- "ts": "2026-12-12T06:06:21.713511+00:00",
+ "ts": "2026-12-12T06:14:36.164566+00:00",
  "stats": {
   "n": 700,
   "n_avant": 287,
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:740~e:401882773\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 3 s"
+  "Durée du run : 6 s"
  ],
  "tickets": [
   {
@@ -2744,8 +2744,8 @@
    "day": "2026-12-12",
    "kickoff": "2026-12-12T05:00Z",
    "prio": 12,
-   "live_score": "1-0",
-   "minute": "HT"
+   "live_score": "1-1",
+   "minute": "53'"
   },
   {
    "league": "J1 League",
@@ -2764,8 +2764,8 @@
    "day": "2026-12-12",
    "kickoff": "2026-12-12T05:00Z",
    "prio": 12,
-   "live_score": "0-2",
-   "minute": "46'"
+   "live_score": "2-2",
+   "minute": "54'"
   },
   {
    "league": "A-League",
@@ -2785,7 +2785,7 @@
    "kickoff": "2026-12-12T06:00Z",
    "prio": 12,
    "live_score": "0-0",
-   "minute": "6'"
+   "minute": "14'"
   },
   {
    "league": "Australian A-League Women",
@@ -2805,7 +2805,7 @@
    "kickoff": "2026-12-12T06:00Z",
    "prio": 13,
    "live_score": "0-0",
-   "minute": "6'"
+   "minute": "14'"
   },
   {
    "league": "La Liga",
