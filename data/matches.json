@@ -1,7 +1,7 @@
 {
- "date": "2026-12-12 14:02 UTC",
+ "date": "2026-12-12 14:10 UTC",
  "version": "V17",
- "ts": "2026-12-12T14:02:02.798486+00:00",
+ "ts": "2026-12-12T14:10:21.474637+00:00",
  "stats": {
   "n": 709,
   "n_avant": 296,
@@ -27,14 +27,14 @@
   "Compétitions suivies : 91 dont 15 découvertes automatiquement",
   "Matchs trouvés aujourd'hui par compétition : eng.4 12, eng.3 11, eng.2 10, ita.2 5, ger.1 5, fra.1 5, fra.w.1 5, eng.1 4, esp.1 4, esp.2 4, bel.1 4, sco.2 4",
   "Matchs ignorés car illisibles : 0",
-  "Matchs sans données masqués (remplacés par d'autres) : 33",
+  "Matchs sans données masqués (remplacés par d'autres) : 7",
   "Matchs africains affichés (à venir / live) : 0",
-  "Matchs ajoutés par le filet « tous les matchs ESPN » : 47",
+  "Matchs ajoutés par le filet « tous les matchs ESPN » : 0",
   "Cartes à venir affichées : 40 (jours : 2026-12-12, 2026-12-13, 2026-12-14)",
-  "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:740~e:401882773\"}",
+  "Filet ESPN - format reçu : {}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 6 s"
+  "Durée du run : 4 s"
  ],
  "tickets": [
   {
@@ -2745,7 +2745,7 @@
    "kickoff": "2026-12-12T13:00Z",
    "prio": 3,
    "live_score": "2-0",
-   "minute": "HT"
+   "minute": "50'"
   },
   {
    "league": "Serie A",
@@ -2765,7 +2765,7 @@
    "kickoff": "2026-12-12T14:00Z",
    "prio": 3,
    "live_score": "0-0",
-   "minute": "2'"
+   "minute": "10'"
   },
   {
    "league": "Championship",
@@ -2784,8 +2784,8 @@
    "day": "2026-12-12",
    "kickoff": "2026-12-12T12:30Z",
    "prio": 9,
-   "live_score": "1-2",
-   "minute": "73'"
+   "live_score": "1-3",
+   "minute": "81'"
   },
   {
    "league": "Championship",
@@ -2805,7 +2805,7 @@
    "kickoff": "2026-12-12T12:30Z",
    "prio": 9,
    "live_score": "2-2",
-   "minute": "73'"
+   "minute": "81'"
   },
   {
    "league": "Championship",
@@ -2825,7 +2825,7 @@
    "kickoff": "2026-12-12T12:30Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "74'"
+   "minute": "82'"
   },
   {
    "league": "League One",
@@ -2844,8 +2844,8 @@
    "day": "2026-12-12",
    "kickoff": "2026-12-12T12:30Z",
    "prio": 9,
-   "live_score": "1-3",
-   "minute": "73'"
+   "live_score": "1-4",
+   "minute": "81'"
   },
   {
    "league": "League One",
@@ -2865,7 +2865,7 @@
    "kickoff": "2026-12-12T12:30Z",
    "prio": 9,
    "live_score": "0-1",
-   "minute": "75'"
+   "minute": "84'"
   },
   {
    "league": "League Two",
@@ -2885,7 +2885,7 @@
    "kickoff": "2026-12-12T12:30Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "75'"
+   "minute": "84'"
   },
   {
    "league": "League Two",
@@ -2904,8 +2904,8 @@
    "day": "2026-12-12",
    "kickoff": "2026-12-12T12:30Z",
    "prio": 9,
-   "live_score": "1-0",
-   "minute": "75'"
+   "live_score": "2-0",
+   "minute": "84'"
   },
   {
    "league": "La Liga 2",
@@ -2924,8 +2924,48 @@
    "day": "2026-12-12",
    "kickoff": "2026-12-12T13:00Z",
    "prio": 9,
-   "live_score": "1-1",
-   "minute": "HT"
+   "live_score": "2-1",
+   "minute": "49'"
+  },
+  {
+   "league": "Serie B",
+   "home": "Juve Stabia",
+   "away": "Padova",
+   "status": "live",
+   "conf": 74,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "2-1 (9%) · 1-2 (6%)",
+   "double_chance": "12 74%",
+   "corner": "N/D",
+   "over": "Under 2.5 52%",
+   "btts": "BTTS OUI 51%",
+   "analyse": "2026-12-12 | Buts attendus Juve Stabia 1.5 - Padova 1.1 | 1/N/2 : 48/26/26% | base sur 15 et 15 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (2 confrontations) : Juve Stabia 0V · 2N · Padova 0V (scores : 2-2, 3-3) - trop peu pour influer  ||  Juve Stabia : 12e/20 (20 pts en 15 m.) | repos 4 j | prochains : Mantova (Serie B, 7 j), US Avellino (Serie B, 14 j)  ||  Padova : 18e/20 (14 pts en 15 m.) | enjeu fort (proche d'une zone cle) | repos 4 j | prochains : Cesena (Serie B, 7 j)",
+   "day": "2026-12-12",
+   "kickoff": "2026-12-12T14:00Z",
+   "prio": 9,
+   "live_score": "0-0",
+   "minute": "8'"
+  },
+  {
+   "league": "Serie B",
+   "home": "Mantova",
+   "away": "Benevento",
+   "status": "live",
+   "conf": 75,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "2-1 (9%) · 1-2 (7%)",
+   "double_chance": "12 75%",
+   "corner": "N/D",
+   "over": "Over 2.5 52%",
+   "btts": "BTTS OUI 55%",
+   "analyse": "2026-12-12 | Buts attendus Mantova 1.6 - Benevento 1.2 | 1/N/2 : 48/25/27% | base sur 15 et 15 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Mantova : 3e/20 (26 pts en 15 m.) | enjeu fort (proche d'une zone cle) | repos 4 j | prochains : Juve Stabia (Serie B, 7 j)  ||  Benevento : 8e/20 (22 pts en 15 m.) | enjeu fort (proche d'une zone cle) | repos 4 j | prochains : Pisa (Serie B, 7 j)",
+   "day": "2026-12-12",
+   "kickoff": "2026-12-12T14:00Z",
+   "prio": 9,
+   "live_score": "0-0",
+   "minute": "9'"
   },
   {
    "league": "Serie B",
@@ -2945,7 +2985,7 @@
    "kickoff": "2026-12-12T14:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "1'"
+   "minute": "9'"
   },
   {
    "league": "Ligue 2",
@@ -2964,8 +3004,8 @@
    "day": "2026-12-12",
    "kickoff": "2026-12-12T13:00Z",
    "prio": 9,
-   "live_score": "1-2",
-   "minute": "HT"
+   "live_score": "2-2",
+   "minute": "49'"
   },
   {
    "league": "Ligue 2",
@@ -2985,7 +3025,7 @@
    "kickoff": "2026-12-12T13:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "HT"
+   "minute": "47'"
   },
   {
    "league": "Super Lig",
@@ -3005,7 +3045,7 @@
    "kickoff": "2026-12-12T13:00Z",
    "prio": 9,
    "live_score": "0-2",
-   "minute": "HT"
+   "minute": "49'"
   },
   {
    "league": "Indian Super League",
@@ -3025,7 +3065,7 @@
    "kickoff": "2026-12-12T14:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "1'"
+   "minute": "10'"
   },
   {
    "league": "Women's Super League (F)",
@@ -3045,87 +3085,7 @@
    "kickoff": "2026-12-12T12:45Z",
    "prio": 11,
    "live_score": "4-0",
-   "minute": "59'"
-  },
-  {
-   "league": "English Women's FA Cup",
-   "home": "Nottingham Forest",
-   "away": "Sunderland",
-   "status": "live",
-   "conf": 75,
-   "victoire": "Serré : Nul ou Nottingham Forest",
-   "score_exact": "1-0 (13%) · 0-0 (9%)",
-   "double_chance": "1X 75%",
-   "corner": "N/D",
-   "over": "Under 2.5 57%",
-   "btts": "BTTS NON 53%",
-   "analyse": "2026-12-12 | Buts attendus Nottingham Forest 1.5 - Sunderland 1.0 | 1/N/2 : 49/27/25% | base sur 13 et 13 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Nottingham Forest : 15e/20 (14 pts en 13 m.) | repos 7 j | prochains : Sunderland (Premier League, 1 j), Everton (Premier League, 8 j)  ||  Sunderland : 17e/20 (12 pts en 13 m.) | repos 2 j | prochains : Nottingham Forest (Premier League, 1 j), Crystal Palace (Coupe de la Ligue (ENG), 4 j), Crystal Palace (Premier League, 8 j)",
-   "day": "2026-12-12",
-   "kickoff": "2026-12-12T12:15Z",
-   "prio": 13,
-   "live_score": "3-2",
-   "minute": "90'+1'"
-  },
-  {
-   "league": "Saudi Pro League",
-   "home": "Neom SC",
-   "away": "Al Taawoun",
-   "status": "live",
-   "conf": 57,
-   "victoire": "Victoire Al Taawoun",
-   "score_exact": "1-2 (10%) · 1-3 (6%)",
-   "double_chance": "X2 79%",
-   "corner": "N/D",
-   "over": "Over 2.5 58%",
-   "btts": "BTTS OUI 56%",
-   "analyse": "2026-12-12 | Buts attendus Neom SC 1.1 - Al Taawoun 1.9 | 1/N/2 : 21/22/57% | base sur 0 et 6 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "⚠️ Peu ou pas de données pour : Neom SC (estimation neutre, très incertaine). Neom SC  ||  Al Taawoun : repos 3 j",
-   "day": "2026-12-12",
-   "kickoff": "2026-12-12T12:40Z",
-   "prio": 13,
-   "live_score": "0-0",
-   "minute": "65'"
-  },
-  {
-   "league": "Dutch KNVB Beker Vrouwen",
-   "home": "Watburgia",
-   "away": "ADO Den Haag",
-   "status": "live",
-   "conf": 53,
-   "victoire": "Victoire ADO Den Haag",
-   "score_exact": "1-2 (10%) · 1-3 (6%)",
-   "double_chance": "12 78%",
-   "corner": "N/D",
-   "over": "Over 2.5 62%",
-   "btts": "BTTS OUI 62%",
-   "analyse": "2026-12-12 | Buts attendus Watburgia 1.3 - ADO Den Haag 2.0 | 1/N/2 : 25/22/53% | base sur 0 et 11 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "⚠️ Peu ou pas de données pour : Watburgia (estimation neutre, très incertaine). Watburgia  ||  ADO Den Haag : 15e/18 (9 pts en 11 m.) | repos 13 j | prochains : Willem II (Eredivisie, 1 j), NEC Nijmegen (Eredivisie, 8 j)",
-   "day": "2026-12-12",
-   "kickoff": "2026-12-12T12:15Z",
-   "prio": 13,
-   "live_score": "0-5",
-   "minute": "85'"
-  },
-  {
-   "league": "Dutch KNVB Beker Vrouwen",
-   "home": "PSV Eindhoven",
-   "away": "Ter Leede",
-   "status": "live",
-   "conf": 90,
-   "victoire": "Victoire PSV Eindhoven",
-   "score_exact": "3-1 (7%) · 4-1 (7%)",
-   "double_chance": "1X 97%",
-   "corner": "N/D",
-   "over": "Over 2.5 84%",
-   "btts": "BTTS OUI 51%",
-   "analyse": "2026-12-12 | Buts attendus PSV Eindhoven 3.9 - Ter Leede 0.7 | 1/N/2 : 90/7/3% | base sur 12 et 0 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "⚠️ Peu ou pas de données pour : Ter Leede (estimation neutre, très incertaine). PSV Eindhoven : 1e/18 (28 pts en 12 m.) | repos 3 j | prochains : Telstar (Eredivisie, 1 j), PEC Zwolle (Eredivisie, 8 j)  ||  Ter Leede",
-   "day": "2026-12-12",
-   "kickoff": "2026-12-12T13:00Z",
-   "prio": 13,
-   "live_score": "2-0",
-   "minute": "HT"
+   "minute": "68'"
   },
   {
    "league": "Bundesliga",
@@ -3470,42 +3430,6 @@
    "prio": 3
   },
   {
-   "league": "Serie B",
-   "home": "Juve Stabia",
-   "away": "Padova",
-   "status": "today",
-   "conf": 74,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "2-1 (9%) · 1-2 (6%)",
-   "double_chance": "12 74%",
-   "corner": "N/D",
-   "over": "Under 2.5 52%",
-   "btts": "BTTS OUI 51%",
-   "analyse": "2026-12-12 | Buts attendus Juve Stabia 1.5 - Padova 1.1 | 1/N/2 : 48/26/26% | base sur 15 et 15 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (2 confrontations) : Juve Stabia 0V · 2N · Padova 0V (scores : 2-2, 3-3) - trop peu pour influer  ||  Juve Stabia : 12e/20 (20 pts en 15 m.) | repos 4 j | prochains : Mantova (Serie B, 7 j), US Avellino (Serie B, 14 j)  ||  Padova : 18e/20 (14 pts en 15 m.) | enjeu fort (proche d'une zone cle) | repos 4 j | prochains : Cesena (Serie B, 7 j)",
-   "day": "2026-12-12",
-   "kickoff": "2026-12-12T14:00Z",
-   "prio": 9
-  },
-  {
-   "league": "Serie B",
-   "home": "Mantova",
-   "away": "Benevento",
-   "status": "today",
-   "conf": 75,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "2-1 (9%) · 1-2 (7%)",
-   "double_chance": "12 75%",
-   "corner": "N/D",
-   "over": "Over 2.5 52%",
-   "btts": "BTTS OUI 55%",
-   "analyse": "2026-12-12 | Buts attendus Mantova 1.6 - Benevento 1.2 | 1/N/2 : 48/25/27% | base sur 15 et 15 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Mantova : 3e/20 (26 pts en 15 m.) | enjeu fort (proche d'une zone cle) | repos 4 j | prochains : Juve Stabia (Serie B, 7 j)  ||  Benevento : 8e/20 (22 pts en 15 m.) | enjeu fort (proche d'une zone cle) | repos 4 j | prochains : Pisa (Serie B, 7 j)",
-   "day": "2026-12-12",
-   "kickoff": "2026-12-12T14:00Z",
-   "prio": 9
-  },
-  {
    "league": "Championship",
    "home": "Blackburn Rovers",
    "away": "Derby County",
@@ -3848,6 +3772,42 @@
    "prio": 9
   },
   {
+   "league": "League Two",
+   "home": "Crawley Town",
+   "away": "Newport County",
+   "status": "today",
+   "conf": 75,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "1-0 (13%) · 0-1 (10%)",
+   "double_chance": "12 75%",
+   "corner": "N/D",
+   "over": "Under 2.5 57%",
+   "btts": "BTTS NON 53%",
+   "analyse": "2026-12-12 | Buts attendus Crawley Town 1.1 - Newport County 1.2 | 1/N/2 : 41/25/34% | base sur 15 et 16 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (6 confrontations) : Crawley Town 4V · 1N · Newport County 1V (scores : 2-1, 2-2, 4-1)  ||  Crawley Town : 23e/24 (14 pts en 15 m.) | enjeu fort (proche d'une zone cle) | repos 7 j | prochains : York City (League Two, 7 j), Gillingham (League Two, 14 j)  ||  Newport County : 16e/24 (20 pts en 16 m.) | repos 7 j | prochains : Oldham Athletic (League Two, 7 j), Exeter City (League Two, 14 j)",
+   "day": "2026-12-12",
+   "kickoff": "2026-12-12T15:00Z",
+   "prio": 9
+  },
+  {
+   "league": "League Two",
+   "home": "Exeter City",
+   "away": "Rochdale",
+   "status": "today",
+   "conf": 78,
+   "victoire": "Serré : Nul ou Exeter City",
+   "score_exact": "1-0 (19%) · 0-0 (17%)",
+   "double_chance": "1X 78%",
+   "corner": "N/D",
+   "over": "Under 2.5 74%",
+   "btts": "BTTS NON 67%",
+   "analyse": "2026-12-12 | Buts attendus Exeter City 1.1 - Rochdale 0.7 | 1/N/2 : 46/32/22% | base sur 16 et 16 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Exeter City : 10e/24 (21 pts en 16 m.) | repos 7 j | prochains : Northampton Town (League Two, 7 j), Newport County (League Two, 14 j)  ||  Rochdale : 13e/24 (21 pts en 16 m.) | repos 7 j | prochains : Bristol Rovers (League Two, 7 j), Rotherham United (League Two, 14 j)",
+   "day": "2026-12-12",
+   "kickoff": "2026-12-12T15:00Z",
+   "prio": 9
+  },
+  {
    "league": "2. Bundesliga",
    "home": "Hertha Berlin",
    "away": "SV Darmstadt 98",
@@ -3988,26 +3948,6 @@
    "minute": "FT"
   },
   {
-   "league": "Australian A-League Women",
-   "home": "Canberra United ",
-   "away": "Wellington Phoenix",
-   "status": "finished",
-   "conf": 52,
-   "victoire": "Victoire Wellington Phoenix",
-   "score_exact": "1-2 (10%) · 1-3 (6%)",
-   "double_chance": "12 77%",
-   "corner": "N/D",
-   "over": "Over 2.5 56%",
-   "btts": "BTTS OUI 57%",
-   "analyse": "Resultat 1-0 | 1X2 RATE | DC OK | O/U RATE | BTTS RATE | Score RATE | calcule apres coup, sans voir le match",
-   "contexte": "⚠️ Peu ou pas de données pour : Canberra United  (estimation neutre, très incertaine). ",
-   "day": "2026-12-12",
-   "kickoff": "2026-12-12T06:00Z",
-   "prio": 13,
-   "live_score": "1-0",
-   "minute": "FT"
-  },
-  {
    "league": "J1 League",
    "home": "Cerezo Osaka",
    "away": "Machida Zelvia",
@@ -4083,7 +4023,7 @@
    "contexte": "Pumas UNAM : repos 20 j  ||  América : repos 13 j",
    "day": "2026-12-12",
    "kickoff": "2026-12-12T01:00Z",
-   "prio": 13,
+   "prio": 9,
    "live_score": "2-2",
    "minute": "FT"
   },
@@ -4645,6 +4585,26 @@
    "kickoff": "2026-12-11T19:00Z",
    "prio": 10,
    "live_score": "1-2",
+   "minute": "FT"
+  },
+  {
+   "league": "Dutch Keuken Kampioen Divisie",
+   "home": "Roda JC Kerkrade",
+   "away": "FC Den Bosch",
+   "status": "finished",
+   "conf": 51,
+   "victoire": "Victoire Roda JC Kerkrade",
+   "score_exact": "2-1 (9%) · 1-0 (11%)",
+   "double_chance": "1X 82%",
+   "corner": "N/D",
+   "over": "Under 2.5 52%",
+   "btts": "BTTS OUI 53%",
+   "analyse": "Resultat 3-0 | 1X2 OK | DC OK | O/U RATE | BTTS RATE | Score RATE | pronostic fige avant match",
+   "contexte": "Face-à-face (8 confrontations) : Roda JC Kerkrade 3V · 4N · FC Den Bosch 1V (scores : 0-0 x2, 3-0, 0-1)  ||  Roda JC Kerkrade : repos 5 j | prochains : NAC Breda (Dutch Keuken Kampioen Divisie, 7 j)  ||  FC Den Bosch : repos 5 j | prochains : FC Dordrecht (Dutch Keuken Kampioen Divisie, 7 j)",
+   "day": "2026-12-11",
+   "kickoff": "2026-12-11T19:00Z",
+   "prio": 10,
+   "live_score": "3-0",
    "minute": "FT"
   }
  ]
