@@ -1,31 +1,31 @@
 {
- "date": "2026-12-12 20:50 UTC",
+ "date": "2026-12-12 20:58 UTC",
  "version": "V17",
- "ts": "2026-12-12T20:50:33.116912+00:00",
+ "ts": "2026-12-12T20:58:53.212871+00:00",
  "stats": {
-  "n": 793,
-  "n_avant": 379,
+  "n": 797,
+  "n_avant": 383,
   "dc": 76,
   "over": 57,
   "btts": 56,
   "score": 18,
   "1x2": 55,
-  "n_fav": 377,
+  "n_fav": 378,
   "serre": 74,
-  "n_serre": 416,
+  "n_serre": 419,
   "base_dom": 46,
   "n_euro": 27,
   "dc_euro": 70,
-  "n_ctx": 246,
-  "brier_ctx": 0.617,
-  "brier_base": 0.618,
-  "n_h2h": 209,
-  "brier_h2h": 0.609,
-  "brier_noh2h": 0.612
+  "n_ctx": 249,
+  "brier_ctx": 0.62,
+  "brier_base": 0.62,
+  "n_h2h": 212,
+  "brier_h2h": 0.612,
+  "brier_noh2h": 0.615
  },
  "diag": [
   "Compétitions suivies : 91 dont 15 découvertes automatiquement",
-  "Matchs trouvés aujourd'hui par compétition : fra.1 4, bol.1 3, bel.1 2, ecu.1 2, esp.1 1, esp.2 1, ita.1 1, ger.2 1, fra.2 1, ned.1 1, por.1 1, usa.1 1",
+  "Matchs trouvés aujourd'hui par compétition : fra.1 4, bel.1 2, ecu.1 2, esp.1 1, esp.2 1, ita.1 1, ger.2 1, ned.1 1, por.1 1, usa.1 1, arg.1 1, esp.w.1 1",
   "Matchs ignorés car illisibles : 0",
   "Matchs sans données masqués (remplacés par d'autres) : 33",
   "Matchs africains affichés (à venir / live) : 0",
@@ -2745,7 +2745,7 @@
    "kickoff": "2026-12-12T20:00Z",
    "prio": 3,
    "live_score": "0-1",
-   "minute": "45'+2'"
+   "minute": "HT"
   },
   {
    "league": "Serie A",
@@ -2765,7 +2765,7 @@
    "kickoff": "2026-12-12T19:45Z",
    "prio": 3,
    "live_score": "0-1",
-   "minute": "47'"
+   "minute": "55'"
   },
   {
    "league": "Ligue 1",
@@ -2785,7 +2785,7 @@
    "kickoff": "2026-12-12T19:45Z",
    "prio": 3,
    "live_score": "1-0",
-   "minute": "HT"
+   "minute": "52'"
   },
   {
    "league": "Ligue 1",
@@ -2805,7 +2805,7 @@
    "kickoff": "2026-12-12T19:45Z",
    "prio": 3,
    "live_score": "0-0",
-   "minute": "48'"
+   "minute": "57'"
   },
   {
    "league": "Ligue 1",
@@ -2825,7 +2825,7 @@
    "kickoff": "2026-12-12T19:45Z",
    "prio": 3,
    "live_score": "1-0",
-   "minute": "46'"
+   "minute": "54'"
   },
   {
    "league": "Ligue 1",
@@ -2844,8 +2844,8 @@
    "day": "2026-12-12",
    "kickoff": "2026-12-12T19:45Z",
    "prio": 3,
-   "live_score": "0-1",
-   "minute": "49'"
+   "live_score": "0-2",
+   "minute": "57'"
   },
   {
    "league": "La Liga 2",
@@ -2885,27 +2885,7 @@
    "kickoff": "2026-12-12T19:30Z",
    "prio": 9,
    "live_score": "2-0",
-   "minute": "60'"
-  },
-  {
-   "league": "Ligue 2",
-   "home": "Metz",
-   "away": "Stade de Reims",
-   "status": "live",
-   "conf": 78,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "1-2 (9%) · 2-1 (8%)",
-   "double_chance": "12 78%",
-   "corner": "N/D",
-   "over": "Over 2.5 67%",
-   "btts": "BTTS OUI 67%",
-   "analyse": "2026-12-12 | Buts attendus Metz 1.6 - Stade de Reims 1.8 | 1/N/2 : 34/22/44% | base sur 11 et 11 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Metz : 6e/18 (18 pts en 11 m.) | repos 8 j  ||  Stade de Reims : 5e/18 (19 pts en 11 m.) | repos 5 j | prochains : Rouen (Coupe de France, 7 j)",
-   "day": "2026-12-12",
-   "kickoff": "2026-12-12T19:00Z",
-   "prio": 9,
-   "live_score": "1-1",
-   "minute": "90'"
+   "minute": "68'"
   },
   {
    "league": "Eredivisie",
@@ -2945,7 +2925,7 @@
    "kickoff": "2026-12-12T20:30Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "16'"
+   "minute": "24'"
   },
   {
    "league": "Pro League",
@@ -2965,7 +2945,7 @@
    "kickoff": "2026-12-12T19:45Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "48'"
+   "minute": "56'"
   },
   {
    "league": "Pro League",
@@ -2985,7 +2965,7 @@
    "kickoff": "2026-12-12T19:45Z",
    "prio": 9,
    "live_score": "3-1",
-   "minute": "HT"
+   "minute": "53'"
   },
   {
    "league": "Liga F (F)",
@@ -3005,7 +2985,7 @@
    "kickoff": "2026-12-12T19:30Z",
    "prio": 11,
    "live_score": "2-1",
-   "minute": "55'"
+   "minute": "63'"
   },
   {
    "league": "Première Ligue féminine (F)",
@@ -3026,66 +3006,6 @@
    "prio": 11,
    "live_score": "0-3",
    "minute": "HT"
-  },
-  {
-   "league": "Liga Bolivie",
-   "home": "ABB",
-   "away": "Nacional Potosí",
-   "status": "live",
-   "conf": 58,
-   "victoire": "Victoire Nacional Potosí",
-   "score_exact": "1-2 (9%) · 1-3 (7%)",
-   "double_chance": "X2 80%",
-   "corner": "N/D",
-   "over": "Over 2.5 70%",
-   "btts": "BTTS OUI 68%",
-   "analyse": "2026-12-12 | Buts attendus ABB 1.4 - Nacional Potosí 2.3 | 1/N/2 : 20/22/58% | base sur 12 et 12 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (3 confrontations) : ABB 0V · 1N · Nacional Potosí 2V (scores : 0-2 x2, 2-2)  ||  ABB : repos 6 j  ||  Nacional Potosí : repos 5 j",
-   "day": "2026-12-12",
-   "kickoff": "2026-12-12T19:00Z",
-   "prio": 12,
-   "live_score": "1-0",
-   "minute": "90'+1'"
-  },
-  {
-   "league": "Liga Bolivie",
-   "home": "GV San José",
-   "away": "Independiente Petrolero",
-   "status": "live",
-   "conf": 79,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "2-1 (8%) · 1-2 (7%)",
-   "double_chance": "12 79%",
-   "corner": "N/D",
-   "over": "Over 2.5 76%",
-   "btts": "BTTS OUI 74%",
-   "analyse": "2026-12-12 | Buts attendus GV San José 2.0 - Independiente Petrolero 1.9 | 1/N/2 : 46/21/34% | base sur 12 et 12 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (5 confrontations) : GV San José 3V · 1N · Independiente Petrolero 1V (scores : 2-2, 1-0, 2-0)  ||  GV San José : repos 6 j  ||  Independiente Petrolero : repos 5 j",
-   "day": "2026-12-12",
-   "kickoff": "2026-12-12T19:00Z",
-   "prio": 12,
-   "live_score": "2-6",
-   "minute": "90'"
-  },
-  {
-   "league": "Liga Bolivie",
-   "home": "Real Tomayapo",
-   "away": "Universitario de Vinto",
-   "status": "live",
-   "conf": 72,
-   "victoire": "Serré : Nul ou Universitario de Vinto",
-   "score_exact": "0-1 (17%) · 0-0 (14%)",
-   "double_chance": "X2 72%",
-   "corner": "N/D",
-   "over": "Under 2.5 70%",
-   "btts": "BTTS NON 63%",
-   "analyse": "2026-12-12 | Buts attendus Real Tomayapo 0.8 - Universitario de Vinto 1.1 | 1/N/2 : 28/30/43% | base sur 12 et 12 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (8 confrontations) : Real Tomayapo 2V · 2N · Universitario de Vinto 4V (scores : 1-1 x2, 1-0 x2, 0-1 x2)  ||  Real Tomayapo : repos 7 j  ||  Universitario de Vinto : repos 7 j",
-   "day": "2026-12-12",
-   "kickoff": "2026-12-12T19:00Z",
-   "prio": 12,
-   "live_score": "2-1",
-   "minute": "90'+2'"
   },
   {
    "league": "Liga Argentina",
@@ -3808,6 +3728,86 @@
    "prio": 9
   },
   {
+   "league": "Ligue 2",
+   "home": "Metz",
+   "away": "Stade de Reims",
+   "status": "finished",
+   "conf": 78,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "1-2 (9%) · 2-1 (8%)",
+   "double_chance": "12 78%",
+   "corner": "N/D",
+   "over": "Over 2.5 67%",
+   "btts": "BTTS OUI 67%",
+   "analyse": "Resultat 1-2 | 1X2 OK | DC OK | O/U OK | BTTS OK | Score OK | pronostic fige avant match",
+   "contexte": "Metz : 6e/18 (18 pts en 11 m.) | repos 8 j  ||  Stade de Reims : 5e/18 (19 pts en 11 m.) | repos 5 j | prochains : Rouen (Coupe de France, 7 j)",
+   "day": "2026-12-12",
+   "kickoff": "2026-12-12T19:00Z",
+   "prio": 9,
+   "live_score": "1-2",
+   "minute": "FT"
+  },
+  {
+   "league": "Liga Bolivie",
+   "home": "ABB",
+   "away": "Nacional Potosí",
+   "status": "finished",
+   "conf": 58,
+   "victoire": "Victoire Nacional Potosí",
+   "score_exact": "1-2 (9%) · 1-3 (7%)",
+   "double_chance": "X2 80%",
+   "corner": "N/D",
+   "over": "Over 2.5 70%",
+   "btts": "BTTS OUI 68%",
+   "analyse": "Resultat 1-0 | 1X2 RATE | DC RATE | O/U RATE | BTTS RATE | Score RATE | pronostic fige avant match",
+   "contexte": "Face-à-face (3 confrontations) : ABB 0V · 1N · Nacional Potosí 2V (scores : 0-2 x2, 2-2)  ||  ABB : repos 6 j  ||  Nacional Potosí : repos 5 j",
+   "day": "2026-12-12",
+   "kickoff": "2026-12-12T19:00Z",
+   "prio": 12,
+   "live_score": "1-0",
+   "minute": "FT"
+  },
+  {
+   "league": "Liga Bolivie",
+   "home": "GV San José",
+   "away": "Independiente Petrolero",
+   "status": "finished",
+   "conf": 79,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "2-1 (8%) · 1-2 (7%)",
+   "double_chance": "12 79%",
+   "corner": "N/D",
+   "over": "Over 2.5 76%",
+   "btts": "BTTS OUI 74%",
+   "analyse": "Resultat 3-6 | 1X2 OK | DC OK | O/U OK | BTTS OK | Score RATE | pronostic fige avant match",
+   "contexte": "Face-à-face (5 confrontations) : GV San José 3V · 1N · Independiente Petrolero 1V (scores : 2-2, 1-0, 2-0)  ||  GV San José : repos 6 j  ||  Independiente Petrolero : repos 5 j",
+   "day": "2026-12-12",
+   "kickoff": "2026-12-12T19:00Z",
+   "prio": 12,
+   "live_score": "3-6",
+   "minute": "FT"
+  },
+  {
+   "league": "Liga Bolivie",
+   "home": "Real Tomayapo",
+   "away": "Universitario de Vinto",
+   "status": "finished",
+   "conf": 72,
+   "victoire": "Serré : Nul ou Universitario de Vinto",
+   "score_exact": "0-1 (17%) · 0-0 (14%)",
+   "double_chance": "X2 72%",
+   "corner": "N/D",
+   "over": "Under 2.5 70%",
+   "btts": "BTTS NON 63%",
+   "analyse": "Resultat 2-1 | 1X2 RATE | DC RATE | O/U RATE | BTTS RATE | Score RATE | pronostic fige avant match",
+   "contexte": "Face-à-face (8 confrontations) : Real Tomayapo 2V · 2N · Universitario de Vinto 4V (scores : 1-1 x2, 1-0 x2, 0-1 x2)  ||  Real Tomayapo : repos 7 j  ||  Universitario de Vinto : repos 7 j",
+   "day": "2026-12-12",
+   "kickoff": "2026-12-12T19:00Z",
+   "prio": 12,
+   "live_score": "2-1",
+   "minute": "FT"
+  },
+  {
    "league": "Serie B",
    "home": "Sampdoria",
    "away": "Vicenza",
@@ -4525,86 +4525,6 @@
    "kickoff": "2026-12-12T15:00Z",
    "prio": 9,
    "live_score": "0-1",
-   "minute": "FT"
-  },
-  {
-   "league": "Championship",
-   "home": "Sheffield United",
-   "away": "Burnley",
-   "status": "finished",
-   "conf": 54,
-   "victoire": "Victoire Sheffield United",
-   "score_exact": "2-1 (9%) · 3-1 (6%)",
-   "double_chance": "12 83%",
-   "corner": "N/D",
-   "over": "Over 2.5 66%",
-   "btts": "BTTS OUI 61%",
-   "analyse": "Resultat 3-0 | 1X2 OK | DC OK | O/U OK | BTTS RATE | Score RATE | pronostic fige avant match",
-   "contexte": "Face-à-face (4 confrontations) : Sheffield United 1V · 0N · Burnley 3V (scores : 0-2 x2, 5-2, 1-2)  ||  Sheffield United : 11e/24 (27 pts en 18 m.) | repos 4 j | prochains : West Bromwich Albion (Championship, 6 j), Middlesbrough (Championship, 14 j)  ||  Burnley : 21e/24 (15 pts en 18 m.) | enjeu fort (proche d'une zone cle) | repos 3 j | prochains : Stoke City (Championship, 7 j), Bolton Wanderers (Championship, 14 j)",
-   "day": "2026-12-12",
-   "kickoff": "2026-12-12T15:00Z",
-   "prio": 9,
-   "live_score": "3-0",
-   "minute": "FT"
-  },
-  {
-   "league": "Championship",
-   "home": "West Ham United",
-   "away": "Bristol City",
-   "status": "finished",
-   "conf": 73,
-   "victoire": "Victoire West Ham United",
-   "score_exact": "2-1 (9%) · 3-1 (8%)",
-   "double_chance": "1X 89%",
-   "corner": "N/D",
-   "over": "Over 2.5 69%",
-   "btts": "BTTS OUI 56%",
-   "analyse": "Resultat 2-0 | 1X2 OK | DC OK | O/U RATE | BTTS RATE | Score RATE | pronostic fige avant match",
-   "contexte": "West Ham United : 10e/24 (27 pts en 18 m.) | repos 4 j | prochains : Birmingham City (Championship, 7 j), Norwich City (Championship, 14 j)  ||  Bristol City : 18e/24 (18 pts en 18 m.) | enjeu fort (proche d'une zone cle) | repos 3 j | prochains : Cardiff City (Championship, 7 j), Queens Park Rangers (Championship, 14 j)",
-   "day": "2026-12-12",
-   "kickoff": "2026-12-12T15:00Z",
-   "prio": 9,
-   "live_score": "2-0",
-   "minute": "FT"
-  },
-  {
-   "league": "Championship",
-   "home": "Wolverhampton Wanderers",
-   "away": "Millwall",
-   "status": "finished",
-   "conf": 70,
-   "victoire": "Victoire Wolverhampton Wanderers",
-   "score_exact": "2-1 (10%) · 3-1 (8%)",
-   "double_chance": "1X 88%",
-   "corner": "N/D",
-   "over": "Over 2.5 63%",
-   "btts": "BTTS OUI 53%",
-   "analyse": "Resultat 1-1 | 1X2 RATE | DC OK | O/U RATE | BTTS OK | Score RATE | pronostic fige avant match",
-   "contexte": "Wolverhampton Wanderers : 3e/24 (37 pts en 18 m.) | repos 4 j | prochains : Norwich City (Championship, 7 j), Swansea City (Championship, 14 j)  ||  Millwall : 20e/24 (16 pts en 18 m.) | enjeu fort (proche d'une zone cle) | repos 4 j | prochains : Charlton Athletic (Championship, 7 j), Cardiff City (Championship, 14 j)",
-   "day": "2026-12-12",
-   "kickoff": "2026-12-12T15:00Z",
-   "prio": 9,
-   "live_score": "1-1",
-   "minute": "FT"
-  },
-  {
-   "league": "League One",
-   "home": "Bradford City",
-   "away": "AFC Wimbledon",
-   "status": "finished",
-   "conf": 53,
-   "victoire": "Victoire Bradford City",
-   "score_exact": "1-0 (19%) · 2-0 (12%)",
-   "double_chance": "1X 82%",
-   "corner": "N/D",
-   "over": "Under 2.5 70%",
-   "btts": "BTTS NON 67%",
-   "analyse": "Resultat 2-1 | 1X2 OK | DC OK | O/U RATE | BTTS RATE | Score RATE | pronostic fige avant match",
-   "contexte": "Face-à-face (2 confrontations) : Bradford City 1V · 0N · AFC Wimbledon 1V (scores : 3-2, 1-3) - trop peu pour influer  ||  Bradford City : 12e/24 (22 pts en 15 m.) | repos 8 j | prochains : Manchester City (Coupe de la Ligue (ENG), 3 j), Bromley (League One, 7 j), Stockport County (League One, 14 j)  ||  AFC Wimbledon : 16e/24 (19 pts en 15 m.) | repos 11 j | prochains : Oxford United (League One, 7 j), Leicester City (League One, 14 j)",
-   "day": "2026-12-12",
-   "kickoff": "2026-12-12T15:00Z",
-   "prio": 9,
-   "live_score": "2-1",
    "minute": "FT"
   }
  ]
