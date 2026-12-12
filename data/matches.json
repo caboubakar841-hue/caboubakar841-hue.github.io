@@ -1,31 +1,31 @@
 {
- "date": "2026-12-12 17:05 UTC",
+ "date": "2026-12-12 17:13 UTC",
  "version": "V17",
- "ts": "2026-12-12T17:05:07.770793+00:00",
+ "ts": "2026-12-12T17:13:31.978436+00:00",
  "stats": {
-  "n": 766,
-  "n_avant": 352,
+  "n": 768,
+  "n_avant": 354,
   "dc": 76,
   "over": 57,
   "btts": 56,
   "score": 18,
   "1x2": 54,
-  "n_fav": 361,
+  "n_fav": 362,
   "serre": 74,
-  "n_serre": 405,
+  "n_serre": 406,
   "base_dom": 46,
   "n_euro": 27,
   "dc_euro": 70,
-  "n_ctx": 229,
+  "n_ctx": 231,
   "brier_ctx": 0.624,
-  "brier_base": 0.623,
-  "n_h2h": 194,
-  "brier_h2h": 0.616,
-  "brier_noh2h": 0.617
+  "brier_base": 0.622,
+  "n_h2h": 195,
+  "brier_h2h": 0.614,
+  "brier_noh2h": 0.615
  },
  "diag": [
   "Compétitions suivies : 91 dont 15 découvertes automatiquement",
-  "Matchs trouvés aujourd'hui par compétition : fra.1 5, fra.w.1 5, esp.1 3, esp.2 3, ned.1 3, por.1 3, bel.1 3, bol.1 3, ita.1 2, ita.2 2, gre.1 2, aut.1 2",
+  "Matchs trouvés aujourd'hui par compétition : fra.1 5, fra.w.1 5, ned.1 3, por.1 3, bel.1 3, bol.1 3, esp.1 2, esp.2 2, ita.1 2, ita.2 2, gre.1 2, aut.1 2",
   "Matchs ignorés car illisibles : 0",
   "Matchs sans données masqués (remplacés par d'autres) : 33",
   "Matchs africains affichés (à venir / live) : 0",
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:740~e:401882773\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 4 s"
+  "Durée du run : 3 s"
  ],
  "tickets": [
   {
@@ -2728,26 +2728,6 @@
  ],
  "matches": [
   {
-   "league": "La Liga",
-   "home": "Villarreal",
-   "away": "Rayo Vallecano",
-   "status": "live",
-   "conf": 52,
-   "victoire": "Victoire Villarreal",
-   "score_exact": "2-1 (9%) · 3-1 (6%)",
-   "double_chance": "12 77%",
-   "corner": "N/D",
-   "over": "Over 2.5 59%",
-   "btts": "BTTS OUI 58%",
-   "analyse": "2026-12-12 | Buts attendus Villarreal 2.0 - Rayo Vallecano 1.1 | 1/N/2 : 52/23/25% | base sur 12 et 13 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (8 confrontations) : Villarreal 3V · 2N · Rayo Vallecano 3V (scores : 1-1 x2, 0-1, 1-2)  ||  Villarreal : 8e/20 (19 pts en 12 m.) | repos 4 j | prochains : Antequera CF (Coupe du Roi, 3 j), Osasuna (La Liga, 7 j)  ||  Rayo Vallecano : 9e/20 (17 pts en 13 m.) | repos 3 j | prochains : Málaga (La Liga, 8 j)",
-   "day": "2026-12-12",
-   "kickoff": "2026-12-12T15:15Z",
-   "prio": 3,
-   "live_score": "2-0",
-   "minute": "90'+3'"
-  },
-  {
    "league": "Serie A",
    "home": "Lecce",
    "away": "Sassuolo",
@@ -2765,7 +2745,7 @@
    "kickoff": "2026-12-12T17:00Z",
    "prio": 3,
    "live_score": "0-0",
-   "minute": "4'"
+   "minute": "13'"
   },
   {
    "league": "Ligue 1",
@@ -2786,26 +2766,6 @@
    "prio": 3,
    "live_score": "2-0",
    "minute": "HT"
-  },
-  {
-   "league": "La Liga 2",
-   "home": "Cádiz",
-   "away": "CD Sabadell",
-   "status": "live",
-   "conf": 75,
-   "victoire": "Serré : Nul ou Cádiz",
-   "score_exact": "1-0 (15%) · 0-0 (11%)",
-   "double_chance": "1X 75%",
-   "corner": "N/D",
-   "over": "Under 2.5 63%",
-   "btts": "BTTS NON 58%",
-   "analyse": "2026-12-12 | Buts attendus Cádiz 1.3 - CD Sabadell 0.9 | 1/N/2 : 47/28/25% | base sur 15 et 15 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Cádiz : 20e/22 (12 pts en 15 m.) | enjeu fort (proche d'une zone cle) | repos 5 j | prochains : Sporting Gijón (Coupe du Roi, 5 j), FC Andorra (La Liga 2, 8 j)  ||  CD Sabadell : 13e/22 (19 pts en 15 m.) | repos 7 j | prochains : Las Palmas (La Liga 2, 7 j)",
-   "day": "2026-12-12",
-   "kickoff": "2026-12-12T15:15Z",
-   "prio": 9,
-   "live_score": "2-2",
-   "minute": "90'+1'"
   },
   {
    "league": "Serie B",
@@ -2845,7 +2805,7 @@
    "kickoff": "2026-12-12T15:30Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "72'"
+   "minute": "81'"
   },
   {
    "league": "Liga Portugal",
@@ -2865,7 +2825,7 @@
    "kickoff": "2026-12-12T15:30Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "76'"
+   "minute": "84'"
   },
   {
    "league": "Super Lig",
@@ -2885,7 +2845,7 @@
    "kickoff": "2026-12-12T16:00Z",
    "prio": 9,
    "live_score": "0-3",
-   "minute": "46'"
+   "minute": "54'"
   },
   {
    "league": "Super League (GRE)",
@@ -2905,7 +2865,7 @@
    "kickoff": "2026-12-12T15:30Z",
    "prio": 9,
    "live_score": "1-2",
-   "minute": "79'"
+   "minute": "87'"
   },
   {
    "league": "Super League (GRE)",
@@ -2925,7 +2885,7 @@
    "kickoff": "2026-12-12T16:30Z",
    "prio": 9,
    "live_score": "0-1",
-   "minute": "34'"
+   "minute": "42'"
   },
   {
    "league": "Bundesliga (AUT)",
@@ -2945,7 +2905,7 @@
    "kickoff": "2026-12-12T16:00Z",
    "prio": 9,
    "live_score": "0-1",
-   "minute": "49'"
+   "minute": "58'"
   },
   {
    "league": "Liga F (F)",
@@ -2965,7 +2925,7 @@
    "kickoff": "2026-12-12T15:30Z",
    "prio": 11,
    "live_score": "1-1",
-   "minute": "73'"
+   "minute": "81'"
   },
   {
    "league": "Première Ligue féminine (F)",
@@ -2984,8 +2944,8 @@
    "day": "2026-12-12",
    "kickoff": "2026-12-12T17:00Z",
    "prio": 11,
-   "live_score": "0-0",
-   "minute": "2'"
+   "live_score": "1-0",
+   "minute": "11'"
   },
   {
    "league": "Première Ligue féminine (F)",
@@ -3004,8 +2964,8 @@
    "day": "2026-12-12",
    "kickoff": "2026-12-12T17:00Z",
    "prio": 11,
-   "live_score": "0-0",
-   "minute": "5'"
+   "live_score": "1-0",
+   "minute": "13'"
   },
   {
    "league": "Première Ligue féminine (F)",
@@ -3025,7 +2985,7 @@
    "kickoff": "2026-12-12T17:00Z",
    "prio": 11,
    "live_score": "0-0",
-   "minute": "6'"
+   "minute": "14'"
   },
   {
    "league": "Première Ligue féminine (F)",
@@ -3045,7 +3005,7 @@
    "kickoff": "2026-12-12T17:00Z",
    "prio": 11,
    "live_score": "0-0",
-   "minute": "5'"
+   "minute": "13'"
   },
   {
    "league": "Saudi Pro League",
@@ -3065,7 +3025,7 @@
    "kickoff": "2026-12-12T16:00Z",
    "prio": 13,
    "live_score": "0-1",
-   "minute": "HT"
+   "minute": "52'"
   },
   {
    "league": "FIFA Intercontinental Cup",
@@ -3085,7 +3045,7 @@
    "kickoff": "2026-12-12T17:00Z",
    "prio": 13,
    "live_score": "0-0",
-   "minute": "5'"
+   "minute": "13'"
   },
   {
    "league": "Dutch KNVB Beker Vrouwen",
@@ -3105,7 +3065,7 @@
    "kickoff": "2026-12-12T15:30Z",
    "prio": 13,
    "live_score": "5-0",
-   "minute": "78'"
+   "minute": "87'"
   },
   {
    "league": "Dutch KNVB Beker Vrouwen",
@@ -3125,7 +3085,7 @@
    "kickoff": "2026-12-12T15:30Z",
    "prio": 13,
    "live_score": "2-1",
-   "minute": "74'"
+   "minute": "82'"
   },
   {
    "league": "Premier League",
@@ -3320,7 +3280,7 @@
    "over": "Over 2.5 64%",
    "btts": "BTTS OUI 60%",
    "analyse": "2026-12-12 | Buts attendus Real Oviedo 2.2 - Real Sociedad II 1.1 | 1/N/2 : 61/20/19% | base sur 15 et 15 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Real Oviedo : 10e/22 (21 pts en 15 m.) | repos 7 j | prochains : Tenerife (La Liga 2, 8 j)  ||  Real Sociedad II : 19e/22 (13 pts en 15 m.) | enjeu fort (proche d'une zone cle) | repos 7 j | prochains : Córdoba (La Liga 2, 7 j)",
+   "contexte": "Real Oviedo : 10e/22 (21 pts en 15 m.) | repos 7 j | prochains : Tenerife (La Liga 2, 8 j)  ||  Real Sociedad II : 20e/22 (13 pts en 15 m.) | enjeu fort (proche d'une zone cle) | repos 7 j | prochains : Córdoba (La Liga 2, 7 j)",
    "day": "2026-12-12",
    "kickoff": "2026-12-12T17:30Z",
    "prio": 9
@@ -3482,7 +3442,7 @@
    "over": "Over 2.5 66%",
    "btts": "BTTS OUI 64%",
    "analyse": "2026-12-12 | Buts attendus Las Palmas 2.1 - RC Celta Fortuna 1.3 | 1/N/2 : 56/21/23% | base sur 15 et 15 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Las Palmas : 12e/22 (20 pts en 15 m.) | repos 5 j | prochains : CD Sabadell (La Liga 2, 7 j)  ||  RC Celta Fortuna : 21e/22 (11 pts en 15 m.) | enjeu fort (proche d'une zone cle) | repos 6 j | prochains : Eldense (La Liga 2, 9 j)",
+   "contexte": "Las Palmas : 13e/22 (20 pts en 15 m.) | repos 5 j | prochains : CD Sabadell (La Liga 2, 7 j)  ||  RC Celta Fortuna : 21e/22 (11 pts en 15 m.) | enjeu fort (proche d'une zone cle) | repos 6 j | prochains : Eldense (La Liga 2, 9 j)",
    "day": "2026-12-12",
    "kickoff": "2026-12-12T20:00Z",
    "prio": 9
@@ -3846,6 +3806,46 @@
    "day": "2026-12-13",
    "kickoff": "2026-12-13T14:00Z",
    "prio": 3
+  },
+  {
+   "league": "La Liga",
+   "home": "Villarreal",
+   "away": "Rayo Vallecano",
+   "status": "finished",
+   "conf": 52,
+   "victoire": "Victoire Villarreal",
+   "score_exact": "2-1 (9%) · 3-1 (6%)",
+   "double_chance": "12 77%",
+   "corner": "N/D",
+   "over": "Over 2.5 59%",
+   "btts": "BTTS OUI 58%",
+   "analyse": "Resultat 2-0 | 1X2 OK | DC OK | O/U RATE | BTTS RATE | Score RATE | pronostic fige avant match",
+   "contexte": "Face-à-face (8 confrontations) : Villarreal 3V · 2N · Rayo Vallecano 3V (scores : 1-1 x2, 0-1, 1-2)  ||  Villarreal : 8e/20 (19 pts en 12 m.) | repos 4 j | prochains : Antequera CF (Coupe du Roi, 3 j), Osasuna (La Liga, 7 j)  ||  Rayo Vallecano : 9e/20 (17 pts en 13 m.) | repos 3 j | prochains : Málaga (La Liga, 8 j)",
+   "day": "2026-12-12",
+   "kickoff": "2026-12-12T15:15Z",
+   "prio": 3,
+   "live_score": "2-0",
+   "minute": "FT"
+  },
+  {
+   "league": "La Liga 2",
+   "home": "Cádiz",
+   "away": "CD Sabadell",
+   "status": "finished",
+   "conf": 75,
+   "victoire": "Serré : Nul ou Cádiz",
+   "score_exact": "1-0 (15%) · 0-0 (11%)",
+   "double_chance": "1X 75%",
+   "corner": "N/D",
+   "over": "Under 2.5 63%",
+   "btts": "BTTS NON 58%",
+   "analyse": "Resultat 2-2 | 1X2 OK | DC OK | O/U RATE | BTTS RATE | Score RATE | pronostic fige avant match",
+   "contexte": "Cádiz : 20e/22 (12 pts en 15 m.) | enjeu fort (proche d'une zone cle) | repos 5 j | prochains : Sporting Gijón (Coupe du Roi, 5 j), FC Andorra (La Liga 2, 8 j)  ||  CD Sabadell : 13e/22 (19 pts en 15 m.) | repos 7 j | prochains : Las Palmas (La Liga 2, 7 j)",
+   "day": "2026-12-12",
+   "kickoff": "2026-12-12T15:15Z",
+   "prio": 9,
+   "live_score": "2-2",
+   "minute": "FT"
   },
   {
    "league": "Premier League",
@@ -4605,46 +4605,6 @@
    "kickoff": "2026-12-12T15:00Z",
    "prio": 10,
    "live_score": "2-3",
-   "minute": "FT"
-  },
-  {
-   "league": "Bundesliga",
-   "home": "Borussia Dortmund",
-   "away": "FC Augsburg",
-   "status": "finished",
-   "conf": 58,
-   "victoire": "Victoire Borussia Dortmund",
-   "score_exact": "2-1 (10%) · 3-1 (6%)",
-   "double_chance": "12 80%",
-   "corner": "N/D",
-   "over": "Over 2.5 59%",
-   "btts": "BTTS OUI 56%",
-   "analyse": "Resultat 4-2 | 1X2 OK | DC OK | O/U OK | BTTS OK | Score RATE | pronostic fige avant match",
-   "contexte": "Face-à-face (8 confrontations) : Borussia Dortmund 5V · 1N · FC Augsburg 2V (scores : 4-3, 3-0, 1-1)  ||  Borussia Dortmund : 1e/18 (27 pts en 12 m.) | repos 3 j | prochains : RB Leipzig (Bundesliga, 7 j)  ||  FC Augsburg : 8e/18 (18 pts en 12 m.) | repos 7 j | prochains : SC Paderborn 07 (Bundesliga, 7 j)",
-   "day": "2026-12-12",
-   "kickoff": "2026-12-12T14:30Z",
-   "prio": 3,
-   "live_score": "4-2",
-   "minute": "FT"
-  },
-  {
-   "league": "Bundesliga",
-   "home": "FC Cologne",
-   "away": "RB Leipzig",
-   "status": "finished",
-   "conf": 75,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "1-2 (10%) · 2-1 (6%)",
-   "double_chance": "12 75%",
-   "corner": "N/D",
-   "over": "Over 2.5 63%",
-   "btts": "BTTS OUI 66%",
-   "analyse": "Resultat 4-1 | 1X2 OK | DC OK | O/U OK | BTTS OK | Score RATE | pronostic fige avant match",
-   "contexte": "Face-à-face (6 confrontations) : FC Cologne 0V · 2N · RB Leipzig 4V (scores : 2-2, 0-0, 0-6)  ||  FC Cologne : 13e/18 (13 pts en 12 m.) | repos 7 j | prochains : Mainz (Bundesliga, 7 j)  ||  RB Leipzig : 5e/18 (22 pts en 12 m.) | repos 4 j | prochains : Borussia Dortmund (Bundesliga, 7 j)",
-   "day": "2026-12-12",
-   "kickoff": "2026-12-12T14:30Z",
-   "prio": 3,
-   "live_score": "4-1",
    "minute": "FT"
   }
  ]
