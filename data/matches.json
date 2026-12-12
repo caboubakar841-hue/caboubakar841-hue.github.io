@@ -1,27 +1,27 @@
 {
- "date": "2026-12-12 20:17 UTC",
+ "date": "2026-12-12 20:25 UTC",
  "version": "V17",
- "ts": "2026-12-12T20:17:16.257124+00:00",
+ "ts": "2026-12-12T20:25:37.859809+00:00",
  "stats": {
-  "n": 791,
-  "n_avant": 377,
+  "n": 792,
+  "n_avant": 378,
   "dc": 76,
   "over": 57,
   "btts": 56,
   "score": 18,
   "1x2": 55,
-  "n_fav": 375,
+  "n_fav": 376,
   "serre": 74,
   "n_serre": 416,
   "base_dom": 46,
   "n_euro": 27,
   "dc_euro": 70,
-  "n_ctx": 245,
-  "brier_ctx": 0.619,
-  "brier_base": 0.62,
-  "n_h2h": 208,
-  "brier_h2h": 0.611,
-  "brier_noh2h": 0.615
+  "n_ctx": 246,
+  "brier_ctx": 0.617,
+  "brier_base": 0.618,
+  "n_h2h": 209,
+  "brier_h2h": 0.609,
+  "brier_noh2h": 0.612
  },
  "diag": [
   "Compétitions suivies : 91 dont 15 découvertes automatiquement",
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:740~e:401882773\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 6 s"
+  "Durée du run : 3 s"
  ],
  "tickets": [
   {
@@ -2745,7 +2745,7 @@
    "kickoff": "2026-12-12T20:00Z",
    "prio": 3,
    "live_score": "0-0",
-   "minute": "13'"
+   "minute": "22'"
   },
   {
    "league": "Serie A",
@@ -2764,8 +2764,8 @@
    "day": "2026-12-12",
    "kickoff": "2026-12-12T19:45Z",
    "prio": 3,
-   "live_score": "0-0",
-   "minute": "31'"
+   "live_score": "0-1",
+   "minute": "39'"
   },
   {
    "league": "Ligue 1",
@@ -2785,7 +2785,7 @@
    "kickoff": "2026-12-12T19:45Z",
    "prio": 3,
    "live_score": "0-0",
-   "minute": "32'"
+   "minute": "41'"
   },
   {
    "league": "Ligue 1",
@@ -2805,7 +2805,7 @@
    "kickoff": "2026-12-12T19:45Z",
    "prio": 3,
    "live_score": "0-0",
-   "minute": "32'"
+   "minute": "40'"
   },
   {
    "league": "Ligue 1",
@@ -2825,7 +2825,7 @@
    "kickoff": "2026-12-12T19:45Z",
    "prio": 3,
    "live_score": "1-0",
-   "minute": "32'"
+   "minute": "41'"
   },
   {
    "league": "Ligue 1",
@@ -2845,7 +2845,7 @@
    "kickoff": "2026-12-12T19:45Z",
    "prio": 3,
    "live_score": "0-1",
-   "minute": "33'"
+   "minute": "41'"
   },
   {
    "league": "La Liga 2",
@@ -2865,7 +2865,7 @@
    "kickoff": "2026-12-12T20:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "16'"
+   "minute": "25'"
   },
   {
    "league": "Serie B",
@@ -2885,7 +2885,7 @@
    "kickoff": "2026-12-12T18:30Z",
    "prio": 9,
    "live_score": "2-1",
-   "minute": "83'"
+   "minute": "90'+1'"
   },
   {
    "league": "2. Bundesliga",
@@ -2905,7 +2905,7 @@
    "kickoff": "2026-12-12T19:30Z",
    "prio": 9,
    "live_score": "2-0",
-   "minute": "45'+2'"
+   "minute": "HT"
   },
   {
    "league": "Ligue 2",
@@ -2925,7 +2925,7 @@
    "kickoff": "2026-12-12T19:00Z",
    "prio": 9,
    "live_score": "1-1",
-   "minute": "58'"
+   "minute": "66'"
   },
   {
    "league": "Eredivisie",
@@ -2944,8 +2944,8 @@
    "day": "2026-12-12",
    "kickoff": "2026-12-12T20:00Z",
    "prio": 9,
-   "live_score": "0-1",
-   "minute": "15'"
+   "live_score": "0-2",
+   "minute": "23'"
   },
   {
    "league": "Pro League",
@@ -2965,7 +2965,7 @@
    "kickoff": "2026-12-12T19:45Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "32'"
+   "minute": "40'"
   },
   {
    "league": "Pro League",
@@ -2985,27 +2985,7 @@
    "kickoff": "2026-12-12T19:45Z",
    "prio": 9,
    "live_score": "3-1",
-   "minute": "30'"
-  },
-  {
-   "league": "Bundesliga (AUT)",
-   "home": "Rapid Vienna",
-   "away": "SV Josko Ried",
-   "status": "live",
-   "conf": 65,
-   "victoire": "Victoire Rapid Vienna",
-   "score_exact": "2-1 (8%) · 3-1 (8%)",
-   "double_chance": "12 88%",
-   "corner": "N/D",
-   "over": "Over 2.5 76%",
-   "btts": "BTTS OUI 66%",
-   "analyse": "2026-12-12 | Buts attendus Rapid Vienna 2.7 - SV Josko Ried 1.2 | 1/N/2 : 65/12/22% | base sur 12 et 11 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (7 confrontations) : Rapid Vienna 4V · 0N · SV Josko Ried 3V (scores : 1-2 x2, 1-0, 0-1)  ||  Rapid Vienna : 1e/12 (30 pts en 12 m.) | repos 7 j  ||  SV Josko Ried : 5e/12 (19 pts en 11 m.) | repos 6 j",
-   "day": "2026-12-12",
-   "kickoff": "2026-12-12T18:30Z",
-   "prio": 9,
-   "live_score": "4-0",
-   "minute": "90'+1'"
+   "minute": "39'"
   },
   {
    "league": "Liga F (F)",
@@ -3025,7 +3005,7 @@
    "kickoff": "2026-12-12T19:30Z",
    "prio": 11,
    "live_score": "2-1",
-   "minute": "45'+2'"
+   "minute": "45'+11'"
   },
   {
    "league": "Première Ligue féminine (F)",
@@ -3044,8 +3024,8 @@
    "day": "2026-12-12",
    "kickoff": "2026-12-12T20:00Z",
    "prio": 11,
-   "live_score": "0-0",
-   "minute": "17'"
+   "live_score": "0-1",
+   "minute": "26'"
   },
   {
    "league": "Liga Bolivie",
@@ -3065,7 +3045,7 @@
    "kickoff": "2026-12-12T19:00Z",
    "prio": 12,
    "live_score": "1-0",
-   "minute": "58'"
+   "minute": "67'"
   },
   {
    "league": "Liga Bolivie",
@@ -3085,7 +3065,7 @@
    "kickoff": "2026-12-12T19:00Z",
    "prio": 12,
    "live_score": "2-4",
-   "minute": "56'"
+   "minute": "64'"
   },
   {
    "league": "Liga Bolivie",
@@ -3104,8 +3084,8 @@
    "day": "2026-12-12",
    "kickoff": "2026-12-12T19:00Z",
    "prio": 12,
-   "live_score": "0-0",
-   "minute": "58'"
+   "live_score": "1-0",
+   "minute": "67'"
   },
   {
    "league": "Liga Portugal",
@@ -3826,6 +3806,26 @@
    "day": "2026-12-13",
    "kickoff": "2026-12-13T13:30Z",
    "prio": 9
+  },
+  {
+   "league": "Bundesliga (AUT)",
+   "home": "Rapid Vienna",
+   "away": "SV Josko Ried",
+   "status": "finished",
+   "conf": 65,
+   "victoire": "Victoire Rapid Vienna",
+   "score_exact": "2-1 (8%) · 3-1 (8%)",
+   "double_chance": "12 88%",
+   "corner": "N/D",
+   "over": "Over 2.5 76%",
+   "btts": "BTTS OUI 66%",
+   "analyse": "Resultat 4-0 | 1X2 OK | DC OK | O/U OK | BTTS RATE | Score RATE | pronostic fige avant match",
+   "contexte": "Face-à-face (7 confrontations) : Rapid Vienna 4V · 0N · SV Josko Ried 3V (scores : 1-2 x2, 1-0, 0-1)  ||  Rapid Vienna : 1e/12 (30 pts en 12 m.) | repos 7 j  ||  SV Josko Ried : 5e/12 (19 pts en 11 m.) | repos 6 j",
+   "day": "2026-12-12",
+   "kickoff": "2026-12-12T18:30Z",
+   "prio": 9,
+   "live_score": "4-0",
+   "minute": "FT"
   },
   {
    "league": "Liga Portugal",
@@ -4605,26 +4605,6 @@
    "kickoff": "2026-12-12T15:00Z",
    "prio": 9,
    "live_score": "1-1",
-   "minute": "FT"
-  },
-  {
-   "league": "League One",
-   "home": "Huddersfield Town",
-   "away": "Leyton Orient",
-   "status": "finished",
-   "conf": 56,
-   "victoire": "Victoire Huddersfield Town",
-   "score_exact": "2-1 (10%) · 3-1 (6%)",
-   "double_chance": "12 80%",
-   "corner": "N/D",
-   "over": "Over 2.5 54%",
-   "btts": "BTTS OUI 53%",
-   "analyse": "Resultat 1-0 | 1X2 OK | DC OK | O/U RATE | BTTS RATE | Score RATE | pronostic fige avant match",
-   "contexte": "Face-à-face (4 confrontations) : Huddersfield Town 3V · 0N · Leyton Orient 1V (scores : 2-0, 1-4, 3-0)  ||  Huddersfield Town : 2e/24 (31 pts en 15 m.) | enjeu fort (proche d'une zone cle) | repos 11 j | prochains : Barnsley (League One, 7 j), Blackpool (League One, 14 j)  ||  Leyton Orient : 9e/24 (23 pts en 14 m.) | repos 7 j | prochains : Notts County (League One, 7 j), Mansfield Town (League One, 10 j), Milton Keynes Dons (League One, 14 j)",
-   "day": "2026-12-12",
-   "kickoff": "2026-12-12T15:00Z",
-   "prio": 9,
-   "live_score": "1-0",
    "minute": "FT"
   }
  ]
