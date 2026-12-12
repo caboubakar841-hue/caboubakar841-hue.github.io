@@ -1,27 +1,27 @@
 {
- "date": "2026-12-12 06:56 UTC",
+ "date": "2026-12-12 07:05 UTC",
  "version": "V17",
- "ts": "2026-12-12T06:56:41.348965+00:00",
+ "ts": "2026-12-12T07:05:07.883929+00:00",
  "stats": {
-  "n": 701,
-  "n_avant": 288,
+  "n": 702,
+  "n_avant": 289,
   "dc": 76,
   "over": 57,
   "btts": 56,
   "score": 18,
-  "1x2": 54,
-  "n_fav": 334,
+  "1x2": 53,
+  "n_fav": 335,
   "serre": 74,
   "n_serre": 367,
   "base_dom": 46,
   "n_euro": 27,
   "dc_euro": 70,
-  "n_ctx": 178,
-  "brier_ctx": 0.624,
-  "brier_base": 0.626,
-  "n_h2h": 159,
-  "brier_h2h": 0.619,
-  "brier_noh2h": 0.624
+  "n_ctx": 179,
+  "brier_ctx": 0.625,
+  "brier_base": 0.628,
+  "n_h2h": 160,
+  "brier_h2h": 0.621,
+  "brier_noh2h": 0.627
  },
  "diag": [
   "Compétitions suivies : 91 dont 15 découvertes automatiquement",
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:740~e:401882773\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 9 s"
+  "Durée du run : 3 s"
  ],
  "tickets": [
   {
@@ -2729,23 +2729,23 @@
  "matches": [
   {
    "league": "J1 League",
-   "home": "Shimizu S-Pulse",
-   "away": "Vissel Kobe",
+   "home": "Gamba Osaka",
+   "away": "Tokyo Verdy 1969",
    "status": "live",
-   "conf": 55,
-   "victoire": "Victoire Vissel Kobe",
-   "score_exact": "0-1 (12%) · 0-2 (10%)",
-   "double_chance": "12 78%",
+   "conf": 81,
+   "victoire": "Serré : Nul ou Gamba Osaka",
+   "score_exact": "1-0 (16%) · 0-0 (15%)",
+   "double_chance": "1X 81%",
    "corner": "N/D",
-   "over": "Under 2.5 52%",
-   "btts": "BTTS NON 52%",
-   "analyse": "2026-12-12 | Buts attendus Shimizu S-Pulse 0.9 - Vissel Kobe 1.7 | 1/N/2 : 23/22/55% | base sur 15 et 14 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (6 confrontations) : Shimizu S-Pulse 2V · 1N · Vissel Kobe 3V (scores : 1-2 x2, 0-0, 3-2)  ||  Shimizu S-Pulse : repos 7 j | prochains : Avispa Fukuoka (J1 League, 7 j)  ||  Vissel Kobe : repos 6 j | prochains : Yokohama F. Marinos (J1 League, 7 j)",
+   "over": "Under 2.5 67%",
+   "btts": "BTTS NON 59%",
+   "analyse": "2026-12-12 | Buts attendus Gamba Osaka 1.2 - Tokyo Verdy 1969 0.8 | 1/N/2 : 47/34/19% | base sur 14 et 15 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (6 confrontations) : Gamba Osaka 3V · 3N · Tokyo Verdy 1969 0V (scores : 1-1 x2, 0-0, 1-0)  ||  Gamba Osaka : repos 6 j | prochains : Kashiwa Reysol (J1 League, 4 j), Machida Zelvia (J1 League, 7 j)  ||  Tokyo Verdy 1969 : repos 7 j | prochains : Kashima Antlers (J1 League, 7 j)",
    "day": "2026-12-12",
-   "kickoff": "2026-12-12T05:00Z",
+   "kickoff": "2026-12-12T07:00Z",
    "prio": 12,
-   "live_score": "3-2",
-   "minute": "90'+6'"
+   "live_score": "0-0",
+   "minute": "2'"
   },
   {
    "league": "A-League",
@@ -2765,7 +2765,7 @@
    "kickoff": "2026-12-12T06:00Z",
    "prio": 12,
    "live_score": "0-1",
-   "minute": "HT"
+   "minute": "49'"
   },
   {
    "league": "Australian A-League Women",
@@ -3528,6 +3528,26 @@
    "minute": "FT"
   },
   {
+   "league": "J1 League",
+   "home": "Shimizu S-Pulse",
+   "away": "Vissel Kobe",
+   "status": "finished",
+   "conf": 55,
+   "victoire": "Victoire Vissel Kobe",
+   "score_exact": "0-1 (12%) · 0-2 (10%)",
+   "double_chance": "12 78%",
+   "corner": "N/D",
+   "over": "Under 2.5 52%",
+   "btts": "BTTS NON 52%",
+   "analyse": "Resultat 3-2 | 1X2 RATE | DC OK | O/U RATE | BTTS RATE | Score RATE | pronostic fige avant match",
+   "contexte": "Face-à-face (6 confrontations) : Shimizu S-Pulse 2V · 1N · Vissel Kobe 3V (scores : 1-2 x2, 0-0, 3-2)  ||  Shimizu S-Pulse : repos 7 j | prochains : Avispa Fukuoka (J1 League, 7 j)  ||  Vissel Kobe : repos 6 j | prochains : Yokohama F. Marinos (J1 League, 7 j)",
+   "day": "2026-12-12",
+   "kickoff": "2026-12-12T05:00Z",
+   "prio": 12,
+   "live_score": "3-2",
+   "minute": "FT"
+  },
+  {
    "league": "A-League",
    "home": "Auckland FC",
    "away": "Sydney FC",
@@ -4285,26 +4305,6 @@
    "kickoff": "2026-12-11T17:30Z",
    "prio": 13,
    "live_score": "1-1",
-   "minute": "FT"
-  },
-  {
-   "league": "Super Lig",
-   "home": "Çorum FK",
-   "away": "Amed SFK",
-   "status": "finished",
-   "conf": 80,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "1-2 (8%) · 2-1 (6%)",
-   "double_chance": "12 80%",
-   "corner": "N/D",
-   "over": "Over 2.5 78%",
-   "btts": "BTTS OUI 76%",
-   "analyse": "Resultat 0-4 | 1X2 OK | DC OK | O/U OK | BTTS RATE | Score RATE | pronostic fige avant match",
-   "contexte": "Çorum FK : 12e/18 (15 pts en 12 m.) | repos 5 j | prochains : Genclerbirligi (Super Lig, 9 j)  ||  Amed SFK : 4e/18 (24 pts en 12 m.) | repos 6 j | prochains : Goztepe (Super Lig, 7 j)",
-   "day": "2026-12-11",
-   "kickoff": "2026-12-11T17:00Z",
-   "prio": 9,
-   "live_score": "0-4",
    "minute": "FT"
   }
  ]
