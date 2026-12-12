@@ -1,7 +1,7 @@
 {
- "date": "2026-12-12 14:26 UTC",
+ "date": "2026-12-12 14:35 UTC",
  "version": "V17",
- "ts": "2026-12-12T14:26:57.870962+00:00",
+ "ts": "2026-12-12T14:35:17.149727+00:00",
  "stats": {
   "n": 717,
   "n_avant": 303,
@@ -29,12 +29,12 @@
   "Matchs ignorés car illisibles : 0",
   "Matchs sans données masqués (remplacés par d'autres) : 33",
   "Matchs africains affichés (à venir / live) : 0",
-  "Matchs ajoutés par le filet « tous les matchs ESPN » : 45",
+  "Matchs ajoutés par le filet « tous les matchs ESPN » : 44",
   "Cartes à venir affichées : 40 (jours : 2026-12-12, 2026-12-13, 2026-12-14)",
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:740~e:401882773\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 6 s"
+  "Durée du run : 3 s"
  ],
  "tickets": [
   {
@@ -2745,7 +2745,7 @@
    "kickoff": "2026-12-12T13:00Z",
    "prio": 3,
    "live_score": "3-2",
-   "minute": "67'"
+   "minute": "75'"
   },
   {
    "league": "Serie A",
@@ -2765,7 +2765,87 @@
    "kickoff": "2026-12-12T14:00Z",
    "prio": 3,
    "live_score": "0-0",
-   "minute": "27'"
+   "minute": "35'"
+  },
+  {
+   "league": "Bundesliga",
+   "home": "Borussia Dortmund",
+   "away": "FC Augsburg",
+   "status": "live",
+   "conf": 58,
+   "victoire": "Victoire Borussia Dortmund",
+   "score_exact": "2-1 (10%) · 3-1 (6%)",
+   "double_chance": "12 80%",
+   "corner": "N/D",
+   "over": "Over 2.5 59%",
+   "btts": "BTTS OUI 56%",
+   "analyse": "2026-12-12 | Buts attendus Borussia Dortmund 1.9 - FC Augsburg 1.1 | 1/N/2 : 58/20/23% | base sur 12 et 12 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (8 confrontations) : Borussia Dortmund 5V · 1N · FC Augsburg 2V (scores : 4-3, 3-0, 1-1)  ||  Borussia Dortmund : 1e/18 (27 pts en 12 m.) | repos 3 j | prochains : RB Leipzig (Bundesliga, 7 j)  ||  FC Augsburg : 8e/18 (18 pts en 12 m.) | repos 7 j | prochains : SC Paderborn 07 (Bundesliga, 7 j)",
+   "day": "2026-12-12",
+   "kickoff": "2026-12-12T14:30Z",
+   "prio": 3,
+   "live_score": "0-0",
+   "minute": "5'"
+  },
+  {
+   "league": "Bundesliga",
+   "home": "FC Cologne",
+   "away": "RB Leipzig",
+   "status": "live",
+   "conf": 75,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "1-2 (10%) · 2-1 (6%)",
+   "double_chance": "12 75%",
+   "corner": "N/D",
+   "over": "Over 2.5 63%",
+   "btts": "BTTS OUI 66%",
+   "analyse": "2026-12-12 | Buts attendus FC Cologne 1.6 - RB Leipzig 1.7 | 1/N/2 : 27/25/48% | base sur 12 et 12 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (6 confrontations) : FC Cologne 0V · 2N · RB Leipzig 4V (scores : 2-2, 0-0, 0-6)  ||  FC Cologne : 13e/18 (13 pts en 12 m.) | repos 7 j | prochains : Mainz (Bundesliga, 7 j)  ||  RB Leipzig : 5e/18 (22 pts en 12 m.) | repos 4 j | prochains : Borussia Dortmund (Bundesliga, 7 j)",
+   "day": "2026-12-12",
+   "kickoff": "2026-12-12T14:30Z",
+   "prio": 3,
+   "live_score": "0-0",
+   "minute": "5'"
+  },
+  {
+   "league": "Bundesliga",
+   "home": "SC Paderborn 07",
+   "away": "SV Elversberg",
+   "status": "live",
+   "conf": 56,
+   "victoire": "Victoire SC Paderborn 07",
+   "score_exact": "2-1 (10%) · 3-1 (7%)",
+   "double_chance": "12 79%",
+   "corner": "N/D",
+   "over": "Over 2.5 66%",
+   "btts": "BTTS OUI 64%",
+   "analyse": "2026-12-12 | Buts attendus SC Paderborn 07 2.1 - SV Elversberg 1.3 | 1/N/2 : 56/21/23% | base sur 12 et 12 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "SC Paderborn 07 : 14e/18 (13 pts en 12 m.) | repos 8 j | prochains : FC Augsburg (Bundesliga, 7 j)  ||  SV Elversberg : 10e/18 (16 pts en 12 m.) | repos 6 j | prochains : Hamburg SV (Bundesliga, 7 j)",
+   "day": "2026-12-12",
+   "kickoff": "2026-12-12T14:30Z",
+   "prio": 3,
+   "live_score": "0-0",
+   "minute": "5'"
+  },
+  {
+   "league": "Bundesliga",
+   "home": "VfB Stuttgart",
+   "away": "1. FC Union Berlin",
+   "status": "live",
+   "conf": 64,
+   "victoire": "Victoire VfB Stuttgart",
+   "score_exact": "2-1 (8%) · 3-1 (7%)",
+   "double_chance": "1X 82%",
+   "corner": "N/D",
+   "over": "Over 2.5 64%",
+   "btts": "BTTS OUI 55%",
+   "analyse": "2026-12-12 | Buts attendus VfB Stuttgart 2.6 - 1. FC Union Berlin 0.9 | 1/N/2 : 64/18/18% | base sur 11 et 12 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (8 confrontations) : VfB Stuttgart 3V · 2N · 1. FC Union Berlin 3V (scores : 0-1, 0-3, 3-0)  ||  VfB Stuttgart : 12e/18 (14 pts en 11 m.) | repos 3 j | prochains : SC Freiburg (Bundesliga, 8 j)  ||  1. FC Union Berlin : 17e/18 (7 pts en 12 m.) | repos 7 j | prochains : TSG Hoffenheim (Bundesliga, 8 j)",
+   "day": "2026-12-12",
+   "kickoff": "2026-12-12T14:30Z",
+   "prio": 3,
+   "live_score": "0-0",
+   "minute": "4'"
   },
   {
    "league": "La Liga 2",
@@ -2784,8 +2864,8 @@
    "day": "2026-12-12",
    "kickoff": "2026-12-12T13:00Z",
    "prio": 9,
-   "live_score": "2-2",
-   "minute": "66'"
+   "live_score": "3-2",
+   "minute": "74'"
   },
   {
    "league": "Serie B",
@@ -2805,7 +2885,7 @@
    "kickoff": "2026-12-12T14:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "24'"
+   "minute": "33'"
   },
   {
    "league": "Serie B",
@@ -2825,7 +2905,7 @@
    "kickoff": "2026-12-12T14:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "25'"
+   "minute": "33'"
   },
   {
    "league": "Serie B",
@@ -2845,7 +2925,7 @@
    "kickoff": "2026-12-12T14:00Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "25'"
+   "minute": "34'"
   },
   {
    "league": "Ligue 2",
@@ -2865,7 +2945,7 @@
    "kickoff": "2026-12-12T13:00Z",
    "prio": 9,
    "live_score": "3-2",
-   "minute": "65'"
+   "minute": "74'"
   },
   {
    "league": "Ligue 2",
@@ -2885,7 +2965,7 @@
    "kickoff": "2026-12-12T13:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "63'"
+   "minute": "71'"
   },
   {
    "league": "Super Lig",
@@ -2905,7 +2985,7 @@
    "kickoff": "2026-12-12T13:00Z",
    "prio": 9,
    "live_score": "1-2",
-   "minute": "65'"
+   "minute": "74'"
   },
   {
    "league": "Indian Super League",
@@ -2925,7 +3005,7 @@
    "kickoff": "2026-12-12T14:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "27'"
+   "minute": "35'"
   },
   {
    "league": "Women's Super League (F)",
@@ -2944,28 +3024,28 @@
    "day": "2026-12-12",
    "kickoff": "2026-12-12T12:45Z",
    "prio": 11,
-   "live_score": "4-1",
-   "minute": "84'"
+   "live_score": "5-1",
+   "minute": "90'+3'"
   },
   {
-   "league": "Saudi Pro League",
-   "home": "Neom SC",
-   "away": "Al Taawoun",
+   "league": "Liga F (F)",
+   "home": "Madrid CFF (F)",
+   "away": "FC Badalona (F)",
    "status": "live",
-   "conf": 57,
-   "victoire": "Victoire Al Taawoun",
-   "score_exact": "1-2 (10%) · 1-3 (6%)",
-   "double_chance": "X2 79%",
+   "conf": 82,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "1-2 (8%) · 2-1 (7%)",
+   "double_chance": "12 82%",
    "corner": "N/D",
-   "over": "Over 2.5 58%",
-   "btts": "BTTS OUI 56%",
-   "analyse": "2026-12-12 | Buts attendus Neom SC 1.1 - Al Taawoun 1.9 | 1/N/2 : 21/22/57% | base sur 0 et 6 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "⚠️ Peu ou pas de données pour : Neom SC (estimation neutre, très incertaine). Neom SC  ||  Al Taawoun : repos 3 j",
+   "over": "Over 2.5 77%",
+   "btts": "BTTS OUI 74%",
+   "analyse": "2026-12-12 | Buts attendus Madrid CFF (F) 2.2 - FC Badalona (F) 1.8 | 1/N/2 : 43/18/38% | base sur 13 et 13 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (8 confrontations) : Madrid CFF (F) 3V · 1N · FC Badalona (F) 4V (scores : 0-1 x3, 3-1, 2-2)  ||  Madrid CFF (F) : repos 4 j  ||  FC Badalona (F) : repos 4 j",
    "day": "2026-12-12",
-   "kickoff": "2026-12-12T12:40Z",
-   "prio": 13,
+   "kickoff": "2026-12-12T14:30Z",
+   "prio": 11,
    "live_score": "0-0",
-   "minute": "90'"
+   "minute": "5'"
   },
   {
    "league": "Dutch KNVB Beker Vrouwen",
@@ -2985,79 +3065,7 @@
    "kickoff": "2026-12-12T13:00Z",
    "prio": 13,
    "live_score": "3-0",
-   "minute": "66'"
-  },
-  {
-   "league": "Bundesliga",
-   "home": "Borussia Dortmund",
-   "away": "FC Augsburg",
-   "status": "today",
-   "conf": 58,
-   "victoire": "Victoire Borussia Dortmund",
-   "score_exact": "2-1 (10%) · 3-1 (6%)",
-   "double_chance": "12 80%",
-   "corner": "N/D",
-   "over": "Over 2.5 59%",
-   "btts": "BTTS OUI 56%",
-   "analyse": "2026-12-12 | Buts attendus Borussia Dortmund 1.9 - FC Augsburg 1.1 | 1/N/2 : 58/20/23% | base sur 12 et 12 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (8 confrontations) : Borussia Dortmund 5V · 1N · FC Augsburg 2V (scores : 4-3, 3-0, 1-1)  ||  Borussia Dortmund : 1e/18 (27 pts en 12 m.) | repos 3 j | prochains : RB Leipzig (Bundesliga, 7 j)  ||  FC Augsburg : 8e/18 (18 pts en 12 m.) | repos 7 j | prochains : SC Paderborn 07 (Bundesliga, 7 j)",
-   "day": "2026-12-12",
-   "kickoff": "2026-12-12T14:30Z",
-   "prio": 3
-  },
-  {
-   "league": "Bundesliga",
-   "home": "FC Cologne",
-   "away": "RB Leipzig",
-   "status": "today",
-   "conf": 75,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "1-2 (10%) · 2-1 (6%)",
-   "double_chance": "12 75%",
-   "corner": "N/D",
-   "over": "Over 2.5 63%",
-   "btts": "BTTS OUI 66%",
-   "analyse": "2026-12-12 | Buts attendus FC Cologne 1.6 - RB Leipzig 1.7 | 1/N/2 : 27/25/48% | base sur 12 et 12 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (6 confrontations) : FC Cologne 0V · 2N · RB Leipzig 4V (scores : 2-2, 0-0, 0-6)  ||  FC Cologne : 13e/18 (13 pts en 12 m.) | repos 7 j | prochains : Mainz (Bundesliga, 7 j)  ||  RB Leipzig : 5e/18 (22 pts en 12 m.) | repos 4 j | prochains : Borussia Dortmund (Bundesliga, 7 j)",
-   "day": "2026-12-12",
-   "kickoff": "2026-12-12T14:30Z",
-   "prio": 3
-  },
-  {
-   "league": "Bundesliga",
-   "home": "SC Paderborn 07",
-   "away": "SV Elversberg",
-   "status": "today",
-   "conf": 56,
-   "victoire": "Victoire SC Paderborn 07",
-   "score_exact": "2-1 (10%) · 3-1 (7%)",
-   "double_chance": "12 79%",
-   "corner": "N/D",
-   "over": "Over 2.5 66%",
-   "btts": "BTTS OUI 64%",
-   "analyse": "2026-12-12 | Buts attendus SC Paderborn 07 2.1 - SV Elversberg 1.3 | 1/N/2 : 56/21/23% | base sur 12 et 12 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "SC Paderborn 07 : 14e/18 (13 pts en 12 m.) | repos 8 j | prochains : FC Augsburg (Bundesliga, 7 j)  ||  SV Elversberg : 10e/18 (16 pts en 12 m.) | repos 6 j | prochains : Hamburg SV (Bundesliga, 7 j)",
-   "day": "2026-12-12",
-   "kickoff": "2026-12-12T14:30Z",
-   "prio": 3
-  },
-  {
-   "league": "Bundesliga",
-   "home": "VfB Stuttgart",
-   "away": "1. FC Union Berlin",
-   "status": "today",
-   "conf": 64,
-   "victoire": "Victoire VfB Stuttgart",
-   "score_exact": "2-1 (8%) · 3-1 (7%)",
-   "double_chance": "1X 82%",
-   "corner": "N/D",
-   "over": "Over 2.5 64%",
-   "btts": "BTTS OUI 55%",
-   "analyse": "2026-12-12 | Buts attendus VfB Stuttgart 2.6 - 1. FC Union Berlin 0.9 | 1/N/2 : 64/18/18% | base sur 11 et 12 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (8 confrontations) : VfB Stuttgart 3V · 2N · 1. FC Union Berlin 3V (scores : 0-1, 0-3, 3-0)  ||  VfB Stuttgart : 12e/18 (14 pts en 11 m.) | repos 3 j | prochains : SC Freiburg (Bundesliga, 8 j)  ||  1. FC Union Berlin : 17e/18 (7 pts en 12 m.) | repos 7 j | prochains : TSG Hoffenheim (Bundesliga, 8 j)",
-   "day": "2026-12-12",
-   "kickoff": "2026-12-12T14:30Z",
-   "prio": 3
+   "minute": "75'"
   },
   {
    "league": "Premier League",
@@ -3706,6 +3714,98 @@
    "day": "2026-12-12",
    "kickoff": "2026-12-12T15:00Z",
    "prio": 9
+  },
+  {
+   "league": "League Two",
+   "home": "Fleetwood Town",
+   "away": "Swindon Town",
+   "status": "today",
+   "conf": 75,
+   "victoire": "Serré : Nul ou Fleetwood Town",
+   "score_exact": "1-0 (12%) · 0-0 (10%)",
+   "double_chance": "1X 75%",
+   "corner": "N/D",
+   "over": "Under 2.5 59%",
+   "btts": "BTTS NON 54%",
+   "analyse": "2026-12-12 | Buts attendus Fleetwood Town 1.6 - Swindon Town 0.8 | 1/N/2 : 45/30/25% | base sur 16 et 16 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (4 confrontations) : Fleetwood Town 0V · 2N · Swindon Town 2V (scores : 1-1 x2, 1-3, 0-4)  ||  Fleetwood Town : 17e/24 (20 pts en 16 m.) | repos 11 j | prochains : Everton (Coupe de la Ligue (ENG), 5 j), Colchester United (League Two, 8 j), Crewe Alexandra (League Two, 14 j)  ||  Swindon Town : 21e/24 (15 pts en 16 m.) | enjeu fort (proche d'une zone cle) | repos 11 j | prochains : Tranmere Rovers (League Two, 7 j), Shrewsbury Town (League Two, 14 j)",
+   "day": "2026-12-12",
+   "kickoff": "2026-12-12T15:00Z",
+   "prio": 9
+  },
+  {
+   "league": "League Two",
+   "home": "Oldham Athletic",
+   "away": "Gillingham",
+   "status": "today",
+   "conf": 74,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "1-2 (9%) · 2-1 (7%)",
+   "double_chance": "12 74%",
+   "corner": "N/D",
+   "over": "Under 2.5 52%",
+   "btts": "BTTS OUI 52%",
+   "analyse": "2026-12-12 | Buts attendus Oldham Athletic 1.1 - Gillingham 1.5 | 1/N/2 : 29/26/45% | base sur 16 et 16 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (2 confrontations) : Oldham Athletic 1V · 0N · Gillingham 1V (scores : 0-1, 3-0) - trop peu pour influer  ||  Oldham Athletic : 24e/24 (14 pts en 16 m.) | enjeu fort (proche d'une zone cle) | repos 7 j | prochains : Newport County (League Two, 7 j), York City (League Two, 14 j)  ||  Gillingham : 6e/24 (26 pts en 16 m.) | enjeu fort (proche d'une zone cle) | repos 11 j | prochains : Cheltenham Town (League Two, 7 j), Crawley Town (League Two, 14 j)",
+   "day": "2026-12-12",
+   "kickoff": "2026-12-12T15:00Z",
+   "prio": 9
+  },
+  {
+   "league": "League Two",
+   "home": "Rotherham United",
+   "away": "Walsall",
+   "status": "today",
+   "conf": 76,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "1-2 (8%) · 2-1 (8%)",
+   "double_chance": "12 76%",
+   "corner": "N/D",
+   "over": "Over 2.5 57%",
+   "btts": "BTTS OUI 60%",
+   "analyse": "2026-12-12 | Buts attendus Rotherham United 1.5 - Walsall 1.5 | 1/N/2 : 37/24/38% | base sur 15 et 15 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Rotherham United : 20e/24 (15 pts en 15 m.) | enjeu fort (proche d'une zone cle) | repos 7 j | prochains : Port Vale (League Two, 7 j), Rochdale (League Two, 14 j)  ||  Walsall : 8e/24 (23 pts en 15 m.) | repos 7 j | prochains : Shrewsbury Town (League Two, 7 j), Bristol Rovers (League Two, 14 j)",
+   "day": "2026-12-12",
+   "kickoff": "2026-12-12T15:00Z",
+   "prio": 9
+  },
+  {
+   "league": "League Two",
+   "home": "Salford City",
+   "away": "Colchester United",
+   "status": "today",
+   "conf": 60,
+   "victoire": "Victoire Salford City",
+   "score_exact": "3-0 (7%) · 4-0 (3%)",
+   "double_chance": "1X 82%",
+   "corner": "N/D",
+   "over": "Over 2.5 50%",
+   "btts": "BTTS NON 52%",
+   "analyse": "2026-12-12 | Buts attendus Salford City 1.9 - Colchester United 0.8 | 1/N/2 : 60/22/18% | base sur 16 et 15 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (8 confrontations) : Salford City 4V · 2N · Colchester United 2V (scores : 1-1 x2, 0-1, 1-2)  ||  Salford City : 1e/24 (33 pts en 16 m.) | repos 7 j | prochains : Crewe Alexandra (League Two, 5 j), Grimsby Town (League Two, 14 j)  ||  Colchester United : 22e/24 (14 pts en 15 m.) | enjeu fort (proche d'une zone cle) | repos 7 j | prochains : Port Vale (League Two, 3 j), Fleetwood Town (League Two, 8 j), Barnet (League Two, 14 j)",
+   "day": "2026-12-12",
+   "kickoff": "2026-12-12T15:00Z",
+   "prio": 9
+  },
+  {
+   "league": "Saudi Pro League",
+   "home": "Neom SC",
+   "away": "Al Taawoun",
+   "status": "finished",
+   "conf": 57,
+   "victoire": "Victoire Al Taawoun",
+   "score_exact": "1-2 (10%) · 1-3 (6%)",
+   "double_chance": "X2 79%",
+   "corner": "N/D",
+   "over": "Over 2.5 58%",
+   "btts": "BTTS OUI 56%",
+   "analyse": "Resultat 0-0 | 1X2 RATE | DC OK | O/U RATE | BTTS RATE | Score RATE | pronostic fige avant match",
+   "contexte": "⚠️ Peu ou pas de données pour : Neom SC (estimation neutre, très incertaine). Neom SC  ||  Al Taawoun : repos 3 j",
+   "day": "2026-12-12",
+   "kickoff": "2026-12-12T12:40Z",
+   "prio": 13,
+   "live_score": "0-0",
+   "minute": "FT"
   },
   {
    "league": "Championship",
@@ -4485,26 +4585,6 @@
    "kickoff": "2026-12-11T19:00Z",
    "prio": 9,
    "live_score": "2-2",
-   "minute": "FT"
-  },
-  {
-   "league": "Ligue 2",
-   "home": "Stade Laval",
-   "away": "Dunkerque",
-   "status": "finished",
-   "conf": 78,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "1-2 (9%) · 2-1 (8%)",
-   "double_chance": "12 78%",
-   "corner": "N/D",
-   "over": "Over 2.5 61%",
-   "btts": "BTTS OUI 61%",
-   "analyse": "Resultat 2-4 | 1X2 OK | DC OK | O/U OK | BTTS OK | Score RATE | pronostic fige avant match",
-   "contexte": "Face-à-face (6 confrontations) : Stade Laval 3V · 1N · Dunkerque 2V (scores : 2-0 x2, 1-2 x2, 3-2)  ||  Stade Laval : 17e/18 (9 pts en 11 m.) | repos 7 j  ||  Dunkerque : 8e/18 (17 pts en 11 m.) | repos 6 j",
-   "day": "2026-12-11",
-   "kickoff": "2026-12-11T19:00Z",
-   "prio": 9,
-   "live_score": "2-4",
    "minute": "FT"
   }
  ]
