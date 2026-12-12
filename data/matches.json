@@ -1,7 +1,7 @@
 {
- "date": "2026-12-12 15:25 UTC",
+ "date": "2026-12-12 15:33 UTC",
  "version": "V17",
- "ts": "2026-12-12T15:25:20.752058+00:00",
+ "ts": "2026-12-12T15:33:37.963256+00:00",
  "stats": {
   "n": 723,
   "n_avant": 309,
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:740~e:401882773\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 4 s"
+  "Durée du run : 6 s"
  ],
  "tickets": [
   {
@@ -2745,7 +2745,7 @@
    "kickoff": "2026-12-12T15:00Z",
    "prio": 3,
    "live_score": "0-2",
-   "minute": "25'"
+   "minute": "33'"
   },
   {
    "league": "Premier League",
@@ -2765,7 +2765,7 @@
    "kickoff": "2026-12-12T15:00Z",
    "prio": 3,
    "live_score": "0-3",
-   "minute": "25'"
+   "minute": "33'"
   },
   {
    "league": "Premier League",
@@ -2785,7 +2785,7 @@
    "kickoff": "2026-12-12T15:00Z",
    "prio": 3,
    "live_score": "0-0",
-   "minute": "25'"
+   "minute": "34'"
   },
   {
    "league": "La Liga",
@@ -2804,8 +2804,8 @@
    "day": "2026-12-12",
    "kickoff": "2026-12-12T15:15Z",
    "prio": 3,
-   "live_score": "0-0",
-   "minute": "10'"
+   "live_score": "1-0",
+   "minute": "19'"
   },
   {
    "league": "Serie A",
@@ -2825,7 +2825,7 @@
    "kickoff": "2026-12-12T14:00Z",
    "prio": 3,
    "live_score": "0-0",
-   "minute": "70'"
+   "minute": "78'"
   },
   {
    "league": "Bundesliga",
@@ -2925,7 +2925,7 @@
    "kickoff": "2026-12-12T15:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "25'"
+   "minute": "33'"
   },
   {
    "league": "Championship",
@@ -2945,7 +2945,7 @@
    "kickoff": "2026-12-12T15:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "25'"
+   "minute": "33'"
   },
   {
    "league": "Championship",
@@ -2965,7 +2965,7 @@
    "kickoff": "2026-12-12T15:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "25'"
+   "minute": "33'"
   },
   {
    "league": "Championship",
@@ -2985,7 +2985,7 @@
    "kickoff": "2026-12-12T15:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "25'"
+   "minute": "34'"
   },
   {
    "league": "Championship",
@@ -3005,7 +3005,7 @@
    "kickoff": "2026-12-12T15:00Z",
    "prio": 9,
    "live_score": "2-0",
-   "minute": "25'"
+   "minute": "33'"
   },
   {
    "league": "Championship",
@@ -3025,7 +3025,7 @@
    "kickoff": "2026-12-12T15:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "25'"
+   "minute": "34'"
   },
   {
    "league": "Championship",
@@ -3045,7 +3045,7 @@
    "kickoff": "2026-12-12T15:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "25'"
+   "minute": "34'"
   },
   {
    "league": "League One",
@@ -3065,7 +3065,7 @@
    "kickoff": "2026-12-12T15:00Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "25'"
+   "minute": "33'"
   },
   {
    "league": "League One",
@@ -3085,7 +3085,7 @@
    "kickoff": "2026-12-12T15:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "25'"
+   "minute": "34'"
   },
   {
    "league": "League One",
@@ -3105,7 +3105,7 @@
    "kickoff": "2026-12-12T15:00Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "25'"
+   "minute": "34'"
   },
   {
    "league": "League One",
@@ -3125,7 +3125,7 @@
    "kickoff": "2026-12-12T15:00Z",
    "prio": 9,
    "live_score": "0-1",
-   "minute": "25'"
+   "minute": "34'"
   },
   {
    "league": "League One",
@@ -3144,8 +3144,8 @@
    "day": "2026-12-12",
    "kickoff": "2026-12-12T15:00Z",
    "prio": 9,
-   "live_score": "0-0",
-   "minute": "25'"
+   "live_score": "0-1",
+   "minute": "33'"
   },
   {
    "league": "League One",
@@ -3165,7 +3165,7 @@
    "kickoff": "2026-12-12T15:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "25'"
+   "minute": "33'"
   },
   {
    "league": "League One",
@@ -3185,7 +3185,7 @@
    "kickoff": "2026-12-12T15:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "25'"
+   "minute": "34'"
   },
   {
    "league": "League One",
@@ -3205,7 +3205,7 @@
    "kickoff": "2026-12-12T15:00Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "25'"
+   "minute": "33'"
   },
   {
    "league": "League One",
@@ -3225,7 +3225,7 @@
    "kickoff": "2026-12-12T15:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "25'"
+   "minute": "34'"
   },
   {
    "league": "League Two",
@@ -3245,7 +3245,7 @@
    "kickoff": "2026-12-12T15:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "25'"
+   "minute": "33'"
   },
   {
    "league": "League Two",
@@ -3265,7 +3265,7 @@
    "kickoff": "2026-12-12T15:00Z",
    "prio": 9,
    "live_score": "0-1",
-   "minute": "24'"
+   "minute": "33'"
   },
   {
    "league": "League Two",
@@ -3285,7 +3285,7 @@
    "kickoff": "2026-12-12T15:00Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "25'"
+   "minute": "34'"
   },
   {
    "league": "League Two",
@@ -3305,7 +3305,7 @@
    "kickoff": "2026-12-12T15:00Z",
    "prio": 9,
    "live_score": "0-1",
-   "minute": "24'"
+   "minute": "33'"
   },
   {
    "league": "League Two",
@@ -3325,7 +3325,7 @@
    "kickoff": "2026-12-12T15:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "25'"
+   "minute": "33'"
   },
   {
    "league": "League Two",
@@ -3345,7 +3345,7 @@
    "kickoff": "2026-12-12T15:00Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "25'"
+   "minute": "33'"
   },
   {
    "league": "League Two",
@@ -3365,7 +3365,7 @@
    "kickoff": "2026-12-12T15:00Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "25'"
+   "minute": "34'"
   },
   {
    "league": "League Two",
@@ -3385,7 +3385,7 @@
    "kickoff": "2026-12-12T15:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "25'"
+   "minute": "34'"
   },
   {
    "league": "League Two",
@@ -3405,7 +3405,7 @@
    "kickoff": "2026-12-12T15:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "25'"
+   "minute": "33'"
   },
   {
    "league": "League Two",
@@ -3425,7 +3425,7 @@
    "kickoff": "2026-12-12T15:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "25'"
+   "minute": "34'"
   },
   {
    "league": "La Liga 2",
@@ -3444,8 +3444,8 @@
    "day": "2026-12-12",
    "kickoff": "2026-12-12T15:15Z",
    "prio": 9,
-   "live_score": "0-0",
-   "minute": "9'"
+   "live_score": "1-0",
+   "minute": "17'"
   },
   {
    "league": "Serie B",
@@ -3465,7 +3465,7 @@
    "kickoff": "2026-12-12T14:00Z",
    "prio": 9,
    "live_score": "1-1",
-   "minute": "61'"
+   "minute": "69'"
   },
   {
    "league": "Serie B",
@@ -3484,8 +3484,8 @@
    "day": "2026-12-12",
    "kickoff": "2026-12-12T14:00Z",
    "prio": 9,
-   "live_score": "0-0",
-   "minute": "67'"
+   "live_score": "1-0",
+   "minute": "75'"
   },
   {
    "league": "Serie B",
@@ -3505,7 +3505,27 @@
    "kickoff": "2026-12-12T14:00Z",
    "prio": 9,
    "live_score": "1-1",
-   "minute": "66'"
+   "minute": "75'"
+  },
+  {
+   "league": "Liga Portugal",
+   "home": "Estoril",
+   "away": "Santa Clara",
+   "status": "live",
+   "conf": 65,
+   "victoire": "Victoire Santa Clara",
+   "score_exact": "0-3 (9%) · 0-4 (5%)",
+   "double_chance": "12 85%",
+   "corner": "N/D",
+   "over": "Over 2.5 51%",
+   "btts": "BTTS NON 59%",
+   "analyse": "2026-12-12 | Buts attendus Estoril 0.7 - Santa Clara 2.0 | 1/N/2 : 20/15/65% | base sur 9 et 10 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (6 confrontations) : Estoril 3V · 0N · Santa Clara 3V (scores : 1-3, 3-0, 1-4)  ||  Estoril : 17e/18 (2 pts en 9 m.) | repos 6 j | prochains : Sporting CP (Liga Portugal, 10 j)  ||  Santa Clara : 5e/18 (18 pts en 10 m.) | repos 7 j | prochains : Vitória de Guimaraes (Liga Portugal, 8 j)",
+   "day": "2026-12-12",
+   "kickoff": "2026-12-12T15:30Z",
+   "prio": 9,
+   "live_score": "0-0",
+   "minute": "2'"
   },
   {
    "league": "Pro League",
@@ -3525,7 +3545,7 @@
    "kickoff": "2026-12-12T15:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "23'"
+   "minute": "32'"
   },
   {
    "league": "Scottish Premiership",
@@ -3545,7 +3565,7 @@
    "kickoff": "2026-12-12T15:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "24'"
+   "minute": "33'"
   },
   {
    "league": "Scottish Premiership",
@@ -3565,7 +3585,7 @@
    "kickoff": "2026-12-12T15:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "23'"
+   "minute": "32'"
   },
   {
    "league": "Scottish Premiership",
@@ -3585,7 +3605,7 @@
    "kickoff": "2026-12-12T15:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "25'"
+   "minute": "33'"
   },
   {
    "league": "Super League (GRE)",
@@ -3605,7 +3625,27 @@
    "kickoff": "2026-12-12T15:00Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "25'"
+   "minute": "33'"
+  },
+  {
+   "league": "Super League (GRE)",
+   "home": "Iraklis",
+   "away": "Aris",
+   "status": "live",
+   "conf": 57,
+   "victoire": "Victoire Iraklis",
+   "score_exact": "2-1 (10%) · 3-1 (6%)",
+   "double_chance": "1X 79%",
+   "corner": "N/D",
+   "over": "Over 2.5 55%",
+   "btts": "BTTS OUI 54%",
+   "analyse": "2026-12-12 | Buts attendus Iraklis 1.8 - Aris 1.0 | 1/N/2 : 57/23/21% | base sur 12 et 12 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (1 confrontation) : Iraklis 0V · 1N · Aris 0V (scores : 0-0) - trop peu pour influer  ||  Iraklis : 9e/14 (13 pts en 12 m.) | repos 6 j | prochains : Panathinaikos (Super League (GRE), 8 j)  ||  Aris : 6e/14 (19 pts en 12 m.) | repos 6 j | prochains : AEK Athens (Super League (GRE), 8 j)",
+   "day": "2026-12-12",
+   "kickoff": "2026-12-12T15:30Z",
+   "prio": 9,
+   "live_score": "0-0",
+   "minute": "3'"
   },
   {
    "league": "Indian Super League",
@@ -3625,7 +3665,7 @@
    "kickoff": "2026-12-12T14:00Z",
    "prio": 9,
    "live_score": "0-2",
-   "minute": "66'"
+   "minute": "74'"
   },
   {
    "league": "Scottish Championship",
@@ -3645,7 +3685,7 @@
    "kickoff": "2026-12-12T15:00Z",
    "prio": 10,
    "live_score": "2-0",
-   "minute": "26'"
+   "minute": "35'"
   },
   {
    "league": "Scottish Championship",
@@ -3665,7 +3705,7 @@
    "kickoff": "2026-12-12T15:00Z",
    "prio": 10,
    "live_score": "3-0",
-   "minute": "23'"
+   "minute": "32'"
   },
   {
    "league": "Scottish Championship",
@@ -3685,7 +3725,7 @@
    "kickoff": "2026-12-12T15:00Z",
    "prio": 10,
    "live_score": "0-0",
-   "minute": "23'"
+   "minute": "31'"
   },
   {
    "league": "Scottish Championship",
@@ -3705,7 +3745,7 @@
    "kickoff": "2026-12-12T15:00Z",
    "prio": 10,
    "live_score": "0-0",
-   "minute": "24'"
+   "minute": "32'"
   },
   {
    "league": "Liga F (F)",
@@ -3726,6 +3766,46 @@
    "prio": 11,
    "live_score": "1-1",
    "minute": "HT"
+  },
+  {
+   "league": "Liga F (F)",
+   "home": "Valencia (F)",
+   "away": "Barcelona (F)",
+   "status": "live",
+   "conf": 92,
+   "victoire": "Victoire Barcelona (F)",
+   "score_exact": "0-3 (13%) · 0-4 (11%)",
+   "double_chance": "X2 98%",
+   "corner": "N/D",
+   "over": "Over 2.5 77%",
+   "btts": "BTTS NON 58%",
+   "analyse": "2026-12-12 | Buts attendus Valencia (F) 0.6 - Barcelona (F) 3.4 | 1/N/2 : 2/6/92% | base sur 13 et 13 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (6 confrontations) : Valencia (F) 0V · 0N · Barcelona (F) 6V (scores : 0-4, 1-5, 0-6)  ||  Valencia (F) : repos 4 j  ||  Barcelona (F) : repos 4 j",
+   "day": "2026-12-12",
+   "kickoff": "2026-12-12T15:30Z",
+   "prio": 11,
+   "live_score": "0-0",
+   "minute": "3'"
+  },
+  {
+   "league": "Dutch KNVB Beker Vrouwen",
+   "home": "De Graafschap",
+   "away": "FC Rijnvogels",
+   "status": "live",
+   "conf": 52,
+   "victoire": "Victoire De Graafschap",
+   "score_exact": "2-1 (10%) · 3-1 (6%)",
+   "double_chance": "12 77%",
+   "corner": "N/D",
+   "over": "Over 2.5 58%",
+   "btts": "BTTS OUI 58%",
+   "analyse": "2026-12-12 | Buts attendus De Graafschap 1.8 - FC Rijnvogels 1.2 | 1/N/2 : 52/23/25% | base sur 16 et 0 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "⚠️ Peu ou pas de données pour : FC Rijnvogels (estimation neutre, très incertaine). De Graafschap : repos 1 j | prochains : Heracles Almelo (Dutch Keuken Kampioen Divisie, 6 j)  ||  FC Rijnvogels",
+   "day": "2026-12-12",
+   "kickoff": "2026-12-12T15:30Z",
+   "prio": 13,
+   "live_score": "0-0",
+   "minute": "5'"
   },
   {
    "league": "Ligue 1",
@@ -3939,42 +4019,6 @@
    "btts": "BTTS OUI 69%",
    "analyse": "2026-12-12 | Buts attendus FC Utrecht 1.5 - Fortuna Sittard 2.1 | 1/N/2 : 30/22/48% | base sur 12 et 11 matchs joues | modele Poisson, aucun aleatoire",
    "contexte": "Face-à-face (8 confrontations) : FC Utrecht 3V · 2N · Fortuna Sittard 3V (scores : 0-0 x2, 4-3, 1-2)  ||  FC Utrecht : 11e/18 (14 pts en 12 m.) | repos 6 j | prochains : Heerenveen (Eredivisie, 7 j)  ||  Fortuna Sittard : 8e/18 (17 pts en 11 m.) | repos 7 j | prochains : Sparta Rotterdam (Eredivisie, 7 j)",
-   "day": "2026-12-12",
-   "kickoff": "2026-12-12T15:30Z",
-   "prio": 9
-  },
-  {
-   "league": "Liga Portugal",
-   "home": "Estoril",
-   "away": "Santa Clara",
-   "status": "today",
-   "conf": 65,
-   "victoire": "Victoire Santa Clara",
-   "score_exact": "0-3 (9%) · 0-4 (5%)",
-   "double_chance": "12 85%",
-   "corner": "N/D",
-   "over": "Over 2.5 51%",
-   "btts": "BTTS NON 59%",
-   "analyse": "2026-12-12 | Buts attendus Estoril 0.7 - Santa Clara 2.0 | 1/N/2 : 20/15/65% | base sur 9 et 10 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (6 confrontations) : Estoril 3V · 0N · Santa Clara 3V (scores : 1-3, 3-0, 1-4)  ||  Estoril : 17e/18 (2 pts en 9 m.) | repos 6 j | prochains : Sporting CP (Liga Portugal, 10 j)  ||  Santa Clara : 5e/18 (18 pts en 10 m.) | repos 7 j | prochains : Vitória de Guimaraes (Liga Portugal, 8 j)",
-   "day": "2026-12-12",
-   "kickoff": "2026-12-12T15:30Z",
-   "prio": 9
-  },
-  {
-   "league": "Super League (GRE)",
-   "home": "Iraklis",
-   "away": "Aris",
-   "status": "today",
-   "conf": 57,
-   "victoire": "Victoire Iraklis",
-   "score_exact": "2-1 (10%) · 3-1 (6%)",
-   "double_chance": "1X 79%",
-   "corner": "N/D",
-   "over": "Over 2.5 55%",
-   "btts": "BTTS OUI 54%",
-   "analyse": "2026-12-12 | Buts attendus Iraklis 1.8 - Aris 1.0 | 1/N/2 : 57/23/21% | base sur 12 et 12 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (1 confrontation) : Iraklis 0V · 1N · Aris 0V (scores : 0-0) - trop peu pour influer  ||  Iraklis : 9e/14 (13 pts en 12 m.) | repos 6 j | prochains : Panathinaikos (Super League (GRE), 8 j)  ||  Aris : 6e/14 (19 pts en 12 m.) | repos 6 j | prochains : AEK Athens (Super League (GRE), 8 j)",
    "day": "2026-12-12",
    "kickoff": "2026-12-12T15:30Z",
    "prio": 9
@@ -4322,24 +4366,6 @@
    "prio": 9
   },
   {
-   "league": "Liga F (F)",
-   "home": "Valencia (F)",
-   "away": "Barcelona (F)",
-   "status": "today",
-   "conf": 92,
-   "victoire": "Victoire Barcelona (F)",
-   "score_exact": "0-3 (13%) · 0-4 (11%)",
-   "double_chance": "X2 98%",
-   "corner": "N/D",
-   "over": "Over 2.5 77%",
-   "btts": "BTTS NON 58%",
-   "analyse": "2026-12-12 | Buts attendus Valencia (F) 0.6 - Barcelona (F) 3.4 | 1/N/2 : 2/6/92% | base sur 13 et 13 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (6 confrontations) : Valencia (F) 0V · 0N · Barcelona (F) 6V (scores : 0-4, 1-5, 0-6)  ||  Valencia (F) : repos 4 j  ||  Barcelona (F) : repos 4 j",
-   "day": "2026-12-12",
-   "kickoff": "2026-12-12T15:30Z",
-   "prio": 11
-  },
-  {
    "league": "Première Ligue féminine (F)",
    "home": "FC Fleury 91 (F)",
    "away": "Le Havre AC (F)",
@@ -4446,6 +4472,60 @@
    "day": "2026-12-12",
    "kickoff": "2026-12-12T20:00Z",
    "prio": 11
+  },
+  {
+   "league": "Liga Bolivie",
+   "home": "ABB",
+   "away": "Nacional Potosí",
+   "status": "today",
+   "conf": 58,
+   "victoire": "Victoire Nacional Potosí",
+   "score_exact": "1-2 (9%) · 1-3 (7%)",
+   "double_chance": "X2 80%",
+   "corner": "N/D",
+   "over": "Over 2.5 70%",
+   "btts": "BTTS OUI 68%",
+   "analyse": "2026-12-12 | Buts attendus ABB 1.4 - Nacional Potosí 2.3 | 1/N/2 : 20/22/58% | base sur 12 et 12 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (3 confrontations) : ABB 0V · 1N · Nacional Potosí 2V (scores : 0-2 x2, 2-2)  ||  ABB : repos 6 j  ||  Nacional Potosí : repos 5 j",
+   "day": "2026-12-12",
+   "kickoff": "2026-12-12T19:00Z",
+   "prio": 12
+  },
+  {
+   "league": "Liga Bolivie",
+   "home": "GV San José",
+   "away": "Independiente Petrolero",
+   "status": "today",
+   "conf": 79,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "2-1 (8%) · 1-2 (7%)",
+   "double_chance": "12 79%",
+   "corner": "N/D",
+   "over": "Over 2.5 76%",
+   "btts": "BTTS OUI 74%",
+   "analyse": "2026-12-12 | Buts attendus GV San José 2.0 - Independiente Petrolero 1.9 | 1/N/2 : 46/21/34% | base sur 12 et 12 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (5 confrontations) : GV San José 3V · 1N · Independiente Petrolero 1V (scores : 2-2, 1-0, 2-0)  ||  GV San José : repos 6 j  ||  Independiente Petrolero : repos 5 j",
+   "day": "2026-12-12",
+   "kickoff": "2026-12-12T19:00Z",
+   "prio": 12
+  },
+  {
+   "league": "Liga Bolivie",
+   "home": "Real Tomayapo",
+   "away": "Universitario de Vinto",
+   "status": "today",
+   "conf": 72,
+   "victoire": "Serré : Nul ou Universitario de Vinto",
+   "score_exact": "0-1 (17%) · 0-0 (14%)",
+   "double_chance": "X2 72%",
+   "corner": "N/D",
+   "over": "Under 2.5 70%",
+   "btts": "BTTS NON 63%",
+   "analyse": "2026-12-12 | Buts attendus Real Tomayapo 0.8 - Universitario de Vinto 1.1 | 1/N/2 : 28/30/43% | base sur 12 et 12 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (8 confrontations) : Real Tomayapo 2V · 2N · Universitario de Vinto 4V (scores : 1-1 x2, 1-0 x2, 0-1 x2)  ||  Real Tomayapo : repos 7 j  ||  Universitario de Vinto : repos 7 j",
+   "day": "2026-12-12",
+   "kickoff": "2026-12-12T19:00Z",
+   "prio": 12
   },
   {
    "league": "La Liga",
