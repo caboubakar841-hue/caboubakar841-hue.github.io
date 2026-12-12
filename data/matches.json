@@ -1,7 +1,7 @@
 {
- "date": "2026-12-12 12:55 UTC",
+ "date": "2026-12-12 13:03 UTC",
  "version": "V17",
- "ts": "2026-12-12T12:55:19.257902+00:00",
+ "ts": "2026-12-12T13:03:37.160815+00:00",
  "stats": {
   "n": 706,
   "n_avant": 293,
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:740~e:401882773\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 3 s"
+  "Durée du run : 6 s"
  ],
  "tickets": [
   {
@@ -2728,6 +2728,26 @@
  ],
  "matches": [
   {
+   "league": "La Liga",
+   "home": "Levante",
+   "away": "Alavés",
+   "status": "live",
+   "conf": 76,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "2-1 (8%) · 1-2 (8%)",
+   "double_chance": "12 76%",
+   "corner": "N/D",
+   "over": "Over 2.5 60%",
+   "btts": "BTTS OUI 62%",
+   "analyse": "2026-12-12 | Buts attendus Levante 1.6 - Alavés 1.5 | 1/N/2 : 38/24/38% | base sur 13 et 12 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (2 confrontations) : Levante 1V · 0N · Alavés 1V (scores : 1-2, 2-0) - trop peu pour influer  ||  Levante : 18e/20 (11 pts en 13 m.) | repos 7 j | prochains : Getafe (La Liga, 8 j)  ||  Alavés : 15e/20 (13 pts en 12 m.) | repos 8 j | prochains : Girona (Coupe du Roi, 4 j), Elche (La Liga, 8 j)",
+   "day": "2026-12-12",
+   "kickoff": "2026-12-12T13:00Z",
+   "prio": 3,
+   "live_score": "0-0",
+   "minute": "2'"
+  },
+  {
    "league": "Championship",
    "home": "Preston North End",
    "away": "Middlesbrough",
@@ -2744,8 +2764,8 @@
    "day": "2026-12-12",
    "kickoff": "2026-12-12T12:30Z",
    "prio": 9,
-   "live_score": "0-0",
-   "minute": "24'"
+   "live_score": "0-1",
+   "minute": "33'"
   },
   {
    "league": "Championship",
@@ -2764,8 +2784,8 @@
    "day": "2026-12-12",
    "kickoff": "2026-12-12T12:30Z",
    "prio": 9,
-   "live_score": "1-0",
-   "minute": "25'"
+   "live_score": "2-0",
+   "minute": "34'"
   },
   {
    "league": "Championship",
@@ -2785,7 +2805,7 @@
    "kickoff": "2026-12-12T12:30Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "25'"
+   "minute": "33'"
   },
   {
    "league": "League One",
@@ -2805,7 +2825,7 @@
    "kickoff": "2026-12-12T12:30Z",
    "prio": 9,
    "live_score": "1-2",
-   "minute": "25'"
+   "minute": "34'"
   },
   {
    "league": "League One",
@@ -2825,7 +2845,7 @@
    "kickoff": "2026-12-12T12:30Z",
    "prio": 9,
    "live_score": "0-1",
-   "minute": "25'"
+   "minute": "34'"
   },
   {
    "league": "League Two",
@@ -2845,7 +2865,7 @@
    "kickoff": "2026-12-12T12:30Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "25'"
+   "minute": "34'"
   },
   {
    "league": "League Two",
@@ -2865,7 +2885,27 @@
    "kickoff": "2026-12-12T12:30Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "25'"
+   "minute": "34'"
+  },
+  {
+   "league": "La Liga 2",
+   "home": "Leganés",
+   "away": "Ceuta",
+   "status": "live",
+   "conf": 59,
+   "victoire": "Victoire Leganés",
+   "score_exact": "2-1 (10%) · 3-1 (6%)",
+   "double_chance": "1X 82%",
+   "corner": "N/D",
+   "over": "Over 2.5 52%",
+   "btts": "BTTS OUI 51%",
+   "analyse": "2026-12-12 | Buts attendus Leganés 1.8 - Ceuta 0.9 | 1/N/2 : 59/22/18% | base sur 15 et 15 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (2 confrontations) : Leganés 2V · 0N · Ceuta 0V (scores : 2-1, 5-2) - trop peu pour influer  ||  Leganés : 17e/22 (15 pts en 15 m.) | enjeu fort (proche d'une zone cle) | repos 7 j | prochains : Sporting Gijón (La Liga 2, 8 j)  ||  Ceuta : 22e/22 (6 pts en 15 m.) | repos 6 j | prochains : Eibar (La Liga 2, 7 j)",
+   "day": "2026-12-12",
+   "kickoff": "2026-12-12T13:00Z",
+   "prio": 9,
+   "live_score": "0-0",
+   "minute": "2'"
   },
   {
    "league": "2. Bundesliga",
@@ -2928,6 +2968,66 @@
    "minute": "HT"
   },
   {
+   "league": "Ligue 2",
+   "home": "Pau",
+   "away": "Saint-Étienne",
+   "status": "live",
+   "conf": 76,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "1-2 (10%) · 2-1 (6%)",
+   "double_chance": "12 76%",
+   "corner": "N/D",
+   "over": "Over 2.5 50%",
+   "btts": "BTTS OUI 53%",
+   "analyse": "2026-12-12 | Buts attendus Pau 1.2 - Saint-Étienne 1.5 | 1/N/2 : 27/24/50% | base sur 10 et 11 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (6 confrontations) : Pau 1V · 1N · Saint-Étienne 4V (scores : 2-2, 0-2, 2-1)  ||  Pau : 10e/18 (16 pts en 10 m.) | repos 8 j  ||  Saint-Étienne : 2e/18 (23 pts en 11 m.) | repos 7 j | prochains : Pontarlier (Coupe de France, 6 j)",
+   "day": "2026-12-12",
+   "kickoff": "2026-12-12T13:00Z",
+   "prio": 9,
+   "live_score": "0-0",
+   "minute": "3'"
+  },
+  {
+   "league": "Ligue 2",
+   "home": "Red Star FC 93",
+   "away": "Grenoble",
+   "status": "live",
+   "conf": 53,
+   "victoire": "Victoire Red Star FC 93",
+   "score_exact": "2-1 (10%) · 3-1 (6%)",
+   "double_chance": "1X 77%",
+   "corner": "N/D",
+   "over": "Over 2.5 55%",
+   "btts": "BTTS OUI 57%",
+   "analyse": "2026-12-12 | Buts attendus Red Star FC 93 1.7 - Grenoble 1.2 | 1/N/2 : 53/24/23% | base sur 11 et 10 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (4 confrontations) : Red Star FC 93 3V · 1N · Grenoble 0V (scores : 3-1, 0-0, 1-0)  ||  Red Star FC 93 : 12e/18 (15 pts en 11 m.) | repos 7 j | prochains : Clermont Foot (Coupe de France, 6 j)  ||  Grenoble : 18e/18 (7 pts en 10 m.) | repos 8 j",
+   "day": "2026-12-12",
+   "kickoff": "2026-12-12T13:00Z",
+   "prio": 9,
+   "live_score": "0-0",
+   "minute": "3'"
+  },
+  {
+   "league": "Super Lig",
+   "home": "Alanyaspor",
+   "away": "Samsunspor",
+   "status": "live",
+   "conf": 75,
+   "victoire": "Serré : Nul ou Alanyaspor",
+   "score_exact": "2-1 (9%) · 2-2 (7%)",
+   "double_chance": "1X 75%",
+   "corner": "N/D",
+   "over": "Over 2.5 55%",
+   "btts": "BTTS OUI 60%",
+   "analyse": "2026-12-12 | Buts attendus Alanyaspor 1.7 - Samsunspor 1.3 | 1/N/2 : 45/30/25% | base sur 12 et 12 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (6 confrontations) : Alanyaspor 2V · 3N · Samsunspor 1V (scores : 1-1 x3, 3-1, 1-0)  ||  Alanyaspor : 14e/18 (9 pts en 12 m.) | repos 7 j | prochains : Galatasaray (Super Lig, 7 j)  ||  Samsunspor : 16e/18 (6 pts en 12 m.) | repos 6 j | prochains : Gaziantep FK (Super Lig, 8 j)",
+   "day": "2026-12-12",
+   "kickoff": "2026-12-12T13:00Z",
+   "prio": 9,
+   "live_score": "0-0",
+   "minute": "4'"
+  },
+  {
    "league": "Women's Super League (F)",
    "home": "Chelsea (F)",
    "away": "London City Lionesses (F)",
@@ -2944,8 +3044,8 @@
    "day": "2026-12-12",
    "kickoff": "2026-12-12T12:45Z",
    "prio": 11,
-   "live_score": "1-0",
-   "minute": "10'"
+   "live_score": "2-0",
+   "minute": "18'"
   },
   {
    "league": "English Women's FA Cup",
@@ -2965,7 +3065,7 @@
    "kickoff": "2026-12-12T12:15Z",
    "prio": 13,
    "live_score": "1-1",
-   "minute": "40'"
+   "minute": "HT"
   },
   {
    "league": "Saudi Pro League",
@@ -2985,7 +3085,7 @@
    "kickoff": "2026-12-12T12:40Z",
    "prio": 13,
    "live_score": "0-0",
-   "minute": "15'"
+   "minute": "24'"
   },
   {
    "league": "Dutch KNVB Beker Vrouwen",
@@ -3005,25 +3105,27 @@
    "kickoff": "2026-12-12T12:15Z",
    "prio": 13,
    "live_score": "0-0",
-   "minute": "37'"
+   "minute": "45'"
   },
   {
-   "league": "La Liga",
-   "home": "Levante",
-   "away": "Alavés",
-   "status": "today",
-   "conf": 76,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "2-1 (8%) · 1-2 (8%)",
-   "double_chance": "12 76%",
+   "league": "Dutch KNVB Beker Vrouwen",
+   "home": "PSV Eindhoven",
+   "away": "Ter Leede",
+   "status": "live",
+   "conf": 90,
+   "victoire": "Victoire PSV Eindhoven",
+   "score_exact": "3-1 (7%) · 4-1 (7%)",
+   "double_chance": "1X 97%",
    "corner": "N/D",
-   "over": "Over 2.5 60%",
-   "btts": "BTTS OUI 62%",
-   "analyse": "2026-12-12 | Buts attendus Levante 1.6 - Alavés 1.5 | 1/N/2 : 38/24/38% | base sur 13 et 12 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (2 confrontations) : Levante 1V · 0N · Alavés 1V (scores : 1-2, 2-0) - trop peu pour influer  ||  Levante : 18e/20 (11 pts en 13 m.) | repos 7 j | prochains : Getafe (La Liga, 8 j)  ||  Alavés : 15e/20 (13 pts en 12 m.) | repos 8 j | prochains : Girona (Coupe du Roi, 4 j), Elche (La Liga, 8 j)",
+   "over": "Over 2.5 84%",
+   "btts": "BTTS OUI 51%",
+   "analyse": "2026-12-12 | Buts attendus PSV Eindhoven 3.9 - Ter Leede 0.7 | 1/N/2 : 90/7/3% | base sur 12 et 0 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "⚠️ Peu ou pas de données pour : Ter Leede (estimation neutre, très incertaine). PSV Eindhoven : 1e/18 (28 pts en 12 m.) | repos 3 j | prochains : Telstar (Eredivisie, 1 j), PEC Zwolle (Eredivisie, 8 j)  ||  Ter Leede",
    "day": "2026-12-12",
    "kickoff": "2026-12-12T13:00Z",
-   "prio": 3
+   "prio": 13,
+   "live_score": "0-0",
+   "minute": "3'"
   },
   {
    "league": "Serie A",
@@ -3386,78 +3488,6 @@
    "prio": 3
   },
   {
-   "league": "La Liga 2",
-   "home": "Leganés",
-   "away": "Ceuta",
-   "status": "today",
-   "conf": 59,
-   "victoire": "Victoire Leganés",
-   "score_exact": "2-1 (10%) · 3-1 (6%)",
-   "double_chance": "1X 82%",
-   "corner": "N/D",
-   "over": "Over 2.5 52%",
-   "btts": "BTTS OUI 51%",
-   "analyse": "2026-12-12 | Buts attendus Leganés 1.8 - Ceuta 0.9 | 1/N/2 : 59/22/18% | base sur 15 et 15 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (2 confrontations) : Leganés 2V · 0N · Ceuta 0V (scores : 2-1, 5-2) - trop peu pour influer  ||  Leganés : 17e/22 (15 pts en 15 m.) | enjeu fort (proche d'une zone cle) | repos 7 j | prochains : Sporting Gijón (La Liga 2, 8 j)  ||  Ceuta : 22e/22 (6 pts en 15 m.) | repos 6 j | prochains : Eibar (La Liga 2, 7 j)",
-   "day": "2026-12-12",
-   "kickoff": "2026-12-12T13:00Z",
-   "prio": 9
-  },
-  {
-   "league": "Ligue 2",
-   "home": "Pau",
-   "away": "Saint-Étienne",
-   "status": "today",
-   "conf": 76,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "1-2 (10%) · 2-1 (6%)",
-   "double_chance": "12 76%",
-   "corner": "N/D",
-   "over": "Over 2.5 50%",
-   "btts": "BTTS OUI 53%",
-   "analyse": "2026-12-12 | Buts attendus Pau 1.2 - Saint-Étienne 1.5 | 1/N/2 : 27/24/50% | base sur 10 et 11 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (6 confrontations) : Pau 1V · 1N · Saint-Étienne 4V (scores : 2-2, 0-2, 2-1)  ||  Pau : 10e/18 (16 pts en 10 m.) | repos 8 j  ||  Saint-Étienne : 2e/18 (23 pts en 11 m.) | repos 7 j | prochains : Pontarlier (Coupe de France, 6 j)",
-   "day": "2026-12-12",
-   "kickoff": "2026-12-12T13:00Z",
-   "prio": 9
-  },
-  {
-   "league": "Ligue 2",
-   "home": "Red Star FC 93",
-   "away": "Grenoble",
-   "status": "today",
-   "conf": 53,
-   "victoire": "Victoire Red Star FC 93",
-   "score_exact": "2-1 (10%) · 3-1 (6%)",
-   "double_chance": "1X 77%",
-   "corner": "N/D",
-   "over": "Over 2.5 55%",
-   "btts": "BTTS OUI 57%",
-   "analyse": "2026-12-12 | Buts attendus Red Star FC 93 1.7 - Grenoble 1.2 | 1/N/2 : 53/24/23% | base sur 11 et 10 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (4 confrontations) : Red Star FC 93 3V · 1N · Grenoble 0V (scores : 3-1, 0-0, 1-0)  ||  Red Star FC 93 : 12e/18 (15 pts en 11 m.) | repos 7 j | prochains : Clermont Foot (Coupe de France, 6 j)  ||  Grenoble : 18e/18 (7 pts en 10 m.) | repos 8 j",
-   "day": "2026-12-12",
-   "kickoff": "2026-12-12T13:00Z",
-   "prio": 9
-  },
-  {
-   "league": "Super Lig",
-   "home": "Alanyaspor",
-   "away": "Samsunspor",
-   "status": "today",
-   "conf": 75,
-   "victoire": "Serré : Nul ou Alanyaspor",
-   "score_exact": "2-1 (9%) · 2-2 (7%)",
-   "double_chance": "1X 75%",
-   "corner": "N/D",
-   "over": "Over 2.5 55%",
-   "btts": "BTTS OUI 60%",
-   "analyse": "2026-12-12 | Buts attendus Alanyaspor 1.7 - Samsunspor 1.3 | 1/N/2 : 45/30/25% | base sur 12 et 12 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (6 confrontations) : Alanyaspor 2V · 3N · Samsunspor 1V (scores : 1-1 x3, 3-1, 1-0)  ||  Alanyaspor : 14e/18 (9 pts en 12 m.) | repos 7 j | prochains : Galatasaray (Super Lig, 7 j)  ||  Samsunspor : 16e/18 (6 pts en 12 m.) | repos 6 j | prochains : Gaziantep FK (Super Lig, 8 j)",
-   "day": "2026-12-12",
-   "kickoff": "2026-12-12T13:00Z",
-   "prio": 9
-  },
-  {
    "league": "Serie B",
    "home": "Juve Stabia",
    "away": "Padova",
@@ -3723,6 +3753,96 @@
    "btts": "BTTS OUI 68%",
    "analyse": "2026-12-12 | Buts attendus Mansfield Town 2.0 - Wycombe Wanderers 1.6 | 1/N/2 : 40/22/38% | base sur 14 et 15 matchs joues | modele Poisson, aucun aleatoire",
    "contexte": "Face-à-face (4 confrontations) : Mansfield Town 0V · 1N · Wycombe Wanderers 3V (scores : 0-1, 1-2, 0-2)  ||  Mansfield Town : 17e/24 (17 pts en 14 m.) | repos 7 j | prochains : Plymouth Argyle (League One, 7 j), Leyton Orient (League One, 10 j), Barnsley (League One, 14 j)  ||  Wycombe Wanderers : 14e/24 (19 pts en 15 m.) | repos 8 j | prochains : Doncaster Rovers (League One, 7 j), Peterborough United (League One, 14 j)",
+   "day": "2026-12-12",
+   "kickoff": "2026-12-12T15:00Z",
+   "prio": 9
+  },
+  {
+   "league": "League One",
+   "home": "Milton Keynes Dons",
+   "away": "Cambridge United",
+   "status": "today",
+   "conf": 77,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "2-1 (9%) · 1-2 (7%)",
+   "double_chance": "12 77%",
+   "corner": "N/D",
+   "over": "Over 2.5 63%",
+   "btts": "BTTS OUI 64%",
+   "analyse": "2026-12-12 | Buts attendus Milton Keynes Dons 1.9 - Cambridge United 1.4 | 1/N/2 : 48/23/29% | base sur 15 et 15 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (2 confrontations) : Milton Keynes Dons 1V · 0N · Cambridge United 1V (scores : 0-1, 1-0) - trop peu pour influer  ||  Milton Keynes Dons : 11e/24 (22 pts en 15 m.) | repos 8 j | prochains : Barnsley (League One, 3 j), Stockport County (League One, 7 j), Leyton Orient (League One, 14 j)  ||  Cambridge United : 10e/24 (23 pts en 15 m.) | repos 11 j | prochains : Stevenage (League One, 6 j), Notts County (League One, 14 j)",
+   "day": "2026-12-12",
+   "kickoff": "2026-12-12T15:00Z",
+   "prio": 9
+  },
+  {
+   "league": "League One",
+   "home": "Notts County",
+   "away": "Plymouth Argyle",
+   "status": "today",
+   "conf": 72,
+   "victoire": "Serré : Nul ou Notts County",
+   "score_exact": "1-0 (14%) · 0-0 (12%)",
+   "double_chance": "1X 72%",
+   "corner": "N/D",
+   "over": "Under 2.5 64%",
+   "btts": "BTTS NON 57%",
+   "analyse": "2026-12-12 | Buts attendus Notts County 1.2 - Plymouth Argyle 0.9 | 1/N/2 : 43/29/28% | base sur 13 et 16 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Notts County : 20e/24 (14 pts en 13 m.) | repos 5 j | prochains : Peterborough United (League One, 3 j), Leyton Orient (League One, 7 j), Cambridge United (League One, 14 j)  ||  Plymouth Argyle : 8e/24 (24 pts en 16 m.) | repos 6 j | prochains : Mansfield Town (League One, 7 j), Oxford United (League One, 14 j)",
+   "day": "2026-12-12",
+   "kickoff": "2026-12-12T15:00Z",
+   "prio": 9
+  },
+  {
+   "league": "League One",
+   "home": "Oxford United",
+   "away": "Blackpool",
+   "status": "today",
+   "conf": 70,
+   "victoire": "Victoire Oxford United",
+   "score_exact": "3-0 (9%) · 4-0 (5%)",
+   "double_chance": "1X 88%",
+   "corner": "N/D",
+   "over": "Over 2.5 58%",
+   "btts": "BTTS NON 51%",
+   "analyse": "2026-12-12 | Buts attendus Oxford United 2.2 - Blackpool 0.8 | 1/N/2 : 70/18/12% | base sur 15 et 15 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (2 confrontations) : Oxford United 0V · 2N · Blackpool 0V (scores : 1-1 x2) - trop peu pour influer  ||  Oxford United : 3e/24 (30 pts en 15 m.) | enjeu fort (proche d'une zone cle) | repos 7 j | prochains : Doncaster Rovers (League One, 3 j), AFC Wimbledon (League One, 7 j), Plymouth Argyle (League One, 14 j)  ||  Blackpool : 22e/24 (10 pts en 15 m.) | enjeu fort (proche d'une zone cle) | repos 6 j | prochains : Burton Albion (League One, 7 j), Huddersfield Town (League One, 14 j)",
+   "day": "2026-12-12",
+   "kickoff": "2026-12-12T15:00Z",
+   "prio": 9
+  },
+  {
+   "league": "League One",
+   "home": "Peterborough United",
+   "away": "Barnsley",
+   "status": "today",
+   "conf": 75,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "1-2 (8%) · 2-1 (8%)",
+   "double_chance": "12 75%",
+   "corner": "N/D",
+   "over": "Over 2.5 52%",
+   "btts": "BTTS OUI 56%",
+   "analyse": "2026-12-12 | Buts attendus Peterborough United 1.6 - Barnsley 1.2 | 1/N/2 : 40/25/35% | base sur 15 et 15 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (8 confrontations) : Peterborough United 2V · 2N · Barnsley 4V (scores : 1-2 x2, 2-0, 3-1)  ||  Peterborough United : 21e/24 (11 pts en 15 m.) | enjeu fort (proche d'une zone cle) | repos 7 j | prochains : Notts County (League One, 3 j), Wigan Athletic (League One, 7 j), Wycombe Wanderers (League One, 14 j)  ||  Barnsley : 24e/24 (9 pts en 15 m.) | enjeu fort (proche d'une zone cle) | repos 7 j | prochains : Milton Keynes Dons (League One, 3 j), Huddersfield Town (League One, 7 j), Mansfield Town (League One, 14 j)",
+   "day": "2026-12-12",
+   "kickoff": "2026-12-12T15:00Z",
+   "prio": 9
+  },
+  {
+   "league": "League Two",
+   "home": "Barnet",
+   "away": "Northampton Town",
+   "status": "today",
+   "conf": 55,
+   "victoire": "Victoire Barnet",
+   "score_exact": "1-0 (14%) · 2-0 (11%)",
+   "double_chance": "1X 81%",
+   "corner": "N/D",
+   "over": "Under 2.5 57%",
+   "btts": "BTTS NON 56%",
+   "analyse": "2026-12-12 | Buts attendus Barnet 1.6 - Northampton Town 0.8 | 1/N/2 : 55/25/19% | base sur 15 et 16 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Barnet : 3e/24 (27 pts en 15 m.) | enjeu fort (proche d'une zone cle) | repos 6 j | prochains : Grimsby Town (League Two, 7 j), Colchester United (League Two, 14 j)  ||  Northampton Town : 18e/24 (18 pts en 16 m.) | enjeu fort (proche d'une zone cle) | repos 11 j | prochains : Exeter City (League Two, 7 j), Chesterfield (League Two, 14 j)",
    "day": "2026-12-12",
    "kickoff": "2026-12-12T15:00Z",
    "prio": 9
