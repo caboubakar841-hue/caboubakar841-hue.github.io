@@ -1,7 +1,7 @@
 {
- "date": "2026-12-12 15:08 UTC",
+ "date": "2026-12-12 15:17 UTC",
  "version": "V17",
- "ts": "2026-12-12T15:08:40.883766+00:00",
+ "ts": "2026-12-12T15:17:00.632808+00:00",
  "stats": {
   "n": 723,
   "n_avant": 309,
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:740~e:401882773\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 5 s"
+  "Durée du run : 6 s"
  ],
  "tickets": [
   {
@@ -2744,8 +2744,8 @@
    "day": "2026-12-12",
    "kickoff": "2026-12-12T15:00Z",
    "prio": 3,
-   "live_score": "0-1",
-   "minute": "8'"
+   "live_score": "0-2",
+   "minute": "16'"
   },
   {
    "league": "Premier League",
@@ -2764,8 +2764,8 @@
    "day": "2026-12-12",
    "kickoff": "2026-12-12T15:00Z",
    "prio": 3,
-   "live_score": "0-2",
-   "minute": "8'"
+   "live_score": "0-3",
+   "minute": "16'"
   },
   {
    "league": "Premier League",
@@ -2785,7 +2785,27 @@
    "kickoff": "2026-12-12T15:00Z",
    "prio": 3,
    "live_score": "0-0",
-   "minute": "8'"
+   "minute": "16'"
+  },
+  {
+   "league": "La Liga",
+   "home": "Villarreal",
+   "away": "Rayo Vallecano",
+   "status": "live",
+   "conf": 52,
+   "victoire": "Victoire Villarreal",
+   "score_exact": "2-1 (9%) · 3-1 (6%)",
+   "double_chance": "12 77%",
+   "corner": "N/D",
+   "over": "Over 2.5 59%",
+   "btts": "BTTS OUI 58%",
+   "analyse": "2026-12-12 | Buts attendus Villarreal 2.0 - Rayo Vallecano 1.1 | 1/N/2 : 52/23/25% | base sur 12 et 13 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (8 confrontations) : Villarreal 3V · 2N · Rayo Vallecano 3V (scores : 1-1 x2, 0-1, 1-2)  ||  Villarreal : 8e/20 (19 pts en 12 m.) | repos 4 j | prochains : Antequera CF (Coupe du Roi, 3 j), Osasuna (La Liga, 7 j)  ||  Rayo Vallecano : 9e/20 (17 pts en 13 m.) | repos 3 j | prochains : Málaga (La Liga, 8 j)",
+   "day": "2026-12-12",
+   "kickoff": "2026-12-12T15:15Z",
+   "prio": 3,
+   "live_score": "0-0",
+   "minute": "2'"
   },
   {
    "league": "Serie A",
@@ -2805,7 +2825,7 @@
    "kickoff": "2026-12-12T14:00Z",
    "prio": 3,
    "live_score": "0-0",
-   "minute": "53'"
+   "minute": "61'"
   },
   {
    "league": "Bundesliga",
@@ -2824,8 +2844,8 @@
    "day": "2026-12-12",
    "kickoff": "2026-12-12T14:30Z",
    "prio": 3,
-   "live_score": "3-0",
-   "minute": "39'"
+   "live_score": "4-0",
+   "minute": "45'+2'"
   },
   {
    "league": "Bundesliga",
@@ -2844,8 +2864,8 @@
    "day": "2026-12-12",
    "kickoff": "2026-12-12T14:30Z",
    "prio": 3,
-   "live_score": "3-0",
-   "minute": "39'"
+   "live_score": "3-1",
+   "minute": "45'+2'"
   },
   {
    "league": "Bundesliga",
@@ -2864,8 +2884,8 @@
    "day": "2026-12-12",
    "kickoff": "2026-12-12T14:30Z",
    "prio": 3,
-   "live_score": "0-0",
-   "minute": "38'"
+   "live_score": "0-2",
+   "minute": "45'+2'"
   },
   {
    "league": "Bundesliga",
@@ -2884,8 +2904,8 @@
    "day": "2026-12-12",
    "kickoff": "2026-12-12T14:30Z",
    "prio": 3,
-   "live_score": "0-0",
-   "minute": "38'"
+   "live_score": "1-0",
+   "minute": "45'+1'"
   },
   {
    "league": "Championship",
@@ -2905,7 +2925,7 @@
    "kickoff": "2026-12-12T15:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "8'"
+   "minute": "16'"
   },
   {
    "league": "Championship",
@@ -2925,7 +2945,7 @@
    "kickoff": "2026-12-12T15:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "8'"
+   "minute": "17'"
   },
   {
    "league": "Championship",
@@ -2945,7 +2965,7 @@
    "kickoff": "2026-12-12T15:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "8'"
+   "minute": "16'"
   },
   {
    "league": "Championship",
@@ -2965,7 +2985,7 @@
    "kickoff": "2026-12-12T15:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "9'"
+   "minute": "17'"
   },
   {
    "league": "Championship",
@@ -2985,7 +3005,7 @@
    "kickoff": "2026-12-12T15:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "8'"
+   "minute": "17'"
   },
   {
    "league": "Championship",
@@ -3005,7 +3025,7 @@
    "kickoff": "2026-12-12T15:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "8'"
+   "minute": "17'"
   },
   {
    "league": "Championship",
@@ -3025,7 +3045,7 @@
    "kickoff": "2026-12-12T15:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "9'"
+   "minute": "17'"
   },
   {
    "league": "League One",
@@ -3044,8 +3064,8 @@
    "day": "2026-12-12",
    "kickoff": "2026-12-12T15:00Z",
    "prio": 9,
-   "live_score": "0-0",
-   "minute": "8'"
+   "live_score": "1-0",
+   "minute": "16'"
   },
   {
    "league": "League One",
@@ -3065,7 +3085,7 @@
    "kickoff": "2026-12-12T15:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "9'"
+   "minute": "17'"
   },
   {
    "league": "League One",
@@ -3084,8 +3104,8 @@
    "day": "2026-12-12",
    "kickoff": "2026-12-12T15:00Z",
    "prio": 9,
-   "live_score": "0-0",
-   "minute": "9'"
+   "live_score": "1-0",
+   "minute": "17'"
   },
   {
    "league": "League One",
@@ -3105,7 +3125,7 @@
    "kickoff": "2026-12-12T15:00Z",
    "prio": 9,
    "live_score": "0-1",
-   "minute": "8'"
+   "minute": "17'"
   },
   {
    "league": "League One",
@@ -3125,7 +3145,7 @@
    "kickoff": "2026-12-12T15:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "8'"
+   "minute": "16'"
   },
   {
    "league": "League One",
@@ -3145,7 +3165,7 @@
    "kickoff": "2026-12-12T15:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "8'"
+   "minute": "16'"
   },
   {
    "league": "League One",
@@ -3165,7 +3185,7 @@
    "kickoff": "2026-12-12T15:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "8'"
+   "minute": "17'"
   },
   {
    "league": "League One",
@@ -3185,7 +3205,7 @@
    "kickoff": "2026-12-12T15:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "8'"
+   "minute": "17'"
   },
   {
    "league": "League One",
@@ -3205,7 +3225,7 @@
    "kickoff": "2026-12-12T15:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "8'"
+   "minute": "17'"
   },
   {
    "league": "League Two",
@@ -3225,7 +3245,7 @@
    "kickoff": "2026-12-12T15:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "8'"
+   "minute": "17'"
   },
   {
    "league": "League Two",
@@ -3244,8 +3264,8 @@
    "day": "2026-12-12",
    "kickoff": "2026-12-12T15:00Z",
    "prio": 9,
-   "live_score": "0-0",
-   "minute": "8'"
+   "live_score": "0-1",
+   "minute": "16'"
   },
   {
    "league": "League Two",
@@ -3264,8 +3284,8 @@
    "day": "2026-12-12",
    "kickoff": "2026-12-12T15:00Z",
    "prio": 9,
-   "live_score": "0-0",
-   "minute": "8'"
+   "live_score": "1-0",
+   "minute": "17'"
   },
   {
    "league": "League Two",
@@ -3285,7 +3305,7 @@
    "kickoff": "2026-12-12T15:00Z",
    "prio": 9,
    "live_score": "0-1",
-   "minute": "8'"
+   "minute": "16'"
   },
   {
    "league": "League Two",
@@ -3305,7 +3325,7 @@
    "kickoff": "2026-12-12T15:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "8'"
+   "minute": "16'"
   },
   {
    "league": "League Two",
@@ -3325,7 +3345,7 @@
    "kickoff": "2026-12-12T15:00Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "8'"
+   "minute": "17'"
   },
   {
    "league": "League Two",
@@ -3345,7 +3365,7 @@
    "kickoff": "2026-12-12T15:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "9'"
+   "minute": "17'"
   },
   {
    "league": "League Two",
@@ -3365,7 +3385,7 @@
    "kickoff": "2026-12-12T15:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "9'"
+   "minute": "17'"
   },
   {
    "league": "League Two",
@@ -3385,7 +3405,7 @@
    "kickoff": "2026-12-12T15:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "8'"
+   "minute": "17'"
   },
   {
    "league": "League Two",
@@ -3405,7 +3425,27 @@
    "kickoff": "2026-12-12T15:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "9'"
+   "minute": "17'"
+  },
+  {
+   "league": "La Liga 2",
+   "home": "Cádiz",
+   "away": "CD Sabadell",
+   "status": "live",
+   "conf": 75,
+   "victoire": "Serré : Nul ou Cádiz",
+   "score_exact": "1-0 (15%) · 0-0 (11%)",
+   "double_chance": "1X 75%",
+   "corner": "N/D",
+   "over": "Under 2.5 63%",
+   "btts": "BTTS NON 58%",
+   "analyse": "2026-12-12 | Buts attendus Cádiz 1.3 - CD Sabadell 0.9 | 1/N/2 : 47/28/25% | base sur 15 et 15 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Cádiz : 20e/22 (12 pts en 15 m.) | enjeu fort (proche d'une zone cle) | repos 5 j | prochains : Sporting Gijón (Coupe du Roi, 5 j), FC Andorra (La Liga 2, 8 j)  ||  CD Sabadell : 13e/22 (19 pts en 15 m.) | repos 7 j | prochains : Las Palmas (La Liga 2, 7 j)",
+   "day": "2026-12-12",
+   "kickoff": "2026-12-12T15:15Z",
+   "prio": 9,
+   "live_score": "0-0",
+   "minute": "1'"
   },
   {
    "league": "Serie B",
@@ -3425,7 +3465,7 @@
    "kickoff": "2026-12-12T14:00Z",
    "prio": 9,
    "live_score": "1-1",
-   "minute": "HT"
+   "minute": "52'"
   },
   {
    "league": "Serie B",
@@ -3445,7 +3485,7 @@
    "kickoff": "2026-12-12T14:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "50'"
+   "minute": "59'"
   },
   {
    "league": "Serie B",
@@ -3465,7 +3505,7 @@
    "kickoff": "2026-12-12T14:00Z",
    "prio": 9,
    "live_score": "1-1",
-   "minute": "50'"
+   "minute": "58'"
   },
   {
    "league": "Pro League",
@@ -3485,7 +3525,7 @@
    "kickoff": "2026-12-12T15:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "7'"
+   "minute": "15'"
   },
   {
    "league": "Scottish Premiership",
@@ -3505,7 +3545,7 @@
    "kickoff": "2026-12-12T15:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "8'"
+   "minute": "16'"
   },
   {
    "league": "Scottish Premiership",
@@ -3525,7 +3565,7 @@
    "kickoff": "2026-12-12T15:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "7'"
+   "minute": "15'"
   },
   {
    "league": "Scottish Premiership",
@@ -3545,7 +3585,7 @@
    "kickoff": "2026-12-12T15:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "8'"
+   "minute": "17'"
   },
   {
    "league": "Super League (GRE)",
@@ -3564,8 +3604,8 @@
    "day": "2026-12-12",
    "kickoff": "2026-12-12T15:00Z",
    "prio": 9,
-   "live_score": "0-0",
-   "minute": "8'"
+   "live_score": "1-0",
+   "minute": "16'"
   },
   {
    "league": "Indian Super League",
@@ -3585,7 +3625,7 @@
    "kickoff": "2026-12-12T14:00Z",
    "prio": 9,
    "live_score": "0-1",
-   "minute": "49'"
+   "minute": "57'"
   },
   {
    "league": "Scottish Championship",
@@ -3605,7 +3645,7 @@
    "kickoff": "2026-12-12T15:00Z",
    "prio": 10,
    "live_score": "1-0",
-   "minute": "9'"
+   "minute": "18'"
   },
   {
    "league": "Scottish Championship",
@@ -3624,8 +3664,8 @@
    "day": "2026-12-12",
    "kickoff": "2026-12-12T15:00Z",
    "prio": 10,
-   "live_score": "0-0",
-   "minute": "7'"
+   "live_score": "1-0",
+   "minute": "15'"
   },
   {
    "league": "Scottish Championship",
@@ -3645,7 +3685,7 @@
    "kickoff": "2026-12-12T15:00Z",
    "prio": 10,
    "live_score": "0-0",
-   "minute": "6'"
+   "minute": "14'"
   },
   {
    "league": "Scottish Championship",
@@ -3665,7 +3705,7 @@
    "kickoff": "2026-12-12T15:00Z",
    "prio": 10,
    "live_score": "0-0",
-   "minute": "7'"
+   "minute": "16'"
   },
   {
    "league": "Liga F (F)",
@@ -3685,25 +3725,7 @@
    "kickoff": "2026-12-12T14:30Z",
    "prio": 11,
    "live_score": "1-1",
-   "minute": "39'"
-  },
-  {
-   "league": "La Liga",
-   "home": "Villarreal",
-   "away": "Rayo Vallecano",
-   "status": "today",
-   "conf": 52,
-   "victoire": "Victoire Villarreal",
-   "score_exact": "2-1 (9%) · 3-1 (6%)",
-   "double_chance": "12 77%",
-   "corner": "N/D",
-   "over": "Over 2.5 59%",
-   "btts": "BTTS OUI 58%",
-   "analyse": "2026-12-12 | Buts attendus Villarreal 2.0 - Rayo Vallecano 1.1 | 1/N/2 : 52/23/25% | base sur 12 et 13 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (8 confrontations) : Villarreal 3V · 2N · Rayo Vallecano 3V (scores : 1-1 x2, 0-1, 1-2)  ||  Villarreal : 8e/20 (19 pts en 12 m.) | repos 4 j | prochains : Antequera CF (Coupe du Roi, 3 j), Osasuna (La Liga, 7 j)  ||  Rayo Vallecano : 9e/20 (17 pts en 13 m.) | repos 3 j | prochains : Málaga (La Liga, 8 j)",
-   "day": "2026-12-12",
-   "kickoff": "2026-12-12T15:15Z",
-   "prio": 3
+   "minute": "45'+2'"
   },
   {
    "league": "Ligue 1",
@@ -3902,24 +3924,6 @@
    "day": "2026-12-12",
    "kickoff": "2026-12-12T20:00Z",
    "prio": 3
-  },
-  {
-   "league": "La Liga 2",
-   "home": "Cádiz",
-   "away": "CD Sabadell",
-   "status": "today",
-   "conf": 75,
-   "victoire": "Serré : Nul ou Cádiz",
-   "score_exact": "1-0 (15%) · 0-0 (11%)",
-   "double_chance": "1X 75%",
-   "corner": "N/D",
-   "over": "Under 2.5 63%",
-   "btts": "BTTS NON 58%",
-   "analyse": "2026-12-12 | Buts attendus Cádiz 1.3 - CD Sabadell 0.9 | 1/N/2 : 47/28/25% | base sur 15 et 15 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Cádiz : 20e/22 (12 pts en 15 m.) | enjeu fort (proche d'une zone cle) | repos 5 j | prochains : Sporting Gijón (Coupe du Roi, 5 j), FC Andorra (La Liga 2, 8 j)  ||  CD Sabadell : 13e/22 (19 pts en 15 m.) | repos 7 j | prochains : Las Palmas (La Liga 2, 7 j)",
-   "day": "2026-12-12",
-   "kickoff": "2026-12-12T15:15Z",
-   "prio": 9
   },
   {
    "league": "Eredivisie",
@@ -4405,6 +4409,42 @@
    "contexte": "Toulouse (F) : repos 22 j | prochains : Le Havre AC (F) (Première Ligue féminine (F), 7 j)  ||  Paris Saint-Germain (F) : repos 21 j | prochains : Strasbourg (F) (Première Ligue féminine (F), 7 j)",
    "day": "2026-12-12",
    "kickoff": "2026-12-12T17:00Z",
+   "prio": 11
+  },
+  {
+   "league": "Liga F (F)",
+   "home": "Alavés (F)",
+   "away": "Real Madrid (F)",
+   "status": "today",
+   "conf": 62,
+   "victoire": "Victoire Real Madrid (F)",
+   "score_exact": "1-2 (9%) · 1-3 (7%)",
+   "double_chance": "12 82%",
+   "corner": "N/D",
+   "over": "Over 2.5 73%",
+   "btts": "BTTS OUI 67%",
+   "analyse": "2026-12-12 | Buts attendus Alavés (F) 1.3 - Real Madrid (F) 2.5 | 1/N/2 : 19/18/62% | base sur 12 et 13 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (2 confrontations) : Alavés (F) 0V · 0N · Real Madrid (F) 2V (scores : 1-7, 1-3) - trop peu pour influer  ||  Alavés (F) : repos 4 j | prochains : Tenerife (F) (Liga F (F), 4 j)  ||  Real Madrid (F) : repos 4 j",
+   "day": "2026-12-12",
+   "kickoff": "2026-12-12T19:30Z",
+   "prio": 11
+  },
+  {
+   "league": "Première Ligue féminine (F)",
+   "home": "Nantes (F)",
+   "away": "OL Lyonnes (F)",
+   "status": "today",
+   "conf": 77,
+   "victoire": "Victoire OL Lyonnes (F)",
+   "score_exact": "1-3 (8%) · 1-2 (8%)",
+   "double_chance": "X2 91%",
+   "corner": "N/D",
+   "over": "Over 2.5 79%",
+   "btts": "BTTS OUI 65%",
+   "analyse": "2026-12-12 | Buts attendus Nantes (F) 1.1 - OL Lyonnes (F) 3.1 | 1/N/2 : 9/15/77% | base sur 10 et 10 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (5 confrontations) : Nantes (F) 0V · 1N · OL Lyonnes (F) 4V (scores : 1-5, 0-2, 1-6)  ||  Nantes (F) : repos 21 j | prochains : Saint-Malo (F) (Première Ligue féminine (F), 7 j)  ||  OL Lyonnes (F) : repos 20 j | prochains : FC Fleury 91 (F) (Première Ligue féminine (F), 7 j)",
+   "day": "2026-12-12",
+   "kickoff": "2026-12-12T20:00Z",
    "prio": 11
   },
   {
