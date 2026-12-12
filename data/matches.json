@@ -1,31 +1,31 @@
 {
- "date": "2026-12-12 16:15 UTC",
+ "date": "2026-12-12 16:23 UTC",
  "version": "V17",
- "ts": "2026-12-12T16:15:15.156323+00:00",
+ "ts": "2026-12-12T16:23:33.199210+00:00",
  "stats": {
-  "n": 727,
-  "n_avant": 313,
-  "dc": 76,
+  "n": 729,
+  "n_avant": 315,
+  "dc": 75,
   "over": 57,
   "btts": 56,
   "score": 18,
   "1x2": 54,
   "n_fav": 343,
   "serre": 74,
-  "n_serre": 384,
+  "n_serre": 386,
   "base_dom": 46,
   "n_euro": 27,
   "dc_euro": 70,
-  "n_ctx": 199,
-  "brier_ctx": 0.623,
-  "brier_base": 0.623,
-  "n_h2h": 176,
-  "brier_h2h": 0.617,
-  "brier_noh2h": 0.62
+  "n_ctx": 201,
+  "brier_ctx": 0.626,
+  "brier_base": 0.625,
+  "n_h2h": 178,
+  "brier_h2h": 0.62,
+  "brier_noh2h": 0.622
  },
  "diag": [
   "Compétitions suivies : 91 dont 15 découvertes automatiquement",
-  "Matchs trouvés aujourd'hui par compétition : eng.4 10, eng.3 9, eng.2 7, ger.1 5, fra.1 5, fra.w.1 5, eng.1 4, bel.1 4, sco.2 4, esp.1 3, esp.2 3, ned.1 3",
+  "Matchs trouvés aujourd'hui par compétition : eng.4 10, eng.3 9, eng.2 7, fra.1 5, fra.w.1 5, eng.1 4, ger.1 4, bel.1 4, sco.2 4, esp.1 3, esp.2 3, ned.1 3",
   "Matchs ignorés car illisibles : 0",
   "Matchs sans données masqués (remplacés par d'autres) : 33",
   "Matchs africains affichés (à venir / live) : 0",
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:740~e:401882773\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 4 s"
+  "Durée du run : 3 s"
  ],
  "tickets": [
   {
@@ -89,8 +89,8 @@
        "pick": "Double chance X2 (nul ou RB Leipzig)",
        "code": "X2",
        "p": 73,
-       "ok": null,
-       "score": null
+       "ok": false,
+       "score": "4-1"
       },
       {
        "id": "401885026",
@@ -2745,7 +2745,7 @@
    "kickoff": "2026-12-12T15:00Z",
    "prio": 3,
    "live_score": "0-2",
-   "minute": "53'"
+   "minute": "62'"
   },
   {
    "league": "Premier League",
@@ -2765,7 +2765,7 @@
    "kickoff": "2026-12-12T15:00Z",
    "prio": 3,
    "live_score": "0-3",
-   "minute": "57'"
+   "minute": "66'"
   },
   {
    "league": "Premier League",
@@ -2785,7 +2785,7 @@
    "kickoff": "2026-12-12T15:00Z",
    "prio": 3,
    "live_score": "0-0",
-   "minute": "56'"
+   "minute": "64'"
   },
   {
    "league": "La Liga",
@@ -2805,7 +2805,7 @@
    "kickoff": "2026-12-12T15:15Z",
    "prio": 3,
    "live_score": "1-0",
-   "minute": "HT"
+   "minute": "51'"
   },
   {
    "league": "Bundesliga",
@@ -2825,27 +2825,7 @@
    "kickoff": "2026-12-12T14:30Z",
    "prio": 3,
    "live_score": "4-2",
-   "minute": "84'"
-  },
-  {
-   "league": "Bundesliga",
-   "home": "FC Cologne",
-   "away": "RB Leipzig",
-   "status": "live",
-   "conf": 75,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "1-2 (10%) · 2-1 (6%)",
-   "double_chance": "12 75%",
-   "corner": "N/D",
-   "over": "Over 2.5 63%",
-   "btts": "BTTS OUI 66%",
-   "analyse": "2026-12-12 | Buts attendus FC Cologne 1.6 - RB Leipzig 1.7 | 1/N/2 : 27/25/48% | base sur 12 et 12 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (6 confrontations) : FC Cologne 0V · 2N · RB Leipzig 4V (scores : 2-2, 0-0, 0-6)  ||  FC Cologne : 13e/18 (13 pts en 12 m.) | repos 7 j | prochains : Mainz (Bundesliga, 7 j)  ||  RB Leipzig : 5e/18 (22 pts en 12 m.) | repos 4 j | prochains : Borussia Dortmund (Bundesliga, 7 j)",
-   "day": "2026-12-12",
-   "kickoff": "2026-12-12T14:30Z",
-   "prio": 3,
-   "live_score": "4-1",
-   "minute": "86'"
+   "minute": "90'+3'"
   },
   {
    "league": "Bundesliga",
@@ -2865,7 +2845,7 @@
    "kickoff": "2026-12-12T14:30Z",
    "prio": 3,
    "live_score": "1-4",
-   "minute": "82'"
+   "minute": "90'"
   },
   {
    "league": "Bundesliga",
@@ -2885,7 +2865,27 @@
    "kickoff": "2026-12-12T14:30Z",
    "prio": 3,
    "live_score": "2-1",
-   "minute": "85'"
+   "minute": "90'+4'"
+  },
+  {
+   "league": "Ligue 1",
+   "home": "Paris Saint-Germain",
+   "away": "Paris FC",
+   "status": "live",
+   "conf": 52,
+   "victoire": "Victoire Paris Saint-Germain",
+   "score_exact": "1-0 (12%) · 2-0 (10%)",
+   "double_chance": "1X 77%",
+   "corner": "N/D",
+   "over": "Under 2.5 52%",
+   "btts": "BTTS NON 50%",
+   "analyse": "2026-12-12 | Buts attendus Paris Saint-Germain 1.6 - Paris FC 1.0 | 1/N/2 : 52/25/23% | base sur 11 et 12 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (2 confrontations) : Paris Saint-Germain 1V · 0N · Paris FC 1V (scores : 2-1, 1-2) - trop peu pour influer  ||  Paris Saint-Germain : 1e/18 (30 pts en 11 m.) | repos 4 j | prochains : Saint-Pierre Milizac (Coupe de France, 7 j)  ||  Paris FC : 2e/18 (23 pts en 12 m.) | repos 7 j | prochains : Sochaux (Coupe de France, 8 j)",
+   "day": "2026-12-12",
+   "kickoff": "2026-12-12T16:15Z",
+   "prio": 3,
+   "live_score": "0-0",
+   "minute": "8'"
   },
   {
    "league": "Championship",
@@ -2905,7 +2905,7 @@
    "kickoff": "2026-12-12T15:00Z",
    "prio": 9,
    "live_score": "0-1",
-   "minute": "57'"
+   "minute": "65'"
   },
   {
    "league": "Championship",
@@ -2925,7 +2925,7 @@
    "kickoff": "2026-12-12T15:00Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "58'"
+   "minute": "66'"
   },
   {
    "league": "Championship",
@@ -2945,7 +2945,7 @@
    "kickoff": "2026-12-12T15:00Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "58'"
+   "minute": "67'"
   },
   {
    "league": "Championship",
@@ -2965,7 +2965,7 @@
    "kickoff": "2026-12-12T15:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "58'"
+   "minute": "67'"
   },
   {
    "league": "Championship",
@@ -2985,7 +2985,7 @@
    "kickoff": "2026-12-12T15:00Z",
    "prio": 9,
    "live_score": "3-0",
-   "minute": "56'"
+   "minute": "65'"
   },
   {
    "league": "Championship",
@@ -3005,7 +3005,7 @@
    "kickoff": "2026-12-12T15:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "56'"
+   "minute": "65'"
   },
   {
    "league": "Championship",
@@ -3024,8 +3024,8 @@
    "day": "2026-12-12",
    "kickoff": "2026-12-12T15:00Z",
    "prio": 9,
-   "live_score": "1-0",
-   "minute": "57'"
+   "live_score": "1-1",
+   "minute": "66'"
   },
   {
    "league": "League One",
@@ -3044,8 +3044,8 @@
    "day": "2026-12-12",
    "kickoff": "2026-12-12T15:00Z",
    "prio": 9,
-   "live_score": "2-0",
-   "minute": "58'"
+   "live_score": "2-1",
+   "minute": "66'"
   },
   {
    "league": "League One",
@@ -3065,7 +3065,7 @@
    "kickoff": "2026-12-12T15:00Z",
    "prio": 9,
    "live_score": "1-1",
-   "minute": "51'"
+   "minute": "60'"
   },
   {
    "league": "League One",
@@ -3085,7 +3085,7 @@
    "kickoff": "2026-12-12T15:00Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "59'"
+   "minute": "67'"
   },
   {
    "league": "League One",
@@ -3105,7 +3105,7 @@
    "kickoff": "2026-12-12T15:00Z",
    "prio": 9,
    "live_score": "1-3",
-   "minute": "53'"
+   "minute": "62'"
   },
   {
    "league": "League One",
@@ -3125,7 +3125,7 @@
    "kickoff": "2026-12-12T15:00Z",
    "prio": 9,
    "live_score": "0-1",
-   "minute": "58'"
+   "minute": "67'"
   },
   {
    "league": "League One",
@@ -3145,7 +3145,7 @@
    "kickoff": "2026-12-12T15:00Z",
    "prio": 9,
    "live_score": "3-1",
-   "minute": "57'"
+   "minute": "65'"
   },
   {
    "league": "League One",
@@ -3165,7 +3165,7 @@
    "kickoff": "2026-12-12T15:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "58'"
+   "minute": "67'"
   },
   {
    "league": "League One",
@@ -3184,8 +3184,8 @@
    "day": "2026-12-12",
    "kickoff": "2026-12-12T15:00Z",
    "prio": 9,
-   "live_score": "1-0",
-   "minute": "56'"
+   "live_score": "2-0",
+   "minute": "65'"
   },
   {
    "league": "League One",
@@ -3205,7 +3205,7 @@
    "kickoff": "2026-12-12T15:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "54'"
+   "minute": "62'"
   },
   {
    "league": "League Two",
@@ -3225,7 +3225,7 @@
    "kickoff": "2026-12-12T15:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "58'"
+   "minute": "67'"
   },
   {
    "league": "League Two",
@@ -3244,8 +3244,8 @@
    "day": "2026-12-12",
    "kickoff": "2026-12-12T15:00Z",
    "prio": 9,
-   "live_score": "0-1",
-   "minute": "57'"
+   "live_score": "0-2",
+   "minute": "65'"
   },
   {
    "league": "League Two",
@@ -3265,7 +3265,7 @@
    "kickoff": "2026-12-12T15:00Z",
    "prio": 9,
    "live_score": "2-1",
-   "minute": "58'"
+   "minute": "66'"
   },
   {
    "league": "League Two",
@@ -3285,7 +3285,7 @@
    "kickoff": "2026-12-12T15:00Z",
    "prio": 9,
    "live_score": "1-1",
-   "minute": "57'"
+   "minute": "65'"
   },
   {
    "league": "League Two",
@@ -3304,8 +3304,8 @@
    "day": "2026-12-12",
    "kickoff": "2026-12-12T15:00Z",
    "prio": 9,
-   "live_score": "3-0",
-   "minute": "57'"
+   "live_score": "3-1",
+   "minute": "65'"
   },
   {
    "league": "League Two",
@@ -3325,7 +3325,7 @@
    "kickoff": "2026-12-12T15:00Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "57'"
+   "minute": "65'"
   },
   {
    "league": "League Two",
@@ -3344,8 +3344,8 @@
    "day": "2026-12-12",
    "kickoff": "2026-12-12T15:00Z",
    "prio": 9,
-   "live_score": "1-0",
-   "minute": "56'"
+   "live_score": "2-0",
+   "minute": "64'"
   },
   {
    "league": "League Two",
@@ -3365,7 +3365,7 @@
    "kickoff": "2026-12-12T15:00Z",
    "prio": 9,
    "live_score": "0-1",
-   "minute": "58'"
+   "minute": "67'"
   },
   {
    "league": "League Two",
@@ -3385,7 +3385,7 @@
    "kickoff": "2026-12-12T15:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "55'"
+   "minute": "63'"
   },
   {
    "league": "League Two",
@@ -3405,7 +3405,7 @@
    "kickoff": "2026-12-12T15:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "57'"
+   "minute": "66'"
   },
   {
    "league": "La Liga 2",
@@ -3425,7 +3425,27 @@
    "kickoff": "2026-12-12T15:15Z",
    "prio": 9,
    "live_score": "2-0",
-   "minute": "HT"
+   "minute": "50'"
+  },
+  {
+   "league": "Serie B",
+   "home": "Cesena",
+   "away": "Palermo",
+   "status": "live",
+   "conf": 73,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "1-2 (8%) · 2-1 (7%)",
+   "double_chance": "12 73%",
+   "corner": "N/D",
+   "over": "Over 2.5 65%",
+   "btts": "BTTS OUI 68%",
+   "analyse": "2026-12-12 | Buts attendus Cesena 1.6 - Palermo 1.8 | 1/N/2 : 32/27/41% | base sur 15 et 15 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (4 confrontations) : Cesena 1V · 2N · Palermo 1V (scores : 0-0, 2-1, 1-1)  ||  Cesena : 11e/20 (21 pts en 15 m.) | repos 3 j | prochains : Padova (Serie B, 7 j)  ||  Palermo : 1e/20 (32 pts en 15 m.) | repos 3 j | prochains : Bologna (Coupe d'Italie, 3 j), Virtus Entella (Serie B, 8 j)",
+   "day": "2026-12-12",
+   "kickoff": "2026-12-12T16:15Z",
+   "prio": 9,
+   "live_score": "0-0",
+   "minute": "7'"
   },
   {
    "league": "Eredivisie",
@@ -3445,7 +3465,7 @@
    "kickoff": "2026-12-12T15:30Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "42'"
+   "minute": "HT"
   },
   {
    "league": "Liga Portugal",
@@ -3465,7 +3485,7 @@
    "kickoff": "2026-12-12T15:30Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "43'"
+   "minute": "HT"
   },
   {
    "league": "Pro League",
@@ -3485,7 +3505,7 @@
    "kickoff": "2026-12-12T15:00Z",
    "prio": 9,
    "live_score": "1-1",
-   "minute": "54'"
+   "minute": "63'"
   },
   {
    "league": "Super Lig",
@@ -3504,8 +3524,8 @@
    "day": "2026-12-12",
    "kickoff": "2026-12-12T16:00Z",
    "prio": 9,
-   "live_score": "0-0",
-   "minute": "14'"
+   "live_score": "0-1",
+   "minute": "23'"
   },
   {
    "league": "Scottish Premiership",
@@ -3525,7 +3545,7 @@
    "kickoff": "2026-12-12T15:00Z",
    "prio": 9,
    "live_score": "0-2",
-   "minute": "58'"
+   "minute": "67'"
   },
   {
    "league": "Scottish Premiership",
@@ -3545,7 +3565,7 @@
    "kickoff": "2026-12-12T15:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "54'"
+   "minute": "62'"
   },
   {
    "league": "Scottish Premiership",
@@ -3565,7 +3585,7 @@
    "kickoff": "2026-12-12T15:00Z",
    "prio": 9,
    "live_score": "1-1",
-   "minute": "57'"
+   "minute": "66'"
   },
   {
    "league": "Super League (GRE)",
@@ -3585,7 +3605,7 @@
    "kickoff": "2026-12-12T15:00Z",
    "prio": 9,
    "live_score": "2-0",
-   "minute": "58'"
+   "minute": "66'"
   },
   {
    "league": "Super League (GRE)",
@@ -3605,7 +3625,7 @@
    "kickoff": "2026-12-12T15:30Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "44'"
+   "minute": "HT"
   },
   {
    "league": "Bundesliga (AUT)",
@@ -3625,7 +3645,7 @@
    "kickoff": "2026-12-12T16:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "15'"
+   "minute": "23'"
   },
   {
    "league": "Scottish Championship",
@@ -3645,7 +3665,7 @@
    "kickoff": "2026-12-12T15:00Z",
    "prio": 10,
    "live_score": "2-0",
-   "minute": "60'"
+   "minute": "68'"
   },
   {
    "league": "Scottish Championship",
@@ -3665,7 +3685,7 @@
    "kickoff": "2026-12-12T15:00Z",
    "prio": 10,
    "live_score": "4-0",
-   "minute": "57'"
+   "minute": "65'"
   },
   {
    "league": "Scottish Championship",
@@ -3685,7 +3705,7 @@
    "kickoff": "2026-12-12T15:00Z",
    "prio": 10,
    "live_score": "1-0",
-   "minute": "54'"
+   "minute": "63'"
   },
   {
    "league": "Scottish Championship",
@@ -3704,28 +3724,8 @@
    "day": "2026-12-12",
    "kickoff": "2026-12-12T15:00Z",
    "prio": 10,
-   "live_score": "1-1",
-   "minute": "58'"
-  },
-  {
-   "league": "Liga F (F)",
-   "home": "Madrid CFF (F)",
-   "away": "FC Badalona (F)",
-   "status": "live",
-   "conf": 82,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "1-2 (8%) · 2-1 (7%)",
-   "double_chance": "12 82%",
-   "corner": "N/D",
-   "over": "Over 2.5 77%",
-   "btts": "BTTS OUI 74%",
-   "analyse": "2026-12-12 | Buts attendus Madrid CFF (F) 2.2 - FC Badalona (F) 1.8 | 1/N/2 : 43/18/38% | base sur 13 et 13 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (8 confrontations) : Madrid CFF (F) 3V · 1N · FC Badalona (F) 4V (scores : 0-1 x3, 3-1, 2-2)  ||  Madrid CFF (F) : repos 4 j  ||  FC Badalona (F) : repos 4 j",
-   "day": "2026-12-12",
-   "kickoff": "2026-12-12T14:30Z",
-   "prio": 11,
-   "live_score": "1-1",
-   "minute": "87'"
+   "live_score": "1-2",
+   "minute": "67'"
   },
   {
    "league": "Liga F (F)",
@@ -3745,7 +3745,7 @@
    "kickoff": "2026-12-12T15:30Z",
    "prio": 11,
    "live_score": "1-1",
-   "minute": "45'"
+   "minute": "HT"
   },
   {
    "league": "Saudi Pro League",
@@ -3765,7 +3765,7 @@
    "kickoff": "2026-12-12T16:00Z",
    "prio": 13,
    "live_score": "0-0",
-   "minute": "15'"
+   "minute": "23'"
   },
   {
    "league": "Dutch KNVB Beker Vrouwen",
@@ -3805,25 +3805,7 @@
    "kickoff": "2026-12-12T15:30Z",
    "prio": 13,
    "live_score": "1-0",
-   "minute": "42'"
-  },
-  {
-   "league": "Ligue 1",
-   "home": "Paris Saint-Germain",
-   "away": "Paris FC",
-   "status": "today",
-   "conf": 52,
-   "victoire": "Victoire Paris Saint-Germain",
-   "score_exact": "1-0 (12%) · 2-0 (10%)",
-   "double_chance": "1X 77%",
-   "corner": "N/D",
-   "over": "Under 2.5 52%",
-   "btts": "BTTS NON 50%",
-   "analyse": "2026-12-12 | Buts attendus Paris Saint-Germain 1.6 - Paris FC 1.0 | 1/N/2 : 52/25/23% | base sur 11 et 12 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (2 confrontations) : Paris Saint-Germain 1V · 0N · Paris FC 1V (scores : 2-1, 1-2) - trop peu pour influer  ||  Paris Saint-Germain : 1e/18 (30 pts en 11 m.) | repos 4 j | prochains : Saint-Pierre Milizac (Coupe de France, 7 j)  ||  Paris FC : 2e/18 (23 pts en 12 m.) | repos 7 j | prochains : Sochaux (Coupe de France, 8 j)",
-   "day": "2026-12-12",
-   "kickoff": "2026-12-12T16:15Z",
-   "prio": 3
+   "minute": "HT"
   },
   {
    "league": "Serie A",
@@ -4004,24 +3986,6 @@
    "day": "2026-12-12",
    "kickoff": "2026-12-12T20:00Z",
    "prio": 3
-  },
-  {
-   "league": "Serie B",
-   "home": "Cesena",
-   "away": "Palermo",
-   "status": "today",
-   "conf": 73,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "1-2 (8%) · 2-1 (7%)",
-   "double_chance": "12 73%",
-   "corner": "N/D",
-   "over": "Over 2.5 65%",
-   "btts": "BTTS OUI 68%",
-   "analyse": "2026-12-12 | Buts attendus Cesena 1.6 - Palermo 1.8 | 1/N/2 : 32/27/41% | base sur 15 et 15 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (4 confrontations) : Cesena 1V · 2N · Palermo 1V (scores : 0-0, 2-1, 1-1)  ||  Cesena : 11e/20 (21 pts en 15 m.) | repos 3 j | prochains : Padova (Serie B, 7 j)  ||  Palermo : 1e/20 (32 pts en 15 m.) | repos 3 j | prochains : Bologna (Coupe d'Italie, 3 j), Virtus Entella (Serie B, 8 j)",
-   "day": "2026-12-12",
-   "kickoff": "2026-12-12T16:15Z",
-   "prio": 9
   },
   {
    "league": "Super League (GRE)",
@@ -4526,6 +4490,82 @@
    "day": "2026-12-12",
    "kickoff": "2026-12-12T21:30Z",
    "prio": 12
+  },
+  {
+   "league": "FIFA Intercontinental Cup",
+   "home": "Palmeiras",
+   "away": "Mamelodi Sundowns",
+   "status": "today",
+   "conf": 54,
+   "victoire": "Victoire Mamelodi Sundowns",
+   "score_exact": "1-2 (8%) · 1-3 (6%)",
+   "double_chance": "12 81%",
+   "corner": "N/D",
+   "over": "Over 2.5 81%",
+   "btts": "BTTS OUI 77%",
+   "analyse": "2026-12-12 | Buts attendus Palmeiras 1.8 - Mamelodi Sundowns 2.5 | 1/N/2 : 27/19/54% | base sur 5 et 2 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Palmeiras : repos 10 j  ||  Mamelodi Sundowns : repos 7 j | prochains : Sekhukhune United FC (South African Premiership, 3 j), Stellenbosch (South African Premiership, 8 j)",
+   "day": "2026-12-12",
+   "kickoff": "2026-12-12T17:00Z",
+   "prio": 13
+  },
+  {
+   "league": "Matchs amicaux internationaux",
+   "home": "United States",
+   "away": "Jamaica",
+   "status": "today",
+   "conf": 70,
+   "victoire": "Victoire United States",
+   "score_exact": "2-1 (10%) · 3-1 (8%)",
+   "double_chance": "1X 87%",
+   "corner": "N/D",
+   "over": "Over 2.5 63%",
+   "btts": "BTTS OUI 54%",
+   "analyse": "2026-12-13 | Buts attendus United States 2.3 - Jamaica 0.9 | 1/N/2 : 70/18/13% | base sur 6 et 6 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "United States : repos 26 j  ||  Jamaica : repos 26 j",
+   "day": "2026-12-13",
+   "kickoff": "2026-12-13T20:30Z",
+   "prio": 2
+  },
+  {
+   "league": "Bundesliga",
+   "home": "FC Cologne",
+   "away": "RB Leipzig",
+   "status": "finished",
+   "conf": 75,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "1-2 (10%) · 2-1 (6%)",
+   "double_chance": "12 75%",
+   "corner": "N/D",
+   "over": "Over 2.5 63%",
+   "btts": "BTTS OUI 66%",
+   "analyse": "Resultat 4-1 | 1X2 OK | DC OK | O/U OK | BTTS OK | Score RATE | pronostic fige avant match",
+   "contexte": "Face-à-face (6 confrontations) : FC Cologne 0V · 2N · RB Leipzig 4V (scores : 2-2, 0-0, 0-6)  ||  FC Cologne : 13e/18 (13 pts en 12 m.) | repos 7 j | prochains : Mainz (Bundesliga, 7 j)  ||  RB Leipzig : 5e/18 (22 pts en 12 m.) | repos 4 j | prochains : Borussia Dortmund (Bundesliga, 7 j)",
+   "day": "2026-12-12",
+   "kickoff": "2026-12-12T14:30Z",
+   "prio": 3,
+   "live_score": "4-1",
+   "minute": "FT"
+  },
+  {
+   "league": "Liga F (F)",
+   "home": "Madrid CFF (F)",
+   "away": "FC Badalona (F)",
+   "status": "finished",
+   "conf": 82,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "1-2 (8%) · 2-1 (7%)",
+   "double_chance": "12 82%",
+   "corner": "N/D",
+   "over": "Over 2.5 77%",
+   "btts": "BTTS OUI 74%",
+   "analyse": "Resultat 1-1 | 1X2 RATE | DC RATE | O/U RATE | BTTS OK | Score RATE | pronostic fige avant match",
+   "contexte": "Face-à-face (8 confrontations) : Madrid CFF (F) 3V · 1N · FC Badalona (F) 4V (scores : 0-1 x3, 3-1, 2-2)  ||  Madrid CFF (F) : repos 4 j  ||  FC Badalona (F) : repos 4 j",
+   "day": "2026-12-12",
+   "kickoff": "2026-12-12T14:30Z",
+   "prio": 11,
+   "live_score": "1-1",
+   "minute": "FT"
   },
   {
    "league": "Serie A",
@@ -5285,46 +5325,6 @@
    "kickoff": "2026-12-11T20:30Z",
    "prio": 12,
    "live_score": "1-1",
-   "minute": "FT"
-  },
-  {
-   "league": "Liga Portugal",
-   "home": "Académico de Viseu",
-   "away": "Arouca",
-   "status": "finished",
-   "conf": 69,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "0-1 (14%) · 1-0 (13%)",
-   "double_chance": "12 69%",
-   "corner": "N/D",
-   "over": "Under 2.5 67%",
-   "btts": "BTTS NON 59%",
-   "analyse": "Resultat 1-1 | 1X2 RATE | DC RATE | O/U OK | BTTS RATE | Score RATE | pronostic fige avant match",
-   "contexte": "Académico de Viseu : 6e/18 (18 pts en 10 m.) | repos 5 j | prochains : Braga (Liga Portugal, 11 j)  ||  Arouca : 8e/18 (15 pts en 10 m.) | repos 6 j | prochains : Casa Pia (Liga Portugal, 8 j)",
-   "day": "2026-12-11",
-   "kickoff": "2026-12-11T20:15Z",
-   "prio": 9,
-   "live_score": "1-1",
-   "minute": "FT"
-  },
-  {
-   "league": "Championship",
-   "home": "Bolton Wanderers",
-   "away": "Wrexham",
-   "status": "finished",
-   "conf": 75,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "2-1 (9%) · 1-2 (8%)",
-   "double_chance": "12 75%",
-   "corner": "N/D",
-   "over": "Over 2.5 56%",
-   "btts": "BTTS OUI 59%",
-   "analyse": "Resultat 1-0 | 1X2 OK | DC OK | O/U RATE | BTTS RATE | Score RATE | pronostic fige avant match",
-   "contexte": "Bolton Wanderers : 15e/24 (23 pts en 18 m.) | repos 3 j | prochains : Watford (Championship, 8 j)  ||  Wrexham : 11e/24 (27 pts en 18 m.) | repos 3 j | prochains : Queens Park Rangers (Championship, 8 j)",
-   "day": "2026-12-11",
-   "kickoff": "2026-12-11T20:00Z",
-   "prio": 9,
-   "live_score": "1-0",
    "minute": "FT"
   }
  ]
