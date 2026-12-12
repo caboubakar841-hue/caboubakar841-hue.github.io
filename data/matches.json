@@ -1,31 +1,31 @@
 {
- "date": "2026-12-12 21:40 UTC",
+ "date": "2026-12-12 21:48 UTC",
  "version": "V17",
- "ts": "2026-12-12T21:40:32.723675+00:00",
+ "ts": "2026-12-12T21:48:48.482347+00:00",
  "stats": {
-  "n": 804,
-  "n_avant": 390,
+  "n": 806,
+  "n_avant": 392,
   "dc": 76,
   "over": 57,
   "btts": 56,
   "score": 18,
   "1x2": 55,
-  "n_fav": 381,
+  "n_fav": 383,
   "serre": 74,
   "n_serre": 423,
   "base_dom": 46,
   "n_euro": 27,
   "dc_euro": 70,
-  "n_ctx": 252,
-  "brier_ctx": 0.621,
-  "brier_base": 0.62,
-  "n_h2h": 215,
-  "brier_h2h": 0.615,
-  "brier_noh2h": 0.616
+  "n_ctx": 253,
+  "brier_ctx": 0.623,
+  "brier_base": 0.621,
+  "n_h2h": 216,
+  "brier_h2h": 0.616,
+  "brier_noh2h": 0.617
  },
  "diag": [
   "Compétitions suivies : 91 dont 15 découvertes automatiquement",
-  "Matchs trouvés aujourd'hui par compétition : fra.1 2, ecu.1 2, esp.1 1, esp.2 1, ned.1 1, por.1 1, usa.1 1, arg.1 1, fra.w.1 1, ven.1 1",
+  "Matchs trouvés aujourd'hui par compétition : ecu.1 2, esp.1 1, esp.2 1, ned.1 1, por.1 1, usa.1 1, arg.1 1, fra.w.1 1, ven.1 1",
   "Matchs ignorés car illisibles : 0",
   "Matchs sans données masqués (remplacés par d'autres) : 32",
   "Matchs africains affichés (à venir / live) : 0",
@@ -2745,47 +2745,7 @@
    "kickoff": "2026-12-12T20:00Z",
    "prio": 3,
    "live_score": "1-1",
-   "minute": "79'"
-  },
-  {
-   "league": "Ligue 1",
-   "home": "Angers",
-   "away": "Strasbourg",
-   "status": "live",
-   "conf": 54,
-   "victoire": "Victoire Strasbourg",
-   "score_exact": "1-2 (9%) · 1-3 (7%)",
-   "double_chance": "X2 78%",
-   "corner": "N/D",
-   "over": "Over 2.5 69%",
-   "btts": "BTTS OUI 68%",
-   "analyse": "2026-12-12 | Buts attendus Angers 1.4 - Strasbourg 2.2 | 1/N/2 : 22/23/54% | base sur 12 et 12 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (6 confrontations) : Angers 1V · 2N · Strasbourg 3V (scores : 1-1 x2, 2-3, 1-2)  ||  Angers : 17e/18 (8 pts en 12 m.) | repos 7 j | prochains : Bayonne (Coupe de France, 6 j)  ||  Strasbourg : 14e/18 (13 pts en 12 m.) | repos 7 j | prochains : Oberlauterbach (Coupe de France, 6 j)",
-   "day": "2026-12-12",
-   "kickoff": "2026-12-12T19:45Z",
-   "prio": 3,
-   "live_score": "1-0",
-   "minute": "90'+3'"
-  },
-  {
-   "league": "Ligue 1",
-   "home": "Brest",
-   "away": "Troyes",
-   "status": "live",
-   "conf": 68,
-   "victoire": "Victoire Brest",
-   "score_exact": "2-1 (10%) · 3-1 (7%)",
-   "double_chance": "1X 86%",
-   "corner": "N/D",
-   "over": "Over 2.5 62%",
-   "btts": "BTTS OUI 54%",
-   "analyse": "2026-12-12 | Buts attendus Brest 2.3 - Troyes 0.9 | 1/N/2 : 68/18/14% | base sur 12 et 12 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (2 confrontations) : Brest 1V · 1N · Troyes 0V (scores : 2-1, 2-2) - trop peu pour influer  ||  Brest : 4e/18 (20 pts en 12 m.) | repos 6 j | prochains : Chateaubriant (Coupe de France, 7 j)  ||  Troyes : 16e/18 (10 pts en 12 m.) | repos 6 j | prochains : St Paul en Jarez (Coupe de France, 7 j)",
-   "day": "2026-12-12",
-   "kickoff": "2026-12-12T19:45Z",
-   "prio": 3,
-   "live_score": "0-0",
-   "minute": "90'+9'"
+   "minute": "87'"
   },
   {
    "league": "La Liga 2",
@@ -2804,8 +2764,8 @@
    "day": "2026-12-12",
    "kickoff": "2026-12-12T20:00Z",
    "prio": 9,
-   "live_score": "0-0",
-   "minute": "80'"
+   "live_score": "0-1",
+   "minute": "88'"
   },
   {
    "league": "Eredivisie",
@@ -2825,7 +2785,7 @@
    "kickoff": "2026-12-12T20:00Z",
    "prio": 9,
    "live_score": "0-2",
-   "minute": "80'"
+   "minute": "88'"
   },
   {
    "league": "Liga Portugal",
@@ -2844,8 +2804,8 @@
    "day": "2026-12-12",
    "kickoff": "2026-12-12T20:30Z",
    "prio": 9,
-   "live_score": "0-0",
-   "minute": "48'"
+   "live_score": "0-1",
+   "minute": "56'"
   },
   {
    "league": "Première Ligue féminine (F)",
@@ -2864,8 +2824,8 @@
    "day": "2026-12-12",
    "kickoff": "2026-12-12T20:00Z",
    "prio": 11,
-   "live_score": "0-3",
-   "minute": "83'"
+   "live_score": "0-5",
+   "minute": "90'+1'"
   },
   {
    "league": "Liga Equateur",
@@ -2885,7 +2845,7 @@
    "kickoff": "2026-12-12T21:30Z",
    "prio": 12,
    "live_score": "0-0",
-   "minute": "10'"
+   "minute": "18'"
   },
   {
    "league": "Liga Equateur",
@@ -2905,7 +2865,7 @@
    "kickoff": "2026-12-12T21:30Z",
    "prio": 12,
    "live_score": "1-0",
-   "minute": "10'"
+   "minute": "18'"
   },
   {
    "league": "Liga Venezuela",
@@ -2925,7 +2885,7 @@
    "kickoff": "2026-12-12T21:30Z",
    "prio": 12,
    "live_score": "0-0",
-   "minute": "8'"
+   "minute": "16'"
   },
   {
    "league": "Liga Argentina",
@@ -3669,6 +3629,46 @@
   },
   {
    "league": "Ligue 1",
+   "home": "Angers",
+   "away": "Strasbourg",
+   "status": "finished",
+   "conf": 54,
+   "victoire": "Victoire Strasbourg",
+   "score_exact": "1-2 (9%) · 1-3 (7%)",
+   "double_chance": "X2 78%",
+   "corner": "N/D",
+   "over": "Over 2.5 69%",
+   "btts": "BTTS OUI 68%",
+   "analyse": "Resultat 1-0 | 1X2 RATE | DC RATE | O/U RATE | BTTS RATE | Score RATE | pronostic fige avant match",
+   "contexte": "Face-à-face (6 confrontations) : Angers 1V · 2N · Strasbourg 3V (scores : 1-1 x2, 2-3, 1-2)  ||  Angers : 17e/18 (8 pts en 12 m.) | repos 7 j | prochains : Bayonne (Coupe de France, 6 j)  ||  Strasbourg : 14e/18 (13 pts en 12 m.) | repos 7 j | prochains : Oberlauterbach (Coupe de France, 6 j)",
+   "day": "2026-12-12",
+   "kickoff": "2026-12-12T19:45Z",
+   "prio": 3,
+   "live_score": "1-0",
+   "minute": "FT"
+  },
+  {
+   "league": "Ligue 1",
+   "home": "Brest",
+   "away": "Troyes",
+   "status": "finished",
+   "conf": 68,
+   "victoire": "Victoire Brest",
+   "score_exact": "2-1 (10%) · 3-1 (7%)",
+   "double_chance": "1X 86%",
+   "corner": "N/D",
+   "over": "Over 2.5 62%",
+   "btts": "BTTS OUI 54%",
+   "analyse": "Resultat 0-1 | 1X2 RATE | DC RATE | O/U RATE | BTTS RATE | Score RATE | pronostic fige avant match",
+   "contexte": "Face-à-face (2 confrontations) : Brest 1V · 1N · Troyes 0V (scores : 2-1, 2-2) - trop peu pour influer  ||  Brest : 4e/18 (20 pts en 12 m.) | repos 6 j | prochains : Chateaubriant (Coupe de France, 7 j)  ||  Troyes : 16e/18 (10 pts en 12 m.) | repos 6 j | prochains : St Paul en Jarez (Coupe de France, 7 j)",
+   "day": "2026-12-12",
+   "kickoff": "2026-12-12T19:45Z",
+   "prio": 3,
+   "live_score": "0-1",
+   "minute": "FT"
+  },
+  {
+   "league": "Ligue 1",
    "home": "Le Havre AC",
    "away": "Le Mans",
    "status": "finished",
@@ -4405,46 +4405,6 @@
    "kickoff": "2026-12-12T15:30Z",
    "prio": 13,
    "live_score": "2-1",
-   "minute": "FT"
-  },
-  {
-   "league": "La Liga",
-   "home": "Villarreal",
-   "away": "Rayo Vallecano",
-   "status": "finished",
-   "conf": 52,
-   "victoire": "Victoire Villarreal",
-   "score_exact": "2-1 (9%) · 3-1 (6%)",
-   "double_chance": "12 77%",
-   "corner": "N/D",
-   "over": "Over 2.5 59%",
-   "btts": "BTTS OUI 58%",
-   "analyse": "Resultat 2-0 | 1X2 OK | DC OK | O/U RATE | BTTS RATE | Score RATE | pronostic fige avant match",
-   "contexte": "Face-à-face (8 confrontations) : Villarreal 3V · 2N · Rayo Vallecano 3V (scores : 1-1 x2, 0-1, 1-2)  ||  Villarreal : 8e/20 (19 pts en 12 m.) | repos 4 j | prochains : Antequera CF (Coupe du Roi, 3 j), Osasuna (La Liga, 7 j)  ||  Rayo Vallecano : 9e/20 (17 pts en 13 m.) | repos 3 j | prochains : Málaga (La Liga, 8 j)",
-   "day": "2026-12-12",
-   "kickoff": "2026-12-12T15:15Z",
-   "prio": 3,
-   "live_score": "2-0",
-   "minute": "FT"
-  },
-  {
-   "league": "La Liga 2",
-   "home": "Cádiz",
-   "away": "CD Sabadell",
-   "status": "finished",
-   "conf": 75,
-   "victoire": "Serré : Nul ou Cádiz",
-   "score_exact": "1-0 (15%) · 0-0 (11%)",
-   "double_chance": "1X 75%",
-   "corner": "N/D",
-   "over": "Under 2.5 63%",
-   "btts": "BTTS NON 58%",
-   "analyse": "Resultat 2-2 | 1X2 OK | DC OK | O/U RATE | BTTS RATE | Score RATE | pronostic fige avant match",
-   "contexte": "Cádiz : 20e/22 (12 pts en 15 m.) | enjeu fort (proche d'une zone cle) | repos 5 j | prochains : Sporting Gijón (Coupe du Roi, 5 j), FC Andorra (La Liga 2, 8 j)  ||  CD Sabadell : 13e/22 (19 pts en 15 m.) | repos 7 j | prochains : Las Palmas (La Liga 2, 7 j)",
-   "day": "2026-12-12",
-   "kickoff": "2026-12-12T15:15Z",
-   "prio": 9,
-   "live_score": "2-2",
    "minute": "FT"
   }
  ]
