@@ -1,31 +1,31 @@
 {
- "date": "2026-12-12 15:58 UTC",
+ "date": "2026-12-12 16:06 UTC",
  "version": "V17",
- "ts": "2026-12-12T15:58:30.098804+00:00",
+ "ts": "2026-12-12T16:06:52.619622+00:00",
  "stats": {
-  "n": 726,
-  "n_avant": 312,
-  "dc": 75,
+  "n": 727,
+  "n_avant": 313,
+  "dc": 76,
   "over": 57,
   "btts": 56,
   "score": 18,
   "1x2": 54,
   "n_fav": 343,
   "serre": 74,
-  "n_serre": 383,
+  "n_serre": 384,
   "base_dom": 46,
   "n_euro": 27,
   "dc_euro": 70,
-  "n_ctx": 198,
-  "brier_ctx": 0.624,
-  "brier_base": 0.624,
+  "n_ctx": 199,
+  "brier_ctx": 0.623,
+  "brier_base": 0.623,
   "n_h2h": 176,
   "brier_h2h": 0.617,
   "brier_noh2h": 0.62
  },
  "diag": [
   "Compétitions suivies : 91 dont 15 découvertes automatiquement",
-  "Matchs trouvés aujourd'hui par compétition : eng.4 10, eng.3 9, eng.2 7, ger.1 5, fra.1 5, fra.w.1 5, eng.1 4, bel.1 4, sco.2 4, esp.1 3, esp.2 3, ita.2 3",
+  "Matchs trouvés aujourd'hui par compétition : eng.4 10, eng.3 9, eng.2 7, ger.1 5, fra.1 5, fra.w.1 5, eng.1 4, bel.1 4, sco.2 4, esp.1 3, esp.2 3, ned.1 3",
   "Matchs ignorés car illisibles : 0",
   "Matchs sans données masqués (remplacés par d'autres) : 33",
   "Matchs africains affichés (à venir / live) : 0",
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:740~e:401882773\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 5 s"
+  "Durée du run : 6 s"
  ],
  "tickets": [
   {
@@ -67,8 +67,8 @@
        "pick": "Over 1.5 buts",
        "code": "O15",
        "p": 73,
-       "ok": null,
-       "score": null
+       "ok": true,
+       "score": "2-1"
       },
       {
        "id": "401876371",
@@ -2765,7 +2765,7 @@
    "kickoff": "2026-12-12T15:00Z",
    "prio": 3,
    "live_score": "0-3",
-   "minute": "HT"
+   "minute": "49'"
   },
   {
    "league": "Premier League",
@@ -2785,7 +2785,7 @@
    "kickoff": "2026-12-12T15:00Z",
    "prio": 3,
    "live_score": "0-0",
-   "minute": "HT"
+   "minute": "48'"
   },
   {
    "league": "La Liga",
@@ -2805,7 +2805,7 @@
    "kickoff": "2026-12-12T15:15Z",
    "prio": 3,
    "live_score": "1-0",
-   "minute": "43'"
+   "minute": "HT"
   },
   {
    "league": "Bundesliga",
@@ -2824,8 +2824,8 @@
    "day": "2026-12-12",
    "kickoff": "2026-12-12T14:30Z",
    "prio": 3,
-   "live_score": "4-1",
-   "minute": "68'"
+   "live_score": "4-2",
+   "minute": "76'"
   },
   {
    "league": "Bundesliga",
@@ -2844,8 +2844,8 @@
    "day": "2026-12-12",
    "kickoff": "2026-12-12T14:30Z",
    "prio": 3,
-   "live_score": "3-1",
-   "minute": "69'"
+   "live_score": "4-1",
+   "minute": "77'"
   },
   {
    "league": "Bundesliga",
@@ -2865,7 +2865,7 @@
    "kickoff": "2026-12-12T14:30Z",
    "prio": 3,
    "live_score": "0-4",
-   "minute": "65'"
+   "minute": "74'"
   },
   {
    "league": "Bundesliga",
@@ -2884,8 +2884,8 @@
    "day": "2026-12-12",
    "kickoff": "2026-12-12T14:30Z",
    "prio": 3,
-   "live_score": "2-0",
-   "minute": "68'"
+   "live_score": "2-1",
+   "minute": "77'"
   },
   {
    "league": "Championship",
@@ -2905,7 +2905,7 @@
    "kickoff": "2026-12-12T15:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "HT"
+   "minute": "49'"
   },
   {
    "league": "Championship",
@@ -2924,8 +2924,8 @@
    "day": "2026-12-12",
    "kickoff": "2026-12-12T15:00Z",
    "prio": 9,
-   "live_score": "0-0",
-   "minute": "HT"
+   "live_score": "1-0",
+   "minute": "50'"
   },
   {
    "league": "Championship",
@@ -2945,7 +2945,7 @@
    "kickoff": "2026-12-12T15:00Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "HT"
+   "minute": "50'"
   },
   {
    "league": "Championship",
@@ -2965,7 +2965,7 @@
    "kickoff": "2026-12-12T15:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "HT"
+   "minute": "50'"
   },
   {
    "league": "Championship",
@@ -2985,7 +2985,7 @@
    "kickoff": "2026-12-12T15:00Z",
    "prio": 9,
    "live_score": "3-0",
-   "minute": "HT"
+   "minute": "48'"
   },
   {
    "league": "Championship",
@@ -3005,7 +3005,7 @@
    "kickoff": "2026-12-12T15:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "HT"
+   "minute": "48'"
   },
   {
    "league": "Championship",
@@ -3025,7 +3025,7 @@
    "kickoff": "2026-12-12T15:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "HT"
+   "minute": "49'"
   },
   {
    "league": "League One",
@@ -3044,8 +3044,8 @@
    "day": "2026-12-12",
    "kickoff": "2026-12-12T15:00Z",
    "prio": 9,
-   "live_score": "1-0",
-   "minute": "HT"
+   "live_score": "2-0",
+   "minute": "49'"
   },
   {
    "league": "League One",
@@ -3085,7 +3085,7 @@
    "kickoff": "2026-12-12T15:00Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "HT"
+   "minute": "50'"
   },
   {
    "league": "League One",
@@ -3125,7 +3125,7 @@
    "kickoff": "2026-12-12T15:00Z",
    "prio": 9,
    "live_score": "0-1",
-   "minute": "HT"
+   "minute": "50'"
   },
   {
    "league": "League One",
@@ -3144,8 +3144,8 @@
    "day": "2026-12-12",
    "kickoff": "2026-12-12T15:00Z",
    "prio": 9,
-   "live_score": "0-1",
-   "minute": "HT"
+   "live_score": "1-1",
+   "minute": "49'"
   },
   {
    "league": "League One",
@@ -3165,7 +3165,7 @@
    "kickoff": "2026-12-12T15:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "HT"
+   "minute": "50'"
   },
   {
    "league": "League One",
@@ -3185,7 +3185,7 @@
    "kickoff": "2026-12-12T15:00Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "HT"
+   "minute": "48'"
   },
   {
    "league": "League One",
@@ -3225,7 +3225,7 @@
    "kickoff": "2026-12-12T15:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "HT"
+   "minute": "50'"
   },
   {
    "league": "League Two",
@@ -3245,7 +3245,7 @@
    "kickoff": "2026-12-12T15:00Z",
    "prio": 9,
    "live_score": "0-1",
-   "minute": "HT"
+   "minute": "49'"
   },
   {
    "league": "League Two",
@@ -3265,7 +3265,7 @@
    "kickoff": "2026-12-12T15:00Z",
    "prio": 9,
    "live_score": "1-1",
-   "minute": "HT"
+   "minute": "50'"
   },
   {
    "league": "League Two",
@@ -3285,7 +3285,7 @@
    "kickoff": "2026-12-12T15:00Z",
    "prio": 9,
    "live_score": "0-1",
-   "minute": "HT"
+   "minute": "49'"
   },
   {
    "league": "League Two",
@@ -3305,7 +3305,7 @@
    "kickoff": "2026-12-12T15:00Z",
    "prio": 9,
    "live_score": "2-0",
-   "minute": "HT"
+   "minute": "49'"
   },
   {
    "league": "League Two",
@@ -3325,7 +3325,7 @@
    "kickoff": "2026-12-12T15:00Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "HT"
+   "minute": "49'"
   },
   {
    "league": "League Two",
@@ -3345,7 +3345,7 @@
    "kickoff": "2026-12-12T15:00Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "HT"
+   "minute": "48'"
   },
   {
    "league": "League Two",
@@ -3365,7 +3365,7 @@
    "kickoff": "2026-12-12T15:00Z",
    "prio": 9,
    "live_score": "0-1",
-   "minute": "HT"
+   "minute": "50'"
   },
   {
    "league": "League Two",
@@ -3385,7 +3385,7 @@
    "kickoff": "2026-12-12T15:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "HT"
+   "minute": "47'"
   },
   {
    "league": "League Two",
@@ -3405,7 +3405,7 @@
    "kickoff": "2026-12-12T15:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "HT"
+   "minute": "49'"
   },
   {
    "league": "La Liga 2",
@@ -3425,27 +3425,7 @@
    "kickoff": "2026-12-12T15:15Z",
    "prio": 9,
    "live_score": "2-0",
-   "minute": "42'"
-  },
-  {
-   "league": "Serie B",
-   "home": "Juve Stabia",
-   "away": "Padova",
-   "status": "live",
-   "conf": 74,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "2-1 (9%) · 1-2 (6%)",
-   "double_chance": "12 74%",
-   "corner": "N/D",
-   "over": "Under 2.5 52%",
-   "btts": "BTTS OUI 51%",
-   "analyse": "2026-12-12 | Buts attendus Juve Stabia 1.5 - Padova 1.1 | 1/N/2 : 48/26/26% | base sur 15 et 15 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (2 confrontations) : Juve Stabia 0V · 2N · Padova 0V (scores : 2-2, 3-3) - trop peu pour influer  ||  Juve Stabia : 12e/20 (20 pts en 15 m.) | repos 4 j | prochains : Mantova (Serie B, 7 j), US Avellino (Serie B, 14 j)  ||  Padova : 18e/20 (14 pts en 15 m.) | enjeu fort (proche d'une zone cle) | repos 4 j | prochains : Cesena (Serie B, 7 j)",
-   "day": "2026-12-12",
-   "kickoff": "2026-12-12T14:00Z",
-   "prio": 9,
-   "live_score": "2-1",
-   "minute": "90'+4'"
+   "minute": "HT"
   },
   {
    "league": "Eredivisie",
@@ -3465,7 +3445,7 @@
    "kickoff": "2026-12-12T15:30Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "26'"
+   "minute": "34'"
   },
   {
    "league": "Liga Portugal",
@@ -3485,7 +3465,7 @@
    "kickoff": "2026-12-12T15:30Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "26'"
+   "minute": "35'"
   },
   {
    "league": "Pro League",
@@ -3505,7 +3485,27 @@
    "kickoff": "2026-12-12T15:00Z",
    "prio": 9,
    "live_score": "0-1",
-   "minute": "HT"
+   "minute": "46'"
+  },
+  {
+   "league": "Super Lig",
+   "home": "Eyupspor",
+   "away": "Galatasaray",
+   "status": "live",
+   "conf": 81,
+   "victoire": "Victoire Galatasaray",
+   "score_exact": "0-3 (11%) · 0-4 (8%)",
+   "double_chance": "X2 95%",
+   "corner": "N/D",
+   "over": "Over 2.5 69%",
+   "btts": "BTTS NON 51%",
+   "analyse": "2026-12-12 | Buts attendus Eyupspor 0.7 - Galatasaray 2.9 | 1/N/2 : 5/14/81% | base sur 12 et 12 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (4 confrontations) : Eyupspor 0V · 1N · Galatasaray 3V (scores : 1-5 x2, 2-2, 0-2)  ||  Eyupspor : 18e/18 (4 pts en 12 m.) | repos 6 j | prochains : Konyaspor (Super Lig, 7 j)  ||  Galatasaray : 1e/18 (31 pts en 12 m.) | repos 4 j | prochains : Alanyaspor (Super Lig, 7 j)",
+   "day": "2026-12-12",
+   "kickoff": "2026-12-12T16:00Z",
+   "prio": 9,
+   "live_score": "0-0",
+   "minute": "6'"
   },
   {
    "league": "Scottish Premiership",
@@ -3525,7 +3525,7 @@
    "kickoff": "2026-12-12T15:00Z",
    "prio": 9,
    "live_score": "0-1",
-   "minute": "HT"
+   "minute": "50'"
   },
   {
    "league": "Scottish Premiership",
@@ -3545,7 +3545,7 @@
    "kickoff": "2026-12-12T15:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "HT"
+   "minute": "46'"
   },
   {
    "league": "Scottish Premiership",
@@ -3565,7 +3565,7 @@
    "kickoff": "2026-12-12T15:00Z",
    "prio": 9,
    "live_score": "0-1",
-   "minute": "HT"
+   "minute": "49'"
   },
   {
    "league": "Super League (GRE)",
@@ -3585,7 +3585,7 @@
    "kickoff": "2026-12-12T15:00Z",
    "prio": 9,
    "live_score": "2-0",
-   "minute": "HT"
+   "minute": "50'"
   },
   {
    "league": "Super League (GRE)",
@@ -3605,7 +3605,27 @@
    "kickoff": "2026-12-12T15:30Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "28'"
+   "minute": "36'"
+  },
+  {
+   "league": "Bundesliga (AUT)",
+   "home": "WSG Swarovski Tirol",
+   "away": "SC Rheindorf Altach",
+   "status": "live",
+   "conf": 72,
+   "victoire": "Serré : Nul ou WSG Swarovski Tirol",
+   "score_exact": "1-1 (13%) · 1-0 (9%)",
+   "double_chance": "1X 72%",
+   "corner": "N/D",
+   "over": "Under 2.5 51%",
+   "btts": "BTTS OUI 54%",
+   "analyse": "2026-12-12 | Buts attendus WSG Swarovski Tirol 1.7 - SC Rheindorf Altach 1.0 | 1/N/2 : 44/28/28% | base sur 11 et 11 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (8 confrontations) : WSG Swarovski Tirol 2V · 3N · SC Rheindorf Altach 3V (scores : 1-0 x2, 0-3 x2, 1-1)  ||  WSG Swarovski Tirol : 8e/12 (12 pts en 11 m.) | repos 6 j  ||  SC Rheindorf Altach : 7e/12 (13 pts en 11 m.) | repos 8 j",
+   "day": "2026-12-12",
+   "kickoff": "2026-12-12T16:00Z",
+   "prio": 9,
+   "live_score": "0-0",
+   "minute": "7'"
   },
   {
    "league": "Scottish Championship",
@@ -3625,7 +3645,7 @@
    "kickoff": "2026-12-12T15:00Z",
    "prio": 10,
    "live_score": "2-0",
-   "minute": "HT"
+   "minute": "52'"
   },
   {
    "league": "Scottish Championship",
@@ -3645,7 +3665,7 @@
    "kickoff": "2026-12-12T15:00Z",
    "prio": 10,
    "live_score": "4-0",
-   "minute": "HT"
+   "minute": "49'"
   },
   {
    "league": "Scottish Championship",
@@ -3665,7 +3685,7 @@
    "kickoff": "2026-12-12T15:00Z",
    "prio": 10,
    "live_score": "1-0",
-   "minute": "HT"
+   "minute": "46'"
   },
   {
    "league": "Scottish Championship",
@@ -3685,7 +3705,7 @@
    "kickoff": "2026-12-12T15:00Z",
    "prio": 10,
    "live_score": "0-1",
-   "minute": "HT"
+   "minute": "50'"
   },
   {
    "league": "Liga F (F)",
@@ -3705,7 +3725,7 @@
    "kickoff": "2026-12-12T14:30Z",
    "prio": 11,
    "live_score": "1-1",
-   "minute": "70'"
+   "minute": "78'"
   },
   {
    "league": "Liga F (F)",
@@ -3725,7 +3745,27 @@
    "kickoff": "2026-12-12T15:30Z",
    "prio": 11,
    "live_score": "0-1",
-   "minute": "28'"
+   "minute": "37'"
+  },
+  {
+   "league": "Saudi Pro League",
+   "home": "Al Nassr",
+   "away": "Al Shabab",
+   "status": "live",
+   "conf": 67,
+   "victoire": "Victoire Al Nassr",
+   "score_exact": "2-1 (8%) · 3-1 (8%)",
+   "double_chance": "12 84%",
+   "corner": "N/D",
+   "over": "Over 2.5 79%",
+   "btts": "BTTS OUI 70%",
+   "analyse": "2026-12-12 | Buts attendus Al Nassr 2.8 - Al Shabab 1.4 | 1/N/2 : 67/16/16% | base sur 5 et 0 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "⚠️ Peu ou pas de données pour : Al Shabab (estimation neutre, très incertaine). Al Nassr : repos 4 j  ||  Al Shabab",
+   "day": "2026-12-12",
+   "kickoff": "2026-12-12T16:00Z",
+   "prio": 13,
+   "live_score": "0-0",
+   "minute": "7'"
   },
   {
    "league": "Dutch KNVB Beker Vrouwen",
@@ -3745,7 +3785,7 @@
    "kickoff": "2026-12-12T15:30Z",
    "prio": 13,
    "live_score": "2-0",
-   "minute": "30'"
+   "minute": "38'"
   },
   {
    "league": "Dutch KNVB Beker Vrouwen",
@@ -3765,7 +3805,7 @@
    "kickoff": "2026-12-12T15:30Z",
    "prio": 13,
    "live_score": "1-0",
-   "minute": "25'"
+   "minute": "33'"
   },
   {
    "league": "Ligue 1",
@@ -3966,42 +4006,6 @@
    "prio": 3
   },
   {
-   "league": "Super Lig",
-   "home": "Eyupspor",
-   "away": "Galatasaray",
-   "status": "today",
-   "conf": 81,
-   "victoire": "Victoire Galatasaray",
-   "score_exact": "0-3 (11%) · 0-4 (8%)",
-   "double_chance": "X2 95%",
-   "corner": "N/D",
-   "over": "Over 2.5 69%",
-   "btts": "BTTS NON 51%",
-   "analyse": "2026-12-12 | Buts attendus Eyupspor 0.7 - Galatasaray 2.9 | 1/N/2 : 5/14/81% | base sur 12 et 12 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (4 confrontations) : Eyupspor 0V · 1N · Galatasaray 3V (scores : 1-5 x2, 2-2, 0-2)  ||  Eyupspor : 18e/18 (4 pts en 12 m.) | repos 6 j | prochains : Konyaspor (Super Lig, 7 j)  ||  Galatasaray : 1e/18 (31 pts en 12 m.) | repos 4 j | prochains : Alanyaspor (Super Lig, 7 j)",
-   "day": "2026-12-12",
-   "kickoff": "2026-12-12T16:00Z",
-   "prio": 9
-  },
-  {
-   "league": "Bundesliga (AUT)",
-   "home": "WSG Swarovski Tirol",
-   "away": "SC Rheindorf Altach",
-   "status": "today",
-   "conf": 72,
-   "victoire": "Serré : Nul ou WSG Swarovski Tirol",
-   "score_exact": "1-1 (13%) · 1-0 (9%)",
-   "double_chance": "1X 72%",
-   "corner": "N/D",
-   "over": "Under 2.5 51%",
-   "btts": "BTTS OUI 54%",
-   "analyse": "2026-12-12 | Buts attendus WSG Swarovski Tirol 1.7 - SC Rheindorf Altach 1.0 | 1/N/2 : 44/28/28% | base sur 11 et 11 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (8 confrontations) : WSG Swarovski Tirol 2V · 3N · SC Rheindorf Altach 3V (scores : 1-0 x2, 0-3 x2, 1-1)  ||  WSG Swarovski Tirol : 8e/12 (12 pts en 11 m.) | repos 6 j  ||  SC Rheindorf Altach : 7e/12 (13 pts en 11 m.) | repos 8 j",
-   "day": "2026-12-12",
-   "kickoff": "2026-12-12T16:00Z",
-   "prio": 9
-  },
-  {
    "league": "Serie B",
    "home": "Cesena",
    "away": "Palermo",
@@ -4014,7 +4018,7 @@
    "over": "Over 2.5 65%",
    "btts": "BTTS OUI 68%",
    "analyse": "2026-12-12 | Buts attendus Cesena 1.6 - Palermo 1.8 | 1/N/2 : 32/27/41% | base sur 15 et 15 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (4 confrontations) : Cesena 1V · 2N · Palermo 1V (scores : 0-0, 2-1, 1-1)  ||  Cesena : 10e/20 (21 pts en 15 m.) | repos 3 j | prochains : Padova (Serie B, 7 j)  ||  Palermo : 1e/20 (32 pts en 15 m.) | repos 3 j | prochains : Bologna (Coupe d'Italie, 3 j), Virtus Entella (Serie B, 8 j)",
+   "contexte": "Face-à-face (4 confrontations) : Cesena 1V · 2N · Palermo 1V (scores : 0-0, 2-1, 1-1)  ||  Cesena : 11e/20 (21 pts en 15 m.) | repos 3 j | prochains : Padova (Serie B, 7 j)  ||  Palermo : 1e/20 (32 pts en 15 m.) | repos 3 j | prochains : Bologna (Coupe d'Italie, 3 j), Virtus Entella (Serie B, 8 j)",
    "day": "2026-12-12",
    "kickoff": "2026-12-12T16:15Z",
    "prio": 9
@@ -4488,6 +4492,42 @@
    "prio": 12
   },
   {
+   "league": "Liga Equateur",
+   "home": "Orense",
+   "away": "Manta F.C.",
+   "status": "today",
+   "conf": 74,
+   "victoire": "Serré : Nul ou Orense",
+   "score_exact": "2-2 (9%) · 2-1 (8%)",
+   "double_chance": "1X 74%",
+   "corner": "N/D",
+   "over": "Over 2.5 62%",
+   "btts": "BTTS OUI 66%",
+   "analyse": "2026-12-12 | Buts attendus Orense 1.9 - Manta F.C. 1.4 | 1/N/2 : 45/30/26% | base sur 13 et 13 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (5 confrontations) : Orense 1V · 3N · Manta F.C. 1V (scores : 0-0 x2, 2-1, 1-1)  ||  Orense : repos 6 j  ||  Manta F.C. : repos 7 j",
+   "day": "2026-12-12",
+   "kickoff": "2026-12-12T21:30Z",
+   "prio": 12
+  },
+  {
+   "league": "Liga Venezuela",
+   "home": "Carabobo",
+   "away": "Deportivo Táchira",
+   "status": "today",
+   "conf": 70,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "1-2 (8%) · 2-1 (7%)",
+   "double_chance": "12 70%",
+   "corner": "N/D",
+   "over": "Under 2.5 55%",
+   "btts": "BTTS OUI 51%",
+   "analyse": "2026-12-12 | Buts attendus Carabobo 1.2 - Deportivo Táchira 1.3 | 1/N/2 : 30/30/40% | base sur 16 et 16 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (8 confrontations) : Carabobo 2V · 3N · Deportivo Táchira 3V (scores : 1-1 x2, 1-2 x2, 2-1)  ||  Carabobo : repos 7 j  ||  Deportivo Táchira : repos 7 j",
+   "day": "2026-12-12",
+   "kickoff": "2026-12-12T21:30Z",
+   "prio": 12
+  },
+  {
    "league": "Serie A",
    "home": "Cagliari",
    "away": "Venezia",
@@ -4505,6 +4545,26 @@
    "kickoff": "2026-12-12T14:00Z",
    "prio": 3,
    "live_score": "0-0",
+   "minute": "FT"
+  },
+  {
+   "league": "Serie B",
+   "home": "Juve Stabia",
+   "away": "Padova",
+   "status": "finished",
+   "conf": 74,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "2-1 (9%) · 1-2 (6%)",
+   "double_chance": "12 74%",
+   "corner": "N/D",
+   "over": "Under 2.5 52%",
+   "btts": "BTTS OUI 51%",
+   "analyse": "Resultat 2-1 | 1X2 OK | DC OK | O/U RATE | BTTS OK | Score OK | pronostic fige avant match",
+   "contexte": "Face-à-face (2 confrontations) : Juve Stabia 0V · 2N · Padova 0V (scores : 2-2, 3-3) - trop peu pour influer  ||  Juve Stabia : 12e/20 (20 pts en 15 m.) | repos 4 j | prochains : Mantova (Serie B, 7 j), US Avellino (Serie B, 14 j)  ||  Padova : 18e/20 (14 pts en 15 m.) | enjeu fort (proche d'une zone cle) | repos 4 j | prochains : Cesena (Serie B, 7 j)",
+   "day": "2026-12-12",
+   "kickoff": "2026-12-12T14:00Z",
+   "prio": 9,
+   "live_score": "2-1",
    "minute": "FT"
   },
   {
@@ -5265,26 +5325,6 @@
    "kickoff": "2026-12-11T20:00Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "FT"
-  },
-  {
-   "league": "La Liga",
-   "home": "Elche",
-   "away": "Sevilla",
-   "status": "finished",
-   "conf": 71,
-   "victoire": "Serré : Nul ou Sevilla",
-   "score_exact": "2-2 (9%) · 1-2 (8%)",
-   "double_chance": "X2 71%",
-   "corner": "N/D",
-   "over": "Over 2.5 56%",
-   "btts": "BTTS OUI 63%",
-   "analyse": "Resultat 0-0 | 1X2 OK | DC OK | O/U RATE | BTTS RATE | Score RATE | pronostic fige avant match",
-   "contexte": "Face-à-face (4 confrontations) : Elche 0V · 3N · Sevilla 1V (scores : 2-2 x2, 0-3, 1-1)  ||  Elche : 18e/20 (10 pts en 13 m.) | repos 5 j | prochains : Alavés (La Liga, 9 j)  ||  Sevilla : 8e/20 (19 pts en 13 m.) | repos 4 j | prochains : FC Cartagena (Coupe du Roi, 4 j), Racing Santander (La Liga, 8 j)",
-   "day": "2026-12-11",
-   "kickoff": "2026-12-11T20:00Z",
-   "prio": 3,
-   "live_score": "0-0",
    "minute": "FT"
   }
  ]
