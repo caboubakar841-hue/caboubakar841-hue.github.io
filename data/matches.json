@@ -1,7 +1,7 @@
 {
- "date": "2026-12-12 08:19 UTC",
+ "date": "2026-12-12 08:28 UTC",
  "version": "V17",
- "ts": "2026-12-12T08:19:56.069043+00:00",
+ "ts": "2026-12-12T08:28:11.362085+00:00",
  "stats": {
   "n": 703,
   "n_avant": 290,
@@ -27,14 +27,14 @@
   "Compétitions suivies : 91 dont 15 découvertes automatiquement",
   "Matchs trouvés aujourd'hui par compétition : eng.4 12, eng.3 11, eng.2 10, ita.2 5, ger.1 5, fra.1 5, fra.w.1 5, eng.1 4, esp.1 4, esp.2 4, ger.2 4, bel.1 4",
   "Matchs ignorés car illisibles : 0",
-  "Matchs sans données masqués (remplacés par d'autres) : 7",
+  "Matchs sans données masqués (remplacés par d'autres) : 33",
   "Matchs africains affichés (à venir / live) : 0",
-  "Matchs ajoutés par le filet « tous les matchs ESPN » : 0",
+  "Matchs ajoutés par le filet « tous les matchs ESPN » : 49",
   "Cartes à venir affichées : 40 (jours : 2026-12-12, 2026-12-13, 2026-12-14)",
-  "Filet ESPN - format reçu : {}",
+  "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:740~e:401882773\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 3 s"
+  "Durée du run : 6 s"
  ],
  "tickets": [
   {
@@ -2745,7 +2745,7 @@
    "kickoff": "2026-12-12T07:00Z",
    "prio": 12,
    "live_score": "1-0",
-   "minute": "61'"
+   "minute": "69'"
   },
   {
    "league": "La Liga",
@@ -3488,6 +3488,26 @@
    "minute": "FT"
   },
   {
+   "league": "Australian A-League Women",
+   "home": "Canberra United ",
+   "away": "Wellington Phoenix",
+   "status": "finished",
+   "conf": 52,
+   "victoire": "Victoire Wellington Phoenix",
+   "score_exact": "1-2 (10%) · 1-3 (6%)",
+   "double_chance": "12 77%",
+   "corner": "N/D",
+   "over": "Over 2.5 56%",
+   "btts": "BTTS OUI 57%",
+   "analyse": "Resultat 1-0 | 1X2 RATE | DC OK | O/U RATE | BTTS RATE | Score RATE | calcule apres coup, sans voir le match",
+   "contexte": "⚠️ Peu ou pas de données pour : Canberra United  (estimation neutre, très incertaine). ",
+   "day": "2026-12-12",
+   "kickoff": "2026-12-12T06:00Z",
+   "prio": 13,
+   "live_score": "1-0",
+   "minute": "FT"
+  },
+  {
    "league": "J1 League",
    "home": "Cerezo Osaka",
    "away": "Machida Zelvia",
@@ -3563,7 +3583,7 @@
    "contexte": "Pumas UNAM : repos 20 j  ||  América : repos 13 j",
    "day": "2026-12-12",
    "kickoff": "2026-12-12T01:00Z",
-   "prio": 9,
+   "prio": 13,
    "live_score": "2-2",
    "minute": "FT"
   },
@@ -4223,7 +4243,7 @@
    "contexte": "⚠️ Peu ou pas de données pour : HERA United (estimation neutre, très incertaine). Excelsior : 12e/18 (14 pts en 12 m.) | repos 13 j | prochains : PEC Zwolle (Eredivisie, 1 j), AZ Alkmaar (Eredivisie, 8 j)  ||  HERA United",
    "day": "2026-12-11",
    "kickoff": "2026-12-11T18:00Z",
-   "prio": 9,
+   "prio": 13,
    "live_score": "1-4",
    "minute": "FT"
   },
@@ -4245,26 +4265,6 @@
    "kickoff": "2026-12-11T17:30Z",
    "prio": 9,
    "live_score": "1-1",
-   "minute": "FT"
-  },
-  {
-   "league": "2. Bundesliga",
-   "home": "Arminia Bielefeld",
-   "away": "Kaiserslautern",
-   "status": "finished",
-   "conf": 73,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "1-0 (12%) · 0-1 (10%)",
-   "double_chance": "12 73%",
-   "corner": "N/D",
-   "over": "Under 2.5 56%",
-   "btts": "BTTS NON 52%",
-   "analyse": "Resultat 2-2 | 1X2 RATE | DC RATE | O/U RATE | BTTS RATE | Score RATE | pronostic fige avant match",
-   "contexte": "Face-à-face (4 confrontations) : Arminia Bielefeld 1V · 1N · Kaiserslautern 2V (scores : 2-3, 2-1, 0-0)  ||  Arminia Bielefeld : 9e/18 (16 pts en 12 m.) | repos 7 j | prochains : VfL Wolfsburg (2. Bundesliga, 8 j)  ||  Kaiserslautern : 3e/18 (23 pts en 12 m.) | repos 6 j | prochains : Hannover 96 (2. Bundesliga, 9 j)",
-   "day": "2026-12-11",
-   "kickoff": "2026-12-11T17:30Z",
-   "prio": 9,
-   "live_score": "2-2",
    "minute": "FT"
   }
  ]
