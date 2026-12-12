@@ -1,7 +1,7 @@
 {
- "date": "2026-12-12 03:53 UTC",
+ "date": "2026-12-12 04:01 UTC",
  "version": "V17",
- "ts": "2026-12-12T03:53:09.584475+00:00",
+ "ts": "2026-12-12T04:01:43.940934+00:00",
  "stats": {
   "n": 699,
   "n_avant": 286,
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:740~e:401882773\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 20 s"
+  "Durée du run : 3 s"
  ],
  "tickets": [
   {
@@ -2727,6 +2727,26 @@
   }
  ],
  "matches": [
+  {
+   "league": "A-League",
+   "home": "Auckland FC",
+   "away": "Sydney FC",
+   "status": "live",
+   "conf": 79,
+   "victoire": "Serré : Nul ou Auckland FC",
+   "score_exact": "2-1 (10%) · 2-2 (7%)",
+   "double_chance": "1X 79%",
+   "corner": "N/D",
+   "over": "Over 2.5 53%",
+   "btts": "BTTS OUI 58%",
+   "analyse": "2026-12-12 | Buts attendus Auckland FC 1.7 - Sydney FC 1.2 | 1/N/2 : 49/30/21% | base sur 6 et 6 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (6 confrontations) : Auckland FC 3V · 3N · Sydney FC 0V (scores : 1-0 x3, 2-2 x2, 1-1)  ||  Auckland FC : repos 14 j | prochains : Wellington Phoenix (A-League, 7 j)  ||  Sydney FC : repos 6 j | prochains : Perth Glory FC (A-League, 6 j)",
+   "day": "2026-12-12",
+   "kickoff": "2026-12-12T04:00Z",
+   "prio": 12,
+   "live_score": "0-0",
+   "minute": "1'"
+  },
   {
    "league": "La Liga",
    "home": "Levante",
