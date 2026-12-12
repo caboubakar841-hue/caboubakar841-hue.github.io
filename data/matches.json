@@ -1,7 +1,7 @@
 {
- "date": "2026-12-12 18:28 UTC",
+ "date": "2026-12-12 18:36 UTC",
  "version": "V17",
- "ts": "2026-12-12T18:28:38.093957+00:00",
+ "ts": "2026-12-12T18:36:54.398696+00:00",
  "stats": {
   "n": 778,
   "n_avant": 364,
@@ -2785,7 +2785,7 @@
    "kickoff": "2026-12-12T17:00Z",
    "prio": 3,
    "live_score": "0-1",
-   "minute": "69'"
+   "minute": "77'"
   },
   {
    "league": "Bundesliga",
@@ -2805,7 +2805,7 @@
    "kickoff": "2026-12-12T17:30Z",
    "prio": 3,
    "live_score": "1-1",
-   "minute": "HT"
+   "minute": "47'"
   },
   {
    "league": "La Liga 2",
@@ -2825,7 +2825,27 @@
    "kickoff": "2026-12-12T17:30Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "HT"
+   "minute": "49'"
+  },
+  {
+   "league": "Serie B",
+   "home": "Sampdoria",
+   "away": "Vicenza",
+   "status": "live",
+   "conf": 55,
+   "victoire": "Victoire Sampdoria",
+   "score_exact": "2-1 (10%) · 3-1 (6%)",
+   "double_chance": "12 77%",
+   "corner": "N/D",
+   "over": "Over 2.5 57%",
+   "btts": "BTTS OUI 57%",
+   "analyse": "2026-12-12 | Buts attendus Sampdoria 1.9 - Vicenza 1.1 | 1/N/2 : 55/23/23% | base sur 15 et 15 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Sampdoria : 15e/20 (19 pts en 15 m.) | repos 4 j | prochains : Empoli (Serie B, 7 j)  ||  Vicenza : 19e/20 (9 pts en 15 m.) | repos 4 j | prochains : Sudtirol (Serie B, 7 j)",
+   "day": "2026-12-12",
+   "kickoff": "2026-12-12T18:30Z",
+   "prio": 9,
+   "live_score": "0-0",
+   "minute": "6'"
   },
   {
    "league": "Eredivisie",
@@ -2845,7 +2865,7 @@
    "kickoff": "2026-12-12T17:45Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "40'"
+   "minute": "HT"
   },
   {
    "league": "Liga Portugal",
@@ -2865,7 +2885,7 @@
    "kickoff": "2026-12-12T18:00Z",
    "prio": 9,
    "live_score": "0-1",
-   "minute": "29'"
+   "minute": "37'"
   },
   {
    "league": "Pro League",
@@ -2885,7 +2905,27 @@
    "kickoff": "2026-12-12T17:15Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "54'"
+   "minute": "62'"
+  },
+  {
+   "league": "Bundesliga (AUT)",
+   "home": "Rapid Vienna",
+   "away": "SV Josko Ried",
+   "status": "live",
+   "conf": 65,
+   "victoire": "Victoire Rapid Vienna",
+   "score_exact": "2-1 (8%) · 3-1 (8%)",
+   "double_chance": "12 88%",
+   "corner": "N/D",
+   "over": "Over 2.5 76%",
+   "btts": "BTTS OUI 66%",
+   "analyse": "2026-12-12 | Buts attendus Rapid Vienna 2.7 - SV Josko Ried 1.2 | 1/N/2 : 65/12/22% | base sur 12 et 11 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (7 confrontations) : Rapid Vienna 4V · 0N · SV Josko Ried 3V (scores : 1-2 x2, 1-0, 0-1)  ||  Rapid Vienna : 1e/12 (30 pts en 12 m.) | repos 7 j  ||  SV Josko Ried : 5e/12 (19 pts en 11 m.) | repos 6 j",
+   "day": "2026-12-12",
+   "kickoff": "2026-12-12T18:30Z",
+   "prio": 9,
+   "live_score": "0-0",
+   "minute": "6'"
   },
   {
    "league": "Première Ligue féminine (F)",
@@ -2904,8 +2944,8 @@
    "day": "2026-12-12",
    "kickoff": "2026-12-12T17:00Z",
    "prio": 11,
-   "live_score": "3-2",
-   "minute": "64'"
+   "live_score": "4-2",
+   "minute": "72'"
   },
   {
    "league": "Première Ligue féminine (F)",
@@ -2925,7 +2965,7 @@
    "kickoff": "2026-12-12T17:00Z",
    "prio": 11,
    "live_score": "1-1",
-   "minute": "70'"
+   "minute": "78'"
   },
   {
    "league": "Première Ligue féminine (F)",
@@ -2944,8 +2984,8 @@
    "day": "2026-12-12",
    "kickoff": "2026-12-12T17:00Z",
    "prio": 11,
-   "live_score": "0-0",
-   "minute": "73'"
+   "live_score": "0-1",
+   "minute": "81'"
   },
   {
    "league": "Première Ligue féminine (F)",
@@ -2965,7 +3005,7 @@
    "kickoff": "2026-12-12T17:00Z",
    "prio": 11,
    "live_score": "0-1",
-   "minute": "65'"
+   "minute": "73'"
   },
   {
    "league": "FIFA Intercontinental Cup",
@@ -2985,7 +3025,7 @@
    "kickoff": "2026-12-12T17:00Z",
    "prio": 13,
    "live_score": "0-0",
-   "minute": "71'"
+   "minute": "78'"
   },
   {
    "league": "Serie A",
@@ -3094,42 +3134,6 @@
    "day": "2026-12-12",
    "kickoff": "2026-12-12T20:00Z",
    "prio": 3
-  },
-  {
-   "league": "Serie B",
-   "home": "Sampdoria",
-   "away": "Vicenza",
-   "status": "today",
-   "conf": 55,
-   "victoire": "Victoire Sampdoria",
-   "score_exact": "2-1 (10%) · 3-1 (6%)",
-   "double_chance": "12 77%",
-   "corner": "N/D",
-   "over": "Over 2.5 57%",
-   "btts": "BTTS OUI 57%",
-   "analyse": "2026-12-12 | Buts attendus Sampdoria 1.9 - Vicenza 1.1 | 1/N/2 : 55/23/23% | base sur 15 et 15 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Sampdoria : 15e/20 (19 pts en 15 m.) | repos 4 j | prochains : Empoli (Serie B, 7 j)  ||  Vicenza : 19e/20 (9 pts en 15 m.) | repos 4 j | prochains : Sudtirol (Serie B, 7 j)",
-   "day": "2026-12-12",
-   "kickoff": "2026-12-12T18:30Z",
-   "prio": 9
-  },
-  {
-   "league": "Bundesliga (AUT)",
-   "home": "Rapid Vienna",
-   "away": "SV Josko Ried",
-   "status": "today",
-   "conf": 65,
-   "victoire": "Victoire Rapid Vienna",
-   "score_exact": "2-1 (8%) · 3-1 (8%)",
-   "double_chance": "12 88%",
-   "corner": "N/D",
-   "over": "Over 2.5 76%",
-   "btts": "BTTS OUI 66%",
-   "analyse": "2026-12-12 | Buts attendus Rapid Vienna 2.7 - SV Josko Ried 1.2 | 1/N/2 : 65/12/22% | base sur 12 et 11 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (7 confrontations) : Rapid Vienna 4V · 0N · SV Josko Ried 3V (scores : 1-2 x2, 1-0, 0-1)  ||  Rapid Vienna : 1e/12 (30 pts en 12 m.) | repos 7 j  ||  SV Josko Ried : 5e/12 (19 pts en 11 m.) | repos 6 j",
-   "day": "2026-12-12",
-   "kickoff": "2026-12-12T18:30Z",
-   "prio": 9
   },
   {
    "league": "Ligue 2",
@@ -3705,6 +3709,42 @@
    "contexte": "Face-à-face (8 confrontations) : Real Sociedad 3V · 2N · Getafe 3V (scores : 1-2, 2-0, 4-3)  ||  Real Sociedad : 7e/20 (22 pts en 14 m.) | repos 3 j | prochains : Reus FC Reddis (Coupe du Roi, 3 j), Barcelona (La Liga, 6 j)  ||  Getafe : 19e/20 (10 pts en 13 m.) | repos 3 j | match europeen proche : rotation possible | prochains : Ajax Amsterdam (Conference League, 4 j), Levante (La Liga, 7 j)",
    "day": "2026-12-13",
    "kickoff": "2026-12-13T17:30Z",
+   "prio": 3
+  },
+  {
+   "league": "Bundesliga",
+   "home": "Werder Bremen",
+   "away": "Bayer Leverkusen",
+   "status": "today",
+   "conf": 75,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "1-2 (8%) · 2-1 (6%)",
+   "double_chance": "12 75%",
+   "corner": "N/D",
+   "over": "Over 2.5 74%",
+   "btts": "BTTS OUI 75%",
+   "analyse": "2026-12-13 | Buts attendus Werder Bremen 2.2 - Bayer Leverkusen 1.7 | 1/N/2 : 39/25/36% | base sur 12 et 12 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (8 confrontations) : Werder Bremen 1V · 3N · Bayer Leverkusen 4V (scores : 1-1, 2-3, 0-3)  ||  Werder Bremen : 6e/18 (19 pts en 12 m.) | repos 8 j | prochains : Bayern Munich (Bundesliga, 5 j)  ||  Bayer Leverkusen : 2e/18 (25 pts en 12 m.) | repos 3 j | prochains : Eintracht Frankfurt (Bundesliga, 6 j)",
+   "day": "2026-12-13",
+   "kickoff": "2026-12-13T18:30Z",
+   "prio": 3
+  },
+  {
+   "league": "Premier League",
+   "home": "Crystal Palace",
+   "away": "Manchester United",
+   "status": "today",
+   "conf": 79,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "2-1 (7%) · 1-2 (7%)",
+   "double_chance": "12 79%",
+   "corner": "N/D",
+   "over": "Over 2.5 78%",
+   "btts": "BTTS OUI 76%",
+   "analyse": "2026-12-13 | Buts attendus Crystal Palace 2.3 - Manchester United 1.9 | 1/N/2 : 45/21/34% | base sur 12 et 13 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (8 confrontations) : Crystal Palace 3V · 2N · Manchester United 3V (scores : 1-2 x3, 1-1, 1-0)  ||  Crystal Palace : 20e/20 (8 pts en 12 m.) | repos 3 j | prochains : Sunderland (Coupe de la Ligue (ENG), 3 j), Sunderland (Premier League, 7 j)  ||  Manchester United : 18e/20 (11 pts en 13 m.) | repos 5 j | prochains : Arsenal (Premier League, 7 j)",
+   "day": "2026-12-13",
+   "kickoff": "2026-12-13T19:00Z",
    "prio": 3
   },
   {
