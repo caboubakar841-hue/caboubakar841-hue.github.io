@@ -1,31 +1,31 @@
 {
- "date": "2026-12-13 20:22 UTC",
+ "date": "2026-12-13 20:31 UTC",
  "version": "V17",
- "ts": "2026-12-13T20:22:53.019362+00:00",
+ "ts": "2026-12-13T20:31:14.210084+00:00",
  "stats": {
-  "n": 773,
-  "n_avant": 461,
+  "n": 775,
+  "n_avant": 463,
   "dc": 77,
   "over": 58,
-  "btts": 54,
+  "btts": 53,
   "score": 17,
   "1x2": 56,
-  "n_fav": 374,
+  "n_fav": 375,
   "serre": 73,
-  "n_serre": 399,
+  "n_serre": 400,
   "base_dom": 46,
   "n_euro": 27,
   "dc_euro": 70,
-  "n_ctx": 300,
-  "brier_ctx": 0.61,
-  "brier_base": 0.608,
-  "n_h2h": 255,
-  "brier_h2h": 0.604,
-  "brier_noh2h": 0.603
+  "n_ctx": 302,
+  "brier_ctx": 0.609,
+  "brier_base": 0.607,
+  "n_h2h": 257,
+  "brier_h2h": 0.602,
+  "brier_noh2h": 0.602
  },
  "diag": [
   "Compétitions suivies : 92 dont 16 découvertes automatiquement",
-  "Matchs trouvés aujourd'hui par compétition : ecu.1 3, bol.1 2, eng.1 1, esp.1 1, esp.2 1, ita.1 1, ita.2 1, ger.1 1, fra.1 1, ned.1 1, por.1 1, col.1 1",
+  "Matchs trouvés aujourd'hui par compétition : ecu.1 3, bol.1 2, eng.1 1, esp.1 1, esp.2 1, ita.1 1, fra.1 1, ned.1 1, por.1 1, col.1 1, per.1 1, fifa.friendly 1",
   "Matchs ignorés car illisibles : 0",
   "Matchs sans données masqués (remplacés par d'autres) : 26",
   "Matchs africains affichés (à venir / live) : 0",
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:700~e:401879206\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 6 s"
+  "Durée du run : 10 s"
  ],
  "tickets": [
   {
@@ -67,8 +67,8 @@
        "pick": "Over 2.5 buts",
        "code": "O25",
        "p": 74,
-       "ok": null,
-       "score": null
+       "ok": true,
+       "score": "0-3"
       },
       {
        "id": "401880096",
@@ -2745,7 +2745,7 @@
    "kickoff": "2026-12-13T19:00Z",
    "prio": 3,
    "live_score": "2-0",
-   "minute": "66'"
+   "minute": "74'"
   },
   {
    "league": "La Liga",
@@ -2764,8 +2764,8 @@
    "day": "2026-12-13",
    "kickoff": "2026-12-13T20:00Z",
    "prio": 3,
-   "live_score": "0-0",
-   "minute": "21'"
+   "live_score": "1-0",
+   "minute": "29'"
   },
   {
    "league": "Serie A",
@@ -2785,27 +2785,7 @@
    "kickoff": "2026-12-13T19:45Z",
    "prio": 3,
    "live_score": "0-0",
-   "minute": "37'"
-  },
-  {
-   "league": "Bundesliga",
-   "home": "Werder Bremen",
-   "away": "Bayer Leverkusen",
-   "status": "live",
-   "conf": 74,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "1-2 (8%) · 2-1 (7%)",
-   "double_chance": "12 74%",
-   "corner": "N/D",
-   "over": "Over 2.5 71%",
-   "btts": "BTTS OUI 73%",
-   "analyse": "2026-12-13 | Buts attendus Werder Bremen 2.1 - Bayer Leverkusen 1.7 | 1/N/2 : 37/26/37% | base sur 12 et 11 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (8 confrontations) : Werder Bremen 1V · 3N · Bayer Leverkusen 4V (scores : 1-1, 2-3, 0-3)  ||  Werder Bremen : 6e/18 (19 pts en 12 m.) | repos 8 j | prochains : Bayern Munich (Bundesliga, 5 j)  ||  Bayer Leverkusen : 3e/18 (25 pts en 11 m.) | repos 3 j | prochains : Eintracht Frankfurt (Bundesliga, 6 j)",
-   "day": "2026-12-13",
-   "kickoff": "2026-12-13T18:30Z",
-   "prio": 3,
-   "live_score": "0-3",
-   "minute": "90'+1'"
+   "minute": "45'+1'"
   },
   {
    "league": "Ligue 1",
@@ -2825,7 +2805,7 @@
    "kickoff": "2026-12-13T19:45Z",
    "prio": 3,
    "live_score": "1-2",
-   "minute": "37'"
+   "minute": "45'"
   },
   {
    "league": "La Liga 2",
@@ -2844,28 +2824,8 @@
    "day": "2026-12-13",
    "kickoff": "2026-12-13T20:00Z",
    "prio": 9,
-   "live_score": "0-0",
-   "minute": "20'"
-  },
-  {
-   "league": "Serie B",
-   "home": "Modena",
-   "away": "Catanzaro",
-   "status": "live",
-   "conf": 55,
-   "victoire": "Victoire Modena",
-   "score_exact": "2-1 (9%) · 3-1 (6%)",
-   "double_chance": "1X 79%",
-   "corner": "N/D",
-   "over": "Over 2.5 55%",
-   "btts": "BTTS OUI 54%",
-   "analyse": "2026-12-13 | Buts attendus Modena 2.0 - Catanzaro 1.0 | 1/N/2 : 55/24/21% | base sur 14 et 15 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (6 confrontations) : Modena 2V · 2N · Catanzaro 2V (scores : 2-1 x2, 2-2 x2, 1-3)  ||  Modena : 2e/20 (27 pts en 14 m.) | repos 5 j | prochains : Ascoli (Serie B, 6 j), Palermo (Serie B, 14 j)  ||  Catanzaro : 14e/20 (19 pts en 15 m.) | repos 4 j | prochains : Arezzo (Serie B, 7 j), Empoli (Serie B, 14 j)",
-   "day": "2026-12-13",
-   "kickoff": "2026-12-13T18:30Z",
-   "prio": 9,
    "live_score": "1-0",
-   "minute": "90'+3'"
+   "minute": "29'"
   },
   {
    "league": "Eredivisie",
@@ -2885,7 +2845,7 @@
    "kickoff": "2026-12-13T19:00Z",
    "prio": 9,
    "live_score": "1-1",
-   "minute": "65'"
+   "minute": "73'"
   },
   {
    "league": "Argentine Primera B",
@@ -2905,7 +2865,7 @@
    "kickoff": "2026-12-13T20:00Z",
    "prio": 11,
    "live_score": "0-0",
-   "minute": "23'"
+   "minute": "31'"
   },
   {
    "league": "Liga Bolivie",
@@ -2924,8 +2884,8 @@
    "day": "2026-12-13",
    "kickoff": "2026-12-13T20:00Z",
    "prio": 12,
-   "live_score": "0-2",
-   "minute": "20'"
+   "live_score": "1-2",
+   "minute": "28'"
   },
   {
    "league": "Liga Bolivie",
@@ -2944,8 +2904,8 @@
    "day": "2026-12-13",
    "kickoff": "2026-12-13T20:00Z",
    "prio": 12,
-   "live_score": "0-0",
-   "minute": "20'"
+   "live_score": "0-1",
+   "minute": "28'"
   },
   {
    "league": "Liga Equateur",
@@ -2965,7 +2925,7 @@
    "kickoff": "2026-12-13T19:00Z",
    "prio": 12,
    "live_score": "1-1",
-   "minute": "61'"
+   "minute": "70'"
   },
   {
    "league": "Matchs amicaux internationaux",
@@ -3686,6 +3646,46 @@
    "day": "2026-12-15",
    "kickoff": "2026-12-15T17:30Z",
    "prio": 13
+  },
+  {
+   "league": "Serie B",
+   "home": "Modena",
+   "away": "Catanzaro",
+   "status": "finished",
+   "conf": 55,
+   "victoire": "Victoire Modena",
+   "score_exact": "2-1 (9%) · 3-1 (6%)",
+   "double_chance": "1X 79%",
+   "corner": "N/D",
+   "over": "Over 2.5 55%",
+   "btts": "BTTS OUI 54%",
+   "analyse": "Resultat 1-0 | 1X2 OK | DC OK | O/U RATE | BTTS RATE | Score RATE | pronostic fige avant match",
+   "contexte": "Face-à-face (6 confrontations) : Modena 2V · 2N · Catanzaro 2V (scores : 2-1 x2, 2-2 x2, 1-3)  ||  Modena : 2e/20 (27 pts en 14 m.) | repos 5 j | prochains : Ascoli (Serie B, 6 j), Palermo (Serie B, 14 j)  ||  Catanzaro : 14e/20 (19 pts en 15 m.) | repos 4 j | prochains : Arezzo (Serie B, 7 j), Empoli (Serie B, 14 j)",
+   "day": "2026-12-13",
+   "kickoff": "2026-12-13T18:30Z",
+   "prio": 9,
+   "live_score": "1-0",
+   "minute": "FT"
+  },
+  {
+   "league": "Bundesliga",
+   "home": "Werder Bremen",
+   "away": "Bayer Leverkusen",
+   "status": "finished",
+   "conf": 74,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "1-2 (8%) · 2-1 (7%)",
+   "double_chance": "12 74%",
+   "corner": "N/D",
+   "over": "Over 2.5 71%",
+   "btts": "BTTS OUI 73%",
+   "analyse": "Resultat 0-3 | 1X2 OK | DC OK | O/U OK | BTTS RATE | Score RATE | pronostic fige avant match",
+   "contexte": "Face-à-face (8 confrontations) : Werder Bremen 1V · 3N · Bayer Leverkusen 4V (scores : 1-1, 2-3, 0-3)  ||  Werder Bremen : 6e/18 (19 pts en 12 m.) | repos 8 j | prochains : Bayern Munich (Bundesliga, 5 j)  ||  Bayer Leverkusen : 3e/18 (25 pts en 11 m.) | repos 3 j | prochains : Eintracht Frankfurt (Bundesliga, 6 j)",
+   "day": "2026-12-13",
+   "kickoff": "2026-12-13T18:30Z",
+   "prio": 3,
+   "live_score": "0-3",
+   "minute": "FT"
   },
   {
    "league": "Pro League",
@@ -4445,46 +4445,6 @@
    "kickoff": "2026-12-13T14:00Z",
    "prio": 3,
    "live_score": "2-1",
-   "minute": "FT"
-  },
-  {
-   "league": "Premier League",
-   "home": "Sunderland",
-   "away": "Nottingham Forest",
-   "status": "finished",
-   "conf": 68,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "1-0 (15%) · 0-1 (14%)",
-   "double_chance": "12 68%",
-   "corner": "N/D",
-   "over": "Under 2.5 72%",
-   "btts": "BTTS NON 63%",
-   "analyse": "Resultat 2-2 | 1X2 RATE | DC RATE | O/U RATE | BTTS RATE | Score RATE | pronostic fige avant match",
-   "contexte": "Face-à-face (2 confrontations) : Sunderland 1V · 0N · Nottingham Forest 1V (scores : 1-0, 0-5) - trop peu pour influer  ||  Sunderland : 17e/20 (12 pts en 13 m.) | repos 3 j | prochains : Crystal Palace (Coupe de la Ligue (ENG), 3 j), Crystal Palace (Premier League, 7 j), Everton (Premier League, 13 j)  ||  Nottingham Forest : 16e/20 (13 pts en 12 m.) | repos 8 j | prochains : Everton (Premier League, 7 j), Manchester United (Premier League, 14 j)",
-   "day": "2026-12-13",
-   "kickoff": "2026-12-13T14:00Z",
-   "prio": 3,
-   "live_score": "2-2",
-   "minute": "FT"
-  },
-  {
-   "league": "Championship",
-   "home": "Lincoln City",
-   "away": "Norwich City",
-   "status": "finished",
-   "conf": 52,
-   "victoire": "Victoire Norwich City",
-   "score_exact": "1-2 (10%) · 1-3 (6%)",
-   "double_chance": "12 77%",
-   "corner": "N/D",
-   "over": "Over 2.5 61%",
-   "btts": "BTTS OUI 61%",
-   "analyse": "Resultat 2-2 | 1X2 RATE | DC RATE | O/U OK | BTTS OK | Score RATE | pronostic fige avant match",
-   "contexte": "Lincoln City : 19e/24 (16 pts en 17 m.) | enjeu fort (proche d'une zone cle) | repos 4 j | prochains : Derby County (Championship, 6 j), West Bromwich Albion (Championship, 13 j)  ||  Norwich City : 13e/24 (25 pts en 17 m.) | repos 5 j | prochains : Wolverhampton Wanderers (Championship, 6 j), West Ham United (Championship, 13 j)",
-   "day": "2026-12-13",
-   "kickoff": "2026-12-13T14:00Z",
-   "prio": 9,
-   "live_score": "2-2",
    "minute": "FT"
   }
  ]
