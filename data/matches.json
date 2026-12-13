@@ -1,31 +1,31 @@
 {
- "date": "2026-12-13 20:47 UTC",
+ "date": "2026-12-13 20:56 UTC",
  "version": "V17",
- "ts": "2026-12-13T20:47:53.693112+00:00",
+ "ts": "2026-12-13T20:56:22.505229+00:00",
  "stats": {
-  "n": 775,
-  "n_avant": 463,
+  "n": 778,
+  "n_avant": 466,
   "dc": 77,
   "over": 58,
-  "btts": 53,
+  "btts": 54,
   "score": 17,
   "1x2": 56,
-  "n_fav": 375,
+  "n_fav": 377,
   "serre": 73,
-  "n_serre": 400,
+  "n_serre": 401,
   "base_dom": 46,
   "n_euro": 27,
   "dc_euro": 70,
-  "n_ctx": 302,
+  "n_ctx": 305,
   "brier_ctx": 0.609,
-  "brier_base": 0.607,
-  "n_h2h": 257,
-  "brier_h2h": 0.602,
+  "brier_base": 0.606,
+  "n_h2h": 259,
+  "brier_h2h": 0.603,
   "brier_noh2h": 0.602
  },
  "diag": [
   "Compétitions suivies : 92 dont 16 découvertes automatiquement",
-  "Matchs trouvés aujourd'hui par compétition : ecu.1 3, bol.1 2, eng.1 1, esp.1 1, esp.2 1, ita.1 1, fra.1 1, ned.1 1, por.1 1, col.1 1, per.1 1, fifa.friendly 1",
+  "Matchs trouvés aujourd'hui par compétition : bol.1 2, ecu.1 2, esp.1 1, esp.2 1, ita.1 1, fra.1 1, por.1 1, col.1 1, per.1 1, fifa.friendly 1, arg.2 1, hon.1 1",
   "Matchs ignorés car illisibles : 0",
   "Matchs sans données masqués (remplacés par d'autres) : 26",
   "Matchs africains affichés (à venir / live) : 0",
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:700~e:401879206\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 3 s"
+  "Durée du run : 5 s"
  ],
  "tickets": [
   {
@@ -198,8 +198,8 @@
        "pick": "Over 1.5 buts",
        "code": "O15",
        "p": 92,
-       "ok": null,
-       "score": null
+       "ok": true,
+       "score": "2-1"
       },
       {
        "id": "401874766",
@@ -225,7 +225,7 @@
       }
      ],
      "combined": 66.0,
-     "status": "en cours"
+     "status": "gagné"
     }
    ]
   },
@@ -2745,27 +2745,7 @@
    "kickoff": "2026-12-13T20:30Z",
    "prio": 2,
    "live_score": "0-0",
-   "minute": "8'"
-  },
-  {
-   "league": "Premier League",
-   "home": "Crystal Palace",
-   "away": "Manchester United",
-   "status": "live",
-   "conf": 79,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "2-1 (7%) · 1-2 (7%)",
-   "double_chance": "12 79%",
-   "corner": "N/D",
-   "over": "Over 2.5 78%",
-   "btts": "BTTS OUI 77%",
-   "analyse": "2026-12-13 | Buts attendus Crystal Palace 2.3 - Manchester United 1.9 | 1/N/2 : 45/21/34% | base sur 12 et 13 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (8 confrontations) : Crystal Palace 3V · 2N · Manchester United 3V (scores : 1-2 x3, 1-1, 1-0)  ||  Crystal Palace : 20e/20 (8 pts en 12 m.) | repos 3 j | prochains : Sunderland (Coupe de la Ligue (ENG), 3 j), Sunderland (Premier League, 7 j), Arsenal (Premier League, 14 j)  ||  Manchester United : 18e/20 (11 pts en 13 m.) | repos 5 j | prochains : Arsenal (Premier League, 7 j), Nottingham Forest (Premier League, 14 j)",
-   "day": "2026-12-13",
-   "kickoff": "2026-12-13T19:00Z",
-   "prio": 3,
-   "live_score": "2-1",
-   "minute": "90'+1'"
+   "minute": "17'"
   },
   {
    "league": "La Liga",
@@ -2785,7 +2765,7 @@
    "kickoff": "2026-12-13T20:00Z",
    "prio": 3,
    "live_score": "1-0",
-   "minute": "45'+1'"
+   "minute": "HT"
   },
   {
    "league": "Serie A",
@@ -2804,8 +2784,8 @@
    "day": "2026-12-13",
    "kickoff": "2026-12-13T19:45Z",
    "prio": 3,
-   "live_score": "0-0",
-   "minute": "HT"
+   "live_score": "1-1",
+   "minute": "53'"
   },
   {
    "league": "Ligue 1",
@@ -2825,7 +2805,7 @@
    "kickoff": "2026-12-13T19:45Z",
    "prio": 3,
    "live_score": "1-2",
-   "minute": "HT"
+   "minute": "51'"
   },
   {
    "league": "La Liga 2",
@@ -2845,27 +2825,7 @@
    "kickoff": "2026-12-13T20:00Z",
    "prio": 9,
    "live_score": "2-0",
-   "minute": "45'"
-  },
-  {
-   "league": "Eredivisie",
-   "home": "Ajax Amsterdam",
-   "away": "SC Cambuur",
-   "status": "live",
-   "conf": 51,
-   "victoire": "Victoire Ajax Amsterdam",
-   "score_exact": "2-1 (8%) · 3-1 (6%)",
-   "double_chance": "12 80%",
-   "corner": "N/D",
-   "over": "Over 2.5 75%",
-   "btts": "BTTS OUI 72%",
-   "analyse": "2026-12-13 | Buts attendus Ajax Amsterdam 2.2 - SC Cambuur 1.7 | 1/N/2 : 51/20/29% | base sur 13 et 12 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (2 confrontations) : Ajax Amsterdam 2V · 0N · SC Cambuur 0V (scores : 4-0, 5-0) - trop peu pour influer  ||  Ajax Amsterdam : 3e/18 (28 pts en 13 m.) | repos 3 j | match europeen proche : rotation possible | prochains : Getafe (Conference League, 4 j), Go Ahead Eagles (Eredivisie, 7 j)  ||  SC Cambuur : 6e/18 (19 pts en 12 m.) | repos 7 j | prochains : FC Groningen (Eredivisie, 7 j)",
-   "day": "2026-12-13",
-   "kickoff": "2026-12-13T19:00Z",
-   "prio": 9,
-   "live_score": "2-1",
-   "minute": "90'"
+   "minute": "HT"
   },
   {
    "league": "Liga Portugal",
@@ -2885,7 +2845,7 @@
    "kickoff": "2026-12-13T20:30Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "16'"
+   "minute": "25'"
   },
   {
    "league": "Argentine Primera B",
@@ -2905,7 +2865,7 @@
    "kickoff": "2026-12-13T20:00Z",
    "prio": 11,
    "live_score": "0-1",
-   "minute": "45'+3'"
+   "minute": "HT"
   },
   {
    "league": "Liga Bolivie",
@@ -2925,7 +2885,7 @@
    "kickoff": "2026-12-13T20:00Z",
    "prio": 12,
    "live_score": "1-2",
-   "minute": "45'"
+   "minute": "HT"
   },
   {
    "league": "Liga Bolivie",
@@ -2945,27 +2905,7 @@
    "kickoff": "2026-12-13T20:00Z",
    "prio": 12,
    "live_score": "0-1",
-   "minute": "45'"
-  },
-  {
-   "league": "Liga Equateur",
-   "home": "Independiente del Valle",
-   "away": "Barcelona SC",
-   "status": "live",
-   "conf": 52,
-   "victoire": "Victoire Independiente del Valle",
-   "score_exact": "2-1 (10%) · 3-1 (6%)",
-   "double_chance": "1X 77%",
-   "corner": "N/D",
-   "over": "Over 2.5 52%",
-   "btts": "BTTS OUI 53%",
-   "analyse": "2026-12-13 | Buts attendus Independiente del Valle 1.7 - Barcelona SC 1.0 | 1/N/2 : 52/24/23% | base sur 12 et 13 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (8 confrontations) : Independiente del Valle 4V · 2N · Barcelona SC 2V (scores : 1-1 x2, 1-0 x2, 2-3)  ||  Independiente del Valle : repos 8 j  ||  Barcelona SC : repos 7 j",
-   "day": "2026-12-13",
-   "kickoff": "2026-12-13T19:00Z",
-   "prio": 12,
-   "live_score": "1-1",
-   "minute": "87'"
+   "minute": "HT"
   },
   {
    "league": "Honduran Liga Nacional",
@@ -3650,6 +3590,66 @@
    "day": "2026-12-15",
    "kickoff": "2026-12-15T17:30Z",
    "prio": 13
+  },
+  {
+   "league": "Premier League",
+   "home": "Crystal Palace",
+   "away": "Manchester United",
+   "status": "finished",
+   "conf": 79,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "2-1 (7%) · 1-2 (7%)",
+   "double_chance": "12 79%",
+   "corner": "N/D",
+   "over": "Over 2.5 78%",
+   "btts": "BTTS OUI 77%",
+   "analyse": "Resultat 2-1 | 1X2 OK | DC OK | O/U OK | BTTS OK | Score OK | pronostic fige avant match",
+   "contexte": "Face-à-face (8 confrontations) : Crystal Palace 3V · 2N · Manchester United 3V (scores : 1-2 x3, 1-1, 1-0)  ||  Crystal Palace : 20e/20 (8 pts en 12 m.) | repos 3 j | prochains : Sunderland (Coupe de la Ligue (ENG), 3 j), Sunderland (Premier League, 7 j), Arsenal (Premier League, 14 j)  ||  Manchester United : 18e/20 (11 pts en 13 m.) | repos 5 j | prochains : Arsenal (Premier League, 7 j), Nottingham Forest (Premier League, 14 j)",
+   "day": "2026-12-13",
+   "kickoff": "2026-12-13T19:00Z",
+   "prio": 3,
+   "live_score": "2-1",
+   "minute": "FT"
+  },
+  {
+   "league": "Eredivisie",
+   "home": "Ajax Amsterdam",
+   "away": "SC Cambuur",
+   "status": "finished",
+   "conf": 51,
+   "victoire": "Victoire Ajax Amsterdam",
+   "score_exact": "2-1 (8%) · 3-1 (6%)",
+   "double_chance": "12 80%",
+   "corner": "N/D",
+   "over": "Over 2.5 75%",
+   "btts": "BTTS OUI 72%",
+   "analyse": "Resultat 2-1 | 1X2 OK | DC OK | O/U OK | BTTS OK | Score OK | pronostic fige avant match",
+   "contexte": "Face-à-face (2 confrontations) : Ajax Amsterdam 2V · 0N · SC Cambuur 0V (scores : 4-0, 5-0) - trop peu pour influer  ||  Ajax Amsterdam : 3e/18 (28 pts en 13 m.) | repos 3 j | match europeen proche : rotation possible | prochains : Getafe (Conference League, 4 j), Go Ahead Eagles (Eredivisie, 7 j)  ||  SC Cambuur : 6e/18 (19 pts en 12 m.) | repos 7 j | prochains : FC Groningen (Eredivisie, 7 j)",
+   "day": "2026-12-13",
+   "kickoff": "2026-12-13T19:00Z",
+   "prio": 9,
+   "live_score": "2-1",
+   "minute": "FT"
+  },
+  {
+   "league": "Liga Equateur",
+   "home": "Independiente del Valle",
+   "away": "Barcelona SC",
+   "status": "finished",
+   "conf": 52,
+   "victoire": "Victoire Independiente del Valle",
+   "score_exact": "2-1 (10%) · 3-1 (6%)",
+   "double_chance": "1X 77%",
+   "corner": "N/D",
+   "over": "Over 2.5 52%",
+   "btts": "BTTS OUI 53%",
+   "analyse": "Resultat 1-1 | 1X2 RATE | DC OK | O/U RATE | BTTS OK | Score RATE | pronostic fige avant match",
+   "contexte": "Face-à-face (8 confrontations) : Independiente del Valle 4V · 2N · Barcelona SC 2V (scores : 1-1 x2, 1-0 x2, 2-3)  ||  Independiente del Valle : repos 8 j  ||  Barcelona SC : repos 7 j",
+   "day": "2026-12-13",
+   "kickoff": "2026-12-13T19:00Z",
+   "prio": 12,
+   "live_score": "1-1",
+   "minute": "FT"
   },
   {
    "league": "Serie B",
@@ -4389,66 +4389,6 @@
    "kickoff": "2026-12-13T15:00Z",
    "prio": 13,
    "live_score": "1-3",
-   "minute": "FT"
-  },
-  {
-   "league": "Bundesliga",
-   "home": "Mainz",
-   "away": "SC Freiburg",
-   "status": "finished",
-   "conf": 70,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "1-2 (9%) · 2-1 (6%)",
-   "double_chance": "12 70%",
-   "corner": "N/D",
-   "over": "Over 2.5 65%",
-   "btts": "BTTS OUI 70%",
-   "analyse": "Resultat 1-4 | 1X2 OK | DC OK | O/U OK | BTTS OK | Score RATE | pronostic fige avant match",
-   "contexte": "Face-à-face (8 confrontations) : Mainz 0V · 4N · SC Freiburg 4V (scores : 1-1 x2, 0-1 x2, 1-2)  ||  Mainz : 12e/18 (15 pts en 11 m.) | repos 8 j | prochains : FC Cologne (Bundesliga, 6 j)  ||  SC Freiburg : 3e/18 (24 pts en 12 m.) | repos 3 j | match europeen proche : rotation possible | prochains : Kauno Zalgiris (Conference League, 4 j), VfB Stuttgart (Bundesliga, 7 j)",
-   "day": "2026-12-13",
-   "kickoff": "2026-12-13T14:30Z",
-   "prio": 3,
-   "live_score": "1-4",
-   "minute": "FT"
-  },
-  {
-   "league": "Premier League",
-   "home": "Arsenal",
-   "away": "AFC Bournemouth",
-   "status": "finished",
-   "conf": 54,
-   "victoire": "Victoire Arsenal",
-   "score_exact": "1-0 (14%) · 2-0 (11%)",
-   "double_chance": "12 82%",
-   "corner": "N/D",
-   "over": "Under 2.5 52%",
-   "btts": "BTTS NON 54%",
-   "analyse": "Resultat 4-1 | 1X2 OK | DC OK | O/U RATE | BTTS RATE | Score RATE | pronostic fige avant match",
-   "contexte": "Face-à-face (8 confrontations) : Arsenal 5V · 0N · AFC Bournemouth 3V (scores : 3-0 x2, 3-2 x2, 1-2 x2)  ||  Arsenal : 1e/20 (28 pts en 13 m.) | repos 4 j | prochains : Manchester United (Premier League, 7 j), Crystal Palace (Premier League, 14 j)  ||  AFC Bournemouth : 7e/20 (21 pts en 12 m.) | repos 3 j | prochains : Liverpool (Coupe de la Ligue (ENG), 3 j), Coventry City (Premier League, 6 j), Tottenham Hotspur (Premier League, 13 j)",
-   "day": "2026-12-13",
-   "kickoff": "2026-12-13T14:00Z",
-   "prio": 3,
-   "live_score": "4-1",
-   "minute": "FT"
-  },
-  {
-   "league": "Premier League",
-   "home": "Brighton & Hove Albion",
-   "away": "Everton",
-   "status": "finished",
-   "conf": 53,
-   "victoire": "Victoire Brighton & Hove Albion",
-   "score_exact": "1-0 (12%) · 2-0 (11%)",
-   "double_chance": "1X 80%",
-   "corner": "N/D",
-   "over": "Under 2.5 56%",
-   "btts": "BTTS NON 56%",
-   "analyse": "Resultat 2-1 | 1X2 OK | DC OK | O/U RATE | BTTS RATE | Score RATE | pronostic fige avant match",
-   "contexte": "Face-à-face (8 confrontations) : Brighton & Hove Albion 2V · 3N · Everton 3V (scores : 1-1 x3, 4-1, 1-5)  ||  Brighton & Hove Albion : 5e/20 (21 pts en 13 m.) | repos 3 j | match europeen proche : rotation possible | prochains : Panathinaikos (Conference League, 4 j), Ipswich Town (Premier League, 7 j), Fulham (Premier League, 13 j)  ||  Everton : 14e/20 (14 pts en 12 m.) | repos 7 j | prochains : Fleetwood Town (Coupe de la Ligue (ENG), 4 j), Nottingham Forest (Premier League, 7 j), Sunderland (Premier League, 13 j)",
-   "day": "2026-12-13",
-   "kickoff": "2026-12-13T14:00Z",
-   "prio": 3,
-   "live_score": "2-1",
    "minute": "FT"
   }
  ]
