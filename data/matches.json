@@ -1,7 +1,7 @@
 {
- "date": "2026-12-13 16:10 UTC",
+ "date": "2026-12-13 16:19 UTC",
  "version": "V17",
- "ts": "2026-12-13T16:10:51.732179+00:00",
+ "ts": "2026-12-13T16:19:20.382878+00:00",
  "stats": {
   "n": 745,
   "n_avant": 433,
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:700~e:401879206\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 7 s"
+  "Durée du run : 3 s"
  ],
  "tickets": [
   {
@@ -2764,8 +2764,28 @@
    "day": "2026-12-13",
    "kickoff": "2026-12-13T14:30Z",
    "prio": 3,
-   "live_score": "1-3",
-   "minute": "82'"
+   "live_score": "1-4",
+   "minute": "90'"
+  },
+  {
+   "league": "Ligue 1",
+   "home": "Stade Rennais",
+   "away": "AS Monaco",
+   "status": "live",
+   "conf": 81,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "1-2 (9%) · 2-1 (7%)",
+   "double_chance": "12 81%",
+   "corner": "N/D",
+   "over": "Over 2.5 75%",
+   "btts": "BTTS OUI 73%",
+   "analyse": "2026-12-13 | Buts attendus Stade Rennais 2.0 - AS Monaco 1.9 | 1/N/2 : 37/19/44% | base sur 12 et 12 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (8 confrontations) : Stade Rennais 2V · 1N · AS Monaco 5V (scores : 1-2 x2, 1-1, 2-0)  ||  Stade Rennais : 9e/18 (19 pts en 12 m.) | repos 3 j | prochains : Sablé FC (Coupe de France, 7 j)  ||  AS Monaco : 5e/18 (20 pts en 12 m.) | repos 3 j | match europeen proche : rotation possible | prochains : Lincoln Red Imps (Conference League, 4 j), Riviera (Coupe de France, 7 j)",
+   "day": "2026-12-13",
+   "kickoff": "2026-12-13T16:15Z",
+   "prio": 3,
+   "live_score": "0-0",
+   "minute": "4'"
   },
   {
    "league": "La Liga 2",
@@ -2788,6 +2808,26 @@
    "minute": "HT"
   },
   {
+   "league": "Serie B",
+   "home": "US Avellino",
+   "away": "Empoli",
+   "status": "live",
+   "conf": 70,
+   "victoire": "Victoire US Avellino",
+   "score_exact": "3-0 (9%) · 4-0 (5%)",
+   "double_chance": "1X 89%",
+   "corner": "N/D",
+   "over": "Over 2.5 54%",
+   "btts": "BTTS NON 55%",
+   "analyse": "2026-12-13 | Buts attendus US Avellino 2.1 - Empoli 0.7 | 1/N/2 : 70/19/11% | base sur 14 et 15 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (2 confrontations) : US Avellino 0V · 0N · Empoli 2V (scores : 0-3, 0-1) - trop peu pour influer  ||  US Avellino : 11e/20 (20 pts en 14 m.) | repos 4 j | prochains : Carrarese (Serie B, 6 j), Juve Stabia (Serie B, 13 j)  ||  Empoli : 20e/20 (8 pts en 15 m.) | repos 4 j | prochains : Sampdoria (Serie B, 6 j), Catanzaro (Serie B, 14 j)",
+   "day": "2026-12-13",
+   "kickoff": "2026-12-13T16:15Z",
+   "prio": 9,
+   "live_score": "0-0",
+   "minute": "1'"
+  },
+  {
    "league": "Eredivisie",
    "home": "AZ Alkmaar",
    "away": "NEC Nijmegen",
@@ -2804,8 +2844,8 @@
    "day": "2026-12-13",
    "kickoff": "2026-12-13T15:45Z",
    "prio": 9,
-   "live_score": "0-0",
-   "minute": "25'"
+   "live_score": "0-1",
+   "minute": "34'"
   },
   {
    "league": "Liga Portugal",
@@ -2824,8 +2864,8 @@
    "day": "2026-12-13",
    "kickoff": "2026-12-13T15:30Z",
    "prio": 9,
-   "live_score": "0-0",
-   "minute": "40'"
+   "live_score": "0-1",
+   "minute": "HT"
   },
   {
    "league": "Liga Portugal",
@@ -2844,8 +2884,8 @@
    "day": "2026-12-13",
    "kickoff": "2026-12-13T15:30Z",
    "prio": 9,
-   "live_score": "1-1",
-   "minute": "41'"
+   "live_score": "2-1",
+   "minute": "HT"
   },
   {
    "league": "Pro League",
@@ -2864,8 +2904,8 @@
    "day": "2026-12-13",
    "kickoff": "2026-12-13T15:00Z",
    "prio": 9,
-   "live_score": "2-0",
-   "minute": "53'"
+   "live_score": "2-1",
+   "minute": "61'"
   },
   {
    "league": "Super Lig",
@@ -2884,8 +2924,8 @@
    "day": "2026-12-13",
    "kickoff": "2026-12-13T16:00Z",
    "prio": 9,
-   "live_score": "0-0",
-   "minute": "9'"
+   "live_score": "0-1",
+   "minute": "17'"
   },
   {
    "league": "Scottish Premiership",
@@ -2905,7 +2945,7 @@
    "kickoff": "2026-12-13T15:00Z",
    "prio": 9,
    "live_score": "2-0",
-   "minute": "53'"
+   "minute": "61'"
   },
   {
    "league": "Super League (GRE)",
@@ -2925,7 +2965,7 @@
    "kickoff": "2026-12-13T15:00Z",
    "prio": 9,
    "live_score": "1-1",
-   "minute": "52'"
+   "minute": "60'"
   },
   {
    "league": "Bundesliga (AUT)",
@@ -2945,7 +2985,7 @@
    "kickoff": "2026-12-13T16:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "10'"
+   "minute": "19'"
   },
   {
    "league": "Norwegian Eliteserien",
@@ -2965,7 +3005,7 @@
    "kickoff": "2026-12-13T16:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "10'"
+   "minute": "19'"
   },
   {
    "league": "Norwegian Eliteserien",
@@ -2984,8 +3024,8 @@
    "day": "2026-12-13",
    "kickoff": "2026-12-13T16:00Z",
    "prio": 9,
-   "live_score": "0-0",
-   "minute": "10'"
+   "live_score": "0-1",
+   "minute": "18'"
   },
   {
    "league": "Norwegian Eliteserien",
@@ -3005,7 +3045,7 @@
    "kickoff": "2026-12-13T16:00Z",
    "prio": 9,
    "live_score": "0-1",
-   "minute": "10'"
+   "minute": "18'"
   },
   {
    "league": "Norwegian Eliteserien",
@@ -3025,7 +3065,7 @@
    "kickoff": "2026-12-13T16:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "9'"
+   "minute": "18'"
   },
   {
    "league": "Norwegian Eliteserien",
@@ -3045,7 +3085,7 @@
    "kickoff": "2026-12-13T16:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "11'"
+   "minute": "19'"
   },
   {
    "league": "Norwegian Eliteserien",
@@ -3064,8 +3104,8 @@
    "day": "2026-12-13",
    "kickoff": "2026-12-13T16:00Z",
    "prio": 9,
-   "live_score": "1-0",
-   "minute": "10'"
+   "live_score": "2-0",
+   "minute": "19'"
   },
   {
    "league": "Norwegian Eliteserien",
@@ -3085,7 +3125,7 @@
    "kickoff": "2026-12-13T16:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "8'"
+   "minute": "16'"
   },
   {
    "league": "Norwegian Eliteserien",
@@ -3105,7 +3145,7 @@
    "kickoff": "2026-12-13T16:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "11'"
+   "minute": "19'"
   },
   {
    "league": "Liga F (F)",
@@ -3125,7 +3165,7 @@
    "kickoff": "2026-12-13T15:00Z",
    "prio": 11,
    "live_score": "2-0",
-   "minute": "51'"
+   "minute": "59'"
   },
   {
    "league": "English Women's FA Cup",
@@ -3145,7 +3185,7 @@
    "kickoff": "2026-12-13T14:00Z",
    "prio": 13,
    "live_score": "2-2",
-   "minute": "103'"
+   "minute": "108'"
   },
   {
    "league": "Scottish League Cup",
@@ -3165,7 +3205,7 @@
    "kickoff": "2026-12-13T15:00Z",
    "prio": 13,
    "live_score": "1-1",
-   "minute": "50'"
+   "minute": "58'"
   },
   {
    "league": "Matchs amicaux internationaux",
@@ -3184,24 +3224,6 @@
    "day": "2026-12-13",
    "kickoff": "2026-12-13T20:30Z",
    "prio": 2
-  },
-  {
-   "league": "Ligue 1",
-   "home": "Stade Rennais",
-   "away": "AS Monaco",
-   "status": "today",
-   "conf": 81,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "1-2 (9%) · 2-1 (7%)",
-   "double_chance": "12 81%",
-   "corner": "N/D",
-   "over": "Over 2.5 75%",
-   "btts": "BTTS OUI 73%",
-   "analyse": "2026-12-13 | Buts attendus Stade Rennais 2.0 - AS Monaco 1.9 | 1/N/2 : 37/19/44% | base sur 12 et 12 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (8 confrontations) : Stade Rennais 2V · 1N · AS Monaco 5V (scores : 1-2 x2, 1-1, 2-0)  ||  Stade Rennais : 9e/18 (19 pts en 12 m.) | repos 3 j | prochains : Sablé FC (Coupe de France, 7 j)  ||  AS Monaco : 5e/18 (20 pts en 12 m.) | repos 3 j | match europeen proche : rotation possible | prochains : Lincoln Red Imps (Conference League, 4 j), Riviera (Coupe de France, 7 j)",
-   "day": "2026-12-13",
-   "kickoff": "2026-12-13T16:15Z",
-   "prio": 3
   },
   {
    "league": "Premier League",
@@ -3364,24 +3386,6 @@
    "day": "2026-12-13",
    "kickoff": "2026-12-13T20:00Z",
    "prio": 3
-  },
-  {
-   "league": "Serie B",
-   "home": "US Avellino",
-   "away": "Empoli",
-   "status": "today",
-   "conf": 70,
-   "victoire": "Victoire US Avellino",
-   "score_exact": "3-0 (9%) · 4-0 (5%)",
-   "double_chance": "1X 89%",
-   "corner": "N/D",
-   "over": "Over 2.5 54%",
-   "btts": "BTTS NON 55%",
-   "analyse": "2026-12-13 | Buts attendus US Avellino 2.1 - Empoli 0.7 | 1/N/2 : 70/19/11% | base sur 14 et 15 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (2 confrontations) : US Avellino 0V · 0N · Empoli 2V (scores : 0-3, 0-1) - trop peu pour influer  ||  US Avellino : 11e/20 (20 pts en 14 m.) | repos 4 j | prochains : Carrarese (Serie B, 6 j), Juve Stabia (Serie B, 13 j)  ||  Empoli : 20e/20 (8 pts en 15 m.) | repos 4 j | prochains : Sampdoria (Serie B, 6 j), Catanzaro (Serie B, 14 j)",
-   "day": "2026-12-13",
-   "kickoff": "2026-12-13T16:15Z",
-   "prio": 9
   },
   {
    "league": "Super League (GRE)",
@@ -3886,6 +3890,42 @@
    "day": "2026-12-14",
    "kickoff": "2026-12-14T20:00Z",
    "prio": 3
+  },
+  {
+   "league": "Guatemalan Liga Nacional",
+   "home": "Antigua GFC",
+   "away": "Xelajú MC",
+   "status": "today",
+   "conf": 74,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "2-1 (9%) · 1-2 (7%)",
+   "double_chance": "12 74%",
+   "corner": "N/D",
+   "over": "Under 2.5 54%",
+   "btts": "BTTS OUI 50%",
+   "analyse": "2026-12-14 | Buts attendus Antigua GFC 1.4 - Xelajú MC 1.1 | 1/N/2 : 44/26/29% | base sur 19 et 21 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (8 confrontations) : Antigua GFC 4V · 2N · Xelajú MC 2V (scores : 2-0 x2, 1-1 x2, 2-1)  ||  Antigua GFC : repos 3 j  ||  Xelajú MC : repos 3 j",
+   "day": "2026-12-14",
+   "kickoff": "2026-12-14T00:00Z",
+   "prio": 9
+  },
+  {
+   "league": "Super Lig",
+   "home": "Gaziantep FK",
+   "away": "Besiktas",
+   "status": "today",
+   "conf": 61,
+   "victoire": "Victoire Besiktas",
+   "score_exact": "1-2 (8%) · 1-3 (7%)",
+   "double_chance": "X2 84%",
+   "corner": "N/D",
+   "over": "Over 2.5 65%",
+   "btts": "BTTS OUI 59%",
+   "analyse": "2026-12-14 | Buts attendus Gaziantep FK 1.0 - Besiktas 2.5 | 1/N/2 : 16/23/61% | base sur 11 et 12 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (8 confrontations) : Gaziantep FK 2V · 3N · Besiktas 3V (scores : 1-1 x2, 0-2 x2, 0-3)  ||  Gaziantep FK : 17e/18 (4 pts en 11 m.) | repos 9 j | prochains : Samsunspor (Super Lig, 6 j)  ||  Besiktas : 4e/18 (26 pts en 12 m.) | repos 4 j | prochains : Caykur Rizespor (Super Lig, 6 j)",
+   "day": "2026-12-14",
+   "kickoff": "2026-12-14T17:00Z",
+   "prio": 9
   },
   {
    "league": "Premier League",
