@@ -1,7 +1,7 @@
 {
- "date": "2026-12-13 17:00 UTC",
+ "date": "2026-12-13 17:09 UTC",
  "version": "V17",
- "ts": "2026-12-13T17:00:55.544944+00:00",
+ "ts": "2026-12-13T17:09:12.569679+00:00",
  "stats": {
   "n": 751,
   "n_avant": 439,
@@ -29,12 +29,12 @@
   "Matchs ignorés car illisibles : 0",
   "Matchs sans données masqués (remplacés par d'autres) : 28",
   "Matchs africains affichés (à venir / live) : 0",
-  "Matchs ajoutés par le filet « tous les matchs ESPN » : 11",
+  "Matchs ajoutés par le filet « tous les matchs ESPN » : 10",
   "Cartes à venir affichées : 40 (jours : 2026-12-13, 2026-12-14, 2026-12-15)",
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:700~e:401879206\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 4 s"
+  "Durée du run : 3 s"
  ],
  "tickets": [
   {
@@ -2745,7 +2745,7 @@
    "kickoff": "2026-12-13T16:30Z",
    "prio": 3,
    "live_score": "0-2",
-   "minute": "30'"
+   "minute": "39'"
   },
   {
    "league": "La Liga",
@@ -2764,8 +2764,8 @@
    "day": "2026-12-13",
    "kickoff": "2026-12-13T15:15Z",
    "prio": 3,
-   "live_score": "1-0",
-   "minute": "85'"
+   "live_score": "1-1",
+   "minute": "90'+3'"
   },
   {
    "league": "Serie A",
@@ -2785,7 +2785,7 @@
    "kickoff": "2026-12-13T17:00Z",
    "prio": 3,
    "live_score": "0-0",
-   "minute": "1'"
+   "minute": "9'"
   },
   {
    "league": "Bundesliga",
@@ -2805,7 +2805,7 @@
    "kickoff": "2026-12-13T16:30Z",
    "prio": 3,
    "live_score": "1-1",
-   "minute": "31'"
+   "minute": "39'"
   },
   {
    "league": "Ligue 1",
@@ -2824,8 +2824,8 @@
    "day": "2026-12-13",
    "kickoff": "2026-12-13T16:15Z",
    "prio": 3,
-   "live_score": "1-1",
-   "minute": "45'+1'"
+   "live_score": "2-1",
+   "minute": "HT"
   },
   {
    "league": "La Liga 2",
@@ -2845,7 +2845,7 @@
    "kickoff": "2026-12-13T15:15Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "85'"
+   "minute": "90'+3'"
   },
   {
    "league": "Serie B",
@@ -2865,7 +2865,7 @@
    "kickoff": "2026-12-13T16:15Z",
    "prio": 9,
    "live_score": "1-1",
-   "minute": "43'"
+   "minute": "HT"
   },
   {
    "league": "Eredivisie",
@@ -2885,7 +2885,7 @@
    "kickoff": "2026-12-13T15:45Z",
    "prio": 9,
    "live_score": "0-1",
-   "minute": "58'"
+   "minute": "66'"
   },
   {
    "league": "Liga Portugal",
@@ -2905,7 +2905,7 @@
    "kickoff": "2026-12-13T15:30Z",
    "prio": 9,
    "live_score": "0-1",
-   "minute": "74'"
+   "minute": "82'"
   },
   {
    "league": "Liga Portugal",
@@ -2925,7 +2925,7 @@
    "kickoff": "2026-12-13T15:30Z",
    "prio": 9,
    "live_score": "2-2",
-   "minute": "72'"
+   "minute": "80'"
   },
   {
    "league": "Super Lig",
@@ -2945,7 +2945,7 @@
    "kickoff": "2026-12-13T16:00Z",
    "prio": 9,
    "live_score": "1-1",
-   "minute": "HT"
+   "minute": "46'"
   },
   {
    "league": "Super League (GRE)",
@@ -2965,7 +2965,7 @@
    "kickoff": "2026-12-13T17:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "1'"
+   "minute": "9'"
   },
   {
    "league": "Bundesliga (AUT)",
@@ -2985,7 +2985,7 @@
    "kickoff": "2026-12-13T16:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "HT"
+   "minute": "48'"
   },
   {
    "league": "Norwegian Eliteserien",
@@ -3005,7 +3005,7 @@
    "kickoff": "2026-12-13T16:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "HT"
+   "minute": "49'"
   },
   {
    "league": "Norwegian Eliteserien",
@@ -3025,7 +3025,7 @@
    "kickoff": "2026-12-13T16:00Z",
    "prio": 9,
    "live_score": "0-1",
-   "minute": "HT"
+   "minute": "49'"
   },
   {
    "league": "Norwegian Eliteserien",
@@ -3045,7 +3045,7 @@
    "kickoff": "2026-12-13T16:00Z",
    "prio": 9,
    "live_score": "0-1",
-   "minute": "HT"
+   "minute": "49'"
   },
   {
    "league": "Norwegian Eliteserien",
@@ -3065,7 +3065,7 @@
    "kickoff": "2026-12-13T16:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "HT"
+   "minute": "49'"
   },
   {
    "league": "Norwegian Eliteserien",
@@ -3084,8 +3084,8 @@
    "day": "2026-12-13",
    "kickoff": "2026-12-13T16:00Z",
    "prio": 9,
-   "live_score": "3-0",
-   "minute": "HT"
+   "live_score": "4-0",
+   "minute": "49'"
   },
   {
    "league": "Norwegian Eliteserien",
@@ -3105,7 +3105,7 @@
    "kickoff": "2026-12-13T16:00Z",
    "prio": 9,
    "live_score": "2-0",
-   "minute": "HT"
+   "minute": "49'"
   },
   {
    "league": "Norwegian Eliteserien",
@@ -3125,7 +3125,7 @@
    "kickoff": "2026-12-13T16:00Z",
    "prio": 9,
    "live_score": "0-2",
-   "minute": "HT"
+   "minute": "48'"
   },
   {
    "league": "Norwegian Eliteserien",
@@ -3145,7 +3145,7 @@
    "kickoff": "2026-12-13T16:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "HT"
+   "minute": "49'"
   },
   {
    "league": "Liga F (F)",
@@ -3165,7 +3165,7 @@
    "kickoff": "2026-12-13T16:30Z",
    "prio": 11,
    "live_score": "0-0",
-   "minute": "30'"
+   "minute": "38'"
   },
   {
    "league": "Matchs amicaux internationaux",
