@@ -1,40 +1,40 @@
 {
- "date": "2026-12-13 13:07 UTC",
+ "date": "2026-12-13 13:15 UTC",
  "version": "V17",
- "ts": "2026-12-13T13:07:05.982275+00:00",
+ "ts": "2026-12-13T13:15:30.710128+00:00",
  "stats": {
-  "n": 706,
-  "n_avant": 402,
+  "n": 709,
+  "n_avant": 405,
   "dc": 77,
   "over": 57,
-  "btts": 53,
+  "btts": 54,
   "score": 17,
-  "1x2": 56,
-  "n_fav": 335,
+  "1x2": 57,
+  "n_fav": 338,
   "serre": 73,
   "n_serre": 371,
   "base_dom": 46,
   "n_euro": 27,
   "dc_euro": 70,
-  "n_ctx": 259,
-  "brier_ctx": 0.616,
-  "brier_base": 0.613,
+  "n_ctx": 261,
+  "brier_ctx": 0.612,
+  "brier_base": 0.609,
   "n_h2h": 221,
   "brier_h2h": 0.606,
   "brier_noh2h": 0.605
  },
  "diag": [
   "Compétitions suivies : 91 dont 15 découvertes automatiquement",
-  "Matchs trouvés aujourd'hui par compétition : nor.1 8, eng.1 5, esp.2 5, ita.2 5, ned.1 5, esp.1 4, ita.1 4, por.1 4, bel.1 4, eng.w.1 4, ger.1 3, ger.2 3",
+  "Matchs trouvés aujourd'hui par compétition : nor.1 8, eng.1 5, esp.2 5, ita.2 5, esp.1 4, ita.1 4, ned.1 4, por.1 4, bel.1 4, eng.w.1 4, ger.1 3, ger.2 3",
   "Matchs ignorés car illisibles : 0",
-  "Matchs sans données masqués (remplacés par d'autres) : 25",
+  "Matchs sans données masqués (remplacés par d'autres) : 28",
   "Matchs africains affichés (à venir / live) : 0",
   "Matchs ajoutés par le filet « tous les matchs ESPN » : 31",
   "Cartes à venir affichées : 40 (jours : 2026-12-13, 2026-12-14, 2026-12-15)",
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:700~e:401879206\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 12 s"
+  "Durée du run : 5 s"
  ],
  "tickets": [
   {
@@ -220,8 +220,8 @@
        "pick": "Over 1.5 buts",
        "code": "O15",
        "p": 91,
-       "ok": null,
-       "score": null
+       "ok": true,
+       "score": "4-1"
       }
      ],
      "combined": 66.0,
@@ -2744,8 +2744,8 @@
    "day": "2026-12-13",
    "kickoff": "2026-12-13T13:00Z",
    "prio": 3,
-   "live_score": "0-1",
-   "minute": "5'"
+   "live_score": "0-0",
+   "minute": "13'"
   },
   {
    "league": "Serie A",
@@ -2764,8 +2764,8 @@
    "day": "2026-12-13",
    "kickoff": "2026-12-13T11:30Z",
    "prio": 3,
-   "live_score": "1-1",
-   "minute": "72'"
+   "live_score": "2-1",
+   "minute": "81'"
   },
   {
    "league": "La Liga 2",
@@ -2785,7 +2785,7 @@
    "kickoff": "2026-12-13T13:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "6'"
+   "minute": "14'"
   },
   {
    "league": "2. Bundesliga",
@@ -2805,7 +2805,7 @@
    "kickoff": "2026-12-13T12:30Z",
    "prio": 9,
    "live_score": "0-1",
-   "minute": "37'"
+   "minute": "45'"
   },
   {
    "league": "2. Bundesliga",
@@ -2824,8 +2824,8 @@
    "day": "2026-12-13",
    "kickoff": "2026-12-13T12:30Z",
    "prio": 9,
-   "live_score": "1-1",
-   "minute": "37'"
+   "live_score": "2-1",
+   "minute": "45'"
   },
   {
    "league": "2. Bundesliga",
@@ -2845,27 +2845,7 @@
    "kickoff": "2026-12-13T12:30Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "35'"
-  },
-  {
-   "league": "Eredivisie",
-   "home": "PSV Eindhoven",
-   "away": "Telstar",
-   "status": "live",
-   "conf": 76,
-   "victoire": "Victoire PSV Eindhoven",
-   "score_exact": "2-1 (8%) · 3-1 (8%)",
-   "double_chance": "1X 89%",
-   "corner": "N/D",
-   "over": "Over 2.5 77%",
-   "btts": "BTTS OUI 63%",
-   "analyse": "2026-12-13 | Buts attendus PSV Eindhoven 3.0 - Telstar 1.1 | 1/N/2 : 76/14/11% | base sur 12 et 13 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (2 confrontations) : PSV Eindhoven 0V · 0N · Telstar 2V (scores : 0-2, 1-3) - trop peu pour influer  ||  PSV Eindhoven : 2e/18 (28 pts en 12 m.) | repos 4 j | prochains : PEC Zwolle (Eredivisie, 7 j)  ||  Telstar : 17e/18 (8 pts en 13 m.) | repos 9 j | prochains : Willem II (Eredivisie, 5 j)",
-   "day": "2026-12-13",
-   "kickoff": "2026-12-13T11:15Z",
-   "prio": 9,
-   "live_score": "3-1",
-   "minute": "90'+2'"
+   "minute": "43'"
   },
   {
    "league": "Pro League",
@@ -2885,7 +2865,7 @@
    "kickoff": "2026-12-13T12:30Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "35'"
+   "minute": "43'"
   },
   {
    "league": "Super Lig",
@@ -2905,7 +2885,7 @@
    "kickoff": "2026-12-13T13:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "7'"
+   "minute": "16'"
   },
   {
    "league": "Super Lig",
@@ -2925,7 +2905,7 @@
    "kickoff": "2026-12-13T13:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "5'"
+   "minute": "14'"
   },
   {
    "league": "Indian Super League",
@@ -2945,7 +2925,7 @@
    "kickoff": "2026-12-13T11:30Z",
    "prio": 9,
    "live_score": "0-2",
-   "minute": "78'"
+   "minute": "86'"
   },
   {
    "league": "Indian Football League",
@@ -2965,7 +2945,7 @@
    "kickoff": "2026-12-13T13:00Z",
    "prio": 10,
    "live_score": "0-0",
-   "minute": "6'"
+   "minute": "14'"
   },
   {
    "league": "Women's Super League (F)",
@@ -2985,7 +2965,7 @@
    "kickoff": "2026-12-13T12:00Z",
    "prio": 11,
    "live_score": "1-1",
-   "minute": "51'"
+   "minute": "59'"
   },
   {
    "league": "Women's Super League (F)",
@@ -3005,7 +2985,7 @@
    "kickoff": "2026-12-13T12:00Z",
    "prio": 11,
    "live_score": "1-0",
-   "minute": "50'"
+   "minute": "58'"
   },
   {
    "league": "English Women's FA Cup",
@@ -3025,7 +3005,7 @@
    "kickoff": "2026-12-13T12:00Z",
    "prio": 13,
    "live_score": "1-0",
-   "minute": "47'"
+   "minute": "55'"
   },
   {
    "league": "English Women's FA Cup",
@@ -3045,7 +3025,7 @@
    "kickoff": "2026-12-13T13:00Z",
    "prio": 13,
    "live_score": "0-0",
-   "minute": "6'"
+   "minute": "15'"
   },
   {
    "league": "English Women's FA Cup",
@@ -3065,7 +3045,7 @@
    "kickoff": "2026-12-13T13:00Z",
    "prio": 13,
    "live_score": "0-0",
-   "minute": "7'"
+   "minute": "15'"
   },
   {
    "league": "English Women's FA Cup",
@@ -3085,7 +3065,7 @@
    "kickoff": "2026-12-13T13:00Z",
    "prio": 13,
    "live_score": "0-0",
-   "minute": "7'"
+   "minute": "15'"
   },
   {
    "league": "English Women's FA Cup",
@@ -3105,27 +3085,7 @@
    "kickoff": "2026-12-13T13:00Z",
    "prio": 13,
    "live_score": "0-0",
-   "minute": "7'"
-  },
-  {
-   "league": "Dutch KNVB Beker Vrouwen",
-   "home": "FC Twente",
-   "away": "PEC Zwolle",
-   "status": "live",
-   "conf": 67,
-   "victoire": "Victoire FC Twente",
-   "score_exact": "3-0 (9%) · 4-0 (4%)",
-   "double_chance": "1X 87%",
-   "corner": "N/D",
-   "over": "Over 2.5 52%",
-   "btts": "BTTS NON 55%",
-   "analyse": "2026-12-13 | Buts attendus FC Twente 2.0 - PEC Zwolle 0.7 | 1/N/2 : 67/20/13% | base sur 13 et 12 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "FC Twente : 4e/18 (27 pts en 13 m.) | repos 3 j | match europeen proche : rotation possible | prochains : Kairat Almaty (Conference League, 4 j), Feyenoord Rotterdam (Eredivisie, 7 j)  ||  PEC Zwolle : 10e/18 (14 pts en 12 m.) | repos 1 j | prochains : PSV Eindhoven (Eredivisie, 7 j)",
-   "day": "2026-12-13",
-   "kickoff": "2026-12-13T11:15Z",
-   "prio": 13,
-   "live_score": "1-0",
-   "minute": "90'+4'"
+   "minute": "15'"
   },
   {
    "league": "Dutch KNVB Beker Vrouwen",
@@ -3144,28 +3104,8 @@
    "day": "2026-12-13",
    "kickoff": "2026-12-13T11:15Z",
    "prio": 13,
-   "live_score": "2-1",
-   "minute": "90'+2'"
-  },
-  {
-   "league": "Dutch KNVB Beker Vrouwen",
-   "home": "Jong Ajax",
-   "away": "Ajax Amsterdam",
-   "status": "live",
-   "conf": 63,
-   "victoire": "Victoire Ajax Amsterdam",
-   "score_exact": "1-2 (10%) · 1-3 (7%)",
-   "double_chance": "X2 82%",
-   "corner": "N/D",
-   "over": "Over 2.5 66%",
-   "btts": "BTTS OUI 61%",
-   "analyse": "2026-12-13 | Buts attendus Jong Ajax 1.1 - Ajax Amsterdam 2.3 | 1/N/2 : 18/19/63% | base sur 15 et 13 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Jong Ajax : repos 2 j | prochains : RKC Waalwijk (Dutch Keuken Kampioen Divisie, 5 j)  ||  Ajax Amsterdam : 3e/18 (28 pts en 13 m.) | repos 3 j | match europeen proche : rotation possible | prochains : SC Cambuur (Eredivisie, 0 j), Getafe (Conference League, 4 j), Go Ahead Eagles (Eredivisie, 7 j)",
-   "day": "2026-12-13",
-   "kickoff": "2026-12-13T11:15Z",
-   "prio": 13,
-   "live_score": "1-5",
-   "minute": "90'+1'"
+   "live_score": "2-2",
+   "minute": "ET"
   },
   {
    "league": "Matchs amicaux internationaux",
@@ -3886,6 +3826,66 @@
    "day": "2026-12-13",
    "kickoff": "2026-12-13T17:30Z",
    "prio": 9
+  },
+  {
+   "league": "Eredivisie",
+   "home": "PSV Eindhoven",
+   "away": "Telstar",
+   "status": "finished",
+   "conf": 76,
+   "victoire": "Victoire PSV Eindhoven",
+   "score_exact": "2-1 (8%) · 3-1 (8%)",
+   "double_chance": "1X 89%",
+   "corner": "N/D",
+   "over": "Over 2.5 77%",
+   "btts": "BTTS OUI 63%",
+   "analyse": "Resultat 4-1 | 1X2 OK | DC OK | O/U OK | BTTS OK | Score RATE | pronostic fige avant match",
+   "contexte": "Face-à-face (2 confrontations) : PSV Eindhoven 0V · 0N · Telstar 2V (scores : 0-2, 1-3) - trop peu pour influer  ||  PSV Eindhoven : 2e/18 (28 pts en 12 m.) | repos 4 j | prochains : PEC Zwolle (Eredivisie, 7 j)  ||  Telstar : 17e/18 (8 pts en 13 m.) | repos 9 j | prochains : Willem II (Eredivisie, 5 j)",
+   "day": "2026-12-13",
+   "kickoff": "2026-12-13T11:15Z",
+   "prio": 9,
+   "live_score": "4-1",
+   "minute": "FT"
+  },
+  {
+   "league": "Dutch KNVB Beker Vrouwen",
+   "home": "FC Twente",
+   "away": "PEC Zwolle",
+   "status": "finished",
+   "conf": 67,
+   "victoire": "Victoire FC Twente",
+   "score_exact": "3-0 (9%) · 4-0 (4%)",
+   "double_chance": "1X 87%",
+   "corner": "N/D",
+   "over": "Over 2.5 52%",
+   "btts": "BTTS NON 55%",
+   "analyse": "Resultat 1-0 | 1X2 OK | DC OK | O/U RATE | BTTS OK | Score RATE | pronostic fige avant match",
+   "contexte": "FC Twente : 4e/18 (27 pts en 13 m.) | repos 3 j | match europeen proche : rotation possible | prochains : Kairat Almaty (Conference League, 4 j), Feyenoord Rotterdam (Eredivisie, 7 j)  ||  PEC Zwolle : 10e/18 (14 pts en 12 m.) | repos 1 j | prochains : PSV Eindhoven (Eredivisie, 7 j)",
+   "day": "2026-12-13",
+   "kickoff": "2026-12-13T11:15Z",
+   "prio": 13,
+   "live_score": "1-0",
+   "minute": "FT"
+  },
+  {
+   "league": "Dutch KNVB Beker Vrouwen",
+   "home": "Jong Ajax",
+   "away": "Ajax Amsterdam",
+   "status": "finished",
+   "conf": 63,
+   "victoire": "Victoire Ajax Amsterdam",
+   "score_exact": "1-2 (10%) · 1-3 (7%)",
+   "double_chance": "X2 82%",
+   "corner": "N/D",
+   "over": "Over 2.5 66%",
+   "btts": "BTTS OUI 61%",
+   "analyse": "Resultat 1-6 | 1X2 OK | DC OK | O/U OK | BTTS OK | Score RATE | pronostic fige avant match",
+   "contexte": "Jong Ajax : repos 2 j | prochains : RKC Waalwijk (Dutch Keuken Kampioen Divisie, 5 j)  ||  Ajax Amsterdam : 3e/18 (28 pts en 13 m.) | repos 3 j | match europeen proche : rotation possible | prochains : SC Cambuur (Eredivisie, 0 j), Getafe (Conference League, 4 j), Go Ahead Eagles (Eredivisie, 7 j)",
+   "day": "2026-12-13",
+   "kickoff": "2026-12-13T11:15Z",
+   "prio": 13,
+   "live_score": "1-6",
+   "minute": "FT"
   },
   {
    "league": "Liga F (F)",
@@ -4625,66 +4625,6 @@
    "kickoff": "2026-12-12T19:00Z",
    "prio": 9,
    "live_score": "1-2",
-   "minute": "FT"
-  },
-  {
-   "league": "Liga Bolivie",
-   "home": "ABB",
-   "away": "Nacional Potosí",
-   "status": "finished",
-   "conf": 58,
-   "victoire": "Victoire Nacional Potosí",
-   "score_exact": "1-2 (9%) · 1-3 (7%)",
-   "double_chance": "X2 80%",
-   "corner": "N/D",
-   "over": "Over 2.5 70%",
-   "btts": "BTTS OUI 68%",
-   "analyse": "Resultat 1-0 | 1X2 RATE | DC RATE | O/U RATE | BTTS RATE | Score RATE | pronostic fige avant match",
-   "contexte": "Face-à-face (3 confrontations) : ABB 0V · 1N · Nacional Potosí 2V (scores : 0-2 x2, 2-2)  ||  ABB : repos 6 j  ||  Nacional Potosí : repos 5 j",
-   "day": "2026-12-12",
-   "kickoff": "2026-12-12T19:00Z",
-   "prio": 12,
-   "live_score": "1-0",
-   "minute": "FT"
-  },
-  {
-   "league": "Liga Bolivie",
-   "home": "GV San José",
-   "away": "Independiente Petrolero",
-   "status": "finished",
-   "conf": 79,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "2-1 (8%) · 1-2 (7%)",
-   "double_chance": "12 79%",
-   "corner": "N/D",
-   "over": "Over 2.5 76%",
-   "btts": "BTTS OUI 74%",
-   "analyse": "Resultat 3-6 | 1X2 OK | DC OK | O/U OK | BTTS OK | Score RATE | pronostic fige avant match",
-   "contexte": "Face-à-face (5 confrontations) : GV San José 3V · 1N · Independiente Petrolero 1V (scores : 2-2, 1-0, 2-0)  ||  GV San José : repos 6 j  ||  Independiente Petrolero : repos 5 j",
-   "day": "2026-12-12",
-   "kickoff": "2026-12-12T19:00Z",
-   "prio": 12,
-   "live_score": "3-6",
-   "minute": "FT"
-  },
-  {
-   "league": "Liga Bolivie",
-   "home": "Real Tomayapo",
-   "away": "Universitario de Vinto",
-   "status": "finished",
-   "conf": 72,
-   "victoire": "Serré : Nul ou Universitario de Vinto",
-   "score_exact": "0-1 (17%) · 0-0 (14%)",
-   "double_chance": "X2 72%",
-   "corner": "N/D",
-   "over": "Under 2.5 70%",
-   "btts": "BTTS NON 63%",
-   "analyse": "Resultat 2-1 | 1X2 RATE | DC RATE | O/U RATE | BTTS RATE | Score RATE | pronostic fige avant match",
-   "contexte": "Face-à-face (8 confrontations) : Real Tomayapo 2V · 2N · Universitario de Vinto 4V (scores : 1-1 x2, 1-0 x2, 0-1 x2)  ||  Real Tomayapo : repos 7 j  ||  Universitario de Vinto : repos 7 j",
-   "day": "2026-12-12",
-   "kickoff": "2026-12-12T19:00Z",
-   "prio": 12,
-   "live_score": "2-1",
    "minute": "FT"
   }
  ]
