@@ -1,40 +1,40 @@
 {
- "date": "2026-12-13 13:48 UTC",
+ "date": "2026-12-13 13:57 UTC",
  "version": "V17",
- "ts": "2026-12-13T13:48:53.993034+00:00",
+ "ts": "2026-12-13T13:57:10.415976+00:00",
  "stats": {
-  "n": 710,
-  "n_avant": 406,
+  "n": 713,
+  "n_avant": 408,
   "dc": 77,
-  "over": 57,
+  "over": 58,
   "btts": 54,
   "score": 17,
-  "1x2": 57,
-  "n_fav": 338,
+  "1x2": 56,
+  "n_fav": 340,
   "serre": 73,
-  "n_serre": 372,
+  "n_serre": 373,
   "base_dom": 46,
   "n_euro": 27,
   "dc_euro": 70,
-  "n_ctx": 262,
-  "brier_ctx": 0.612,
-  "brier_base": 0.609,
-  "n_h2h": 222,
-  "brier_h2h": 0.606,
-  "brier_noh2h": 0.604
+  "n_ctx": 263,
+  "brier_ctx": 0.613,
+  "brier_base": 0.61,
+  "n_h2h": 223,
+  "brier_h2h": 0.607,
+  "brier_noh2h": 0.605
  },
  "diag": [
   "Compétitions suivies : 91 dont 15 découvertes automatiquement",
-  "Matchs trouvés aujourd'hui par compétition : nor.1 8, eng.1 5, esp.2 5, ita.2 5, esp.1 4, ned.1 4, por.1 4, bel.1 4, eng.w.1 4, ita.1 3, ger.1 3, ger.2 3",
+  "Matchs trouvés aujourd'hui par compétition : nor.1 8, eng.1 5, esp.2 5, ita.2 5, esp.1 4, ned.1 4, por.1 4, bel.1 4, ita.1 3, ger.1 3, ger.2 3, fra.1 3",
   "Matchs ignorés car illisibles : 0",
   "Matchs sans données masqués (remplacés par d'autres) : 28",
   "Matchs africains affichés (à venir / live) : 0",
-  "Matchs ajoutés par le filet « tous les matchs ESPN » : 31",
+  "Matchs ajoutés par le filet « tous les matchs ESPN » : 30",
   "Cartes à venir affichées : 40 (jours : 2026-12-13, 2026-12-14, 2026-12-15)",
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:700~e:401879206\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 4 s"
+  "Durée du run : 9 s"
  ],
  "tickets": [
   {
@@ -2745,7 +2745,7 @@
    "kickoff": "2026-12-13T13:00Z",
    "prio": 3,
    "live_score": "2-2",
-   "minute": "45'+2'"
+   "minute": "HT"
   },
   {
    "league": "La Liga 2",
@@ -2784,8 +2784,8 @@
    "day": "2026-12-13",
    "kickoff": "2026-12-13T12:30Z",
    "prio": 9,
-   "live_score": "0-1",
-   "minute": "61'"
+   "live_score": "0-2",
+   "minute": "69'"
   },
   {
    "league": "2. Bundesliga",
@@ -2805,7 +2805,7 @@
    "kickoff": "2026-12-13T12:30Z",
    "prio": 9,
    "live_score": "2-1",
-   "minute": "56'"
+   "minute": "65'"
   },
   {
    "league": "2. Bundesliga",
@@ -2825,7 +2825,7 @@
    "kickoff": "2026-12-13T12:30Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "60'"
+   "minute": "68'"
   },
   {
    "league": "Eredivisie",
@@ -2844,8 +2844,8 @@
    "day": "2026-12-13",
    "kickoff": "2026-12-13T13:30Z",
    "prio": 9,
-   "live_score": "1-0",
-   "minute": "18'"
+   "live_score": "2-0",
+   "minute": "26'"
   },
   {
    "league": "Eredivisie",
@@ -2865,7 +2865,7 @@
    "kickoff": "2026-12-13T13:30Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "16'"
+   "minute": "24'"
   },
   {
    "league": "Pro League",
@@ -2885,7 +2885,7 @@
    "kickoff": "2026-12-13T12:30Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "61'"
+   "minute": "69'"
   },
   {
    "league": "Super Lig",
@@ -2925,7 +2925,7 @@
    "kickoff": "2026-12-13T13:00Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "45'+2'"
+   "minute": "HT"
   },
   {
    "league": "Bundesliga (AUT)",
@@ -2945,7 +2945,7 @@
    "kickoff": "2026-12-13T13:30Z",
    "prio": 9,
    "live_score": "1-1",
-   "minute": "18'"
+   "minute": "26'"
   },
   {
    "league": "Bundesliga (AUT)",
@@ -2964,8 +2964,8 @@
    "day": "2026-12-13",
    "kickoff": "2026-12-13T13:30Z",
    "prio": 9,
-   "live_score": "0-1",
-   "minute": "18'"
+   "live_score": "0-2",
+   "minute": "27'"
   },
   {
    "league": "Indian Football League",
@@ -2985,67 +2985,7 @@
    "kickoff": "2026-12-13T13:00Z",
    "prio": 10,
    "live_score": "1-0",
-   "minute": "45'+3'"
-  },
-  {
-   "league": "Women's Super League (F)",
-   "home": "Crystal Palace (F)",
-   "away": "Manchester City (F)",
-   "status": "live",
-   "conf": 76,
-   "victoire": "Victoire Manchester City (F)",
-   "score_exact": "1-3 (8%) · 1-2 (8%)",
-   "double_chance": "X2 90%",
-   "corner": "N/D",
-   "over": "Over 2.5 80%",
-   "btts": "BTTS OUI 65%",
-   "analyse": "2026-12-13 | Buts attendus Crystal Palace (F) 1.1 - Manchester City (F) 3.1 | 1/N/2 : 10/13/76% | base sur 11 et 11 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (2 confrontations) : Crystal Palace (F) 0V · 0N · Manchester City (F) 2V (scores : 0-3, 2-5) - trop peu pour influer  ||  Crystal Palace (F) : repos 22 j | prochains : Liverpool (F) (Women's Super League (F), 7 j)  ||  Manchester City (F) : repos 21 j | prochains : Everton (F) (Women's Super League (F), 7 j)",
-   "day": "2026-12-13",
-   "kickoff": "2026-12-13T12:00Z",
-   "prio": 11,
-   "live_score": "2-2",
-   "minute": "90'+2'"
-  },
-  {
-   "league": "Women's Super League (F)",
-   "home": "Manchester United (F)",
-   "away": "Brighton & Hove Albion (F)",
-   "status": "live",
-   "conf": 77,
-   "victoire": "Serré : Nul ou Manchester United (F)",
-   "score_exact": "1-1 (14%) · 1-0 (13%)",
-   "double_chance": "1X 77%",
-   "corner": "N/D",
-   "over": "Under 2.5 55%",
-   "btts": "BTTS OUI 52%",
-   "analyse": "2026-12-13 | Buts attendus Manchester United (F) 1.4 - Brighton & Hove Albion (F) 1.2 | 1/N/2 : 48/30/23% | base sur 11 et 11 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (8 confrontations) : Manchester United (F) 5V · 3N · Brighton & Hove Albion (F) 0V (scores : 4-0 x2, 1-1 x2, 2-2)  ||  Manchester United (F) : repos 21 j | prochains : Tottenham Hotspur (F) (Women's Super League (F), 7 j)  ||  Brighton & Hove Albion (F) : repos 21 j | prochains : Chelsea (F) (Women's Super League (F), 6 j)",
-   "day": "2026-12-13",
-   "kickoff": "2026-12-13T12:00Z",
-   "prio": 11,
-   "live_score": "1-1",
-   "minute": "90'+2'"
-  },
-  {
-   "league": "English Women's FA Cup",
-   "home": "Norwich City",
-   "away": "Bristol City",
-   "status": "live",
-   "conf": 71,
-   "victoire": "Victoire Norwich City",
-   "score_exact": "2-1 (9%) · 3-1 (8%)",
-   "double_chance": "1X 87%",
-   "corner": "N/D",
-   "over": "Over 2.5 74%",
-   "btts": "BTTS OUI 63%",
-   "analyse": "2026-12-13 | Buts attendus Norwich City 2.7 - Bristol City 1.1 | 1/N/2 : 71/16/13% | base sur 17 et 18 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Norwich City : 13e/24 (25 pts en 17 m.) | repos 5 j | prochains : Lincoln City (Championship, 0 j), Wolverhampton Wanderers (Championship, 6 j), West Ham United (Championship, 13 j)  ||  Bristol City : 22e/24 (15 pts en 18 m.) | enjeu fort (proche d'une zone cle) | repos 1 j | prochains : Cardiff City (Championship, 6 j), Queens Park Rangers (Championship, 13 j)",
-   "day": "2026-12-13",
-   "kickoff": "2026-12-13T12:00Z",
-   "prio": 13,
-   "live_score": "1-2",
-   "minute": "89'"
+   "minute": "HT"
   },
   {
    "league": "English Women's FA Cup",
@@ -3145,7 +3085,7 @@
    "kickoff": "2026-12-13T13:30Z",
    "prio": 13,
    "live_score": "0-0",
-   "minute": "18'"
+   "minute": "27'"
   },
   {
    "league": "Dutch KNVB Beker Vrouwen",
@@ -3165,7 +3105,7 @@
    "kickoff": "2026-12-13T11:15Z",
    "prio": 13,
    "live_score": "3-3",
-   "minute": "118'"
+   "minute": "AET-pens"
   },
   {
    "league": "Matchs amicaux internationaux",
@@ -3886,6 +3826,66 @@
    "day": "2026-12-13",
    "kickoff": "2026-12-13T18:30Z",
    "prio": 9
+  },
+  {
+   "league": "Women's Super League (F)",
+   "home": "Crystal Palace (F)",
+   "away": "Manchester City (F)",
+   "status": "finished",
+   "conf": 76,
+   "victoire": "Victoire Manchester City (F)",
+   "score_exact": "1-3 (8%) · 1-2 (8%)",
+   "double_chance": "X2 90%",
+   "corner": "N/D",
+   "over": "Over 2.5 80%",
+   "btts": "BTTS OUI 65%",
+   "analyse": "Resultat 2-2 | 1X2 RATE | DC OK | O/U OK | BTTS OK | Score RATE | pronostic fige avant match",
+   "contexte": "Face-à-face (2 confrontations) : Crystal Palace (F) 0V · 0N · Manchester City (F) 2V (scores : 0-3, 2-5) - trop peu pour influer  ||  Crystal Palace (F) : repos 22 j | prochains : Liverpool (F) (Women's Super League (F), 7 j)  ||  Manchester City (F) : repos 21 j | prochains : Everton (F) (Women's Super League (F), 7 j)",
+   "day": "2026-12-13",
+   "kickoff": "2026-12-13T12:00Z",
+   "prio": 11,
+   "live_score": "2-2",
+   "minute": "FT"
+  },
+  {
+   "league": "Women's Super League (F)",
+   "home": "Manchester United (F)",
+   "away": "Brighton & Hove Albion (F)",
+   "status": "finished",
+   "conf": 77,
+   "victoire": "Serré : Nul ou Manchester United (F)",
+   "score_exact": "1-1 (14%) · 1-0 (13%)",
+   "double_chance": "1X 77%",
+   "corner": "N/D",
+   "over": "Under 2.5 55%",
+   "btts": "BTTS OUI 52%",
+   "analyse": "Resultat 1-1 | 1X2 OK | DC OK | O/U OK | BTTS OK | Score OK | pronostic fige avant match",
+   "contexte": "Face-à-face (8 confrontations) : Manchester United (F) 5V · 3N · Brighton & Hove Albion (F) 0V (scores : 4-0 x2, 1-1 x2, 2-2)  ||  Manchester United (F) : repos 21 j | prochains : Tottenham Hotspur (F) (Women's Super League (F), 7 j)  ||  Brighton & Hove Albion (F) : repos 21 j | prochains : Chelsea (F) (Women's Super League (F), 6 j)",
+   "day": "2026-12-13",
+   "kickoff": "2026-12-13T12:00Z",
+   "prio": 11,
+   "live_score": "1-1",
+   "minute": "FT"
+  },
+  {
+   "league": "English Women's FA Cup",
+   "home": "Norwich City",
+   "away": "Bristol City",
+   "status": "finished",
+   "conf": 73,
+   "victoire": "Victoire Norwich City",
+   "score_exact": "2-1 (9%) · 3-1 (8%)",
+   "double_chance": "1X 88%",
+   "corner": "N/D",
+   "over": "Over 2.5 75%",
+   "btts": "BTTS OUI 62%",
+   "analyse": "Resultat 1-2 | 1X2 RATE | DC RATE | O/U OK | BTTS OK | Score RATE | calcule apres coup, sans voir le match",
+   "contexte": "",
+   "day": "2026-12-13",
+   "kickoff": "2026-12-13T12:00Z",
+   "prio": 13,
+   "live_score": "1-2",
+   "minute": "FT"
   },
   {
    "league": "Serie A",
@@ -4625,66 +4625,6 @@
    "kickoff": "2026-12-12T19:45Z",
    "prio": 3,
    "live_score": "1-2",
-   "minute": "FT"
-  },
-  {
-   "league": "Pro League",
-   "home": "Waasland-Beveren",
-   "away": "Cercle Brugge KSV",
-   "status": "finished",
-   "conf": 52,
-   "victoire": "Victoire Waasland-Beveren",
-   "score_exact": "2-1 (10%) · 3-1 (6%)",
-   "double_chance": "12 76%",
-   "corner": "N/D",
-   "over": "Over 2.5 54%",
-   "btts": "BTTS OUI 55%",
-   "analyse": "Resultat 3-0 | 1X2 OK | DC OK | O/U OK | BTTS RATE | Score RATE | pronostic fige avant match",
-   "contexte": "Waasland-Beveren : 13e/18 (11 pts en 9 m.) | repos 14 j | prochains : KV Mechelen (Pro League, 7 j), RAAL La Louvière (Pro League, 14 j)  ||  Cercle Brugge KSV : 10e/18 (13 pts en 10 m.) | repos 14 j | prochains : Zulte-Waregem (Pro League, 7 j), KV Kortrijk (Pro League, 14 j)",
-   "day": "2026-12-12",
-   "kickoff": "2026-12-12T19:45Z",
-   "prio": 9,
-   "live_score": "3-0",
-   "minute": "FT"
-  },
-  {
-   "league": "Pro League",
-   "home": "Zulte-Waregem",
-   "away": "Standard Liege",
-   "status": "finished",
-   "conf": 78,
-   "victoire": "Serré : Nul ou Standard Liege",
-   "score_exact": "1-2 (10%) · 2-2 (7%)",
-   "double_chance": "X2 78%",
-   "corner": "N/D",
-   "over": "Over 2.5 54%",
-   "btts": "BTTS OUI 58%",
-   "analyse": "Resultat 4-2 | 1X2 RATE | DC RATE | O/U OK | BTTS OK | Score RATE | pronostic fige avant match",
-   "contexte": "Face-à-face (4 confrontations) : Zulte-Waregem 0V · 2N · Standard Liege 2V (scores : 0-3, 2-2, 0-0)  ||  Zulte-Waregem : 16e/18 (8 pts en 10 m.) | repos 14 j | prochains : Cercle Brugge KSV (Pro League, 7 j)  ||  Standard Liege : 6e/18 (16 pts en 10 m.) | repos 13 j | prochains : Anderlecht (Pro League, 8 j), Union St.-Gilloise (Pro League, 14 j)",
-   "day": "2026-12-12",
-   "kickoff": "2026-12-12T19:45Z",
-   "prio": 9,
-   "live_score": "4-2",
-   "minute": "FT"
-  },
-  {
-   "league": "2. Bundesliga",
-   "home": "Dynamo Dresden",
-   "away": "Energie Cottbus",
-   "status": "finished",
-   "conf": 62,
-   "victoire": "Victoire Dynamo Dresden",
-   "score_exact": "2-1 (9%) · 3-1 (7%)",
-   "double_chance": "12 81%",
-   "corner": "N/D",
-   "over": "Over 2.5 73%",
-   "btts": "BTTS OUI 67%",
-   "analyse": "Resultat 3-0 | 1X2 OK | DC OK | O/U OK | BTTS RATE | Score RATE | pronostic fige avant match",
-   "contexte": "Dynamo Dresden : 14e/18 (13 pts en 12 m.) | repos 8 j | prochains : Karlsruher SC (2. Bundesliga, 7 j)  ||  Energie Cottbus : 16e/18 (11 pts en 12 m.) | repos 8 j | prochains : Holstein Kiel (2. Bundesliga, 6 j)",
-   "day": "2026-12-12",
-   "kickoff": "2026-12-12T19:30Z",
-   "prio": 9,
-   "live_score": "3-0",
    "minute": "FT"
   }
  ]
