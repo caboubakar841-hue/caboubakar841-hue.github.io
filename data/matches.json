@@ -1,18 +1,18 @@
 {
- "date": "2026-12-13 06:51 UTC",
+ "date": "2026-12-13 06:59 UTC",
  "version": "V17",
- "ts": "2026-12-13T06:51:16.142288+00:00",
+ "ts": "2026-12-13T06:59:32.339274+00:00",
  "stats": {
-  "n": 696,
-  "n_avant": 392,
-  "dc": 77,
+  "n": 697,
+  "n_avant": 393,
+  "dc": 76,
   "over": 57,
   "btts": 54,
   "score": 17,
   "1x2": 56,
   "n_fav": 330,
-  "serre": 73,
-  "n_serre": 366,
+  "serre": 72,
+  "n_serre": 367,
   "base_dom": 47,
   "n_euro": 27,
   "dc_euro": 70,
@@ -25,7 +25,7 @@
  },
  "diag": [
   "Compétitions suivies : 91 dont 15 découvertes automatiquement",
-  "Matchs trouvés aujourd'hui par compétition : nor.1 8, jpn.1 6, eng.1 5, esp.2 5, ita.2 5, ned.1 5, esp.w.1 5, esp.1 4, ita.1 4, por.1 4, bel.1 4, tur.1 4",
+  "Matchs trouvés aujourd'hui par compétition : nor.1 8, eng.1 5, esp.2 5, ita.2 5, ned.1 5, esp.w.1 5, jpn.1 5, esp.1 4, ita.1 4, por.1 4, bel.1 4, tur.1 4",
   "Matchs ignorés car illisibles : 0",
   "Matchs sans données masqués (remplacés par d'autres) : 28",
   "Matchs africains affichés (à venir / live) : 0",
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:700~e:401879206\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 4 s"
+  "Durée du run : 32 s"
  ],
  "tickets": [
   {
@@ -2729,26 +2729,6 @@
  "matches": [
   {
    "league": "J1 League",
-   "home": "Fagiano Okayama",
-   "away": "Kashiwa Reysol",
-   "status": "live",
-   "conf": 76,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "1-2 (9%) · 2-1 (8%)",
-   "double_chance": "12 76%",
-   "corner": "N/D",
-   "over": "Over 2.5 59%",
-   "btts": "BTTS OUI 61%",
-   "analyse": "2026-12-13 | Buts attendus Fagiano Okayama 1.5 - Kashiwa Reysol 1.6 | 1/N/2 : 36/24/39% | base sur 14 et 13 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (2 confrontations) : Fagiano Okayama 1V · 0N · Kashiwa Reysol 1V (scores : 0-2, 2-1) - trop peu pour influer  ||  Fagiano Okayama : repos 7 j | prochains : Kyoto Sanga (J1 League, 6 j)  ||  Kashiwa Reysol : repos 7 j | prochains : Gamba Osaka (J1 League, 3 j), Kawasaki Frontale (J1 League, 6 j)",
-   "day": "2026-12-13",
-   "kickoff": "2026-12-13T05:00Z",
-   "prio": 12,
-   "live_score": "0-0",
-   "minute": "90'+1'"
-  },
-  {
-   "league": "J1 League",
    "home": "Kyoto Sanga",
    "away": "JEF United Ichihara-Chiba",
    "status": "live",
@@ -2764,8 +2744,8 @@
    "day": "2026-12-13",
    "kickoff": "2026-12-13T05:00Z",
    "prio": 12,
-   "live_score": "1-2",
-   "minute": "88'"
+   "live_score": "1-3",
+   "minute": "90'+6'"
   },
   {
    "league": "J1 League",
@@ -2785,7 +2765,7 @@
    "kickoff": "2026-12-13T05:00Z",
    "prio": 12,
    "live_score": "3-1",
-   "minute": "89'"
+   "minute": "90'+7'"
   },
   {
    "league": "J1 League",
@@ -2805,7 +2785,7 @@
    "kickoff": "2026-12-13T06:00Z",
    "prio": 12,
    "live_score": "0-0",
-   "minute": "45'+2'"
+   "minute": "HT"
   },
   {
    "league": "J1 League",
@@ -2845,7 +2825,7 @@
    "kickoff": "2026-12-13T06:00Z",
    "prio": 12,
    "live_score": "0-1",
-   "minute": "45'+2'"
+   "minute": "HT"
   },
   {
    "league": "Matchs amicaux internationaux",
@@ -2914,7 +2894,7 @@
    "over": "Under 2.5 52%",
    "btts": "BTTS NON 54%",
    "analyse": "2026-12-13 | Buts attendus Arsenal 1.5 - AFC Bournemouth 0.9 | 1/N/2 : 54/18/27% | base sur 13 et 12 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (8 confrontations) : Arsenal 5V · 0N · AFC Bournemouth 3V (scores : 3-0 x2, 3-2 x2, 1-2 x2)  ||  Arsenal : 1e/20 (28 pts en 13 m.) | repos 4 j | prochains : Manchester United (Premier League, 7 j)  ||  AFC Bournemouth : 7e/20 (21 pts en 12 m.) | repos 3 j | prochains : Liverpool (Coupe de la Ligue (ENG), 3 j), Coventry City (Premier League, 6 j), Tottenham Hotspur (Premier League, 13 j)",
+   "contexte": "Face-à-face (8 confrontations) : Arsenal 5V · 0N · AFC Bournemouth 3V (scores : 3-0 x2, 3-2 x2, 1-2 x2)  ||  Arsenal : 1e/20 (28 pts en 13 m.) | repos 4 j | prochains : Manchester United (Premier League, 7 j), Crystal Palace (Premier League, 14 j)  ||  AFC Bournemouth : 7e/20 (21 pts en 12 m.) | repos 3 j | prochains : Liverpool (Coupe de la Ligue (ENG), 3 j), Coventry City (Premier League, 6 j), Tottenham Hotspur (Premier League, 13 j)",
    "day": "2026-12-13",
    "kickoff": "2026-12-13T14:00Z",
    "prio": 3
@@ -2950,7 +2930,7 @@
    "over": "Under 2.5 72%",
    "btts": "BTTS NON 63%",
    "analyse": "2026-12-13 | Buts attendus Sunderland 0.9 - Nottingham Forest 0.9 | 1/N/2 : 34/32/34% | base sur 13 et 12 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (2 confrontations) : Sunderland 1V · 0N · Nottingham Forest 1V (scores : 1-0, 0-5) - trop peu pour influer  ||  Sunderland : 17e/20 (12 pts en 13 m.) | repos 3 j | prochains : Crystal Palace (Coupe de la Ligue (ENG), 3 j), Crystal Palace (Premier League, 7 j), Everton (Premier League, 13 j)  ||  Nottingham Forest : 16e/20 (13 pts en 12 m.) | repos 8 j | prochains : Everton (Premier League, 7 j)",
+   "contexte": "Face-à-face (2 confrontations) : Sunderland 1V · 0N · Nottingham Forest 1V (scores : 1-0, 0-5) - trop peu pour influer  ||  Sunderland : 17e/20 (12 pts en 13 m.) | repos 3 j | prochains : Crystal Palace (Coupe de la Ligue (ENG), 3 j), Crystal Palace (Premier League, 7 j), Everton (Premier League, 13 j)  ||  Nottingham Forest : 16e/20 (13 pts en 12 m.) | repos 8 j | prochains : Everton (Premier League, 7 j), Manchester United (Premier League, 14 j)",
    "day": "2026-12-13",
    "kickoff": "2026-12-13T14:00Z",
    "prio": 3
@@ -3058,7 +3038,7 @@
    "over": "Over 2.5 66%",
    "btts": "BTTS OUI 67%",
    "analyse": "2026-12-13 | Buts attendus Coventry City 1.6 - Aston Villa 1.8 | 1/N/2 : 35/23/43% | base sur 12 et 13 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Coventry City : 13e/20 (15 pts en 12 m.) | repos 8 j | prochains : AFC Bournemouth (Premier League, 6 j)  ||  Aston Villa : 10e/20 (19 pts en 13 m.) | repos 5 j | prochains : Chelsea (Premier League, 8 j), Leeds United (Premier League, 13 j)",
+   "contexte": "Coventry City : 13e/20 (15 pts en 12 m.) | repos 8 j | prochains : AFC Bournemouth (Premier League, 6 j), Chelsea (Premier League, 14 j)  ||  Aston Villa : 10e/20 (19 pts en 13 m.) | repos 5 j | prochains : Chelsea (Premier League, 8 j), Leeds United (Premier League, 13 j)",
    "day": "2026-12-13",
    "kickoff": "2026-12-13T16:30Z",
    "prio": 3
@@ -3148,7 +3128,7 @@
    "over": "Over 2.5 78%",
    "btts": "BTTS OUI 77%",
    "analyse": "2026-12-13 | Buts attendus Crystal Palace 2.3 - Manchester United 1.9 | 1/N/2 : 45/21/34% | base sur 12 et 13 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (8 confrontations) : Crystal Palace 3V · 2N · Manchester United 3V (scores : 1-2 x3, 1-1, 1-0)  ||  Crystal Palace : 20e/20 (8 pts en 12 m.) | repos 3 j | prochains : Sunderland (Coupe de la Ligue (ENG), 3 j), Sunderland (Premier League, 7 j)  ||  Manchester United : 18e/20 (11 pts en 13 m.) | repos 5 j | prochains : Arsenal (Premier League, 7 j)",
+   "contexte": "Face-à-face (8 confrontations) : Crystal Palace 3V · 2N · Manchester United 3V (scores : 1-2 x3, 1-1, 1-0)  ||  Crystal Palace : 20e/20 (8 pts en 12 m.) | repos 3 j | prochains : Sunderland (Coupe de la Ligue (ENG), 3 j), Sunderland (Premier League, 7 j), Arsenal (Premier League, 14 j)  ||  Manchester United : 18e/20 (11 pts en 13 m.) | repos 5 j | prochains : Arsenal (Premier League, 7 j), Nottingham Forest (Premier League, 14 j)",
    "day": "2026-12-13",
    "kickoff": "2026-12-13T19:00Z",
    "prio": 3
@@ -3310,7 +3290,7 @@
    "over": "Under 2.5 52%",
    "btts": "BTTS NON 50%",
    "analyse": "2026-12-13 | Buts attendus Anderlecht 1.5 - Royal Charleroi SC 1.1 | 1/N/2 : 48/22/30% | base sur 11 et 9 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (8 confrontations) : Anderlecht 4V · 1N · Royal Charleroi SC 3V (scores : 0-1 x2, 1-0 x2, 2-1)  ||  Anderlecht : 2e/18 (23 pts en 11 m.) | repos 3 j | prochains : Standard Liege (Pro League, 7 j)  ||  Royal Charleroi SC : 5e/18 (17 pts en 9 m.) | repos 15 j | prochains : Racing Genk (Pro League, 6 j), Club Brugge (Pro League, 13 j)",
+   "contexte": "Face-à-face (8 confrontations) : Anderlecht 4V · 1N · Royal Charleroi SC 3V (scores : 0-1 x2, 1-0 x2, 2-1)  ||  Anderlecht : 2e/18 (23 pts en 11 m.) | repos 3 j | prochains : Standard Liege (Pro League, 7 j), Sint-Truidense (Pro League, 14 j)  ||  Royal Charleroi SC : 5e/18 (17 pts en 9 m.) | repos 15 j | prochains : Racing Genk (Pro League, 6 j), Club Brugge (Pro League, 13 j)",
    "day": "2026-12-13",
    "kickoff": "2026-12-13T12:30Z",
    "prio": 9
@@ -3472,7 +3452,7 @@
    "over": "Under 2.5 70%",
    "btts": "BTTS NON 63%",
    "analyse": "2026-12-13 | Buts attendus Cremonese 1.1 - Carrarese 0.8 | 1/N/2 : 43/31/26% | base sur 14 et 14 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (2 confrontations) : Cremonese 1V · 1N · Carrarese 0V (scores : 1-0, 2-2) - trop peu pour influer  ||  Cremonese : 9e/20 (20 pts en 14 m.) | repos 4 j | prochains : Hellas Verona (Serie B, 5 j)  ||  Carrarese : 4e/20 (24 pts en 14 m.) | repos 5 j | prochains : US Avellino (Serie B, 6 j)",
+   "contexte": "Face-à-face (2 confrontations) : Cremonese 1V · 1N · Carrarese 0V (scores : 1-0, 2-2) - trop peu pour influer  ||  Cremonese : 9e/20 (20 pts en 14 m.) | repos 4 j | prochains : Hellas Verona (Serie B, 5 j), Ascoli (Serie B, 14 j)  ||  Carrarese : 4e/20 (24 pts en 14 m.) | repos 5 j | prochains : US Avellino (Serie B, 6 j), Sudtirol (Serie B, 14 j)",
    "day": "2026-12-13",
    "kickoff": "2026-12-13T14:00Z",
    "prio": 9
@@ -3490,7 +3470,7 @@
    "over": "Under 2.5 52%",
    "btts": "BTTS OUI 52%",
    "analyse": "2026-12-13 | Buts attendus Sudtirol 1.3 - Hellas Verona 1.3 | 1/N/2 : 38/27/35% | base sur 15 et 14 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Sudtirol : 13e/20 (19 pts en 15 m.) | repos 4 j | prochains : Vicenza (Serie B, 6 j)  ||  Hellas Verona : 10e/20 (20 pts en 14 m.) | repos 4 j | prochains : Cremonese (Serie B, 5 j)",
+   "contexte": "Sudtirol : 13e/20 (19 pts en 15 m.) | repos 4 j | prochains : Vicenza (Serie B, 6 j), Carrarese (Serie B, 14 j)  ||  Hellas Verona : 10e/20 (20 pts en 14 m.) | repos 4 j | prochains : Cremonese (Serie B, 5 j), Sampdoria (Serie B, 14 j)",
    "day": "2026-12-13",
    "kickoff": "2026-12-13T14:00Z",
    "prio": 9
@@ -3508,7 +3488,7 @@
    "over": "Under 2.5 60%",
    "btts": "BTTS NON 57%",
    "analyse": "2026-12-13 | Buts attendus Virtus Entella 1.5 - Arezzo 0.8 | 1/N/2 : 52/27/21% | base sur 14 et 15 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Virtus Entella : 17e/20 (14 pts en 14 m.) | repos 4 j | prochains : Palermo (Serie B, 7 j)  ||  Arezzo : 16e/20 (15 pts en 15 m.) | enjeu fort (proche d'une zone cle) | repos 4 j | prochains : Catanzaro (Serie B, 7 j)",
+   "contexte": "Virtus Entella : 17e/20 (14 pts en 14 m.) | repos 4 j | prochains : Palermo (Serie B, 7 j), Benevento (Serie B, 14 j)  ||  Arezzo : 16e/20 (15 pts en 15 m.) | enjeu fort (proche d'une zone cle) | repos 4 j | prochains : Catanzaro (Serie B, 7 j), Vicenza (Serie B, 14 j)",
    "day": "2026-12-13",
    "kickoff": "2026-12-13T14:00Z",
    "prio": 9
@@ -3544,7 +3524,7 @@
    "over": "Over 2.5 73%",
    "btts": "BTTS OUI 73%",
    "analyse": "2026-12-13 | Buts attendus Heart of Midlothian 2.5 - Motherwell 1.5 | 1/N/2 : 56/28/16% | base sur 13 et 15 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (8 confrontations) : Heart of Midlothian 4V · 4N · Motherwell 0V (scores : 0-0 x2, 1-0, 3-0)  ||  Heart of Midlothian : 3e/12 (26 pts en 13 m.) | repos 3 j | match europeen proche : rotation possible | prochains : Pafos (Conference League, 4 j), Rangers (Scottish Premiership, 7 j)  ||  Motherwell : 12e/12 (13 pts en 15 m.) | enjeu fort (proche d'une zone cle) | repos 8 j | prochains : Dundee (Scottish Premiership, 6 j), Celtic (Scottish Premiership, 13 j)",
+   "contexte": "Face-à-face (8 confrontations) : Heart of Midlothian 4V · 4N · Motherwell 0V (scores : 0-0 x2, 1-0, 3-0)  ||  Heart of Midlothian : 3e/12 (26 pts en 13 m.) | repos 3 j | match europeen proche : rotation possible | prochains : Pafos (Conference League, 4 j), Rangers (Scottish Premiership, 7 j), Hibernian (Scottish Premiership, 14 j)  ||  Motherwell : 12e/12 (13 pts en 15 m.) | enjeu fort (proche d'une zone cle) | repos 8 j | prochains : Dundee (Scottish Premiership, 6 j), Celtic (Scottish Premiership, 13 j)",
    "day": "2026-12-13",
    "kickoff": "2026-12-13T15:00Z",
    "prio": 9
@@ -3566,6 +3546,26 @@
    "day": "2026-12-13",
    "kickoff": "2026-12-13T15:00Z",
    "prio": 9
+  },
+  {
+   "league": "J1 League",
+   "home": "Fagiano Okayama",
+   "away": "Kashiwa Reysol",
+   "status": "finished",
+   "conf": 76,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "1-2 (9%) · 2-1 (8%)",
+   "double_chance": "12 76%",
+   "corner": "N/D",
+   "over": "Over 2.5 59%",
+   "btts": "BTTS OUI 61%",
+   "analyse": "Resultat 0-0 | 1X2 RATE | DC RATE | O/U RATE | BTTS RATE | Score RATE | pronostic fige avant match",
+   "contexte": "Face-à-face (2 confrontations) : Fagiano Okayama 1V · 0N · Kashiwa Reysol 1V (scores : 0-2, 2-1) - trop peu pour influer  ||  Fagiano Okayama : repos 7 j | prochains : Kyoto Sanga (J1 League, 6 j)  ||  Kashiwa Reysol : repos 7 j | prochains : Gamba Osaka (J1 League, 3 j), Kawasaki Frontale (J1 League, 6 j)",
+   "day": "2026-12-13",
+   "kickoff": "2026-12-13T05:00Z",
+   "prio": 12,
+   "live_score": "0-0",
+   "minute": "FT"
   },
   {
    "league": "J1 League",
@@ -4345,26 +4345,6 @@
    "kickoff": "2026-12-12T17:15Z",
    "prio": 9,
    "live_score": "2-2",
-   "minute": "FT"
-  },
-  {
-   "league": "Serie A",
-   "home": "Lecce",
-   "away": "Sassuolo",
-   "status": "finished",
-   "conf": 74,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "2-1 (8%) · 1-2 (8%)",
-   "double_chance": "12 74%",
-   "corner": "N/D",
-   "over": "Over 2.5 61%",
-   "btts": "BTTS OUI 64%",
-   "analyse": "Resultat 0-1 | 1X2 OK | DC OK | O/U RATE | BTTS RATE | Score RATE | pronostic fige avant match",
-   "contexte": "Face-à-face (6 confrontations) : Lecce 2V · 2N · Sassuolo 2V (scores : 0-1 x2, 1-1, 3-0)  ||  Lecce : 17e/20 (10 pts en 13 m.) | repos 7 j | prochains : Internazionale (Serie A, 6 j)  ||  Sassuolo : 18e/20 (9 pts en 13 m.) | repos 5 j | prochains : Parma (Serie A, 7 j)",
-   "day": "2026-12-12",
-   "kickoff": "2026-12-12T17:00Z",
-   "prio": 3,
-   "live_score": "0-1",
    "minute": "FT"
   }
  ]
