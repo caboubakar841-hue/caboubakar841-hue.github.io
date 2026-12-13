@@ -1,7 +1,7 @@
 {
- "date": "2026-12-13 18:32 UTC",
+ "date": "2026-12-13 18:41 UTC",
  "version": "V17",
- "ts": "2026-12-13T18:32:57.909558+00:00",
+ "ts": "2026-12-13T18:41:17.985945+00:00",
  "stats": {
   "n": 763,
   "n_avant": 451,
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:700~e:401879206\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 7 s"
+  "Durée du run : 3 s"
  ],
  "tickets": [
   {
@@ -2745,7 +2745,7 @@
    "kickoff": "2026-12-13T17:30Z",
    "prio": 3,
    "live_score": "1-0",
-   "minute": "HT"
+   "minute": "47'"
   },
   {
    "league": "Serie A",
@@ -2765,7 +2765,7 @@
    "kickoff": "2026-12-13T17:00Z",
    "prio": 3,
    "live_score": "1-0",
-   "minute": "77'"
+   "minute": "85'"
   },
   {
    "league": "Bundesliga",
@@ -2785,7 +2785,7 @@
    "kickoff": "2026-12-13T18:30Z",
    "prio": 3,
    "live_score": "0-0",
-   "minute": "2'"
+   "minute": "10'"
   },
   {
    "league": "La Liga 2",
@@ -2805,7 +2805,7 @@
    "kickoff": "2026-12-13T17:30Z",
    "prio": 9,
    "live_score": "1-1",
-   "minute": "HT"
+   "minute": "46'"
   },
   {
    "league": "La Liga 2",
@@ -2825,7 +2825,27 @@
    "kickoff": "2026-12-13T17:30Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "HT"
+   "minute": "52'"
+  },
+  {
+   "league": "Serie B",
+   "home": "Modena",
+   "away": "Catanzaro",
+   "status": "live",
+   "conf": 55,
+   "victoire": "Victoire Modena",
+   "score_exact": "2-1 (9%) · 3-1 (6%)",
+   "double_chance": "1X 79%",
+   "corner": "N/D",
+   "over": "Over 2.5 55%",
+   "btts": "BTTS OUI 54%",
+   "analyse": "2026-12-13 | Buts attendus Modena 2.0 - Catanzaro 1.0 | 1/N/2 : 55/24/21% | base sur 14 et 15 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (6 confrontations) : Modena 2V · 2N · Catanzaro 2V (scores : 2-1 x2, 2-2 x2, 1-3)  ||  Modena : 2e/20 (27 pts en 14 m.) | repos 5 j | prochains : Ascoli (Serie B, 6 j), Palermo (Serie B, 14 j)  ||  Catanzaro : 14e/20 (19 pts en 15 m.) | repos 4 j | prochains : Arezzo (Serie B, 7 j), Empoli (Serie B, 14 j)",
+   "day": "2026-12-13",
+   "kickoff": "2026-12-13T18:30Z",
+   "prio": 9,
+   "live_score": "0-0",
+   "minute": "9'"
   },
   {
    "league": "Liga Portugal",
@@ -2844,8 +2864,8 @@
    "day": "2026-12-13",
    "kickoff": "2026-12-13T18:00Z",
    "prio": 9,
-   "live_score": "1-0",
-   "minute": "31'"
+   "live_score": "2-0",
+   "minute": "40'"
   },
   {
    "league": "Pro League",
@@ -2865,7 +2885,7 @@
    "kickoff": "2026-12-13T17:30Z",
    "prio": 9,
    "live_score": "0-2",
-   "minute": "HT"
+   "minute": "53'"
   },
   {
    "league": "Pro League",
@@ -2885,7 +2905,7 @@
    "kickoff": "2026-12-13T18:15Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "17'"
+   "minute": "26'"
   },
   {
    "league": "Super League (GRE)",
@@ -2904,8 +2924,8 @@
    "day": "2026-12-13",
    "kickoff": "2026-12-13T17:00Z",
    "prio": 9,
-   "live_score": "2-0",
-   "minute": "73'"
+   "live_score": "3-0",
+   "minute": "82'"
   },
   {
    "league": "Super League (GRE)",
@@ -2925,7 +2945,7 @@
    "kickoff": "2026-12-13T17:30Z",
    "prio": 9,
    "live_score": "1-1",
-   "minute": "HT"
+   "minute": "46'"
   },
   {
    "league": "Liga F (F)",
@@ -2945,7 +2965,7 @@
    "kickoff": "2026-12-13T17:30Z",
    "prio": 11,
    "live_score": "1-0",
-   "minute": "HT"
+   "minute": "46'"
   },
   {
    "league": "Matchs amicaux internationaux",
@@ -3036,24 +3056,6 @@
    "day": "2026-12-13",
    "kickoff": "2026-12-13T20:00Z",
    "prio": 3
-  },
-  {
-   "league": "Serie B",
-   "home": "Modena",
-   "away": "Catanzaro",
-   "status": "today",
-   "conf": 55,
-   "victoire": "Victoire Modena",
-   "score_exact": "2-1 (9%) · 3-1 (6%)",
-   "double_chance": "1X 79%",
-   "corner": "N/D",
-   "over": "Over 2.5 55%",
-   "btts": "BTTS OUI 54%",
-   "analyse": "2026-12-13 | Buts attendus Modena 2.0 - Catanzaro 1.0 | 1/N/2 : 55/24/21% | base sur 14 et 15 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (6 confrontations) : Modena 2V · 2N · Catanzaro 2V (scores : 2-1 x2, 2-2 x2, 1-3)  ||  Modena : 2e/20 (27 pts en 14 m.) | repos 5 j | prochains : Ascoli (Serie B, 6 j), Palermo (Serie B, 14 j)  ||  Catanzaro : 14e/20 (19 pts en 15 m.) | repos 4 j | prochains : Arezzo (Serie B, 7 j), Empoli (Serie B, 14 j)",
-   "day": "2026-12-13",
-   "kickoff": "2026-12-13T18:30Z",
-   "prio": 9
   },
   {
    "league": "Eredivisie",
@@ -3663,6 +3665,24 @@
    "btts": "BTTS NON 70%",
    "analyse": "2026-12-15 | Buts attendus Chippa United 1.0 - AmaZulu 0.7 | 1/N/2 : 36/28/36% | base sur 2 et 2 matchs joues | modele Poisson, aucun aleatoire",
    "contexte": "⚠️ Peu ou pas de données pour : Chippa United, AmaZulu (estimation neutre, très incertaine). Face-à-face (8 confrontations) : Chippa United 2V · 1N · AmaZulu 5V (scores : 2-1 x2, 0-2 x2, 1-1)  ||  Chippa United : repos 11 j | prochains : Durban City (South African Premiership, 5 j)  ||  AmaZulu : repos 6 j | prochains : Kruger United (South African Premiership, 4 j)",
+   "day": "2026-12-15",
+   "kickoff": "2026-12-15T17:30Z",
+   "prio": 9
+  },
+  {
+   "league": "South African Premiership",
+   "home": "Durban City",
+   "away": "Marumo Gallants",
+   "status": "today",
+   "conf": 72,
+   "victoire": "Serré : Nul ou Durban City",
+   "score_exact": "1-0 (17%) · 0-0 (16%)",
+   "double_chance": "1X 72%",
+   "corner": "N/D",
+   "over": "Under 2.5 73%",
+   "btts": "BTTS NON 65%",
+   "analyse": "2026-12-15 | Buts attendus Durban City 1.0 - Marumo Gallants 0.8 | 1/N/2 : 40/32/28% | base sur 1 et 2 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "⚠️ Peu ou pas de données pour : Durban City, Marumo Gallants (estimation neutre, très incertaine). Face-à-face (2 confrontations) : Durban City 2V · 0N · Marumo Gallants 0V (scores : 1-0 x2) - trop peu pour influer  ||  Durban City : repos 7 j | prochains : Chippa United (South African Premiership, 5 j)  ||  Marumo Gallants : repos 11 j | prochains : Kaizer Chiefs (South African Premiership, 4 j)",
    "day": "2026-12-15",
    "kickoff": "2026-12-15T17:30Z",
    "prio": 9
