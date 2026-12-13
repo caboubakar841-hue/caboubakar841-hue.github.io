@@ -1,42 +1,223 @@
 {
- "date": "2026-12-13 23:27 UTC",
+ "date": "2026-12-13 23:35 UTC",
  "version": "V17",
- "ts": "2026-12-13T23:27:16.093263+00:00",
+ "ts": "2026-12-13T23:35:51.123611+00:00",
  "stats": {
-  "n": 778,
-  "n_avant": 475,
+  "n": 789,
+  "n_avant": 477,
   "dc": 77,
   "over": 58,
   "btts": 54,
   "score": 17,
   "1x2": 56,
-  "n_fav": 377,
+  "n_fav": 383,
   "serre": 73,
-  "n_serre": 401,
+  "n_serre": 406,
   "base_dom": 46,
   "n_euro": 27,
   "dc_euro": 70,
-  "n_ctx": 311,
+  "n_ctx": 312,
   "brier_ctx": 0.609,
   "brier_base": 0.607,
-  "n_h2h": 265,
+  "n_h2h": 266,
   "brier_h2h": 0.603,
   "brier_noh2h": 0.603
  },
  "diag": [
   "Compétitions suivies : 92 dont 16 découvertes automatiquement",
-  "Matchs trouvés aujourd'hui par compétition : col.1 1, per.1 1, ecu.1 1, arg.2 1",
+  "Matchs trouvés aujourd'hui par compétition : col.1 1, per.1 1, arg.2 1",
   "Matchs ignorés car illisibles : 0",
-  "Matchs sans données masqués (remplacés par d'autres) : 7",
+  "Matchs sans données masqués (remplacés par d'autres) : 26",
   "Matchs africains affichés (à venir / live) : 0",
-  "Matchs ajoutés par le filet « tous les matchs ESPN » : 0",
-  "Cartes à venir affichées : 29 (jours : 2026-12-13, 2026-12-14, 2026-12-15)",
-  "Filet ESPN - format reçu : {}",
+  "Matchs ajoutés par le filet « tous les matchs ESPN » : 7",
+  "Cartes à venir affichées : 31 (jours : 2026-12-14, 2026-12-15)",
+  "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:700~e:401879206\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 20 s"
+  "Durée du run : 7 s"
  ],
  "tickets": [
+  {
+   "v": 2,
+   "day": "2026-12-14",
+   "eligible": 11,
+   "tickets": [
+    {
+     "name": "Ticket 10 matchs (risqué)",
+     "rule": "60 à 79 %",
+     "target": 10,
+     "n": 9,
+     "legs": [
+      {
+       "id": "401875032",
+       "match": "Atalanta vs Genoa",
+       "league": "Serie A",
+       "time": "17:30",
+       "pick": "Double chance 1X (Atalanta ou nul)",
+       "code": "1X",
+       "p": 76,
+       "ok": null,
+       "score": null
+      },
+      {
+       "id": "401930673",
+       "match": "Rajasthan United FC vs Bengaluru United FC",
+       "league": "Indian Football League",
+       "time": "09:30",
+       "pick": "Double chance X2 (nul ou Bengaluru United FC)",
+       "code": "X2",
+       "p": 75,
+       "ok": null,
+       "score": null
+      },
+      {
+       "id": "401876665",
+       "match": "Sochaux vs Montpellier",
+       "league": "Ligue 2",
+       "time": "19:45",
+       "pick": "Double chance 12 (pas de nul)",
+       "code": "12",
+       "p": 73,
+       "ok": null,
+       "score": null
+      },
+      {
+       "id": "401885368",
+       "match": "Benfica vs Braga",
+       "league": "Liga Portugal",
+       "time": "20:15",
+       "pick": "Under 3.5 buts",
+       "code": "U35",
+       "p": 71,
+       "ok": null,
+       "score": null
+      },
+      {
+       "id": "401938816",
+       "match": "Antigua GFC vs Xelajú MC",
+       "league": "Guatemalan Liga Nacional",
+       "time": "00:00",
+       "pick": "Double chance 1X (Antigua GFC ou nul)",
+       "code": "1X",
+       "p": 71,
+       "ok": null,
+       "score": null
+      },
+      {
+       "id": "401882289",
+       "match": "Eldense vs FC Andorra",
+       "league": "La Liga 2",
+       "time": "19:30",
+       "pick": "Under 3.5 buts",
+       "code": "U35",
+       "p": 71,
+       "ok": null,
+       "score": null
+      },
+      {
+       "id": "401938872",
+       "match": "Guadalajara vs Cruz Azul",
+       "league": "Liga MX",
+       "time": "02:07",
+       "pick": "Double chance X2 (nul ou Cruz Azul)",
+       "code": "X2",
+       "p": 70,
+       "ok": null,
+       "score": null
+      },
+      {
+       "id": "401896711",
+       "match": "Kifisia vs OFI Crete",
+       "league": "Super League (GRE)",
+       "time": "17:00",
+       "pick": "Double chance 12 (pas de nul)",
+       "code": "12",
+       "p": 70,
+       "ok": null,
+       "score": null
+      },
+      {
+       "id": "401888228",
+       "match": "Gaziantep FK vs Besiktas",
+       "league": "Super Lig",
+       "time": "17:00",
+       "pick": "Over 2.5 buts",
+       "code": "O25",
+       "p": 65,
+       "ok": null,
+       "score": null
+      }
+     ],
+     "combined": 4.6,
+     "status": "en cours"
+    },
+    {
+     "name": "Ticket 5 matchs (sûr)",
+     "rule": "80 % ou plus",
+     "target": 5,
+     "n": 5,
+     "legs": [
+      {
+       "id": "401875828",
+       "match": "FC Emmen vs Helmond Sport",
+       "league": "Dutch Keuken Kampioen Divisie",
+       "time": "19:00",
+       "pick": "Over 1.5 buts",
+       "code": "O15",
+       "p": 94,
+       "ok": null,
+       "score": null
+      },
+      {
+       "id": "401882772",
+       "match": "Espanyol vs Celta Vigo",
+       "league": "La Liga",
+       "time": "20:00",
+       "pick": "Under 3.5 buts",
+       "code": "U35",
+       "p": 90,
+       "ok": null,
+       "score": null
+      },
+      {
+       "id": "401879205",
+       "match": "Hull City vs Tottenham Hotspur",
+       "league": "Premier League",
+       "time": "20:00",
+       "pick": "Under 3.5 buts",
+       "code": "U35",
+       "p": 87,
+       "ok": null,
+       "score": null
+      },
+      {
+       "id": "401876062",
+       "match": "FC Volendam vs FC Eindhoven",
+       "league": "Dutch Keuken Kampioen Divisie",
+       "time": "19:00",
+       "pick": "Over 1.5 buts",
+       "code": "O15",
+       "p": 86,
+       "ok": null,
+       "score": null
+      },
+      {
+       "id": "401874783",
+       "match": "Juventus vs Monza",
+       "league": "Serie A",
+       "time": "19:45",
+       "pick": "Over 1.5 buts",
+       "code": "O15",
+       "p": 85,
+       "ok": null,
+       "score": null
+      }
+     ],
+     "combined": 54.0,
+     "status": "en cours"
+    }
+   ]
+  },
   {
    "v": 2,
    "day": "2026-12-13",
@@ -2532,198 +2713,6 @@
      "status": "perdu"
     }
    ]
-  },
-  {
-   "v": 2,
-   "day": "2026-11-30",
-   "eligible": 13,
-   "tickets": [
-    {
-     "name": "Ticket 10 matchs (risqué)",
-     "rule": "60 à 79 %",
-     "target": 10,
-     "n": 10,
-     "legs": [
-      {
-       "id": "401930683",
-       "match": "Sreenidi Deccan FC vs Gokulam Kerala FC",
-       "league": "Indian Football League",
-       "time": "10:30",
-       "pick": "Double chance X2 (nul ou Gokulam Kerala FC)",
-       "code": "X2",
-       "p": 75,
-       "ok": false,
-       "score": "2-1"
-      },
-      {
-       "id": "401888239",
-       "match": "Goztepe vs Trabzonspor",
-       "league": "Super Lig",
-       "time": "16:00",
-       "pick": "Double chance 12 (pas de nul)",
-       "code": "12",
-       "p": 73,
-       "ok": true,
-       "score": "0-1"
-      },
-      {
-       "id": "401875019",
-       "match": "Cagliari vs AC Milan",
-       "league": "Serie A",
-       "time": "19:45",
-       "pick": "Under 3.5 buts",
-       "code": "U35",
-       "p": 73,
-       "ok": true,
-       "score": "0-1"
-      },
-      {
-       "id": "401874578",
-       "match": "Odense Boldklub vs FC Nordsjælland",
-       "league": "Superliga (DEN)",
-       "time": "18:00",
-       "pick": "Double chance X2 (nul ou FC Nordsjælland)",
-       "code": "X2",
-       "p": 70,
-       "ok": false,
-       "score": "2-1"
-      },
-      {
-       "id": "401875095",
-       "match": "Lecce vs Atalanta",
-       "league": "Serie A",
-       "time": "17:30",
-       "pick": "Double chance X2 (nul ou Atalanta)",
-       "code": "X2",
-       "p": 70,
-       "ok": true,
-       "score": "1-2"
-      },
-      {
-       "id": "401931983",
-       "match": "Guadalajara vs Pachuca",
-       "league": "Liga MX",
-       "time": "01:07",
-       "pick": "Under 3.5 buts",
-       "code": "U35",
-       "p": 70,
-       "ok": false,
-       "score": "4-1"
-      },
-      {
-       "id": "401921362",
-       "match": "Mushuc Runa vs Técnico Universitario",
-       "league": "Liga Equateur",
-       "time": "20:30",
-       "pick": "Over 1.5 buts",
-       "code": "O15",
-       "p": 70,
-       "ok": true,
-       "score": "1-3"
-      },
-      {
-       "id": "401899526",
-       "match": "Catanzaro vs US Avellino",
-       "league": "Serie B",
-       "time": "19:30",
-       "pick": "Double chance X2 (nul ou US Avellino)",
-       "code": "X2",
-       "p": 70,
-       "ok": false,
-       "score": "2-1"
-      },
-      {
-       "id": "401936395",
-       "match": "Cyprus vs Luxembourg",
-       "league": "Women's International Friendly",
-       "time": "09:00",
-       "pick": "Under 3.5 buts",
-       "code": "U35",
-       "p": 69,
-       "ok": null,
-       "score": null
-      },
-      {
-       "id": "401930682",
-       "match": "Nagaland United SC vs Dempo Sports Club",
-       "league": "Indian Football League",
-       "time": "13:00",
-       "pick": "Under 3.5 buts",
-       "code": "U35",
-       "p": 69,
-       "ok": false,
-       "score": "3-1"
-      }
-     ],
-     "combined": 3.2,
-     "status": "perdu"
-    },
-    {
-     "name": "Ticket 5 matchs (sûr)",
-     "rule": "80 % ou plus",
-     "target": 5,
-     "n": 5,
-     "legs": [
-      {
-       "id": "401936047",
-       "match": "Bolivia vs Uruguay",
-       "league": "Women's International Friendly",
-       "time": "23:00",
-       "pick": "Double chance X2 (nul ou Uruguay)",
-       "code": "X2",
-       "p": 92,
-       "ok": null,
-       "score": null
-      },
-      {
-       "id": "401888237",
-       "match": "Besiktas vs Galatasaray",
-       "league": "Super Lig",
-       "time": "18:00",
-       "pick": "Over 1.5 buts",
-       "code": "O15",
-       "p": 88,
-       "ok": true,
-       "score": "1-1"
-      },
-      {
-       "id": "401934137",
-       "match": "Algeria vs Nigeria",
-       "league": "Women's International Friendly",
-       "time": "17:00",
-       "pick": "Over 1.5 buts",
-       "code": "O15",
-       "p": 88,
-       "ok": null,
-       "score": null
-      },
-      {
-       "id": "401882792",
-       "match": "Espanyol vs Getafe",
-       "league": "La Liga",
-       "time": "20:00",
-       "pick": "Under 3.5 buts",
-       "code": "U35",
-       "p": 88,
-       "ok": true,
-       "score": "0-0"
-      },
-      {
-       "id": "401932000",
-       "match": "Cruz Azul vs León",
-       "league": "Liga MX",
-       "time": "03:00",
-       "pick": "Over 1.5 buts",
-       "code": "O15",
-       "p": 87,
-       "ok": true,
-       "score": "2-2"
-      }
-     ],
-     "combined": 53.7,
-     "status": "en cours"
-    }
-   ]
   }
  ],
  "matches": [
@@ -2745,7 +2734,27 @@
    "kickoff": "2026-12-13T23:00Z",
    "prio": 10,
    "live_score": "0-0",
-   "minute": "21'"
+   "minute": "29'"
+  },
+  {
+   "league": "Liga Colombia",
+   "home": "Independiente Santa Fe",
+   "away": "Atlético Bucaramanga",
+   "status": "live",
+   "conf": 75,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "2-1 (9%) · 1-2 (6%)",
+   "double_chance": "12 75%",
+   "corner": "N/D",
+   "over": "Under 2.5 51%",
+   "btts": "BTTS OUI 51%",
+   "analyse": "2026-12-13 | Buts attendus Independiente Santa Fe 1.6 - Atlético Bucaramanga 1.0 | 1/N/2 : 50/25/25% | base sur 20 et 20 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (8 confrontations) : Independiente Santa Fe 4V · 2N · Atlético Bucaramanga 2V (scores : 2-1 x2, 3-2, 1-0)  ||  Independiente Santa Fe : repos 4 j | prochains : Atlético Bucaramanga (Liga Colombia, 3 j)  ||  Atlético Bucaramanga : repos 5 j | prochains : Independiente Santa Fe (Liga Colombia, 3 j)",
+   "day": "2026-12-13",
+   "kickoff": "2026-12-13T23:30Z",
+   "prio": 12,
+   "live_score": "0-0",
+   "minute": "3'"
   },
   {
    "league": "Liga Perou",
@@ -2765,45 +2774,7 @@
    "kickoff": "2026-12-13T22:00Z",
    "prio": 12,
    "live_score": "0-1",
-   "minute": "58'"
-  },
-  {
-   "league": "Liga Equateur",
-   "home": "Universidad Católica (Quito)",
-   "away": "Liga de Quito",
-   "status": "live",
-   "conf": 70,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "0-1 (15%) · 1-0 (15%)",
-   "double_chance": "12 70%",
-   "corner": "N/D",
-   "over": "Under 2.5 71%",
-   "btts": "BTTS NON 64%",
-   "analyse": "2026-12-13 | Buts attendus Universidad Católica (Quito) 0.9 - Liga de Quito 0.9 | 1/N/2 : 35/30/35% | base sur 12 et 12 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (8 confrontations) : Universidad Católica (Quito) 3V · 2N · Liga de Quito 3V (scores : 2-4, 3-1, 4-2)  ||  Universidad Católica (Quito) : repos 8 j  ||  Liga de Quito : repos 8 j",
-   "day": "2026-12-13",
-   "kickoff": "2026-12-13T21:30Z",
-   "prio": 12,
-   "live_score": "1-2",
-   "minute": "90'+4'"
-  },
-  {
-   "league": "Liga Colombia",
-   "home": "Independiente Santa Fe",
-   "away": "Atlético Bucaramanga",
-   "status": "today",
-   "conf": 75,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "2-1 (9%) · 1-2 (6%)",
-   "double_chance": "12 75%",
-   "corner": "N/D",
-   "over": "Under 2.5 51%",
-   "btts": "BTTS OUI 51%",
-   "analyse": "2026-12-13 | Buts attendus Independiente Santa Fe 1.6 - Atlético Bucaramanga 1.0 | 1/N/2 : 50/25/25% | base sur 20 et 20 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (8 confrontations) : Independiente Santa Fe 4V · 2N · Atlético Bucaramanga 2V (scores : 2-1 x2, 3-2, 1-0)  ||  Independiente Santa Fe : repos 4 j | prochains : Atlético Bucaramanga (Liga Colombia, 3 j)  ||  Atlético Bucaramanga : repos 5 j | prochains : Independiente Santa Fe (Liga Colombia, 3 j)",
-   "day": "2026-12-13",
-   "kickoff": "2026-12-13T23:30Z",
-   "prio": 12
+   "minute": "67'"
   },
   {
    "league": "Serie A",
@@ -3310,6 +3281,60 @@
    "prio": 12
   },
   {
+   "league": "Mexican Liga BBVA MX Femenil",
+   "home": "América",
+   "away": "Pumas UNAM",
+   "status": "today",
+   "conf": 59,
+   "victoire": "Victoire América",
+   "score_exact": "2-1 (8%) · 3-1 (7%)",
+   "double_chance": "12 82%",
+   "corner": "N/D",
+   "over": "Over 2.5 81%",
+   "btts": "BTTS OUI 76%",
+   "analyse": "2026-12-15 | Buts attendus América 2.7 - Pumas UNAM 1.7 | 1/N/2 : 59/18/23% | base sur 14 et 11 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "América : repos 16 j  ||  Pumas UNAM : repos 23 j",
+   "day": "2026-12-15",
+   "kickoff": "2026-12-15T01:00Z",
+   "prio": 13
+  },
+  {
+   "league": "Saudi Pro League",
+   "home": "Al Hazem",
+   "away": "Al Qadsiah",
+   "status": "today",
+   "conf": 62,
+   "victoire": "Victoire Al Qadsiah",
+   "score_exact": "1-2 (9%) · 1-3 (7%)",
+   "double_chance": "X2 81%",
+   "corner": "N/D",
+   "over": "Over 2.5 69%",
+   "btts": "BTTS OUI 64%",
+   "analyse": "2026-12-15 | Buts attendus Al Hazem 1.2 - Al Qadsiah 2.3 | 1/N/2 : 19/19/62% | base sur 0 et 6 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "⚠️ Peu ou pas de données pour : Al Hazem (estimation neutre, très incertaine). Al Hazem  ||  Al Qadsiah : repos 8 j",
+   "day": "2026-12-15",
+   "kickoff": "2026-12-15T14:50Z",
+   "prio": 13
+  },
+  {
+   "league": "Saudi Pro League",
+   "home": "Al Ahli",
+   "away": "Al Ettifaq",
+   "status": "today",
+   "conf": 63,
+   "victoire": "Victoire Al Ahli",
+   "score_exact": "2-1 (10%) · 3-1 (7%)",
+   "double_chance": "1X 83%",
+   "corner": "N/D",
+   "over": "Over 2.5 62%",
+   "btts": "BTTS OUI 57%",
+   "analyse": "2026-12-15 | Buts attendus Al Ahli 2.2 - Al Ettifaq 1.0 | 1/N/2 : 63/20/17% | base sur 6 et 0 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "⚠️ Peu ou pas de données pour : Al Ettifaq (estimation neutre, très incertaine). Al Ahli : repos 7 j  ||  Al Ettifaq",
+   "day": "2026-12-15",
+   "kickoff": "2026-12-15T17:30Z",
+   "prio": 13
+  },
+  {
    "league": "Liga Equateur",
    "home": "Macará",
    "away": "Aucas",
@@ -3330,6 +3355,26 @@
    "minute": "FT"
   },
   {
+   "league": "Liga Equateur",
+   "home": "Universidad Católica (Quito)",
+   "away": "Liga de Quito",
+   "status": "finished",
+   "conf": 70,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "0-1 (15%) · 1-0 (15%)",
+   "double_chance": "12 70%",
+   "corner": "N/D",
+   "over": "Under 2.5 71%",
+   "btts": "BTTS NON 64%",
+   "analyse": "Resultat 1-2 | 1X2 OK | DC OK | O/U RATE | BTTS RATE | Score RATE | pronostic fige avant match",
+   "contexte": "Face-à-face (8 confrontations) : Universidad Católica (Quito) 3V · 2N · Liga de Quito 3V (scores : 2-4, 3-1, 4-2)  ||  Universidad Católica (Quito) : repos 8 j  ||  Liga de Quito : repos 8 j",
+   "day": "2026-12-13",
+   "kickoff": "2026-12-13T21:30Z",
+   "prio": 12,
+   "live_score": "1-2",
+   "minute": "FT"
+  },
+  {
    "league": "Honduran Liga Nacional",
    "home": "Club Deportivo Marathón",
    "away": "FC Motagua",
@@ -3347,6 +3392,26 @@
    "kickoff": "2026-12-13T21:00Z",
    "prio": 9,
    "live_score": "2-1",
+   "minute": "FT"
+  },
+  {
+   "league": "Copa Chile",
+   "home": "Colo Colo",
+   "away": "Universidad de Chile",
+   "status": "finished",
+   "conf": 81,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "1-2 (7%) · 2-1 (6%)",
+   "double_chance": "12 81%",
+   "corner": "N/D",
+   "over": "Over 2.5 81%",
+   "btts": "BTTS OUI 78%",
+   "analyse": "Resultat 1-1 | 1X2 RATE | DC RATE | O/U RATE | BTTS OK | Score RATE | pronostic fige avant match",
+   "contexte": "Colo Colo : repos 7 j  ||  Universidad de Chile : repos 7 j",
+   "day": "2026-12-13",
+   "kickoff": "2026-12-13T21:00Z",
+   "prio": 13,
+   "live_score": "1-1",
    "minute": "FT"
   },
   {
@@ -4067,46 +4132,6 @@
    "kickoff": "2026-12-13T16:00Z",
    "prio": 9,
    "live_score": "5-1",
-   "minute": "FT"
-  },
-  {
-   "league": "Norwegian Eliteserien",
-   "home": "Sandefjord",
-   "away": "Vålerenga",
-   "status": "finished",
-   "conf": 64,
-   "victoire": "Victoire Sandefjord",
-   "score_exact": "4-1 (5%) · 3-1 (5%)",
-   "double_chance": "12 92%",
-   "corner": "N/D",
-   "over": "Over 2.5 93%",
-   "btts": "BTTS OUI 82%",
-   "analyse": "Resultat 3-0 | 1X2 OK | DC OK | O/U OK | BTTS RATE | Score RATE | pronostic fige avant match",
-   "contexte": "⚠️ Peu ou pas de données pour : Sandefjord, Vålerenga (estimation neutre, très incertaine). Face-à-face (7 confrontations) : Sandefjord 2V · 0N · Vålerenga 5V (scores : 1-2 x2, 1-3, 0-4)  ||  Sandefjord : repos 7 j  ||  Vålerenga : repos 8 j",
-   "day": "2026-12-13",
-   "kickoff": "2026-12-13T16:00Z",
-   "prio": 9,
-   "live_score": "3-0",
-   "minute": "FT"
-  },
-  {
-   "league": "Norwegian Eliteserien",
-   "home": "SK Brann",
-   "away": "Aalesund",
-   "status": "finished",
-   "conf": 72,
-   "victoire": "Victoire SK Brann",
-   "score_exact": "3-1 (7%) · 2-1 (6%)",
-   "double_chance": "12 88%",
-   "corner": "N/D",
-   "over": "Over 2.5 88%",
-   "btts": "BTTS OUI 76%",
-   "analyse": "Resultat 0-2 | 1X2 RATE | DC OK | O/U RATE | BTTS RATE | Score RATE | pronostic fige avant match",
-   "contexte": "⚠️ Peu ou pas de données pour : SK Brann, Aalesund (estimation neutre, très incertaine). Face-à-face (3 confrontations) : SK Brann 2V · 0N · Aalesund 1V (scores : 3-1, 5-1, 1-2)  ||  SK Brann : repos 3 j | match europeen proche : rotation possible | prochains : KAA Gent (Conference League, 4 j)  ||  Aalesund : repos 8 j",
-   "day": "2026-12-13",
-   "kickoff": "2026-12-13T16:00Z",
-   "prio": 9,
-   "live_score": "0-2",
    "minute": "FT"
   }
  ]
