@@ -1,7 +1,7 @@
 {
- "date": "2026-12-13 15:04 UTC",
+ "date": "2026-12-13 15:12 UTC",
  "version": "V17",
- "ts": "2026-12-13T15:04:07.857283+00:00",
+ "ts": "2026-12-13T15:12:26.888031+00:00",
  "stats": {
   "n": 726,
   "n_avant": 418,
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:700~e:401879206\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 5 s"
+  "Durée du run : 3 s"
  ],
  "tickets": [
   {
@@ -2744,8 +2744,8 @@
    "day": "2026-12-13",
    "kickoff": "2026-12-13T14:00Z",
    "prio": 3,
-   "live_score": "1-1",
-   "minute": "46'"
+   "live_score": "2-1",
+   "minute": "55'"
   },
   {
    "league": "Premier League",
@@ -2765,7 +2765,7 @@
    "kickoff": "2026-12-13T14:00Z",
    "prio": 3,
    "live_score": "1-0",
-   "minute": "HT"
+   "minute": "53'"
   },
   {
    "league": "Premier League",
@@ -2785,7 +2785,7 @@
    "kickoff": "2026-12-13T14:00Z",
    "prio": 3,
    "live_score": "1-1",
-   "minute": "HT"
+   "minute": "53'"
   },
   {
    "league": "Serie A",
@@ -2804,8 +2804,8 @@
    "day": "2026-12-13",
    "kickoff": "2026-12-13T14:00Z",
    "prio": 3,
-   "live_score": "1-2",
-   "minute": "46'"
+   "live_score": "2-2",
+   "minute": "55'"
   },
   {
    "league": "Bundesliga",
@@ -2824,8 +2824,8 @@
    "day": "2026-12-13",
    "kickoff": "2026-12-13T14:30Z",
    "prio": 3,
-   "live_score": "1-1",
-   "minute": "34'"
+   "live_score": "1-2",
+   "minute": "42'"
   },
   {
    "league": "Ligue 1",
@@ -2845,7 +2845,7 @@
    "kickoff": "2026-12-13T14:00Z",
    "prio": 3,
    "live_score": "0-0",
-   "minute": "HT"
+   "minute": "54'"
   },
   {
    "league": "Championship",
@@ -2865,7 +2865,7 @@
    "kickoff": "2026-12-13T14:00Z",
    "prio": 9,
    "live_score": "2-1",
-   "minute": "47'"
+   "minute": "55'"
   },
   {
    "league": "Serie B",
@@ -2885,7 +2885,7 @@
    "kickoff": "2026-12-13T14:00Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "46'"
+   "minute": "54'"
   },
   {
    "league": "Serie B",
@@ -2905,7 +2905,7 @@
    "kickoff": "2026-12-13T14:00Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "48'"
+   "minute": "57'"
   },
   {
    "league": "Serie B",
@@ -2925,7 +2925,7 @@
    "kickoff": "2026-12-13T14:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "46'"
+   "minute": "54'"
   },
   {
    "league": "Eredivisie",
@@ -2945,7 +2945,7 @@
    "kickoff": "2026-12-13T13:30Z",
    "prio": 9,
    "live_score": "4-3",
-   "minute": "73'"
+   "minute": "81'"
   },
   {
    "league": "Eredivisie",
@@ -2965,7 +2965,7 @@
    "kickoff": "2026-12-13T13:30Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "72'"
+   "minute": "80'"
   },
   {
    "league": "Pro League",
@@ -2985,7 +2985,7 @@
    "kickoff": "2026-12-13T15:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "3'"
+   "minute": "11'"
   },
   {
    "league": "Scottish Premiership",
@@ -3005,7 +3005,7 @@
    "kickoff": "2026-12-13T15:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "3'"
+   "minute": "11'"
   },
   {
    "league": "Super League (GRE)",
@@ -3025,7 +3025,7 @@
    "kickoff": "2026-12-13T15:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "4'"
+   "minute": "12'"
   },
   {
    "league": "Bundesliga (AUT)",
@@ -3045,7 +3045,7 @@
    "kickoff": "2026-12-13T13:30Z",
    "prio": 9,
    "live_score": "1-3",
-   "minute": "77'"
+   "minute": "85'"
   },
   {
    "league": "Bundesliga (AUT)",
@@ -3065,7 +3065,7 @@
    "kickoff": "2026-12-13T13:30Z",
    "prio": 9,
    "live_score": "2-2",
-   "minute": "79'"
+   "minute": "87'"
   },
   {
    "league": "Indian Super League",
@@ -3085,7 +3085,7 @@
    "kickoff": "2026-12-13T14:00Z",
    "prio": 9,
    "live_score": "2-1",
-   "minute": "HT"
+   "minute": "52'"
   },
   {
    "league": "Women's Super League (F)",
@@ -3105,7 +3105,7 @@
    "kickoff": "2026-12-13T14:00Z",
    "prio": 11,
    "live_score": "0-4",
-   "minute": "47'"
+   "minute": "55'"
   },
   {
    "league": "Women's Super League (F)",
@@ -3125,7 +3125,7 @@
    "kickoff": "2026-12-13T14:00Z",
    "prio": 11,
    "live_score": "1-0",
-   "minute": "47'"
+   "minute": "56'"
   },
   {
    "league": "Liga F (F)",
@@ -3145,7 +3145,7 @@
    "kickoff": "2026-12-13T15:00Z",
    "prio": 11,
    "live_score": "0-0",
-   "minute": "4'"
+   "minute": "13'"
   },
   {
    "league": "English Women's FA Cup",
@@ -3164,8 +3164,8 @@
    "day": "2026-12-13",
    "kickoff": "2026-12-13T13:30Z",
    "prio": 13,
-   "live_score": "1-0",
-   "minute": "75'"
+   "live_score": "2-0",
+   "minute": "84'"
   },
   {
    "league": "English Women's FA Cup",
@@ -3185,7 +3185,7 @@
    "kickoff": "2026-12-13T14:00Z",
    "prio": 13,
    "live_score": "0-0",
-   "minute": "HT"
+   "minute": "51'"
   },
   {
    "league": "English Women's FA Cup",
@@ -3204,8 +3204,8 @@
    "day": "2026-12-13",
    "kickoff": "2026-12-13T14:00Z",
    "prio": 13,
-   "live_score": "0-2",
-   "minute": "HT"
+   "live_score": "0-3",
+   "minute": "51'"
   },
   {
    "league": "English Women's FA Cup",
@@ -3225,7 +3225,7 @@
    "kickoff": "2026-12-13T14:00Z",
    "prio": 13,
    "live_score": "0-3",
-   "minute": "HT"
+   "minute": "51'"
   },
   {
    "league": "English Women's FA Cup",
@@ -3245,7 +3245,7 @@
    "kickoff": "2026-12-13T14:00Z",
    "prio": 13,
    "live_score": "0-5",
-   "minute": "HT"
+   "minute": "51'"
   },
   {
    "league": "English Women's FA Cup",
@@ -3265,7 +3265,7 @@
    "kickoff": "2026-12-13T14:00Z",
    "prio": 13,
    "live_score": "2-0",
-   "minute": "HT"
+   "minute": "52'"
   },
   {
    "league": "English Women's FA Cup",
@@ -3285,7 +3285,7 @@
    "kickoff": "2026-12-13T14:00Z",
    "prio": 13,
    "live_score": "2-0",
-   "minute": "HT"
+   "minute": "48'"
   },
   {
    "league": "English Women's FA Cup",
@@ -3305,7 +3305,7 @@
    "kickoff": "2026-12-13T14:00Z",
    "prio": 13,
    "live_score": "1-2",
-   "minute": "HT"
+   "minute": "52'"
   },
   {
    "league": "Scottish League Cup",
@@ -3324,8 +3324,8 @@
    "day": "2026-12-13",
    "kickoff": "2026-12-13T15:00Z",
    "prio": 13,
-   "live_score": "0-0",
-   "minute": "2'"
+   "live_score": "0-1",
+   "minute": "10'"
   },
   {
    "league": "Matchs amicaux internationaux",
