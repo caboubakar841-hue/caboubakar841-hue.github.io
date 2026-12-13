@@ -1,40 +1,40 @@
 {
- "date": "2026-12-13 14:22 UTC",
+ "date": "2026-12-13 14:30 UTC",
  "version": "V17",
- "ts": "2026-12-13T14:22:19.140572+00:00",
+ "ts": "2026-12-13T14:30:42.537037+00:00",
  "stats": {
-  "n": 715,
-  "n_avant": 410,
+  "n": 718,
+  "n_avant": 413,
   "dc": 77,
   "over": 58,
   "btts": 54,
   "score": 17,
   "1x2": 56,
-  "n_fav": 341,
+  "n_fav": 342,
   "serre": 73,
-  "n_serre": 374,
+  "n_serre": 376,
   "base_dom": 46,
   "n_euro": 27,
   "dc_euro": 70,
-  "n_ctx": 263,
-  "brier_ctx": 0.613,
-  "brier_base": 0.61,
-  "n_h2h": 223,
-  "brier_h2h": 0.607,
+  "n_ctx": 264,
+  "brier_ctx": 0.612,
+  "brier_base": 0.609,
+  "n_h2h": 224,
+  "brier_h2h": 0.606,
   "brier_noh2h": 0.605
  },
  "diag": [
   "Compétitions suivies : 91 dont 15 découvertes automatiquement",
-  "Matchs trouvés aujourd'hui par compétition : nor.1 8, eng.1 5, esp.2 5, ita.2 5, esp.1 4, ned.1 4, por.1 4, bel.1 4, ita.1 3, ger.1 3, fra.1 3, tur.1 3",
+  "Matchs trouvés aujourd'hui par compétition : nor.1 8, eng.1 5, esp.2 5, ita.2 5, esp.1 4, ned.1 4, por.1 4, ita.1 3, ger.1 3, fra.1 3, bel.1 3, tur.1 3",
   "Matchs ignorés car illisibles : 0",
   "Matchs sans données masqués (remplacés par d'autres) : 28",
   "Matchs africains affichés (à venir / live) : 0",
-  "Matchs ajoutés par le filet « tous les matchs ESPN » : 29",
+  "Matchs ajoutés par le filet « tous les matchs ESPN » : 28",
   "Cartes à venir affichées : 40 (jours : 2026-12-13, 2026-12-14, 2026-12-15)",
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:700~e:401879206\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 3 s"
+  "Durée du run : 6 s"
  ],
  "tickets": [
   {
@@ -2745,7 +2745,7 @@
    "kickoff": "2026-12-13T14:00Z",
    "prio": 3,
    "live_score": "1-0",
-   "minute": "22'"
+   "minute": "31'"
   },
   {
    "league": "Premier League",
@@ -2764,8 +2764,8 @@
    "day": "2026-12-13",
    "kickoff": "2026-12-13T14:00Z",
    "prio": 3,
-   "live_score": "0-0",
-   "minute": "22'"
+   "live_score": "1-0",
+   "minute": "31'"
   },
   {
    "league": "Premier League",
@@ -2785,7 +2785,7 @@
    "kickoff": "2026-12-13T14:00Z",
    "prio": 3,
    "live_score": "1-0",
-   "minute": "22'"
+   "minute": "31'"
   },
   {
    "league": "La Liga",
@@ -2805,7 +2805,7 @@
    "kickoff": "2026-12-13T13:00Z",
    "prio": 3,
    "live_score": "2-2",
-   "minute": "59'"
+   "minute": "68'"
   },
   {
    "league": "Serie A",
@@ -2824,8 +2824,8 @@
    "day": "2026-12-13",
    "kickoff": "2026-12-13T14:00Z",
    "prio": 3,
-   "live_score": "1-1",
-   "minute": "22'"
+   "live_score": "1-2",
+   "minute": "31'"
   },
   {
    "league": "Ligue 1",
@@ -2845,7 +2845,7 @@
    "kickoff": "2026-12-13T14:00Z",
    "prio": 3,
    "live_score": "0-0",
-   "minute": "22'"
+   "minute": "31'"
   },
   {
    "league": "Championship",
@@ -2865,7 +2865,7 @@
    "kickoff": "2026-12-13T14:00Z",
    "prio": 9,
    "live_score": "1-1",
-   "minute": "22'"
+   "minute": "30'"
   },
   {
    "league": "La Liga 2",
@@ -2885,7 +2885,7 @@
    "kickoff": "2026-12-13T13:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "61'"
+   "minute": "70'"
   },
   {
    "league": "Serie B",
@@ -2904,8 +2904,8 @@
    "day": "2026-12-13",
    "kickoff": "2026-12-13T14:00Z",
    "prio": 9,
-   "live_score": "0-0",
-   "minute": "21'"
+   "live_score": "1-0",
+   "minute": "29'"
   },
   {
    "league": "Serie B",
@@ -2925,7 +2925,7 @@
    "kickoff": "2026-12-13T14:00Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "21'"
+   "minute": "30'"
   },
   {
    "league": "Serie B",
@@ -2945,47 +2945,7 @@
    "kickoff": "2026-12-13T14:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "21'"
-  },
-  {
-   "league": "2. Bundesliga",
-   "home": "VfL Bochum",
-   "away": "1. FC Heidenheim 1846",
-   "status": "live",
-   "conf": 57,
-   "victoire": "Victoire VfL Bochum",
-   "score_exact": "1-0 (13%) · 2-0 (11%)",
-   "double_chance": "1X 80%",
-   "corner": "N/D",
-   "over": "Under 2.5 52%",
-   "btts": "BTTS NON 51%",
-   "analyse": "2026-12-13 | Buts attendus VfL Bochum 1.7 - 1. FC Heidenheim 1846 0.9 | 1/N/2 : 57/24/20% | base sur 11 et 11 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "VfL Bochum : 6e/18 (17 pts en 11 m.) | repos 8 j | prochains : 1. FC Magdeburg (2. Bundesliga, 6 j)  ||  1. FC Heidenheim 1846 : 14e/18 (13 pts en 11 m.) | repos 7 j | prochains : TSV Eintracht Braunschweig (2. Bundesliga, 7 j)",
-   "day": "2026-12-13",
-   "kickoff": "2026-12-13T12:30Z",
-   "prio": 9,
-   "live_score": "4-2",
-   "minute": "90'"
-  },
-  {
-   "league": "2. Bundesliga",
-   "home": "VfL Osnabruck",
-   "away": "St. Pauli",
-   "status": "live",
-   "conf": 75,
-   "victoire": "Serré : Nul ou VfL Osnabruck",
-   "score_exact": "1-0 (15%) · 0-0 (11%)",
-   "double_chance": "1X 75%",
-   "corner": "N/D",
-   "over": "Under 2.5 63%",
-   "btts": "BTTS NON 57%",
-   "analyse": "2026-12-13 | Buts attendus VfL Osnabruck 1.3 - St. Pauli 0.9 | 1/N/2 : 47/28/25% | base sur 11 et 12 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "VfL Osnabruck : 16e/18 (9 pts en 11 m.) | repos 9 j | prochains : 1. FC Nürnberg (2. Bundesliga, 5 j)  ||  St. Pauli : 10e/18 (16 pts en 12 m.) | repos 7 j | prochains : Hertha Berlin (2. Bundesliga, 6 j)",
-   "day": "2026-12-13",
-   "kickoff": "2026-12-13T12:30Z",
-   "prio": 9,
-   "live_score": "0-0",
-   "minute": "90'+3'"
+   "minute": "30'"
   },
   {
    "league": "Eredivisie",
@@ -3028,26 +2988,6 @@
    "minute": "HT"
   },
   {
-   "league": "Pro League",
-   "home": "Anderlecht",
-   "away": "Royal Charleroi SC",
-   "status": "live",
-   "conf": 78,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "1-0 (12%) · 0-1 (9%)",
-   "double_chance": "12 78%",
-   "corner": "N/D",
-   "over": "Under 2.5 52%",
-   "btts": "BTTS NON 50%",
-   "analyse": "2026-12-13 | Buts attendus Anderlecht 1.5 - Royal Charleroi SC 1.1 | 1/N/2 : 48/22/30% | base sur 11 et 9 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (8 confrontations) : Anderlecht 4V · 1N · Royal Charleroi SC 3V (scores : 0-1 x2, 1-0 x2, 2-1)  ||  Anderlecht : 2e/18 (23 pts en 11 m.) | repos 3 j | prochains : Standard Liege (Pro League, 7 j), Sint-Truidense (Pro League, 14 j)  ||  Royal Charleroi SC : 5e/18 (17 pts en 9 m.) | repos 15 j | prochains : Racing Genk (Pro League, 6 j), Club Brugge (Pro League, 13 j)",
-   "day": "2026-12-13",
-   "kickoff": "2026-12-13T12:30Z",
-   "prio": 9,
-   "live_score": "3-0",
-   "minute": "90'+4'"
-  },
-  {
    "league": "Super Lig",
    "home": "Caykur Rizespor",
    "away": "Istanbul Basaksehir",
@@ -3065,7 +3005,7 @@
    "kickoff": "2026-12-13T13:00Z",
    "prio": 9,
    "live_score": "2-0",
-   "minute": "63'"
+   "minute": "72'"
   },
   {
    "league": "Super Lig",
@@ -3084,8 +3024,8 @@
    "day": "2026-12-13",
    "kickoff": "2026-12-13T13:00Z",
    "prio": 9,
-   "live_score": "1-1",
-   "minute": "59'"
+   "live_score": "2-1",
+   "minute": "67'"
   },
   {
    "league": "Bundesliga (AUT)",
@@ -3145,7 +3085,7 @@
    "kickoff": "2026-12-13T14:00Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "22'"
+   "minute": "30'"
   },
   {
    "league": "Indian Football League",
@@ -3165,7 +3105,7 @@
    "kickoff": "2026-12-13T13:00Z",
    "prio": 10,
    "live_score": "2-0",
-   "minute": "63'"
+   "minute": "71'"
   },
   {
    "league": "Women's Super League (F)",
@@ -3184,8 +3124,8 @@
    "day": "2026-12-13",
    "kickoff": "2026-12-13T14:00Z",
    "prio": 11,
-   "live_score": "0-0",
-   "minute": "22'"
+   "live_score": "0-1",
+   "minute": "31'"
   },
   {
    "league": "Women's Super League (F)",
@@ -3204,8 +3144,8 @@
    "day": "2026-12-13",
    "kickoff": "2026-12-13T14:00Z",
    "prio": 11,
-   "live_score": "0-0",
-   "minute": "22'"
+   "live_score": "1-0",
+   "minute": "31'"
   },
   {
    "league": "English Women's FA Cup",
@@ -3224,8 +3164,8 @@
    "day": "2026-12-13",
    "kickoff": "2026-12-13T13:00Z",
    "prio": 13,
-   "live_score": "1-0",
-   "minute": "61'"
+   "live_score": "2-0",
+   "minute": "70'"
   },
   {
    "league": "English Women's FA Cup",
@@ -3244,8 +3184,8 @@
    "day": "2026-12-13",
    "kickoff": "2026-12-13T13:00Z",
    "prio": 13,
-   "live_score": "2-0",
-   "minute": "62'"
+   "live_score": "2-1",
+   "minute": "70'"
   },
   {
    "league": "English Women's FA Cup",
@@ -3264,8 +3204,8 @@
    "day": "2026-12-13",
    "kickoff": "2026-12-13T13:00Z",
    "prio": 13,
-   "live_score": "1-0",
-   "minute": "64'"
+   "live_score": "2-0",
+   "minute": "72'"
   },
   {
    "league": "English Women's FA Cup",
@@ -3285,7 +3225,7 @@
    "kickoff": "2026-12-13T13:00Z",
    "prio": 13,
    "live_score": "0-1",
-   "minute": "66'"
+   "minute": "74'"
   },
   {
    "league": "English Women's FA Cup",
@@ -3325,7 +3265,7 @@
    "kickoff": "2026-12-13T14:00Z",
    "prio": 13,
    "live_score": "0-0",
-   "minute": "20'"
+   "minute": "29'"
   },
   {
    "league": "English Women's FA Cup",
@@ -3344,8 +3284,8 @@
    "day": "2026-12-13",
    "kickoff": "2026-12-13T14:00Z",
    "prio": 13,
-   "live_score": "0-0",
-   "minute": "22'"
+   "live_score": "0-1",
+   "minute": "30'"
   },
   {
    "league": "English Women's FA Cup",
@@ -3365,7 +3305,7 @@
    "kickoff": "2026-12-13T14:00Z",
    "prio": 13,
    "live_score": "0-1",
-   "minute": "20'"
+   "minute": "28'"
   },
   {
    "league": "English Women's FA Cup",
@@ -3384,8 +3324,8 @@
    "day": "2026-12-13",
    "kickoff": "2026-12-13T14:00Z",
    "prio": 13,
-   "live_score": "0-2",
-   "minute": "22'"
+   "live_score": "0-3",
+   "minute": "30'"
   },
   {
    "league": "English Women's FA Cup",
@@ -3405,7 +3345,7 @@
    "kickoff": "2026-12-13T14:00Z",
    "prio": 13,
    "live_score": "0-0",
-   "minute": "21'"
+   "minute": "29'"
   },
   {
    "league": "English Women's FA Cup",
@@ -3425,7 +3365,7 @@
    "kickoff": "2026-12-13T14:00Z",
    "prio": 13,
    "live_score": "0-0",
-   "minute": "20'"
+   "minute": "28'"
   },
   {
    "league": "English Women's FA Cup",
@@ -3445,7 +3385,7 @@
    "kickoff": "2026-12-13T14:00Z",
    "prio": 13,
    "live_score": "0-2",
-   "minute": "20'"
+   "minute": "28'"
   },
   {
    "league": "Matchs amicaux internationaux",
@@ -4188,6 +4128,66 @@
    "minute": "FT"
   },
   {
+   "league": "2. Bundesliga",
+   "home": "VfL Bochum",
+   "away": "1. FC Heidenheim 1846",
+   "status": "finished",
+   "conf": 57,
+   "victoire": "Victoire VfL Bochum",
+   "score_exact": "1-0 (13%) · 2-0 (11%)",
+   "double_chance": "1X 80%",
+   "corner": "N/D",
+   "over": "Under 2.5 52%",
+   "btts": "BTTS NON 51%",
+   "analyse": "Resultat 4-2 | 1X2 OK | DC OK | O/U RATE | BTTS RATE | Score RATE | pronostic fige avant match",
+   "contexte": "VfL Bochum : 6e/18 (17 pts en 11 m.) | repos 8 j | prochains : 1. FC Magdeburg (2. Bundesliga, 6 j)  ||  1. FC Heidenheim 1846 : 14e/18 (13 pts en 11 m.) | repos 7 j | prochains : TSV Eintracht Braunschweig (2. Bundesliga, 7 j)",
+   "day": "2026-12-13",
+   "kickoff": "2026-12-13T12:30Z",
+   "prio": 9,
+   "live_score": "4-2",
+   "minute": "FT"
+  },
+  {
+   "league": "2. Bundesliga",
+   "home": "VfL Osnabruck",
+   "away": "St. Pauli",
+   "status": "finished",
+   "conf": 75,
+   "victoire": "Serré : Nul ou VfL Osnabruck",
+   "score_exact": "1-0 (15%) · 0-0 (11%)",
+   "double_chance": "1X 75%",
+   "corner": "N/D",
+   "over": "Under 2.5 63%",
+   "btts": "BTTS NON 57%",
+   "analyse": "Resultat 0-0 | 1X2 OK | DC OK | O/U OK | BTTS OK | Score OK | pronostic fige avant match",
+   "contexte": "VfL Osnabruck : 16e/18 (9 pts en 11 m.) | repos 9 j | prochains : 1. FC Nürnberg (2. Bundesliga, 5 j)  ||  St. Pauli : 10e/18 (16 pts en 12 m.) | repos 7 j | prochains : Hertha Berlin (2. Bundesliga, 6 j)",
+   "day": "2026-12-13",
+   "kickoff": "2026-12-13T12:30Z",
+   "prio": 9,
+   "live_score": "0-0",
+   "minute": "FT"
+  },
+  {
+   "league": "Pro League",
+   "home": "Anderlecht",
+   "away": "Royal Charleroi SC",
+   "status": "finished",
+   "conf": 78,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "1-0 (12%) · 0-1 (9%)",
+   "double_chance": "12 78%",
+   "corner": "N/D",
+   "over": "Under 2.5 52%",
+   "btts": "BTTS NON 50%",
+   "analyse": "Resultat 3-0 | 1X2 OK | DC OK | O/U RATE | BTTS OK | Score RATE | pronostic fige avant match",
+   "contexte": "Face-à-face (8 confrontations) : Anderlecht 4V · 1N · Royal Charleroi SC 3V (scores : 0-1 x2, 1-0 x2, 2-1)  ||  Anderlecht : 2e/18 (23 pts en 11 m.) | repos 3 j | prochains : Standard Liege (Pro League, 7 j), Sint-Truidense (Pro League, 14 j)  ||  Royal Charleroi SC : 5e/18 (17 pts en 9 m.) | repos 15 j | prochains : Racing Genk (Pro League, 6 j), Club Brugge (Pro League, 13 j)",
+   "day": "2026-12-13",
+   "kickoff": "2026-12-13T12:30Z",
+   "prio": 9,
+   "live_score": "3-0",
+   "minute": "FT"
+  },
+  {
    "league": "Women's Super League (F)",
    "home": "Crystal Palace (F)",
    "away": "Manchester City (F)",
@@ -4905,66 +4905,6 @@
    "kickoff": "2026-12-12T20:00Z",
    "prio": 11,
    "live_score": "0-6",
-   "minute": "FT"
-  },
-  {
-   "league": "Serie A",
-   "home": "Como",
-   "away": "Bologna",
-   "status": "finished",
-   "conf": 73,
-   "victoire": "Serré : Nul ou Como",
-   "score_exact": "1-0 (12%) · 0-0 (12%)",
-   "double_chance": "1X 73%",
-   "corner": "N/D",
-   "over": "Under 2.5 62%",
-   "btts": "BTTS NON 56%",
-   "analyse": "Resultat 2-1 | 1X2 OK | DC OK | O/U RATE | BTTS RATE | Score RATE | pronostic fige avant match",
-   "contexte": "Face-à-face (4 confrontations) : Como 0V · 2N · Bologna 2V (scores : 2-2, 0-2, 0-1)  ||  Como : 4e/20 (28 pts en 13 m.) | repos 3 j | prochains : AC Milan (Serie A, 7 j)  ||  Bologna : 7e/20 (22 pts en 13 m.) | repos 8 j | prochains : Palermo (Coupe d'Italie, 3 j), Fiorentina (Serie A, 8 j)",
-   "day": "2026-12-12",
-   "kickoff": "2026-12-12T19:45Z",
-   "prio": 3,
-   "live_score": "2-1",
-   "minute": "FT"
-  },
-  {
-   "league": "Ligue 1",
-   "home": "Angers",
-   "away": "Strasbourg",
-   "status": "finished",
-   "conf": 54,
-   "victoire": "Victoire Strasbourg",
-   "score_exact": "1-2 (9%) · 1-3 (7%)",
-   "double_chance": "X2 78%",
-   "corner": "N/D",
-   "over": "Over 2.5 69%",
-   "btts": "BTTS OUI 68%",
-   "analyse": "Resultat 1-0 | 1X2 RATE | DC RATE | O/U RATE | BTTS RATE | Score RATE | pronostic fige avant match",
-   "contexte": "Face-à-face (6 confrontations) : Angers 1V · 2N · Strasbourg 3V (scores : 1-1 x2, 2-3, 1-2)  ||  Angers : 17e/18 (8 pts en 12 m.) | repos 7 j | prochains : Bayonne (Coupe de France, 6 j)  ||  Strasbourg : 14e/18 (13 pts en 12 m.) | repos 7 j | prochains : Oberlauterbach (Coupe de France, 6 j)",
-   "day": "2026-12-12",
-   "kickoff": "2026-12-12T19:45Z",
-   "prio": 3,
-   "live_score": "1-0",
-   "minute": "FT"
-  },
-  {
-   "league": "Ligue 1",
-   "home": "Brest",
-   "away": "Troyes",
-   "status": "finished",
-   "conf": 68,
-   "victoire": "Victoire Brest",
-   "score_exact": "2-1 (10%) · 3-1 (7%)",
-   "double_chance": "1X 86%",
-   "corner": "N/D",
-   "over": "Over 2.5 62%",
-   "btts": "BTTS OUI 54%",
-   "analyse": "Resultat 0-1 | 1X2 RATE | DC RATE | O/U RATE | BTTS RATE | Score RATE | pronostic fige avant match",
-   "contexte": "Face-à-face (2 confrontations) : Brest 1V · 1N · Troyes 0V (scores : 2-1, 2-2) - trop peu pour influer  ||  Brest : 4e/18 (20 pts en 12 m.) | repos 6 j | prochains : Chateaubriant (Coupe de France, 7 j)  ||  Troyes : 16e/18 (10 pts en 12 m.) | repos 6 j | prochains : St Paul en Jarez (Coupe de France, 7 j)",
-   "day": "2026-12-12",
-   "kickoff": "2026-12-12T19:45Z",
-   "prio": 3,
-   "live_score": "0-1",
    "minute": "FT"
   }
  ]
