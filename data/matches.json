@@ -1,16 +1,16 @@
 {
- "date": "2026-12-13 12:25 UTC",
+ "date": "2026-12-13 12:33 UTC",
  "version": "V17",
- "ts": "2026-12-13T12:25:26.207850+00:00",
+ "ts": "2026-12-13T12:33:45.619941+00:00",
  "stats": {
-  "n": 703,
-  "n_avant": 399,
+  "n": 704,
+  "n_avant": 400,
   "dc": 77,
   "over": 57,
   "btts": 53,
   "score": 17,
   "1x2": 56,
-  "n_fav": 333,
+  "n_fav": 334,
   "serre": 72,
   "n_serre": 370,
   "base_dom": 46,
@@ -25,7 +25,7 @@
  },
  "diag": [
   "Compétitions suivies : 91 dont 15 découvertes automatiquement",
-  "Matchs trouvés aujourd'hui par compétition : nor.1 8, eng.1 5, esp.2 5, ita.2 5, ned.1 5, esp.w.1 5, esp.1 4, ita.1 4, por.1 4, bel.1 4, tur.1 4, eng.w.1 4",
+  "Matchs trouvés aujourd'hui par compétition : nor.1 8, eng.1 5, esp.2 5, ita.2 5, ned.1 5, esp.w.1 5, esp.1 4, ita.1 4, por.1 4, bel.1 4, eng.w.1 4, ger.1 3",
   "Matchs ignorés car illisibles : 0",
   "Matchs sans données masqués (remplacés par d'autres) : 28",
   "Matchs africains affichés (à venir / live) : 0",
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:700~e:401879206\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 5 s"
+  "Durée du run : 7 s"
  ],
  "tickets": [
   {
@@ -2748,6 +2748,66 @@
    "minute": "HT"
   },
   {
+   "league": "2. Bundesliga",
+   "home": "SpVgg Greuther Fürth",
+   "away": "VfL Wolfsburg",
+   "status": "live",
+   "conf": 76,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "2-1 (9%) · 1-2 (8%)",
+   "double_chance": "12 76%",
+   "corner": "N/D",
+   "over": "Over 2.5 58%",
+   "btts": "BTTS OUI 61%",
+   "analyse": "2026-12-13 | Buts attendus SpVgg Greuther Fürth 1.5 - VfL Wolfsburg 1.5 | 1/N/2 : 39/24/37% | base sur 11 et 11 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "SpVgg Greuther Fürth : 17e/18 (9 pts en 11 m.) | repos 8 j | prochains : SV Darmstadt 98 (2. Bundesliga, 7 j)  ||  VfL Wolfsburg : 7e/18 (16 pts en 11 m.) | repos 7 j | prochains : Arminia Bielefeld (2. Bundesliga, 6 j)",
+   "day": "2026-12-13",
+   "kickoff": "2026-12-13T12:30Z",
+   "prio": 9,
+   "live_score": "0-1",
+   "minute": "3'"
+  },
+  {
+   "league": "2. Bundesliga",
+   "home": "VfL Bochum",
+   "away": "1. FC Heidenheim 1846",
+   "status": "live",
+   "conf": 57,
+   "victoire": "Victoire VfL Bochum",
+   "score_exact": "1-0 (13%) · 2-0 (11%)",
+   "double_chance": "1X 80%",
+   "corner": "N/D",
+   "over": "Under 2.5 52%",
+   "btts": "BTTS NON 51%",
+   "analyse": "2026-12-13 | Buts attendus VfL Bochum 1.7 - 1. FC Heidenheim 1846 0.9 | 1/N/2 : 57/24/20% | base sur 11 et 11 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "VfL Bochum : 6e/18 (17 pts en 11 m.) | repos 8 j | prochains : 1. FC Magdeburg (2. Bundesliga, 6 j)  ||  1. FC Heidenheim 1846 : 14e/18 (13 pts en 11 m.) | repos 7 j | prochains : TSV Eintracht Braunschweig (2. Bundesliga, 7 j)",
+   "day": "2026-12-13",
+   "kickoff": "2026-12-13T12:30Z",
+   "prio": 9,
+   "live_score": "0-0",
+   "minute": "3'"
+  },
+  {
+   "league": "2. Bundesliga",
+   "home": "VfL Osnabruck",
+   "away": "St. Pauli",
+   "status": "live",
+   "conf": 75,
+   "victoire": "Serré : Nul ou VfL Osnabruck",
+   "score_exact": "1-0 (15%) · 0-0 (11%)",
+   "double_chance": "1X 75%",
+   "corner": "N/D",
+   "over": "Under 2.5 63%",
+   "btts": "BTTS NON 57%",
+   "analyse": "2026-12-13 | Buts attendus VfL Osnabruck 1.3 - St. Pauli 0.9 | 1/N/2 : 47/28/25% | base sur 11 et 12 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "VfL Osnabruck : 16e/18 (9 pts en 11 m.) | repos 9 j | prochains : 1. FC Nürnberg (2. Bundesliga, 5 j)  ||  St. Pauli : 10e/18 (16 pts en 12 m.) | repos 7 j | prochains : Hertha Berlin (2. Bundesliga, 6 j)",
+   "day": "2026-12-13",
+   "kickoff": "2026-12-13T12:30Z",
+   "prio": 9,
+   "live_score": "0-0",
+   "minute": "1'"
+  },
+  {
    "league": "Eredivisie",
    "home": "PSV Eindhoven",
    "away": "Telstar",
@@ -2765,27 +2825,27 @@
    "kickoff": "2026-12-13T11:15Z",
    "prio": 9,
    "live_score": "2-0",
-   "minute": "50'"
+   "minute": "58'"
   },
   {
-   "league": "Super Lig",
-   "home": "Kocaelispor",
-   "away": "Genclerbirligi",
+   "league": "Pro League",
+   "home": "Anderlecht",
+   "away": "Royal Charleroi SC",
    "status": "live",
-   "conf": 61,
-   "victoire": "Victoire Kocaelispor",
-   "score_exact": "1-0 (15%) · 2-0 (13%)",
-   "double_chance": "1X 85%",
+   "conf": 78,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "1-0 (12%) · 0-1 (9%)",
+   "double_chance": "12 78%",
    "corner": "N/D",
-   "over": "Under 2.5 57%",
-   "btts": "BTTS NON 59%",
-   "analyse": "2026-12-13 | Buts attendus Kocaelispor 1.7 - Genclerbirligi 0.7 | 1/N/2 : 61/24/15% | base sur 11 et 11 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (2 confrontations) : Kocaelispor 1V · 0N · Genclerbirligi 1V (scores : 1-0, 0-1) - trop peu pour influer  ||  Kocaelispor : 9e/18 (18 pts en 11 m.) | repos 7 j | prochains : Trabzonspor (Super Lig, 8 j)  ||  Genclerbirligi : 16e/18 (8 pts en 11 m.) | repos 7 j | prochains : Çorum FK (Super Lig, 7 j)",
+   "over": "Under 2.5 52%",
+   "btts": "BTTS NON 50%",
+   "analyse": "2026-12-13 | Buts attendus Anderlecht 1.5 - Royal Charleroi SC 1.1 | 1/N/2 : 48/22/30% | base sur 11 et 9 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (8 confrontations) : Anderlecht 4V · 1N · Royal Charleroi SC 3V (scores : 0-1 x2, 1-0 x2, 2-1)  ||  Anderlecht : 2e/18 (23 pts en 11 m.) | repos 3 j | prochains : Standard Liege (Pro League, 7 j), Sint-Truidense (Pro League, 14 j)  ||  Royal Charleroi SC : 5e/18 (17 pts en 9 m.) | repos 15 j | prochains : Racing Genk (Pro League, 6 j), Club Brugge (Pro League, 13 j)",
    "day": "2026-12-13",
-   "kickoff": "2026-12-13T10:30Z",
+   "kickoff": "2026-12-13T12:30Z",
    "prio": 9,
-   "live_score": "2-1",
-   "minute": "90'+3'"
+   "live_score": "0-0",
+   "minute": "2'"
   },
   {
    "league": "Indian Super League",
@@ -2825,7 +2885,7 @@
    "kickoff": "2026-12-13T12:00Z",
    "prio": 11,
    "live_score": "0-1",
-   "minute": "25'"
+   "minute": "34'"
   },
   {
    "league": "Women's Super League (F)",
@@ -2845,7 +2905,7 @@
    "kickoff": "2026-12-13T12:00Z",
    "prio": 11,
    "live_score": "0-0",
-   "minute": "25'"
+   "minute": "34'"
   },
   {
    "league": "Liga F (F)",
@@ -2864,8 +2924,8 @@
    "day": "2026-12-13",
    "kickoff": "2026-12-13T11:00Z",
    "prio": 11,
-   "live_score": "0-0",
-   "minute": "68'"
+   "live_score": "0-1",
+   "minute": "77'"
   },
   {
    "league": "Liga F (F)",
@@ -2885,7 +2945,7 @@
    "kickoff": "2026-12-13T11:00Z",
    "prio": 11,
    "live_score": "0-0",
-   "minute": "63'"
+   "minute": "71'"
   },
   {
    "league": "English Women's FA Cup",
@@ -2904,8 +2964,8 @@
    "day": "2026-12-13",
    "kickoff": "2026-12-13T12:00Z",
    "prio": 13,
-   "live_score": "0-0",
-   "minute": "23'"
+   "live_score": "1-0",
+   "minute": "32'"
   },
   {
    "league": "Dutch KNVB Beker Vrouwen",
@@ -2925,7 +2985,7 @@
    "kickoff": "2026-12-13T11:15Z",
    "prio": 13,
    "live_score": "0-0",
-   "minute": "52'"
+   "minute": "60'"
   },
   {
    "league": "Dutch KNVB Beker Vrouwen",
@@ -2945,7 +3005,7 @@
    "kickoff": "2026-12-13T11:15Z",
    "prio": 13,
    "live_score": "0-1",
-   "minute": "50'"
+   "minute": "58'"
   },
   {
    "league": "Dutch KNVB Beker Vrouwen",
@@ -2965,7 +3025,7 @@
    "kickoff": "2026-12-13T11:15Z",
    "prio": 13,
    "live_score": "1-2",
-   "minute": "49'"
+   "minute": "57'"
   },
   {
    "league": "Matchs amicaux internationaux",
@@ -3310,78 +3370,6 @@
    "prio": 3
   },
   {
-   "league": "2. Bundesliga",
-   "home": "SpVgg Greuther Fürth",
-   "away": "VfL Wolfsburg",
-   "status": "today",
-   "conf": 76,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "2-1 (9%) · 1-2 (8%)",
-   "double_chance": "12 76%",
-   "corner": "N/D",
-   "over": "Over 2.5 58%",
-   "btts": "BTTS OUI 61%",
-   "analyse": "2026-12-13 | Buts attendus SpVgg Greuther Fürth 1.5 - VfL Wolfsburg 1.5 | 1/N/2 : 39/24/37% | base sur 11 et 11 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "SpVgg Greuther Fürth : 17e/18 (9 pts en 11 m.) | repos 8 j | prochains : SV Darmstadt 98 (2. Bundesliga, 7 j)  ||  VfL Wolfsburg : 7e/18 (16 pts en 11 m.) | repos 7 j | prochains : Arminia Bielefeld (2. Bundesliga, 6 j)",
-   "day": "2026-12-13",
-   "kickoff": "2026-12-13T12:30Z",
-   "prio": 9
-  },
-  {
-   "league": "2. Bundesliga",
-   "home": "VfL Bochum",
-   "away": "1. FC Heidenheim 1846",
-   "status": "today",
-   "conf": 57,
-   "victoire": "Victoire VfL Bochum",
-   "score_exact": "1-0 (13%) · 2-0 (11%)",
-   "double_chance": "1X 80%",
-   "corner": "N/D",
-   "over": "Under 2.5 52%",
-   "btts": "BTTS NON 51%",
-   "analyse": "2026-12-13 | Buts attendus VfL Bochum 1.7 - 1. FC Heidenheim 1846 0.9 | 1/N/2 : 57/24/20% | base sur 11 et 11 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "VfL Bochum : 6e/18 (17 pts en 11 m.) | repos 8 j | prochains : 1. FC Magdeburg (2. Bundesliga, 6 j)  ||  1. FC Heidenheim 1846 : 14e/18 (13 pts en 11 m.) | repos 7 j | prochains : TSV Eintracht Braunschweig (2. Bundesliga, 7 j)",
-   "day": "2026-12-13",
-   "kickoff": "2026-12-13T12:30Z",
-   "prio": 9
-  },
-  {
-   "league": "2. Bundesliga",
-   "home": "VfL Osnabruck",
-   "away": "St. Pauli",
-   "status": "today",
-   "conf": 75,
-   "victoire": "Serré : Nul ou VfL Osnabruck",
-   "score_exact": "1-0 (15%) · 0-0 (11%)",
-   "double_chance": "1X 75%",
-   "corner": "N/D",
-   "over": "Under 2.5 63%",
-   "btts": "BTTS NON 57%",
-   "analyse": "2026-12-13 | Buts attendus VfL Osnabruck 1.3 - St. Pauli 0.9 | 1/N/2 : 47/28/25% | base sur 11 et 12 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "VfL Osnabruck : 16e/18 (9 pts en 11 m.) | repos 9 j | prochains : 1. FC Nürnberg (2. Bundesliga, 5 j)  ||  St. Pauli : 10e/18 (16 pts en 12 m.) | repos 7 j | prochains : Hertha Berlin (2. Bundesliga, 6 j)",
-   "day": "2026-12-13",
-   "kickoff": "2026-12-13T12:30Z",
-   "prio": 9
-  },
-  {
-   "league": "Pro League",
-   "home": "Anderlecht",
-   "away": "Royal Charleroi SC",
-   "status": "today",
-   "conf": 78,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "1-0 (12%) · 0-1 (9%)",
-   "double_chance": "12 78%",
-   "corner": "N/D",
-   "over": "Under 2.5 52%",
-   "btts": "BTTS NON 50%",
-   "analyse": "2026-12-13 | Buts attendus Anderlecht 1.5 - Royal Charleroi SC 1.1 | 1/N/2 : 48/22/30% | base sur 11 et 9 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (8 confrontations) : Anderlecht 4V · 1N · Royal Charleroi SC 3V (scores : 0-1 x2, 1-0 x2, 2-1)  ||  Anderlecht : 2e/18 (23 pts en 11 m.) | repos 3 j | prochains : Standard Liege (Pro League, 7 j), Sint-Truidense (Pro League, 14 j)  ||  Royal Charleroi SC : 5e/18 (17 pts en 9 m.) | repos 15 j | prochains : Racing Genk (Pro League, 6 j), Club Brugge (Pro League, 13 j)",
-   "day": "2026-12-13",
-   "kickoff": "2026-12-13T12:30Z",
-   "prio": 9
-  },
-  {
    "league": "La Liga 2",
    "home": "Eibar",
    "away": "Sporting Gijón",
@@ -3430,7 +3418,7 @@
    "over": "Under 2.5 60%",
    "btts": "BTTS NON 54%",
    "analyse": "2026-12-13 | Buts attendus Goztepe 1.5 - Konyaspor 0.9 | 1/N/2 : 46/31/23% | base sur 11 et 11 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (4 confrontations) : Goztepe 1V · 2N · Konyaspor 1V (scores : 2-0, 0-1, 1-1)  ||  Goztepe : 8e/18 (18 pts en 11 m.) | repos 6 j | prochains : Amed SFK (Super Lig, 5 j)  ||  Konyaspor : 12e/18 (14 pts en 11 m.) | repos 8 j | prochains : Eyupspor (Super Lig, 6 j)",
+   "contexte": "Face-à-face (4 confrontations) : Goztepe 1V · 2N · Konyaspor 1V (scores : 2-0, 0-1, 1-1)  ||  Goztepe : 9e/18 (18 pts en 11 m.) | repos 6 j | prochains : Amed SFK (Super Lig, 5 j)  ||  Konyaspor : 12e/18 (14 pts en 11 m.) | repos 8 j | prochains : Eyupspor (Super Lig, 6 j)",
    "day": "2026-12-13",
    "kickoff": "2026-12-13T13:00Z",
    "prio": 9
@@ -3686,6 +3674,98 @@
    "day": "2026-12-13",
    "kickoff": "2026-12-13T15:30Z",
    "prio": 9
+  },
+  {
+   "league": "Eredivisie",
+   "home": "AZ Alkmaar",
+   "away": "NEC Nijmegen",
+   "status": "today",
+   "conf": 75,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "2-1 (9%) · 1-2 (8%)",
+   "double_chance": "12 75%",
+   "corner": "N/D",
+   "over": "Over 2.5 55%",
+   "btts": "BTTS OUI 58%",
+   "analyse": "2026-12-13 | Buts attendus AZ Alkmaar 1.6 - NEC Nijmegen 1.3 | 1/N/2 : 42/25/33% | base sur 11 et 12 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (8 confrontations) : AZ Alkmaar 3V · 2N · NEC Nijmegen 3V (scores : 3-0 x2, 1-2 x2, 1-1)  ||  AZ Alkmaar : 9e/18 (15 pts en 11 m.) | repos 3 j | prochains : Excelsior (Eredivisie, 6 j)  ||  NEC Nijmegen : 14e/18 (11 pts en 12 m.) | repos 3 j | prochains : ADO Den Haag (Eredivisie, 7 j)",
+   "day": "2026-12-13",
+   "kickoff": "2026-12-13T15:45Z",
+   "prio": 9
+  },
+  {
+   "league": "Super Lig",
+   "home": "Fenerbahce",
+   "away": "Trabzonspor",
+   "status": "today",
+   "conf": 51,
+   "victoire": "Victoire Fenerbahce",
+   "score_exact": "1-0 (14%) · 2-0 (9%)",
+   "double_chance": "12 81%",
+   "corner": "N/D",
+   "over": "Under 2.5 52%",
+   "btts": "BTTS NON 51%",
+   "analyse": "2026-12-13 | Buts attendus Fenerbahce 1.4 - Trabzonspor 1.1 | 1/N/2 : 51/19/30% | base sur 12 et 12 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (8 confrontations) : Fenerbahce 6V · 0N · Trabzonspor 2V (scores : 3-2 x3, 0-2, 3-1)  ||  Fenerbahce : 6e/18 (21 pts en 12 m.) | repos 4 j | prochains : Kasimpasa (Super Lig, 5 j)  ||  Trabzonspor : 2e/18 (30 pts en 12 m.) | repos 3 j | match europeen proche : rotation possible | prochains : Red Star Belgrade (Conference League, 4 j), Kocaelispor (Super Lig, 8 j)",
+   "day": "2026-12-13",
+   "kickoff": "2026-12-13T16:00Z",
+   "prio": 9
+  },
+  {
+   "league": "Bundesliga (AUT)",
+   "home": "LASK Linz",
+   "away": "Austria Vienna",
+   "status": "today",
+   "conf": 61,
+   "victoire": "Victoire LASK Linz",
+   "score_exact": "2-1 (9%) · 3-1 (7%)",
+   "double_chance": "1X 82%",
+   "corner": "N/D",
+   "over": "Over 2.5 60%",
+   "btts": "BTTS OUI 56%",
+   "analyse": "2026-12-13 | Buts attendus LASK Linz 2.2 - Austria Vienna 1.0 | 1/N/2 : 61/21/18% | base sur 11 et 12 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (8 confrontations) : LASK Linz 4V · 2N · Austria Vienna 2V (scores : 0-0, 1-2, 1-3)  ||  LASK Linz : 4e/12 (20 pts en 11 m.) | repos 4 j  ||  Austria Vienna : 9e/12 (11 pts en 12 m.) | repos 7 j",
+   "day": "2026-12-13",
+   "kickoff": "2026-12-13T16:00Z",
+   "prio": 9
+  },
+  {
+   "league": "Serie B",
+   "home": "US Avellino",
+   "away": "Empoli",
+   "status": "today",
+   "conf": 70,
+   "victoire": "Victoire US Avellino",
+   "score_exact": "3-0 (9%) · 4-0 (5%)",
+   "double_chance": "1X 89%",
+   "corner": "N/D",
+   "over": "Over 2.5 54%",
+   "btts": "BTTS NON 55%",
+   "analyse": "2026-12-13 | Buts attendus US Avellino 2.1 - Empoli 0.7 | 1/N/2 : 70/19/11% | base sur 14 et 15 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (2 confrontations) : US Avellino 0V · 0N · Empoli 2V (scores : 0-3, 0-1) - trop peu pour influer  ||  US Avellino : 11e/20 (20 pts en 14 m.) | repos 4 j | prochains : Carrarese (Serie B, 6 j), Juve Stabia (Serie B, 13 j)  ||  Empoli : 20e/20 (8 pts en 15 m.) | repos 4 j | prochains : Sampdoria (Serie B, 6 j), Catanzaro (Serie B, 14 j)",
+   "day": "2026-12-13",
+   "kickoff": "2026-12-13T16:15Z",
+   "prio": 9
+  },
+  {
+   "league": "Super Lig",
+   "home": "Kocaelispor",
+   "away": "Genclerbirligi",
+   "status": "finished",
+   "conf": 61,
+   "victoire": "Victoire Kocaelispor",
+   "score_exact": "1-0 (15%) · 2-0 (13%)",
+   "double_chance": "1X 85%",
+   "corner": "N/D",
+   "over": "Under 2.5 57%",
+   "btts": "BTTS NON 59%",
+   "analyse": "Resultat 2-1 | 1X2 OK | DC OK | O/U RATE | BTTS RATE | Score RATE | pronostic fige avant match",
+   "contexte": "Face-à-face (2 confrontations) : Kocaelispor 1V · 0N · Genclerbirligi 1V (scores : 1-0, 0-1) - trop peu pour influer  ||  Kocaelispor : 9e/18 (18 pts en 11 m.) | repos 7 j | prochains : Trabzonspor (Super Lig, 8 j)  ||  Genclerbirligi : 16e/18 (8 pts en 11 m.) | repos 7 j | prochains : Çorum FK (Super Lig, 7 j)",
+   "day": "2026-12-13",
+   "kickoff": "2026-12-13T10:30Z",
+   "prio": 9,
+   "live_score": "2-1",
+   "minute": "FT"
   },
   {
    "league": "A-League",
@@ -4465,26 +4545,6 @@
    "kickoff": "2026-12-12T18:30Z",
    "prio": 9,
    "live_score": "4-0",
-   "minute": "FT"
-  },
-  {
-   "league": "Liga Portugal",
-   "home": "Maritimo",
-   "away": "Rio Ave",
-   "status": "finished",
-   "conf": 77,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "1-2 (9%) · 2-1 (8%)",
-   "double_chance": "12 77%",
-   "corner": "N/D",
-   "over": "Over 2.5 62%",
-   "btts": "BTTS OUI 64%",
-   "analyse": "Resultat 1-2 | 1X2 OK | DC OK | O/U OK | BTTS OK | Score OK | pronostic fige avant match",
-   "contexte": "Face-à-face (2 confrontations) : Maritimo 0V · 2N · Rio Ave 0V (scores : 1-1, 2-2) - trop peu pour influer  ||  Maritimo : 18e/18 (1 pts en 9 m.) | repos 8 j | prochains : Estrela (Liga Portugal, 8 j)  ||  Rio Ave : 16e/18 (6 pts en 9 m.) | repos 6 j | prochains : Benfica (Liga Portugal, 9 j)",
-   "day": "2026-12-12",
-   "kickoff": "2026-12-12T18:00Z",
-   "prio": 9,
-   "live_score": "1-2",
    "minute": "FT"
   }
  ]
