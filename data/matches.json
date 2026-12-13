@@ -1,7 +1,7 @@
 {
- "date": "2026-12-13 04:12 UTC",
+ "date": "2026-12-13 04:21 UTC",
  "version": "V17",
- "ts": "2026-12-13T04:12:52.873462+00:00",
+ "ts": "2026-12-13T04:21:12.655697+00:00",
  "stats": {
   "n": 695,
   "n_avant": 391,
@@ -2745,7 +2745,7 @@
    "kickoff": "2026-12-13T04:00Z",
    "prio": 12,
    "live_score": "0-0",
-   "minute": "9'"
+   "minute": "17'"
   },
   {
    "league": "Matchs amicaux internationaux",
