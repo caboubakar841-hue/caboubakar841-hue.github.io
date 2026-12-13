@@ -1,7 +1,7 @@
 {
- "date": "2026-12-13 17:59 UTC",
+ "date": "2026-12-13 18:07 UTC",
  "version": "V17",
- "ts": "2026-12-13T17:59:10.432252+00:00",
+ "ts": "2026-12-13T18:07:34.361761+00:00",
  "stats": {
   "n": 758,
   "n_avant": 446,
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:700~e:401879206\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 7 s"
+  "Durée du run : 3 s"
  ],
  "tickets": [
   {
@@ -2745,7 +2745,7 @@
    "kickoff": "2026-12-13T16:30Z",
    "prio": 3,
    "live_score": "0-3",
-   "minute": "67'"
+   "minute": "75'"
   },
   {
    "league": "La Liga",
@@ -2765,7 +2765,7 @@
    "kickoff": "2026-12-13T17:30Z",
    "prio": 3,
    "live_score": "0-0",
-   "minute": "26'"
+   "minute": "34'"
   },
   {
    "league": "Serie A",
@@ -2785,7 +2785,7 @@
    "kickoff": "2026-12-13T17:00Z",
    "prio": 3,
    "live_score": "1-0",
-   "minute": "HT"
+   "minute": "51'"
   },
   {
    "league": "Bundesliga",
@@ -2805,7 +2805,7 @@
    "kickoff": "2026-12-13T16:30Z",
    "prio": 3,
    "live_score": "2-1",
-   "minute": "71'"
+   "minute": "79'"
   },
   {
    "league": "Ligue 1",
@@ -2825,7 +2825,7 @@
    "kickoff": "2026-12-13T16:15Z",
    "prio": 3,
    "live_score": "4-2",
-   "minute": "83'"
+   "minute": "90'+1'"
   },
   {
    "league": "La Liga 2",
@@ -2845,7 +2845,7 @@
    "kickoff": "2026-12-13T17:30Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "26'"
+   "minute": "34'"
   },
   {
    "league": "La Liga 2",
@@ -2865,7 +2865,7 @@
    "kickoff": "2026-12-13T17:30Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "28'"
+   "minute": "36'"
   },
   {
    "league": "Serie B",
@@ -2884,8 +2884,28 @@
    "day": "2026-12-13",
    "kickoff": "2026-12-13T16:15Z",
    "prio": 9,
-   "live_score": "3-2",
-   "minute": "84'"
+   "live_score": "3-3",
+   "minute": "90'+2'"
+  },
+  {
+   "league": "Liga Portugal",
+   "home": "Vitória de Guimaraes",
+   "away": "Alverca",
+   "status": "live",
+   "conf": 73,
+   "victoire": "Serré : Nul ou Alverca",
+   "score_exact": "0-1 (14%) · 0-0 (11%)",
+   "double_chance": "X2 73%",
+   "corner": "N/D",
+   "over": "Under 2.5 63%",
+   "btts": "BTTS NON 57%",
+   "analyse": "2026-12-13 | Buts attendus Vitória de Guimaraes 0.9 - Alverca 1.3 | 1/N/2 : 27/29/44% | base sur 10 et 9 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (2 confrontations) : Vitória de Guimaraes 0V · 1N · Alverca 1V (scores : 0-2, 1-1) - trop peu pour influer  ||  Vitória de Guimaraes : 16e/18 (8 pts en 10 m.) | repos 7 j | prochains : Santa Clara (Liga Portugal, 7 j)  ||  Alverca : 7e/18 (16 pts en 9 m.) | repos 6 j | prochains : Gil Vicente (Liga Portugal, 6 j)",
+   "day": "2026-12-13",
+   "kickoff": "2026-12-13T18:00Z",
+   "prio": 9,
+   "live_score": "0-0",
+   "minute": "6'"
   },
   {
    "league": "Pro League",
@@ -2904,8 +2924,8 @@
    "day": "2026-12-13",
    "kickoff": "2026-12-13T17:30Z",
    "prio": 9,
-   "live_score": "0-0",
-   "minute": "28'"
+   "live_score": "0-2",
+   "minute": "36'"
   },
   {
    "league": "Super League (GRE)",
@@ -2925,7 +2945,7 @@
    "kickoff": "2026-12-13T17:00Z",
    "prio": 9,
    "live_score": "2-0",
-   "minute": "HT"
+   "minute": "48'"
   },
   {
    "league": "Super League (GRE)",
@@ -2945,7 +2965,7 @@
    "kickoff": "2026-12-13T17:30Z",
    "prio": 9,
    "live_score": "1-1",
-   "minute": "26'"
+   "minute": "34'"
   },
   {
    "league": "Liga F (F)",
@@ -2965,7 +2985,7 @@
    "kickoff": "2026-12-13T16:30Z",
    "prio": 11,
    "live_score": "0-0",
-   "minute": "71'"
+   "minute": "79'"
   },
   {
    "league": "Liga F (F)",
@@ -2985,7 +3005,7 @@
    "kickoff": "2026-12-13T17:30Z",
    "prio": 11,
    "live_score": "0-0",
-   "minute": "29'"
+   "minute": "37'"
   },
   {
    "league": "Matchs amicaux internationaux",
@@ -3094,24 +3114,6 @@
    "day": "2026-12-13",
    "kickoff": "2026-12-13T20:00Z",
    "prio": 3
-  },
-  {
-   "league": "Liga Portugal",
-   "home": "Vitória de Guimaraes",
-   "away": "Alverca",
-   "status": "today",
-   "conf": 73,
-   "victoire": "Serré : Nul ou Alverca",
-   "score_exact": "0-1 (14%) · 0-0 (11%)",
-   "double_chance": "X2 73%",
-   "corner": "N/D",
-   "over": "Under 2.5 63%",
-   "btts": "BTTS NON 57%",
-   "analyse": "2026-12-13 | Buts attendus Vitória de Guimaraes 0.9 - Alverca 1.3 | 1/N/2 : 27/29/44% | base sur 10 et 9 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (2 confrontations) : Vitória de Guimaraes 0V · 1N · Alverca 1V (scores : 0-2, 1-1) - trop peu pour influer  ||  Vitória de Guimaraes : 16e/18 (8 pts en 10 m.) | repos 7 j | prochains : Santa Clara (Liga Portugal, 7 j)  ||  Alverca : 7e/18 (16 pts en 9 m.) | repos 6 j | prochains : Gil Vicente (Liga Portugal, 6 j)",
-   "day": "2026-12-13",
-   "kickoff": "2026-12-13T18:00Z",
-   "prio": 9
   },
   {
    "league": "Pro League",
@@ -3703,6 +3705,24 @@
    "btts": "BTTS OUI 59%",
    "analyse": "2026-12-15 | Buts attendus Doncaster Rovers 1.1 - Oxford United 2.0 | 1/N/2 : 22/22/57% | base sur 14 et 16 matchs joues | modele Poisson, aucun aleatoire",
    "contexte": "Doncaster Rovers : 19e/24 (15 pts en 14 m.) | repos 3 j | prochains : Wycombe Wanderers (League One, 4 j), Wigan Athletic (League One, 11 j)  ||  Oxford United : 1e/24 (33 pts en 16 m.) | repos 3 j | prochains : AFC Wimbledon (League One, 4 j), Plymouth Argyle (League One, 11 j)",
+   "day": "2026-12-15",
+   "kickoff": "2026-12-15T19:45Z",
+   "prio": 9
+  },
+  {
+   "league": "League One",
+   "home": "Peterborough United",
+   "away": "Notts County",
+   "status": "today",
+   "conf": 68,
+   "victoire": "Serré : Nul ou Notts County",
+   "score_exact": "0-0 (18%) · 0-1 (16%)",
+   "double_chance": "X2 68%",
+   "corner": "N/D",
+   "over": "Under 2.5 76%",
+   "btts": "BTTS NON 68%",
+   "analyse": "2026-12-15 | Buts attendus Peterborough United 0.8 - Notts County 0.9 | 1/N/2 : 32/34/34% | base sur 15 et 13 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Peterborough United : 21e/24 (12 pts en 15 m.) | enjeu fort (proche d'une zone cle) | repos 3 j | prochains : Wigan Athletic (League One, 4 j), Wycombe Wanderers (League One, 11 j)  ||  Notts County : 20e/24 (14 pts en 13 m.) | repos 3 j | prochains : Leyton Orient (League One, 4 j), Cambridge United (League One, 11 j)",
    "day": "2026-12-15",
    "kickoff": "2026-12-15T19:45Z",
    "prio": 9
