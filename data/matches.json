@@ -1,27 +1,27 @@
 {
- "date": "2026-12-13 09:55 UTC",
+ "date": "2026-12-13 10:03 UTC",
  "version": "V17",
- "ts": "2026-12-13T09:55:18.055156+00:00",
+ "ts": "2026-12-13T10:03:33.848020+00:00",
  "stats": {
-  "n": 702,
-  "n_avant": 398,
+  "n": 703,
+  "n_avant": 399,
   "dc": 77,
-  "over": 58,
-  "btts": 54,
+  "over": 57,
+  "btts": 53,
   "score": 17,
   "1x2": 56,
   "n_fav": 333,
-  "serre": 73,
-  "n_serre": 369,
+  "serre": 72,
+  "n_serre": 370,
   "base_dom": 46,
   "n_euro": 27,
   "dc_euro": 70,
-  "n_ctx": 256,
-  "brier_ctx": 0.615,
-  "brier_base": 0.611,
-  "n_h2h": 218,
-  "brier_h2h": 0.605,
-  "brier_noh2h": 0.603
+  "n_ctx": 257,
+  "brier_ctx": 0.616,
+  "brier_base": 0.612,
+  "n_h2h": 219,
+  "brier_h2h": 0.606,
+  "brier_noh2h": 0.604
  },
  "diag": [
   "Compétitions suivies : 91 dont 15 découvertes automatiquement",
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:700~e:401879206\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 2 s"
+  "Durée du run : 3 s"
  ],
  "tickets": [
   {
@@ -2728,26 +2728,6 @@
  ],
  "matches": [
   {
-   "league": "A-League",
-   "home": "Western Sydney Wanderers FC",
-   "away": "Wellington Phoenix",
-   "status": "live",
-   "conf": 75,
-   "victoire": "Serré : Nul ou Western Sydney Wanderers FC",
-   "score_exact": "0-0 (12%) · 1-0 (11%)",
-   "double_chance": "1X 75%",
-   "corner": "N/D",
-   "over": "Under 2.5 60%",
-   "btts": "BTTS NON 51%",
-   "analyse": "2026-12-13 | Buts attendus Western Sydney Wanderers FC 1.4 - Wellington Phoenix 1.0 | 1/N/2 : 41/33/25% | base sur 6 et 6 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (8 confrontations) : Western Sydney Wanderers FC 2V · 4N · Wellington Phoenix 2V (scores : 2-2 x2, 1-1, 4-0)  ||  Western Sydney Wanderers FC : repos 8 j | prochains : Brisbane Roar FC (A-League, 6 j), Newcastle Jets (A-League, 13 j)  ||  Wellington Phoenix : repos 7 j | prochains : Auckland FC (A-League, 6 j)",
-   "day": "2026-12-13",
-   "kickoff": "2026-12-13T08:00Z",
-   "prio": 12,
-   "live_score": "1-6",
-   "minute": "90'+1'"
-  },
-  {
    "league": "Matchs amicaux internationaux",
    "home": "United States",
    "away": "Jamaica",
@@ -3466,6 +3446,26 @@
    "day": "2026-12-13",
    "kickoff": "2026-12-13T15:00Z",
    "prio": 9
+  },
+  {
+   "league": "A-League",
+   "home": "Western Sydney Wanderers FC",
+   "away": "Wellington Phoenix",
+   "status": "finished",
+   "conf": 75,
+   "victoire": "Serré : Nul ou Western Sydney Wanderers FC",
+   "score_exact": "0-0 (12%) · 1-0 (11%)",
+   "double_chance": "1X 75%",
+   "corner": "N/D",
+   "over": "Under 2.5 60%",
+   "btts": "BTTS NON 51%",
+   "analyse": "Resultat 1-6 | 1X2 RATE | DC RATE | O/U RATE | BTTS RATE | Score RATE | pronostic fige avant match",
+   "contexte": "Face-à-face (8 confrontations) : Western Sydney Wanderers FC 2V · 4N · Wellington Phoenix 2V (scores : 2-2 x2, 1-1, 4-0)  ||  Western Sydney Wanderers FC : repos 8 j | prochains : Brisbane Roar FC (A-League, 6 j), Newcastle Jets (A-League, 13 j)  ||  Wellington Phoenix : repos 7 j | prochains : Auckland FC (A-League, 6 j)",
+   "day": "2026-12-13",
+   "kickoff": "2026-12-13T08:00Z",
+   "prio": 12,
+   "live_score": "1-6",
+   "minute": "FT"
   },
   {
    "league": "J1 League",
@@ -4245,26 +4245,6 @@
    "kickoff": "2026-12-12T18:00Z",
    "prio": 9,
    "live_score": "1-2",
-   "minute": "FT"
-  },
-  {
-   "league": "Eredivisie",
-   "home": "Heerenveen",
-   "away": "Go Ahead Eagles",
-   "status": "finished",
-   "conf": 58,
-   "victoire": "Victoire Heerenveen",
-   "score_exact": "2-1 (8%) · 3-1 (7%)",
-   "double_chance": "12 81%",
-   "corner": "N/D",
-   "over": "Over 2.5 74%",
-   "btts": "BTTS OUI 68%",
-   "analyse": "Resultat 3-0 | 1X2 OK | DC OK | O/U OK | BTTS RATE | Score RATE | pronostic fige avant match",
-   "contexte": "Face-à-face (8 confrontations) : Heerenveen 3V · 2N · Go Ahead Eagles 3V (scores : 1-1, 2-0, 2-3)  ||  Heerenveen : 4e/18 (26 pts en 12 m.) | repos 6 j | prochains : FC Utrecht (Eredivisie, 7 j)  ||  Go Ahead Eagles : 13e/18 (13 pts en 12 m.) | repos 6 j | prochains : Ajax Amsterdam (Eredivisie, 8 j)",
-   "day": "2026-12-12",
-   "kickoff": "2026-12-12T17:45Z",
-   "prio": 9,
-   "live_score": "3-0",
    "minute": "FT"
   }
  ]
