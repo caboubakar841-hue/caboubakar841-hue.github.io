@@ -1,7 +1,7 @@
 {
- "date": "2026-12-13 12:00 UTC",
+ "date": "2026-12-13 12:08 UTC",
  "version": "V17",
- "ts": "2026-12-13T12:00:32.422092+00:00",
+ "ts": "2026-12-13T12:08:50.173273+00:00",
  "stats": {
   "n": 703,
   "n_avant": 399,
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:700~e:401879206\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 5 s"
+  "Durée du run : 4 s"
  ],
  "tickets": [
   {
@@ -2744,8 +2744,8 @@
    "day": "2026-12-13",
    "kickoff": "2026-12-13T11:30Z",
    "prio": 3,
-   "live_score": "1-0",
-   "minute": "29'"
+   "live_score": "1-1",
+   "minute": "37'"
   },
   {
    "league": "Eredivisie",
@@ -2765,7 +2765,7 @@
    "kickoff": "2026-12-13T11:15Z",
    "prio": 9,
    "live_score": "2-0",
-   "minute": "43'"
+   "minute": "HT"
   },
   {
    "league": "Super Lig",
@@ -2785,7 +2785,7 @@
    "kickoff": "2026-12-13T10:30Z",
    "prio": 9,
    "live_score": "2-1",
-   "minute": "69'"
+   "minute": "77'"
   },
   {
    "league": "Indian Super League",
@@ -2805,7 +2805,47 @@
    "kickoff": "2026-12-13T11:30Z",
    "prio": 9,
    "live_score": "0-2",
-   "minute": "30'"
+   "minute": "38'"
+  },
+  {
+   "league": "Women's Super League (F)",
+   "home": "Crystal Palace (F)",
+   "away": "Manchester City (F)",
+   "status": "live",
+   "conf": 76,
+   "victoire": "Victoire Manchester City (F)",
+   "score_exact": "1-3 (8%) · 1-2 (8%)",
+   "double_chance": "X2 90%",
+   "corner": "N/D",
+   "over": "Over 2.5 80%",
+   "btts": "BTTS OUI 65%",
+   "analyse": "2026-12-13 | Buts attendus Crystal Palace (F) 1.1 - Manchester City (F) 3.1 | 1/N/2 : 10/13/76% | base sur 11 et 11 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (2 confrontations) : Crystal Palace (F) 0V · 0N · Manchester City (F) 2V (scores : 0-3, 2-5) - trop peu pour influer  ||  Crystal Palace (F) : repos 22 j | prochains : Liverpool (F) (Women's Super League (F), 7 j)  ||  Manchester City (F) : repos 21 j | prochains : Everton (F) (Women's Super League (F), 7 j)",
+   "day": "2026-12-13",
+   "kickoff": "2026-12-13T12:00Z",
+   "prio": 11,
+   "live_score": "0-0",
+   "minute": "9'"
+  },
+  {
+   "league": "Women's Super League (F)",
+   "home": "Manchester United (F)",
+   "away": "Brighton & Hove Albion (F)",
+   "status": "live",
+   "conf": 77,
+   "victoire": "Serré : Nul ou Manchester United (F)",
+   "score_exact": "1-1 (14%) · 1-0 (13%)",
+   "double_chance": "1X 77%",
+   "corner": "N/D",
+   "over": "Under 2.5 55%",
+   "btts": "BTTS OUI 52%",
+   "analyse": "2026-12-13 | Buts attendus Manchester United (F) 1.4 - Brighton & Hove Albion (F) 1.2 | 1/N/2 : 48/30/23% | base sur 11 et 11 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (8 confrontations) : Manchester United (F) 5V · 3N · Brighton & Hove Albion (F) 0V (scores : 4-0 x2, 1-1 x2, 2-2)  ||  Manchester United (F) : repos 21 j | prochains : Tottenham Hotspur (F) (Women's Super League (F), 7 j)  ||  Brighton & Hove Albion (F) : repos 21 j | prochains : Chelsea (F) (Women's Super League (F), 6 j)",
+   "day": "2026-12-13",
+   "kickoff": "2026-12-13T12:00Z",
+   "prio": 11,
+   "live_score": "0-0",
+   "minute": "9'"
   },
   {
    "league": "Liga F (F)",
@@ -2825,7 +2865,7 @@
    "kickoff": "2026-12-13T11:00Z",
    "prio": 11,
    "live_score": "0-0",
-   "minute": "HT"
+   "minute": "52'"
   },
   {
    "league": "Liga F (F)",
@@ -2845,7 +2885,27 @@
    "kickoff": "2026-12-13T11:00Z",
    "prio": 11,
    "live_score": "0-0",
-   "minute": "HT"
+   "minute": "46'"
+  },
+  {
+   "league": "English Women's FA Cup",
+   "home": "Norwich City",
+   "away": "Bristol City",
+   "status": "live",
+   "conf": 71,
+   "victoire": "Victoire Norwich City",
+   "score_exact": "2-1 (9%) · 3-1 (8%)",
+   "double_chance": "1X 87%",
+   "corner": "N/D",
+   "over": "Over 2.5 74%",
+   "btts": "BTTS OUI 63%",
+   "analyse": "2026-12-13 | Buts attendus Norwich City 2.7 - Bristol City 1.1 | 1/N/2 : 71/16/13% | base sur 17 et 18 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Norwich City : 13e/24 (25 pts en 17 m.) | repos 5 j | prochains : Lincoln City (Championship, 0 j), Wolverhampton Wanderers (Championship, 6 j), West Ham United (Championship, 13 j)  ||  Bristol City : 22e/24 (15 pts en 18 m.) | enjeu fort (proche d'une zone cle) | repos 1 j | prochains : Cardiff City (Championship, 6 j), Queens Park Rangers (Championship, 13 j)",
+   "day": "2026-12-13",
+   "kickoff": "2026-12-13T12:00Z",
+   "prio": 13,
+   "live_score": "0-0",
+   "minute": "7'"
   },
   {
    "league": "Dutch KNVB Beker Vrouwen",
@@ -2865,7 +2925,7 @@
    "kickoff": "2026-12-13T11:15Z",
    "prio": 13,
    "live_score": "0-0",
-   "minute": "45'+1'"
+   "minute": "HT"
   },
   {
    "league": "Dutch KNVB Beker Vrouwen",
@@ -2885,7 +2945,7 @@
    "kickoff": "2026-12-13T11:15Z",
    "prio": 13,
    "live_score": "0-1",
-   "minute": "43'"
+   "minute": "HT"
   },
   {
    "league": "Matchs amicaux internationaux",
