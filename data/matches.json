@@ -1,10 +1,10 @@
 {
- "date": "2026-12-13 02:57 UTC",
+ "date": "2026-12-13 03:05 UTC",
  "version": "V17",
- "ts": "2026-12-13T02:57:31.762451+00:00",
+ "ts": "2026-12-13T03:05:51.819111+00:00",
  "stats": {
-  "n": 692,
-  "n_avant": 388,
+  "n": 693,
+  "n_avant": 389,
   "dc": 77,
   "over": 57,
   "btts": 54,
@@ -12,7 +12,7 @@
   "1x2": 56,
   "n_fav": 328,
   "serre": 73,
-  "n_serre": 364,
+  "n_serre": 365,
   "base_dom": 46,
   "n_euro": 27,
   "dc_euro": 70,
@@ -29,12 +29,12 @@
   "Matchs ignorés car illisibles : 0",
   "Matchs sans données masqués (remplacés par d'autres) : 28",
   "Matchs africains affichés (à venir / live) : 0",
-  "Matchs ajoutés par le filet « tous les matchs ESPN » : 36",
+  "Matchs ajoutés par le filet « tous les matchs ESPN » : 35",
   "Cartes à venir affichées : 40 (jours : 2026-12-13, 2026-12-14, 2026-12-15)",
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:700~e:401879206\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 6 s"
+  "Durée du run : 5 s"
  ],
  "tickets": [
   {
@@ -2745,7 +2745,7 @@
    "kickoff": "2026-12-13T02:00Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "42'"
+   "minute": "HT"
   },
   {
    "league": "Salvadoran Primera Division",
@@ -2766,26 +2766,6 @@
    "prio": 9,
    "live_score": "0-0",
    "minute": "HT"
-  },
-  {
-   "league": "Mexican Liga BBVA MX Femenil",
-   "home": "Monterrey",
-   "away": "Guadalajara",
-   "status": "live",
-   "conf": 72,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "0-1 (12%) · 1-0 (10%)",
-   "double_chance": "12 72%",
-   "corner": "N/D",
-   "over": "Under 2.5 57%",
-   "btts": "BTTS NON 52%",
-   "analyse": "2026-12-13 | Buts attendus Monterrey 1.1 - Guadalajara 1.3 | 1/N/2 : 32/28/40% | base sur 16 et 16 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Monterrey : repos 6 j  ||  Guadalajara : repos 2 j | prochains : Cruz Azul (Liga MX, 1 j)",
-   "day": "2026-12-13",
-   "kickoff": "2026-12-13T01:00Z",
-   "prio": 13,
-   "live_score": "1-0",
-   "minute": "90'+2'"
   },
   {
    "league": "Matchs amicaux internationaux",
@@ -3525,6 +3505,26 @@
    "kickoff": "2026-12-13T01:00Z",
    "prio": 9,
    "live_score": "4-2",
+   "minute": "FT"
+  },
+  {
+   "league": "Mexican Liga BBVA MX Femenil",
+   "home": "Monterrey",
+   "away": "Guadalajara",
+   "status": "finished",
+   "conf": 72,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "0-1 (12%) · 1-0 (10%)",
+   "double_chance": "12 72%",
+   "corner": "N/D",
+   "over": "Under 2.5 57%",
+   "btts": "BTTS NON 52%",
+   "analyse": "Resultat 1-0 | 1X2 OK | DC OK | O/U OK | BTTS OK | Score OK | pronostic fige avant match",
+   "contexte": "Monterrey : repos 6 j  ||  Guadalajara : repos 2 j | prochains : Cruz Azul (Liga MX, 1 j)",
+   "day": "2026-12-13",
+   "kickoff": "2026-12-13T01:00Z",
+   "prio": 13,
+   "live_score": "1-0",
    "minute": "FT"
   },
   {
@@ -4285,26 +4285,6 @@
    "kickoff": "2026-12-12T17:00Z",
    "prio": 11,
    "live_score": "1-1",
-   "minute": "FT"
-  },
-  {
-   "league": "Première Ligue féminine (F)",
-   "home": "Toulouse (F)",
-   "away": "Paris Saint-Germain (F)",
-   "status": "finished",
-   "conf": 72,
-   "victoire": "Victoire Paris Saint-Germain (F)",
-   "score_exact": "0-3 (9%) · 0-4 (5%)",
-   "double_chance": "X2 89%",
-   "corner": "N/D",
-   "over": "Over 2.5 60%",
-   "btts": "BTTS NON 51%",
-   "analyse": "Resultat 0-1 | 1X2 OK | DC OK | O/U RATE | BTTS OK | Score RATE | pronostic fige avant match",
-   "contexte": "Toulouse (F) : repos 22 j | prochains : Le Havre AC (F) (Première Ligue féminine (F), 7 j)  ||  Paris Saint-Germain (F) : repos 21 j | prochains : Strasbourg (F) (Première Ligue féminine (F), 7 j)",
-   "day": "2026-12-12",
-   "kickoff": "2026-12-12T17:00Z",
-   "prio": 11,
-   "live_score": "0-1",
    "minute": "FT"
   }
  ]
