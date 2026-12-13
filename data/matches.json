@@ -1,7 +1,7 @@
 {
- "date": "2026-12-13 17:25 UTC",
+ "date": "2026-12-13 17:34 UTC",
  "version": "V17",
- "ts": "2026-12-13T17:25:52.238559+00:00",
+ "ts": "2026-12-13T17:34:20.459121+00:00",
  "stats": {
   "n": 755,
   "n_avant": 443,
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:700~e:401879206\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 6 s"
+  "Durée du run : 3 s"
  ],
  "tickets": [
   {
@@ -2765,7 +2765,7 @@
    "kickoff": "2026-12-13T17:00Z",
    "prio": 3,
    "live_score": "0-0",
-   "minute": "26'"
+   "minute": "34'"
   },
   {
    "league": "Bundesliga",
@@ -2785,7 +2785,7 @@
    "kickoff": "2026-12-13T16:30Z",
    "prio": 3,
    "live_score": "1-1",
-   "minute": "HT"
+   "minute": "46'"
   },
   {
    "league": "Ligue 1",
@@ -2805,7 +2805,47 @@
    "kickoff": "2026-12-13T16:15Z",
    "prio": 3,
    "live_score": "2-1",
-   "minute": "50'"
+   "minute": "58'"
+  },
+  {
+   "league": "La Liga 2",
+   "home": "Córdoba",
+   "away": "Castellón",
+   "status": "live",
+   "conf": 75,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "2-1 (8%) · 1-2 (8%)",
+   "double_chance": "12 75%",
+   "corner": "N/D",
+   "over": "Under 2.5 52%",
+   "btts": "BTTS OUI 50%",
+   "analyse": "2026-12-13 | Buts attendus Córdoba 1.0 - Castellón 1.6 | 1/N/2 : 32/25/44% | base sur 15 et 15 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (4 confrontations) : Córdoba 3V · 1N · Castellón 0V (scores : 2-1 x3, 2-2)  ||  Córdoba : 6e/22 (26 pts en 15 m.) | enjeu fort (proche d'une zone cle) | repos 6 j | prochains : Real Sociedad II (La Liga 2, 6 j)  ||  Castellón : 1e/22 (36 pts en 15 m.) | repos 4 j | prochains : Albacete (Coupe du Roi, 3 j), Granada (La Liga 2, 7 j)",
+   "day": "2026-12-13",
+   "kickoff": "2026-12-13T17:30Z",
+   "prio": 9,
+   "live_score": "0-0",
+   "minute": "1'"
+  },
+  {
+   "league": "La Liga 2",
+   "home": "Mallorca",
+   "away": "Burgos",
+   "status": "live",
+   "conf": 54,
+   "victoire": "Victoire Mallorca",
+   "score_exact": "1-0 (18%) · 2-0 (12%)",
+   "double_chance": "1X 82%",
+   "corner": "N/D",
+   "over": "Under 2.5 67%",
+   "btts": "BTTS NON 64%",
+   "analyse": "2026-12-13 | Buts attendus Mallorca 1.4 - Burgos 0.7 | 1/N/2 : 54/28/18% | base sur 15 et 15 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Mallorca : 8e/22 (25 pts en 15 m.) | enjeu fort (proche d'une zone cle) | repos 4 j | prochains : Albacete (La Liga 2, 7 j)  ||  Burgos : 5e/22 (27 pts en 15 m.) | enjeu fort (proche d'une zone cle) | repos 6 j | prochains : Girona (La Liga 2, 6 j)",
+   "day": "2026-12-13",
+   "kickoff": "2026-12-13T17:30Z",
+   "prio": 9,
+   "live_score": "0-0",
+   "minute": "3'"
   },
   {
    "league": "Serie B",
@@ -2824,8 +2864,8 @@
    "day": "2026-12-13",
    "kickoff": "2026-12-13T16:15Z",
    "prio": 9,
-   "live_score": "1-1",
-   "minute": "50'"
+   "live_score": "1-2",
+   "minute": "59'"
   },
   {
    "league": "Eredivisie",
@@ -2845,7 +2885,27 @@
    "kickoff": "2026-12-13T15:45Z",
    "prio": 9,
    "live_score": "0-1",
-   "minute": "82'"
+   "minute": "90'+1'"
+  },
+  {
+   "league": "Pro League",
+   "home": "KV Mechelen",
+   "away": "Union St.-Gilloise",
+   "status": "live",
+   "conf": 67,
+   "victoire": "Victoire Union St.-Gilloise",
+   "score_exact": "1-2 (8%) · 1-3 (7%)",
+   "double_chance": "X2 85%",
+   "corner": "N/D",
+   "over": "Over 2.5 67%",
+   "btts": "BTTS OUI 57%",
+   "analyse": "2026-12-13 | Buts attendus KV Mechelen 0.9 - Union St.-Gilloise 2.6 | 1/N/2 : 15/18/67% | base sur 9 et 11 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (8 confrontations) : KV Mechelen 2V · 2N · Union St.-Gilloise 4V (scores : 0-1 x3, 1-1 x2, 4-0)  ||  KV Mechelen : 16e/18 (10 pts en 9 m.) | repos 15 j | prochains : Waasland-Beveren (Pro League, 6 j), Zulte-Waregem (Pro League, 14 j)  ||  Union St.-Gilloise : 1e/18 (31 pts en 11 m.) | repos 3 j | prochains : Club Brugge (Pro League, 7 j), Standard Liege (Pro League, 13 j)",
+   "day": "2026-12-13",
+   "kickoff": "2026-12-13T17:30Z",
+   "prio": 9,
+   "live_score": "0-0",
+   "minute": "3'"
   },
   {
    "league": "Super Lig",
@@ -2865,7 +2925,7 @@
    "kickoff": "2026-12-13T16:00Z",
    "prio": 9,
    "live_score": "3-1",
-   "minute": "63'"
+   "minute": "71'"
   },
   {
    "league": "Super League (GRE)",
@@ -2884,8 +2944,28 @@
    "day": "2026-12-13",
    "kickoff": "2026-12-13T17:00Z",
    "prio": 9,
+   "live_score": "1-0",
+   "minute": "34'"
+  },
+  {
+   "league": "Super League (GRE)",
+   "home": "PAOK",
+   "away": "Panathinaikos",
+   "status": "live",
+   "conf": 74,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "1-2 (9%) · 2-1 (7%)",
+   "double_chance": "12 74%",
+   "corner": "N/D",
+   "over": "Under 2.5 54%",
+   "btts": "BTTS OUI 50%",
+   "analyse": "2026-12-13 | Buts attendus PAOK 1.1 - Panathinaikos 1.4 | 1/N/2 : 28/26/46% | base sur 12 et 13 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (8 confrontations) : PAOK 2V · 2N · Panathinaikos 4V (scores : 1-2 x2, 1-3 x2, 2-1)  ||  PAOK : 4e/14 (22 pts en 12 m.) | repos 7 j | prochains : Asteras Tripoli (Super League (GRE), 6 j)  ||  Panathinaikos : 1e/14 (36 pts en 13 m.) | repos 3 j | match europeen proche : rotation possible | prochains : Brighton & Hove Albion (Conference League, 4 j), Iraklis (Super League (GRE), 7 j)",
+   "day": "2026-12-13",
+   "kickoff": "2026-12-13T17:30Z",
+   "prio": 9,
    "live_score": "0-0",
-   "minute": "26'"
+   "minute": "1'"
   },
   {
    "league": "Bundesliga (AUT)",
@@ -2904,8 +2984,8 @@
    "day": "2026-12-13",
    "kickoff": "2026-12-13T16:00Z",
    "prio": 9,
-   "live_score": "0-1",
-   "minute": "65'"
+   "live_score": "2-1",
+   "minute": "73'"
   },
   {
    "league": "Norwegian Eliteserien",
@@ -2925,7 +3005,7 @@
    "kickoff": "2026-12-13T16:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "66'"
+   "minute": "74'"
   },
   {
    "league": "Norwegian Eliteserien",
@@ -2945,7 +3025,7 @@
    "kickoff": "2026-12-13T16:00Z",
    "prio": 9,
    "live_score": "1-2",
-   "minute": "65'"
+   "minute": "74'"
   },
   {
    "league": "Norwegian Eliteserien",
@@ -2965,7 +3045,7 @@
    "kickoff": "2026-12-13T16:00Z",
    "prio": 9,
    "live_score": "0-3",
-   "minute": "65'"
+   "minute": "74'"
   },
   {
    "league": "Norwegian Eliteserien",
@@ -2984,8 +3064,8 @@
    "day": "2026-12-13",
    "kickoff": "2026-12-13T16:00Z",
    "prio": 9,
-   "live_score": "0-1",
-   "minute": "66'"
+   "live_score": "0-2",
+   "minute": "74'"
   },
   {
    "league": "Norwegian Eliteserien",
@@ -3005,7 +3085,7 @@
    "kickoff": "2026-12-13T16:00Z",
    "prio": 9,
    "live_score": "4-1",
-   "minute": "66'"
+   "minute": "74'"
   },
   {
    "league": "Norwegian Eliteserien",
@@ -3025,7 +3105,7 @@
    "kickoff": "2026-12-13T16:00Z",
    "prio": 9,
    "live_score": "3-0",
-   "minute": "65'"
+   "minute": "74'"
   },
   {
    "league": "Norwegian Eliteserien",
@@ -3045,7 +3125,7 @@
    "kickoff": "2026-12-13T16:00Z",
    "prio": 9,
    "live_score": "0-2",
-   "minute": "65'"
+   "minute": "74'"
   },
   {
    "league": "Norwegian Eliteserien",
@@ -3064,8 +3144,8 @@
    "day": "2026-12-13",
    "kickoff": "2026-12-13T16:00Z",
    "prio": 9,
-   "live_score": "1-0",
-   "minute": "66'"
+   "live_score": "2-0",
+   "minute": "74'"
   },
   {
    "league": "Liga F (F)",
@@ -3085,7 +3165,27 @@
    "kickoff": "2026-12-13T16:30Z",
    "prio": 11,
    "live_score": "0-0",
-   "minute": "HT"
+   "minute": "46'"
+  },
+  {
+   "league": "Liga F (F)",
+   "home": "Dux Logroño (F)",
+   "away": "Deportivo (F)",
+   "status": "live",
+   "conf": 74,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "2-1 (9%) · 1-2 (7%)",
+   "double_chance": "12 74%",
+   "corner": "N/D",
+   "over": "Under 2.5 52%",
+   "btts": "BTTS OUI 52%",
+   "analyse": "2026-12-13 | Buts attendus Dux Logroño (F) 1.4 - Deportivo (F) 1.2 | 1/N/2 : 42/26/32% | base sur 12 et 12 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (2 confrontations) : Dux Logroño (F) 0V · 1N · Deportivo (F) 1V (scores : 2-2, 0-4) - trop peu pour influer  ||  Dux Logroño (F) : repos 4 j  ||  Deportivo (F) : repos 4 j",
+   "day": "2026-12-13",
+   "kickoff": "2026-12-13T17:30Z",
+   "prio": 11,
+   "live_score": "0-0",
+   "minute": "4'"
   },
   {
    "league": "Matchs amicaux internationaux",
@@ -3212,78 +3312,6 @@
    "day": "2026-12-13",
    "kickoff": "2026-12-13T20:00Z",
    "prio": 3
-  },
-  {
-   "league": "La Liga 2",
-   "home": "Córdoba",
-   "away": "Castellón",
-   "status": "today",
-   "conf": 75,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "2-1 (8%) · 1-2 (8%)",
-   "double_chance": "12 75%",
-   "corner": "N/D",
-   "over": "Under 2.5 52%",
-   "btts": "BTTS OUI 50%",
-   "analyse": "2026-12-13 | Buts attendus Córdoba 1.0 - Castellón 1.6 | 1/N/2 : 32/25/44% | base sur 15 et 15 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (4 confrontations) : Córdoba 3V · 1N · Castellón 0V (scores : 2-1 x3, 2-2)  ||  Córdoba : 6e/22 (26 pts en 15 m.) | enjeu fort (proche d'une zone cle) | repos 6 j | prochains : Real Sociedad II (La Liga 2, 6 j)  ||  Castellón : 1e/22 (36 pts en 15 m.) | repos 4 j | prochains : Albacete (Coupe du Roi, 3 j), Granada (La Liga 2, 7 j)",
-   "day": "2026-12-13",
-   "kickoff": "2026-12-13T17:30Z",
-   "prio": 9
-  },
-  {
-   "league": "La Liga 2",
-   "home": "Mallorca",
-   "away": "Burgos",
-   "status": "today",
-   "conf": 54,
-   "victoire": "Victoire Mallorca",
-   "score_exact": "1-0 (18%) · 2-0 (12%)",
-   "double_chance": "1X 82%",
-   "corner": "N/D",
-   "over": "Under 2.5 67%",
-   "btts": "BTTS NON 64%",
-   "analyse": "2026-12-13 | Buts attendus Mallorca 1.4 - Burgos 0.7 | 1/N/2 : 54/28/18% | base sur 15 et 15 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Mallorca : 8e/22 (25 pts en 15 m.) | enjeu fort (proche d'une zone cle) | repos 4 j | prochains : Albacete (La Liga 2, 7 j)  ||  Burgos : 5e/22 (27 pts en 15 m.) | enjeu fort (proche d'une zone cle) | repos 6 j | prochains : Girona (La Liga 2, 6 j)",
-   "day": "2026-12-13",
-   "kickoff": "2026-12-13T17:30Z",
-   "prio": 9
-  },
-  {
-   "league": "Pro League",
-   "home": "KV Mechelen",
-   "away": "Union St.-Gilloise",
-   "status": "today",
-   "conf": 67,
-   "victoire": "Victoire Union St.-Gilloise",
-   "score_exact": "1-2 (8%) · 1-3 (7%)",
-   "double_chance": "X2 85%",
-   "corner": "N/D",
-   "over": "Over 2.5 67%",
-   "btts": "BTTS OUI 57%",
-   "analyse": "2026-12-13 | Buts attendus KV Mechelen 0.9 - Union St.-Gilloise 2.6 | 1/N/2 : 15/18/67% | base sur 9 et 11 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (8 confrontations) : KV Mechelen 2V · 2N · Union St.-Gilloise 4V (scores : 0-1 x3, 1-1 x2, 4-0)  ||  KV Mechelen : 16e/18 (10 pts en 9 m.) | repos 15 j | prochains : Waasland-Beveren (Pro League, 6 j), Zulte-Waregem (Pro League, 14 j)  ||  Union St.-Gilloise : 1e/18 (31 pts en 11 m.) | repos 3 j | prochains : Club Brugge (Pro League, 7 j), Standard Liege (Pro League, 13 j)",
-   "day": "2026-12-13",
-   "kickoff": "2026-12-13T17:30Z",
-   "prio": 9
-  },
-  {
-   "league": "Super League (GRE)",
-   "home": "PAOK",
-   "away": "Panathinaikos",
-   "status": "today",
-   "conf": 74,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "1-2 (9%) · 2-1 (7%)",
-   "double_chance": "12 74%",
-   "corner": "N/D",
-   "over": "Under 2.5 54%",
-   "btts": "BTTS OUI 50%",
-   "analyse": "2026-12-13 | Buts attendus PAOK 1.1 - Panathinaikos 1.4 | 1/N/2 : 28/26/46% | base sur 12 et 13 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (8 confrontations) : PAOK 2V · 2N · Panathinaikos 4V (scores : 1-2 x2, 1-3 x2, 2-1)  ||  PAOK : 4e/14 (22 pts en 12 m.) | repos 7 j | prochains : Asteras Tripoli (Super League (GRE), 6 j)  ||  Panathinaikos : 1e/14 (36 pts en 13 m.) | repos 3 j | match europeen proche : rotation possible | prochains : Brighton & Hove Albion (Conference League, 4 j), Iraklis (Super League (GRE), 7 j)",
-   "day": "2026-12-13",
-   "kickoff": "2026-12-13T17:30Z",
-   "prio": 9
   },
   {
    "league": "Liga Portugal",
@@ -3428,24 +3456,6 @@
    "day": "2026-12-13",
    "kickoff": "2026-12-13T23:00Z",
    "prio": 10
-  },
-  {
-   "league": "Liga F (F)",
-   "home": "Dux Logroño (F)",
-   "away": "Deportivo (F)",
-   "status": "today",
-   "conf": 74,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "2-1 (9%) · 1-2 (7%)",
-   "double_chance": "12 74%",
-   "corner": "N/D",
-   "over": "Under 2.5 52%",
-   "btts": "BTTS OUI 52%",
-   "analyse": "2026-12-13 | Buts attendus Dux Logroño (F) 1.4 - Deportivo (F) 1.2 | 1/N/2 : 42/26/32% | base sur 12 et 12 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (2 confrontations) : Dux Logroño (F) 0V · 1N · Deportivo (F) 1V (scores : 2-2, 0-4) - trop peu pour influer  ||  Dux Logroño (F) : repos 4 j  ||  Deportivo (F) : repos 4 j",
-   "day": "2026-12-13",
-   "kickoff": "2026-12-13T17:30Z",
-   "prio": 11
   },
   {
    "league": "Argentine Primera B",
@@ -3805,6 +3815,96 @@
    "contexte": "⚠️ Peu ou pas de données pour : Punjab FC (estimation neutre, très incertaine). Face-à-face (5 confrontations) : Kerala Blasters FC 2V · 0N · Punjab FC 3V (scores : 1-0 x2, 1-3 x2, 1-2)  ||  Kerala Blasters FC : repos 4 j | prochains : Odisha FC (Indian Super League, 6 j)  ||  Punjab FC : repos 10 j | prochains : Bengaluru FC (Indian Super League, 8 j)",
    "day": "2026-12-14",
    "kickoff": "2026-12-14T14:00Z",
+   "prio": 9
+  },
+  {
+   "league": "Indian Football League",
+   "home": "Rajasthan United FC",
+   "away": "Bengaluru United FC",
+   "status": "today",
+   "conf": 52,
+   "victoire": "Victoire Bengaluru United FC",
+   "score_exact": "1-2 (10%) · 1-3 (6%)",
+   "double_chance": "12 77%",
+   "corner": "N/D",
+   "over": "Over 2.5 59%",
+   "btts": "BTTS OUI 59%",
+   "analyse": "2026-12-14 | Buts attendus Rajasthan United FC 1.2 - Bengaluru United FC 1.8 | 1/N/2 : 25/23/52% | base sur 7 et 6 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Rajasthan United FC : repos 6 j | prochains : Real Kashmir (Indian Football League, 6 j)  ||  Bengaluru United FC : repos 5 j | prochains : Chanmari FC (Indian Football League, 7 j)",
+   "day": "2026-12-14",
+   "kickoff": "2026-12-14T09:30Z",
+   "prio": 10
+  },
+  {
+   "league": "Dutch Keuken Kampioen Divisie",
+   "home": "FC Emmen",
+   "away": "Helmond Sport",
+   "status": "today",
+   "conf": 57,
+   "victoire": "Victoire FC Emmen",
+   "score_exact": "2-1 (8%) · 3-1 (7%)",
+   "double_chance": "12 82%",
+   "corner": "N/D",
+   "over": "Over 2.5 83%",
+   "btts": "BTTS OUI 78%",
+   "analyse": "2026-12-14 | Buts attendus FC Emmen 2.6 - Helmond Sport 1.9 | 1/N/2 : 57/18/25% | base sur 15 et 14 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (6 confrontations) : FC Emmen 4V · 1N · Helmond Sport 1V (scores : 2-1 x2, 3-0, 0-0)  ||  FC Emmen : repos 3 j | prochains : FC Volendam (Dutch Keuken Kampioen Divisie, 4 j)  ||  Helmond Sport : repos 3 j | prochains : Jong AZ (Dutch Keuken Kampioen Divisie, 4 j)",
+   "day": "2026-12-14",
+   "kickoff": "2026-12-14T19:00Z",
+   "prio": 10
+  },
+  {
+   "league": "Dutch Keuken Kampioen Divisie",
+   "home": "FC Volendam",
+   "away": "FC Eindhoven",
+   "status": "today",
+   "conf": 63,
+   "victoire": "Victoire FC Volendam",
+   "score_exact": "2-1 (10%) · 3-1 (7%)",
+   "double_chance": "1X 82%",
+   "corner": "N/D",
+   "over": "Over 2.5 67%",
+   "btts": "BTTS OUI 62%",
+   "analyse": "2026-12-14 | Buts attendus FC Volendam 2.3 - FC Eindhoven 1.2 | 1/N/2 : 63/19/18% | base sur 14 et 15 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (2 confrontations) : FC Volendam 2V · 0N · FC Eindhoven 0V (scores : 4-1, 3-1) - trop peu pour influer  ||  FC Volendam : repos 3 j | prochains : FC Emmen (Dutch Keuken Kampioen Divisie, 4 j)  ||  FC Eindhoven : repos 3 j | prochains : Jong PSV (Dutch Keuken Kampioen Divisie, 4 j)",
+   "day": "2026-12-14",
+   "kickoff": "2026-12-14T19:00Z",
+   "prio": 10
+  },
+  {
+   "league": "Liga MX",
+   "home": "Guadalajara",
+   "away": "Cruz Azul",
+   "status": "today",
+   "conf": 75,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "1-2 (10%) · 2-1 (7%)",
+   "double_chance": "12 75%",
+   "corner": "N/D",
+   "over": "Over 2.5 55%",
+   "btts": "BTTS OUI 58%",
+   "analyse": "2026-12-14 | Buts attendus Guadalajara 1.4 - Cruz Azul 1.4 | 1/N/2 : 30/25/45% | base sur 16 et 16 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (8 confrontations) : Guadalajara 1V · 2N · Cruz Azul 5V (scores : 1-2 x3, 0-1, 0-0)  ||  Guadalajara : repos 3 j  ||  Cruz Azul : repos 3 j",
+   "day": "2026-12-14",
+   "kickoff": "2026-12-14T02:07Z",
+   "prio": 12
+  },
+  {
+   "league": "League One",
+   "home": "Barnsley",
+   "away": "Milton Keynes Dons",
+   "status": "today",
+   "conf": 64,
+   "victoire": "Victoire Milton Keynes Dons",
+   "score_exact": "1-2 (9%) · 1-3 (8%)",
+   "double_chance": "X2 83%",
+   "corner": "N/D",
+   "over": "Over 2.5 70%",
+   "btts": "BTTS OUI 64%",
+   "analyse": "2026-12-15 | Buts attendus Barnsley 1.2 - Milton Keynes Dons 2.4 | 1/N/2 : 17/18/64% | base sur 15 et 15 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (2 confrontations) : Barnsley 1V · 1N · Milton Keynes Dons 0V (scores : 3-1, 4-4) - trop peu pour influer  ||  Barnsley : 24e/24 (7 pts en 15 m.) | repos 3 j | prochains : Huddersfield Town (League One, 4 j), Mansfield Town (League One, 11 j)  ||  Milton Keynes Dons : 8e/24 (24 pts en 15 m.) | enjeu fort (proche d'une zone cle) | repos 3 j | prochains : Stockport County (League One, 4 j), Leyton Orient (League One, 11 j)",
+   "day": "2026-12-15",
+   "kickoff": "2026-12-15T19:45Z",
    "prio": 9
   },
   {
