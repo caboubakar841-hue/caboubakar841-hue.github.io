@@ -1,9 +1,9 @@
 {
- "date": "2026-12-13 00:44 UTC",
+ "date": "2026-12-13 00:52 UTC",
  "version": "V17",
- "ts": "2026-12-13T00:44:05.326590+00:00",
+ "ts": "2026-12-13T00:52:23.353284+00:00",
  "stats": {
-  "n": 688,
+  "n": 687,
   "n_avant": 384,
   "dc": 77,
   "over": 57,
@@ -12,7 +12,7 @@
   "1x2": 56,
   "n_fav": 327,
   "serre": 73,
-  "n_serre": 361,
+  "n_serre": 360,
   "base_dom": 46,
   "n_euro": 27,
   "dc_euro": 70,
@@ -27,14 +27,14 @@
   "Compétitions suivies : 91 dont 15 découvertes automatiquement",
   "Matchs trouvés aujourd'hui par compétition : nor.1 8, jpn.1 7, eng.1 5, esp.2 5, ita.2 5, ned.1 5, esp.w.1 5, esp.1 4, ita.1 4, por.1 4, bel.1 4, tur.1 4",
   "Matchs ignorés car illisibles : 0",
-  "Matchs sans données masqués (remplacés par d'autres) : 28",
+  "Matchs sans données masqués (remplacés par d'autres) : 7",
   "Matchs africains affichés (à venir / live) : 0",
-  "Matchs ajoutés par le filet « tous les matchs ESPN » : 36",
+  "Matchs ajoutés par le filet « tous les matchs ESPN » : 0",
   "Cartes à venir affichées : 40 (jours : 2026-12-13, 2026-12-14, 2026-12-15)",
-  "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:700~e:401879206\"}",
+  "Filet ESPN - format reçu : {}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 3 s"
+  "Durée du run : 11 s"
  ],
  "tickets": [
   {
@@ -2745,7 +2745,7 @@
    "kickoff": "2026-12-12T23:30Z",
    "prio": 9,
    "live_score": "2-0",
-   "minute": "HT"
+   "minute": "49'"
   },
   {
    "league": "Liga Argentina",
@@ -2765,7 +2765,7 @@
    "kickoff": "2026-12-12T22:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "AET-pens"
+   "minute": "Pens"
   },
   {
    "league": "Salvadoran Primera Division",
@@ -2784,8 +2784,8 @@
    "day": "2026-12-13",
    "kickoff": "2026-12-13T00:00Z",
    "prio": 9,
-   "live_score": "0-0",
-   "minute": "41'"
+   "live_score": "1-0",
+   "minute": "45'+4'"
   },
   {
    "league": "Guatemalan Liga Nacional",
@@ -2805,7 +2805,7 @@
    "kickoff": "2026-12-13T00:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "40'"
+   "minute": "45'+3'"
   },
   {
    "league": "Matchs amicaux internationaux",
@@ -4243,7 +4243,7 @@
    "contexte": "Palmeiras : repos 10 j  ||  Mamelodi Sundowns : repos 7 j | prochains : Sekhukhune United FC (South African Premiership, 3 j), Stellenbosch (South African Premiership, 8 j)",
    "day": "2026-12-12",
    "kickoff": "2026-12-12T17:00Z",
-   "prio": 13,
+   "prio": 9,
    "live_score": "0-0",
    "minute": "FT"
   },
@@ -4323,7 +4323,7 @@
    "contexte": "⚠️ Peu ou pas de données pour : Al Shabab (estimation neutre, très incertaine). Al Nassr : repos 4 j  ||  Al Shabab",
    "day": "2026-12-12",
    "kickoff": "2026-12-12T16:00Z",
-   "prio": 13,
+   "prio": 9,
    "live_score": "2-1",
    "minute": "FT"
   }
