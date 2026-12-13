@@ -1,7 +1,7 @@
 {
- "date": "2026-12-13 12:58 UTC",
+ "date": "2026-12-13 13:07 UTC",
  "version": "V17",
- "ts": "2026-12-13T12:58:46.410931+00:00",
+ "ts": "2026-12-13T13:07:05.982275+00:00",
  "stats": {
   "n": 706,
   "n_avant": 402,
@@ -27,14 +27,14 @@
   "Compétitions suivies : 91 dont 15 découvertes automatiquement",
   "Matchs trouvés aujourd'hui par compétition : nor.1 8, eng.1 5, esp.2 5, ita.2 5, ned.1 5, esp.1 4, ita.1 4, por.1 4, bel.1 4, eng.w.1 4, ger.1 3, ger.2 3",
   "Matchs ignorés car illisibles : 0",
-  "Matchs sans données masqués (remplacés par d'autres) : 28",
+  "Matchs sans données masqués (remplacés par d'autres) : 25",
   "Matchs africains affichés (à venir / live) : 0",
-  "Matchs ajoutés par le filet « tous les matchs ESPN » : 33",
+  "Matchs ajoutés par le filet « tous les matchs ESPN » : 31",
   "Cartes à venir affichées : 40 (jours : 2026-12-13, 2026-12-14, 2026-12-15)",
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:700~e:401879206\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 6 s"
+  "Durée du run : 12 s"
  ],
  "tickets": [
   {
@@ -2728,6 +2728,26 @@
  ],
  "matches": [
   {
+   "league": "La Liga",
+   "home": "Atlético Madrid",
+   "away": "Valencia",
+   "status": "live",
+   "conf": 71,
+   "victoire": "Victoire Atlético Madrid",
+   "score_exact": "3-0 (8%) · 4-0 (4%)",
+   "double_chance": "12 85%",
+   "corner": "N/D",
+   "over": "Over 2.5 59%",
+   "btts": "BTTS NON 50%",
+   "analyse": "2026-12-13 | Buts attendus Atlético Madrid 2.0 - Valencia 0.9 | 1/N/2 : 71/15/15% | base sur 13 et 13 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (8 confrontations) : Atlético Madrid 7V · 0N · Valencia 1V (scores : 3-0 x3, 2-0 x2, 1-0)  ||  Atlético Madrid : 3e/20 (27 pts en 13 m.) | repos 4 j | prochains : Arosa (Coupe du Roi, 3 j), Celta Vigo (La Liga, 7 j)  ||  Valencia : 12e/20 (15 pts en 13 m.) | repos 7 j | prochains : Sant Andreu (Coupe du Roi, 3 j), Espanyol (La Liga, 6 j)",
+   "day": "2026-12-13",
+   "kickoff": "2026-12-13T13:00Z",
+   "prio": 3,
+   "live_score": "0-1",
+   "minute": "5'"
+  },
+  {
    "league": "Serie A",
    "home": "Lazio",
    "away": "AS Roma",
@@ -2745,7 +2765,27 @@
    "kickoff": "2026-12-13T11:30Z",
    "prio": 3,
    "live_score": "1-1",
-   "minute": "64'"
+   "minute": "72'"
+  },
+  {
+   "league": "La Liga 2",
+   "home": "Eibar",
+   "away": "Sporting Gijón",
+   "status": "live",
+   "conf": 52,
+   "victoire": "Victoire Eibar",
+   "score_exact": "1-0 (10%) · 2-0 (10%)",
+   "double_chance": "1X 81%",
+   "corner": "N/D",
+   "over": "Under 2.5 54%",
+   "btts": "BTTS NON 53%",
+   "analyse": "2026-12-13 | Buts attendus Eibar 2.0 - Sporting Gijón 0.7 | 1/N/2 : 52/29/19% | base sur 15 et 14 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (8 confrontations) : Eibar 1V · 4N · Sporting Gijón 3V (scores : 1-1 x2, 0-2, 2-2)  ||  Eibar : 7e/22 (25 pts en 15 m.) | enjeu fort (proche d'une zone cle) | repos 4 j | prochains : Ceuta (La Liga 2, 6 j)  ||  Sporting Gijón : 16e/22 (17 pts en 14 m.) | repos 7 j | prochains : Cádiz (Coupe du Roi, 4 j), Leganés (La Liga 2, 7 j)",
+   "day": "2026-12-13",
+   "kickoff": "2026-12-13T13:00Z",
+   "prio": 9,
+   "live_score": "0-0",
+   "minute": "6'"
   },
   {
    "league": "2. Bundesliga",
@@ -2765,7 +2805,7 @@
    "kickoff": "2026-12-13T12:30Z",
    "prio": 9,
    "live_score": "0-1",
-   "minute": "29'"
+   "minute": "37'"
   },
   {
    "league": "2. Bundesliga",
@@ -2785,7 +2825,7 @@
    "kickoff": "2026-12-13T12:30Z",
    "prio": 9,
    "live_score": "1-1",
-   "minute": "28'"
+   "minute": "37'"
   },
   {
    "league": "2. Bundesliga",
@@ -2805,7 +2845,7 @@
    "kickoff": "2026-12-13T12:30Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "26'"
+   "minute": "35'"
   },
   {
    "league": "Eredivisie",
@@ -2824,8 +2864,8 @@
    "day": "2026-12-13",
    "kickoff": "2026-12-13T11:15Z",
    "prio": 9,
-   "live_score": "3-0",
-   "minute": "84'"
+   "live_score": "3-1",
+   "minute": "90'+2'"
   },
   {
    "league": "Pro League",
@@ -2845,7 +2885,47 @@
    "kickoff": "2026-12-13T12:30Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "27'"
+   "minute": "35'"
+  },
+  {
+   "league": "Super Lig",
+   "home": "Caykur Rizespor",
+   "away": "Istanbul Basaksehir",
+   "status": "live",
+   "conf": 72,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "1-2 (7%) · 2-1 (7%)",
+   "double_chance": "12 72%",
+   "corner": "N/D",
+   "over": "Over 2.5 69%",
+   "btts": "BTTS OUI 72%",
+   "analyse": "2026-12-13 | Buts attendus Caykur Rizespor 1.9 - Istanbul Basaksehir 1.8 | 1/N/2 : 35/28/37% | base sur 11 et 12 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (6 confrontations) : Caykur Rizespor 1V · 3N · Istanbul Basaksehir 2V (scores : 0-2 x2, 3-2, 1-1)  ||  Caykur Rizespor : 11e/18 (14 pts en 11 m.) | repos 9 j | prochains : Besiktas (Super Lig, 7 j)  ||  Istanbul Basaksehir : 7e/18 (21 pts en 12 m.) | repos 8 j | prochains : Erzurum BB (Super Lig, 6 j)",
+   "day": "2026-12-13",
+   "kickoff": "2026-12-13T13:00Z",
+   "prio": 9,
+   "live_score": "0-0",
+   "minute": "7'"
+  },
+  {
+   "league": "Super Lig",
+   "home": "Goztepe",
+   "away": "Konyaspor",
+   "status": "live",
+   "conf": 77,
+   "victoire": "Serré : Nul ou Goztepe",
+   "score_exact": "1-0 (13%) · 0-0 (11%)",
+   "double_chance": "1X 77%",
+   "corner": "N/D",
+   "over": "Under 2.5 60%",
+   "btts": "BTTS NON 54%",
+   "analyse": "2026-12-13 | Buts attendus Goztepe 1.5 - Konyaspor 0.9 | 1/N/2 : 46/31/23% | base sur 11 et 11 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (4 confrontations) : Goztepe 1V · 2N · Konyaspor 1V (scores : 2-0, 0-1, 1-1)  ||  Goztepe : 9e/18 (18 pts en 11 m.) | repos 6 j | prochains : Amed SFK (Super Lig, 5 j)  ||  Konyaspor : 12e/18 (14 pts en 11 m.) | repos 8 j | prochains : Eyupspor (Super Lig, 6 j)",
+   "day": "2026-12-13",
+   "kickoff": "2026-12-13T13:00Z",
+   "prio": 9,
+   "live_score": "0-0",
+   "minute": "5'"
   },
   {
    "league": "Indian Super League",
@@ -2865,7 +2945,27 @@
    "kickoff": "2026-12-13T11:30Z",
    "prio": 9,
    "live_score": "0-2",
-   "minute": "70'"
+   "minute": "78'"
+  },
+  {
+   "league": "Indian Football League",
+   "home": "Samaleswari SC",
+   "away": "Shillong Lajong FC",
+   "status": "live",
+   "conf": 74,
+   "victoire": "Serré : Nul ou Shillong Lajong FC",
+   "score_exact": "0-1 (12%) · 0-0 (8%)",
+   "double_chance": "X2 74%",
+   "corner": "N/D",
+   "over": "Under 2.5 55%",
+   "btts": "BTTS NON 51%",
+   "analyse": "2026-12-13 | Buts attendus Samaleswari SC 1.0 - Shillong Lajong FC 1.5 | 1/N/2 : 26/26/48% | base sur 6 et 7 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Samaleswari SC : repos 12 j  ||  Shillong Lajong FC : repos 4 j | prochains : Gokulam Kerala FC (Indian Football League, 6 j)",
+   "day": "2026-12-13",
+   "kickoff": "2026-12-13T13:00Z",
+   "prio": 10,
+   "live_score": "0-0",
+   "minute": "6'"
   },
   {
    "league": "Women's Super League (F)",
@@ -2885,7 +2985,7 @@
    "kickoff": "2026-12-13T12:00Z",
    "prio": 11,
    "live_score": "1-1",
-   "minute": "HT"
+   "minute": "51'"
   },
   {
    "league": "Women's Super League (F)",
@@ -2905,7 +3005,7 @@
    "kickoff": "2026-12-13T12:00Z",
    "prio": 11,
    "live_score": "1-0",
-   "minute": "HT"
+   "minute": "50'"
   },
   {
    "league": "English Women's FA Cup",
@@ -2925,7 +3025,87 @@
    "kickoff": "2026-12-13T12:00Z",
    "prio": 13,
    "live_score": "1-0",
-   "minute": "HT"
+   "minute": "47'"
+  },
+  {
+   "league": "English Women's FA Cup",
+   "home": "Derby County",
+   "away": "Leeds United",
+   "status": "live",
+   "conf": 66,
+   "victoire": "Victoire Leeds United",
+   "score_exact": "0-1 (14%) · 0-2 (13%)",
+   "double_chance": "X2 87%",
+   "corner": "N/D",
+   "over": "Under 2.5 51%",
+   "btts": "BTTS NON 57%",
+   "analyse": "2026-12-13 | Buts attendus Derby County 0.7 - Leeds United 1.9 | 1/N/2 : 13/21/66% | base sur 18 et 14 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Derby County : 18e/24 (17 pts en 18 m.) | enjeu fort (proche d'une zone cle) | repos 1 j | prochains : Lincoln City (Championship, 6 j), Preston North End (Championship, 13 j)  ||  Leeds United : 6e/20 (21 pts en 14 m.) | repos 1 j | prochains : Fulham (Premier League, 6 j), Aston Villa (Premier League, 13 j)",
+   "day": "2026-12-13",
+   "kickoff": "2026-12-13T13:00Z",
+   "prio": 13,
+   "live_score": "0-0",
+   "minute": "6'"
+  },
+  {
+   "league": "English Women's FA Cup",
+   "home": "Durham",
+   "away": "Stoke City",
+   "status": "live",
+   "conf": 60,
+   "victoire": "Victoire Stoke City",
+   "score_exact": "0-3 (7%) · 0-4 (3%)",
+   "double_chance": "X2 82%",
+   "corner": "N/D",
+   "over": "Over 2.5 52%",
+   "btts": "BTTS NON 50%",
+   "analyse": "2026-12-13 | Buts attendus Durham 0.9 - Stoke City 1.9 | 1/N/2 : 18/22/60% | base sur 0 et 18 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "⚠️ Peu ou pas de données pour : Durham (estimation neutre, très incertaine). Durham  ||  Stoke City : 1e/24 (41 pts en 18 m.) | repos 1 j | prochains : Burnley (Championship, 6 j), Wrexham (Championship, 13 j)",
+   "day": "2026-12-13",
+   "kickoff": "2026-12-13T13:00Z",
+   "prio": 13,
+   "live_score": "0-0",
+   "minute": "7'"
+  },
+  {
+   "league": "English Women's FA Cup",
+   "home": "Portsmouth",
+   "away": "Milton Keynes Dons",
+   "status": "live",
+   "conf": 76,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "2-1 (9%) · 1-2 (8%)",
+   "double_chance": "12 76%",
+   "corner": "N/D",
+   "over": "Over 2.5 58%",
+   "btts": "BTTS OUI 60%",
+   "analyse": "2026-12-13 | Buts attendus Portsmouth 1.6 - Milton Keynes Dons 1.4 | 1/N/2 : 41/24/34% | base sur 18 et 15 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Portsmouth : 11e/24 (26 pts en 18 m.) | repos 1 j | prochains : Middlesbrough (Championship, 6 j), Watford (Championship, 13 j)  ||  Milton Keynes Dons : 8e/24 (24 pts en 15 m.) | enjeu fort (proche d'une zone cle) | repos 1 j | prochains : Barnsley (League One, 2 j), Stockport County (League One, 6 j), Leyton Orient (League One, 13 j)",
+   "day": "2026-12-13",
+   "kickoff": "2026-12-13T13:00Z",
+   "prio": 13,
+   "live_score": "0-0",
+   "minute": "7'"
+  },
+  {
+   "league": "English Women's FA Cup",
+   "home": "Sheffield United",
+   "away": "Burnley",
+   "status": "live",
+   "conf": 60,
+   "victoire": "Victoire Sheffield United",
+   "score_exact": "2-1 (9%) · 3-1 (7%)",
+   "double_chance": "12 81%",
+   "corner": "N/D",
+   "over": "Over 2.5 73%",
+   "btts": "BTTS OUI 68%",
+   "analyse": "2026-12-13 | Buts attendus Sheffield United 2.4 - Burnley 1.4 | 1/N/2 : 60/19/21% | base sur 18 et 18 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Sheffield United : 8e/24 (29 pts en 18 m.) | repos 1 j | prochains : West Bromwich Albion (Championship, 5 j), Middlesbrough (Championship, 13 j)  ||  Burnley : 20e/24 (15 pts en 18 m.) | enjeu fort (proche d'une zone cle) | repos 1 j | prochains : Stoke City (Championship, 6 j), Bolton Wanderers (Championship, 13 j)",
+   "day": "2026-12-13",
+   "kickoff": "2026-12-13T13:00Z",
+   "prio": 13,
+   "live_score": "0-0",
+   "minute": "7'"
   },
   {
    "league": "Dutch KNVB Beker Vrouwen",
@@ -2944,8 +3124,8 @@
    "day": "2026-12-13",
    "kickoff": "2026-12-13T11:15Z",
    "prio": 13,
-   "live_score": "0-0",
-   "minute": "85'"
+   "live_score": "1-0",
+   "minute": "90'+4'"
   },
   {
    "league": "Dutch KNVB Beker Vrouwen",
@@ -2964,8 +3144,8 @@
    "day": "2026-12-13",
    "kickoff": "2026-12-13T11:15Z",
    "prio": 13,
-   "live_score": "1-1",
-   "minute": "83'"
+   "live_score": "2-1",
+   "minute": "90'+2'"
   },
   {
    "league": "Dutch KNVB Beker Vrouwen",
@@ -2984,8 +3164,8 @@
    "day": "2026-12-13",
    "kickoff": "2026-12-13T11:15Z",
    "prio": 13,
-   "live_score": "1-4",
-   "minute": "82'"
+   "live_score": "1-5",
+   "minute": "90'+1'"
   },
   {
    "league": "Matchs amicaux internationaux",
@@ -3004,24 +3184,6 @@
    "day": "2026-12-13",
    "kickoff": "2026-12-13T20:30Z",
    "prio": 2
-  },
-  {
-   "league": "La Liga",
-   "home": "Atlético Madrid",
-   "away": "Valencia",
-   "status": "today",
-   "conf": 71,
-   "victoire": "Victoire Atlético Madrid",
-   "score_exact": "3-0 (8%) · 4-0 (4%)",
-   "double_chance": "12 85%",
-   "corner": "N/D",
-   "over": "Over 2.5 59%",
-   "btts": "BTTS NON 50%",
-   "analyse": "2026-12-13 | Buts attendus Atlético Madrid 2.0 - Valencia 0.9 | 1/N/2 : 71/15/15% | base sur 13 et 13 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (8 confrontations) : Atlético Madrid 7V · 0N · Valencia 1V (scores : 3-0 x3, 2-0 x2, 1-0)  ||  Atlético Madrid : 3e/20 (27 pts en 13 m.) | repos 4 j | prochains : Arosa (Coupe du Roi, 3 j), Celta Vigo (La Liga, 7 j)  ||  Valencia : 12e/20 (15 pts en 13 m.) | repos 7 j | prochains : Sant Andreu (Coupe du Roi, 3 j), Espanyol (La Liga, 6 j)",
-   "day": "2026-12-13",
-   "kickoff": "2026-12-13T13:00Z",
-   "prio": 3
   },
   {
    "league": "Premier League",
@@ -3328,60 +3490,6 @@
    "day": "2026-12-13",
    "kickoff": "2026-12-13T20:00Z",
    "prio": 3
-  },
-  {
-   "league": "La Liga 2",
-   "home": "Eibar",
-   "away": "Sporting Gijón",
-   "status": "today",
-   "conf": 52,
-   "victoire": "Victoire Eibar",
-   "score_exact": "1-0 (10%) · 2-0 (10%)",
-   "double_chance": "1X 81%",
-   "corner": "N/D",
-   "over": "Under 2.5 54%",
-   "btts": "BTTS NON 53%",
-   "analyse": "2026-12-13 | Buts attendus Eibar 2.0 - Sporting Gijón 0.7 | 1/N/2 : 52/29/19% | base sur 15 et 14 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (8 confrontations) : Eibar 1V · 4N · Sporting Gijón 3V (scores : 1-1 x2, 0-2, 2-2)  ||  Eibar : 7e/22 (25 pts en 15 m.) | enjeu fort (proche d'une zone cle) | repos 4 j | prochains : Ceuta (La Liga 2, 6 j)  ||  Sporting Gijón : 16e/22 (17 pts en 14 m.) | repos 7 j | prochains : Cádiz (Coupe du Roi, 4 j), Leganés (La Liga 2, 7 j)",
-   "day": "2026-12-13",
-   "kickoff": "2026-12-13T13:00Z",
-   "prio": 9
-  },
-  {
-   "league": "Super Lig",
-   "home": "Caykur Rizespor",
-   "away": "Istanbul Basaksehir",
-   "status": "today",
-   "conf": 72,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "1-2 (7%) · 2-1 (7%)",
-   "double_chance": "12 72%",
-   "corner": "N/D",
-   "over": "Over 2.5 69%",
-   "btts": "BTTS OUI 72%",
-   "analyse": "2026-12-13 | Buts attendus Caykur Rizespor 1.9 - Istanbul Basaksehir 1.8 | 1/N/2 : 35/28/37% | base sur 11 et 12 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (6 confrontations) : Caykur Rizespor 1V · 3N · Istanbul Basaksehir 2V (scores : 0-2 x2, 3-2, 1-1)  ||  Caykur Rizespor : 11e/18 (14 pts en 11 m.) | repos 9 j | prochains : Besiktas (Super Lig, 7 j)  ||  Istanbul Basaksehir : 7e/18 (21 pts en 12 m.) | repos 8 j | prochains : Erzurum BB (Super Lig, 6 j)",
-   "day": "2026-12-13",
-   "kickoff": "2026-12-13T13:00Z",
-   "prio": 9
-  },
-  {
-   "league": "Super Lig",
-   "home": "Goztepe",
-   "away": "Konyaspor",
-   "status": "today",
-   "conf": 77,
-   "victoire": "Serré : Nul ou Goztepe",
-   "score_exact": "1-0 (13%) · 0-0 (11%)",
-   "double_chance": "1X 77%",
-   "corner": "N/D",
-   "over": "Under 2.5 60%",
-   "btts": "BTTS NON 54%",
-   "analyse": "2026-12-13 | Buts attendus Goztepe 1.5 - Konyaspor 0.9 | 1/N/2 : 46/31/23% | base sur 11 et 11 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (4 confrontations) : Goztepe 1V · 2N · Konyaspor 1V (scores : 2-0, 0-1, 1-1)  ||  Goztepe : 9e/18 (18 pts en 11 m.) | repos 6 j | prochains : Amed SFK (Super Lig, 5 j)  ||  Konyaspor : 12e/18 (14 pts en 11 m.) | repos 8 j | prochains : Eyupspor (Super Lig, 6 j)",
-   "day": "2026-12-13",
-   "kickoff": "2026-12-13T13:00Z",
-   "prio": 9
   },
   {
    "league": "Eredivisie",
@@ -3705,6 +3813,78 @@
    "contexte": "Face-à-face (2 confrontations) : US Avellino 0V · 0N · Empoli 2V (scores : 0-3, 0-1) - trop peu pour influer  ||  US Avellino : 11e/20 (20 pts en 14 m.) | repos 4 j | prochains : Carrarese (Serie B, 6 j), Juve Stabia (Serie B, 13 j)  ||  Empoli : 20e/20 (8 pts en 15 m.) | repos 4 j | prochains : Sampdoria (Serie B, 6 j), Catanzaro (Serie B, 14 j)",
    "day": "2026-12-13",
    "kickoff": "2026-12-13T16:15Z",
+   "prio": 9
+  },
+  {
+   "league": "Super League (GRE)",
+   "home": "AEK Athens",
+   "away": "Volos NFC",
+   "status": "today",
+   "conf": 85,
+   "victoire": "Victoire AEK Athens",
+   "score_exact": "3-0 (14%) · 4-0 (9%)",
+   "double_chance": "1X 97%",
+   "corner": "N/D",
+   "over": "Over 2.5 63%",
+   "btts": "BTTS NON 64%",
+   "analyse": "2026-12-13 | Buts attendus AEK Athens 2.8 - Volos NFC 0.5 | 1/N/2 : 85/12/3% | base sur 10 et 11 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (8 confrontations) : AEK Athens 7V · 1N · Volos NFC 0V (scores : 4-0, 3-2, 3-0)  ||  AEK Athens : 3e/14 (23 pts en 10 m.) | repos 5 j | prochains : Atromitos (Super League (GRE), 3 j), Aris (Super League (GRE), 7 j), Olympiacos (Super League (GRE), 10 j)  ||  Volos NFC : 14e/14 (3 pts en 11 m.) | repos 7 j | prochains : Levadiakos (Super League (GRE), 6 j)",
+   "day": "2026-12-13",
+   "kickoff": "2026-12-13T17:00Z",
+   "prio": 9
+  },
+  {
+   "league": "La Liga 2",
+   "home": "Córdoba",
+   "away": "Castellón",
+   "status": "today",
+   "conf": 75,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "2-1 (8%) · 1-2 (8%)",
+   "double_chance": "12 75%",
+   "corner": "N/D",
+   "over": "Under 2.5 52%",
+   "btts": "BTTS OUI 50%",
+   "analyse": "2026-12-13 | Buts attendus Córdoba 1.0 - Castellón 1.6 | 1/N/2 : 32/25/44% | base sur 15 et 15 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (4 confrontations) : Córdoba 3V · 1N · Castellón 0V (scores : 2-1 x3, 2-2)  ||  Córdoba : 6e/22 (26 pts en 15 m.) | enjeu fort (proche d'une zone cle) | repos 6 j | prochains : Real Sociedad II (La Liga 2, 6 j)  ||  Castellón : 1e/22 (36 pts en 15 m.) | repos 4 j | prochains : Albacete (Coupe du Roi, 3 j), Granada (La Liga 2, 7 j)",
+   "day": "2026-12-13",
+   "kickoff": "2026-12-13T17:30Z",
+   "prio": 9
+  },
+  {
+   "league": "La Liga 2",
+   "home": "Mallorca",
+   "away": "Burgos",
+   "status": "today",
+   "conf": 54,
+   "victoire": "Victoire Mallorca",
+   "score_exact": "1-0 (18%) · 2-0 (12%)",
+   "double_chance": "1X 82%",
+   "corner": "N/D",
+   "over": "Under 2.5 67%",
+   "btts": "BTTS NON 64%",
+   "analyse": "2026-12-13 | Buts attendus Mallorca 1.4 - Burgos 0.7 | 1/N/2 : 54/28/18% | base sur 15 et 15 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Mallorca : 8e/22 (25 pts en 15 m.) | enjeu fort (proche d'une zone cle) | repos 4 j | prochains : Albacete (La Liga 2, 7 j)  ||  Burgos : 4e/22 (27 pts en 15 m.) | enjeu fort (proche d'une zone cle) | repos 6 j | prochains : Girona (La Liga 2, 6 j)",
+   "day": "2026-12-13",
+   "kickoff": "2026-12-13T17:30Z",
+   "prio": 9
+  },
+  {
+   "league": "Pro League",
+   "home": "KV Mechelen",
+   "away": "Union St.-Gilloise",
+   "status": "today",
+   "conf": 67,
+   "victoire": "Victoire Union St.-Gilloise",
+   "score_exact": "1-2 (8%) · 1-3 (7%)",
+   "double_chance": "X2 85%",
+   "corner": "N/D",
+   "over": "Over 2.5 67%",
+   "btts": "BTTS OUI 57%",
+   "analyse": "2026-12-13 | Buts attendus KV Mechelen 0.9 - Union St.-Gilloise 2.6 | 1/N/2 : 15/18/67% | base sur 9 et 11 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (8 confrontations) : KV Mechelen 2V · 2N · Union St.-Gilloise 4V (scores : 0-1 x3, 1-1 x2, 4-0)  ||  KV Mechelen : 16e/18 (10 pts en 9 m.) | repos 15 j | prochains : Waasland-Beveren (Pro League, 6 j), Zulte-Waregem (Pro League, 14 j)  ||  Union St.-Gilloise : 1e/18 (31 pts en 11 m.) | repos 3 j | prochains : Club Brugge (Pro League, 7 j), Standard Liege (Pro League, 13 j)",
+   "day": "2026-12-13",
+   "kickoff": "2026-12-13T17:30Z",
    "prio": 9
   },
   {
