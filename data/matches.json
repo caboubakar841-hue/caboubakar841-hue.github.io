@@ -1,7 +1,7 @@
 {
- "date": "2026-12-13 15:29 UTC",
+ "date": "2026-12-13 15:37 UTC",
  "version": "V17",
- "ts": "2026-12-13T15:29:07.246344+00:00",
+ "ts": "2026-12-13T15:37:26.052340+00:00",
  "stats": {
   "n": 730,
   "n_avant": 422,
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:700~e:401879206\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 5 s"
+  "Durée du run : 4 s"
  ],
  "tickets": [
   {
@@ -2744,8 +2744,8 @@
    "day": "2026-12-13",
    "kickoff": "2026-12-13T14:00Z",
    "prio": 3,
-   "live_score": "3-1",
-   "minute": "72'"
+   "live_score": "4-1",
+   "minute": "80'"
   },
   {
    "league": "Premier League",
@@ -2764,8 +2764,8 @@
    "day": "2026-12-13",
    "kickoff": "2026-12-13T14:00Z",
    "prio": 3,
-   "live_score": "2-0",
-   "minute": "70'"
+   "live_score": "2-1",
+   "minute": "78'"
   },
   {
    "league": "Premier League",
@@ -2785,7 +2785,7 @@
    "kickoff": "2026-12-13T14:00Z",
    "prio": 3,
    "live_score": "2-2",
-   "minute": "70'"
+   "minute": "78'"
   },
   {
    "league": "La Liga",
@@ -2804,8 +2804,8 @@
    "day": "2026-12-13",
    "kickoff": "2026-12-13T15:15Z",
    "prio": 3,
-   "live_score": "0-0",
-   "minute": "12'"
+   "live_score": "1-0",
+   "minute": "20'"
   },
   {
    "league": "Serie A",
@@ -2825,7 +2825,7 @@
    "kickoff": "2026-12-13T14:00Z",
    "prio": 3,
    "live_score": "2-3",
-   "minute": "71'"
+   "minute": "80'"
   },
   {
    "league": "Bundesliga",
@@ -2845,7 +2845,7 @@
    "kickoff": "2026-12-13T14:30Z",
    "prio": 3,
    "live_score": "1-2",
-   "minute": "HT"
+   "minute": "49'"
   },
   {
    "league": "Ligue 1",
@@ -2865,7 +2865,7 @@
    "kickoff": "2026-12-13T14:00Z",
    "prio": 3,
    "live_score": "0-0",
-   "minute": "70'"
+   "minute": "78'"
   },
   {
    "league": "Championship",
@@ -2885,7 +2885,7 @@
    "kickoff": "2026-12-13T14:00Z",
    "prio": 9,
    "live_score": "2-2",
-   "minute": "72'"
+   "minute": "80'"
   },
   {
    "league": "La Liga 2",
@@ -2905,7 +2905,7 @@
    "kickoff": "2026-12-13T15:15Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "13'"
+   "minute": "21'"
   },
   {
    "league": "Serie B",
@@ -2925,7 +2925,7 @@
    "kickoff": "2026-12-13T14:00Z",
    "prio": 9,
    "live_score": "1-2",
-   "minute": "71'"
+   "minute": "79'"
   },
   {
    "league": "Serie B",
@@ -2945,7 +2945,7 @@
    "kickoff": "2026-12-13T14:00Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "73'"
+   "minute": "81'"
   },
   {
    "league": "Serie B",
@@ -2965,7 +2965,47 @@
    "kickoff": "2026-12-13T14:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "71'"
+   "minute": "79'"
+  },
+  {
+   "league": "Liga Portugal",
+   "home": "Casa Pia",
+   "away": "C.D. Nacional",
+   "status": "live",
+   "conf": 73,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "1-0 (12%) · 0-1 (11%)",
+   "double_chance": "12 73%",
+   "corner": "N/D",
+   "over": "Under 2.5 58%",
+   "btts": "BTTS NON 53%",
+   "analyse": "2026-12-13 | Buts attendus Casa Pia 1.4 - C.D. Nacional 1.0 | 1/N/2 : 42/27/31% | base sur 10 et 10 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (4 confrontations) : Casa Pia 1V · 1N · C.D. Nacional 2V (scores : 1-0, 1-3, 0-2)  ||  Casa Pia : 13e/18 (10 pts en 10 m.) | repos 7 j | prochains : Arouca (Liga Portugal, 6 j)  ||  C.D. Nacional : 15e/18 (9 pts en 10 m.) | repos 8 j | prochains : Moreirense (Liga Portugal, 7 j)",
+   "day": "2026-12-13",
+   "kickoff": "2026-12-13T15:30Z",
+   "prio": 9,
+   "live_score": "0-0",
+   "minute": "7'"
+  },
+  {
+   "league": "Liga Portugal",
+   "home": "Moreirense",
+   "away": "FC Famalicao",
+   "status": "live",
+   "conf": 73,
+   "victoire": "Serré : Nul ou FC Famalicao",
+   "score_exact": "2-2 (9%) · 1-2 (8%)",
+   "double_chance": "X2 73%",
+   "corner": "N/D",
+   "over": "Over 2.5 56%",
+   "btts": "BTTS OUI 63%",
+   "analyse": "2026-12-13 | Buts attendus Moreirense 1.3 - FC Famalicao 1.7 | 1/N/2 : 27/34/40% | base sur 11 et 10 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (6 confrontations) : Moreirense 1V · 4N · FC Famalicao 1V (scores : 0-0 x2, 1-0, 0-2)  ||  Moreirense : 11e/18 (13 pts en 11 m.) | repos 6 j | prochains : C.D. Nacional (Liga Portugal, 7 j)  ||  FC Famalicao : 8e/18 (15 pts en 10 m.) | repos 7 j | prochains : FC Porto (Liga Portugal, 8 j)",
+   "day": "2026-12-13",
+   "kickoff": "2026-12-13T15:30Z",
+   "prio": 9,
+   "live_score": "0-0",
+   "minute": "7'"
   },
   {
    "league": "Pro League",
@@ -2984,8 +3024,8 @@
    "day": "2026-12-13",
    "kickoff": "2026-12-13T15:00Z",
    "prio": 9,
-   "live_score": "1-0",
-   "minute": "28'"
+   "live_score": "2-0",
+   "minute": "37'"
   },
   {
    "league": "Scottish Premiership",
@@ -3005,7 +3045,7 @@
    "kickoff": "2026-12-13T15:00Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "28'"
+   "minute": "36'"
   },
   {
    "league": "Super League (GRE)",
@@ -3025,7 +3065,7 @@
    "kickoff": "2026-12-13T15:00Z",
    "prio": 9,
    "live_score": "1-1",
-   "minute": "29'"
+   "minute": "37'"
   },
   {
    "league": "Indian Super League",
@@ -3045,7 +3085,7 @@
    "kickoff": "2026-12-13T14:00Z",
    "prio": 9,
    "live_score": "2-1",
-   "minute": "68'"
+   "minute": "77'"
   },
   {
    "league": "Women's Super League (F)",
@@ -3065,7 +3105,7 @@
    "kickoff": "2026-12-13T14:00Z",
    "prio": 11,
    "live_score": "0-4",
-   "minute": "71'"
+   "minute": "80'"
   },
   {
    "league": "Women's Super League (F)",
@@ -3085,7 +3125,7 @@
    "kickoff": "2026-12-13T14:00Z",
    "prio": 11,
    "live_score": "2-1",
-   "minute": "72'"
+   "minute": "81'"
   },
   {
    "league": "Liga F (F)",
@@ -3104,8 +3144,8 @@
    "day": "2026-12-13",
    "kickoff": "2026-12-13T15:00Z",
    "prio": 11,
-   "live_score": "0-0",
-   "minute": "29'"
+   "live_score": "1-0",
+   "minute": "37'"
   },
   {
    "league": "English Women's FA Cup",
@@ -3125,7 +3165,7 @@
    "kickoff": "2026-12-13T13:30Z",
    "prio": 13,
    "live_score": "2-2",
-   "minute": "90'+10'"
+   "minute": "94'"
   },
   {
    "league": "English Women's FA Cup",
@@ -3145,7 +3185,7 @@
    "kickoff": "2026-12-13T14:00Z",
    "prio": 13,
    "live_score": "0-0",
-   "minute": "67'"
+   "minute": "75'"
   },
   {
    "league": "English Women's FA Cup",
@@ -3165,7 +3205,7 @@
    "kickoff": "2026-12-13T14:00Z",
    "prio": 13,
    "live_score": "0-4",
-   "minute": "68'"
+   "minute": "76'"
   },
   {
    "league": "English Women's FA Cup",
@@ -3185,7 +3225,7 @@
    "kickoff": "2026-12-13T14:00Z",
    "prio": 13,
    "live_score": "0-3",
-   "minute": "68'"
+   "minute": "76'"
   },
   {
    "league": "English Women's FA Cup",
@@ -3204,8 +3244,8 @@
    "day": "2026-12-13",
    "kickoff": "2026-12-13T14:00Z",
    "prio": 13,
-   "live_score": "0-8",
-   "minute": "68'"
+   "live_score": "0-10",
+   "minute": "76'"
   },
   {
    "league": "English Women's FA Cup",
@@ -3225,7 +3265,7 @@
    "kickoff": "2026-12-13T14:00Z",
    "prio": 13,
    "live_score": "3-0",
-   "minute": "68'"
+   "minute": "77'"
   },
   {
    "league": "English Women's FA Cup",
@@ -3245,7 +3285,7 @@
    "kickoff": "2026-12-13T14:00Z",
    "prio": 13,
    "live_score": "3-0",
-   "minute": "65'"
+   "minute": "73'"
   },
   {
    "league": "English Women's FA Cup",
@@ -3265,7 +3305,7 @@
    "kickoff": "2026-12-13T14:00Z",
    "prio": 13,
    "live_score": "2-2",
-   "minute": "68'"
+   "minute": "77'"
   },
   {
    "league": "Scottish League Cup",
@@ -3284,8 +3324,8 @@
    "day": "2026-12-13",
    "kickoff": "2026-12-13T15:00Z",
    "prio": 13,
-   "live_score": "0-1",
-   "minute": "26'"
+   "live_score": "1-1",
+   "minute": "35'"
   },
   {
    "league": "Matchs amicaux internationaux",
@@ -3484,42 +3524,6 @@
    "day": "2026-12-13",
    "kickoff": "2026-12-13T20:00Z",
    "prio": 3
-  },
-  {
-   "league": "Liga Portugal",
-   "home": "Casa Pia",
-   "away": "C.D. Nacional",
-   "status": "today",
-   "conf": 73,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "1-0 (12%) · 0-1 (11%)",
-   "double_chance": "12 73%",
-   "corner": "N/D",
-   "over": "Under 2.5 58%",
-   "btts": "BTTS NON 53%",
-   "analyse": "2026-12-13 | Buts attendus Casa Pia 1.4 - C.D. Nacional 1.0 | 1/N/2 : 42/27/31% | base sur 10 et 10 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (4 confrontations) : Casa Pia 1V · 1N · C.D. Nacional 2V (scores : 1-0, 1-3, 0-2)  ||  Casa Pia : 13e/18 (10 pts en 10 m.) | repos 7 j | prochains : Arouca (Liga Portugal, 6 j)  ||  C.D. Nacional : 15e/18 (9 pts en 10 m.) | repos 8 j | prochains : Moreirense (Liga Portugal, 7 j)",
-   "day": "2026-12-13",
-   "kickoff": "2026-12-13T15:30Z",
-   "prio": 9
-  },
-  {
-   "league": "Liga Portugal",
-   "home": "Moreirense",
-   "away": "FC Famalicao",
-   "status": "today",
-   "conf": 73,
-   "victoire": "Serré : Nul ou FC Famalicao",
-   "score_exact": "2-2 (9%) · 1-2 (8%)",
-   "double_chance": "X2 73%",
-   "corner": "N/D",
-   "over": "Over 2.5 56%",
-   "btts": "BTTS OUI 63%",
-   "analyse": "2026-12-13 | Buts attendus Moreirense 1.3 - FC Famalicao 1.7 | 1/N/2 : 27/34/40% | base sur 11 et 10 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (6 confrontations) : Moreirense 1V · 4N · FC Famalicao 1V (scores : 0-0 x2, 1-0, 0-2)  ||  Moreirense : 11e/18 (13 pts en 11 m.) | repos 6 j | prochains : C.D. Nacional (Liga Portugal, 7 j)  ||  FC Famalicao : 8e/18 (15 pts en 10 m.) | repos 7 j | prochains : FC Porto (Liga Portugal, 8 j)",
-   "day": "2026-12-13",
-   "kickoff": "2026-12-13T15:30Z",
-   "prio": 9
   },
   {
    "league": "Eredivisie",
@@ -4006,6 +4010,42 @@
    "day": "2026-12-13",
    "kickoff": "2026-12-13T17:30Z",
    "prio": 11
+  },
+  {
+   "league": "Argentine Primera B",
+   "home": "Camioneros",
+   "away": "Arsenal Sarandi",
+   "status": "today",
+   "conf": 88,
+   "victoire": "Serré : Nul ou Camioneros",
+   "score_exact": "0-0 (49%) · 1-0 (25%)",
+   "double_chance": "1X 88%",
+   "corner": "N/D",
+   "over": "Under 2.5 96%",
+   "btts": "BTTS NON 93%",
+   "analyse": "2026-12-13 | Buts attendus Camioneros 0.5 - Arsenal Sarandi 0.2 | 1/N/2 : 34/54/12% | base sur 2 et 2 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "⚠️ Peu ou pas de données pour : Camioneros, Arsenal Sarandi (estimation neutre, très incertaine). Face-à-face (2 confrontations) : Camioneros 0V · 0N · Arsenal Sarandi 2V (scores : 1-2 x2) - trop peu pour influer  ||  Camioneros : repos 8 j | prochains : Arsenal Sarandi (Argentine Primera B, 6 j)  ||  Arsenal Sarandi : repos 7 j | prochains : Camioneros (Argentine Primera B, 6 j)",
+   "day": "2026-12-13",
+   "kickoff": "2026-12-13T20:00Z",
+   "prio": 11
+  },
+  {
+   "league": "Liga Equateur",
+   "home": "Independiente del Valle",
+   "away": "Barcelona SC",
+   "status": "today",
+   "conf": 52,
+   "victoire": "Victoire Independiente del Valle",
+   "score_exact": "2-1 (10%) · 3-1 (6%)",
+   "double_chance": "1X 77%",
+   "corner": "N/D",
+   "over": "Over 2.5 52%",
+   "btts": "BTTS OUI 53%",
+   "analyse": "2026-12-13 | Buts attendus Independiente del Valle 1.7 - Barcelona SC 1.0 | 1/N/2 : 52/24/23% | base sur 12 et 13 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (8 confrontations) : Independiente del Valle 4V · 2N · Barcelona SC 2V (scores : 1-1 x2, 1-0 x2, 2-3)  ||  Independiente del Valle : repos 8 j  ||  Barcelona SC : repos 7 j",
+   "day": "2026-12-13",
+   "kickoff": "2026-12-13T19:00Z",
+   "prio": 12
   },
   {
    "league": "Eredivisie",
