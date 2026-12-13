@@ -1,27 +1,27 @@
 {
- "date": "2026-12-13 15:12 UTC",
+ "date": "2026-12-13 15:20 UTC",
  "version": "V17",
- "ts": "2026-12-13T15:12:26.888031+00:00",
+ "ts": "2026-12-13T15:20:45.133805+00:00",
  "stats": {
-  "n": 726,
-  "n_avant": 418,
+  "n": 727,
+  "n_avant": 419,
   "dc": 77,
   "over": 57,
   "btts": 54,
   "score": 17,
   "1x2": 55,
-  "n_fav": 346,
+  "n_fav": 347,
   "serre": 73,
   "n_serre": 380,
   "base_dom": 46,
   "n_euro": 27,
   "dc_euro": 70,
-  "n_ctx": 268,
-  "brier_ctx": 0.615,
-  "brier_base": 0.612,
-  "n_h2h": 228,
-  "brier_h2h": 0.609,
-  "brier_noh2h": 0.608
+  "n_ctx": 269,
+  "brier_ctx": 0.617,
+  "brier_base": 0.616,
+  "n_h2h": 229,
+  "brier_h2h": 0.612,
+  "brier_noh2h": 0.612
  },
  "diag": [
   "Compétitions suivies : 91 dont 15 découvertes automatiquement",
@@ -29,12 +29,12 @@
   "Matchs ignorés car illisibles : 0",
   "Matchs sans données masqués (remplacés par d'autres) : 28",
   "Matchs africains affichés (à venir / live) : 0",
-  "Matchs ajoutés par le filet « tous les matchs ESPN » : 23",
+  "Matchs ajoutés par le filet « tous les matchs ESPN » : 22",
   "Cartes à venir affichées : 40 (jours : 2026-12-13, 2026-12-14, 2026-12-15)",
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:700~e:401879206\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 3 s"
+  "Durée du run : 7 s"
  ],
  "tickets": [
   {
@@ -56,8 +56,8 @@
        "pick": "Victoire RB Salzburg",
        "code": "H",
        "p": 75,
-       "ok": null,
-       "score": null
+       "ok": false,
+       "score": "2-2"
       },
       {
        "id": "401884702",
@@ -2744,8 +2744,8 @@
    "day": "2026-12-13",
    "kickoff": "2026-12-13T14:00Z",
    "prio": 3,
-   "live_score": "2-1",
-   "minute": "55'"
+   "live_score": "3-1",
+   "minute": "63'"
   },
   {
    "league": "Premier League",
@@ -2765,7 +2765,7 @@
    "kickoff": "2026-12-13T14:00Z",
    "prio": 3,
    "live_score": "1-0",
-   "minute": "53'"
+   "minute": "61'"
   },
   {
    "league": "Premier League",
@@ -2784,8 +2784,28 @@
    "day": "2026-12-13",
    "kickoff": "2026-12-13T14:00Z",
    "prio": 3,
-   "live_score": "1-1",
-   "minute": "53'"
+   "live_score": "1-2",
+   "minute": "61'"
+  },
+  {
+   "league": "La Liga",
+   "home": "Deportivo",
+   "away": "Athletic Club",
+   "status": "live",
+   "conf": 52,
+   "victoire": "Victoire Athletic Club",
+   "score_exact": "1-2 (10%) · 1-3 (5%)",
+   "double_chance": "X2 77%",
+   "corner": "N/D",
+   "over": "Over 2.5 51%",
+   "btts": "BTTS OUI 53%",
+   "analyse": "2026-12-13 | Buts attendus Deportivo 1.0 - Athletic Club 1.7 | 1/N/2 : 23/24/52% | base sur 13 et 13 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Deportivo : 11e/20 (16 pts en 13 m.) | repos 8 j | prochains : Mirandés (Coupe du Roi, 3 j), Real Madrid (La Liga, 7 j)  ||  Athletic Club : 5e/20 (23 pts en 13 m.) | repos 4 j | prochains : Granada (Coupe du Roi, 4 j), Real Betis (La Liga, 8 j)",
+   "day": "2026-12-13",
+   "kickoff": "2026-12-13T15:15Z",
+   "prio": 3,
+   "live_score": "0-0",
+   "minute": "4'"
   },
   {
    "league": "Serie A",
@@ -2804,8 +2824,8 @@
    "day": "2026-12-13",
    "kickoff": "2026-12-13T14:00Z",
    "prio": 3,
-   "live_score": "2-2",
-   "minute": "55'"
+   "live_score": "2-3",
+   "minute": "63'"
   },
   {
    "league": "Bundesliga",
@@ -2825,7 +2845,7 @@
    "kickoff": "2026-12-13T14:30Z",
    "prio": 3,
    "live_score": "1-2",
-   "minute": "42'"
+   "minute": "HT"
   },
   {
    "league": "Ligue 1",
@@ -2845,7 +2865,7 @@
    "kickoff": "2026-12-13T14:00Z",
    "prio": 3,
    "live_score": "0-0",
-   "minute": "54'"
+   "minute": "62'"
   },
   {
    "league": "Championship",
@@ -2865,7 +2885,27 @@
    "kickoff": "2026-12-13T14:00Z",
    "prio": 9,
    "live_score": "2-1",
-   "minute": "55'"
+   "minute": "63'"
+  },
+  {
+   "league": "La Liga 2",
+   "home": "Granada",
+   "away": "Girona",
+   "status": "live",
+   "conf": 73,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "1-0 (11%) · 0-1 (11%)",
+   "double_chance": "12 73%",
+   "corner": "N/D",
+   "over": "Under 2.5 56%",
+   "btts": "BTTS NON 50%",
+   "analyse": "2026-12-13 | Buts attendus Granada 1.2 - Girona 1.2 | 1/N/2 : 37/27/36% | base sur 15 et 14 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Granada : 3e/22 (27 pts en 15 m.) | enjeu fort (proche d'une zone cle) | repos 4 j | prochains : Athletic Club (Coupe du Roi, 4 j), Castellón (La Liga 2, 7 j)  ||  Girona : 5e/22 (26 pts en 14 m.) | repos 7 j | prochains : Alavés (Coupe du Roi, 3 j), Burgos (La Liga 2, 6 j)",
+   "day": "2026-12-13",
+   "kickoff": "2026-12-13T15:15Z",
+   "prio": 9,
+   "live_score": "0-0",
+   "minute": "5'"
   },
   {
    "league": "Serie B",
@@ -2885,7 +2925,7 @@
    "kickoff": "2026-12-13T14:00Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "54'"
+   "minute": "62'"
   },
   {
    "league": "Serie B",
@@ -2905,7 +2945,7 @@
    "kickoff": "2026-12-13T14:00Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "57'"
+   "minute": "65'"
   },
   {
    "league": "Serie B",
@@ -2925,7 +2965,7 @@
    "kickoff": "2026-12-13T14:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "54'"
+   "minute": "63'"
   },
   {
    "league": "Eredivisie",
@@ -2944,8 +2984,8 @@
    "day": "2026-12-13",
    "kickoff": "2026-12-13T13:30Z",
    "prio": 9,
-   "live_score": "4-3",
-   "minute": "81'"
+   "live_score": "6-3",
+   "minute": "90'"
   },
   {
    "league": "Eredivisie",
@@ -2965,7 +3005,7 @@
    "kickoff": "2026-12-13T13:30Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "80'"
+   "minute": "89'"
   },
   {
    "league": "Pro League",
@@ -2985,7 +3025,7 @@
    "kickoff": "2026-12-13T15:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "11'"
+   "minute": "20'"
   },
   {
    "league": "Scottish Premiership",
@@ -3004,8 +3044,8 @@
    "day": "2026-12-13",
    "kickoff": "2026-12-13T15:00Z",
    "prio": 9,
-   "live_score": "0-0",
-   "minute": "11'"
+   "live_score": "1-0",
+   "minute": "20'"
   },
   {
    "league": "Super League (GRE)",
@@ -3024,8 +3064,8 @@
    "day": "2026-12-13",
    "kickoff": "2026-12-13T15:00Z",
    "prio": 9,
-   "live_score": "0-0",
-   "minute": "12'"
+   "live_score": "1-0",
+   "minute": "20'"
   },
   {
    "league": "Bundesliga (AUT)",
@@ -3045,27 +3085,7 @@
    "kickoff": "2026-12-13T13:30Z",
    "prio": 9,
    "live_score": "1-3",
-   "minute": "85'"
-  },
-  {
-   "league": "Bundesliga (AUT)",
-   "home": "RB Salzburg",
-   "away": "Wolfsberger",
-   "status": "live",
-   "conf": 75,
-   "victoire": "Victoire RB Salzburg",
-   "score_exact": "3-1 (6%) · 4-1 (6%)",
-   "double_chance": "1X 91%",
-   "corner": "N/D",
-   "over": "Over 2.5 78%",
-   "btts": "BTTS OUI 55%",
-   "analyse": "2026-12-13 | Buts attendus RB Salzburg 3.8 - Wolfsberger 0.7 | 1/N/2 : 75/16/9% | base sur 12 et 11 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (8 confrontations) : RB Salzburg 3V · 3N · Wolfsberger 2V (scores : 1-0 x2, 1-1 x2, 0-0)  ||  RB Salzburg : 2e/12 (27 pts en 12 m.) | repos 3 j  ||  Wolfsberger : 12e/12 (4 pts en 11 m.) | repos 7 j",
-   "day": "2026-12-13",
-   "kickoff": "2026-12-13T13:30Z",
-   "prio": 9,
-   "live_score": "2-2",
-   "minute": "87'"
+   "minute": "90'+3'"
   },
   {
    "league": "Indian Super League",
@@ -3085,7 +3105,7 @@
    "kickoff": "2026-12-13T14:00Z",
    "prio": 9,
    "live_score": "2-1",
-   "minute": "52'"
+   "minute": "60'"
   },
   {
    "league": "Women's Super League (F)",
@@ -3105,7 +3125,7 @@
    "kickoff": "2026-12-13T14:00Z",
    "prio": 11,
    "live_score": "0-4",
-   "minute": "55'"
+   "minute": "63'"
   },
   {
    "league": "Women's Super League (F)",
@@ -3124,8 +3144,8 @@
    "day": "2026-12-13",
    "kickoff": "2026-12-13T14:00Z",
    "prio": 11,
-   "live_score": "1-0",
-   "minute": "56'"
+   "live_score": "1-1",
+   "minute": "64'"
   },
   {
    "league": "Liga F (F)",
@@ -3145,7 +3165,7 @@
    "kickoff": "2026-12-13T15:00Z",
    "prio": 11,
    "live_score": "0-0",
-   "minute": "13'"
+   "minute": "21'"
   },
   {
    "league": "English Women's FA Cup",
@@ -3165,7 +3185,7 @@
    "kickoff": "2026-12-13T13:30Z",
    "prio": 13,
    "live_score": "2-0",
-   "minute": "84'"
+   "minute": "90'+2'"
   },
   {
    "league": "English Women's FA Cup",
@@ -3185,7 +3205,7 @@
    "kickoff": "2026-12-13T14:00Z",
    "prio": 13,
    "live_score": "0-0",
-   "minute": "51'"
+   "minute": "59'"
   },
   {
    "league": "English Women's FA Cup",
@@ -3205,7 +3225,7 @@
    "kickoff": "2026-12-13T14:00Z",
    "prio": 13,
    "live_score": "0-3",
-   "minute": "51'"
+   "minute": "59'"
   },
   {
    "league": "English Women's FA Cup",
@@ -3225,7 +3245,7 @@
    "kickoff": "2026-12-13T14:00Z",
    "prio": 13,
    "live_score": "0-3",
-   "minute": "51'"
+   "minute": "60'"
   },
   {
    "league": "English Women's FA Cup",
@@ -3244,8 +3264,8 @@
    "day": "2026-12-13",
    "kickoff": "2026-12-13T14:00Z",
    "prio": 13,
-   "live_score": "0-5",
-   "minute": "51'"
+   "live_score": "0-7",
+   "minute": "59'"
   },
   {
    "league": "English Women's FA Cup",
@@ -3264,8 +3284,8 @@
    "day": "2026-12-13",
    "kickoff": "2026-12-13T14:00Z",
    "prio": 13,
-   "live_score": "2-0",
-   "minute": "52'"
+   "live_score": "3-0",
+   "minute": "60'"
   },
   {
    "league": "English Women's FA Cup",
@@ -3285,7 +3305,7 @@
    "kickoff": "2026-12-13T14:00Z",
    "prio": 13,
    "live_score": "2-0",
-   "minute": "48'"
+   "minute": "57'"
   },
   {
    "league": "English Women's FA Cup",
@@ -3304,8 +3324,8 @@
    "day": "2026-12-13",
    "kickoff": "2026-12-13T14:00Z",
    "prio": 13,
-   "live_score": "1-2",
-   "minute": "52'"
+   "live_score": "2-2",
+   "minute": "60'"
   },
   {
    "league": "Scottish League Cup",
@@ -3325,7 +3345,7 @@
    "kickoff": "2026-12-13T15:00Z",
    "prio": 13,
    "live_score": "0-1",
-   "minute": "10'"
+   "minute": "18'"
   },
   {
    "league": "Matchs amicaux internationaux",
@@ -3344,24 +3364,6 @@
    "day": "2026-12-13",
    "kickoff": "2026-12-13T20:30Z",
    "prio": 2
-  },
-  {
-   "league": "La Liga",
-   "home": "Deportivo",
-   "away": "Athletic Club",
-   "status": "today",
-   "conf": 52,
-   "victoire": "Victoire Athletic Club",
-   "score_exact": "1-2 (10%) · 1-3 (5%)",
-   "double_chance": "X2 77%",
-   "corner": "N/D",
-   "over": "Over 2.5 51%",
-   "btts": "BTTS OUI 53%",
-   "analyse": "2026-12-13 | Buts attendus Deportivo 1.0 - Athletic Club 1.7 | 1/N/2 : 23/24/52% | base sur 13 et 13 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Deportivo : 11e/20 (16 pts en 13 m.) | repos 8 j | prochains : Mirandés (Coupe du Roi, 3 j), Real Madrid (La Liga, 7 j)  ||  Athletic Club : 5e/20 (23 pts en 13 m.) | repos 4 j | prochains : Granada (Coupe du Roi, 4 j), Real Betis (La Liga, 8 j)",
-   "day": "2026-12-13",
-   "kickoff": "2026-12-13T15:15Z",
-   "prio": 3
   },
   {
    "league": "Ligue 1",
@@ -3542,24 +3544,6 @@
    "day": "2026-12-13",
    "kickoff": "2026-12-13T20:00Z",
    "prio": 3
-  },
-  {
-   "league": "La Liga 2",
-   "home": "Granada",
-   "away": "Girona",
-   "status": "today",
-   "conf": 73,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "1-0 (11%) · 0-1 (11%)",
-   "double_chance": "12 73%",
-   "corner": "N/D",
-   "over": "Under 2.5 56%",
-   "btts": "BTTS NON 50%",
-   "analyse": "2026-12-13 | Buts attendus Granada 1.2 - Girona 1.2 | 1/N/2 : 37/27/36% | base sur 15 et 14 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Granada : 3e/22 (27 pts en 15 m.) | enjeu fort (proche d'une zone cle) | repos 4 j | prochains : Athletic Club (Coupe du Roi, 4 j), Castellón (La Liga 2, 7 j)  ||  Girona : 5e/22 (26 pts en 14 m.) | repos 7 j | prochains : Alavés (Coupe du Roi, 3 j), Burgos (La Liga 2, 6 j)",
-   "day": "2026-12-13",
-   "kickoff": "2026-12-13T15:15Z",
-   "prio": 9
   },
   {
    "league": "Liga Portugal",
@@ -4046,6 +4030,62 @@
    "day": "2026-12-13",
    "kickoff": "2026-12-13T23:00Z",
    "prio": 10
+  },
+  {
+   "league": "Liga F (F)",
+   "home": "Tenerife (F)",
+   "away": "Eibar (F)",
+   "status": "today",
+   "conf": 56,
+   "victoire": "Victoire Tenerife (F)",
+   "score_exact": "1-0 (12%) · 2-0 (10%)",
+   "double_chance": "1X 80%",
+   "corner": "N/D",
+   "over": "Under 2.5 51%",
+   "btts": "BTTS NON 50%",
+   "analyse": "2026-12-13 | Buts attendus Tenerife (F) 1.7 - Eibar (F) 0.9 | 1/N/2 : 56/24/20% | base sur 12 et 12 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (2 confrontations) : Tenerife (F) 0V · 1N · Eibar (F) 1V (scores : 0-1, 0-0) - trop peu pour influer  ||  Tenerife (F) : repos 5 j | prochains : Alavés (F) (Liga F (F), 3 j)  ||  Eibar (F) : repos 4 j",
+   "day": "2026-12-13",
+   "kickoff": "2026-12-13T16:30Z",
+   "prio": 11
+  },
+  {
+   "league": "Liga F (F)",
+   "home": "Dux Logroño (F)",
+   "away": "Deportivo (F)",
+   "status": "today",
+   "conf": 74,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "2-1 (9%) · 1-2 (7%)",
+   "double_chance": "12 74%",
+   "corner": "N/D",
+   "over": "Under 2.5 52%",
+   "btts": "BTTS OUI 52%",
+   "analyse": "2026-12-13 | Buts attendus Dux Logroño (F) 1.4 - Deportivo (F) 1.2 | 1/N/2 : 42/26/32% | base sur 12 et 12 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (2 confrontations) : Dux Logroño (F) 0V · 1N · Deportivo (F) 1V (scores : 2-2, 0-4) - trop peu pour influer  ||  Dux Logroño (F) : repos 4 j  ||  Deportivo (F) : repos 4 j",
+   "day": "2026-12-13",
+   "kickoff": "2026-12-13T17:30Z",
+   "prio": 11
+  },
+  {
+   "league": "Bundesliga (AUT)",
+   "home": "RB Salzburg",
+   "away": "Wolfsberger",
+   "status": "finished",
+   "conf": 75,
+   "victoire": "Victoire RB Salzburg",
+   "score_exact": "3-1 (6%) · 4-1 (6%)",
+   "double_chance": "1X 91%",
+   "corner": "N/D",
+   "over": "Over 2.5 78%",
+   "btts": "BTTS OUI 55%",
+   "analyse": "Resultat 2-2 | 1X2 RATE | DC OK | O/U OK | BTTS OK | Score RATE | pronostic fige avant match",
+   "contexte": "Face-à-face (8 confrontations) : RB Salzburg 3V · 3N · Wolfsberger 2V (scores : 1-0 x2, 1-1 x2, 0-0)  ||  RB Salzburg : 2e/12 (27 pts en 12 m.) | repos 3 j  ||  Wolfsberger : 12e/12 (4 pts en 11 m.) | repos 7 j",
+   "day": "2026-12-13",
+   "kickoff": "2026-12-13T13:30Z",
+   "prio": 9,
+   "live_score": "2-2",
+   "minute": "FT"
   },
   {
    "league": "La Liga",
@@ -4823,26 +4863,6 @@
    "contexte": "Face-à-face (8 confrontations) : Municipal 5V · 1N · Deportivo Mixco 2V (scores : 0-1 x2, 2-0 x2, 3-1)  ||  Municipal : repos 3 j  ||  Deportivo Mixco : repos 3 j",
    "day": "2026-12-13",
    "kickoff": "2026-12-13T00:00Z",
-   "prio": 9,
-   "live_score": "2-0",
-   "minute": "FT"
-  },
-  {
-   "league": "MLS",
-   "home": "New England Revolution",
-   "away": "Charlotte FC",
-   "status": "finished",
-   "conf": 83,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "2-1 (10%) · 1-2 (8%)",
-   "double_chance": "12 83%",
-   "corner": "N/D",
-   "over": "Over 2.5 63%",
-   "btts": "BTTS OUI 61%",
-   "analyse": "Resultat 2-0 | 1X2 OK | DC OK | O/U RATE | BTTS RATE | Score RATE | pronostic fige avant match",
-   "contexte": "Face-à-face (8 confrontations) : New England Revolution 5V · 0N · Charlotte FC 3V (scores : 1-0 x4, 2-1, 0-4)  ||  New England Revolution : repos 7 j  ||  Charlotte FC : repos 6 j",
-   "day": "2026-12-12",
-   "kickoff": "2026-12-12T23:30Z",
    "prio": 9,
    "live_score": "2-0",
    "minute": "FT"
