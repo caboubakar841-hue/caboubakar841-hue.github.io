@@ -1,10 +1,10 @@
 {
- "date": "2026-12-13 21:38 UTC",
+ "date": "2026-12-13 21:46 UTC",
  "version": "V17",
- "ts": "2026-12-13T21:38:07.034355+00:00",
+ "ts": "2026-12-13T21:46:25.371765+00:00",
  "stats": {
-  "n": 778,
-  "n_avant": 466,
+  "n": 780,
+  "n_avant": 468,
   "dc": 77,
   "over": 58,
   "btts": 54,
@@ -12,20 +12,20 @@
   "1x2": 56,
   "n_fav": 377,
   "serre": 73,
-  "n_serre": 401,
+  "n_serre": 403,
   "base_dom": 46,
   "n_euro": 27,
   "dc_euro": 70,
-  "n_ctx": 305,
+  "n_ctx": 307,
   "brier_ctx": 0.609,
-  "brier_base": 0.606,
-  "n_h2h": 259,
-  "brier_h2h": 0.603,
-  "brier_noh2h": 0.602
+  "brier_base": 0.607,
+  "n_h2h": 261,
+  "brier_h2h": 0.604,
+  "brier_noh2h": 0.604
  },
  "diag": [
   "Compétitions suivies : 92 dont 16 découvertes automatiquement",
-  "Matchs trouvés aujourd'hui par compétition : bol.1 2, ecu.1 2, esp.1 1, esp.2 1, ita.1 1, fra.1 1, por.1 1, col.1 1, per.1 1, fifa.friendly 1, arg.2 1, hon.1 1",
+  "Matchs trouvés aujourd'hui par compétition : bol.1 2, ecu.1 2, esp.1 1, esp.2 1, por.1 1, col.1 1, per.1 1, fifa.friendly 1, arg.2 1, hon.1 1, arg.3 1",
   "Matchs ignorés car illisibles : 0",
   "Matchs sans données masqués (remplacés par d'autres) : 26",
   "Matchs africains affichés (à venir / live) : 0",
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:700~e:401879206\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 6 s"
+  "Durée du run : 8 s"
  ],
  "tickets": [
   {
@@ -111,8 +111,8 @@
        "pick": "Over 1.5 buts",
        "code": "O15",
        "p": 72,
-       "ok": null,
-       "score": null
+       "ok": true,
+       "score": "1-1"
       },
       {
        "id": "401876369",
@@ -2745,7 +2745,7 @@
    "kickoff": "2026-12-13T20:30Z",
    "prio": 2,
    "live_score": "1-0",
-   "minute": "HT"
+   "minute": "48'"
   },
   {
    "league": "La Liga",
@@ -2764,48 +2764,8 @@
    "day": "2026-12-13",
    "kickoff": "2026-12-13T20:00Z",
    "prio": 3,
-   "live_score": "3-0",
-   "minute": "77'"
-  },
-  {
-   "league": "Serie A",
-   "home": "Napoli",
-   "away": "AC Milan",
-   "status": "live",
-   "conf": 77,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "2-1 (9%) · 1-2 (8%)",
-   "double_chance": "12 77%",
-   "corner": "N/D",
-   "over": "Under 2.5 52%",
-   "btts": "BTTS OUI 51%",
-   "analyse": "2026-12-13 | Buts attendus Napoli 1.2 - AC Milan 1.3 | 1/N/2 : 38/23/39% | base sur 13 et 12 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (8 confrontations) : Napoli 4V · 1N · AC Milan 3V (scores : 2-1 x2, 0-4, 2-2)  ||  Napoli : 10e/20 (16 pts en 13 m.) | repos 5 j | prochains : Fiorentina (Coupe d'Italie, 3 j), Atalanta (Serie A, 7 j)  ||  AC Milan : 5e/20 (27 pts en 12 m.) | repos 3 j | prochains : Como (Serie A, 6 j)",
-   "day": "2026-12-13",
-   "kickoff": "2026-12-13T19:45Z",
-   "prio": 3,
-   "live_score": "1-1",
-   "minute": "90'+4'"
-  },
-  {
-   "league": "Ligue 1",
-   "home": "Lyon",
-   "away": "Marseille",
-   "status": "live",
-   "conf": 82,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "1-2 (10%) · 2-1 (8%)",
-   "double_chance": "12 82%",
-   "corner": "N/D",
-   "over": "Over 2.5 56%",
-   "btts": "BTTS OUI 55%",
-   "analyse": "2026-12-13 | Buts attendus Lyon 1.6 - Marseille 1.3 | 1/N/2 : 39/18/43% | base sur 11 et 12 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (8 confrontations) : Lyon 2V · 0N · Marseille 6V (scores : 2-3 x3, 1-0 x2, 0-1)  ||  Lyon : 8e/18 (19 pts en 11 m.) | repos 3 j | prochains : AS Nancy Lorraine (Coupe de France, 7 j)  ||  Marseille : 4e/18 (21 pts en 12 m.) | repos 3 j | prochains : Castanet (Coupe de France, 7 j)",
-   "day": "2026-12-13",
-   "kickoff": "2026-12-13T19:45Z",
-   "prio": 3,
-   "live_score": "1-2",
-   "minute": "90'+2'"
+   "live_score": "4-0",
+   "minute": "86'"
   },
   {
    "league": "La Liga 2",
@@ -2825,7 +2785,7 @@
    "kickoff": "2026-12-13T20:00Z",
    "prio": 9,
    "live_score": "2-1",
-   "minute": "78'"
+   "minute": "86'"
   },
   {
    "league": "Liga Portugal",
@@ -2844,8 +2804,8 @@
    "day": "2026-12-13",
    "kickoff": "2026-12-13T20:30Z",
    "prio": 9,
-   "live_score": "1-1",
-   "minute": "47'"
+   "live_score": "2-1",
+   "minute": "55'"
   },
   {
    "league": "Honduran Liga Nacional",
@@ -2864,8 +2824,8 @@
    "day": "2026-12-13",
    "kickoff": "2026-12-13T21:00Z",
    "prio": 9,
-   "live_score": "0-1",
-   "minute": "37'"
+   "live_score": "1-1",
+   "minute": "45'"
   },
   {
    "league": "Argentine Primera B",
@@ -2885,7 +2845,7 @@
    "kickoff": "2026-12-13T20:00Z",
    "prio": 11,
    "live_score": "0-1",
-   "minute": "73'"
+   "minute": "81'"
   },
   {
    "league": "Liga Bolivie",
@@ -2905,7 +2865,7 @@
    "kickoff": "2026-12-13T20:00Z",
    "prio": 12,
    "live_score": "1-3",
-   "minute": "76'"
+   "minute": "85'"
   },
   {
    "league": "Liga Bolivie",
@@ -2924,8 +2884,8 @@
    "day": "2026-12-13",
    "kickoff": "2026-12-13T20:00Z",
    "prio": 12,
-   "live_score": "0-1",
-   "minute": "78'"
+   "live_score": "1-1",
+   "minute": "87'"
   },
   {
    "league": "Liga Equateur",
@@ -2945,7 +2905,7 @@
    "kickoff": "2026-12-13T21:30Z",
    "prio": 12,
    "live_score": "0-0",
-   "minute": "7'"
+   "minute": "15'"
   },
   {
    "league": "Liga Equateur",
@@ -2964,8 +2924,8 @@
    "day": "2026-12-13",
    "kickoff": "2026-12-13T21:30Z",
    "prio": 12,
-   "live_score": "0-0",
-   "minute": "8'"
+   "live_score": "0-1",
+   "minute": "16'"
   },
   {
    "league": "Copa Chile",
@@ -2985,7 +2945,7 @@
    "kickoff": "2026-12-13T21:00Z",
    "prio": 13,
    "live_score": "0-1",
-   "minute": "39'"
+   "minute": "45'+2'"
   },
   {
    "league": "Argentine Nacional B",
@@ -3054,7 +3014,7 @@
    "over": "Over 2.5 60%",
    "btts": "BTTS OUI 60%",
    "analyse": "2026-12-14 | Buts attendus Atalanta 1.7 - Genoa 1.4 | 1/N/2 : 54/22/24% | base sur 13 et 13 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (6 confrontations) : Atalanta 5V · 1N · Genoa 0V (scores : 2-0, 4-1, 5-1)  ||  Atalanta : 12e/20 (16 pts en 13 m.) | repos 4 j | match europeen proche : rotation possible | prochains : Mjällby AIF (Conference League, 3 j), Napoli (Serie A, 6 j)  ||  Genoa : 9e/20 (17 pts en 13 m.) | repos 8 j | prochains : Udinese (Serie A, 6 j)",
+   "contexte": "Face-à-face (6 confrontations) : Atalanta 5V · 1N · Genoa 0V (scores : 2-0, 4-1, 5-1)  ||  Atalanta : 12e/20 (16 pts en 13 m.) | repos 4 j | match europeen proche : rotation possible | prochains : Mjällby AIF (Conference League, 3 j), Napoli (Serie A, 6 j)  ||  Genoa : 10e/20 (17 pts en 13 m.) | repos 8 j | prochains : Udinese (Serie A, 6 j)",
    "day": "2026-12-14",
    "kickoff": "2026-12-14T17:30Z",
    "prio": 3
@@ -3598,6 +3558,46 @@
    "day": "2026-12-15",
    "kickoff": "2026-12-15T17:30Z",
    "prio": 13
+  },
+  {
+   "league": "Serie A",
+   "home": "Napoli",
+   "away": "AC Milan",
+   "status": "finished",
+   "conf": 77,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "2-1 (9%) · 1-2 (8%)",
+   "double_chance": "12 77%",
+   "corner": "N/D",
+   "over": "Under 2.5 52%",
+   "btts": "BTTS OUI 51%",
+   "analyse": "Resultat 1-1 | 1X2 RATE | DC RATE | O/U OK | BTTS OK | Score RATE | pronostic fige avant match",
+   "contexte": "Face-à-face (8 confrontations) : Napoli 4V · 1N · AC Milan 3V (scores : 2-1 x2, 0-4, 2-2)  ||  Napoli : 10e/20 (16 pts en 13 m.) | repos 5 j | prochains : Fiorentina (Coupe d'Italie, 3 j), Atalanta (Serie A, 7 j)  ||  AC Milan : 5e/20 (27 pts en 12 m.) | repos 3 j | prochains : Como (Serie A, 6 j)",
+   "day": "2026-12-13",
+   "kickoff": "2026-12-13T19:45Z",
+   "prio": 3,
+   "live_score": "1-1",
+   "minute": "FT"
+  },
+  {
+   "league": "Ligue 1",
+   "home": "Lyon",
+   "away": "Marseille",
+   "status": "finished",
+   "conf": 82,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "1-2 (10%) · 2-1 (8%)",
+   "double_chance": "12 82%",
+   "corner": "N/D",
+   "over": "Over 2.5 56%",
+   "btts": "BTTS OUI 55%",
+   "analyse": "Resultat 1-2 | 1X2 OK | DC OK | O/U OK | BTTS OK | Score OK | pronostic fige avant match",
+   "contexte": "Face-à-face (8 confrontations) : Lyon 2V · 0N · Marseille 6V (scores : 2-3 x3, 1-0 x2, 0-1)  ||  Lyon : 8e/18 (19 pts en 11 m.) | repos 3 j | prochains : AS Nancy Lorraine (Coupe de France, 7 j)  ||  Marseille : 4e/18 (21 pts en 12 m.) | repos 3 j | prochains : Castanet (Coupe de France, 7 j)",
+   "day": "2026-12-13",
+   "kickoff": "2026-12-13T19:45Z",
+   "prio": 3,
+   "live_score": "1-2",
+   "minute": "FT"
   },
   {
    "league": "Premier League",
@@ -4357,46 +4357,6 @@
    "kickoff": "2026-12-13T15:00Z",
    "prio": 9,
    "live_score": "1-2",
-   "minute": "FT"
-  },
-  {
-   "league": "Liga F (F)",
-   "home": "Espanyol (F)",
-   "away": "Sevilla (F)",
-   "status": "finished",
-   "conf": 72,
-   "victoire": "Serré : Nul ou Espanyol (F)",
-   "score_exact": "1-1 (14%) · 1-0 (10%)",
-   "double_chance": "1X 72%",
-   "corner": "N/D",
-   "over": "Under 2.5 55%",
-   "btts": "BTTS OUI 51%",
-   "analyse": "Resultat 2-0 | 1X2 OK | DC OK | O/U OK | BTTS RATE | Score RATE | pronostic fige avant match",
-   "contexte": "Face-à-face (4 confrontations) : Espanyol (F) 0V · 2N · Sevilla (F) 2V (scores : 0-1 x2, 0-0 x2)  ||  Espanyol (F) : repos 5 j  ||  Sevilla (F) : repos 4 j",
-   "day": "2026-12-13",
-   "kickoff": "2026-12-13T15:00Z",
-   "prio": 11,
-   "live_score": "2-0",
-   "minute": "FT"
-  },
-  {
-   "league": "Scottish League Cup",
-   "home": "Hibernian",
-   "away": "Rangers",
-   "status": "finished",
-   "conf": 60,
-   "victoire": "Victoire Rangers",
-   "score_exact": "0-3 (7%) · 0-4 (3%)",
-   "double_chance": "X2 83%",
-   "corner": "N/D",
-   "over": "Over 2.5 51%",
-   "btts": "BTTS NON 51%",
-   "analyse": "Resultat 1-3 | 1X2 OK | DC OK | O/U OK | BTTS RATE | Score RATE | pronostic fige avant match",
-   "contexte": "Hibernian : 9e/12 (14 pts en 15 m.) | enjeu fort (proche d'une zone cle) | repos 6 j | prochains : St Johnstone (Scottish Premiership, 6 j), Heart of Midlothian (Scottish Premiership, 14 j)  ||  Rangers : 1e/12 (41 pts en 15 m.) | repos 6 j | prochains : Heart of Midlothian (Scottish Premiership, 7 j), Kilmarnock (Scottish Premiership, 13 j)",
-   "day": "2026-12-13",
-   "kickoff": "2026-12-13T15:00Z",
-   "prio": 13,
-   "live_score": "1-3",
    "minute": "FT"
   }
  ]
