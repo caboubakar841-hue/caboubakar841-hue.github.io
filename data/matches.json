@@ -1,7 +1,7 @@
 {
- "date": "2026-12-13 14:30 UTC",
+ "date": "2026-12-13 14:39 UTC",
  "version": "V17",
- "ts": "2026-12-13T14:30:42.537037+00:00",
+ "ts": "2026-12-13T14:39:08.117648+00:00",
  "stats": {
   "n": 718,
   "n_avant": 413,
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:700~e:401879206\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 6 s"
+  "Durée du run : 3 s"
  ],
  "tickets": [
   {
@@ -2744,8 +2744,8 @@
    "day": "2026-12-13",
    "kickoff": "2026-12-13T14:00Z",
    "prio": 3,
-   "live_score": "1-0",
-   "minute": "31'"
+   "live_score": "1-1",
+   "minute": "39'"
   },
   {
    "league": "Premier League",
@@ -2765,7 +2765,7 @@
    "kickoff": "2026-12-13T14:00Z",
    "prio": 3,
    "live_score": "1-0",
-   "minute": "31'"
+   "minute": "39'"
   },
   {
    "league": "Premier League",
@@ -2785,7 +2785,7 @@
    "kickoff": "2026-12-13T14:00Z",
    "prio": 3,
    "live_score": "1-0",
-   "minute": "31'"
+   "minute": "39'"
   },
   {
    "league": "La Liga",
@@ -2805,7 +2805,7 @@
    "kickoff": "2026-12-13T13:00Z",
    "prio": 3,
    "live_score": "2-2",
-   "minute": "68'"
+   "minute": "77'"
   },
   {
    "league": "Serie A",
@@ -2825,7 +2825,27 @@
    "kickoff": "2026-12-13T14:00Z",
    "prio": 3,
    "live_score": "1-2",
-   "minute": "31'"
+   "minute": "39'"
+  },
+  {
+   "league": "Bundesliga",
+   "home": "Mainz",
+   "away": "SC Freiburg",
+   "status": "live",
+   "conf": 70,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "1-2 (9%) · 2-1 (6%)",
+   "double_chance": "12 70%",
+   "corner": "N/D",
+   "over": "Over 2.5 65%",
+   "btts": "BTTS OUI 70%",
+   "analyse": "2026-12-13 | Buts attendus Mainz 1.9 - SC Freiburg 1.6 | 1/N/2 : 31/30/39% | base sur 11 et 12 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (8 confrontations) : Mainz 0V · 4N · SC Freiburg 4V (scores : 1-1 x2, 0-1 x2, 1-2)  ||  Mainz : 12e/18 (15 pts en 11 m.) | repos 8 j | prochains : FC Cologne (Bundesliga, 6 j)  ||  SC Freiburg : 3e/18 (24 pts en 12 m.) | repos 3 j | match europeen proche : rotation possible | prochains : Kauno Zalgiris (Conference League, 4 j), VfB Stuttgart (Bundesliga, 7 j)",
+   "day": "2026-12-13",
+   "kickoff": "2026-12-13T14:30Z",
+   "prio": 3,
+   "live_score": "1-1",
+   "minute": "9'"
   },
   {
    "league": "Ligue 1",
@@ -2845,7 +2865,7 @@
    "kickoff": "2026-12-13T14:00Z",
    "prio": 3,
    "live_score": "0-0",
-   "minute": "31'"
+   "minute": "39'"
   },
   {
    "league": "Championship",
@@ -2864,8 +2884,8 @@
    "day": "2026-12-13",
    "kickoff": "2026-12-13T14:00Z",
    "prio": 9,
-   "live_score": "1-1",
-   "minute": "30'"
+   "live_score": "2-1",
+   "minute": "38'"
   },
   {
    "league": "La Liga 2",
@@ -2885,7 +2905,7 @@
    "kickoff": "2026-12-13T13:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "70'"
+   "minute": "78'"
   },
   {
    "league": "Serie B",
@@ -2905,7 +2925,7 @@
    "kickoff": "2026-12-13T14:00Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "29'"
+   "minute": "38'"
   },
   {
    "league": "Serie B",
@@ -2925,7 +2945,7 @@
    "kickoff": "2026-12-13T14:00Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "30'"
+   "minute": "38'"
   },
   {
    "league": "Serie B",
@@ -2945,7 +2965,7 @@
    "kickoff": "2026-12-13T14:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "30'"
+   "minute": "38'"
   },
   {
    "league": "Eredivisie",
@@ -2965,7 +2985,7 @@
    "kickoff": "2026-12-13T13:30Z",
    "prio": 9,
    "live_score": "3-2",
-   "minute": "HT"
+   "minute": "48'"
   },
   {
    "league": "Eredivisie",
@@ -2985,7 +3005,7 @@
    "kickoff": "2026-12-13T13:30Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "HT"
+   "minute": "48'"
   },
   {
    "league": "Super Lig",
@@ -3005,7 +3025,7 @@
    "kickoff": "2026-12-13T13:00Z",
    "prio": 9,
    "live_score": "2-0",
-   "minute": "72'"
+   "minute": "81'"
   },
   {
    "league": "Super Lig",
@@ -3025,7 +3045,7 @@
    "kickoff": "2026-12-13T13:00Z",
    "prio": 9,
    "live_score": "2-1",
-   "minute": "67'"
+   "minute": "76'"
   },
   {
    "league": "Bundesliga (AUT)",
@@ -3045,7 +3065,7 @@
    "kickoff": "2026-12-13T13:30Z",
    "prio": 9,
    "live_score": "1-1",
-   "minute": "HT"
+   "minute": "52'"
   },
   {
    "league": "Bundesliga (AUT)",
@@ -3065,7 +3085,7 @@
    "kickoff": "2026-12-13T13:30Z",
    "prio": 9,
    "live_score": "1-2",
-   "minute": "HT"
+   "minute": "53'"
   },
   {
    "league": "Indian Super League",
@@ -3084,8 +3104,8 @@
    "day": "2026-12-13",
    "kickoff": "2026-12-13T14:00Z",
    "prio": 9,
-   "live_score": "1-0",
-   "minute": "30'"
+   "live_score": "1-1",
+   "minute": "39'"
   },
   {
    "league": "Indian Football League",
@@ -3105,7 +3125,7 @@
    "kickoff": "2026-12-13T13:00Z",
    "prio": 10,
    "live_score": "2-0",
-   "minute": "71'"
+   "minute": "79'"
   },
   {
    "league": "Women's Super League (F)",
@@ -3124,8 +3144,8 @@
    "day": "2026-12-13",
    "kickoff": "2026-12-13T14:00Z",
    "prio": 11,
-   "live_score": "0-1",
-   "minute": "31'"
+   "live_score": "0-2",
+   "minute": "39'"
   },
   {
    "league": "Women's Super League (F)",
@@ -3145,7 +3165,7 @@
    "kickoff": "2026-12-13T14:00Z",
    "prio": 11,
    "live_score": "1-0",
-   "minute": "31'"
+   "minute": "39'"
   },
   {
    "league": "English Women's FA Cup",
@@ -3164,8 +3184,8 @@
    "day": "2026-12-13",
    "kickoff": "2026-12-13T13:00Z",
    "prio": 13,
-   "live_score": "2-0",
-   "minute": "70'"
+   "live_score": "4-0",
+   "minute": "78'"
   },
   {
    "league": "English Women's FA Cup",
@@ -3185,7 +3205,7 @@
    "kickoff": "2026-12-13T13:00Z",
    "prio": 13,
    "live_score": "2-1",
-   "minute": "70'"
+   "minute": "79'"
   },
   {
    "league": "English Women's FA Cup",
@@ -3205,7 +3225,7 @@
    "kickoff": "2026-12-13T13:00Z",
    "prio": 13,
    "live_score": "2-0",
-   "minute": "72'"
+   "minute": "81'"
   },
   {
    "league": "English Women's FA Cup",
@@ -3225,7 +3245,7 @@
    "kickoff": "2026-12-13T13:00Z",
    "prio": 13,
    "live_score": "0-1",
-   "minute": "74'"
+   "minute": "83'"
   },
   {
    "league": "English Women's FA Cup",
@@ -3244,8 +3264,8 @@
    "day": "2026-12-13",
    "kickoff": "2026-12-13T13:30Z",
    "prio": 13,
-   "live_score": "0-0",
-   "minute": "HT"
+   "live_score": "1-0",
+   "minute": "50'"
   },
   {
    "league": "English Women's FA Cup",
@@ -3265,7 +3285,7 @@
    "kickoff": "2026-12-13T14:00Z",
    "prio": 13,
    "live_score": "0-0",
-   "minute": "29'"
+   "minute": "37'"
   },
   {
    "league": "English Women's FA Cup",
@@ -3284,8 +3304,8 @@
    "day": "2026-12-13",
    "kickoff": "2026-12-13T14:00Z",
    "prio": 13,
-   "live_score": "0-1",
-   "minute": "30'"
+   "live_score": "0-2",
+   "minute": "39'"
   },
   {
    "league": "English Women's FA Cup",
@@ -3305,7 +3325,7 @@
    "kickoff": "2026-12-13T14:00Z",
    "prio": 13,
    "live_score": "0-1",
-   "minute": "28'"
+   "minute": "37'"
   },
   {
    "league": "English Women's FA Cup",
@@ -3324,8 +3344,8 @@
    "day": "2026-12-13",
    "kickoff": "2026-12-13T14:00Z",
    "prio": 13,
-   "live_score": "0-3",
-   "minute": "30'"
+   "live_score": "0-4",
+   "minute": "39'"
   },
   {
    "league": "English Women's FA Cup",
@@ -3344,8 +3364,8 @@
    "day": "2026-12-13",
    "kickoff": "2026-12-13T14:00Z",
    "prio": 13,
-   "live_score": "0-0",
-   "minute": "29'"
+   "live_score": "1-0",
+   "minute": "39'"
   },
   {
    "league": "English Women's FA Cup",
@@ -3364,8 +3384,8 @@
    "day": "2026-12-13",
    "kickoff": "2026-12-13T14:00Z",
    "prio": 13,
-   "live_score": "0-0",
-   "minute": "28'"
+   "live_score": "2-0",
+   "minute": "37'"
   },
   {
    "league": "English Women's FA Cup",
@@ -3384,8 +3404,8 @@
    "day": "2026-12-13",
    "kickoff": "2026-12-13T14:00Z",
    "prio": 13,
-   "live_score": "0-2",
-   "minute": "28'"
+   "live_score": "1-2",
+   "minute": "37'"
   },
   {
    "league": "Matchs amicaux internationaux",
@@ -3404,24 +3424,6 @@
    "day": "2026-12-13",
    "kickoff": "2026-12-13T20:30Z",
    "prio": 2
-  },
-  {
-   "league": "Bundesliga",
-   "home": "Mainz",
-   "away": "SC Freiburg",
-   "status": "today",
-   "conf": 70,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "1-2 (9%) · 2-1 (6%)",
-   "double_chance": "12 70%",
-   "corner": "N/D",
-   "over": "Over 2.5 65%",
-   "btts": "BTTS OUI 70%",
-   "analyse": "2026-12-13 | Buts attendus Mainz 1.9 - SC Freiburg 1.6 | 1/N/2 : 31/30/39% | base sur 11 et 12 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (8 confrontations) : Mainz 0V · 4N · SC Freiburg 4V (scores : 1-1 x2, 0-1 x2, 1-2)  ||  Mainz : 12e/18 (15 pts en 11 m.) | repos 8 j | prochains : FC Cologne (Bundesliga, 6 j)  ||  SC Freiburg : 3e/18 (24 pts en 12 m.) | repos 3 j | match europeen proche : rotation possible | prochains : Kauno Zalgiris (Conference League, 4 j), VfB Stuttgart (Bundesliga, 7 j)",
-   "day": "2026-12-13",
-   "kickoff": "2026-12-13T14:30Z",
-   "prio": 3
   },
   {
    "league": "La Liga",
@@ -4103,6 +4105,24 @@
    "btts": "BTTS OUI 82%",
    "analyse": "2026-12-13 | Buts attendus Sandefjord 4.0 - Vålerenga 1.7 | 1/N/2 : 64/8/27% | base sur 2 et 2 matchs joues | modele Poisson, aucun aleatoire",
    "contexte": "⚠️ Peu ou pas de données pour : Sandefjord, Vålerenga (estimation neutre, très incertaine). Face-à-face (7 confrontations) : Sandefjord 2V · 0N · Vålerenga 5V (scores : 1-2 x2, 1-3, 0-4)  ||  Sandefjord : repos 7 j  ||  Vålerenga : repos 8 j",
+   "day": "2026-12-13",
+   "kickoff": "2026-12-13T16:00Z",
+   "prio": 9
+  },
+  {
+   "league": "Norwegian Eliteserien",
+   "home": "SK Brann",
+   "away": "Aalesund",
+   "status": "today",
+   "conf": 72,
+   "victoire": "Victoire SK Brann",
+   "score_exact": "3-1 (7%) · 2-1 (6%)",
+   "double_chance": "12 88%",
+   "corner": "N/D",
+   "over": "Over 2.5 88%",
+   "btts": "BTTS OUI 76%",
+   "analyse": "2026-12-13 | Buts attendus SK Brann 3.4 - Aalesund 1.6 | 1/N/2 : 72/12/16% | base sur 2 et 2 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "⚠️ Peu ou pas de données pour : SK Brann, Aalesund (estimation neutre, très incertaine). Face-à-face (3 confrontations) : SK Brann 2V · 0N · Aalesund 1V (scores : 3-1, 5-1, 1-2)  ||  SK Brann : repos 3 j | match europeen proche : rotation possible | prochains : KAA Gent (Conference League, 4 j)  ||  Aalesund : repos 8 j",
    "day": "2026-12-13",
    "kickoff": "2026-12-13T16:00Z",
    "prio": 9
