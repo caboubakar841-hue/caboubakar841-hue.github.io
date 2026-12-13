@@ -1,27 +1,27 @@
 {
- "date": "2026-12-13 01:34 UTC",
+ "date": "2026-12-13 01:42 UTC",
  "version": "V17",
- "ts": "2026-12-13T01:34:13.720763+00:00",
+ "ts": "2026-12-13T01:42:32.587115+00:00",
  "stats": {
-  "n": 689,
-  "n_avant": 385,
-  "dc": 76,
+  "n": 690,
+  "n_avant": 386,
+  "dc": 77,
   "over": 57,
   "btts": 54,
   "score": 17,
   "1x2": 56,
   "n_fav": 327,
   "serre": 73,
-  "n_serre": 362,
+  "n_serre": 363,
   "base_dom": 46,
   "n_euro": 27,
   "dc_euro": 70,
-  "n_ctx": 248,
+  "n_ctx": 249,
   "brier_ctx": 0.621,
-  "brier_base": 0.619,
-  "n_h2h": 210,
-  "brier_h2h": 0.613,
-  "brier_noh2h": 0.611
+  "brier_base": 0.618,
+  "n_h2h": 211,
+  "brier_h2h": 0.612,
+  "brier_noh2h": 0.61
  },
  "diag": [
   "Compétitions suivies : 91 dont 15 découvertes automatiquement",
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:700~e:401879206\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 4 s"
+  "Durée du run : 5 s"
  ],
  "tickets": [
   {
@@ -2728,26 +2728,6 @@
  ],
  "matches": [
   {
-   "league": "MLS",
-   "home": "New England Revolution",
-   "away": "Charlotte FC",
-   "status": "live",
-   "conf": 83,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "2-1 (10%) · 1-2 (8%)",
-   "double_chance": "12 83%",
-   "corner": "N/D",
-   "over": "Over 2.5 63%",
-   "btts": "BTTS OUI 61%",
-   "analyse": "2026-12-12 | Buts attendus New England Revolution 1.7 - Charlotte FC 1.4 | 1/N/2 : 49/17/34% | base sur 17 et 16 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (8 confrontations) : New England Revolution 5V · 0N · Charlotte FC 3V (scores : 1-0 x4, 2-1, 0-4)  ||  New England Revolution : repos 7 j  ||  Charlotte FC : repos 6 j",
-   "day": "2026-12-12",
-   "kickoff": "2026-12-12T23:30Z",
-   "prio": 9,
-   "live_score": "2-0",
-   "minute": "90'+1'"
-  },
-  {
    "league": "Salvadoran Primera Division",
    "home": "Luis Ángel Firpo",
    "away": "Internacional Santa Tecla",
@@ -2765,7 +2745,7 @@
    "kickoff": "2026-12-13T00:00Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "69'"
+   "minute": "78'"
   },
   {
    "league": "Guatemalan Liga Nacional",
@@ -2785,7 +2765,7 @@
    "kickoff": "2026-12-13T00:00Z",
    "prio": 9,
    "live_score": "2-0",
-   "minute": "68'"
+   "minute": "76'"
   },
   {
    "league": "Honduran Liga Nacional",
@@ -2805,7 +2785,7 @@
    "kickoff": "2026-12-13T01:00Z",
    "prio": 9,
    "live_score": "0-1",
-   "minute": "34'"
+   "minute": "42'"
   },
   {
    "league": "Mexican Liga BBVA MX Femenil",
@@ -2825,7 +2805,7 @@
    "kickoff": "2026-12-13T01:00Z",
    "prio": 13,
    "live_score": "0-0",
-   "minute": "31'"
+   "minute": "39'"
   },
   {
    "league": "Matchs amicaux internationaux",
@@ -3546,6 +3526,26 @@
    "day": "2026-12-13",
    "kickoff": "2026-12-13T15:00Z",
    "prio": 9
+  },
+  {
+   "league": "MLS",
+   "home": "New England Revolution",
+   "away": "Charlotte FC",
+   "status": "finished",
+   "conf": 83,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "2-1 (10%) · 1-2 (8%)",
+   "double_chance": "12 83%",
+   "corner": "N/D",
+   "over": "Over 2.5 63%",
+   "btts": "BTTS OUI 61%",
+   "analyse": "Resultat 2-0 | 1X2 OK | DC OK | O/U RATE | BTTS RATE | Score RATE | pronostic fige avant match",
+   "contexte": "Face-à-face (8 confrontations) : New England Revolution 5V · 0N · Charlotte FC 3V (scores : 1-0 x4, 2-1, 0-4)  ||  New England Revolution : repos 7 j  ||  Charlotte FC : repos 6 j",
+   "day": "2026-12-12",
+   "kickoff": "2026-12-12T23:30Z",
+   "prio": 9,
+   "live_score": "2-0",
+   "minute": "FT"
   },
   {
    "league": "Liga Argentina",
@@ -4325,26 +4325,6 @@
    "kickoff": "2026-12-12T16:15Z",
    "prio": 9,
    "live_score": "0-1",
-   "minute": "FT"
-  },
-  {
-   "league": "Ligue 1",
-   "home": "Paris Saint-Germain",
-   "away": "Paris FC",
-   "status": "finished",
-   "conf": 52,
-   "victoire": "Victoire Paris Saint-Germain",
-   "score_exact": "1-0 (12%) · 2-0 (10%)",
-   "double_chance": "1X 77%",
-   "corner": "N/D",
-   "over": "Under 2.5 52%",
-   "btts": "BTTS NON 50%",
-   "analyse": "Resultat 2-0 | 1X2 OK | DC OK | O/U OK | BTTS OK | Score OK | pronostic fige avant match",
-   "contexte": "Face-à-face (2 confrontations) : Paris Saint-Germain 1V · 0N · Paris FC 1V (scores : 2-1, 1-2) - trop peu pour influer  ||  Paris Saint-Germain : 1e/18 (30 pts en 11 m.) | repos 4 j | prochains : Saint-Pierre Milizac (Coupe de France, 7 j)  ||  Paris FC : 2e/18 (23 pts en 12 m.) | repos 7 j | prochains : Sochaux (Coupe de France, 8 j)",
-   "day": "2026-12-12",
-   "kickoff": "2026-12-12T16:15Z",
-   "prio": 3,
-   "live_score": "2-0",
    "minute": "FT"
   }
  ]
