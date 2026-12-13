@@ -1,7 +1,7 @@
 {
- "date": "2026-12-13 19:40 UTC",
+ "date": "2026-12-13 19:48 UTC",
  "version": "V17",
- "ts": "2026-12-13T19:40:02.468411+00:00",
+ "ts": "2026-12-13T19:48:26.209129+00:00",
  "stats": {
   "n": 771,
   "n_avant": 459,
@@ -2745,7 +2745,27 @@
    "kickoff": "2026-12-13T19:00Z",
    "prio": 3,
    "live_score": "1-0",
-   "minute": "40'"
+   "minute": "HT"
+  },
+  {
+   "league": "Serie A",
+   "home": "Napoli",
+   "away": "AC Milan",
+   "status": "live",
+   "conf": 77,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "2-1 (9%) · 1-2 (8%)",
+   "double_chance": "12 77%",
+   "corner": "N/D",
+   "over": "Under 2.5 52%",
+   "btts": "BTTS OUI 51%",
+   "analyse": "2026-12-13 | Buts attendus Napoli 1.2 - AC Milan 1.3 | 1/N/2 : 38/23/39% | base sur 13 et 12 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (8 confrontations) : Napoli 4V · 1N · AC Milan 3V (scores : 2-1 x2, 0-4, 2-2)  ||  Napoli : 10e/20 (16 pts en 13 m.) | repos 5 j | prochains : Fiorentina (Coupe d'Italie, 3 j), Atalanta (Serie A, 7 j)  ||  AC Milan : 5e/20 (27 pts en 12 m.) | repos 3 j | prochains : Como (Serie A, 6 j)",
+   "day": "2026-12-13",
+   "kickoff": "2026-12-13T19:45Z",
+   "prio": 3,
+   "live_score": "0-0",
+   "minute": "2'"
   },
   {
    "league": "Bundesliga",
@@ -2764,8 +2784,28 @@
    "day": "2026-12-13",
    "kickoff": "2026-12-13T18:30Z",
    "prio": 3,
-   "live_score": "0-1",
-   "minute": "48'"
+   "live_score": "0-2",
+   "minute": "57'"
+  },
+  {
+   "league": "Ligue 1",
+   "home": "Lyon",
+   "away": "Marseille",
+   "status": "live",
+   "conf": 82,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "1-2 (10%) · 2-1 (8%)",
+   "double_chance": "12 82%",
+   "corner": "N/D",
+   "over": "Over 2.5 56%",
+   "btts": "BTTS OUI 55%",
+   "analyse": "2026-12-13 | Buts attendus Lyon 1.6 - Marseille 1.3 | 1/N/2 : 39/18/43% | base sur 11 et 12 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (8 confrontations) : Lyon 2V · 0N · Marseille 6V (scores : 2-3 x3, 1-0 x2, 0-1)  ||  Lyon : 8e/18 (19 pts en 11 m.) | repos 3 j | prochains : AS Nancy Lorraine (Coupe de France, 7 j)  ||  Marseille : 4e/18 (21 pts en 12 m.) | repos 3 j | prochains : Castanet (Coupe de France, 7 j)",
+   "day": "2026-12-13",
+   "kickoff": "2026-12-13T19:45Z",
+   "prio": 3,
+   "live_score": "0-0",
+   "minute": "3'"
   },
   {
    "league": "Serie B",
@@ -2785,7 +2825,7 @@
    "kickoff": "2026-12-13T18:30Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "50'"
+   "minute": "58'"
   },
   {
    "league": "Eredivisie",
@@ -2805,7 +2845,7 @@
    "kickoff": "2026-12-13T19:00Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "38'"
+   "minute": "HT"
   },
   {
    "league": "Liga Portugal",
@@ -2825,7 +2865,7 @@
    "kickoff": "2026-12-13T18:00Z",
    "prio": 9,
    "live_score": "2-1",
-   "minute": "81'"
+   "minute": "89'"
   },
   {
    "league": "Pro League",
@@ -2844,8 +2884,8 @@
    "day": "2026-12-13",
    "kickoff": "2026-12-13T18:15Z",
    "prio": 9,
-   "live_score": "2-1",
-   "minute": "67'"
+   "live_score": "2-2",
+   "minute": "75'"
   },
   {
    "league": "Liga Equateur",
@@ -2865,7 +2905,7 @@
    "kickoff": "2026-12-13T19:00Z",
    "prio": 12,
    "live_score": "0-0",
-   "minute": "39'"
+   "minute": "45'+3'"
   },
   {
    "league": "Matchs amicaux internationaux",
@@ -2884,42 +2924,6 @@
    "day": "2026-12-13",
    "kickoff": "2026-12-13T20:30Z",
    "prio": 2
-  },
-  {
-   "league": "Serie A",
-   "home": "Napoli",
-   "away": "AC Milan",
-   "status": "today",
-   "conf": 77,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "2-1 (9%) · 1-2 (8%)",
-   "double_chance": "12 77%",
-   "corner": "N/D",
-   "over": "Under 2.5 52%",
-   "btts": "BTTS OUI 51%",
-   "analyse": "2026-12-13 | Buts attendus Napoli 1.2 - AC Milan 1.3 | 1/N/2 : 38/23/39% | base sur 13 et 12 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (8 confrontations) : Napoli 4V · 1N · AC Milan 3V (scores : 2-1 x2, 0-4, 2-2)  ||  Napoli : 10e/20 (16 pts en 13 m.) | repos 5 j | prochains : Fiorentina (Coupe d'Italie, 3 j), Atalanta (Serie A, 7 j)  ||  AC Milan : 5e/20 (27 pts en 12 m.) | repos 3 j | prochains : Como (Serie A, 6 j)",
-   "day": "2026-12-13",
-   "kickoff": "2026-12-13T19:45Z",
-   "prio": 3
-  },
-  {
-   "league": "Ligue 1",
-   "home": "Lyon",
-   "away": "Marseille",
-   "status": "today",
-   "conf": 82,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "1-2 (10%) · 2-1 (8%)",
-   "double_chance": "12 82%",
-   "corner": "N/D",
-   "over": "Over 2.5 56%",
-   "btts": "BTTS OUI 55%",
-   "analyse": "2026-12-13 | Buts attendus Lyon 1.6 - Marseille 1.3 | 1/N/2 : 39/18/43% | base sur 11 et 12 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (8 confrontations) : Lyon 2V · 0N · Marseille 6V (scores : 2-3 x3, 1-0 x2, 0-1)  ||  Lyon : 8e/18 (19 pts en 11 m.) | repos 3 j | prochains : AS Nancy Lorraine (Coupe de France, 7 j)  ||  Marseille : 4e/18 (21 pts en 12 m.) | repos 3 j | prochains : Castanet (Coupe de France, 7 j)",
-   "day": "2026-12-13",
-   "kickoff": "2026-12-13T19:45Z",
-   "prio": 3
   },
   {
    "league": "La Liga",
@@ -3586,6 +3590,42 @@
    "day": "2026-12-15",
    "kickoff": "2026-12-15T17:30Z",
    "prio": 9
+  },
+  {
+   "league": "Indian Football League",
+   "home": "Chanmari FC",
+   "away": "Gokulam Kerala FC",
+   "status": "today",
+   "conf": 77,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "1-2 (9%) · 2-1 (7%)",
+   "double_chance": "12 77%",
+   "corner": "N/D",
+   "over": "Over 2.5 64%",
+   "btts": "BTTS OUI 65%",
+   "analyse": "2026-12-15 | Buts attendus Chanmari FC 1.5 - Gokulam Kerala FC 1.8 | 1/N/2 : 32/23/46% | base sur 5 et 6 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (1 confrontation) : Chanmari FC 0V · 1N · Gokulam Kerala FC 0V (scores : 0-0) - trop peu pour influer  ||  Chanmari FC : repos 8 j | prochains : Bengaluru United FC (Indian Football League, 6 j)  ||  Gokulam Kerala FC : repos 7 j | prochains : Shillong Lajong FC (Indian Football League, 4 j)",
+   "day": "2026-12-15",
+   "kickoff": "2026-12-15T10:30Z",
+   "prio": 10
+  },
+  {
+   "league": "Indian Football League",
+   "home": "Nagaland United SC",
+   "away": "Sreenidi Deccan FC",
+   "status": "today",
+   "conf": 76,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "1-2 (9%) · 2-1 (8%)",
+   "double_chance": "12 76%",
+   "corner": "N/D",
+   "over": "Over 2.5 59%",
+   "btts": "BTTS OUI 62%",
+   "analyse": "2026-12-15 | Buts attendus Nagaland United SC 1.5 - Sreenidi Deccan FC 1.6 | 1/N/2 : 37/24/39% | base sur 6 et 6 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Nagaland United SC : repos 8 j  ||  Sreenidi Deccan FC : repos 15 j | prochains : Dempo Sports Club (Indian Football League, 5 j)",
+   "day": "2026-12-15",
+   "kickoff": "2026-12-15T13:00Z",
+   "prio": 10
   },
   {
    "league": "La Liga",
