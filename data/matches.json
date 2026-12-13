@@ -1,31 +1,31 @@
 {
- "date": "2026-12-13 17:34 UTC",
+ "date": "2026-12-13 17:42 UTC",
  "version": "V17",
- "ts": "2026-12-13T17:34:20.459121+00:00",
+ "ts": "2026-12-13T17:42:40.071569+00:00",
  "stats": {
-  "n": 755,
-  "n_avant": 443,
+  "n": 756,
+  "n_avant": 444,
   "dc": 77,
   "over": 58,
-  "btts": 54,
+  "btts": 53,
   "score": 17,
   "1x2": 55,
   "n_fav": 364,
   "serre": 73,
-  "n_serre": 391,
+  "n_serre": 392,
   "base_dom": 46,
   "n_euro": 27,
   "dc_euro": 70,
-  "n_ctx": 287,
+  "n_ctx": 288,
   "brier_ctx": 0.616,
-  "brier_base": 0.613,
-  "n_h2h": 243,
+  "brier_base": 0.614,
+  "n_h2h": 244,
   "brier_h2h": 0.609,
   "brier_noh2h": 0.609
  },
  "diag": [
   "Compétitions suivies : 91 dont 15 découvertes automatiquement",
-  "Matchs trouvés aujourd'hui par compétition : nor.1 8, esp.2 3, ecu.1 3, eng.1 2, esp.1 2, ita.1 2, ita.2 2, ger.1 2, fra.1 2, ned.1 2, por.1 2, bel.1 2",
+  "Matchs trouvés aujourd'hui par compétition : nor.1 8, esp.2 3, ecu.1 3, eng.1 2, esp.1 2, ita.1 2, ita.2 2, ger.1 2, fra.1 2, por.1 2, bel.1 2, gre.1 2",
   "Matchs ignorés car illisibles : 0",
   "Matchs sans données masqués (remplacés par d'autres) : 28",
   "Matchs africains affichés (à venir / live) : 0",
@@ -2744,8 +2744,28 @@
    "day": "2026-12-13",
    "kickoff": "2026-12-13T16:30Z",
    "prio": 3,
-   "live_score": "0-2",
-   "minute": "HT"
+   "live_score": "0-3",
+   "minute": "51'"
+  },
+  {
+   "league": "La Liga",
+   "home": "Real Sociedad",
+   "away": "Getafe",
+   "status": "live",
+   "conf": 52,
+   "victoire": "Victoire Real Sociedad",
+   "score_exact": "2-1 (9%) · 3-1 (6%)",
+   "double_chance": "12 77%",
+   "corner": "N/D",
+   "over": "Over 2.5 56%",
+   "btts": "BTTS OUI 55%",
+   "analyse": "2026-12-13 | Buts attendus Real Sociedad 1.9 - Getafe 1.0 | 1/N/2 : 52/23/25% | base sur 13 et 13 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (8 confrontations) : Real Sociedad 3V · 2N · Getafe 3V (scores : 1-2, 2-0, 4-3)  ||  Real Sociedad : 8e/20 (19 pts en 13 m.) | repos 3 j | prochains : Reus FC Reddis (Coupe du Roi, 3 j), Barcelona (La Liga, 6 j)  ||  Getafe : 18e/20 (10 pts en 13 m.) | repos 3 j | match europeen proche : rotation possible | prochains : Ajax Amsterdam (Conference League, 4 j), Levante (La Liga, 7 j)",
+   "day": "2026-12-13",
+   "kickoff": "2026-12-13T17:30Z",
+   "prio": 3,
+   "live_score": "0-0",
+   "minute": "9'"
   },
   {
    "league": "Serie A",
@@ -2764,8 +2784,8 @@
    "day": "2026-12-13",
    "kickoff": "2026-12-13T17:00Z",
    "prio": 3,
-   "live_score": "0-0",
-   "minute": "34'"
+   "live_score": "1-0",
+   "minute": "42'"
   },
   {
    "league": "Bundesliga",
@@ -2785,7 +2805,7 @@
    "kickoff": "2026-12-13T16:30Z",
    "prio": 3,
    "live_score": "1-1",
-   "minute": "46'"
+   "minute": "54'"
   },
   {
    "league": "Ligue 1",
@@ -2805,7 +2825,7 @@
    "kickoff": "2026-12-13T16:15Z",
    "prio": 3,
    "live_score": "2-1",
-   "minute": "58'"
+   "minute": "67'"
   },
   {
    "league": "La Liga 2",
@@ -2825,7 +2845,7 @@
    "kickoff": "2026-12-13T17:30Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "1'"
+   "minute": "9'"
   },
   {
    "league": "La Liga 2",
@@ -2845,7 +2865,7 @@
    "kickoff": "2026-12-13T17:30Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "3'"
+   "minute": "11'"
   },
   {
    "league": "Serie B",
@@ -2864,28 +2884,8 @@
    "day": "2026-12-13",
    "kickoff": "2026-12-13T16:15Z",
    "prio": 9,
-   "live_score": "1-2",
-   "minute": "59'"
-  },
-  {
-   "league": "Eredivisie",
-   "home": "AZ Alkmaar",
-   "away": "NEC Nijmegen",
-   "status": "live",
-   "conf": 75,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "2-1 (9%) · 1-2 (8%)",
-   "double_chance": "12 75%",
-   "corner": "N/D",
-   "over": "Over 2.5 55%",
-   "btts": "BTTS OUI 58%",
-   "analyse": "2026-12-13 | Buts attendus AZ Alkmaar 1.6 - NEC Nijmegen 1.3 | 1/N/2 : 42/25/33% | base sur 11 et 12 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (8 confrontations) : AZ Alkmaar 3V · 2N · NEC Nijmegen 3V (scores : 3-0 x2, 1-2 x2, 1-1)  ||  AZ Alkmaar : 9e/18 (15 pts en 11 m.) | repos 3 j | prochains : Excelsior (Eredivisie, 6 j)  ||  NEC Nijmegen : 14e/18 (11 pts en 12 m.) | repos 3 j | prochains : ADO Den Haag (Eredivisie, 7 j)",
-   "day": "2026-12-13",
-   "kickoff": "2026-12-13T15:45Z",
-   "prio": 9,
-   "live_score": "0-1",
-   "minute": "90'+1'"
+   "live_score": "2-2",
+   "minute": "67'"
   },
   {
    "league": "Pro League",
@@ -2905,7 +2905,7 @@
    "kickoff": "2026-12-13T17:30Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "3'"
+   "minute": "12'"
   },
   {
    "league": "Super Lig",
@@ -2925,7 +2925,7 @@
    "kickoff": "2026-12-13T16:00Z",
    "prio": 9,
    "live_score": "3-1",
-   "minute": "71'"
+   "minute": "80'"
   },
   {
    "league": "Super League (GRE)",
@@ -2944,8 +2944,8 @@
    "day": "2026-12-13",
    "kickoff": "2026-12-13T17:00Z",
    "prio": 9,
-   "live_score": "1-0",
-   "minute": "34'"
+   "live_score": "2-0",
+   "minute": "43'"
   },
   {
    "league": "Super League (GRE)",
@@ -2964,8 +2964,8 @@
    "day": "2026-12-13",
    "kickoff": "2026-12-13T17:30Z",
    "prio": 9,
-   "live_score": "0-0",
-   "minute": "1'"
+   "live_score": "0-1",
+   "minute": "9'"
   },
   {
    "league": "Bundesliga (AUT)",
@@ -2985,7 +2985,7 @@
    "kickoff": "2026-12-13T16:00Z",
    "prio": 9,
    "live_score": "2-1",
-   "minute": "73'"
+   "minute": "82'"
   },
   {
    "league": "Norwegian Eliteserien",
@@ -3004,8 +3004,8 @@
    "day": "2026-12-13",
    "kickoff": "2026-12-13T16:00Z",
    "prio": 9,
-   "live_score": "0-0",
-   "minute": "74'"
+   "live_score": "1-0",
+   "minute": "83'"
   },
   {
    "league": "Norwegian Eliteserien",
@@ -3024,8 +3024,8 @@
    "day": "2026-12-13",
    "kickoff": "2026-12-13T16:00Z",
    "prio": 9,
-   "live_score": "1-2",
-   "minute": "74'"
+   "live_score": "2-2",
+   "minute": "82'"
   },
   {
    "league": "Norwegian Eliteserien",
@@ -3045,7 +3045,7 @@
    "kickoff": "2026-12-13T16:00Z",
    "prio": 9,
    "live_score": "0-3",
-   "minute": "74'"
+   "minute": "82'"
   },
   {
    "league": "Norwegian Eliteserien",
@@ -3064,8 +3064,8 @@
    "day": "2026-12-13",
    "kickoff": "2026-12-13T16:00Z",
    "prio": 9,
-   "live_score": "0-2",
-   "minute": "74'"
+   "live_score": "0-3",
+   "minute": "82'"
   },
   {
    "league": "Norwegian Eliteserien",
@@ -3084,8 +3084,8 @@
    "day": "2026-12-13",
    "kickoff": "2026-12-13T16:00Z",
    "prio": 9,
-   "live_score": "4-1",
-   "minute": "74'"
+   "live_score": "5-1",
+   "minute": "82'"
   },
   {
    "league": "Norwegian Eliteserien",
@@ -3105,7 +3105,7 @@
    "kickoff": "2026-12-13T16:00Z",
    "prio": 9,
    "live_score": "3-0",
-   "minute": "74'"
+   "minute": "82'"
   },
   {
    "league": "Norwegian Eliteserien",
@@ -3125,7 +3125,7 @@
    "kickoff": "2026-12-13T16:00Z",
    "prio": 9,
    "live_score": "0-2",
-   "minute": "74'"
+   "minute": "82'"
   },
   {
    "league": "Norwegian Eliteserien",
@@ -3145,7 +3145,7 @@
    "kickoff": "2026-12-13T16:00Z",
    "prio": 9,
    "live_score": "2-0",
-   "minute": "74'"
+   "minute": "83'"
   },
   {
    "league": "Liga F (F)",
@@ -3165,7 +3165,7 @@
    "kickoff": "2026-12-13T16:30Z",
    "prio": 11,
    "live_score": "0-0",
-   "minute": "46'"
+   "minute": "55'"
   },
   {
    "league": "Liga F (F)",
@@ -3185,7 +3185,7 @@
    "kickoff": "2026-12-13T17:30Z",
    "prio": 11,
    "live_score": "0-0",
-   "minute": "4'"
+   "minute": "12'"
   },
   {
    "league": "Matchs amicaux internationaux",
@@ -3204,24 +3204,6 @@
    "day": "2026-12-13",
    "kickoff": "2026-12-13T20:30Z",
    "prio": 2
-  },
-  {
-   "league": "La Liga",
-   "home": "Real Sociedad",
-   "away": "Getafe",
-   "status": "today",
-   "conf": 52,
-   "victoire": "Victoire Real Sociedad",
-   "score_exact": "2-1 (9%) · 3-1 (6%)",
-   "double_chance": "12 77%",
-   "corner": "N/D",
-   "over": "Over 2.5 56%",
-   "btts": "BTTS OUI 55%",
-   "analyse": "2026-12-13 | Buts attendus Real Sociedad 1.9 - Getafe 1.0 | 1/N/2 : 52/23/25% | base sur 13 et 13 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (8 confrontations) : Real Sociedad 3V · 2N · Getafe 3V (scores : 1-2, 2-0, 4-3)  ||  Real Sociedad : 8e/20 (19 pts en 13 m.) | repos 3 j | prochains : Reus FC Reddis (Coupe du Roi, 3 j), Barcelona (La Liga, 6 j)  ||  Getafe : 18e/20 (10 pts en 13 m.) | repos 3 j | match europeen proche : rotation possible | prochains : Ajax Amsterdam (Conference League, 4 j), Levante (La Liga, 7 j)",
-   "day": "2026-12-13",
-   "kickoff": "2026-12-13T17:30Z",
-   "prio": 3
   },
   {
    "league": "Bundesliga",
@@ -3906,6 +3888,44 @@
    "day": "2026-12-15",
    "kickoff": "2026-12-15T19:45Z",
    "prio": 9
+  },
+  {
+   "league": "League One",
+   "home": "Doncaster Rovers",
+   "away": "Oxford United",
+   "status": "today",
+   "conf": 57,
+   "victoire": "Victoire Oxford United",
+   "score_exact": "1-2 (10%) · 1-3 (6%)",
+   "double_chance": "12 78%",
+   "corner": "N/D",
+   "over": "Over 2.5 60%",
+   "btts": "BTTS OUI 59%",
+   "analyse": "2026-12-15 | Buts attendus Doncaster Rovers 1.1 - Oxford United 2.0 | 1/N/2 : 22/22/57% | base sur 14 et 16 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Doncaster Rovers : 19e/24 (15 pts en 14 m.) | repos 3 j | prochains : Wycombe Wanderers (League One, 4 j), Wigan Athletic (League One, 11 j)  ||  Oxford United : 1e/24 (33 pts en 16 m.) | repos 3 j | prochains : AFC Wimbledon (League One, 4 j), Plymouth Argyle (League One, 11 j)",
+   "day": "2026-12-15",
+   "kickoff": "2026-12-15T19:45Z",
+   "prio": 9
+  },
+  {
+   "league": "Eredivisie",
+   "home": "AZ Alkmaar",
+   "away": "NEC Nijmegen",
+   "status": "finished",
+   "conf": 75,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "2-1 (9%) · 1-2 (8%)",
+   "double_chance": "12 75%",
+   "corner": "N/D",
+   "over": "Over 2.5 55%",
+   "btts": "BTTS OUI 58%",
+   "analyse": "Resultat 0-1 | 1X2 OK | DC OK | O/U RATE | BTTS RATE | Score RATE | pronostic fige avant match",
+   "contexte": "Face-à-face (8 confrontations) : AZ Alkmaar 3V · 2N · NEC Nijmegen 3V (scores : 3-0 x2, 1-2 x2, 1-1)  ||  AZ Alkmaar : 9e/18 (15 pts en 11 m.) | repos 3 j | prochains : Excelsior (Eredivisie, 6 j)  ||  NEC Nijmegen : 14e/18 (11 pts en 12 m.) | repos 3 j | prochains : ADO Den Haag (Eredivisie, 7 j)",
+   "day": "2026-12-13",
+   "kickoff": "2026-12-13T15:45Z",
+   "prio": 9,
+   "live_score": "0-1",
+   "minute": "FT"
   },
   {
    "league": "Liga Portugal",
@@ -4685,26 +4705,6 @@
    "kickoff": "2026-12-13T13:00Z",
    "prio": 10,
    "live_score": "3-0",
-   "minute": "FT"
-  },
-  {
-   "league": "English Women's FA Cup",
-   "home": "Derby County",
-   "away": "Leeds United",
-   "status": "finished",
-   "conf": 68,
-   "victoire": "Victoire Leeds United",
-   "score_exact": "0-1 (14%) · 0-2 (14%)",
-   "double_chance": "X2 88%",
-   "corner": "N/D",
-   "over": "Under 2.5 50%",
-   "btts": "BTTS NON 57%",
-   "analyse": "Resultat 4-1 | 1X2 RATE | DC RATE | O/U RATE | BTTS RATE | Score RATE | calcule apres coup, sans voir le match",
-   "contexte": "",
-   "day": "2026-12-13",
-   "kickoff": "2026-12-13T13:00Z",
-   "prio": 13,
-   "live_score": "4-1",
    "minute": "FT"
   }
  ]
