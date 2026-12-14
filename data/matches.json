@@ -1,7 +1,7 @@
 {
- "date": "2026-12-14 19:49 UTC",
+ "date": "2026-12-14 19:57 UTC",
  "version": "V17",
- "ts": "2026-12-14T19:49:26.473393+00:00",
+ "ts": "2026-12-14T19:57:47.842504+00:00",
  "stats": {
   "n": 698,
   "n_avant": 452,
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:700~e:401878746\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 4 s"
+  "Durée du run : 8 s"
  ],
  "tickets": [
   {
@@ -2734,7 +2734,7 @@
    "kickoff": "2026-12-14T19:45Z",
    "prio": 3,
    "live_score": "0-0",
-   "minute": "3'"
+   "minute": "12'"
   },
   {
    "league": "La Liga 2",
@@ -2753,8 +2753,8 @@
    "day": "2026-12-14",
    "kickoff": "2026-12-14T19:30Z",
    "prio": 9,
-   "live_score": "1-0",
-   "minute": "19'"
+   "live_score": "1-1",
+   "minute": "28'"
   },
   {
    "league": "Ligue 2",
@@ -2774,7 +2774,7 @@
    "kickoff": "2026-12-14T19:45Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "4'"
+   "minute": "13'"
   },
   {
    "league": "Dutch Keuken Kampioen Divisie",
