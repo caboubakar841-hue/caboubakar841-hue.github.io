@@ -1,7 +1,7 @@
 {
- "date": "2026-12-14 01:07 UTC",
+ "date": "2026-12-14 01:16 UTC",
  "version": "V17",
- "ts": "2026-12-14T01:07:58.711213+00:00",
+ "ts": "2026-12-14T01:16:21.431207+00:00",
  "stats": {
   "n": 691,
   "n_avant": 446,
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:700~e:401878746\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 4 s"
+  "Durée du run : 21 s"
  ],
  "tickets": [
   {
@@ -2734,7 +2734,7 @@
    "kickoff": "2026-12-14T00:00Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "HT"
+   "minute": "50'"
   },
   {
    "league": "Liga Colombia",
@@ -2753,8 +2753,8 @@
    "day": "2026-12-13",
    "kickoff": "2026-12-13T23:30Z",
    "prio": 12,
-   "live_score": "0-1",
-   "minute": "75'"
+   "live_score": "0-2",
+   "minute": "84'"
   },
   {
    "league": "Serie A",
@@ -2913,7 +2913,7 @@
    "over": "Under 2.5 50%",
    "btts": "BTTS NON 50%",
    "analyse": "2026-12-14 | Buts attendus Benfica 1.9 - Braga 0.8 | 1/N/2 : 56/26/18% | base sur 11 et 12 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (8 confrontations) : Benfica 3V · 3N · Braga 2V (scores : 1-0 x2, 2-2 x2, 0-3)  ||  Benfica : 1e/18 (30 pts en 11 m.) | repos 4 j | prochains : Rio Ave (Liga Portugal, 7 j)  ||  Braga : 4e/18 (20 pts en 12 m.) | repos 4 j | match europeen proche : rotation possible | prochains : Egnatia (Conference League, 3 j), Académico de Viseu (Liga Portugal, 8 j)",
+   "contexte": "Face-à-face (8 confrontations) : Benfica 3V · 3N · Braga 2V (scores : 1-0 x2, 2-2 x2, 0-3)  ||  Benfica : 1e/18 (30 pts en 11 m.) | repos 4 j | prochains : Rio Ave (Liga Portugal, 7 j)  ||  Braga : 4e/18 (20 pts en 12 m.) | repos 4 j | match europeen proche : rotation possible | prochains : Egnatia (Conference League, 3 j), Académico de Viseu (Liga Portugal, 8 j), Maritimo (Liga Portugal, 14 j)",
    "day": "2026-12-14",
    "kickoff": "2026-12-14T20:15Z",
    "prio": 9
