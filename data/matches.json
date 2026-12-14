@@ -1,31 +1,31 @@
 {
- "date": "2026-12-14 22:11 UTC",
+ "date": "2026-12-14 22:19 UTC",
  "version": "V17",
- "ts": "2026-12-14T22:11:21.272423+00:00",
+ "ts": "2026-12-14T22:19:40.342403+00:00",
  "stats": {
-  "n": 705,
-  "n_avant": 459,
+  "n": 706,
+  "n_avant": 460,
   "dc": 78,
   "over": 59,
   "btts": 54,
   "score": 18,
-  "1x2": 55,
-  "n_fav": 343,
+  "1x2": 56,
+  "n_fav": 344,
   "serre": 74,
   "n_serre": 362,
   "base_dom": 47,
   "n_euro": 27,
   "dc_euro": 70,
-  "n_ctx": 295,
-  "brier_ctx": 0.606,
-  "brier_base": 0.607,
-  "n_h2h": 249,
-  "brier_h2h": 0.599,
-  "brier_noh2h": 0.603
+  "n_ctx": 296,
+  "brier_ctx": 0.605,
+  "brier_base": 0.606,
+  "n_h2h": 250,
+  "brier_h2h": 0.598,
+  "brier_noh2h": 0.602
  },
  "diag": [
   "Compétitions suivies : 92 dont 16 découvertes automatiquement",
-  "Matchs trouvés aujourd'hui par compétition : por.1 1",
+  "Matchs trouvés aujourd'hui par compétition : aucun",
   "Matchs ignorés car illisibles : 0",
   "Matchs sans données masqués (remplacés par d'autres) : 22",
   "Matchs africains affichés (à venir / live) : 0",
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:700~e:401878746\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 4 s"
+  "Durée du run : 3 s"
  ],
  "tickets": [
   {
@@ -204,8 +204,8 @@
        "pick": "Under 3.5 buts",
        "code": "U35",
        "p": 71,
-       "ok": null,
-       "score": null
+       "ok": false,
+       "score": "3-2"
       },
       {
        "id": "401938816",
@@ -2640,26 +2640,6 @@
  ],
  "matches": [
   {
-   "league": "Liga Portugal",
-   "home": "Benfica",
-   "away": "Braga",
-   "status": "live",
-   "conf": 56,
-   "victoire": "Victoire Benfica",
-   "score_exact": "1-0 (11%) · 2-0 (10%)",
-   "double_chance": "1X 82%",
-   "corner": "N/D",
-   "over": "Under 2.5 50%",
-   "btts": "BTTS NON 50%",
-   "analyse": "2026-12-14 | Buts attendus Benfica 1.9 - Braga 0.8 | 1/N/2 : 56/26/18% | base sur 11 et 12 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (8 confrontations) : Benfica 3V · 3N · Braga 2V (scores : 1-0 x2, 2-2 x2, 0-3)  ||  Benfica : 1e/18 (30 pts en 11 m.) | repos 4 j | prochains : Rio Ave (Liga Portugal, 7 j)  ||  Braga : 4e/18 (20 pts en 12 m.) | repos 4 j | match europeen proche : rotation possible | prochains : Egnatia (Conference League, 3 j), Académico de Viseu (Liga Portugal, 8 j), Maritimo (Liga Portugal, 14 j)",
-   "day": "2026-12-14",
-   "kickoff": "2026-12-14T20:15Z",
-   "prio": 9,
-   "live_score": "3-2",
-   "minute": "90'+7'"
-  },
-  {
    "league": "League One",
    "home": "Barnsley",
    "away": "Milton Keynes Dons",
@@ -3378,6 +3358,26 @@
    "day": "2026-12-16",
    "kickoff": "2026-12-16T20:00Z",
    "prio": 13
+  },
+  {
+   "league": "Liga Portugal",
+   "home": "Benfica",
+   "away": "Braga",
+   "status": "finished",
+   "conf": 56,
+   "victoire": "Victoire Benfica",
+   "score_exact": "1-0 (11%) · 2-0 (10%)",
+   "double_chance": "1X 82%",
+   "corner": "N/D",
+   "over": "Under 2.5 50%",
+   "btts": "BTTS NON 50%",
+   "analyse": "Resultat 3-2 | 1X2 OK | DC OK | O/U RATE | BTTS RATE | Score RATE | pronostic fige avant match",
+   "contexte": "Face-à-face (8 confrontations) : Benfica 3V · 3N · Braga 2V (scores : 1-0 x2, 2-2 x2, 0-3)  ||  Benfica : 1e/18 (30 pts en 11 m.) | repos 4 j | prochains : Rio Ave (Liga Portugal, 7 j)  ||  Braga : 4e/18 (20 pts en 12 m.) | repos 4 j | match europeen proche : rotation possible | prochains : Egnatia (Conference League, 3 j), Académico de Viseu (Liga Portugal, 8 j), Maritimo (Liga Portugal, 14 j)",
+   "day": "2026-12-14",
+   "kickoff": "2026-12-14T20:15Z",
+   "prio": 9,
+   "live_score": "3-2",
+   "minute": "FT"
   },
   {
    "league": "Premier League",
@@ -4157,26 +4157,6 @@
    "kickoff": "2026-12-13T17:30Z",
    "prio": 9,
    "live_score": "1-4",
-   "minute": "FT"
-  },
-  {
-   "league": "La Liga 2",
-   "home": "Mallorca",
-   "away": "Burgos",
-   "status": "finished",
-   "conf": 54,
-   "victoire": "Victoire Mallorca",
-   "score_exact": "1-0 (18%) · 2-0 (12%)",
-   "double_chance": "1X 82%",
-   "corner": "N/D",
-   "over": "Under 2.5 67%",
-   "btts": "BTTS NON 64%",
-   "analyse": "Resultat 1-0 | 1X2 OK | DC OK | O/U OK | BTTS OK | Score OK | pronostic fige avant match",
-   "contexte": "Mallorca : 8e/22 (25 pts en 15 m.) | enjeu fort (proche d'une zone cle) | repos 4 j | prochains : Albacete (La Liga 2, 7 j)  ||  Burgos : 5e/22 (27 pts en 15 m.) | enjeu fort (proche d'une zone cle) | repos 6 j | prochains : Girona (La Liga 2, 6 j)",
-   "day": "2026-12-13",
-   "kickoff": "2026-12-13T17:30Z",
-   "prio": 9,
-   "live_score": "1-0",
    "minute": "FT"
   }
  ]
