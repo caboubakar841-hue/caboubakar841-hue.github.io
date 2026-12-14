@@ -1,7 +1,7 @@
 {
- "date": "2026-12-14 13:56 UTC",
+ "date": "2026-12-14 14:05 UTC",
  "version": "V17",
- "ts": "2026-12-14T13:56:45.186097+00:00",
+ "ts": "2026-12-14T14:05:13.752772+00:00",
  "stats": {
   "n": 695,
   "n_avant": 450,
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:700~e:401878746\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 5 s"
+  "Durée du run : 10 s"
  ],
  "tickets": [
   {
@@ -2717,6 +2717,26 @@
  ],
  "matches": [
   {
+   "league": "Indian Super League",
+   "home": "Kerala Blasters FC",
+   "away": "Punjab FC",
+   "status": "live",
+   "conf": 82,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "2-1 (9%) · 1-2 (8%)",
+   "double_chance": "12 82%",
+   "corner": "N/D",
+   "over": "Over 2.5 62%",
+   "btts": "BTTS OUI 60%",
+   "analyse": "2026-12-14 | Buts attendus Kerala Blasters FC 1.9 - Punjab FC 1.3 | 1/N/2 : 49/18/33% | base sur 3 et 2 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "⚠️ Peu ou pas de données pour : Punjab FC (estimation neutre, très incertaine). Face-à-face (5 confrontations) : Kerala Blasters FC 2V · 0N · Punjab FC 3V (scores : 1-0 x2, 1-3 x2, 1-2)  ||  Kerala Blasters FC : repos 4 j | prochains : Odisha FC (Indian Super League, 6 j)  ||  Punjab FC : repos 10 j | prochains : Bengaluru FC (Indian Super League, 8 j)",
+   "day": "2026-12-14",
+   "kickoff": "2026-12-14T14:00Z",
+   "prio": 9,
+   "live_score": "0-0",
+   "minute": "5'"
+  },
+  {
    "league": "Serie A",
    "home": "Atalanta",
    "away": "Genoa",
@@ -2876,24 +2896,6 @@
    "contexte": "Face-à-face (8 confrontations) : Benfica 3V · 3N · Braga 2V (scores : 1-0 x2, 2-2 x2, 0-3)  ||  Benfica : 1e/18 (30 pts en 11 m.) | repos 4 j | prochains : Rio Ave (Liga Portugal, 7 j)  ||  Braga : 4e/18 (20 pts en 12 m.) | repos 4 j | match europeen proche : rotation possible | prochains : Egnatia (Conference League, 3 j), Académico de Viseu (Liga Portugal, 8 j), Maritimo (Liga Portugal, 14 j)",
    "day": "2026-12-14",
    "kickoff": "2026-12-14T20:15Z",
-   "prio": 9
-  },
-  {
-   "league": "Indian Super League",
-   "home": "Kerala Blasters FC",
-   "away": "Punjab FC",
-   "status": "today",
-   "conf": 82,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "2-1 (9%) · 1-2 (8%)",
-   "double_chance": "12 82%",
-   "corner": "N/D",
-   "over": "Over 2.5 62%",
-   "btts": "BTTS OUI 60%",
-   "analyse": "2026-12-14 | Buts attendus Kerala Blasters FC 1.9 - Punjab FC 1.3 | 1/N/2 : 49/18/33% | base sur 3 et 2 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "⚠️ Peu ou pas de données pour : Punjab FC (estimation neutre, très incertaine). Face-à-face (5 confrontations) : Kerala Blasters FC 2V · 0N · Punjab FC 3V (scores : 1-0 x2, 1-3 x2, 1-2)  ||  Kerala Blasters FC : repos 4 j | prochains : Odisha FC (Indian Super League, 6 j)  ||  Punjab FC : repos 10 j | prochains : Bengaluru FC (Indian Super League, 8 j)",
-   "day": "2026-12-14",
-   "kickoff": "2026-12-14T14:00Z",
    "prio": 9
   },
   {
@@ -3432,6 +3434,24 @@
    "btts": "BTTS OUI 59%",
    "analyse": "2026-12-16 | Buts attendus Birmingham City 1.5 - Nottingham Forest 1.4 | 1/N/2 : 41/25/34% | base sur 18 et 13 matchs joues | modele Poisson, aucun aleatoire",
    "contexte": "Birmingham City : 5e/24 (31 pts en 18 m.) | enjeu fort (proche d'une zone cle) | repos 4 j | prochains : West Ham United (Championship, 3 j), Blackburn Rovers (Championship, 10 j)  ||  Nottingham Forest : 14e/20 (14 pts en 13 m.) | repos 3 j | prochains : Everton (Premier League, 4 j), Manchester United (Premier League, 11 j)",
+   "day": "2026-12-16",
+   "kickoff": "2026-12-16T19:00Z",
+   "prio": 13
+  },
+  {
+   "league": "English WSL Players Cup",
+   "home": "Burnley",
+   "away": "Liverpool",
+   "status": "today",
+   "conf": 77,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "1-2 (9%) · 2-1 (8%)",
+   "double_chance": "12 77%",
+   "corner": "N/D",
+   "over": "Over 2.5 64%",
+   "btts": "BTTS OUI 65%",
+   "analyse": "2026-12-16 | Buts attendus Burnley 1.6 - Liverpool 1.8 | 1/N/2 : 34/23/43% | base sur 18 et 14 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Burnley : 20e/24 (15 pts en 18 m.) | enjeu fort (proche d'une zone cle) | repos 4 j | prochains : Stoke City (Championship, 3 j), Bolton Wanderers (Championship, 10 j)  ||  Liverpool : repos 4 j | prochains : AFC Bournemouth (Coupe de la Ligue (ENG), 0 j), Tottenham Hotspur (Premier League, 3 j), Hull City (Premier League, 10 j)",
    "day": "2026-12-16",
    "kickoff": "2026-12-16T19:00Z",
    "prio": 13
