@@ -1,7 +1,7 @@
 {
- "date": "2026-12-14 17:26 UTC",
+ "date": "2026-12-14 17:35 UTC",
  "version": "V17",
- "ts": "2026-12-14T17:26:45.165332+00:00",
+ "ts": "2026-12-14T17:35:05.410999+00:00",
  "stats": {
   "n": 695,
   "n_avant": 449,
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:700~e:401878746\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 5 s"
+  "Durée du run : 4 s"
  ],
  "tickets": [
   {
@@ -2717,6 +2717,26 @@
  ],
  "matches": [
   {
+   "league": "Serie A",
+   "home": "Atalanta",
+   "away": "Genoa",
+   "status": "live",
+   "conf": 55,
+   "victoire": "Victoire Atalanta",
+   "score_exact": "2-1 (11%) · 3-1 (6%)",
+   "double_chance": "12 78%",
+   "corner": "N/D",
+   "over": "Over 2.5 63%",
+   "btts": "BTTS OUI 62%",
+   "analyse": "2026-12-14 | Buts attendus Atalanta 1.8 - Genoa 1.4 | 1/N/2 : 55/22/23% | base sur 13 et 12 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (6 confrontations) : Atalanta 5V · 1N · Genoa 0V (scores : 2-0, 4-1, 5-1)  ||  Atalanta : 12e/20 (16 pts en 13 m.) | repos 4 j | match europeen proche : rotation possible | prochains : Mjällby AIF (Conference League, 3 j), Napoli (Serie A, 6 j)  ||  Genoa : 10e/20 (17 pts en 12 m.) | repos 8 j | prochains : Udinese (Serie A, 6 j)",
+   "day": "2026-12-14",
+   "kickoff": "2026-12-14T17:30Z",
+   "prio": 3,
+   "live_score": "0-0",
+   "minute": "5'"
+  },
+  {
    "league": "Super Lig",
    "home": "Gaziantep FK",
    "away": "Besiktas",
@@ -2734,7 +2754,7 @@
    "kickoff": "2026-12-14T17:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "24'"
+   "minute": "33'"
   },
   {
    "league": "Super League (GRE)",
@@ -2754,25 +2774,7 @@
    "kickoff": "2026-12-14T17:00Z",
    "prio": 9,
    "live_score": "2-0",
-   "minute": "26'"
-  },
-  {
-   "league": "Serie A",
-   "home": "Atalanta",
-   "away": "Genoa",
-   "status": "today",
-   "conf": 55,
-   "victoire": "Victoire Atalanta",
-   "score_exact": "2-1 (11%) · 3-1 (6%)",
-   "double_chance": "12 78%",
-   "corner": "N/D",
-   "over": "Over 2.5 63%",
-   "btts": "BTTS OUI 62%",
-   "analyse": "2026-12-14 | Buts attendus Atalanta 1.8 - Genoa 1.4 | 1/N/2 : 55/22/23% | base sur 13 et 12 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (6 confrontations) : Atalanta 5V · 1N · Genoa 0V (scores : 2-0, 4-1, 5-1)  ||  Atalanta : 12e/20 (16 pts en 13 m.) | repos 4 j | match europeen proche : rotation possible | prochains : Mjällby AIF (Conference League, 3 j), Napoli (Serie A, 6 j)  ||  Genoa : 10e/20 (17 pts en 12 m.) | repos 8 j | prochains : Udinese (Serie A, 6 j)",
-   "day": "2026-12-14",
-   "kickoff": "2026-12-14T17:30Z",
-   "prio": 3
+   "minute": "34'"
   },
   {
    "league": "Serie A",
@@ -3472,6 +3474,24 @@
    "btts": "BTTS OUI 60%",
    "analyse": "2026-12-16 | Buts attendus Leicester City 2.1 - Charlton Athletic 1.2 | 1/N/2 : 58/21/21% | base sur 15 et 18 matchs joues | modele Poisson, aucun aleatoire",
    "contexte": "Leicester City : 6e/24 (27 pts en 15 m.) | enjeu fort (proche d'une zone cle) | repos 6 j | prochains : Reading (League One, 3 j), AFC Wimbledon (League One, 10 j)  ||  Charlton Athletic : 21e/24 (15 pts en 18 m.) | enjeu fort (proche d'une zone cle) | repos 4 j | prochains : Millwall (Championship, 3 j), Southampton (Championship, 10 j)",
+   "day": "2026-12-16",
+   "kickoff": "2026-12-16T19:00Z",
+   "prio": 13
+  },
+  {
+   "league": "English WSL Players Cup",
+   "home": "Newcastle United",
+   "away": "Manchester United",
+   "status": "today",
+   "conf": 59,
+   "victoire": "Victoire Newcastle United",
+   "score_exact": "2-1 (9%) · 3-1 (7%)",
+   "double_chance": "12 80%",
+   "corner": "N/D",
+   "over": "Over 2.5 69%",
+   "btts": "BTTS OUI 65%",
+   "analyse": "2026-12-16 | Buts attendus Newcastle United 2.2 - Manchester United 1.3 | 1/N/2 : 59/20/21% | base sur 13 et 13 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Newcastle United : 10e/20 (18 pts en 13 m.) | repos 4 j | prochains : Brentford (Premier League, 3 j), Manchester City (Premier League, 10 j)  ||  Manchester United : 20e/20 (8 pts en 13 m.) | repos 3 j | prochains : Arsenal (Premier League, 4 j), Nottingham Forest (Premier League, 11 j)",
    "day": "2026-12-16",
    "kickoff": "2026-12-16T19:00Z",
    "prio": 13
