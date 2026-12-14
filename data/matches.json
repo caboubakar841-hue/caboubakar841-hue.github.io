@@ -1,7 +1,7 @@
 {
- "date": "2026-12-14 17:35 UTC",
+ "date": "2026-12-14 17:43 UTC",
  "version": "V17",
- "ts": "2026-12-14T17:35:05.410999+00:00",
+ "ts": "2026-12-14T17:43:34.721929+00:00",
  "stats": {
   "n": 695,
   "n_avant": 449,
@@ -2734,7 +2734,7 @@
    "kickoff": "2026-12-14T17:30Z",
    "prio": 3,
    "live_score": "0-0",
-   "minute": "5'"
+   "minute": "14'"
   },
   {
    "league": "Super Lig",
@@ -2754,7 +2754,7 @@
    "kickoff": "2026-12-14T17:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "33'"
+   "minute": "41'"
   },
   {
    "league": "Super League (GRE)",
@@ -2774,7 +2774,7 @@
    "kickoff": "2026-12-14T17:00Z",
    "prio": 9,
    "live_score": "2-0",
-   "minute": "34'"
+   "minute": "43'"
   },
   {
    "league": "Serie A",
