@@ -1,7 +1,7 @@
 {
- "date": "2026-12-14 21:12 UTC",
+ "date": "2026-12-14 21:21 UTC",
  "version": "V17",
- "ts": "2026-12-14T21:12:44.472791+00:00",
+ "ts": "2026-12-14T21:21:03.153893+00:00",
  "stats": {
   "n": 700,
   "n_avant": 454,
@@ -2657,7 +2657,7 @@
    "kickoff": "2026-12-14T20:00Z",
    "prio": 3,
    "live_score": "2-0",
-   "minute": "52'"
+   "minute": "61'"
   },
   {
    "league": "La Liga",
@@ -2677,7 +2677,7 @@
    "kickoff": "2026-12-14T20:00Z",
    "prio": 3,
    "live_score": "1-0",
-   "minute": "53'"
+   "minute": "61'"
   },
   {
    "league": "Serie A",
@@ -2696,8 +2696,8 @@
    "day": "2026-12-14",
    "kickoff": "2026-12-14T19:45Z",
    "prio": 3,
-   "live_score": "1-0",
-   "minute": "70'"
+   "live_score": "1-1",
+   "minute": "78'"
   },
   {
    "league": "La Liga 2",
@@ -2717,7 +2717,7 @@
    "kickoff": "2026-12-14T19:30Z",
    "prio": 9,
    "live_score": "1-2",
-   "minute": "82'"
+   "minute": "90'"
   },
   {
    "league": "Ligue 2",
@@ -2737,7 +2737,7 @@
    "kickoff": "2026-12-14T19:45Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "72'"
+   "minute": "80'"
   },
   {
    "league": "Liga Portugal",
@@ -2757,7 +2757,7 @@
    "kickoff": "2026-12-14T20:15Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "HT"
+   "minute": "46'"
   },
   {
    "league": "League One",
