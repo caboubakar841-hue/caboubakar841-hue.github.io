@@ -1,7 +1,7 @@
 {
- "date": "2026-12-14 11:09 UTC",
+ "date": "2026-12-14 11:17 UTC",
  "version": "V17",
- "ts": "2026-12-14T11:09:40.036367+00:00",
+ "ts": "2026-12-14T11:17:54.708514+00:00",
  "stats": {
   "n": 694,
   "n_avant": 449,
@@ -27,7 +27,7 @@
   "Compétitions suivies : 92 dont 16 découvertes automatiquement",
   "Matchs trouvés aujourd'hui par compétition : ita.1 2, ned.2 2, eng.1 1, esp.1 1, esp.2 1, fra.2 1, por.1 1, tur.1 1, gre.1 1, ind.2 1, ind.1 1",
   "Matchs ignorés car illisibles : 0",
-  "Matchs sans données masqués (remplacés par d'autres) : 21",
+  "Matchs sans données masqués (remplacés par d'autres) : 22",
   "Matchs africains affichés (à venir / live) : 0",
   "Matchs ajoutés par le filet « tous les matchs ESPN » : 37",
   "Cartes à venir affichées : 40 (jours : 2026-12-14, 2026-12-15, 2026-12-16)",
@@ -2734,7 +2734,7 @@
    "kickoff": "2026-12-14T09:30Z",
    "prio": 10,
    "live_score": "1-1",
-   "minute": "79'"
+   "minute": "87'"
   },
   {
    "league": "Serie A",
@@ -3632,7 +3632,7 @@
    "contexte": "Colo Colo : repos 7 j  ||  Universidad de Chile : repos 7 j",
    "day": "2026-12-13",
    "kickoff": "2026-12-13T21:00Z",
-   "prio": 9,
+   "prio": 13,
    "live_score": "1-1",
    "minute": "FT"
   },
