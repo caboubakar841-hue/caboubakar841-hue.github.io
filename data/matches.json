@@ -1,10 +1,10 @@
 {
- "date": "2026-12-14 11:26 UTC",
+ "date": "2026-12-14 11:34 UTC",
  "version": "V17",
- "ts": "2026-12-14T11:26:12.996177+00:00",
+ "ts": "2026-12-14T11:34:34.942545+00:00",
  "stats": {
-  "n": 694,
-  "n_avant": 449,
+  "n": 695,
+  "n_avant": 450,
   "dc": 78,
   "over": 59,
   "btts": 54,
@@ -12,7 +12,7 @@
   "1x2": 55,
   "n_fav": 337,
   "serre": 74,
-  "n_serre": 357,
+  "n_serre": 358,
   "base_dom": 47,
   "n_euro": 27,
   "dc_euro": 70,
@@ -25,7 +25,7 @@
  },
  "diag": [
   "Compétitions suivies : 92 dont 16 découvertes automatiquement",
-  "Matchs trouvés aujourd'hui par compétition : ita.1 2, ned.2 2, eng.1 1, esp.1 1, esp.2 1, fra.2 1, por.1 1, tur.1 1, gre.1 1, ind.2 1, ind.1 1",
+  "Matchs trouvés aujourd'hui par compétition : ita.1 2, ned.2 2, eng.1 1, esp.1 1, esp.2 1, fra.2 1, por.1 1, tur.1 1, gre.1 1, ind.1 1",
   "Matchs ignorés car illisibles : 0",
   "Matchs sans données masqués (remplacés par d'autres) : 22",
   "Matchs africains affichés (à venir / live) : 0",
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:700~e:401878746\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 5 s"
+  "Durée du run : 8 s"
  ],
  "tickets": [
   {
@@ -67,8 +67,8 @@
        "pick": "Double chance X2 (nul ou Bengaluru United FC)",
        "code": "X2",
        "p": 75,
-       "ok": null,
-       "score": null
+       "ok": false,
+       "score": "2-1"
       },
       {
        "id": "401876665",
@@ -2717,26 +2717,6 @@
  ],
  "matches": [
   {
-   "league": "Indian Football League",
-   "home": "Rajasthan United FC",
-   "away": "Bengaluru United FC",
-   "status": "live",
-   "conf": 77,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "1-2 (10%) · 2-1 (7%)",
-   "double_chance": "12 77%",
-   "corner": "N/D",
-   "over": "Over 2.5 58%",
-   "btts": "BTTS OUI 59%",
-   "analyse": "2026-12-14 | Buts attendus Rajasthan United FC 1.3 - Bengaluru United FC 1.8 | 1/N/2 : 27/23/49% | base sur 7 et 6 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Rajasthan United FC : repos 6 j | prochains : Real Kashmir (Indian Football League, 6 j)  ||  Bengaluru United FC : repos 5 j | prochains : Chanmari FC (Indian Football League, 7 j)",
-   "day": "2026-12-14",
-   "kickoff": "2026-12-14T09:30Z",
-   "prio": 10,
-   "live_score": "2-1",
-   "minute": "90'+6'"
-  },
-  {
    "league": "Serie A",
    "home": "Atalanta",
    "away": "Genoa",
@@ -3455,6 +3435,26 @@
    "day": "2026-12-16",
    "kickoff": "2026-12-16T19:00Z",
    "prio": 13
+  },
+  {
+   "league": "Indian Football League",
+   "home": "Rajasthan United FC",
+   "away": "Bengaluru United FC",
+   "status": "finished",
+   "conf": 77,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "1-2 (10%) · 2-1 (7%)",
+   "double_chance": "12 77%",
+   "corner": "N/D",
+   "over": "Over 2.5 58%",
+   "btts": "BTTS OUI 59%",
+   "analyse": "Resultat 2-1 | 1X2 OK | DC OK | O/U OK | BTTS OK | Score OK | pronostic fige avant match",
+   "contexte": "Rajasthan United FC : repos 6 j | prochains : Real Kashmir (Indian Football League, 6 j)  ||  Bengaluru United FC : repos 5 j | prochains : Chanmari FC (Indian Football League, 7 j)",
+   "day": "2026-12-14",
+   "kickoff": "2026-12-14T09:30Z",
+   "prio": 10,
+   "live_score": "2-1",
+   "minute": "FT"
   },
   {
    "league": "Liga MX",
@@ -4234,26 +4234,6 @@
    "kickoff": "2026-12-13T16:00Z",
    "prio": 9,
    "live_score": "3-1",
-   "minute": "FT"
-  },
-  {
-   "league": "Bundesliga (AUT)",
-   "home": "LASK Linz",
-   "away": "Austria Vienna",
-   "status": "finished",
-   "conf": 61,
-   "victoire": "Victoire LASK Linz",
-   "score_exact": "2-1 (9%) · 3-1 (7%)",
-   "double_chance": "1X 82%",
-   "corner": "N/D",
-   "over": "Over 2.5 60%",
-   "btts": "BTTS OUI 56%",
-   "analyse": "Resultat 4-1 | 1X2 OK | DC OK | O/U OK | BTTS OK | Score RATE | pronostic fige avant match",
-   "contexte": "Face-à-face (8 confrontations) : LASK Linz 4V · 2N · Austria Vienna 2V (scores : 0-0, 1-2, 1-3)  ||  LASK Linz : 4e/12 (20 pts en 11 m.) | repos 4 j  ||  Austria Vienna : 9e/12 (11 pts en 12 m.) | repos 7 j",
-   "day": "2026-12-13",
-   "kickoff": "2026-12-13T16:00Z",
-   "prio": 9,
-   "live_score": "4-1",
    "minute": "FT"
   }
  ]
