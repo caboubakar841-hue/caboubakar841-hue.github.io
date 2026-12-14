@@ -1,31 +1,31 @@
 {
- "date": "2026-12-14 21:38 UTC",
+ "date": "2026-12-14 21:46 UTC",
  "version": "V17",
- "ts": "2026-12-14T21:38:02.925005+00:00",
+ "ts": "2026-12-14T21:46:23.126051+00:00",
  "stats": {
-  "n": 702,
-  "n_avant": 456,
+  "n": 703,
+  "n_avant": 457,
   "dc": 78,
   "over": 59,
   "btts": 54,
   "score": 18,
-  "1x2": 56,
-  "n_fav": 342,
+  "1x2": 55,
+  "n_fav": 343,
   "serre": 74,
   "n_serre": 360,
   "base_dom": 47,
   "n_euro": 27,
   "dc_euro": 70,
-  "n_ctx": 293,
-  "brier_ctx": 0.604,
-  "brier_base": 0.606,
-  "n_h2h": 247,
-  "brier_h2h": 0.598,
-  "brier_noh2h": 0.602
+  "n_ctx": 294,
+  "brier_ctx": 0.605,
+  "brier_base": 0.607,
+  "n_h2h": 248,
+  "brier_h2h": 0.599,
+  "brier_noh2h": 0.603
  },
  "diag": [
   "Compétitions suivies : 92 dont 16 découvertes automatiquement",
-  "Matchs trouvés aujourd'hui par compétition : eng.1 1, esp.1 1, ita.1 1, por.1 1",
+  "Matchs trouvés aujourd'hui par compétition : eng.1 1, esp.1 1, por.1 1",
   "Matchs ignorés car illisibles : 0",
   "Matchs sans données masqués (remplacés par d'autres) : 22",
   "Matchs africains affichés (à venir / live) : 0",
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:700~e:401878746\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 4 s"
+  "Durée du run : 3 s"
  ],
  "tickets": [
   {
@@ -324,8 +324,8 @@
        "pick": "Over 1.5 buts",
        "code": "O15",
        "p": 85,
-       "ok": null,
-       "score": null
+       "ok": true,
+       "score": "1-2"
       }
      ],
      "combined": 54.0,
@@ -2657,7 +2657,7 @@
    "kickoff": "2026-12-14T20:00Z",
    "prio": 3,
    "live_score": "2-0",
-   "minute": "78'"
+   "minute": "86'"
   },
   {
    "league": "La Liga",
@@ -2676,28 +2676,8 @@
    "day": "2026-12-14",
    "kickoff": "2026-12-14T20:00Z",
    "prio": 3,
-   "live_score": "1-0",
-   "minute": "78'"
-  },
-  {
-   "league": "Serie A",
-   "home": "Juventus",
-   "away": "Monza",
-   "status": "live",
-   "conf": 57,
-   "victoire": "Victoire Juventus",
-   "score_exact": "2-1 (10%) · 3-1 (7%)",
-   "double_chance": "12 84%",
-   "corner": "N/D",
-   "over": "Over 2.5 68%",
-   "btts": "BTTS OUI 63%",
-   "analyse": "2026-12-14 | Buts attendus Juventus 2.1 - Monza 1.3 | 1/N/2 : 57/16/26% | base sur 12 et 12 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (6 confrontations) : Juventus 4V · 0N · Monza 2V (scores : 2-1 x2, 2-0 x2, 0-1)  ||  Juventus : 9e/20 (18 pts en 12 m.) | repos 4 j | prochains : AS Roma (Serie A, 5 j)  ||  Monza : 14e/20 (13 pts en 12 m.) | repos 9 j | prochains : Venezia (Serie A, 6 j)",
-   "day": "2026-12-14",
-   "kickoff": "2026-12-14T19:45Z",
-   "prio": 3,
-   "live_score": "1-2",
-   "minute": "90'+5'"
+   "live_score": "1-1",
+   "minute": "86'"
   },
   {
    "league": "Liga Portugal",
@@ -2717,7 +2697,7 @@
    "kickoff": "2026-12-14T20:15Z",
    "prio": 9,
    "live_score": "2-2",
-   "minute": "63'"
+   "minute": "71'"
   },
   {
    "league": "League One",
@@ -3434,10 +3414,30 @@
    "over": "Over 2.5 61%",
    "btts": "BTTS OUI 57%",
    "analyse": "2026-12-16 | Buts attendus Paris Saint-Germain 2.2 - Juventus 1.0 | 1/N/2 : 63/20/17% | base sur 12 et 12 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Paris Saint-Germain : 1e/18 (33 pts en 12 m.) | repos 4 j | prochains : Saint-Pierre Milizac (Coupe de France, 3 j)  ||  Juventus : 9e/20 (18 pts en 12 m.) | repos 6 j | prochains : AS Roma (Serie A, 3 j)",
+   "contexte": "Paris Saint-Germain : 1e/18 (33 pts en 12 m.) | repos 4 j | prochains : Saint-Pierre Milizac (Coupe de France, 3 j)  ||  Juventus : 9e/20 (18 pts en 13 m.) | repos 2 j | prochains : AS Roma (Serie A, 3 j)",
    "day": "2026-12-16",
    "kickoff": "2026-12-16T20:00Z",
    "prio": 13
+  },
+  {
+   "league": "Serie A",
+   "home": "Juventus",
+   "away": "Monza",
+   "status": "finished",
+   "conf": 57,
+   "victoire": "Victoire Juventus",
+   "score_exact": "2-1 (10%) · 3-1 (7%)",
+   "double_chance": "12 84%",
+   "corner": "N/D",
+   "over": "Over 2.5 68%",
+   "btts": "BTTS OUI 63%",
+   "analyse": "Resultat 1-2 | 1X2 RATE | DC OK | O/U OK | BTTS OK | Score RATE | pronostic fige avant match",
+   "contexte": "Face-à-face (6 confrontations) : Juventus 4V · 0N · Monza 2V (scores : 2-1 x2, 2-0 x2, 0-1)  ||  Juventus : 9e/20 (18 pts en 12 m.) | repos 4 j | prochains : AS Roma (Serie A, 5 j)  ||  Monza : 14e/20 (13 pts en 12 m.) | repos 9 j | prochains : Venezia (Serie A, 6 j)",
+   "day": "2026-12-14",
+   "kickoff": "2026-12-14T19:45Z",
+   "prio": 3,
+   "live_score": "1-2",
+   "minute": "FT"
   },
   {
    "league": "Ligue 2",
@@ -4217,26 +4217,6 @@
    "kickoff": "2026-12-13T17:30Z",
    "prio": 9,
    "live_score": "1-2",
-   "minute": "FT"
-  },
-  {
-   "league": "Liga F (F)",
-   "home": "Dux Logroño (F)",
-   "away": "Deportivo (F)",
-   "status": "finished",
-   "conf": 74,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "2-1 (9%) · 1-2 (7%)",
-   "double_chance": "12 74%",
-   "corner": "N/D",
-   "over": "Under 2.5 52%",
-   "btts": "BTTS OUI 52%",
-   "analyse": "Resultat 2-2 | 1X2 RATE | DC RATE | O/U RATE | BTTS OK | Score RATE | pronostic fige avant match",
-   "contexte": "Face-à-face (2 confrontations) : Dux Logroño (F) 0V · 1N · Deportivo (F) 1V (scores : 2-2, 0-4) - trop peu pour influer  ||  Dux Logroño (F) : repos 4 j  ||  Deportivo (F) : repos 4 j",
-   "day": "2026-12-13",
-   "kickoff": "2026-12-13T17:30Z",
-   "prio": 11,
-   "live_score": "2-2",
    "minute": "FT"
   }
  ]
