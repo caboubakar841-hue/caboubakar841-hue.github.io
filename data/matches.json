@@ -1,7 +1,7 @@
 {
- "date": "2026-12-14 20:14 UTC",
+ "date": "2026-12-14 20:22 UTC",
  "version": "V17",
- "ts": "2026-12-14T20:14:32.084051+00:00",
+ "ts": "2026-12-14T20:22:48.989071+00:00",
  "stats": {
   "n": 698,
   "n_avant": 452,
@@ -30,13 +30,128 @@
   "Matchs sans données masqués (remplacés par d'autres) : 22",
   "Matchs africains affichés (à venir / live) : 0",
   "Matchs ajoutés par le filet « tous les matchs ESPN » : 38",
-  "Cartes à venir affichées : 40 (jours : 2026-12-14, 2026-12-15, 2026-12-16)",
+  "Cartes à venir affichées : 40 (jours : 2026-12-15, 2026-12-16)",
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:700~e:401878746\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 4 s"
+  "Durée du run : 3 s"
  ],
  "tickets": [
+  {
+   "v": 2,
+   "day": "2026-12-15",
+   "eligible": 6,
+   "tickets": [
+    {
+     "name": "Ticket 10 matchs (risqué)",
+     "rule": "60 à 79 %",
+     "target": 10,
+     "n": 3,
+     "legs": [
+      {
+       "id": "401930670",
+       "match": "Nagaland United SC vs Sreenidi Deccan FC",
+       "league": "Indian Football League",
+       "time": "13:00",
+       "pick": "Double chance 12 (pas de nul)",
+       "code": "12",
+       "p": 76,
+       "ok": null,
+       "score": null
+      },
+      {
+       "id": "401892157",
+       "match": "Adelaide United FC vs Brisbane Roar FC",
+       "league": "A-League",
+       "time": "08:30",
+       "pick": "Under 3.5 buts",
+       "code": "U35",
+       "p": 73,
+       "ok": null,
+       "score": null
+      },
+      {
+       "id": "401881345",
+       "match": "Colchester United vs Port Vale",
+       "league": "League Two",
+       "time": "19:45",
+       "pick": "Double chance X2 (nul ou Port Vale)",
+       "code": "X2",
+       "p": 70,
+       "ok": null,
+       "score": null
+      }
+     ],
+     "combined": 38.6,
+     "status": "en cours"
+    },
+    {
+     "name": "Ticket 5 matchs (sûr)",
+     "rule": "80 % ou plus",
+     "target": 5,
+     "n": 5,
+     "legs": [
+      {
+       "id": "401932075",
+       "match": "América vs Pumas UNAM",
+       "league": "Mexican Liga BBVA MX Femenil",
+       "time": "01:00",
+       "pick": "Over 1.5 buts",
+       "code": "O15",
+       "p": 93,
+       "ok": null,
+       "score": null
+      },
+      {
+       "id": "401880818",
+       "match": "Peterborough United vs Notts County",
+       "league": "League One",
+       "time": "19:45",
+       "pick": "Under 3.5 buts",
+       "code": "U35",
+       "p": 91,
+       "ok": null,
+       "score": null
+      },
+      {
+       "id": "401880825",
+       "match": "Barnsley vs Milton Keynes Dons",
+       "league": "League One",
+       "time": "19:45",
+       "pick": "Over 1.5 buts",
+       "code": "O15",
+       "p": 88,
+       "ok": null,
+       "score": null
+      },
+      {
+       "id": "401930671",
+       "match": "Chanmari FC vs Gokulam Kerala FC",
+       "league": "Indian Football League",
+       "time": "10:30",
+       "pick": "Over 1.5 buts",
+       "code": "O15",
+       "p": 84,
+       "ok": null,
+       "score": null
+      },
+      {
+       "id": "401880836",
+       "match": "Doncaster Rovers vs Oxford United",
+       "league": "League One",
+       "time": "19:45",
+       "pick": "Over 1.5 buts",
+       "code": "O15",
+       "p": 82,
+       "ok": null,
+       "score": null
+      }
+     ],
+     "combined": 51.2,
+     "status": "en cours"
+    }
+   ]
+  },
   {
    "v": 2,
    "day": "2026-12-14",
@@ -2521,198 +2636,6 @@
      "status": "gagné"
     }
    ]
-  },
-  {
-   "v": 2,
-   "day": "2026-12-01",
-   "eligible": 27,
-   "tickets": [
-    {
-     "name": "Ticket 10 matchs (risqué)",
-     "rule": "60 à 79 %",
-     "target": 10,
-     "n": 10,
-     "legs": [
-      {
-       "id": "401881240",
-       "match": "Accrington Stanley vs Crewe Alexandra",
-       "league": "League Two",
-       "time": "19:45",
-       "pick": "Double chance 12 (pas de nul)",
-       "code": "12",
-       "p": 76,
-       "ok": true,
-       "score": "0-2"
-      },
-      {
-       "id": "401930034",
-       "match": "Real Tomayapo vs Guabirá",
-       "league": "Liga Bolivie",
-       "time": "21:15",
-       "pick": "Under 3.5 buts",
-       "code": "U35",
-       "p": 73,
-       "ok": true,
-       "score": "0-0"
-      },
-      {
-       "id": "401881231",
-       "match": "Oldham Athletic vs Bristol Rovers",
-       "league": "League Two",
-       "time": "19:45",
-       "pick": "Over 1.5 buts",
-       "code": "O15",
-       "p": 73,
-       "ok": false,
-       "score": "0-0"
-      },
-      {
-       "id": "401930044",
-       "match": "Real Potosí vs Universitario de Vinto",
-       "league": "Liga Bolivie",
-       "time": "23:30",
-       "pick": "Double chance 12 (pas de nul)",
-       "code": "12",
-       "p": 72,
-       "ok": true,
-       "score": "0-1"
-      },
-      {
-       "id": "401912582",
-       "match": "Johor Darul Ta'zim vs Daejeon Hana Citizen FC",
-       "league": "AFC Champions League",
-       "time": "12:15",
-       "pick": "Double chance 12 (pas de nul)",
-       "code": "12",
-       "p": 72,
-       "ok": true,
-       "score": "3-1"
-      },
-      {
-       "id": "401880717",
-       "match": "Blackpool vs Luton Town",
-       "league": "League One",
-       "time": "19:45",
-       "pick": "Double chance X2 (nul ou Luton Town)",
-       "code": "X2",
-       "p": 72,
-       "ok": true,
-       "score": "0-2"
-      },
-      {
-       "id": "401880712",
-       "match": "Leyton Orient vs Peterborough United",
-       "league": "League One",
-       "time": "19:00",
-       "pick": "Double chance 12 (pas de nul)",
-       "code": "12",
-       "p": 72,
-       "ok": true,
-       "score": "2-1"
-      },
-      {
-       "id": "401880715",
-       "match": "Burton Albion vs Wigan Athletic",
-       "league": "League One",
-       "time": "19:45",
-       "pick": "Double chance 1X (Burton Albion ou nul)",
-       "code": "1X",
-       "p": 72,
-       "ok": true,
-       "score": "1-1"
-      },
-      {
-       "id": "401880716",
-       "match": "Bradford City vs Milton Keynes Dons",
-       "league": "League One",
-       "time": "19:45",
-       "pick": "Double chance 1X (Bradford City ou nul)",
-       "code": "1X",
-       "p": 71,
-       "ok": true,
-       "score": "1-1"
-      },
-      {
-       "id": "401881235",
-       "match": "Gillingham vs Swindon Town",
-       "league": "League Two",
-       "time": "19:45",
-       "pick": "Under 3.5 buts",
-       "code": "U35",
-       "p": 71,
-       "ok": true,
-       "score": "1-0"
-      }
-     ],
-     "combined": 4.0,
-     "status": "perdu"
-    },
-    {
-     "name": "Ticket 5 matchs (sûr)",
-     "rule": "80 % ou plus",
-     "target": 5,
-     "n": 5,
-     "legs": [
-      {
-       "id": "401912593",
-       "match": "Beijing Guoan vs Ratchaburi FC",
-       "league": "AFC Champions League",
-       "time": "12:15",
-       "pick": "Over 1.5 buts",
-       "code": "O15",
-       "p": 94,
-       "ok": false,
-       "score": "0-1"
-      },
-      {
-       "id": "401912595",
-       "match": "Vissel Kobe vs Newcastle Jets",
-       "league": "AFC Champions League",
-       "time": "10:00",
-       "pick": "Over 1.5 buts",
-       "code": "O15",
-       "p": 94,
-       "ok": false,
-       "score": "1-0"
-      },
-      {
-       "id": "401912583",
-       "match": "Pohang Steelers vs Shanghai Port FC",
-       "league": "AFC Champions League",
-       "time": "10:00",
-       "pick": "Over 1.5 buts",
-       "code": "O15",
-       "p": 92,
-       "ok": true,
-       "score": "2-1"
-      },
-      {
-       "id": "401930680",
-       "match": "Chanmari FC vs Mohammedan SC",
-       "league": "Indian Football League",
-       "time": "13:00",
-       "pick": "Over 1.5 buts",
-       "code": "O15",
-       "p": 88,
-       "ok": null,
-       "score": null
-      },
-      {
-       "id": "401912581",
-       "match": "Buriram United vs Kyoto Sanga",
-       "league": "AFC Champions League",
-       "time": "12:15",
-       "pick": "Under 3.5 buts",
-       "code": "U35",
-       "p": 88,
-       "ok": true,
-       "score": "1-0"
-      }
-     ],
-     "combined": 63.3,
-     "status": "perdu"
-    }
-   ]
   }
  ],
  "matches": [
@@ -2733,8 +2656,8 @@
    "day": "2026-12-14",
    "kickoff": "2026-12-14T20:00Z",
    "prio": 3,
-   "live_score": "1-0",
-   "minute": "13'"
+   "live_score": "2-0",
+   "minute": "22'"
   },
   {
    "league": "La Liga",
@@ -2753,8 +2676,8 @@
    "day": "2026-12-14",
    "kickoff": "2026-12-14T20:00Z",
    "prio": 3,
-   "live_score": "0-0",
-   "minute": "12'"
+   "live_score": "1-0",
+   "minute": "20'"
   },
   {
    "league": "Serie A",
@@ -2773,8 +2696,8 @@
    "day": "2026-12-14",
    "kickoff": "2026-12-14T19:45Z",
    "prio": 3,
-   "live_score": "0-0",
-   "minute": "29'"
+   "live_score": "1-0",
+   "minute": "37'"
   },
   {
    "league": "La Liga 2",
@@ -2794,7 +2717,7 @@
    "kickoff": "2026-12-14T19:30Z",
    "prio": 9,
    "live_score": "1-1",
-   "minute": "44'"
+   "minute": "HT"
   },
   {
    "league": "Ligue 2",
@@ -2814,7 +2737,27 @@
    "kickoff": "2026-12-14T19:45Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "29'"
+   "minute": "37'"
+  },
+  {
+   "league": "Liga Portugal",
+   "home": "Benfica",
+   "away": "Braga",
+   "status": "live",
+   "conf": 56,
+   "victoire": "Victoire Benfica",
+   "score_exact": "1-0 (11%) · 2-0 (10%)",
+   "double_chance": "1X 82%",
+   "corner": "N/D",
+   "over": "Under 2.5 50%",
+   "btts": "BTTS NON 50%",
+   "analyse": "2026-12-14 | Buts attendus Benfica 1.9 - Braga 0.8 | 1/N/2 : 56/26/18% | base sur 11 et 12 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (8 confrontations) : Benfica 3V · 3N · Braga 2V (scores : 1-0 x2, 2-2 x2, 0-3)  ||  Benfica : 1e/18 (30 pts en 11 m.) | repos 4 j | prochains : Rio Ave (Liga Portugal, 7 j)  ||  Braga : 4e/18 (20 pts en 12 m.) | repos 4 j | match europeen proche : rotation possible | prochains : Egnatia (Conference League, 3 j), Académico de Viseu (Liga Portugal, 8 j), Maritimo (Liga Portugal, 14 j)",
+   "day": "2026-12-14",
+   "kickoff": "2026-12-14T20:15Z",
+   "prio": 9,
+   "live_score": "0-0",
+   "minute": "7'"
   },
   {
    "league": "Dutch Keuken Kampioen Divisie",
@@ -2834,7 +2777,7 @@
    "kickoff": "2026-12-14T19:00Z",
    "prio": 10,
    "live_score": "1-2",
-   "minute": "56'"
+   "minute": "64'"
   },
   {
    "league": "Dutch Keuken Kampioen Divisie",
@@ -2853,26 +2796,8 @@
    "day": "2026-12-14",
    "kickoff": "2026-12-14T19:00Z",
    "prio": 10,
-   "live_score": "2-0",
-   "minute": "57'"
-  },
-  {
-   "league": "Liga Portugal",
-   "home": "Benfica",
-   "away": "Braga",
-   "status": "today",
-   "conf": 56,
-   "victoire": "Victoire Benfica",
-   "score_exact": "1-0 (11%) · 2-0 (10%)",
-   "double_chance": "1X 82%",
-   "corner": "N/D",
-   "over": "Under 2.5 50%",
-   "btts": "BTTS NON 50%",
-   "analyse": "2026-12-14 | Buts attendus Benfica 1.9 - Braga 0.8 | 1/N/2 : 56/26/18% | base sur 11 et 12 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (8 confrontations) : Benfica 3V · 3N · Braga 2V (scores : 1-0 x2, 2-2 x2, 0-3)  ||  Benfica : 1e/18 (30 pts en 11 m.) | repos 4 j | prochains : Rio Ave (Liga Portugal, 7 j)  ||  Braga : 4e/18 (20 pts en 12 m.) | repos 4 j | match europeen proche : rotation possible | prochains : Egnatia (Conference League, 3 j), Académico de Viseu (Liga Portugal, 8 j), Maritimo (Liga Portugal, 14 j)",
-   "day": "2026-12-14",
-   "kickoff": "2026-12-14T20:15Z",
-   "prio": 9
+   "live_score": "3-0",
+   "minute": "65'"
   },
   {
    "league": "League One",
@@ -3572,6 +3497,24 @@
    "btts": "BTTS OUI 65%",
    "analyse": "2026-12-16 | Buts attendus OH Leuven 1.4 - Chelsea 1.9 | 1/N/2 : 29/22/49% | base sur 11 et 13 matchs joues | modele Poisson, aucun aleatoire",
    "contexte": "OH Leuven : 6e/18 (16 pts en 11 m.) | repos 5 j | prochains : Antwerp (Pro League, 2 j), KVC Westerlo (Pro League, 10 j)  ||  Chelsea : 11e/20 (17 pts en 13 m.) | repos 4 j | prochains : Aston Villa (Premier League, 5 j), Coventry City (Premier League, 11 j)",
+   "day": "2026-12-16",
+   "kickoff": "2026-12-16T20:00Z",
+   "prio": 13
+  },
+  {
+   "league": "UEFA Women's Champions League",
+   "home": "Paris Saint-Germain",
+   "away": "Juventus",
+   "status": "today",
+   "conf": 63,
+   "victoire": "Victoire Paris Saint-Germain",
+   "score_exact": "2-1 (10%) · 3-1 (7%)",
+   "double_chance": "1X 83%",
+   "corner": "N/D",
+   "over": "Over 2.5 61%",
+   "btts": "BTTS OUI 57%",
+   "analyse": "2026-12-16 | Buts attendus Paris Saint-Germain 2.2 - Juventus 1.0 | 1/N/2 : 63/20/17% | base sur 12 et 12 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Paris Saint-Germain : 1e/18 (33 pts en 12 m.) | repos 4 j | prochains : Saint-Pierre Milizac (Coupe de France, 3 j)  ||  Juventus : 9e/20 (18 pts en 12 m.) | repos 6 j | prochains : AS Roma (Serie A, 3 j)",
    "day": "2026-12-16",
    "kickoff": "2026-12-16T20:00Z",
    "prio": 13
