@@ -1,10 +1,10 @@
 {
- "date": "2026-12-14 21:29 UTC",
+ "date": "2026-12-14 21:38 UTC",
  "version": "V17",
- "ts": "2026-12-14T21:29:29.354319+00:00",
+ "ts": "2026-12-14T21:38:02.925005+00:00",
  "stats": {
-  "n": 701,
-  "n_avant": 455,
+  "n": 702,
+  "n_avant": 456,
   "dc": 78,
   "over": 59,
   "btts": 54,
@@ -12,7 +12,7 @@
   "1x2": 56,
   "n_fav": 342,
   "serre": 74,
-  "n_serre": 359,
+  "n_serre": 360,
   "base_dom": 47,
   "n_euro": 27,
   "dc_euro": 70,
@@ -25,7 +25,7 @@
  },
  "diag": [
   "Compétitions suivies : 92 dont 16 découvertes automatiquement",
-  "Matchs trouvés aujourd'hui par compétition : eng.1 1, esp.1 1, ita.1 1, fra.2 1, por.1 1",
+  "Matchs trouvés aujourd'hui par compétition : eng.1 1, esp.1 1, ita.1 1, por.1 1",
   "Matchs ignorés car illisibles : 0",
   "Matchs sans données masqués (remplacés par d'autres) : 22",
   "Matchs africains affichés (à venir / live) : 0",
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:700~e:401878746\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 6 s"
+  "Durée du run : 4 s"
  ],
  "tickets": [
   {
@@ -193,8 +193,8 @@
        "pick": "Double chance 12 (pas de nul)",
        "code": "12",
        "p": 73,
-       "ok": null,
-       "score": null
+       "ok": false,
+       "score": "0-0"
       },
       {
        "id": "401885368",
@@ -2657,7 +2657,7 @@
    "kickoff": "2026-12-14T20:00Z",
    "prio": 3,
    "live_score": "2-0",
-   "minute": "69'"
+   "minute": "78'"
   },
   {
    "league": "La Liga",
@@ -2677,7 +2677,7 @@
    "kickoff": "2026-12-14T20:00Z",
    "prio": 3,
    "live_score": "1-0",
-   "minute": "70'"
+   "minute": "78'"
   },
   {
    "league": "Serie A",
@@ -2696,28 +2696,8 @@
    "day": "2026-12-14",
    "kickoff": "2026-12-14T19:45Z",
    "prio": 3,
-   "live_score": "1-1",
-   "minute": "87'"
-  },
-  {
-   "league": "Ligue 2",
-   "home": "Sochaux",
-   "away": "Montpellier",
-   "status": "live",
-   "conf": 77,
-   "victoire": "Serré : Nul ou Montpellier",
-   "score_exact": "0-1 (14%) · 0-0 (10%)",
-   "double_chance": "X2 77%",
-   "corner": "N/D",
-   "over": "Under 2.5 60%",
-   "btts": "BTTS NON 56%",
-   "analyse": "2026-12-14 | Buts attendus Sochaux 0.9 - Montpellier 1.4 | 1/N/2 : 23/27/50% | base sur 10 et 10 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Sochaux : 17e/18 (7 pts en 10 m.) | repos 10 j | prochains : Paris FC (Coupe de France, 6 j)  ||  Montpellier : 7e/18 (17 pts en 10 m.) | repos 10 j | prochains : La Tamponnaise (Coupe de France, 5 j)",
-   "day": "2026-12-14",
-   "kickoff": "2026-12-14T19:45Z",
-   "prio": 9,
-   "live_score": "0-0",
-   "minute": "88'"
+   "live_score": "1-2",
+   "minute": "90'+5'"
   },
   {
    "league": "Liga Portugal",
@@ -2736,8 +2716,8 @@
    "day": "2026-12-14",
    "kickoff": "2026-12-14T20:15Z",
    "prio": 9,
-   "live_score": "1-1",
-   "minute": "55'"
+   "live_score": "2-2",
+   "minute": "63'"
   },
   {
    "league": "League One",
@@ -3458,6 +3438,26 @@
    "day": "2026-12-16",
    "kickoff": "2026-12-16T20:00Z",
    "prio": 13
+  },
+  {
+   "league": "Ligue 2",
+   "home": "Sochaux",
+   "away": "Montpellier",
+   "status": "finished",
+   "conf": 77,
+   "victoire": "Serré : Nul ou Montpellier",
+   "score_exact": "0-1 (14%) · 0-0 (10%)",
+   "double_chance": "X2 77%",
+   "corner": "N/D",
+   "over": "Under 2.5 60%",
+   "btts": "BTTS NON 56%",
+   "analyse": "Resultat 0-0 | 1X2 OK | DC OK | O/U OK | BTTS OK | Score OK | pronostic fige avant match",
+   "contexte": "Sochaux : 17e/18 (7 pts en 10 m.) | repos 10 j | prochains : Paris FC (Coupe de France, 6 j)  ||  Montpellier : 7e/18 (17 pts en 10 m.) | repos 10 j | prochains : La Tamponnaise (Coupe de France, 5 j)",
+   "day": "2026-12-14",
+   "kickoff": "2026-12-14T19:45Z",
+   "prio": 9,
+   "live_score": "0-0",
+   "minute": "FT"
   },
   {
    "league": "La Liga 2",
@@ -4237,26 +4237,6 @@
    "kickoff": "2026-12-13T17:30Z",
    "prio": 11,
    "live_score": "2-2",
-   "minute": "FT"
-  },
-  {
-   "league": "Serie A",
-   "home": "Parma",
-   "away": "Fiorentina",
-   "status": "finished",
-   "conf": 67,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "2-1 (8%) · 1-2 (7%)",
-   "double_chance": "12 67%",
-   "corner": "N/D",
-   "over": "Over 2.5 54%",
-   "btts": "BTTS OUI 62%",
-   "analyse": "Resultat 1-0 | 1X2 OK | DC OK | O/U RATE | BTTS RATE | Score RATE | pronostic fige avant match",
-   "contexte": "Face-à-face (4 confrontations) : Parma 1V · 3N · Fiorentina 0V (scores : 0-0 x2, 1-1, 1-0)  ||  Parma : 19e/20 (8 pts en 12 m.) | repos 7 j | prochains : Sassuolo (Serie A, 6 j)  ||  Fiorentina : 15e/20 (12 pts en 12 m.) | repos 6 j | prochains : Napoli (Coupe d'Italie, 3 j), Bologna (Serie A, 7 j)",
-   "day": "2026-12-13",
-   "kickoff": "2026-12-13T17:00Z",
-   "prio": 3,
-   "live_score": "1-0",
    "minute": "FT"
   }
  ]
