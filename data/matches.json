@@ -1,18 +1,18 @@
 {
- "date": "2026-12-15 12:25 UTC",
+ "date": "2026-12-15 12:33 UTC",
  "version": "V17",
- "ts": "2026-12-15T12:25:41.554444+00:00",
+ "ts": "2026-12-15T12:33:57.209084+00:00",
  "stats": {
-  "n": 685,
-  "n_avant": 450,
+  "n": 686,
+  "n_avant": 451,
   "dc": 78,
   "over": 59,
   "btts": 54,
   "score": 18,
   "1x2": 57,
   "n_fav": 335,
-  "serre": 73,
-  "n_serre": 350,
+  "serre": 74,
+  "n_serre": 351,
   "base_dom": 47,
   "n_euro": 27,
   "dc_euro": 70,
@@ -25,7 +25,7 @@
  },
  "diag": [
   "Compétitions suivies : 92 dont 16 découvertes automatiquement",
-  "Matchs trouvés aujourd'hui par compétition : esp.copa_del_rey 5, rsa.1 5, eng.3 3, ind.2 2, eng.4 1, eng.league_cup 1, ita.coppa_italia 1, sco.2 1",
+  "Matchs trouvés aujourd'hui par compétition : esp.copa_del_rey 5, rsa.1 5, eng.3 3, eng.4 1, eng.league_cup 1, ita.coppa_italia 1, ind.2 1, sco.2 1",
   "Matchs ignorés car illisibles : 0",
   "Matchs sans données masqués (remplacés par d'autres) : 17",
   "Matchs africains affichés (à venir / live) : 0",
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:700~e:401879205\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 3 s"
+  "Durée du run : 5 s"
  ],
  "tickets": [
   {
@@ -132,8 +132,8 @@
        "pick": "Over 1.5 buts",
        "code": "O15",
        "p": 84,
-       "ok": null,
-       "score": null
+       "ok": true,
+       "score": "2-3"
       },
       {
        "id": "401880836",
@@ -2640,26 +2640,6 @@
  ],
  "matches": [
   {
-   "league": "Indian Football League",
-   "home": "Chanmari FC",
-   "away": "Gokulam Kerala FC",
-   "status": "live",
-   "conf": 77,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "1-2 (9%) · 2-1 (8%)",
-   "double_chance": "12 77%",
-   "corner": "N/D",
-   "over": "Over 2.5 64%",
-   "btts": "BTTS OUI 65%",
-   "analyse": "2026-12-15 | Buts attendus Chanmari FC 1.5 - Gokulam Kerala FC 1.7 | 1/N/2 : 34/23/43% | base sur 5 et 6 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (1 confrontation) : Chanmari FC 0V · 1N · Gokulam Kerala FC 0V (scores : 0-0) - trop peu pour influer  ||  Chanmari FC : repos 8 j | prochains : Bengaluru United FC (Indian Football League, 6 j)  ||  Gokulam Kerala FC : repos 7 j | prochains : Shillong Lajong FC (Indian Football League, 4 j)",
-   "day": "2026-12-15",
-   "kickoff": "2026-12-15T10:30Z",
-   "prio": 10,
-   "live_score": "2-3",
-   "minute": "90'+8'"
-  },
-  {
    "league": "League One",
    "home": "Barnsley",
    "away": "Milton Keynes Dons",
@@ -3378,6 +3358,26 @@
    "day": "2026-12-16",
    "kickoff": "2026-12-16T16:00Z",
    "prio": 13
+  },
+  {
+   "league": "Indian Football League",
+   "home": "Chanmari FC",
+   "away": "Gokulam Kerala FC",
+   "status": "finished",
+   "conf": 77,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "1-2 (9%) · 2-1 (8%)",
+   "double_chance": "12 77%",
+   "corner": "N/D",
+   "over": "Over 2.5 64%",
+   "btts": "BTTS OUI 65%",
+   "analyse": "Resultat 2-3 | 1X2 OK | DC OK | O/U OK | BTTS OK | Score RATE | pronostic fige avant match",
+   "contexte": "Face-à-face (1 confrontation) : Chanmari FC 0V · 1N · Gokulam Kerala FC 0V (scores : 0-0) - trop peu pour influer  ||  Chanmari FC : repos 8 j | prochains : Bengaluru United FC (Indian Football League, 6 j)  ||  Gokulam Kerala FC : repos 7 j | prochains : Shillong Lajong FC (Indian Football League, 4 j)",
+   "day": "2026-12-15",
+   "kickoff": "2026-12-15T10:30Z",
+   "prio": 10,
+   "live_score": "2-3",
+   "minute": "FT"
   },
   {
    "league": "A-League",
@@ -4157,26 +4157,6 @@
    "kickoff": "2026-12-13T18:15Z",
    "prio": 9,
    "live_score": "2-2",
-   "minute": "FT"
-  },
-  {
-   "league": "Liga Portugal",
-   "home": "Vitória de Guimaraes",
-   "away": "Alverca",
-   "status": "finished",
-   "conf": 73,
-   "victoire": "Serré : Nul ou Alverca",
-   "score_exact": "0-1 (14%) · 0-0 (11%)",
-   "double_chance": "X2 73%",
-   "corner": "N/D",
-   "over": "Under 2.5 63%",
-   "btts": "BTTS NON 57%",
-   "analyse": "Resultat 2-1 | 1X2 RATE | DC RATE | O/U RATE | BTTS RATE | Score RATE | pronostic fige avant match",
-   "contexte": "Face-à-face (2 confrontations) : Vitória de Guimaraes 0V · 1N · Alverca 1V (scores : 0-2, 1-1) - trop peu pour influer  ||  Vitória de Guimaraes : 16e/18 (8 pts en 10 m.) | repos 7 j | prochains : Santa Clara (Liga Portugal, 7 j)  ||  Alverca : 7e/18 (16 pts en 9 m.) | repos 6 j | prochains : Gil Vicente (Liga Portugal, 6 j)",
-   "day": "2026-12-13",
-   "kickoff": "2026-12-13T18:00Z",
-   "prio": 9,
-   "live_score": "2-1",
    "minute": "FT"
   }
  ]
