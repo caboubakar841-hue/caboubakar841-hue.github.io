@@ -1,7 +1,7 @@
 {
- "date": "2026-12-15 19:39 UTC",
+ "date": "2026-12-15 19:47 UTC",
  "version": "V17",
- "ts": "2026-12-15T19:39:26.713172+00:00",
+ "ts": "2026-12-15T19:47:47.813043+00:00",
  "stats": {
   "n": 687,
   "n_avant": 452,
@@ -30,13 +30,205 @@
   "Matchs sans données masqués (remplacés par d'autres) : 16",
   "Matchs africains affichés (à venir / live) : 0",
   "Matchs ajoutés par le filet « tous les matchs ESPN » : 39",
-  "Cartes à venir affichées : 40 (jours : 2026-12-15, 2026-12-16, 2026-12-17)",
+  "Cartes à venir affichées : 40 (jours : 2026-12-16, 2026-12-17)",
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:700~e:401879205\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 7 s"
+  "Durée du run : 18 s"
  ],
  "tickets": [
+  {
+   "v": 2,
+   "day": "2026-12-16",
+   "eligible": 14,
+   "tickets": [
+    {
+     "name": "Ticket 10 matchs (risqué)",
+     "rule": "60 à 79 %",
+     "target": 10,
+     "n": 10,
+     "legs": [
+      {
+       "id": "401923302",
+       "match": "Southampton vs Brighton & Hove Albion",
+       "league": "English WSL Players Cup",
+       "time": "19:00",
+       "pick": "Under 3.5 buts",
+       "code": "U35",
+       "p": 73,
+       "ok": null,
+       "score": null
+      },
+      {
+       "id": "401942558",
+       "match": "Atlético de San Luis vs Atlante",
+       "league": "Club Friendly",
+       "time": "20:00",
+       "pick": "Under 3.5 buts",
+       "code": "U35",
+       "p": 72,
+       "ok": null,
+       "score": null
+      },
+      {
+       "id": "401882466",
+       "match": "Tenerife (F) vs Alavés (F)",
+       "league": "Liga F (F)",
+       "time": "19:00",
+       "pick": "Over 1.5 buts",
+       "code": "O15",
+       "p": 72,
+       "ok": null,
+       "score": null
+      },
+      {
+       "id": "401923388",
+       "match": "Watford vs West Ham United",
+       "league": "English WSL Players Cup",
+       "time": "19:00",
+       "pick": "Over 2.5 buts",
+       "code": "O25",
+       "p": 72,
+       "ok": null,
+       "score": null
+      },
+      {
+       "id": "401923277",
+       "match": "Sunderland vs Everton",
+       "league": "English WSL Players Cup",
+       "time": "19:00",
+       "pick": "Under 3.5 buts",
+       "code": "U35",
+       "p": 71,
+       "ok": null,
+       "score": null
+      },
+      {
+       "id": "401916968",
+       "match": "OH Leuven vs Chelsea",
+       "league": "UEFA Women's Champions League",
+       "time": "20:00",
+       "pick": "Double chance X2 (nul ou Chelsea)",
+       "code": "X2",
+       "p": 71,
+       "ok": null,
+       "score": null
+      },
+      {
+       "id": "401923384",
+       "match": "Ipswich Town vs Tottenham Hotspur",
+       "league": "English WSL Players Cup",
+       "time": "19:00",
+       "pick": "Under 3.5 buts",
+       "code": "U35",
+       "p": 71,
+       "ok": null,
+       "score": null
+      },
+      {
+       "id": "401931554",
+       "match": "Paris Saint-Germain vs Mamelodi Sundowns",
+       "league": "FIFA Intercontinental Cup",
+       "time": "16:00",
+       "pick": "Victoire Paris Saint-Germain",
+       "code": "H",
+       "p": 71,
+       "ok": null,
+       "score": null
+      },
+      {
+       "id": "401877526",
+       "match": "Gamba Osaka vs Kashiwa Reysol",
+       "league": "J1 League",
+       "time": "10:00",
+       "pick": "Double chance X2 (nul ou Kashiwa Reysol)",
+       "code": "X2",
+       "p": 70,
+       "ok": null,
+       "score": null
+      },
+      {
+       "id": "401940752",
+       "match": "América de Cali vs Once Caldas",
+       "league": "Copa Colombia",
+       "time": "00:30",
+       "pick": "Over 1.5 buts",
+       "code": "O15",
+       "p": 69,
+       "ok": null,
+       "score": null
+      }
+     ],
+     "combined": 3.3,
+     "status": "en cours"
+    },
+    {
+     "name": "Ticket 5 matchs (sûr)",
+     "rule": "80 % ou plus",
+     "target": 5,
+     "n": 5,
+     "legs": [
+      {
+       "id": "401932557",
+       "match": "PSV Eindhoven vs Vitesse",
+       "league": "Dutch KNVB Beker",
+       "time": "20:00",
+       "pick": "Double chance 1X (PSV Eindhoven ou nul)",
+       "code": "1X",
+       "p": 95,
+       "ok": null,
+       "score": null
+      },
+      {
+       "id": "401923257",
+       "match": "Aston Villa vs Sheffield United",
+       "league": "English WSL Players Cup",
+       "time": "19:00",
+       "pick": "Over 1.5 buts",
+       "code": "O15",
+       "p": 93,
+       "ok": null,
+       "score": null
+      },
+      {
+       "id": "401916971",
+       "match": "Internazionale vs Arsenal",
+       "league": "UEFA Women's Champions League",
+       "time": "20:00",
+       "pick": "Over 1.5 buts",
+       "code": "O15",
+       "p": 92,
+       "ok": null,
+       "score": null
+      },
+      {
+       "id": "401916972",
+       "match": "Bayern Munich vs Barcelona",
+       "league": "UEFA Women's Champions League",
+       "time": "20:00",
+       "pick": "Over 1.5 buts",
+       "code": "O15",
+       "p": 92,
+       "ok": null,
+       "score": null
+      },
+      {
+       "id": "401916969",
+       "match": "Manchester City vs Austria Vienna",
+       "league": "UEFA Women's Champions League",
+       "time": "20:00",
+       "pick": "Double chance 1X (Manchester City ou nul)",
+       "code": "1X",
+       "p": 91,
+       "ok": null,
+       "score": null
+      }
+     ],
+     "combined": 68.1,
+     "status": "en cours"
+    }
+   ]
+  },
   {
    "v": 2,
    "day": "2026-12-15",
@@ -2444,198 +2636,6 @@
      "status": "en cours"
     }
    ]
-  },
-  {
-   "v": 2,
-   "day": "2026-12-02",
-   "eligible": 26,
-   "tickets": [
-    {
-     "name": "Ticket 10 matchs (risqué)",
-     "rule": "60 à 79 %",
-     "target": 10,
-     "n": 10,
-     "legs": [
-      {
-       "id": "401912592",
-       "match": "Jeonbuk Hyundai Motors vs Gamba Osaka",
-       "league": "AFC Champions League",
-       "time": "10:00",
-       "pick": "Double chance 12 (pas de nul)",
-       "code": "12",
-       "p": 76,
-       "ok": true,
-       "score": "1-0"
-      },
-      {
-       "id": "401878321",
-       "match": "St Johnstone vs St Mirren",
-       "league": "Scottish Premiership",
-       "time": "19:45",
-       "pick": "Double chance 1X (St Johnstone ou nul)",
-       "code": "1X",
-       "p": 76,
-       "ok": false,
-       "score": "1-4"
-      },
-      {
-       "id": "401930044",
-       "match": "Real Potosí vs Universitario de Vinto",
-       "league": "Liga Bolivie",
-       "time": "00:30",
-       "pick": "Double chance 12 (pas de nul)",
-       "code": "12",
-       "p": 72,
-       "ok": true,
-       "score": "0-1"
-      },
-      {
-       "id": "401912591",
-       "match": "Port FC vs Kashima Antlers",
-       "league": "AFC Champions League",
-       "time": "12:15",
-       "pick": "Over 2.5 buts",
-       "code": "O25",
-       "p": 72,
-       "ok": false,
-       "score": "1-1"
-      },
-      {
-       "id": "401879220",
-       "match": "Hull City vs Nottingham Forest",
-       "league": "Premier League",
-       "time": "19:30",
-       "pick": "Double chance 12 (pas de nul)",
-       "code": "12",
-       "p": 72,
-       "ok": false,
-       "score": "1-1"
-      },
-      {
-       "id": "401879223",
-       "match": "AFC Bournemouth vs Brighton & Hove Albion",
-       "league": "Premier League",
-       "time": "20:15",
-       "pick": "Double chance X2 (nul ou Brighton & Hove Albion)",
-       "code": "X2",
-       "p": 71,
-       "ok": true,
-       "score": "0-0"
-      },
-      {
-       "id": "401917874",
-       "match": "Panama vs Haiti",
-       "league": "Concacaf W Championship",
-       "time": "21:30",
-       "pick": "Under 3.5 buts",
-       "code": "U35",
-       "p": 71,
-       "ok": null,
-       "score": null
-      },
-      {
-       "id": "401917924",
-       "match": "United States vs Jamaica",
-       "league": "Concacaf W Championship",
-       "time": "01:30",
-       "pick": "Victoire United States",
-       "code": "H",
-       "p": 71,
-       "ok": null,
-       "score": null
-      },
-      {
-       "id": "401878751",
-       "match": "Aston Villa vs Everton",
-       "league": "Premier League",
-       "time": "20:15",
-       "pick": "Over 1.5 buts",
-       "code": "O15",
-       "p": 71,
-       "ok": true,
-       "score": "2-1"
-      },
-      {
-       "id": "401878323",
-       "match": "Kilmarnock vs Hibernian",
-       "league": "Scottish Premiership",
-       "time": "19:45",
-       "pick": "Double chance 12 (pas de nul)",
-       "code": "12",
-       "p": 71,
-       "ok": true,
-       "score": "1-2"
-      }
-     ],
-     "combined": 4.0,
-     "status": "perdu"
-    },
-    {
-     "name": "Ticket 5 matchs (sûr)",
-     "rule": "80 % ou plus",
-     "target": 5,
-     "n": 5,
-     "legs": [
-      {
-       "id": "401937337",
-       "match": "Colón (Santa Fe) vs Tristán Suárez",
-       "league": "Argentine Nacional B",
-       "time": "23:00",
-       "pick": "Under 3.5 buts",
-       "code": "U35",
-       "p": 98,
-       "ok": true,
-       "score": "1-0"
-      },
-      {
-       "id": "401879222",
-       "match": "Chelsea vs Crystal Palace",
-       "league": "Premier League",
-       "time": "19:30",
-       "pick": "Over 1.5 buts",
-       "code": "O15",
-       "p": 95,
-       "ok": true,
-       "score": "2-1"
-      },
-      {
-       "id": "401878324",
-       "match": "Heart of Midlothian vs Aberdeen",
-       "league": "Scottish Premiership",
-       "time": "19:45",
-       "pick": "Over 1.5 buts",
-       "code": "O15",
-       "p": 91,
-       "ok": true,
-       "score": "4-1"
-      },
-      {
-       "id": "401882700",
-       "match": "Barcelona vs Atlético Madrid",
-       "league": "La Liga",
-       "time": "20:30",
-       "pick": "Over 1.5 buts",
-       "code": "O15",
-       "p": 91,
-       "ok": true,
-       "score": "2-1"
-      },
-      {
-       "id": "401882698",
-       "match": "Real Sociedad vs Real Madrid",
-       "league": "La Liga",
-       "time": "18:00",
-       "pick": "Over 1.5 buts",
-       "code": "O15",
-       "p": 90,
-       "ok": true,
-       "score": "0-4"
-      }
-     ],
-     "combined": 69.6,
-     "status": "gagné"
-    }
-   ]
   }
  ],
  "matches": [
@@ -2643,7 +2643,7 @@
    "league": "League One",
    "home": "Barnsley",
    "away": "Milton Keynes Dons",
-   "status": "today",
+   "status": "live",
    "conf": 65,
    "victoire": "Victoire Milton Keynes Dons",
    "score_exact": "1-2 (9%) · 1-3 (8%)",
@@ -2655,13 +2655,15 @@
    "contexte": "Face-à-face (2 confrontations) : Barnsley 1V · 1N · Milton Keynes Dons 0V (scores : 3-1, 4-4) - trop peu pour influer  ||  Barnsley : 24e/24 (7 pts en 15 m.) | repos 3 j | prochains : Huddersfield Town (League One, 4 j), Mansfield Town (League One, 11 j), Burton Albion (League One, 14 j)  ||  Milton Keynes Dons : 8e/24 (24 pts en 15 m.) | enjeu fort (proche d'une zone cle) | repos 3 j | prochains : Stockport County (League One, 4 j), Leyton Orient (League One, 11 j), Plymouth Argyle (League One, 14 j)",
    "day": "2026-12-15",
    "kickoff": "2026-12-15T19:45Z",
-   "prio": 9
+   "prio": 9,
+   "live_score": "0-0",
+   "minute": "3'"
   },
   {
    "league": "League One",
    "home": "Doncaster Rovers",
    "away": "Oxford United",
-   "status": "today",
+   "status": "live",
    "conf": 57,
    "victoire": "Victoire Oxford United",
    "score_exact": "1-2 (10%) · 1-3 (7%)",
@@ -2673,13 +2675,15 @@
    "contexte": "Doncaster Rovers : 18e/24 (15 pts en 14 m.) | repos 3 j | prochains : Wycombe Wanderers (League One, 4 j), Wigan Athletic (League One, 11 j), Cambridge United (League One, 14 j)  ||  Oxford United : 1e/24 (33 pts en 16 m.) | repos 3 j | prochains : AFC Wimbledon (League One, 4 j), Plymouth Argyle (League One, 11 j), Bromley (League One, 14 j)",
    "day": "2026-12-15",
    "kickoff": "2026-12-15T19:45Z",
-   "prio": 9
+   "prio": 9,
+   "live_score": "0-0",
+   "minute": "2'"
   },
   {
    "league": "League One",
    "home": "Peterborough United",
    "away": "Notts County",
-   "status": "today",
+   "status": "live",
    "conf": 68,
    "victoire": "Serré : Nul ou Notts County",
    "score_exact": "0-0 (18%) · 0-1 (16%)",
@@ -2691,13 +2695,15 @@
    "contexte": "Peterborough United : 21e/24 (12 pts en 15 m.) | enjeu fort (proche d'une zone cle) | repos 3 j | prochains : Wigan Athletic (League One, 4 j), Wycombe Wanderers (League One, 11 j), Reading (League One, 14 j)  ||  Notts County : 19e/24 (14 pts en 13 m.) | repos 3 j | prochains : Leyton Orient (League One, 4 j), Cambridge United (League One, 11 j), Wigan Athletic (League One, 14 j)",
    "day": "2026-12-15",
    "kickoff": "2026-12-15T19:45Z",
-   "prio": 9
+   "prio": 9,
+   "live_score": "0-0",
+   "minute": "3'"
   },
   {
    "league": "League Two",
    "home": "Colchester United",
    "away": "Port Vale",
-   "status": "today",
+   "status": "live",
    "conf": 74,
    "victoire": "Serré : pas de nul (12)",
    "score_exact": "1-2 (9%) · 2-1 (7%)",
@@ -2709,13 +2715,15 @@
    "contexte": "Face-à-face (2 confrontations) : Colchester United 1V · 1N · Port Vale 0V (scores : 1-1, 2-1) - trop peu pour influer  ||  Colchester United : 24e/24 (11 pts en 15 m.) | enjeu fort (proche d'une zone cle) | repos 3 j | prochains : Fleetwood Town (League Two, 5 j), Barnet (League Two, 11 j), Crawley Town (League Two, 14 j)  ||  Port Vale : 5e/24 (26 pts en 15 m.) | enjeu fort (proche d'une zone cle) | repos 3 j | prochains : Rotherham United (League Two, 4 j), Cheltenham Town (League Two, 11 j), Bristol Rovers (League Two, 14 j)",
    "day": "2026-12-15",
    "kickoff": "2026-12-15T19:45Z",
-   "prio": 9
+   "prio": 9,
+   "live_score": "0-0",
+   "minute": "3'"
   },
   {
    "league": "Scottish Championship",
    "home": "Dunfermline Athletic",
    "away": "Greenock Morton",
-   "status": "today",
+   "status": "live",
    "conf": 65,
    "victoire": "Victoire Dunfermline Athletic",
    "score_exact": "2-1 (8%) · 3-1 (7%)",
@@ -2727,7 +2735,9 @@
    "contexte": "⚠️ Peu ou pas de données pour : Dunfermline Athletic, Greenock Morton (estimation neutre, très incertaine). Face-à-face (8 confrontations) : Dunfermline Athletic 4V · 1N · Greenock Morton 3V (scores : 0-2 x3, 1-0 x2, 2-1)  ||  Dunfermline Athletic : repos 3 j | prochains : Livingston (Scottish Championship, 4 j), Raith Rovers (Scottish Championship, 11 j)  ||  Greenock Morton : repos 3 j | prochains : Arbroath (Scottish Championship, 4 j), Ayr United (Scottish Championship, 8 j)",
    "day": "2026-12-15",
    "kickoff": "2026-12-15T19:45Z",
-   "prio": 10
+   "prio": 10,
+   "live_score": "0-0",
+   "minute": "1'"
   },
   {
    "league": "Super League (GRE)",
@@ -3358,6 +3368,96 @@
    "day": "2026-12-16",
    "kickoff": "2026-12-16T20:00Z",
    "prio": 13
+  },
+  {
+   "league": "Taca de Portugal",
+   "home": "Sporting CP",
+   "away": "Atlético CP",
+   "status": "today",
+   "conf": 80,
+   "victoire": "Victoire Sporting CP",
+   "score_exact": "3-1 (8%) · 2-1 (8%)",
+   "double_chance": "1X 92%",
+   "corner": "N/D",
+   "over": "Over 2.5 76%",
+   "btts": "BTTS OUI 56%",
+   "analyse": "2026-12-16 | Buts attendus Sporting CP 3.1 - Atlético CP 0.9 | 1/N/2 : 80/12/8% | base sur 10 et 0 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "⚠️ Peu ou pas de données pour : Atlético CP (estimation neutre, très incertaine). Sporting CP : 3e/18 (20 pts en 10 m.) | repos 4 j | prochains : Estoril (Liga Portugal, 6 j), Benfica (Liga Portugal, 13 j)  ||  Atlético CP",
+   "day": "2026-12-16",
+   "kickoff": "2026-12-16T20:45Z",
+   "prio": 13
+  },
+  {
+   "league": "Bolivian Liga Profesional Promotion/Relegation Playoffs",
+   "home": "Mineros Potosí",
+   "away": "ABB",
+   "status": "today",
+   "conf": 78,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "2-1 (8%) · 1-2 (8%)",
+   "double_chance": "12 78%",
+   "corner": "N/D",
+   "over": "Over 2.5 67%",
+   "btts": "BTTS OUI 67%",
+   "analyse": "2026-12-16 | Buts attendus Mineros Potosí 1.8 - ABB 1.7 | 1/N/2 : 41/22/36% | base sur 0 et 13 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "⚠️ Peu ou pas de données pour : Mineros Potosí (estimation neutre, très incertaine). Mineros Potosí  ||  ABB : repos 4 j",
+   "day": "2026-12-16",
+   "kickoff": "2026-12-16T23:00Z",
+   "prio": 13
+  },
+  {
+   "league": "Conference League",
+   "home": "Ajax Amsterdam",
+   "away": "Getafe",
+   "status": "today",
+   "conf": 69,
+   "victoire": "Victoire Ajax Amsterdam",
+   "score_exact": "3-0 (9%) · 4-0 (5%)",
+   "double_chance": "1X 89%",
+   "corner": "N/D",
+   "over": "Over 2.5 51%",
+   "btts": "BTTS NON 57%",
+   "analyse": "2026-12-17 | Buts attendus Ajax Amsterdam 2.0 - Getafe 0.7 | 1/N/2 : 69/19/11% | base sur 13 et 13 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "⚠️ Coupe d'Europe : forces comparées via des coefficients de championnat estimés (moins fiable). Ajax Amsterdam : 2e/18 (28 pts en 13 m.) | repos 4 j | prochains : Go Ahead Eagles (Eredivisie, 3 j)  ||  Getafe : 18e/20 (10 pts en 13 m.) | repos 4 j | prochains : Levante (La Liga, 3 j)",
+   "day": "2026-12-17",
+   "kickoff": "2026-12-17T20:00Z",
+   "prio": 2
+  },
+  {
+   "league": "Conference League",
+   "home": "KAA Gent",
+   "away": "SK Brann",
+   "status": "today",
+   "conf": 64,
+   "victoire": "Victoire KAA Gent",
+   "score_exact": "3-0 (8%) · 4-0 (4%)",
+   "double_chance": "1X 85%",
+   "corner": "N/D",
+   "over": "Over 2.5 52%",
+   "btts": "BTTS NON 52%",
+   "analyse": "2026-12-17 | Buts attendus KAA Gent 1.9 - SK Brann 0.8 | 1/N/2 : 64/21/15% | base sur 11 et 3 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "⚠️ Coupe d'Europe : forces comparées via des coefficients de championnat estimés (moins fiable). KAA Gent : 4e/18 (20 pts en 11 m.) | repos 4 j | prochains : KVC Westerlo (Pro League, 3 j), Antwerp (Pro League, 10 j)  ||  SK Brann : repos 4 j",
+   "day": "2026-12-17",
+   "kickoff": "2026-12-17T20:00Z",
+   "prio": 2
+  },
+  {
+   "league": "Conference League",
+   "home": "Panathinaikos",
+   "away": "Brighton & Hove Albion",
+   "status": "today",
+   "conf": 71,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "0-1 (13%) · 1-0 (11%)",
+   "double_chance": "12 71%",
+   "corner": "N/D",
+   "over": "Under 2.5 62%",
+   "btts": "BTTS NON 55%",
+   "analyse": "2026-12-17 | Buts attendus Panathinaikos 1.0 - Brighton & Hove Albion 1.2 | 1/N/2 : 32/29/39% | base sur 13 et 13 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "⚠️ Coupe d'Europe : forces comparées via des coefficients de championnat estimés (moins fiable). Panathinaikos : 1e/14 (36 pts en 13 m.) | repos 4 j | prochains : Iraklis (Super League (GRE), 3 j)  ||  Brighton & Hove Albion : 2e/20 (24 pts en 13 m.) | repos 4 j | prochains : Ipswich Town (Premier League, 3 j), Fulham (Premier League, 9 j), Tottenham Hotspur (Premier League, 12 j)",
+   "day": "2026-12-17",
+   "kickoff": "2026-12-17T20:00Z",
+   "prio": 2
   },
   {
    "league": "South African Premiership",
