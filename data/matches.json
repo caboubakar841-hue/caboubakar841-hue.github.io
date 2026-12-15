@@ -1,7 +1,7 @@
 {
- "date": "2026-12-15 19:14 UTC",
+ "date": "2026-12-15 19:22 UTC",
  "version": "V17",
- "ts": "2026-12-15T19:14:26.895668+00:00",
+ "ts": "2026-12-15T19:22:44.920580+00:00",
  "stats": {
   "n": 687,
   "n_avant": 452,
@@ -25,7 +25,7 @@
  },
  "diag": [
   "Compétitions suivies : 92 dont 16 découvertes automatiquement",
-  "Matchs trouvés aujourd'hui par compétition : esp.copa_del_rey 5, rsa.1 5, eng.3 3, eng.4 1, eng.league_cup 1, ita.coppa_italia 1, sco.2 1",
+  "Matchs trouvés aujourd'hui par compétition : esp.copa_del_rey 5, eng.3 3, rsa.1 3, eng.4 1, eng.league_cup 1, ita.coppa_italia 1, sco.2 1",
   "Matchs ignorés car illisibles : 0",
   "Matchs sans données masqués (remplacés par d'autres) : 16",
   "Matchs africains affichés (à venir / live) : 0",
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:700~e:401879205\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 4 s"
+  "Durée du run : 3 s"
  ],
  "tickets": [
   {
@@ -2657,47 +2657,7 @@
    "kickoff": "2026-12-15T17:30Z",
    "prio": 9,
    "live_score": "0-1",
-   "minute": "81'"
-  },
-  {
-   "league": "South African Premiership",
-   "home": "Durban City",
-   "away": "Marumo Gallants",
-   "status": "live",
-   "conf": 72,
-   "victoire": "Serré : Nul ou Durban City",
-   "score_exact": "1-0 (17%) · 0-0 (16%)",
-   "double_chance": "1X 72%",
-   "corner": "N/D",
-   "over": "Under 2.5 73%",
-   "btts": "BTTS NON 65%",
-   "analyse": "2026-12-15 | Buts attendus Durban City 1.0 - Marumo Gallants 0.8 | 1/N/2 : 40/32/28% | base sur 1 et 2 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "⚠️ Peu ou pas de données pour : Durban City, Marumo Gallants (estimation neutre, très incertaine). Face-à-face (2 confrontations) : Durban City 2V · 0N · Marumo Gallants 0V (scores : 1-0 x2) - trop peu pour influer  ||  Durban City : repos 7 j | prochains : Chippa United (South African Premiership, 5 j)  ||  Marumo Gallants : repos 11 j | prochains : Kaizer Chiefs (South African Premiership, 4 j)",
-   "day": "2026-12-15",
-   "kickoff": "2026-12-15T17:30Z",
-   "prio": 9,
-   "live_score": "0-2",
-   "minute": "87'"
-  },
-  {
-   "league": "South African Premiership",
-   "home": "Kaizer Chiefs",
-   "away": "TS Galaxy FC",
-   "status": "live",
-   "conf": 80,
-   "victoire": "Serré : Nul ou Kaizer Chiefs",
-   "score_exact": "0-0 (17%) · 1-0 (12%)",
-   "double_chance": "1X 80%",
-   "corner": "N/D",
-   "over": "Under 2.5 68%",
-   "btts": "BTTS NON 56%",
-   "analyse": "2026-12-15 | Buts attendus Kaizer Chiefs 1.3 - TS Galaxy FC 0.8 | 1/N/2 : 39/42/20% | base sur 2 et 1 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "⚠️ Peu ou pas de données pour : Kaizer Chiefs, TS Galaxy FC (estimation neutre, très incertaine). Face-à-face (8 confrontations) : Kaizer Chiefs 1V · 6N · TS Galaxy FC 1V (scores : 2-2 x2, 0-0 x2, 1-1 x2)  ||  Kaizer Chiefs : repos 10 j | prochains : Marumo Gallants (South African Premiership, 4 j)  ||  TS Galaxy FC : repos 9 j | prochains : Milford FC (South African Premiership, 5 j)",
-   "day": "2026-12-15",
-   "kickoff": "2026-12-15T17:30Z",
-   "prio": 9,
-   "live_score": "1-1",
-   "minute": "87'"
+   "minute": "89'"
   },
   {
    "league": "South African Premiership",
@@ -2717,7 +2677,7 @@
    "kickoff": "2026-12-15T17:30Z",
    "prio": 9,
    "live_score": "1-1",
-   "minute": "86'"
+   "minute": "90'+5'"
   },
   {
    "league": "South African Premiership",
@@ -2737,7 +2697,7 @@
    "kickoff": "2026-12-15T17:30Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "84'"
+   "minute": "90'+2'"
   },
   {
    "league": "League One",
@@ -3458,6 +3418,46 @@
    "day": "2026-12-16",
    "kickoff": "2026-12-16T20:00Z",
    "prio": 13
+  },
+  {
+   "league": "South African Premiership",
+   "home": "Durban City",
+   "away": "Marumo Gallants",
+   "status": "finished",
+   "conf": 72,
+   "victoire": "Serré : Nul ou Durban City",
+   "score_exact": "1-0 (17%) · 0-0 (16%)",
+   "double_chance": "1X 72%",
+   "corner": "N/D",
+   "over": "Under 2.5 73%",
+   "btts": "BTTS NON 65%",
+   "analyse": "Resultat 0-2 | 1X2 RATE | DC RATE | O/U OK | BTTS OK | Score RATE | pronostic fige avant match",
+   "contexte": "⚠️ Peu ou pas de données pour : Durban City, Marumo Gallants (estimation neutre, très incertaine). Face-à-face (2 confrontations) : Durban City 2V · 0N · Marumo Gallants 0V (scores : 1-0 x2) - trop peu pour influer  ||  Durban City : repos 7 j | prochains : Chippa United (South African Premiership, 5 j)  ||  Marumo Gallants : repos 11 j | prochains : Kaizer Chiefs (South African Premiership, 4 j)",
+   "day": "2026-12-15",
+   "kickoff": "2026-12-15T17:30Z",
+   "prio": 9,
+   "live_score": "0-2",
+   "minute": "FT"
+  },
+  {
+   "league": "South African Premiership",
+   "home": "Kaizer Chiefs",
+   "away": "TS Galaxy FC",
+   "status": "finished",
+   "conf": 80,
+   "victoire": "Serré : Nul ou Kaizer Chiefs",
+   "score_exact": "0-0 (17%) · 1-0 (12%)",
+   "double_chance": "1X 80%",
+   "corner": "N/D",
+   "over": "Under 2.5 68%",
+   "btts": "BTTS NON 56%",
+   "analyse": "Resultat 1-1 | 1X2 OK | DC OK | O/U OK | BTTS RATE | Score RATE | pronostic fige avant match",
+   "contexte": "⚠️ Peu ou pas de données pour : Kaizer Chiefs, TS Galaxy FC (estimation neutre, très incertaine). Face-à-face (8 confrontations) : Kaizer Chiefs 1V · 6N · TS Galaxy FC 1V (scores : 2-2 x2, 0-0 x2, 1-1 x2)  ||  Kaizer Chiefs : repos 10 j | prochains : Marumo Gallants (South African Premiership, 4 j)  ||  TS Galaxy FC : repos 9 j | prochains : Milford FC (South African Premiership, 5 j)",
+   "day": "2026-12-15",
+   "kickoff": "2026-12-15T17:30Z",
+   "prio": 9,
+   "live_score": "1-1",
+   "minute": "FT"
   },
   {
    "league": "Saudi Pro League",
@@ -4217,46 +4217,6 @@
    "kickoff": "2026-12-13T19:00Z",
    "prio": 3,
    "live_score": "2-1",
-   "minute": "FT"
-  },
-  {
-   "league": "Eredivisie",
-   "home": "Ajax Amsterdam",
-   "away": "SC Cambuur",
-   "status": "finished",
-   "conf": 51,
-   "victoire": "Victoire Ajax Amsterdam",
-   "score_exact": "2-1 (8%) · 3-1 (6%)",
-   "double_chance": "12 80%",
-   "corner": "N/D",
-   "over": "Over 2.5 75%",
-   "btts": "BTTS OUI 72%",
-   "analyse": "Resultat 2-1 | 1X2 OK | DC OK | O/U OK | BTTS OK | Score OK | pronostic fige avant match",
-   "contexte": "Face-à-face (2 confrontations) : Ajax Amsterdam 2V · 0N · SC Cambuur 0V (scores : 4-0, 5-0) - trop peu pour influer  ||  Ajax Amsterdam : 3e/18 (28 pts en 13 m.) | repos 3 j | match europeen proche : rotation possible | prochains : Getafe (Conference League, 4 j), Go Ahead Eagles (Eredivisie, 7 j)  ||  SC Cambuur : 6e/18 (19 pts en 12 m.) | repos 7 j | prochains : FC Groningen (Eredivisie, 7 j)",
-   "day": "2026-12-13",
-   "kickoff": "2026-12-13T19:00Z",
-   "prio": 9,
-   "live_score": "2-1",
-   "minute": "FT"
-  },
-  {
-   "league": "Liga Equateur",
-   "home": "Independiente del Valle",
-   "away": "Barcelona SC",
-   "status": "finished",
-   "conf": 52,
-   "victoire": "Victoire Independiente del Valle",
-   "score_exact": "2-1 (10%) · 3-1 (6%)",
-   "double_chance": "1X 77%",
-   "corner": "N/D",
-   "over": "Over 2.5 52%",
-   "btts": "BTTS OUI 53%",
-   "analyse": "Resultat 1-1 | 1X2 RATE | DC OK | O/U RATE | BTTS OK | Score RATE | pronostic fige avant match",
-   "contexte": "Face-à-face (8 confrontations) : Independiente del Valle 4V · 2N · Barcelona SC 2V (scores : 1-1 x2, 1-0 x2, 2-3)  ||  Independiente del Valle : repos 8 j  ||  Barcelona SC : repos 7 j",
-   "day": "2026-12-13",
-   "kickoff": "2026-12-13T19:00Z",
-   "prio": 12,
-   "live_score": "1-1",
    "minute": "FT"
   }
  ]
