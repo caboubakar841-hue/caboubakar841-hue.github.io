@@ -1,7 +1,7 @@
 {
- "date": "2026-12-15 10:28 UTC",
+ "date": "2026-12-15 10:37 UTC",
  "version": "V17",
- "ts": "2026-12-15T10:28:31.340822+00:00",
+ "ts": "2026-12-15T10:37:02.790932+00:00",
  "stats": {
   "n": 685,
   "n_avant": 450,
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:700~e:401879205\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 7 s"
+  "Durée du run : 5 s"
  ],
  "tickets": [
   {
@@ -2640,6 +2640,26 @@
  ],
  "matches": [
   {
+   "league": "Indian Football League",
+   "home": "Chanmari FC",
+   "away": "Gokulam Kerala FC",
+   "status": "live",
+   "conf": 77,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "1-2 (9%) · 2-1 (8%)",
+   "double_chance": "12 77%",
+   "corner": "N/D",
+   "over": "Over 2.5 64%",
+   "btts": "BTTS OUI 65%",
+   "analyse": "2026-12-15 | Buts attendus Chanmari FC 1.5 - Gokulam Kerala FC 1.7 | 1/N/2 : 34/23/43% | base sur 5 et 6 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (1 confrontation) : Chanmari FC 0V · 1N · Gokulam Kerala FC 0V (scores : 0-0) - trop peu pour influer  ||  Chanmari FC : repos 8 j | prochains : Bengaluru United FC (Indian Football League, 6 j)  ||  Gokulam Kerala FC : repos 7 j | prochains : Shillong Lajong FC (Indian Football League, 4 j)",
+   "day": "2026-12-15",
+   "kickoff": "2026-12-15T10:30Z",
+   "prio": 10,
+   "live_score": "1-0",
+   "minute": "7'"
+  },
+  {
    "league": "League One",
    "home": "Barnsley",
    "away": "Milton Keynes Dons",
@@ -2800,24 +2820,6 @@
    "day": "2026-12-15",
    "kickoff": "2026-12-15T17:30Z",
    "prio": 9
-  },
-  {
-   "league": "Indian Football League",
-   "home": "Chanmari FC",
-   "away": "Gokulam Kerala FC",
-   "status": "today",
-   "conf": 77,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "1-2 (9%) · 2-1 (8%)",
-   "double_chance": "12 77%",
-   "corner": "N/D",
-   "over": "Over 2.5 64%",
-   "btts": "BTTS OUI 65%",
-   "analyse": "2026-12-15 | Buts attendus Chanmari FC 1.5 - Gokulam Kerala FC 1.7 | 1/N/2 : 34/23/43% | base sur 5 et 6 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (1 confrontation) : Chanmari FC 0V · 1N · Gokulam Kerala FC 0V (scores : 0-0) - trop peu pour influer  ||  Chanmari FC : repos 8 j | prochains : Bengaluru United FC (Indian Football League, 6 j)  ||  Gokulam Kerala FC : repos 7 j | prochains : Shillong Lajong FC (Indian Football League, 4 j)",
-   "day": "2026-12-15",
-   "kickoff": "2026-12-15T10:30Z",
-   "prio": 10
   },
   {
    "league": "Indian Football League",
@@ -3357,6 +3359,24 @@
    "contexte": "Atlético de San Luis : repos 26 j  ||  Atlante : repos 26 j",
    "day": "2026-12-16",
    "kickoff": "2026-12-16T20:00Z",
+   "prio": 13
+  },
+  {
+   "league": "Saudi Pro League",
+   "home": "Al Fayha",
+   "away": "Al Nassr",
+   "status": "today",
+   "conf": 55,
+   "victoire": "Victoire Al Nassr",
+   "score_exact": "1-2 (8%) · 1-3 (7%)",
+   "double_chance": "12 81%",
+   "corner": "N/D",
+   "over": "Over 2.5 76%",
+   "btts": "BTTS OUI 73%",
+   "analyse": "2026-12-16 | Buts attendus Al Fayha 1.6 - Al Nassr 2.4 | 1/N/2 : 25/19/55% | base sur 0 et 5 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "⚠️ Peu ou pas de données pour : Al Fayha (estimation neutre, très incertaine). Al Fayha  ||  Al Nassr : repos 8 j | prochains : Al Wasl (AFC Champions League, 11 j)",
+   "day": "2026-12-16",
+   "kickoff": "2026-12-16T16:00Z",
    "prio": 13
   },
   {
