@@ -1,7 +1,7 @@
 {
- "date": "2026-12-15 23:08 UTC",
+ "date": "2026-12-15 23:16 UTC",
  "version": "V17",
- "ts": "2026-12-15T23:08:21.417884+00:00",
+ "ts": "2026-12-15T23:16:49.603797+00:00",
  "stats": {
   "n": 691,
   "n_avant": 456,
@@ -25,7 +25,7 @@
  },
  "diag": [
   "Compétitions suivies : 92 dont 16 découvertes automatiquement",
-  "Matchs trouvés aujourd'hui par compétition : esp.copa_del_rey 1",
+  "Matchs trouvés aujourd'hui par compétition : aucun",
   "Matchs ignorés car illisibles : 0",
   "Matchs sans données masqués (remplacés par d'autres) : 16",
   "Matchs africains affichés (à venir / live) : 0",
