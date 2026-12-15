@@ -1,7 +1,7 @@
 {
- "date": "2026-12-15 18:15 UTC",
+ "date": "2026-12-15 18:24 UTC",
  "version": "V17",
- "ts": "2026-12-15T18:15:56.027186+00:00",
+ "ts": "2026-12-15T18:24:15.280406+00:00",
  "stats": {
   "n": 687,
   "n_avant": 452,
@@ -2657,7 +2657,7 @@
    "kickoff": "2026-12-15T17:30Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "44'"
+   "minute": "HT"
   },
   {
    "league": "South African Premiership",
@@ -2676,8 +2676,8 @@
    "day": "2026-12-15",
    "kickoff": "2026-12-15T17:30Z",
    "prio": 9,
-   "live_score": "0-0",
-   "minute": "45'+1'"
+   "live_score": "0-1",
+   "minute": "HT"
   },
   {
    "league": "South African Premiership",
@@ -2697,7 +2697,7 @@
    "kickoff": "2026-12-15T17:30Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "45'+1'"
+   "minute": "HT"
   },
   {
    "league": "South African Premiership",
@@ -2717,7 +2717,7 @@
    "kickoff": "2026-12-15T17:30Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "45'"
+   "minute": "HT"
   },
   {
    "league": "South African Premiership",
@@ -2737,7 +2737,7 @@
    "kickoff": "2026-12-15T17:30Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "45'"
+   "minute": "HT"
   },
   {
    "league": "Saudi Pro League",
@@ -2757,7 +2757,7 @@
    "kickoff": "2026-12-15T17:00Z",
    "prio": 13,
    "live_score": "2-1",
-   "minute": "54'"
+   "minute": "63'"
   },
   {
    "league": "League One",
