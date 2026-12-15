@@ -1,7 +1,7 @@
 {
- "date": "2026-12-15 20:21 UTC",
+ "date": "2026-12-15 20:29 UTC",
  "version": "V17",
- "ts": "2026-12-15T20:21:36.014578+00:00",
+ "ts": "2026-12-15T20:29:52.834425+00:00",
  "stats": {
   "n": 687,
   "n_avant": 452,
@@ -2656,8 +2656,8 @@
    "day": "2026-12-15",
    "kickoff": "2026-12-15T19:45Z",
    "prio": 9,
-   "live_score": "0-0",
-   "minute": "36'"
+   "live_score": "1-0",
+   "minute": "45'"
   },
   {
    "league": "League One",
@@ -2677,7 +2677,7 @@
    "kickoff": "2026-12-15T19:45Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "36'"
+   "minute": "44'"
   },
   {
    "league": "League One",
@@ -2696,8 +2696,8 @@
    "day": "2026-12-15",
    "kickoff": "2026-12-15T19:45Z",
    "prio": 9,
-   "live_score": "0-1",
-   "minute": "37'"
+   "live_score": "0-2",
+   "minute": "45'"
   },
   {
    "league": "League Two",
@@ -2717,7 +2717,7 @@
    "kickoff": "2026-12-15T19:45Z",
    "prio": 9,
    "live_score": "2-0",
-   "minute": "37'"
+   "minute": "45'"
   },
   {
    "league": "Scottish Championship",
@@ -2737,7 +2737,7 @@
    "kickoff": "2026-12-15T19:45Z",
    "prio": 10,
    "live_score": "0-0",
-   "minute": "35'"
+   "minute": "43'"
   },
   {
    "league": "Super League (GRE)",
