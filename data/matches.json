@@ -1,7 +1,7 @@
 {
- "date": "2026-12-16 01:47 UTC",
+ "date": "2026-12-16 01:56 UTC",
  "version": "V17",
- "ts": "2026-12-16T01:47:46.387095+00:00",
+ "ts": "2026-12-16T01:56:12.976423+00:00",
  "stats": {
   "n": 657,
   "n_avant": 433,
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:3920~e:401932185\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 7 s"
+  "Durée du run : 22 s"
  ],
  "tickets": [
   {
@@ -2657,7 +2657,7 @@
    "kickoff": "2026-12-16T00:30Z",
    "prio": 13,
    "live_score": "1-0",
-   "minute": "59'"
+   "minute": "68'"
   },
   {
    "league": "Super League (GRE)",
@@ -2834,7 +2834,7 @@
    "over": "Over 2.5 79%",
    "btts": "BTTS OUI 70%",
    "analyse": "2026-12-16 | Buts attendus Aston Villa 2.8 - Sheffield United 1.3 | 1/N/2 : 68/16/16% | base sur 13 et 17 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Aston Villa : 4e/20 (22 pts en 13 m.) | repos 3 j | prochains : Chelsea (Premier League, 5 j), Leeds United (Premier League, 10 j)  ||  Sheffield United : 10e/24 (26 pts en 17 m.) | repos 4 j | prochains : West Bromwich Albion (Championship, 2 j), Middlesbrough (Championship, 10 j), Derby County (Championship, 13 j)",
+   "contexte": "Aston Villa : 4e/20 (22 pts en 13 m.) | repos 3 j | prochains : Chelsea (Premier League, 5 j), Leeds United (Premier League, 10 j), Liverpool (Premier League, 14 j)  ||  Sheffield United : 10e/24 (26 pts en 17 m.) | repos 4 j | prochains : West Bromwich Albion (Championship, 2 j), Middlesbrough (Championship, 10 j), Derby County (Championship, 13 j)",
    "day": "2026-12-16",
    "kickoff": "2026-12-16T19:00Z",
    "prio": 13
@@ -2852,7 +2852,7 @@
    "over": "Over 2.5 56%",
    "btts": "BTTS OUI 59%",
    "analyse": "2026-12-16 | Buts attendus Birmingham City 1.6 - Nottingham Forest 1.4 | 1/N/2 : 42/24/34% | base sur 17 et 13 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Birmingham City : 5e/24 (30 pts en 17 m.) | enjeu fort (proche d'une zone cle) | repos 4 j | prochains : West Ham United (Championship, 3 j), Blackburn Rovers (Championship, 10 j), Cardiff City (Championship, 13 j)  ||  Nottingham Forest : 14e/20 (14 pts en 13 m.) | repos 3 j | prochains : Everton (Premier League, 4 j), Manchester United (Premier League, 11 j)",
+   "contexte": "Birmingham City : 5e/24 (30 pts en 17 m.) | enjeu fort (proche d'une zone cle) | repos 4 j | prochains : West Ham United (Championship, 3 j), Blackburn Rovers (Championship, 10 j), Cardiff City (Championship, 13 j)  ||  Nottingham Forest : 14e/20 (14 pts en 13 m.) | repos 3 j | prochains : Everton (Premier League, 4 j), Manchester United (Premier League, 11 j), Newcastle United (Premier League, 14 j)",
    "day": "2026-12-16",
    "kickoff": "2026-12-16T19:00Z",
    "prio": 13
@@ -2888,7 +2888,7 @@
    "over": "Over 2.5 51%",
    "btts": "BTTS OUI 53%",
    "analyse": "2026-12-16 | Buts attendus Ipswich Town 1.1 - Tottenham Hotspur 1.7 | 1/N/2 : 24/24/52% | base sur 13 et 13 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Ipswich Town : 19e/20 (9 pts en 13 m.) | repos 4 j | prochains : Brighton & Hove Albion (Premier League, 4 j), Brentford (Premier League, 10 j)  ||  Tottenham Hotspur : 9e/20 (20 pts en 13 m.) | repos 2 j | prochains : Liverpool (Premier League, 3 j), AFC Bournemouth (Premier League, 10 j), Brighton & Hove Albion (Premier League, 13 j)",
+   "contexte": "Ipswich Town : 19e/20 (9 pts en 13 m.) | repos 4 j | prochains : Brighton & Hove Albion (Premier League, 4 j), Brentford (Premier League, 10 j), Chelsea (Premier League, 14 j)  ||  Tottenham Hotspur : 9e/20 (20 pts en 13 m.) | repos 2 j | prochains : Liverpool (Premier League, 3 j), AFC Bournemouth (Premier League, 10 j), Brighton & Hove Albion (Premier League, 13 j)",
    "day": "2026-12-16",
    "kickoff": "2026-12-16T19:00Z",
    "prio": 13
@@ -2924,7 +2924,7 @@
    "over": "Over 2.5 69%",
    "btts": "BTTS OUI 65%",
    "analyse": "2026-12-16 | Buts attendus Newcastle United 2.2 - Manchester United 1.3 | 1/N/2 : 59/20/21% | base sur 13 et 13 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Newcastle United : 11e/20 (18 pts en 13 m.) | repos 4 j | prochains : Brentford (Premier League, 3 j), Manchester City (Premier League, 10 j)  ||  Manchester United : 20e/20 (8 pts en 13 m.) | repos 3 j | prochains : Arsenal (Premier League, 4 j), Nottingham Forest (Premier League, 11 j)",
+   "contexte": "Newcastle United : 11e/20 (18 pts en 13 m.) | repos 4 j | prochains : Brentford (Premier League, 3 j), Manchester City (Premier League, 10 j), Nottingham Forest (Premier League, 14 j)  ||  Manchester United : 20e/20 (8 pts en 13 m.) | repos 3 j | prochains : Arsenal (Premier League, 4 j), Nottingham Forest (Premier League, 11 j), Sunderland (Premier League, 14 j)",
    "day": "2026-12-16",
    "kickoff": "2026-12-16T19:00Z",
    "prio": 13
@@ -3014,7 +3014,7 @@
    "over": "Over 2.5 79%",
    "btts": "BTTS OUI 77%",
    "analyse": "2026-12-16 | Buts attendus Internazionale 2.1 - Arsenal 2.1 | 1/N/2 : 39/20/41% | base sur 13 et 13 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Internazionale : 2e/20 (28 pts en 13 m.) | repos 3 j | prochains : Lecce (Serie A, 2 j)  ||  Arsenal : 1e/20 (28 pts en 13 m.) | repos 3 j | prochains : Manchester United (Premier League, 4 j), Crystal Palace (Premier League, 11 j)",
+   "contexte": "Internazionale : 2e/20 (28 pts en 13 m.) | repos 3 j | prochains : Lecce (Serie A, 2 j)  ||  Arsenal : 1e/20 (28 pts en 13 m.) | repos 3 j | prochains : Manchester United (Premier League, 4 j), Crystal Palace (Premier League, 11 j), Fulham (Premier League, 14 j)",
    "day": "2026-12-16",
    "kickoff": "2026-12-16T20:00Z",
    "prio": 13
@@ -3050,7 +3050,7 @@
    "over": "Over 2.5 65%",
    "btts": "BTTS OUI 65%",
    "analyse": "2026-12-16 | Buts attendus OH Leuven 1.4 - Chelsea 1.9 | 1/N/2 : 29/22/49% | base sur 11 et 13 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "OH Leuven : 6e/18 (16 pts en 11 m.) | repos 5 j | prochains : Antwerp (Pro League, 2 j), KVC Westerlo (Pro League, 10 j)  ||  Chelsea : 12e/20 (17 pts en 13 m.) | repos 4 j | prochains : Aston Villa (Premier League, 5 j), Coventry City (Premier League, 11 j)",
+   "contexte": "OH Leuven : 6e/18 (16 pts en 11 m.) | repos 5 j | prochains : Antwerp (Pro League, 2 j), KVC Westerlo (Pro League, 10 j)  ||  Chelsea : 12e/20 (17 pts en 13 m.) | repos 4 j | prochains : Aston Villa (Premier League, 5 j), Coventry City (Premier League, 11 j), Ipswich Town (Premier League, 14 j)",
    "day": "2026-12-16",
    "kickoff": "2026-12-16T20:00Z",
    "prio": 13
