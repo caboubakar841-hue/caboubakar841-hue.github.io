@@ -1,7 +1,7 @@
 {
- "date": "2026-12-16 00:32 UTC",
+ "date": "2026-12-16 00:40 UTC",
  "version": "V17",
- "ts": "2026-12-16T00:32:00.111994+00:00",
+ "ts": "2026-12-16T00:40:28.726896+00:00",
  "stats": {
   "n": 657,
   "n_avant": 433,
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:3920~e:401932185\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 3 s"
+  "Durée du run : 6 s"
  ],
  "tickets": [
   {
@@ -2640,6 +2640,26 @@
  ],
  "matches": [
   {
+   "league": "Copa Colombia",
+   "home": "América de Cali",
+   "away": "Once Caldas",
+   "status": "live",
+   "conf": 53,
+   "victoire": "Victoire América de Cali",
+   "score_exact": "1-0 (14%) · 2-0 (11%)",
+   "double_chance": "1X 79%",
+   "corner": "N/D",
+   "over": "Under 2.5 57%",
+   "btts": "BTTS NON 54%",
+   "analyse": "2026-12-16 | Buts attendus América de Cali 1.5 - Once Caldas 0.9 | 1/N/2 : 53/26/21% | base sur 18 et 20 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "América de Cali : repos 7 j  ||  Once Caldas : repos 6 j",
+   "day": "2026-12-16",
+   "kickoff": "2026-12-16T00:30Z",
+   "prio": 13,
+   "live_score": "0-0",
+   "minute": "9'"
+  },
+  {
    "league": "Super League (GRE)",
    "home": "Atromitos",
    "away": "AEK Athens",
@@ -2782,24 +2802,6 @@
    "day": "2026-12-16",
    "kickoff": "2026-12-16T10:00Z",
    "prio": 12
-  },
-  {
-   "league": "Copa Colombia",
-   "home": "América de Cali",
-   "away": "Once Caldas",
-   "status": "today",
-   "conf": 53,
-   "victoire": "Victoire América de Cali",
-   "score_exact": "1-0 (14%) · 2-0 (11%)",
-   "double_chance": "1X 79%",
-   "corner": "N/D",
-   "over": "Under 2.5 57%",
-   "btts": "BTTS NON 54%",
-   "analyse": "2026-12-16 | Buts attendus América de Cali 1.5 - Once Caldas 0.9 | 1/N/2 : 53/26/21% | base sur 18 et 20 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "América de Cali : repos 7 j  ||  Once Caldas : repos 6 j",
-   "day": "2026-12-16",
-   "kickoff": "2026-12-16T00:30Z",
-   "prio": 13
   },
   {
    "league": "FIFA Intercontinental Cup",
@@ -3355,6 +3357,24 @@
    "btts": "BTTS NON 55%",
    "analyse": "2026-12-17 | Buts attendus Panathinaikos 1.0 - Brighton & Hove Albion 1.2 | 1/N/2 : 32/29/39% | base sur 13 et 13 matchs joues | modele Poisson, aucun aleatoire",
    "contexte": "⚠️ Coupe d'Europe : forces comparées via des coefficients de championnat estimés (moins fiable). Panathinaikos : 1e/14 (36 pts en 13 m.) | repos 4 j | prochains : Iraklis (Super League (GRE), 3 j)  ||  Brighton & Hove Albion : 2e/20 (24 pts en 13 m.) | repos 4 j | prochains : Ipswich Town (Premier League, 3 j), Fulham (Premier League, 9 j), Tottenham Hotspur (Premier League, 12 j)",
+   "day": "2026-12-17",
+   "kickoff": "2026-12-17T20:00Z",
+   "prio": 2
+  },
+  {
+   "league": "Conference League",
+   "home": "AS Monaco",
+   "away": "Lincoln Red Imps",
+   "status": "today",
+   "conf": 74,
+   "victoire": "Victoire AS Monaco",
+   "score_exact": "2-1 (9%) · 3-1 (8%)",
+   "double_chance": "1X 89%",
+   "corner": "N/D",
+   "over": "Over 2.5 73%",
+   "btts": "BTTS OUI 60%",
+   "analyse": "2026-12-17 | Buts attendus AS Monaco 2.8 - Lincoln Red Imps 1.0 | 1/N/2 : 74/15/11% | base sur 12 et 0 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "⚠️ Coupe d'Europe : forces comparées via des coefficients de championnat estimés (moins fiable). ⚠️ Peu ou pas de données pour : Lincoln Red Imps (estimation neutre, très incertaine). AS Monaco : 12e/18 (17 pts en 12 m.) | repos 4 j | prochains : Riviera (Coupe de France, 3 j)  ||  Lincoln Red Imps : repos 7 j",
    "day": "2026-12-17",
    "kickoff": "2026-12-17T20:00Z",
    "prio": 2
