@@ -1,7 +1,7 @@
 {
- "date": "2026-12-16 19:28 UTC",
+ "date": "2026-12-16 19:36 UTC",
  "version": "V17",
- "ts": "2026-12-16T19:28:07.899255+00:00",
+ "ts": "2026-12-16T19:36:29.804780+00:00",
  "stats": {
   "n": 662,
   "n_avant": 438,
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:3920~e:401932185\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 5 s"
+  "Durée du run : 9 s"
  ],
  "tickets": [
   {
@@ -2657,7 +2657,7 @@
    "kickoff": "2026-12-16T19:00Z",
    "prio": 11,
    "live_score": "0-0",
-   "minute": "27'"
+   "minute": "36'"
   },
   {
    "league": "English WSL Players Cup",
@@ -2677,7 +2677,7 @@
    "kickoff": "2026-12-16T19:00Z",
    "prio": 13,
    "live_score": "1-0",
-   "minute": "28'"
+   "minute": "36'"
   },
   {
    "league": "English WSL Players Cup",
@@ -2697,7 +2697,7 @@
    "kickoff": "2026-12-16T19:00Z",
    "prio": 13,
    "live_score": "0-0",
-   "minute": "28'"
+   "minute": "36'"
   },
   {
    "league": "English WSL Players Cup",
@@ -2717,7 +2717,7 @@
    "kickoff": "2026-12-16T19:00Z",
    "prio": 13,
    "live_score": "0-2",
-   "minute": "27'"
+   "minute": "36'"
   },
   {
    "league": "English WSL Players Cup",
@@ -2732,12 +2732,12 @@
    "over": "Over 2.5 82%",
    "btts": "BTTS OUI 71%",
    "analyse": "2026-12-16 | Buts attendus Crystal Palace 3.1 - Wolverhampton 1.4 | 1/N/2 : 72/14/14% | base sur 13 et 0 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "⚠️ Peu ou pas de données pour : Wolverhampton (estimation neutre, très incertaine). Crystal Palace : 17e/20 (11 pts en 13 m.) | repos 3 j | prochains : Sunderland (Coupe de la Ligue (ENG), 0 j), Sunderland (Premier League, 4 j), Arsenal (Premier League, 11 j)  ||  Wolverhampton",
+   "contexte": "⚠️ Peu ou pas de données pour : Wolverhampton (estimation neutre, très incertaine). Crystal Palace : 17e/20 (11 pts en 13 m.) | repos 3 j | prochains : Sunderland (Premier League, 4 j), Arsenal (Premier League, 11 j), AFC Bournemouth (Premier League, 14 j)  ||  Wolverhampton",
    "day": "2026-12-16",
    "kickoff": "2026-12-16T19:00Z",
    "prio": 13,
    "live_score": "2-0",
-   "minute": "29'"
+   "minute": "37'"
   },
   {
    "league": "English WSL Players Cup",
@@ -2757,7 +2757,7 @@
    "kickoff": "2026-12-16T19:00Z",
    "prio": 13,
    "live_score": "0-0",
-   "minute": "28'"
+   "minute": "36'"
   },
   {
    "league": "English WSL Players Cup",
@@ -2777,7 +2777,7 @@
    "kickoff": "2026-12-16T19:00Z",
    "prio": 13,
    "live_score": "0-0",
-   "minute": "28'"
+   "minute": "36'"
   },
   {
    "league": "English WSL Players Cup",
@@ -2797,7 +2797,7 @@
    "kickoff": "2026-12-16T19:00Z",
    "prio": 13,
    "live_score": "0-0",
-   "minute": "28'"
+   "minute": "37'"
   },
   {
    "league": "English WSL Players Cup",
@@ -2817,7 +2817,7 @@
    "kickoff": "2026-12-16T19:00Z",
    "prio": 13,
    "live_score": "0-0",
-   "minute": "28'"
+   "minute": "37'"
   },
   {
    "league": "English WSL Players Cup",
@@ -2837,7 +2837,7 @@
    "kickoff": "2026-12-16T19:00Z",
    "prio": 13,
    "live_score": "0-1",
-   "minute": "28'"
+   "minute": "37'"
   },
   {
    "league": "English WSL Players Cup",
@@ -2852,12 +2852,12 @@
    "over": "Over 2.5 51%",
    "btts": "BTTS OUI 55%",
    "analyse": "2026-12-16 | Buts attendus Sunderland 1.4 - Everton 1.4 | 1/N/2 : 37/26/37% | base sur 13 et 13 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Sunderland : 18e/20 (10 pts en 13 m.) | repos 3 j | prochains : Crystal Palace (Coupe de la Ligue (ENG), 0 j), Crystal Palace (Premier League, 4 j), Everton (Premier League, 10 j)  ||  Everton : 15e/20 (14 pts en 13 m.) | repos 3 j | prochains : Fleetwood Town (Coupe de la Ligue (ENG), 1 j), Nottingham Forest (Premier League, 4 j), Sunderland (Premier League, 10 j)",
+   "contexte": "Sunderland : 18e/20 (10 pts en 13 m.) | repos 3 j | prochains : Crystal Palace (Premier League, 4 j), Everton (Premier League, 10 j), Manchester United (Premier League, 14 j)  ||  Everton : 15e/20 (14 pts en 13 m.) | repos 3 j | prochains : Fleetwood Town (Coupe de la Ligue (ENG), 1 j), Nottingham Forest (Premier League, 4 j), Sunderland (Premier League, 10 j)",
    "day": "2026-12-16",
    "kickoff": "2026-12-16T19:00Z",
    "prio": 13,
-   "live_score": "0-0",
-   "minute": "28'"
+   "live_score": "1-0",
+   "minute": "37'"
   },
   {
    "league": "English WSL Players Cup",
@@ -2877,7 +2877,7 @@
    "kickoff": "2026-12-16T19:00Z",
    "prio": 13,
    "live_score": "0-1",
-   "minute": "28'"
+   "minute": "36'"
   },
   {
    "league": "Dutch KNVB Beker",
@@ -2897,7 +2897,7 @@
    "kickoff": "2026-12-16T17:45Z",
    "prio": 13,
    "live_score": "0-3",
-   "minute": "78'"
+   "minute": "86'"
   },
   {
    "league": "Dutch KNVB Beker",
@@ -2917,7 +2917,7 @@
    "kickoff": "2026-12-16T19:00Z",
    "prio": 13,
    "live_score": "0-0",
-   "minute": "27'"
+   "minute": "36'"
   },
   {
    "league": "Taca de Portugal",
@@ -2937,7 +2937,7 @@
    "kickoff": "2026-12-16T18:00Z",
    "prio": 13,
    "live_score": "4-1",
-   "minute": "71'"
+   "minute": "79'"
   },
   {
    "league": "UEFA Women's Champions League",
