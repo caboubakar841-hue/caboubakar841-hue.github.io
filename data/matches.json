@@ -1,7 +1,7 @@
 {
- "date": "2026-12-16 13:30 UTC",
+ "date": "2026-12-16 13:39 UTC",
  "version": "V17",
- "ts": "2026-12-16T13:30:43.698699+00:00",
+ "ts": "2026-12-16T13:39:05.238655+00:00",
  "stats": {
   "n": 660,
   "n_avant": 436,
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:3920~e:401932185\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 6 s"
+  "Durée du run : 4 s"
  ],
  "tickets": [
   {
@@ -2640,6 +2640,26 @@
  ],
  "matches": [
   {
+   "league": "South African Premiership",
+   "home": "Richards Bay FC",
+   "away": "Orlando Pirates",
+   "status": "live",
+   "conf": 68,
+   "victoire": "Serré : Nul ou Richards Bay FC",
+   "score_exact": "0-0 (17%) · 1-0 (14%)",
+   "double_chance": "1X 68%",
+   "corner": "N/D",
+   "over": "Under 2.5 73%",
+   "btts": "BTTS NON 65%",
+   "analyse": "2026-12-16 | Buts attendus Richards Bay FC 1.1 - Orlando Pirates 0.7 | 1/N/2 : 34/34/32% | base sur 2 et 0 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "⚠️ Peu ou pas de données pour : Richards Bay FC, Orlando Pirates (estimation neutre, très incertaine). Face-à-face (8 confrontations) : Richards Bay FC 1V · 3N · Orlando Pirates 4V (scores : 0-0 x2, 0-2 x2, 0-1 x2)  ||  Richards Bay FC : repos 10 j | prochains : Siwelele (South African Premiership, 4 j)  ||  Orlando Pirates : prochains : Polokwane City FC (South African Premiership, 6 j)",
+   "day": "2026-12-16",
+   "kickoff": "2026-12-16T13:30Z",
+   "prio": 9,
+   "live_score": "0-0",
+   "minute": "8'"
+  },
+  {
    "league": "Super League (GRE)",
    "home": "Atromitos",
    "away": "AEK Athens",
@@ -2655,24 +2675,6 @@
    "contexte": "Face-à-face (8 confrontations) : Atromitos 0V · 1N · AEK Athens 7V (scores : 0-1 x3, 1-2 x2, 0-5)  ||  Atromitos : 13e/14 (7 pts en 11 m.) | repos 3 j | prochains : Kifisia (Super League (GRE), 3 j)  ||  AEK Athens : 3e/14 (25 pts en 10 m.) | repos 3 j | prochains : Aris (Super League (GRE), 4 j), Olympiacos (Super League (GRE), 7 j)",
    "day": "2026-12-16",
    "kickoff": "2026-12-16T17:00Z",
-   "prio": 9
-  },
-  {
-   "league": "South African Premiership",
-   "home": "Richards Bay FC",
-   "away": "Orlando Pirates",
-   "status": "today",
-   "conf": 68,
-   "victoire": "Serré : Nul ou Richards Bay FC",
-   "score_exact": "0-0 (17%) · 1-0 (14%)",
-   "double_chance": "1X 68%",
-   "corner": "N/D",
-   "over": "Under 2.5 73%",
-   "btts": "BTTS NON 65%",
-   "analyse": "2026-12-16 | Buts attendus Richards Bay FC 1.1 - Orlando Pirates 0.7 | 1/N/2 : 34/34/32% | base sur 2 et 0 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "⚠️ Peu ou pas de données pour : Richards Bay FC, Orlando Pirates (estimation neutre, très incertaine). Face-à-face (8 confrontations) : Richards Bay FC 1V · 3N · Orlando Pirates 4V (scores : 0-0 x2, 0-2 x2, 0-1 x2)  ||  Richards Bay FC : repos 10 j | prochains : Siwelele (South African Premiership, 4 j)  ||  Orlando Pirates : prochains : Polokwane City FC (South African Premiership, 6 j)",
-   "day": "2026-12-16",
-   "kickoff": "2026-12-16T13:30Z",
    "prio": 9
   },
   {
@@ -3355,6 +3357,24 @@
    "btts": "BTTS OUI 73%",
    "analyse": "2026-12-17 | Buts attendus FC Lugano 1.7 - Sint-Truidense 2.3 | 1/N/2 : 29/20/51% | base sur 0 et 11 matchs joues | modele Poisson, aucun aleatoire",
    "contexte": "⚠️ Coupe d'Europe : forces comparées via des coefficients de championnat estimés (moins fiable). ⚠️ Peu ou pas de données pour : FC Lugano (estimation neutre, très incertaine). FC Lugano : repos 7 j  ||  Sint-Truidense : 16e/18 (9 pts en 11 m.) | repos 4 j | prochains : KV Kortrijk (Pro League, 3 j), Anderlecht (Pro League, 10 j)",
+   "day": "2026-12-17",
+   "kickoff": "2026-12-17T20:00Z",
+   "prio": 2
+  },
+  {
+   "league": "Conference League",
+   "home": "FC Midtjylland",
+   "away": "Hajduk Split",
+   "status": "today",
+   "conf": 74,
+   "victoire": "Victoire FC Midtjylland",
+   "score_exact": "2-1 (9%) · 3-1 (8%)",
+   "double_chance": "1X 89%",
+   "corner": "N/D",
+   "over": "Over 2.5 71%",
+   "btts": "BTTS OUI 58%",
+   "analyse": "2026-12-17 | Buts attendus FC Midtjylland 2.7 - Hajduk Split 1.0 | 1/N/2 : 74/15/11% | base sur 12 et 0 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "⚠️ Coupe d'Europe : forces comparées via des coefficients de championnat estimés (moins fiable). ⚠️ Peu ou pas de données pour : Hajduk Split (estimation neutre, très incertaine). FC Midtjylland : 1e/12 (28 pts en 12 m.) | repos 7 j  ||  Hajduk Split : repos 7 j",
    "day": "2026-12-17",
    "kickoff": "2026-12-17T20:00Z",
    "prio": 2
