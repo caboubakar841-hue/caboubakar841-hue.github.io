@@ -1,7 +1,7 @@
 {
- "date": "2026-12-16 20:10 UTC",
+ "date": "2026-12-16 20:18 UTC",
  "version": "V17",
- "ts": "2026-12-16T20:10:12.790143+00:00",
+ "ts": "2026-12-16T20:18:36.616782+00:00",
  "stats": {
   "n": 662,
   "n_avant": 438,
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:3920~e:401932185\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 5 s"
+  "Durée du run : 24 s"
  ],
  "tickets": [
   {
@@ -2657,7 +2657,7 @@
    "kickoff": "2026-12-16T19:00Z",
    "prio": 11,
    "live_score": "1-0",
-   "minute": "54'"
+   "minute": "62'"
   },
   {
    "league": "UEFA Women's Champions League",
@@ -2677,7 +2677,7 @@
    "kickoff": "2026-12-16T20:00Z",
    "prio": 13,
    "live_score": "2-0",
-   "minute": "9'"
+   "minute": "18'"
   },
   {
    "league": "UEFA Women's Champions League",
@@ -2697,7 +2697,7 @@
    "kickoff": "2026-12-16T20:00Z",
    "prio": 13,
    "live_score": "0-1",
-   "minute": "9'"
+   "minute": "18'"
   },
   {
    "league": "UEFA Women's Champions League",
@@ -2716,8 +2716,8 @@
    "day": "2026-12-16",
    "kickoff": "2026-12-16T20:00Z",
    "prio": 13,
-   "live_score": "0-1",
-   "minute": "9'"
+   "live_score": "0-2",
+   "minute": "18'"
   },
   {
    "league": "UEFA Women's Champions League",
@@ -2737,7 +2737,7 @@
    "kickoff": "2026-12-16T20:00Z",
    "prio": 13,
    "live_score": "0-0",
-   "minute": "9'"
+   "minute": "18'"
   },
   {
    "league": "UEFA Women's Champions League",
@@ -2756,8 +2756,8 @@
    "day": "2026-12-16",
    "kickoff": "2026-12-16T20:00Z",
    "prio": 13,
-   "live_score": "0-0",
-   "minute": "9'"
+   "live_score": "0-1",
+   "minute": "18'"
   },
   {
    "league": "UEFA Women's Champions League",
@@ -2777,7 +2777,7 @@
    "kickoff": "2026-12-16T20:00Z",
    "prio": 13,
    "live_score": "0-0",
-   "minute": "9'"
+   "minute": "18'"
   },
   {
    "league": "UEFA Women's Champions League",
@@ -2797,7 +2797,7 @@
    "kickoff": "2026-12-16T20:00Z",
    "prio": 13,
    "live_score": "0-0",
-   "minute": "10'"
+   "minute": "19'"
   },
   {
    "league": "UEFA Women's Champions League",
@@ -2817,7 +2817,7 @@
    "kickoff": "2026-12-16T20:00Z",
    "prio": 13,
    "live_score": "0-0",
-   "minute": "9'"
+   "minute": "18'"
   },
   {
    "league": "English WSL Players Cup",
@@ -2837,7 +2837,7 @@
    "kickoff": "2026-12-16T19:00Z",
    "prio": 13,
    "live_score": "3-0",
-   "minute": "53'"
+   "minute": "61'"
   },
   {
    "league": "English WSL Players Cup",
@@ -2857,7 +2857,7 @@
    "kickoff": "2026-12-16T19:00Z",
    "prio": 13,
    "live_score": "1-0",
-   "minute": "52'"
+   "minute": "61'"
   },
   {
    "league": "English WSL Players Cup",
@@ -2877,7 +2877,7 @@
    "kickoff": "2026-12-16T19:00Z",
    "prio": 13,
    "live_score": "0-2",
-   "minute": "51'"
+   "minute": "60'"
   },
   {
    "league": "English WSL Players Cup",
@@ -2896,8 +2896,8 @@
    "day": "2026-12-16",
    "kickoff": "2026-12-16T19:00Z",
    "prio": 13,
-   "live_score": "2-0",
-   "minute": "51'"
+   "live_score": "3-0",
+   "minute": "59'"
   },
   {
    "league": "English WSL Players Cup",
@@ -2917,7 +2917,7 @@
    "kickoff": "2026-12-16T19:00Z",
    "prio": 13,
    "live_score": "0-2",
-   "minute": "53'"
+   "minute": "62'"
   },
   {
    "league": "English WSL Players Cup",
@@ -2937,7 +2937,7 @@
    "kickoff": "2026-12-16T19:00Z",
    "prio": 13,
    "live_score": "0-0",
-   "minute": "52'"
+   "minute": "61'"
   },
   {
    "league": "English WSL Players Cup",
@@ -2957,7 +2957,7 @@
    "kickoff": "2026-12-16T19:00Z",
    "prio": 13,
    "live_score": "0-0",
-   "minute": "54'"
+   "minute": "62'"
   },
   {
    "league": "English WSL Players Cup",
@@ -2977,7 +2977,7 @@
    "kickoff": "2026-12-16T19:00Z",
    "prio": 13,
    "live_score": "0-0",
-   "minute": "54'"
+   "minute": "62'"
   },
   {
    "league": "English WSL Players Cup",
@@ -2996,8 +2996,8 @@
    "day": "2026-12-16",
    "kickoff": "2026-12-16T19:00Z",
    "prio": 13,
-   "live_score": "0-1",
-   "minute": "55'"
+   "live_score": "0-2",
+   "minute": "63'"
   },
   {
    "league": "English WSL Players Cup",
@@ -3016,8 +3016,8 @@
    "day": "2026-12-16",
    "kickoff": "2026-12-16T19:00Z",
    "prio": 13,
-   "live_score": "1-0",
-   "minute": "54'"
+   "live_score": "1-1",
+   "minute": "63'"
   },
   {
    "league": "English WSL Players Cup",
@@ -3036,8 +3036,8 @@
    "day": "2026-12-16",
    "kickoff": "2026-12-16T19:00Z",
    "prio": 13,
-   "live_score": "0-4",
-   "minute": "50'"
+   "live_score": "0-5",
+   "minute": "59'"
   },
   {
    "league": "Dutch KNVB Beker",
@@ -3056,8 +3056,8 @@
    "day": "2026-12-16",
    "kickoff": "2026-12-16T19:00Z",
    "prio": 13,
-   "live_score": "0-0",
-   "minute": "49'"
+   "live_score": "0-1",
+   "minute": "58'"
   },
   {
    "league": "Dutch KNVB Beker",
@@ -3077,7 +3077,7 @@
    "kickoff": "2026-12-16T20:00Z",
    "prio": 13,
    "live_score": "0-0",
-   "minute": "9'"
+   "minute": "18'"
   },
   {
    "league": "Club Friendly",
