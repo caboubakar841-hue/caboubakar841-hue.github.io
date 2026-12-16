@@ -1,7 +1,7 @@
 {
- "date": "2026-12-16 21:59 UTC",
+ "date": "2026-12-16 22:08 UTC",
  "version": "V17",
- "ts": "2026-12-16T21:59:27.571793+00:00",
+ "ts": "2026-12-16T22:08:19.081574+00:00",
  "stats": {
   "n": 678,
   "n_avant": 440,
@@ -25,7 +25,7 @@
  },
  "diag": [
   "Compétitions suivies : 92 dont 16 découvertes automatiquement",
-  "Matchs trouvés aujourd'hui par compétition : esp.copa_del_rey 1, ita.coppa_italia 1",
+  "Matchs trouvés aujourd'hui par compétition : ita.coppa_italia 1",
   "Matchs ignorés car illisibles : 0",
   "Matchs sans données masqués (remplacés par d'autres) : 20",
   "Matchs africains affichés (à venir / live) : 0",
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:3920~e:401932185\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 10 s"
+  "Durée du run : 6 s"
  ],
  "tickets": [
   {
@@ -2656,8 +2656,8 @@
    "day": "2026-12-16",
    "kickoff": "2026-12-16T20:45Z",
    "prio": 13,
-   "live_score": "2-1",
-   "minute": "49'"
+   "live_score": "4-1",
+   "minute": "58'"
   },
   {
    "league": "Club Friendly",
