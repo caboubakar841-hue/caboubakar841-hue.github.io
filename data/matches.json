@@ -1,7 +1,7 @@
 {
- "date": "2026-12-16 13:22 UTC",
+ "date": "2026-12-16 13:30 UTC",
  "version": "V17",
- "ts": "2026-12-16T13:22:19.779829+00:00",
+ "ts": "2026-12-16T13:30:43.698699+00:00",
  "stats": {
   "n": 660,
   "n_avant": 436,
@@ -25,7 +25,7 @@
  },
  "diag": [
   "Compétitions suivies : 92 dont 16 découvertes automatiquement",
-  "Matchs trouvés aujourd'hui par compétition : esp.copa_del_rey 7, eng.league_cup 2, rsa.1 2, ind.1 2, gre.1 1, esp.w.1 1, ita.coppa_italia 1",
+  "Matchs trouvés aujourd'hui par compétition : esp.copa_del_rey 7, eng.league_cup 2, rsa.1 2, gre.1 1, esp.w.1 1, ita.coppa_italia 1, ind.1 1",
   "Matchs ignorés car illisibles : 0",
   "Matchs sans données masqués (remplacés par d'autres) : 21",
   "Matchs africains affichés (à venir / live) : 0",
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:3920~e:401932185\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 5 s"
+  "Durée du run : 6 s"
  ],
  "tickets": [
   {
@@ -2640,26 +2640,6 @@
  ],
  "matches": [
   {
-   "league": "Indian Super League",
-   "home": "Chennaiyin FC",
-   "away": "Inter Kashi",
-   "status": "live",
-   "conf": 68,
-   "victoire": "Victoire Chennaiyin FC",
-   "score_exact": "2-1 (10%) · 3-1 (8%)",
-   "double_chance": "1X 86%",
-   "corner": "N/D",
-   "over": "Over 2.5 68%",
-   "btts": "BTTS OUI 59%",
-   "analyse": "2026-12-16 | Buts attendus Chennaiyin FC 2.4 - Inter Kashi 1.0 | 1/N/2 : 68/17/14% | base sur 3 et 2 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "⚠️ Peu ou pas de données pour : Inter Kashi (estimation neutre, très incertaine). Face-à-face (1 confrontation) : Chennaiyin FC 0V · 0N · Inter Kashi 1V (scores : 1-2) - trop peu pour influer  ||  Chennaiyin FC : repos 6 j  ||  Inter Kashi : repos 4 j | prochains : Mumbai City FC (Indian Super League, 5 j)",
-   "day": "2026-12-16",
-   "kickoff": "2026-12-16T11:30Z",
-   "prio": 9,
-   "live_score": "2-0",
-   "minute": "90'+4'"
-  },
-  {
    "league": "Super League (GRE)",
    "home": "Atromitos",
    "away": "AEK Athens",
@@ -3378,6 +3358,26 @@
    "day": "2026-12-17",
    "kickoff": "2026-12-17T20:00Z",
    "prio": 2
+  },
+  {
+   "league": "Indian Super League",
+   "home": "Chennaiyin FC",
+   "away": "Inter Kashi",
+   "status": "finished",
+   "conf": 68,
+   "victoire": "Victoire Chennaiyin FC",
+   "score_exact": "2-1 (10%) · 3-1 (8%)",
+   "double_chance": "1X 86%",
+   "corner": "N/D",
+   "over": "Over 2.5 68%",
+   "btts": "BTTS OUI 59%",
+   "analyse": "Resultat 2-0 | 1X2 OK | DC OK | O/U RATE | BTTS RATE | Score RATE | pronostic fige avant match",
+   "contexte": "⚠️ Peu ou pas de données pour : Inter Kashi (estimation neutre, très incertaine). Face-à-face (1 confrontation) : Chennaiyin FC 0V · 0N · Inter Kashi 1V (scores : 1-2) - trop peu pour influer  ||  Chennaiyin FC : repos 6 j  ||  Inter Kashi : repos 4 j | prochains : Mumbai City FC (Indian Super League, 5 j)",
+   "day": "2026-12-16",
+   "kickoff": "2026-12-16T11:30Z",
+   "prio": 9,
+   "live_score": "2-0",
+   "minute": "FT"
   },
   {
    "league": "J1 League",
@@ -4157,26 +4157,6 @@
    "kickoff": "2026-12-13T21:30Z",
    "prio": 12,
    "live_score": "1-2",
-   "minute": "FT"
-  },
-  {
-   "league": "Honduran Liga Nacional",
-   "home": "Club Deportivo Marathón",
-   "away": "FC Motagua",
-   "status": "finished",
-   "conf": 76,
-   "victoire": "Serré : Nul ou Club Deportivo Marathón",
-   "score_exact": "2-2 (11%) · 2-1 (7%)",
-   "double_chance": "1X 76%",
-   "corner": "N/D",
-   "over": "Over 2.5 75%",
-   "btts": "BTTS OUI 78%",
-   "analyse": "Resultat 2-1 | 1X2 OK | DC OK | O/U OK | BTTS OK | Score OK | pronostic fige avant match",
-   "contexte": "⚠️ Peu ou pas de données pour : Club Deportivo Marathón (estimation neutre, très incertaine). Face-à-face (8 confrontations) : Club Deportivo Marathón 2V · 5N · FC Motagua 1V (scores : 1-1 x3, 1-0 x2, 3-3)  ||  Club Deportivo Marathón : repos 3 j  ||  FC Motagua : repos 3 j",
-   "day": "2026-12-13",
-   "kickoff": "2026-12-13T21:00Z",
-   "prio": 9,
-   "live_score": "2-1",
    "minute": "FT"
   }
  ]
