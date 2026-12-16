@@ -1,7 +1,7 @@
 {
- "date": "2026-12-16 15:25 UTC",
+ "date": "2026-12-16 15:33 UTC",
  "version": "V17",
- "ts": "2026-12-16T15:25:20.794219+00:00",
+ "ts": "2026-12-16T15:33:45.427815+00:00",
  "stats": {
   "n": 660,
   "n_avant": 436,
@@ -25,7 +25,7 @@
  },
  "diag": [
   "Compétitions suivies : 92 dont 16 découvertes automatiquement",
-  "Matchs trouvés aujourd'hui par compétition : esp.copa_del_rey 7, eng.league_cup 2, rsa.1 2, gre.1 1, esp.w.1 1, ita.coppa_italia 1, ind.1 1",
+  "Matchs trouvés aujourd'hui par compétition : esp.copa_del_rey 7, eng.league_cup 2, gre.1 1, esp.w.1 1, ita.coppa_italia 1, rsa.1 1, ind.1 1",
   "Matchs ignorés car illisibles : 0",
   "Matchs sans données masqués (remplacés par d'autres) : 21",
   "Matchs africains affichés (à venir / live) : 0",
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:3920~e:401932185\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 7 s"
+  "Durée du run : 3 s"
  ],
  "tickets": [
   {
@@ -2640,26 +2640,6 @@
  ],
  "matches": [
   {
-   "league": "South African Premiership",
-   "home": "Richards Bay FC",
-   "away": "Orlando Pirates",
-   "status": "live",
-   "conf": 68,
-   "victoire": "Serré : Nul ou Richards Bay FC",
-   "score_exact": "0-0 (17%) · 1-0 (14%)",
-   "double_chance": "1X 68%",
-   "corner": "N/D",
-   "over": "Under 2.5 73%",
-   "btts": "BTTS NON 65%",
-   "analyse": "2026-12-16 | Buts attendus Richards Bay FC 1.1 - Orlando Pirates 0.7 | 1/N/2 : 34/34/32% | base sur 2 et 0 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "⚠️ Peu ou pas de données pour : Richards Bay FC, Orlando Pirates (estimation neutre, très incertaine). Face-à-face (8 confrontations) : Richards Bay FC 1V · 3N · Orlando Pirates 4V (scores : 0-0 x2, 0-2 x2, 0-1 x2)  ||  Richards Bay FC : repos 10 j | prochains : Siwelele (South African Premiership, 4 j)  ||  Orlando Pirates : prochains : Polokwane City FC (South African Premiership, 6 j)",
-   "day": "2026-12-16",
-   "kickoff": "2026-12-16T13:30Z",
-   "prio": 9,
-   "live_score": "0-0",
-   "minute": "90'+6'"
-  },
-  {
    "league": "Indian Super League",
    "home": "Odisha FC",
    "away": "Sporting Club Delhi",
@@ -2677,7 +2657,7 @@
    "kickoff": "2026-12-16T14:00Z",
    "prio": 9,
    "live_score": "0-1",
-   "minute": "67'"
+   "minute": "75'"
   },
   {
    "league": "Super League (GRE)",
@@ -3398,6 +3378,26 @@
    "day": "2026-12-17",
    "kickoff": "2026-12-17T20:00Z",
    "prio": 2
+  },
+  {
+   "league": "South African Premiership",
+   "home": "Richards Bay FC",
+   "away": "Orlando Pirates",
+   "status": "finished",
+   "conf": 68,
+   "victoire": "Serré : Nul ou Richards Bay FC",
+   "score_exact": "0-0 (17%) · 1-0 (14%)",
+   "double_chance": "1X 68%",
+   "corner": "N/D",
+   "over": "Under 2.5 73%",
+   "btts": "BTTS NON 65%",
+   "analyse": "Resultat 0-0 | 1X2 OK | DC OK | O/U OK | BTTS OK | Score OK | pronostic fige avant match",
+   "contexte": "⚠️ Peu ou pas de données pour : Richards Bay FC, Orlando Pirates (estimation neutre, très incertaine). Face-à-face (8 confrontations) : Richards Bay FC 1V · 3N · Orlando Pirates 4V (scores : 0-0 x2, 0-2 x2, 0-1 x2)  ||  Richards Bay FC : repos 10 j | prochains : Siwelele (South African Premiership, 4 j)  ||  Orlando Pirates : prochains : Polokwane City FC (South African Premiership, 6 j)",
+   "day": "2026-12-16",
+   "kickoff": "2026-12-16T13:30Z",
+   "prio": 9,
+   "live_score": "0-0",
+   "minute": "FT"
   },
   {
    "league": "Indian Super League",
@@ -4177,26 +4177,6 @@
    "kickoff": "2026-12-13T21:30Z",
    "prio": 12,
    "live_score": "0-3",
-   "minute": "FT"
-  },
-  {
-   "league": "Liga Equateur",
-   "home": "Universidad Católica (Quito)",
-   "away": "Liga de Quito",
-   "status": "finished",
-   "conf": 70,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "0-1 (15%) · 1-0 (15%)",
-   "double_chance": "12 70%",
-   "corner": "N/D",
-   "over": "Under 2.5 71%",
-   "btts": "BTTS NON 64%",
-   "analyse": "Resultat 1-2 | 1X2 OK | DC OK | O/U RATE | BTTS RATE | Score RATE | pronostic fige avant match",
-   "contexte": "Face-à-face (8 confrontations) : Universidad Católica (Quito) 3V · 2N · Liga de Quito 3V (scores : 2-4, 3-1, 4-2)  ||  Universidad Católica (Quito) : repos 8 j  ||  Liga de Quito : repos 8 j",
-   "day": "2026-12-13",
-   "kickoff": "2026-12-13T21:30Z",
-   "prio": 12,
-   "live_score": "1-2",
    "minute": "FT"
   }
  ]
