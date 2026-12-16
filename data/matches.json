@@ -1,7 +1,7 @@
 {
- "date": "2026-12-16 19:44 UTC",
+ "date": "2026-12-16 19:53 UTC",
  "version": "V17",
- "ts": "2026-12-16T19:44:59.356976+00:00",
+ "ts": "2026-12-16T19:53:21.860930+00:00",
  "stats": {
   "n": 662,
   "n_avant": 438,
@@ -25,16 +25,16 @@
  },
  "diag": [
   "Compétitions suivies : 92 dont 16 découvertes automatiquement",
-  "Matchs trouvés aujourd'hui par compétition : esp.copa_del_rey 7, eng.league_cup 2, esp.w.1 1, ita.coppa_italia 1",
+  "Matchs trouvés aujourd'hui par compétition : esp.copa_del_rey 6, eng.league_cup 2, esp.w.1 1, ita.coppa_italia 1",
   "Matchs ignorés car illisibles : 0",
   "Matchs sans données masqués (remplacés par d'autres) : 20",
   "Matchs africains affichés (à venir / live) : 0",
-  "Matchs ajoutés par le filet « tous les matchs ESPN » : 43",
+  "Matchs ajoutés par le filet « tous les matchs ESPN » : 42",
   "Cartes à venir affichées : 40 (jours : 2026-12-16, 2026-12-17, 2026-12-18)",
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:3920~e:401932185\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 8 s"
+  "Durée du run : 3 s"
  ],
  "tickets": [
   {
@@ -2657,7 +2657,7 @@
    "kickoff": "2026-12-16T19:00Z",
    "prio": 11,
    "live_score": "0-0",
-   "minute": "44'"
+   "minute": "HT"
   },
   {
    "league": "English WSL Players Cup",
@@ -2676,8 +2676,8 @@
    "day": "2026-12-16",
    "kickoff": "2026-12-16T19:00Z",
    "prio": 13,
-   "live_score": "1-0",
-   "minute": "45'"
+   "live_score": "2-0",
+   "minute": "HT"
   },
   {
    "league": "English WSL Players Cup",
@@ -2697,7 +2697,7 @@
    "kickoff": "2026-12-16T19:00Z",
    "prio": 13,
    "live_score": "0-0",
-   "minute": "44'"
+   "minute": "HT"
   },
   {
    "league": "English WSL Players Cup",
@@ -2717,7 +2717,7 @@
    "kickoff": "2026-12-16T19:00Z",
    "prio": 13,
    "live_score": "0-2",
-   "minute": "44'"
+   "minute": "HT"
   },
   {
    "league": "English WSL Players Cup",
@@ -2737,7 +2737,7 @@
    "kickoff": "2026-12-16T19:00Z",
    "prio": 13,
    "live_score": "2-0",
-   "minute": "45'+1'"
+   "minute": "HT"
   },
   {
    "league": "English WSL Players Cup",
@@ -2757,7 +2757,7 @@
    "kickoff": "2026-12-16T19:00Z",
    "prio": 13,
    "live_score": "0-2",
-   "minute": "45'"
+   "minute": "HT"
   },
   {
    "league": "English WSL Players Cup",
@@ -2777,7 +2777,7 @@
    "kickoff": "2026-12-16T19:00Z",
    "prio": 13,
    "live_score": "0-0",
-   "minute": "45'"
+   "minute": "HT"
   },
   {
    "league": "English WSL Players Cup",
@@ -2797,7 +2797,7 @@
    "kickoff": "2026-12-16T19:00Z",
    "prio": 13,
    "live_score": "0-0",
-   "minute": "45'"
+   "minute": "HT"
   },
   {
    "league": "English WSL Players Cup",
@@ -2817,7 +2817,7 @@
    "kickoff": "2026-12-16T19:00Z",
    "prio": 13,
    "live_score": "0-0",
-   "minute": "45'"
+   "minute": "HT"
   },
   {
    "league": "English WSL Players Cup",
@@ -2837,7 +2837,7 @@
    "kickoff": "2026-12-16T19:00Z",
    "prio": 13,
    "live_score": "0-1",
-   "minute": "45'"
+   "minute": "HT"
   },
   {
    "league": "English WSL Players Cup",
@@ -2857,7 +2857,7 @@
    "kickoff": "2026-12-16T19:00Z",
    "prio": 13,
    "live_score": "1-0",
-   "minute": "45'"
+   "minute": "HT"
   },
   {
    "league": "English WSL Players Cup",
@@ -2877,7 +2877,7 @@
    "kickoff": "2026-12-16T19:00Z",
    "prio": 13,
    "live_score": "0-3",
-   "minute": "45'"
+   "minute": "HT"
   },
   {
    "league": "Dutch KNVB Beker",
@@ -2897,27 +2897,7 @@
    "kickoff": "2026-12-16T19:00Z",
    "prio": 13,
    "live_score": "0-0",
-   "minute": "44'"
-  },
-  {
-   "league": "Taca de Portugal",
-   "home": "Maritimo",
-   "away": "Lusitania",
-   "status": "live",
-   "conf": 78,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "2-1 (9%) · 1-2 (7%)",
-   "double_chance": "12 78%",
-   "corner": "N/D",
-   "over": "Over 2.5 66%",
-   "btts": "BTTS OUI 67%",
-   "analyse": "2026-12-16 | Buts attendus Maritimo 1.9 - Lusitania 1.6 | 1/N/2 : 45/22/33% | base sur 9 et 0 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "⚠️ Peu ou pas de données pour : Lusitania (estimation neutre, très incertaine). Maritimo : 18e/18 (1 pts en 9 m.) | repos 4 j | prochains : Estrela (Liga Portugal, 4 j), Braga (Liga Portugal, 12 j)  ||  Lusitania",
-   "day": "2026-12-16",
-   "kickoff": "2026-12-16T18:00Z",
-   "prio": 13,
-   "live_score": "4-1",
-   "minute": "88'"
+   "minute": "HT"
   },
   {
    "league": "UEFA Women's Champions League",
@@ -3638,6 +3618,26 @@
    "day": "2026-12-18",
    "kickoff": "2026-12-18T17:30Z",
    "prio": 3
+  },
+  {
+   "league": "Taca de Portugal",
+   "home": "Maritimo",
+   "away": "Lusitania",
+   "status": "finished",
+   "conf": 78,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "2-1 (9%) · 1-2 (7%)",
+   "double_chance": "12 78%",
+   "corner": "N/D",
+   "over": "Over 2.5 66%",
+   "btts": "BTTS OUI 67%",
+   "analyse": "Resultat 4-1 | 1X2 OK | DC OK | O/U OK | BTTS OK | Score RATE | pronostic fige avant match",
+   "contexte": "⚠️ Peu ou pas de données pour : Lusitania (estimation neutre, très incertaine). Maritimo : 18e/18 (1 pts en 9 m.) | repos 4 j | prochains : Estrela (Liga Portugal, 4 j), Braga (Liga Portugal, 12 j)  ||  Lusitania",
+   "day": "2026-12-16",
+   "kickoff": "2026-12-16T18:00Z",
+   "prio": 13,
+   "live_score": "4-1",
+   "minute": "FT"
   },
   {
    "league": "Dutch KNVB Beker",
@@ -4417,26 +4417,6 @@
    "kickoff": "2026-12-14T14:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "FT"
-  },
-  {
-   "league": "Indian Football League",
-   "home": "Rajasthan United FC",
-   "away": "Bengaluru United FC",
-   "status": "finished",
-   "conf": 77,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "1-2 (10%) · 2-1 (7%)",
-   "double_chance": "12 77%",
-   "corner": "N/D",
-   "over": "Over 2.5 58%",
-   "btts": "BTTS OUI 59%",
-   "analyse": "Resultat 2-1 | 1X2 OK | DC OK | O/U OK | BTTS OK | Score OK | pronostic fige avant match",
-   "contexte": "Rajasthan United FC : repos 6 j | prochains : Real Kashmir (Indian Football League, 6 j)  ||  Bengaluru United FC : repos 5 j | prochains : Chanmari FC (Indian Football League, 7 j)",
-   "day": "2026-12-14",
-   "kickoff": "2026-12-14T09:30Z",
-   "prio": 10,
-   "live_score": "2-1",
    "minute": "FT"
   }
  ]
