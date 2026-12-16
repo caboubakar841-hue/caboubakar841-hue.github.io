@@ -1,7 +1,7 @@
 {
- "date": "2026-12-16 22:33 UTC",
+ "date": "2026-12-16 22:41 UTC",
  "version": "V17",
- "ts": "2026-12-16T22:33:23.534006+00:00",
+ "ts": "2026-12-16T22:41:41.134791+00:00",
  "stats": {
   "n": 678,
   "n_avant": 440,
@@ -29,7 +29,7 @@
   "Matchs ignorés car illisibles : 0",
   "Matchs sans données masqués (remplacés par d'autres) : 20",
   "Matchs africains affichés (à venir / live) : 0",
-  "Matchs ajoutés par le filet « tous les matchs ESPN » : 20",
+  "Matchs ajoutés par le filet « tous les matchs ESPN » : 19",
   "Cartes à venir affichées : 40 (jours : 2026-12-16, 2026-12-17, 2026-12-18)",
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:3920~e:401932185\"}",
   "Compétitions sans nom : aucune",
@@ -2640,26 +2640,6 @@
  ],
  "matches": [
   {
-   "league": "Taca de Portugal",
-   "home": "Sporting CP",
-   "away": "Atlético CP",
-   "status": "live",
-   "conf": 80,
-   "victoire": "Victoire Sporting CP",
-   "score_exact": "3-1 (8%) · 2-1 (8%)",
-   "double_chance": "1X 92%",
-   "corner": "N/D",
-   "over": "Over 2.5 76%",
-   "btts": "BTTS OUI 56%",
-   "analyse": "2026-12-16 | Buts attendus Sporting CP 3.1 - Atlético CP 0.9 | 1/N/2 : 80/12/8% | base sur 10 et 0 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "⚠️ Peu ou pas de données pour : Atlético CP (estimation neutre, très incertaine). Sporting CP : 3e/18 (20 pts en 10 m.) | repos 4 j | prochains : Estoril (Liga Portugal, 6 j), Benfica (Liga Portugal, 13 j)  ||  Atlético CP",
-   "day": "2026-12-16",
-   "kickoff": "2026-12-16T20:45Z",
-   "prio": 13,
-   "live_score": "5-1",
-   "minute": "83'"
-  },
-  {
    "league": "Club Friendly",
    "home": "Atlético de San Luis",
    "away": "Atlante",
@@ -3378,6 +3358,26 @@
    "day": "2026-12-18",
    "kickoff": "2026-12-18T19:45Z",
    "prio": 9
+  },
+  {
+   "league": "Taca de Portugal",
+   "home": "Sporting CP",
+   "away": "Atlético CP",
+   "status": "finished",
+   "conf": 80,
+   "victoire": "Victoire Sporting CP",
+   "score_exact": "3-1 (8%) · 2-1 (8%)",
+   "double_chance": "1X 92%",
+   "corner": "N/D",
+   "over": "Over 2.5 76%",
+   "btts": "BTTS OUI 56%",
+   "analyse": "Resultat 7-1 | 1X2 OK | DC OK | O/U OK | BTTS OK | Score RATE | pronostic fige avant match",
+   "contexte": "⚠️ Peu ou pas de données pour : Atlético CP (estimation neutre, très incertaine). Sporting CP : 3e/18 (20 pts en 10 m.) | repos 4 j | prochains : Estoril (Liga Portugal, 6 j), Benfica (Liga Portugal, 13 j)  ||  Atlético CP",
+   "day": "2026-12-16",
+   "kickoff": "2026-12-16T20:45Z",
+   "prio": 13,
+   "live_score": "7-1",
+   "minute": "FT"
   },
   {
    "league": "Dutch KNVB Beker",
@@ -4157,26 +4157,6 @@
    "kickoff": "2026-12-15T19:45Z",
    "prio": 10,
    "live_score": "1-0",
-   "minute": "FT"
-  },
-  {
-   "league": "South African Premiership",
-   "home": "Chippa United",
-   "away": "AmaZulu",
-   "status": "finished",
-   "conf": 72,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "0-1 (19%) · 1-0 (16%)",
-   "double_chance": "12 72%",
-   "corner": "N/D",
-   "over": "Under 2.5 75%",
-   "btts": "BTTS NON 70%",
-   "analyse": "Resultat 0-1 | 1X2 OK | DC OK | O/U OK | BTTS OK | Score OK | pronostic fige avant match",
-   "contexte": "⚠️ Peu ou pas de données pour : Chippa United, AmaZulu (estimation neutre, très incertaine). Face-à-face (8 confrontations) : Chippa United 2V · 1N · AmaZulu 5V (scores : 2-1 x2, 0-2 x2, 1-1)  ||  Chippa United : repos 11 j | prochains : Durban City (South African Premiership, 5 j)  ||  AmaZulu : repos 6 j | prochains : Kruger United (South African Premiership, 4 j)",
-   "day": "2026-12-15",
-   "kickoff": "2026-12-15T17:30Z",
-   "prio": 9,
-   "live_score": "0-1",
    "minute": "FT"
   }
  ]
