@@ -1,16 +1,16 @@
 {
- "date": "2026-12-16 02:21 UTC",
+ "date": "2026-12-16 02:29 UTC",
  "version": "V17",
- "ts": "2026-12-16T02:21:28.730753+00:00",
+ "ts": "2026-12-16T02:29:47.134053+00:00",
  "stats": {
-  "n": 657,
-  "n_avant": 433,
+  "n": 658,
+  "n_avant": 434,
   "dc": 78,
   "over": 58,
   "btts": 54,
   "score": 18,
   "1x2": 56,
-  "n_fav": 324,
+  "n_fav": 325,
   "serre": 74,
   "n_serre": 333,
   "base_dom": 47,
@@ -29,12 +29,12 @@
   "Matchs ignorés car illisibles : 0",
   "Matchs sans données masqués (remplacés par d'autres) : 21",
   "Matchs africains affichés (à venir / live) : 0",
-  "Matchs ajoutés par le filet « tous les matchs ESPN » : 49",
+  "Matchs ajoutés par le filet « tous les matchs ESPN » : 48",
   "Cartes à venir affichées : 40 (jours : 2026-12-16, 2026-12-17, 2026-12-18)",
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:3920~e:401932185\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 4 s"
+  "Durée du run : 10 s"
  ],
  "tickets": [
   {
@@ -2640,26 +2640,6 @@
  ],
  "matches": [
   {
-   "league": "Copa Colombia",
-   "home": "América de Cali",
-   "away": "Once Caldas",
-   "status": "live",
-   "conf": 53,
-   "victoire": "Victoire América de Cali",
-   "score_exact": "1-0 (14%) · 2-0 (11%)",
-   "double_chance": "1X 79%",
-   "corner": "N/D",
-   "over": "Under 2.5 57%",
-   "btts": "BTTS NON 54%",
-   "analyse": "2026-12-16 | Buts attendus América de Cali 1.5 - Once Caldas 0.9 | 1/N/2 : 53/26/21% | base sur 18 et 20 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "América de Cali : repos 7 j  ||  Once Caldas : repos 6 j",
-   "day": "2026-12-16",
-   "kickoff": "2026-12-16T00:30Z",
-   "prio": 13,
-   "live_score": "1-0",
-   "minute": "90'+3'"
-  },
-  {
    "league": "Super League (GRE)",
    "home": "Atromitos",
    "away": "AEK Athens",
@@ -3378,6 +3358,26 @@
    "day": "2026-12-17",
    "kickoff": "2026-12-17T20:00Z",
    "prio": 2
+  },
+  {
+   "league": "Copa Colombia",
+   "home": "América de Cali",
+   "away": "Once Caldas",
+   "status": "finished",
+   "conf": 53,
+   "victoire": "Victoire América de Cali",
+   "score_exact": "1-0 (14%) · 2-0 (11%)",
+   "double_chance": "1X 79%",
+   "corner": "N/D",
+   "over": "Under 2.5 57%",
+   "btts": "BTTS NON 54%",
+   "analyse": "Resultat 1-0 | 1X2 OK | DC OK | O/U OK | BTTS OK | Score OK | pronostic fige avant match",
+   "contexte": "América de Cali : repos 7 j  ||  Once Caldas : repos 6 j",
+   "day": "2026-12-16",
+   "kickoff": "2026-12-16T00:30Z",
+   "prio": 13,
+   "live_score": "1-0",
+   "minute": "FT"
   },
   {
    "league": "League One",
@@ -4157,26 +4157,6 @@
    "kickoff": "2026-12-13T20:30Z",
    "prio": 9,
    "live_score": "3-2",
-   "minute": "FT"
-  },
-  {
-   "league": "Matchs amicaux internationaux",
-   "home": "United States",
-   "away": "Jamaica",
-   "status": "finished",
-   "conf": 70,
-   "victoire": "Victoire United States",
-   "score_exact": "2-1 (10%) · 3-1 (8%)",
-   "double_chance": "1X 87%",
-   "corner": "N/D",
-   "over": "Over 2.5 63%",
-   "btts": "BTTS OUI 54%",
-   "analyse": "Resultat 4-0 | 1X2 OK | DC OK | O/U OK | BTTS RATE | Score RATE | pronostic fige avant match",
-   "contexte": "United States : repos 26 j  ||  Jamaica : repos 26 j",
-   "day": "2026-12-13",
-   "kickoff": "2026-12-13T20:30Z",
-   "prio": 2,
-   "live_score": "4-0",
    "minute": "FT"
   }
  ]
