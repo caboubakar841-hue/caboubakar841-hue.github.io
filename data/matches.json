@@ -1,18 +1,18 @@
 {
- "date": "2026-12-16 20:44 UTC",
+ "date": "2026-12-16 20:52 UTC",
  "version": "V17",
- "ts": "2026-12-16T20:44:11.080640+00:00",
+ "ts": "2026-12-16T20:52:42.286067+00:00",
  "stats": {
-  "n": 662,
-  "n_avant": 438,
+  "n": 668,
+  "n_avant": 439,
   "dc": 79,
-  "over": 58,
+  "over": 59,
   "btts": 53,
   "score": 18,
   "1x2": 57,
-  "n_fav": 327,
+  "n_fav": 330,
   "serre": 74,
-  "n_serre": 335,
+  "n_serre": 338,
   "base_dom": 47,
   "n_euro": 27,
   "dc_euro": 70,
@@ -25,16 +25,16 @@
  },
  "diag": [
   "Compétitions suivies : 92 dont 16 découvertes automatiquement",
-  "Matchs trouvés aujourd'hui par compétition : esp.copa_del_rey 4, eng.league_cup 2, esp.w.1 1, ita.coppa_italia 1",
+  "Matchs trouvés aujourd'hui par compétition : esp.copa_del_rey 4, eng.league_cup 2, ita.coppa_italia 1",
   "Matchs ignorés car illisibles : 0",
   "Matchs sans données masqués (remplacés par d'autres) : 20",
   "Matchs africains affichés (à venir / live) : 0",
-  "Matchs ajoutés par le filet « tous les matchs ESPN » : 42",
+  "Matchs ajoutés par le filet « tous les matchs ESPN » : 37",
   "Cartes à venir affichées : 40 (jours : 2026-12-16, 2026-12-17, 2026-12-18)",
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:3920~e:401932185\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 7 s"
+  "Durée du run : 3 s"
  ],
  "tickets": [
   {
@@ -78,8 +78,8 @@
        "pick": "Over 1.5 buts",
        "code": "O15",
        "p": 72,
-       "ok": null,
-       "score": null
+       "ok": false,
+       "score": "1-0"
       },
       {
        "id": "401923388",
@@ -2640,26 +2640,6 @@
  ],
  "matches": [
   {
-   "league": "Liga F (F)",
-   "home": "Tenerife (F)",
-   "away": "Alavés (F)",
-   "status": "live",
-   "conf": 55,
-   "victoire": "Victoire Tenerife (F)",
-   "score_exact": "1-0 (13%) · 2-0 (11%)",
-   "double_chance": "1X 79%",
-   "corner": "N/D",
-   "over": "Under 2.5 53%",
-   "btts": "BTTS NON 52%",
-   "analyse": "2026-12-16 | Buts attendus Tenerife (F) 1.6 - Alavés (F) 0.9 | 1/N/2 : 55/25/21% | base sur 12 et 12 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Tenerife (F) : repos 3 j  ||  Alavés (F) : repos 4 j",
-   "day": "2026-12-16",
-   "kickoff": "2026-12-16T19:00Z",
-   "prio": 11,
-   "live_score": "1-0",
-   "minute": "88'"
-  },
-  {
    "league": "UEFA Women's Champions League",
    "home": "Bayern Munich",
    "away": "Barcelona",
@@ -2677,7 +2657,7 @@
    "kickoff": "2026-12-16T20:00Z",
    "prio": 13,
    "live_score": "3-0",
-   "minute": "43'"
+   "minute": "HT"
   },
   {
    "league": "UEFA Women's Champions League",
@@ -2697,7 +2677,7 @@
    "kickoff": "2026-12-16T20:00Z",
    "prio": 13,
    "live_score": "0-2",
-   "minute": "43'"
+   "minute": "HT"
   },
   {
    "league": "UEFA Women's Champions League",
@@ -2717,7 +2697,7 @@
    "kickoff": "2026-12-16T20:00Z",
    "prio": 13,
    "live_score": "0-3",
-   "minute": "43'"
+   "minute": "HT"
   },
   {
    "league": "UEFA Women's Champions League",
@@ -2737,7 +2717,7 @@
    "kickoff": "2026-12-16T20:00Z",
    "prio": 13,
    "live_score": "1-0",
-   "minute": "43'"
+   "minute": "HT"
   },
   {
    "league": "UEFA Women's Champions League",
@@ -2757,7 +2737,7 @@
    "kickoff": "2026-12-16T20:00Z",
    "prio": 13,
    "live_score": "0-2",
-   "minute": "43'"
+   "minute": "HT"
   },
   {
    "league": "UEFA Women's Champions League",
@@ -2777,7 +2757,7 @@
    "kickoff": "2026-12-16T20:00Z",
    "prio": 13,
    "live_score": "1-0",
-   "minute": "43'"
+   "minute": "HT"
   },
   {
    "league": "UEFA Women's Champions League",
@@ -2797,7 +2777,7 @@
    "kickoff": "2026-12-16T20:00Z",
    "prio": 13,
    "live_score": "0-2",
-   "minute": "44'"
+   "minute": "HT"
   },
   {
    "league": "UEFA Women's Champions League",
@@ -2817,67 +2797,7 @@
    "kickoff": "2026-12-16T20:00Z",
    "prio": 13,
    "live_score": "0-0",
-   "minute": "43'"
-  },
-  {
-   "league": "English WSL Players Cup",
-   "home": "Aston Villa",
-   "away": "Sheffield United",
-   "status": "live",
-   "conf": 68,
-   "victoire": "Victoire Aston Villa",
-   "score_exact": "2-1 (8%) · 3-1 (8%)",
-   "double_chance": "1X 84%",
-   "corner": "N/D",
-   "over": "Over 2.5 79%",
-   "btts": "BTTS OUI 70%",
-   "analyse": "2026-12-16 | Buts attendus Aston Villa 2.8 - Sheffield United 1.3 | 1/N/2 : 68/16/16% | base sur 13 et 17 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Aston Villa : 4e/20 (22 pts en 13 m.) | repos 3 j | prochains : Chelsea (Premier League, 5 j), Leeds United (Premier League, 10 j), Liverpool (Premier League, 14 j)  ||  Sheffield United : 10e/24 (26 pts en 17 m.) | repos 4 j | prochains : West Bromwich Albion (Championship, 2 j), Middlesbrough (Championship, 10 j), Derby County (Championship, 13 j)",
-   "day": "2026-12-16",
-   "kickoff": "2026-12-16T19:00Z",
-   "prio": 13,
-   "live_score": "4-0",
-   "minute": "87'"
-  },
-  {
-   "league": "English WSL Players Cup",
-   "home": "Birmingham City",
-   "away": "Nottingham Forest",
-   "status": "live",
-   "conf": 76,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "2-1 (9%) · 1-2 (8%)",
-   "double_chance": "12 76%",
-   "corner": "N/D",
-   "over": "Over 2.5 56%",
-   "btts": "BTTS OUI 59%",
-   "analyse": "2026-12-16 | Buts attendus Birmingham City 1.6 - Nottingham Forest 1.4 | 1/N/2 : 42/24/34% | base sur 17 et 13 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Birmingham City : 5e/24 (30 pts en 17 m.) | enjeu fort (proche d'une zone cle) | repos 4 j | prochains : West Ham United (Championship, 3 j), Blackburn Rovers (Championship, 10 j), Cardiff City (Championship, 13 j)  ||  Nottingham Forest : 14e/20 (14 pts en 13 m.) | repos 3 j | prochains : Everton (Premier League, 4 j), Manchester United (Premier League, 11 j), Newcastle United (Premier League, 14 j)",
-   "day": "2026-12-16",
-   "kickoff": "2026-12-16T19:00Z",
-   "prio": 13,
-   "live_score": "3-0",
-   "minute": "86'"
-  },
-  {
-   "league": "English WSL Players Cup",
-   "home": "Burnley",
-   "away": "Liverpool",
-   "status": "live",
-   "conf": 77,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "1-2 (9%) · 2-1 (8%)",
-   "double_chance": "12 77%",
-   "corner": "N/D",
-   "over": "Over 2.5 64%",
-   "btts": "BTTS OUI 65%",
-   "analyse": "2026-12-16 | Buts attendus Burnley 1.6 - Liverpool 1.7 | 1/N/2 : 35/23/43% | base sur 18 et 14 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Burnley : 19e/24 (15 pts en 18 m.) | enjeu fort (proche d'une zone cle) | repos 4 j | prochains : Stoke City (Championship, 3 j), Bolton Wanderers (Championship, 10 j), Lincoln City (Championship, 13 j)  ||  Liverpool : repos 4 j | prochains : Tottenham Hotspur (Premier League, 3 j), Hull City (Premier League, 10 j), Aston Villa (Premier League, 14 j)",
-   "day": "2026-12-16",
-   "kickoff": "2026-12-16T19:00Z",
-   "prio": 13,
-   "live_score": "0-2",
-   "minute": "85'"
+   "minute": "HT"
   },
   {
    "league": "English WSL Players Cup",
@@ -2897,7 +2817,7 @@
    "kickoff": "2026-12-16T19:00Z",
    "prio": 13,
    "live_score": "3-1",
-   "minute": "85'"
+   "minute": "90'+3'"
   },
   {
    "league": "English WSL Players Cup",
@@ -2916,8 +2836,8 @@
    "day": "2026-12-16",
    "kickoff": "2026-12-16T19:00Z",
    "prio": 13,
-   "live_score": "0-4",
-   "minute": "87'"
+   "live_score": "0-5",
+   "minute": "90'+6'"
   },
   {
    "league": "English WSL Players Cup",
@@ -2936,8 +2856,8 @@
    "day": "2026-12-16",
    "kickoff": "2026-12-16T19:00Z",
    "prio": 13,
-   "live_score": "0-2",
-   "minute": "86'"
+   "live_score": "0-3",
+   "minute": "90'+4'"
   },
   {
    "league": "English WSL Players Cup",
@@ -2957,7 +2877,7 @@
    "kickoff": "2026-12-16T19:00Z",
    "prio": 13,
    "live_score": "0-0",
-   "minute": "87'"
+   "minute": "Pens"
   },
   {
    "league": "English WSL Players Cup",
@@ -2977,47 +2897,7 @@
    "kickoff": "2026-12-16T19:00Z",
    "prio": 13,
    "live_score": "0-0",
-   "minute": "88'"
-  },
-  {
-   "league": "English WSL Players Cup",
-   "home": "Southampton",
-   "away": "Brighton & Hove Albion",
-   "status": "live",
-   "conf": 61,
-   "victoire": "Victoire Brighton & Hove Albion",
-   "score_exact": "0-3 (7%) · 0-4 (3%)",
-   "double_chance": "X2 83%",
-   "corner": "N/D",
-   "over": "Over 2.5 51%",
-   "btts": "BTTS NON 51%",
-   "analyse": "2026-12-16 | Buts attendus Southampton 0.9 - Brighton & Hove Albion 1.9 | 1/N/2 : 17/22/61% | base sur 17 et 13 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Southampton : 6e/24 (29 pts en 17 m.) | repos 4 j | prochains : Blackburn Rovers (Championship, 3 j), Charlton Athletic (Championship, 10 j), West Ham United (Championship, 13 j)  ||  Brighton & Hove Albion : 2e/20 (24 pts en 13 m.) | repos 3 j | match europeen proche : rotation possible | prochains : Panathinaikos (Conference League, 1 j), Ipswich Town (Premier League, 4 j), Fulham (Premier League, 10 j)",
-   "day": "2026-12-16",
-   "kickoff": "2026-12-16T19:00Z",
-   "prio": 13,
-   "live_score": "0-3",
-   "minute": "88'"
-  },
-  {
-   "league": "English WSL Players Cup",
-   "home": "Sunderland",
-   "away": "Everton",
-   "status": "live",
-   "conf": 74,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "2-1 (8%) · 1-2 (8%)",
-   "double_chance": "12 74%",
-   "corner": "N/D",
-   "over": "Over 2.5 51%",
-   "btts": "BTTS OUI 55%",
-   "analyse": "2026-12-16 | Buts attendus Sunderland 1.4 - Everton 1.4 | 1/N/2 : 37/26/37% | base sur 13 et 13 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Sunderland : 18e/20 (10 pts en 13 m.) | repos 3 j | prochains : Crystal Palace (Premier League, 4 j), Everton (Premier League, 10 j), Manchester United (Premier League, 14 j)  ||  Everton : 15e/20 (14 pts en 13 m.) | repos 3 j | prochains : Fleetwood Town (Coupe de la Ligue (ENG), 1 j), Nottingham Forest (Premier League, 4 j), Sunderland (Premier League, 10 j)",
-   "day": "2026-12-16",
-   "kickoff": "2026-12-16T19:00Z",
-   "prio": 13,
-   "live_score": "1-1",
-   "minute": "88'"
+   "minute": "Pens"
   },
   {
    "league": "English WSL Players Cup",
@@ -3037,7 +2917,7 @@
    "kickoff": "2026-12-16T19:00Z",
    "prio": 13,
    "live_score": "0-7",
-   "minute": "84'"
+   "minute": "90'+3'"
   },
   {
    "league": "Dutch KNVB Beker",
@@ -3056,8 +2936,8 @@
    "day": "2026-12-16",
    "kickoff": "2026-12-16T19:00Z",
    "prio": 13,
-   "live_score": "1-1",
-   "minute": "84'"
+   "live_score": "1-2",
+   "minute": "90'+2'"
   },
   {
    "league": "Dutch KNVB Beker",
@@ -3077,7 +2957,27 @@
    "kickoff": "2026-12-16T20:00Z",
    "prio": 13,
    "live_score": "0-0",
-   "minute": "44'"
+   "minute": "HT"
+  },
+  {
+   "league": "Taca de Portugal",
+   "home": "Sporting CP",
+   "away": "Atlético CP",
+   "status": "live",
+   "conf": 80,
+   "victoire": "Victoire Sporting CP",
+   "score_exact": "3-1 (8%) · 2-1 (8%)",
+   "double_chance": "1X 92%",
+   "corner": "N/D",
+   "over": "Over 2.5 76%",
+   "btts": "BTTS OUI 56%",
+   "analyse": "2026-12-16 | Buts attendus Sporting CP 3.1 - Atlético CP 0.9 | 1/N/2 : 80/12/8% | base sur 10 et 0 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "⚠️ Peu ou pas de données pour : Atlético CP (estimation neutre, très incertaine). Sporting CP : 3e/18 (20 pts en 10 m.) | repos 4 j | prochains : Estoril (Liga Portugal, 6 j), Benfica (Liga Portugal, 13 j)  ||  Atlético CP",
+   "day": "2026-12-16",
+   "kickoff": "2026-12-16T20:45Z",
+   "prio": 13,
+   "live_score": "0-0",
+   "minute": "4'"
   },
   {
    "league": "Club Friendly",
@@ -3095,24 +2995,6 @@
    "contexte": "Atlético de San Luis : repos 26 j  ||  Atlante : repos 26 j",
    "day": "2026-12-16",
    "kickoff": "2026-12-16T22:00Z",
-   "prio": 13
-  },
-  {
-   "league": "Taca de Portugal",
-   "home": "Sporting CP",
-   "away": "Atlético CP",
-   "status": "today",
-   "conf": 80,
-   "victoire": "Victoire Sporting CP",
-   "score_exact": "3-1 (8%) · 2-1 (8%)",
-   "double_chance": "1X 92%",
-   "corner": "N/D",
-   "over": "Over 2.5 76%",
-   "btts": "BTTS OUI 56%",
-   "analyse": "2026-12-16 | Buts attendus Sporting CP 3.1 - Atlético CP 0.9 | 1/N/2 : 80/12/8% | base sur 10 et 0 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "⚠️ Peu ou pas de données pour : Atlético CP (estimation neutre, très incertaine). Sporting CP : 3e/18 (20 pts en 10 m.) | repos 4 j | prochains : Estoril (Liga Portugal, 6 j), Benfica (Liga Portugal, 13 j)  ||  Atlético CP",
-   "day": "2026-12-16",
-   "kickoff": "2026-12-16T20:45Z",
    "prio": 13
   },
   {
@@ -3800,6 +3682,144 @@
    "prio": 9
   },
   {
+   "league": "Pro League",
+   "home": "Antwerp",
+   "away": "OH Leuven",
+   "status": "today",
+   "conf": 70,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "2-1 (8%) · 1-2 (7%)",
+   "double_chance": "12 70%",
+   "corner": "N/D",
+   "over": "Under 2.5 54%",
+   "btts": "BTTS OUI 53%",
+   "analyse": "2026-12-18 | Buts attendus Antwerp 1.3 - OH Leuven 1.3 | 1/N/2 : 36/30/34% | base sur 10 et 11 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (8 confrontations) : Antwerp 3V · 3N · OH Leuven 2V (scores : 1-1 x2, 1-0, 2-2)  ||  Antwerp : 17e/18 (6 pts en 10 m.) | repos 6 j | prochains : KAA Gent (Pro League, 9 j)  ||  OH Leuven : 6e/18 (16 pts en 11 m.) | repos 7 j | prochains : KVC Westerlo (Pro League, 8 j)",
+   "day": "2026-12-18",
+   "kickoff": "2026-12-18T19:45Z",
+   "prio": 9
+  },
+  {
+   "league": "Liga F (F)",
+   "home": "Tenerife (F)",
+   "away": "Alavés (F)",
+   "status": "finished",
+   "conf": 55,
+   "victoire": "Victoire Tenerife (F)",
+   "score_exact": "1-0 (13%) · 2-0 (11%)",
+   "double_chance": "1X 79%",
+   "corner": "N/D",
+   "over": "Under 2.5 53%",
+   "btts": "BTTS NON 52%",
+   "analyse": "Resultat 1-0 | 1X2 OK | DC OK | O/U OK | BTTS OK | Score OK | pronostic fige avant match",
+   "contexte": "Tenerife (F) : repos 3 j  ||  Alavés (F) : repos 4 j",
+   "day": "2026-12-16",
+   "kickoff": "2026-12-16T19:00Z",
+   "prio": 11,
+   "live_score": "1-0",
+   "minute": "FT"
+  },
+  {
+   "league": "English WSL Players Cup",
+   "home": "Aston Villa",
+   "away": "Sheffield United",
+   "status": "finished",
+   "conf": 68,
+   "victoire": "Victoire Aston Villa",
+   "score_exact": "2-1 (8%) · 3-1 (8%)",
+   "double_chance": "1X 84%",
+   "corner": "N/D",
+   "over": "Over 2.5 79%",
+   "btts": "BTTS OUI 70%",
+   "analyse": "Resultat 4-0 | 1X2 OK | DC OK | O/U OK | BTTS RATE | Score RATE | calcule apres coup, sans voir le match",
+   "contexte": "",
+   "day": "2026-12-16",
+   "kickoff": "2026-12-16T19:00Z",
+   "prio": 13,
+   "live_score": "4-0",
+   "minute": "FT"
+  },
+  {
+   "league": "English WSL Players Cup",
+   "home": "Birmingham City",
+   "away": "Nottingham Forest",
+   "status": "finished",
+   "conf": 75,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "2-1 (9%) · 1-2 (8%)",
+   "double_chance": "12 75%",
+   "corner": "N/D",
+   "over": "Over 2.5 56%",
+   "btts": "BTTS OUI 59%",
+   "analyse": "Resultat 3-0 | 1X2 OK | DC OK | O/U OK | BTTS RATE | Score RATE | calcule apres coup, sans voir le match",
+   "contexte": "",
+   "day": "2026-12-16",
+   "kickoff": "2026-12-16T19:00Z",
+   "prio": 13,
+   "live_score": "3-0",
+   "minute": "FT"
+  },
+  {
+   "league": "English WSL Players Cup",
+   "home": "Burnley",
+   "away": "Liverpool",
+   "status": "finished",
+   "conf": 77,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "1-2 (9%) · 2-1 (7%)",
+   "double_chance": "12 77%",
+   "corner": "N/D",
+   "over": "Over 2.5 64%",
+   "btts": "BTTS OUI 65%",
+   "analyse": "Resultat 0-2 | 1X2 OK | DC OK | O/U RATE | BTTS RATE | Score RATE | calcule apres coup, sans voir le match",
+   "contexte": "",
+   "day": "2026-12-16",
+   "kickoff": "2026-12-16T19:00Z",
+   "prio": 13,
+   "live_score": "0-2",
+   "minute": "FT"
+  },
+  {
+   "league": "English WSL Players Cup",
+   "home": "Southampton",
+   "away": "Brighton & Hove Albion",
+   "status": "finished",
+   "conf": 64,
+   "victoire": "Victoire Brighton & Hove Albion",
+   "score_exact": "0-3 (8%) · 0-4 (4%)",
+   "double_chance": "X2 85%",
+   "corner": "N/D",
+   "over": "Over 2.5 52%",
+   "btts": "BTTS NON 52%",
+   "analyse": "Resultat 0-3 | 1X2 OK | DC OK | O/U OK | BTTS OK | Score OK | calcule apres coup, sans voir le match",
+   "contexte": "",
+   "day": "2026-12-16",
+   "kickoff": "2026-12-16T19:00Z",
+   "prio": 13,
+   "live_score": "0-3",
+   "minute": "FT"
+  },
+  {
+   "league": "English WSL Players Cup",
+   "home": "Sunderland",
+   "away": "Everton",
+   "status": "finished",
+   "conf": 74,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "2-1 (8%) · 1-2 (8%)",
+   "double_chance": "12 74%",
+   "corner": "N/D",
+   "over": "Over 2.5 51%",
+   "btts": "BTTS OUI 55%",
+   "analyse": "Resultat 2-1 | 1X2 OK | DC OK | O/U OK | BTTS OK | Score OK | calcule apres coup, sans voir le match",
+   "contexte": "",
+   "day": "2026-12-16",
+   "kickoff": "2026-12-16T19:00Z",
+   "prio": 13,
+   "live_score": "2-1",
+   "minute": "FT"
+  },
+  {
    "league": "Taca de Portugal",
    "home": "Maritimo",
    "away": "Lusitania",
@@ -4477,126 +4497,6 @@
    "kickoff": "2026-12-14T19:30Z",
    "prio": 9,
    "live_score": "1-2",
-   "minute": "FT"
-  },
-  {
-   "league": "Dutch Keuken Kampioen Divisie",
-   "home": "FC Emmen",
-   "away": "Helmond Sport",
-   "status": "finished",
-   "conf": 59,
-   "victoire": "Victoire FC Emmen",
-   "score_exact": "2-1 (7%) · 3-1 (7%)",
-   "double_chance": "12 82%",
-   "corner": "N/D",
-   "over": "Over 2.5 84%",
-   "btts": "BTTS OUI 79%",
-   "analyse": "Resultat 2-3 | 1X2 RATE | DC OK | O/U OK | BTTS OK | Score RATE | pronostic fige avant match",
-   "contexte": "Face-à-face (6 confrontations) : FC Emmen 4V · 1N · Helmond Sport 1V (scores : 2-1 x2, 3-0, 0-0)  ||  FC Emmen : repos 3 j | prochains : FC Volendam (Dutch Keuken Kampioen Divisie, 4 j)  ||  Helmond Sport : repos 3 j | prochains : Jong AZ (Dutch Keuken Kampioen Divisie, 4 j)",
-   "day": "2026-12-14",
-   "kickoff": "2026-12-14T19:00Z",
-   "prio": 10,
-   "live_score": "2-3",
-   "minute": "FT"
-  },
-  {
-   "league": "Dutch Keuken Kampioen Divisie",
-   "home": "FC Volendam",
-   "away": "FC Eindhoven",
-   "status": "finished",
-   "conf": 62,
-   "victoire": "Victoire FC Volendam",
-   "score_exact": "2-1 (10%) · 3-1 (7%)",
-   "double_chance": "1X 82%",
-   "corner": "N/D",
-   "over": "Over 2.5 66%",
-   "btts": "BTTS OUI 61%",
-   "analyse": "Resultat 4-0 | 1X2 OK | DC OK | O/U OK | BTTS RATE | Score RATE | pronostic fige avant match",
-   "contexte": "Face-à-face (2 confrontations) : FC Volendam 2V · 0N · FC Eindhoven 0V (scores : 4-1, 3-1) - trop peu pour influer  ||  FC Volendam : repos 3 j | prochains : FC Emmen (Dutch Keuken Kampioen Divisie, 4 j)  ||  FC Eindhoven : repos 3 j | prochains : Jong PSV (Dutch Keuken Kampioen Divisie, 4 j)",
-   "day": "2026-12-14",
-   "kickoff": "2026-12-14T19:00Z",
-   "prio": 10,
-   "live_score": "4-0",
-   "minute": "FT"
-  },
-  {
-   "league": "Serie A",
-   "home": "Atalanta",
-   "away": "Genoa",
-   "status": "finished",
-   "conf": 55,
-   "victoire": "Victoire Atalanta",
-   "score_exact": "2-1 (11%) · 3-1 (6%)",
-   "double_chance": "12 78%",
-   "corner": "N/D",
-   "over": "Over 2.5 63%",
-   "btts": "BTTS OUI 62%",
-   "analyse": "Resultat 3-0 | 1X2 OK | DC OK | O/U OK | BTTS RATE | Score RATE | pronostic fige avant match",
-   "contexte": "Face-à-face (6 confrontations) : Atalanta 5V · 1N · Genoa 0V (scores : 2-0, 4-1, 5-1)  ||  Atalanta : 12e/20 (16 pts en 13 m.) | repos 4 j | match europeen proche : rotation possible | prochains : Mjällby AIF (Conference League, 3 j), Napoli (Serie A, 6 j)  ||  Genoa : 10e/20 (17 pts en 12 m.) | repos 8 j | prochains : Udinese (Serie A, 6 j)",
-   "day": "2026-12-14",
-   "kickoff": "2026-12-14T17:30Z",
-   "prio": 3,
-   "live_score": "3-0",
-   "minute": "FT"
-  },
-  {
-   "league": "Super Lig",
-   "home": "Gaziantep FK",
-   "away": "Besiktas",
-   "status": "finished",
-   "conf": 60,
-   "victoire": "Victoire Besiktas",
-   "score_exact": "1-2 (8%) · 1-3 (7%)",
-   "double_chance": "X2 83%",
-   "corner": "N/D",
-   "over": "Over 2.5 63%",
-   "btts": "BTTS OUI 58%",
-   "analyse": "Resultat 1-3 | 1X2 OK | DC OK | O/U OK | BTTS OK | Score OK | pronostic fige avant match",
-   "contexte": "Face-à-face (8 confrontations) : Gaziantep FK 2V · 3N · Besiktas 3V (scores : 1-1 x2, 0-2 x2, 0-3)  ||  Gaziantep FK : 17e/18 (4 pts en 11 m.) | repos 9 j | prochains : Samsunspor (Super Lig, 6 j)  ||  Besiktas : 4e/18 (26 pts en 12 m.) | repos 4 j | prochains : Caykur Rizespor (Super Lig, 6 j)",
-   "day": "2026-12-14",
-   "kickoff": "2026-12-14T17:00Z",
-   "prio": 9,
-   "live_score": "1-3",
-   "minute": "FT"
-  },
-  {
-   "league": "Super League (GRE)",
-   "home": "Kifisia",
-   "away": "OFI Crete",
-   "status": "finished",
-   "conf": 75,
-   "victoire": "Serré : Nul ou Kifisia",
-   "score_exact": "2-1 (9%) · 2-2 (7%)",
-   "double_chance": "1X 75%",
-   "corner": "N/D",
-   "over": "Over 2.5 51%",
-   "btts": "BTTS OUI 57%",
-   "analyse": "Resultat 2-2 | 1X2 OK | DC OK | O/U OK | BTTS OK | Score OK | pronostic fige avant match",
-   "contexte": "Face-à-face (6 confrontations) : Kifisia 2V · 3N · OFI Crete 1V (scores : 0-0 x2, 2-1, 3-1)  ||  Kifisia : 8e/14 (17 pts en 12 m.) | repos 8 j | prochains : Atromitos (Super League (GRE), 5 j)  ||  OFI Crete : 4e/14 (20 pts en 11 m.) | repos 4 j | prochains : Kalamata (Super League (GRE), 6 j)",
-   "day": "2026-12-14",
-   "kickoff": "2026-12-14T17:00Z",
-   "prio": 9,
-   "live_score": "2-2",
-   "minute": "FT"
-  },
-  {
-   "league": "Indian Super League",
-   "home": "Kerala Blasters FC",
-   "away": "Punjab FC",
-   "status": "finished",
-   "conf": 82,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "2-1 (9%) · 1-2 (8%)",
-   "double_chance": "12 82%",
-   "corner": "N/D",
-   "over": "Over 2.5 62%",
-   "btts": "BTTS OUI 60%",
-   "analyse": "Resultat 0-0 | 1X2 RATE | DC RATE | O/U RATE | BTTS RATE | Score RATE | pronostic fige avant match",
-   "contexte": "⚠️ Peu ou pas de données pour : Punjab FC (estimation neutre, très incertaine). Face-à-face (5 confrontations) : Kerala Blasters FC 2V · 0N · Punjab FC 3V (scores : 1-0 x2, 1-3 x2, 1-2)  ||  Kerala Blasters FC : repos 4 j | prochains : Odisha FC (Indian Super League, 6 j)  ||  Punjab FC : repos 10 j | prochains : Bengaluru FC (Indian Super League, 8 j)",
-   "day": "2026-12-14",
-   "kickoff": "2026-12-14T14:00Z",
-   "prio": 9,
-   "live_score": "0-0",
    "minute": "FT"
   }
  ]
