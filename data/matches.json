@@ -1,7 +1,7 @@
 {
- "date": "2026-12-16 11:24 UTC",
+ "date": "2026-12-16 11:33 UTC",
  "version": "V17",
- "ts": "2026-12-16T11:24:43.703989+00:00",
+ "ts": "2026-12-16T11:33:07.102792+00:00",
  "stats": {
   "n": 658,
   "n_avant": 434,
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:3920~e:401932185\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 8 s"
+  "Durée du run : 5 s"
  ],
  "tickets": [
   {
@@ -2640,6 +2640,26 @@
  ],
  "matches": [
   {
+   "league": "Indian Super League",
+   "home": "Chennaiyin FC",
+   "away": "Inter Kashi",
+   "status": "live",
+   "conf": 68,
+   "victoire": "Victoire Chennaiyin FC",
+   "score_exact": "2-1 (10%) · 3-1 (8%)",
+   "double_chance": "1X 86%",
+   "corner": "N/D",
+   "over": "Over 2.5 68%",
+   "btts": "BTTS OUI 59%",
+   "analyse": "2026-12-16 | Buts attendus Chennaiyin FC 2.4 - Inter Kashi 1.0 | 1/N/2 : 68/17/14% | base sur 3 et 2 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "⚠️ Peu ou pas de données pour : Inter Kashi (estimation neutre, très incertaine). Face-à-face (1 confrontation) : Chennaiyin FC 0V · 0N · Inter Kashi 1V (scores : 1-2) - trop peu pour influer  ||  Chennaiyin FC : repos 6 j  ||  Inter Kashi : repos 4 j | prochains : Mumbai City FC (Indian Super League, 5 j)",
+   "day": "2026-12-16",
+   "kickoff": "2026-12-16T11:30Z",
+   "prio": 9,
+   "live_score": "0-0",
+   "minute": "2'"
+  },
+  {
    "league": "J1 League",
    "home": "Gamba Osaka",
    "away": "Kashiwa Reysol",
@@ -2657,7 +2677,7 @@
    "kickoff": "2026-12-16T10:00Z",
    "prio": 12,
    "live_score": "0-0",
-   "minute": "63'"
+   "minute": "72'"
   },
   {
    "league": "J1 League",
@@ -2676,8 +2696,8 @@
    "day": "2026-12-16",
    "kickoff": "2026-12-16T10:00Z",
    "prio": 12,
-   "live_score": "0-0",
-   "minute": "66'"
+   "live_score": "1-0",
+   "minute": "74'"
   },
   {
    "league": "Super League (GRE)",
@@ -2695,24 +2715,6 @@
    "contexte": "Face-à-face (8 confrontations) : Atromitos 0V · 1N · AEK Athens 7V (scores : 0-1 x3, 1-2 x2, 0-5)  ||  Atromitos : 13e/14 (7 pts en 11 m.) | repos 3 j | prochains : Kifisia (Super League (GRE), 3 j)  ||  AEK Athens : 3e/14 (25 pts en 10 m.) | repos 3 j | prochains : Aris (Super League (GRE), 4 j), Olympiacos (Super League (GRE), 7 j)",
    "day": "2026-12-16",
    "kickoff": "2026-12-16T17:00Z",
-   "prio": 9
-  },
-  {
-   "league": "Indian Super League",
-   "home": "Chennaiyin FC",
-   "away": "Inter Kashi",
-   "status": "today",
-   "conf": 68,
-   "victoire": "Victoire Chennaiyin FC",
-   "score_exact": "2-1 (10%) · 3-1 (8%)",
-   "double_chance": "1X 86%",
-   "corner": "N/D",
-   "over": "Over 2.5 68%",
-   "btts": "BTTS OUI 59%",
-   "analyse": "2026-12-16 | Buts attendus Chennaiyin FC 2.4 - Inter Kashi 1.0 | 1/N/2 : 68/17/14% | base sur 3 et 2 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "⚠️ Peu ou pas de données pour : Inter Kashi (estimation neutre, très incertaine). Face-à-face (1 confrontation) : Chennaiyin FC 0V · 0N · Inter Kashi 1V (scores : 1-2) - trop peu pour influer  ||  Chennaiyin FC : repos 6 j  ||  Inter Kashi : repos 4 j | prochains : Mumbai City FC (Indian Super League, 5 j)",
-   "day": "2026-12-16",
-   "kickoff": "2026-12-16T11:30Z",
    "prio": 9
   },
   {
@@ -3395,6 +3397,24 @@
    "btts": "BTTS OUI 57%",
    "analyse": "2026-12-17 | Buts attendus Braga 2.4 - Egnatia 1.0 | 1/N/2 : 69/17/14% | base sur 12 et 0 matchs joues | modele Poisson, aucun aleatoire",
    "contexte": "⚠️ Coupe d'Europe : forces comparées via des coefficients de championnat estimés (moins fiable). ⚠️ Peu ou pas de données pour : Egnatia (estimation neutre, très incertaine). Braga : 6e/18 (17 pts en 12 m.) | repos 3 j | prochains : Académico de Viseu (Liga Portugal, 5 j), Maritimo (Liga Portugal, 11 j)  ||  Egnatia : repos 7 j",
+   "day": "2026-12-17",
+   "kickoff": "2026-12-17T20:00Z",
+   "prio": 2
+  },
+  {
+   "league": "Conference League",
+   "home": "FC Lugano",
+   "away": "Sint-Truidense",
+   "status": "today",
+   "conf": 51,
+   "victoire": "Victoire Sint-Truidense",
+   "score_exact": "1-2 (8%) · 1-3 (6%)",
+   "double_chance": "12 80%",
+   "corner": "N/D",
+   "over": "Over 2.5 75%",
+   "btts": "BTTS OUI 73%",
+   "analyse": "2026-12-17 | Buts attendus FC Lugano 1.7 - Sint-Truidense 2.3 | 1/N/2 : 29/20/51% | base sur 0 et 11 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "⚠️ Coupe d'Europe : forces comparées via des coefficients de championnat estimés (moins fiable). ⚠️ Peu ou pas de données pour : FC Lugano (estimation neutre, très incertaine). FC Lugano : repos 7 j  ||  Sint-Truidense : 16e/18 (9 pts en 11 m.) | repos 4 j | prochains : KV Kortrijk (Pro League, 3 j), Anderlecht (Pro League, 10 j)",
    "day": "2026-12-17",
    "kickoff": "2026-12-17T20:00Z",
    "prio": 2
