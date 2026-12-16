@@ -1,7 +1,7 @@
 {
- "date": "2026-12-16 10:34 UTC",
+ "date": "2026-12-16 10:43 UTC",
  "version": "V17",
- "ts": "2026-12-16T10:34:48.286264+00:00",
+ "ts": "2026-12-16T10:43:03.440349+00:00",
  "stats": {
   "n": 658,
   "n_avant": 434,
@@ -2657,7 +2657,7 @@
    "kickoff": "2026-12-16T10:00Z",
    "prio": 12,
    "live_score": "0-0",
-   "minute": "31'"
+   "minute": "39'"
   },
   {
    "league": "J1 League",
@@ -2677,7 +2677,7 @@
    "kickoff": "2026-12-16T10:00Z",
    "prio": 12,
    "live_score": "0-0",
-   "minute": "31'"
+   "minute": "39'"
   },
   {
    "league": "Super League (GRE)",
