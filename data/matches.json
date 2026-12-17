@@ -1,7 +1,7 @@
 {
- "date": "2026-12-17 21:32 UTC",
+ "date": "2026-12-17 21:40 UTC",
  "version": "V17",
- "ts": "2026-12-17T21:32:05.171330+00:00",
+ "ts": "2026-12-17T21:40:31.572344+00:00",
  "stats": {
   "n": 647,
   "n_avant": 332,
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:3920~e:401932163\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 3 s"
+  "Durée du run : 4 s"
  ],
  "tickets": [
   {
@@ -2580,7 +2580,7 @@
    "kickoff": "2026-12-17T20:00Z",
    "prio": 2,
    "live_score": "1-0",
-   "minute": "70'"
+   "minute": "78'"
   },
   {
    "league": "Conference League",
@@ -2600,7 +2600,7 @@
    "kickoff": "2026-12-17T20:00Z",
    "prio": 2,
    "live_score": "5-0",
-   "minute": "73'"
+   "minute": "82'"
   },
   {
    "league": "Conference League",
@@ -2620,7 +2620,7 @@
    "kickoff": "2026-12-17T20:00Z",
    "prio": 2,
    "live_score": "3-0",
-   "minute": "71'"
+   "minute": "80'"
   },
   {
    "league": "Conference League",
@@ -2640,7 +2640,7 @@
    "kickoff": "2026-12-17T20:00Z",
    "prio": 2,
    "live_score": "4-2",
-   "minute": "74'"
+   "minute": "82'"
   },
   {
    "league": "Conference League",
@@ -2660,7 +2660,7 @@
    "kickoff": "2026-12-17T20:00Z",
    "prio": 2,
    "live_score": "2-0",
-   "minute": "71'"
+   "minute": "79'"
   },
   {
    "league": "Conference League",
@@ -2680,7 +2680,7 @@
    "kickoff": "2026-12-17T20:00Z",
    "prio": 2,
    "live_score": "0-0",
-   "minute": "71'"
+   "minute": "80'"
   },
   {
    "league": "Conference League",
@@ -2699,8 +2699,8 @@
    "day": "2026-12-17",
    "kickoff": "2026-12-17T20:00Z",
    "prio": 2,
-   "live_score": "4-0",
-   "minute": "73'"
+   "live_score": "5-0",
+   "minute": "82'"
   },
   {
    "league": "Conference League",
@@ -2720,7 +2720,7 @@
    "kickoff": "2026-12-17T20:00Z",
    "prio": 2,
    "live_score": "1-0",
-   "minute": "73'"
+   "minute": "81'"
   },
   {
    "league": "Conference League",
@@ -2740,7 +2740,7 @@
    "kickoff": "2026-12-17T20:00Z",
    "prio": 2,
    "live_score": "0-0",
-   "minute": "71'"
+   "minute": "80'"
   },
   {
    "league": "Conference League",
@@ -2760,7 +2760,7 @@
    "kickoff": "2026-12-17T20:00Z",
    "prio": 2,
    "live_score": "2-0",
-   "minute": "69'"
+   "minute": "77'"
   },
   {
    "league": "Conference League",
@@ -2780,7 +2780,7 @@
    "kickoff": "2026-12-17T20:00Z",
    "prio": 2,
    "live_score": "0-2",
-   "minute": "67'"
+   "minute": "75'"
   },
   {
    "league": "Conference League",
@@ -2800,7 +2800,7 @@
    "kickoff": "2026-12-17T20:00Z",
    "prio": 2,
    "live_score": "0-1",
-   "minute": "72'"
+   "minute": "81'"
   },
   {
    "league": "Conference League",
@@ -2820,7 +2820,7 @@
    "kickoff": "2026-12-17T20:00Z",
    "prio": 2,
    "live_score": "1-1",
-   "minute": "72'"
+   "minute": "81'"
   },
   {
    "league": "Conference League",
@@ -2840,7 +2840,7 @@
    "kickoff": "2026-12-17T20:00Z",
    "prio": 2,
    "live_score": "1-1",
-   "minute": "73'"
+   "minute": "81'"
   },
   {
    "league": "Conference League",
@@ -2860,7 +2860,7 @@
    "kickoff": "2026-12-17T20:00Z",
    "prio": 2,
    "live_score": "0-3",
-   "minute": "73'"
+   "minute": "81'"
   },
   {
    "league": "League Two",
@@ -2880,7 +2880,7 @@
    "kickoff": "2026-12-17T20:00Z",
    "prio": 9,
    "live_score": "0-1",
-   "minute": "71'"
+   "minute": "80'"
   },
   {
    "league": "Guatemalan Liga Nacional",
@@ -2899,8 +2899,8 @@
    "day": "2026-12-17",
    "kickoff": "2026-12-17T21:00Z",
    "prio": 9,
-   "live_score": "0-0",
-   "minute": "26'"
+   "live_score": "0-1",
+   "minute": "34'"
   },
   {
    "league": "Taca de Portugal",
@@ -2920,7 +2920,7 @@
    "kickoff": "2026-12-17T20:45Z",
    "prio": 13,
    "live_score": "0-1",
-   "minute": "45'+2'"
+   "minute": "HT"
   },
   {
    "league": "Serie A",
