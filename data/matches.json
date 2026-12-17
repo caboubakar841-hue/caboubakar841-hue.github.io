@@ -1,10 +1,10 @@
 {
- "date": "2026-12-17 22:55 UTC",
+ "date": "2026-12-17 23:04 UTC",
  "version": "V17",
- "ts": "2026-12-17T22:55:53.669157+00:00",
+ "ts": "2026-12-17T23:04:16.457861+00:00",
  "stats": {
-  "n": 651,
-  "n_avant": 336,
+  "n": 652,
+  "n_avant": 337,
   "dc": 80,
   "over": 58,
   "btts": 52,
@@ -12,20 +12,20 @@
   "1x2": 57,
   "n_fav": 322,
   "serre": 75,
-  "n_serre": 329,
+  "n_serre": 330,
   "base_dom": 47,
   "n_euro": 30,
   "dc_euro": 67,
-  "n_ctx": 212,
-  "brier_ctx": 0.608,
-  "brier_base": 0.614,
-  "n_h2h": 178,
+  "n_ctx": 213,
+  "brier_ctx": 0.607,
+  "brier_base": 0.613,
+  "n_h2h": 179,
   "brier_h2h": 0.594,
-  "brier_noh2h": 0.604
+  "brier_noh2h": 0.602
  },
  "diag": [
   "Compétitions suivies : 92 dont 16 découvertes automatiquement",
-  "Matchs trouvés aujourd'hui par compétition : gua.1 1",
+  "Matchs trouvés aujourd'hui par compétition : aucun",
   "Matchs ignorés car illisibles : 0",
   "Matchs sans données masqués (remplacés par d'autres) : 45",
   "Matchs africains affichés (à venir / live) : 0",
@@ -335,8 +335,8 @@
        "pick": "Under 3.5 buts",
        "code": "U35",
        "p": 84,
-       "ok": null,
-       "score": null
+       "ok": true,
+       "score": "2-1"
       }
      ],
      "combined": 49.6,
@@ -2563,26 +2563,6 @@
  ],
  "matches": [
   {
-   "league": "Guatemalan Liga Nacional",
-   "home": "Xelajú MC",
-   "away": "Municipal",
-   "status": "live",
-   "conf": 72,
-   "victoire": "Serré : Nul ou Xelajú MC",
-   "score_exact": "1-0 (13%) · 0-0 (13%)",
-   "double_chance": "1X 72%",
-   "corner": "N/D",
-   "over": "Under 2.5 66%",
-   "btts": "BTTS NON 60%",
-   "analyse": "2026-12-17 | Buts attendus Xelajú MC 1.4 - Municipal 0.7 | 1/N/2 : 42/30/28% | base sur 21 et 18 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (8 confrontations) : Xelajú MC 1V · 3N · Municipal 4V (scores : 0-1 x2, 0-2 x2, 1-1 x2)  ||  Xelajú MC : repos 4 j | prochains : Municipal (Guatemalan Liga Nacional, 3 j)  ||  Municipal : repos 5 j | prochains : Xelajú MC (Guatemalan Liga Nacional, 3 j)",
-   "day": "2026-12-17",
-   "kickoff": "2026-12-17T21:00Z",
-   "prio": 9,
-   "live_score": "2-1",
-   "minute": "89'"
-  },
-  {
    "league": "Serie A",
    "home": "Frosinone",
    "away": "Lazio",
@@ -3301,6 +3281,26 @@
    "day": "2026-12-19",
    "kickoff": "2026-12-19T17:00Z",
    "prio": 3
+  },
+  {
+   "league": "Guatemalan Liga Nacional",
+   "home": "Xelajú MC",
+   "away": "Municipal",
+   "status": "finished",
+   "conf": 72,
+   "victoire": "Serré : Nul ou Xelajú MC",
+   "score_exact": "1-0 (13%) · 0-0 (13%)",
+   "double_chance": "1X 72%",
+   "corner": "N/D",
+   "over": "Under 2.5 66%",
+   "btts": "BTTS NON 60%",
+   "analyse": "Resultat 2-1 | 1X2 OK | DC OK | O/U RATE | BTTS RATE | Score RATE | pronostic fige avant match",
+   "contexte": "Face-à-face (8 confrontations) : Xelajú MC 1V · 3N · Municipal 4V (scores : 0-1 x2, 0-2 x2, 1-1 x2)  ||  Xelajú MC : repos 4 j | prochains : Municipal (Guatemalan Liga Nacional, 3 j)  ||  Municipal : repos 5 j | prochains : Xelajú MC (Guatemalan Liga Nacional, 3 j)",
+   "day": "2026-12-17",
+   "kickoff": "2026-12-17T21:00Z",
+   "prio": 9,
+   "live_score": "2-1",
+   "minute": "FT"
   },
   {
    "league": "Taca de Portugal",
@@ -4080,26 +4080,6 @@
    "kickoff": "2026-12-16T19:00Z",
    "prio": 11,
    "live_score": "1-0",
-   "minute": "FT"
-  },
-  {
-   "league": "Dutch KNVB Beker",
-   "home": "HSV Hoek",
-   "away": "AZ Alkmaar",
-   "status": "finished",
-   "conf": 58,
-   "victoire": "Victoire AZ Alkmaar",
-   "score_exact": "1-2 (10%) · 1-3 (6%)",
-   "double_chance": "X2 80%",
-   "corner": "N/D",
-   "over": "Over 2.5 56%",
-   "btts": "BTTS OUI 55%",
-   "analyse": "Resultat 1-3 | 1X2 OK | DC OK | O/U OK | BTTS OK | Score OK | pronostic fige avant match",
-   "contexte": "⚠️ Peu ou pas de données pour : HSV Hoek (estimation neutre, très incertaine). HSV Hoek  ||  AZ Alkmaar : 9e/18 (15 pts en 12 m.) | repos 3 j | prochains : Excelsior (Eredivisie, 3 j)",
-   "day": "2026-12-16",
-   "kickoff": "2026-12-16T19:00Z",
-   "prio": 13,
-   "live_score": "1-3",
    "minute": "FT"
   }
  ]
