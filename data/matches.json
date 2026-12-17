@@ -1,7 +1,7 @@
 {
- "date": "2026-12-17 20:49 UTC",
+ "date": "2026-12-17 20:57 UTC",
  "version": "V17",
- "ts": "2026-12-17T20:49:07.289385+00:00",
+ "ts": "2026-12-17T20:57:38.409727+00:00",
  "stats": {
   "n": 647,
   "n_avant": 332,
@@ -29,12 +29,12 @@
   "Matchs ignorés car illisibles : 0",
   "Matchs sans données masqués (remplacés par d'autres) : 44",
   "Matchs africains affichés (à venir / live) : 0",
-  "Matchs ajoutés par le filet « tous les matchs ESPN » : 48",
+  "Matchs ajoutés par le filet « tous les matchs ESPN » : 47",
   "Cartes à venir affichées : 40 (jours : 2026-12-17, 2026-12-18, 2026-12-19)",
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:3920~e:401932163\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 4 s"
+  "Durée du run : 3 s"
  ],
  "tickets": [
   {
@@ -2580,7 +2580,7 @@
    "kickoff": "2026-12-17T20:00Z",
    "prio": 2,
    "live_score": "1-0",
-   "minute": "45'+3'"
+   "minute": "HT"
   },
   {
    "league": "Conference League",
@@ -2620,7 +2620,7 @@
    "kickoff": "2026-12-17T20:00Z",
    "prio": 2,
    "live_score": "3-0",
-   "minute": "45'+2'"
+   "minute": "HT"
   },
   {
    "league": "Conference League",
@@ -2660,7 +2660,7 @@
    "kickoff": "2026-12-17T20:00Z",
    "prio": 2,
    "live_score": "2-0",
-   "minute": "45'+3'"
+   "minute": "HT"
   },
   {
    "league": "Conference League",
@@ -2740,7 +2740,7 @@
    "kickoff": "2026-12-17T20:00Z",
    "prio": 2,
    "live_score": "0-0",
-   "minute": "45'+3'"
+   "minute": "HT"
   },
   {
    "league": "Conference League",
@@ -2760,7 +2760,7 @@
    "kickoff": "2026-12-17T20:00Z",
    "prio": 2,
    "live_score": "1-0",
-   "minute": "45'+3'"
+   "minute": "HT"
   },
   {
    "league": "Conference League",
@@ -2779,8 +2779,8 @@
    "day": "2026-12-17",
    "kickoff": "2026-12-17T20:00Z",
    "prio": 2,
-   "live_score": "0-1",
-   "minute": "45'+3'"
+   "live_score": "0-2",
+   "minute": "HT"
   },
   {
    "league": "Conference League",
@@ -2800,7 +2800,7 @@
    "kickoff": "2026-12-17T20:00Z",
    "prio": 2,
    "live_score": "0-1",
-   "minute": "45'+4'"
+   "minute": "HT"
   },
   {
    "league": "Conference League",
@@ -2880,27 +2880,7 @@
    "kickoff": "2026-12-17T20:00Z",
    "prio": 9,
    "live_score": "0-1",
-   "minute": "45'+4'"
-  },
-  {
-   "league": "Taca de Portugal",
-   "home": "Uniao Leiria",
-   "away": "FC Porto",
-   "status": "live",
-   "conf": 81,
-   "victoire": "Victoire FC Porto",
-   "score_exact": "1-3 (8%) · 1-2 (8%)",
-   "double_chance": "X2 93%",
-   "corner": "N/D",
-   "over": "Over 2.5 79%",
-   "btts": "BTTS OUI 60%",
-   "analyse": "2026-12-17 | Buts attendus Uniao Leiria 1.0 - FC Porto 3.3 | 1/N/2 : 7/11/81% | base sur 0 et 10 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "⚠️ Peu ou pas de données pour : Uniao Leiria (estimation neutre, très incertaine). Uniao Leiria  ||  FC Porto : 2e/18 (28 pts en 10 m.) | repos 4 j | prochains : FC Famalicao (Liga Portugal, 4 j), C.D. Nacional (Liga Portugal, 11 j)",
-   "day": "2026-12-17",
-   "kickoff": "2026-12-17T19:00Z",
-   "prio": 13,
-   "live_score": "0-2",
-   "minute": "88'"
+   "minute": "HT"
   },
   {
    "league": "Taca de Portugal",
@@ -2919,8 +2899,8 @@
    "day": "2026-12-17",
    "kickoff": "2026-12-17T20:45Z",
    "prio": 13,
-   "live_score": "0-0",
-   "minute": "3'"
+   "live_score": "0-1",
+   "minute": "12'"
   },
   {
    "league": "Guatemalan Liga Nacional",
@@ -3641,6 +3621,26 @@
    "day": "2026-12-19",
    "kickoff": "2026-12-19T15:15Z",
    "prio": 3
+  },
+  {
+   "league": "Taca de Portugal",
+   "home": "Uniao Leiria",
+   "away": "FC Porto",
+   "status": "finished",
+   "conf": 81,
+   "victoire": "Victoire FC Porto",
+   "score_exact": "1-3 (8%) · 1-2 (8%)",
+   "double_chance": "X2 93%",
+   "corner": "N/D",
+   "over": "Over 2.5 79%",
+   "btts": "BTTS OUI 60%",
+   "analyse": "Resultat 0-2 | 1X2 OK | DC OK | O/U RATE | BTTS RATE | Score RATE | pronostic fige avant match",
+   "contexte": "⚠️ Peu ou pas de données pour : Uniao Leiria (estimation neutre, très incertaine). Uniao Leiria  ||  FC Porto : 2e/18 (28 pts en 10 m.) | repos 4 j | prochains : FC Famalicao (Liga Portugal, 4 j), C.D. Nacional (Liga Portugal, 11 j)",
+   "day": "2026-12-17",
+   "kickoff": "2026-12-17T19:00Z",
+   "prio": 13,
+   "live_score": "0-2",
+   "minute": "FT"
   },
   {
    "league": "Dutch KNVB Beker",
@@ -4420,26 +4420,6 @@
    "kickoff": "2026-12-16T16:00Z",
    "prio": 13,
    "live_score": "2-0",
-   "minute": "FT"
-  },
-  {
-   "league": "Indian Super League",
-   "home": "Odisha FC",
-   "away": "Sporting Club Delhi",
-   "status": "finished",
-   "conf": 78,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "1-2 (9%) · 2-1 (7%)",
-   "double_chance": "12 78%",
-   "corner": "N/D",
-   "over": "Over 2.5 68%",
-   "btts": "BTTS OUI 67%",
-   "analyse": "Resultat 0-1 | 1X2 OK | DC OK | O/U RATE | BTTS RATE | Score RATE | pronostic fige avant match",
-   "contexte": "⚠️ Peu ou pas de données pour : Odisha FC, Sporting Club Delhi (estimation neutre, très incertaine). Face-à-face (1 confrontation) : Odisha FC 1V · 0N · Sporting Club Delhi 0V (scores : 2-1) - trop peu pour influer  ||  Odisha FC : repos 7 j | prochains : Kerala Blasters FC (Indian Super League, 4 j)  ||  Sporting Club Delhi : repos 6 j | prochains : Churchill Brothers (Indian Super League, 4 j)",
-   "day": "2026-12-16",
-   "kickoff": "2026-12-16T14:00Z",
-   "prio": 9,
-   "live_score": "0-1",
    "minute": "FT"
   }
  ]
