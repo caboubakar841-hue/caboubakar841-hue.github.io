@@ -1,7 +1,7 @@
 {
- "date": "2026-12-17 18:51 UTC",
+ "date": "2026-12-17 18:59 UTC",
  "version": "V17",
- "ts": "2026-12-17T18:51:32.426952+00:00",
+ "ts": "2026-12-17T18:59:48.638375+00:00",
  "stats": {
   "n": 647,
   "n_avant": 332,
@@ -29,12 +29,12 @@
   "Matchs ignorés car illisibles : 0",
   "Matchs sans données masqués (remplacés par d'autres) : 44",
   "Matchs africains affichés (à venir / live) : 0",
-  "Matchs ajoutés par le filet « tous les matchs ESPN » : 50",
+  "Matchs ajoutés par le filet « tous les matchs ESPN » : 49",
   "Cartes à venir affichées : 40 (jours : 2026-12-17, 2026-12-18, 2026-12-19)",
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:3920~e:401932163\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 4 s"
+  "Durée du run : 3 s"
  ],
  "tickets": [
   {
@@ -2580,27 +2580,7 @@
    "kickoff": "2026-12-17T17:45Z",
    "prio": 13,
    "live_score": "2-2",
-   "minute": "51'"
-  },
-  {
-   "league": "Norwegian Eliteserien Promotion/Relegation Playoffs",
-   "home": "Kongsvinger",
-   "away": "Hamarkameratene",
-   "status": "live",
-   "conf": 76,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "2-1 (9%) · 1-2 (8%)",
-   "double_chance": "12 76%",
-   "corner": "N/D",
-   "over": "Over 2.5 58%",
-   "btts": "BTTS OUI 60%",
-   "analyse": "2026-12-17 | Buts attendus Kongsvinger 1.5 - Hamarkameratene 1.5 | 1/N/2 : 40/24/36% | base sur 0 et 3 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "⚠️ Peu ou pas de données pour : Kongsvinger (estimation neutre, très incertaine). Kongsvinger  ||  Hamarkameratene : repos 4 j",
-   "day": "2026-12-17",
-   "kickoff": "2026-12-17T17:00Z",
-   "prio": 13,
-   "live_score": "1-1",
-   "minute": "90'+5'"
+   "minute": "59'"
   },
   {
    "league": "Conference League",
@@ -3321,6 +3301,26 @@
    "day": "2026-12-18",
    "kickoff": "2026-12-18T19:30Z",
    "prio": 10
+  },
+  {
+   "league": "Norwegian Eliteserien Promotion/Relegation Playoffs",
+   "home": "Kongsvinger",
+   "away": "Hamarkameratene",
+   "status": "finished",
+   "conf": 76,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "2-1 (9%) · 1-2 (8%)",
+   "double_chance": "12 76%",
+   "corner": "N/D",
+   "over": "Over 2.5 58%",
+   "btts": "BTTS OUI 60%",
+   "analyse": "Resultat 1-1 | 1X2 RATE | DC RATE | O/U RATE | BTTS OK | Score RATE | pronostic fige avant match",
+   "contexte": "⚠️ Peu ou pas de données pour : Kongsvinger (estimation neutre, très incertaine). Kongsvinger  ||  Hamarkameratene : repos 4 j",
+   "day": "2026-12-17",
+   "kickoff": "2026-12-17T17:00Z",
+   "prio": 13,
+   "live_score": "1-1",
+   "minute": "FT"
   },
   {
    "league": "Saudi Pro League",
@@ -4100,26 +4100,6 @@
    "kickoff": "2026-12-16T13:30Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "FT"
-  },
-  {
-   "league": "Indian Super League",
-   "home": "Chennaiyin FC",
-   "away": "Inter Kashi",
-   "status": "finished",
-   "conf": 68,
-   "victoire": "Victoire Chennaiyin FC",
-   "score_exact": "2-1 (10%) · 3-1 (8%)",
-   "double_chance": "1X 86%",
-   "corner": "N/D",
-   "over": "Over 2.5 68%",
-   "btts": "BTTS OUI 59%",
-   "analyse": "Resultat 2-0 | 1X2 OK | DC OK | O/U RATE | BTTS RATE | Score RATE | pronostic fige avant match",
-   "contexte": "⚠️ Peu ou pas de données pour : Inter Kashi (estimation neutre, très incertaine). Face-à-face (1 confrontation) : Chennaiyin FC 0V · 0N · Inter Kashi 1V (scores : 1-2) - trop peu pour influer  ||  Chennaiyin FC : repos 6 j  ||  Inter Kashi : repos 4 j | prochains : Mumbai City FC (Indian Super League, 5 j)",
-   "day": "2026-12-16",
-   "kickoff": "2026-12-16T11:30Z",
-   "prio": 9,
-   "live_score": "2-0",
    "minute": "FT"
   }
  ]
