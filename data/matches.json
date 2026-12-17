@@ -1,7 +1,7 @@
 {
- "date": "2026-12-17 20:57 UTC",
+ "date": "2026-12-17 21:06 UTC",
  "version": "V17",
- "ts": "2026-12-17T20:57:38.409727+00:00",
+ "ts": "2026-12-17T21:06:27.686208+00:00",
  "stats": {
   "n": 647,
   "n_avant": 332,
@@ -30,13 +30,205 @@
   "Matchs sans données masqués (remplacés par d'autres) : 44",
   "Matchs africains affichés (à venir / live) : 0",
   "Matchs ajoutés par le filet « tous les matchs ESPN » : 47",
-  "Cartes à venir affichées : 40 (jours : 2026-12-17, 2026-12-18, 2026-12-19)",
+  "Cartes à venir affichées : 40 (jours : 2026-12-18, 2026-12-19)",
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:3920~e:401932163\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 3 s"
+  "Durée du run : 4 s"
  ],
  "tickets": [
+  {
+   "v": 2,
+   "day": "2026-12-18",
+   "eligible": 13,
+   "tickets": [
+    {
+     "name": "Ticket 10 matchs (risqué)",
+     "rule": "60 à 79 %",
+     "target": 10,
+     "n": 10,
+     "legs": [
+      {
+       "id": "401888219",
+       "match": "Kasimpasa vs Fenerbahce",
+       "league": "Super Lig",
+       "time": "17:00",
+       "pick": "Double chance 12 (pas de nul)",
+       "code": "12",
+       "p": 77,
+       "ok": null,
+       "score": null
+      },
+      {
+       "id": "401875479",
+       "match": "FC Dordrecht vs FC Den Bosch",
+       "league": "Dutch Keuken Kampioen Divisie",
+       "time": "19:00",
+       "pick": "Double chance 1X (FC Dordrecht ou nul)",
+       "code": "1X",
+       "p": 74,
+       "ok": null,
+       "score": null
+      },
+      {
+       "id": "401875480",
+       "match": "De Graafschap vs Heracles Almelo",
+       "league": "Dutch Keuken Kampioen Divisie",
+       "time": "19:00",
+       "pick": "Double chance X2 (nul ou Heracles Almelo)",
+       "code": "X2",
+       "p": 73,
+       "ok": null,
+       "score": null
+      },
+      {
+       "id": "401899484",
+       "match": "Hellas Verona vs Cremonese",
+       "league": "Serie B",
+       "time": "19:30",
+       "pick": "Over 1.5 buts",
+       "code": "O15",
+       "p": 73,
+       "ok": null,
+       "score": null
+      },
+      {
+       "id": "401885015",
+       "match": "1. FC Nürnberg vs VfL Osnabruck",
+       "league": "2. Bundesliga",
+       "time": "17:30",
+       "pick": "Over 1.5 buts",
+       "code": "O15",
+       "p": 72,
+       "ok": null,
+       "score": null
+      },
+      {
+       "id": "401936728",
+       "match": "Deportivo vs Athletic Club",
+       "league": "Spanish Copa de la Reina",
+       "time": "19:00",
+       "pick": "Under 3.5 buts",
+       "code": "U35",
+       "p": 72,
+       "ok": null,
+       "score": null
+      },
+      {
+       "id": "401884700",
+       "match": "Bayern Munich vs Werder Bremen",
+       "league": "Bundesliga",
+       "time": "19:30",
+       "pick": "Victoire Bayern Munich",
+       "code": "H",
+       "p": 72,
+       "ok": null,
+       "score": null
+      },
+      {
+       "id": "401942561",
+       "match": "Querétaro vs Puebla",
+       "league": "Club Friendly",
+       "time": "20:00",
+       "pick": "Under 3.5 buts",
+       "code": "U35",
+       "p": 71,
+       "ok": null,
+       "score": null
+      },
+      {
+       "id": "401876076",
+       "match": "RKC Waalwijk vs Jong Ajax",
+       "league": "Dutch Keuken Kampioen Divisie",
+       "time": "19:00",
+       "pick": "Over 2.5 buts",
+       "code": "O25",
+       "p": 70,
+       "ok": null,
+       "score": null
+      },
+      {
+       "id": "401878914",
+       "match": "Antwerp vs OH Leuven",
+       "league": "Pro League",
+       "time": "19:45",
+       "pick": "Double chance 12 (pas de nul)",
+       "code": "12",
+       "p": 70,
+       "ok": null,
+       "score": null
+      }
+     ],
+     "combined": 3.9,
+     "status": "en cours"
+    },
+    {
+     "name": "Ticket 5 matchs (sûr)",
+     "rule": "80 % ou plus",
+     "target": 5,
+     "n": 5,
+     "legs": [
+      {
+       "id": "401875478",
+       "match": "Helmond Sport vs Jong AZ",
+       "league": "Dutch Keuken Kampioen Divisie",
+       "time": "19:00",
+       "pick": "Over 1.5 buts",
+       "code": "O15",
+       "p": 96,
+       "ok": null,
+       "score": null
+      },
+      {
+       "id": "401875016",
+       "match": "Frosinone vs Lazio",
+       "league": "Serie A",
+       "time": "17:30",
+       "pick": "Over 1.5 buts",
+       "code": "O15",
+       "p": 93,
+       "ok": null,
+       "score": null
+      },
+      {
+       "id": "401876073",
+       "match": "FC Volendam vs FC Emmen",
+       "league": "Dutch Keuken Kampioen Divisie",
+       "time": "19:00",
+       "pick": "Over 1.5 buts",
+       "code": "O15",
+       "p": 91,
+       "ok": null,
+       "score": null
+      },
+      {
+       "id": "401874996",
+       "match": "Lecce vs Internazionale",
+       "league": "Serie A",
+       "time": "19:45",
+       "pick": "Over 1.5 buts",
+       "code": "O15",
+       "p": 90,
+       "ok": null,
+       "score": null
+      },
+      {
+       "id": "401888363",
+       "match": "Amed SFK vs Goztepe",
+       "league": "Super Lig",
+       "time": "17:00",
+       "pick": "Over 1.5 buts",
+       "code": "O15",
+       "p": 88,
+       "ok": null,
+       "score": null
+      }
+     ],
+     "combined": 64.4,
+     "status": "en cours"
+    }
+   ]
+  },
   {
    "v": 2,
    "day": "2026-12-17",
@@ -2367,198 +2559,6 @@
      "status": "gagné"
     }
    ]
-  },
-  {
-   "v": 2,
-   "day": "2026-12-04",
-   "eligible": 23,
-   "tickets": [
-    {
-     "name": "Ticket 10 matchs (risqué)",
-     "rule": "60 à 79 %",
-     "target": 10,
-     "n": 10,
-     "legs": [
-      {
-       "id": "401876378",
-       "match": "Toulouse vs Paris Saint-Germain",
-       "league": "Ligue 1",
-       "time": "19:45",
-       "pick": "Double chance X2 (nul ou Paris Saint-Germain)",
-       "code": "X2",
-       "p": 75,
-       "ok": true,
-       "score": "0-2"
-      },
-      {
-       "id": "401874984",
-       "match": "Bologna vs AS Roma",
-       "league": "Serie A",
-       "time": "19:45",
-       "pick": "Double chance X2 (nul ou AS Roma)",
-       "code": "X2",
-       "p": 73,
-       "ok": false,
-       "score": "1-0"
-      },
-      {
-       "id": "401936655",
-       "match": "Ivory Coast vs Senegal",
-       "league": "Women's International Friendly",
-       "time": "16:00",
-       "pick": "Under 3.5 buts",
-       "code": "U35",
-       "p": 73,
-       "ok": null,
-       "score": null
-      },
-      {
-       "id": "401931999",
-       "match": "Monterrey vs Guadalajara",
-       "league": "Liga MX",
-       "time": "03:00",
-       "pick": "Over 1.5 buts",
-       "code": "O15",
-       "p": 73,
-       "ok": false,
-       "score": "0-0"
-      },
-      {
-       "id": "401885030",
-       "match": "Energie Cottbus vs VfL Osnabruck",
-       "league": "2. Bundesliga",
-       "time": "17:30",
-       "pick": "Over 1.5 buts",
-       "code": "O15",
-       "p": 73,
-       "ok": true,
-       "score": "2-1"
-      },
-      {
-       "id": "401876065",
-       "match": "TOP Oss vs Almere City",
-       "league": "Dutch Keuken Kampioen Divisie",
-       "time": "19:00",
-       "pick": "Double chance X2 (nul ou Almere City)",
-       "code": "X2",
-       "p": 73,
-       "ok": false,
-       "score": "2-0"
-      },
-      {
-       "id": "401876677",
-       "match": "Grenoble vs Guingamp",
-       "league": "Ligue 2",
-       "time": "19:00",
-       "pick": "Double chance X2 (nul ou Guingamp)",
-       "code": "X2",
-       "p": 72,
-       "ok": true,
-       "score": "1-2"
-      },
-      {
-       "id": "401881732",
-       "match": "SC Rheindorf Altach vs RB Salzburg",
-       "league": "Bundesliga (AUT)",
-       "time": "18:30",
-       "pick": "Double chance 12 (pas de nul)",
-       "code": "12",
-       "p": 71,
-       "ok": true,
-       "score": "1-6"
-      },
-      {
-       "id": "401932875",
-       "match": "Spain vs Venezuela",
-       "league": "Women's International Friendly",
-       "time": "20:00",
-       "pick": "Under 3.5 buts",
-       "code": "U35",
-       "p": 70,
-       "ok": null,
-       "score": null
-      },
-      {
-       "id": "401888231",
-       "match": "Galatasaray vs Caykur Rizespor",
-       "league": "Super Lig",
-       "time": "17:00",
-       "pick": "Over 2.5 buts",
-       "code": "O25",
-       "p": 70,
-       "ok": true,
-       "score": "3-2"
-      }
-     ],
-     "combined": 3.9,
-     "status": "perdu"
-    },
-    {
-     "name": "Ticket 5 matchs (sûr)",
-     "rule": "80 % ou plus",
-     "target": 5,
-     "n": 5,
-     "legs": [
-      {
-       "id": "401875826",
-       "match": "Helmond Sport vs Jong FC Utrecht",
-       "league": "Dutch Keuken Kampioen Divisie",
-       "time": "19:00",
-       "pick": "Over 1.5 buts",
-       "code": "O15",
-       "p": 94,
-       "ok": true,
-       "score": "3-1"
-      },
-      {
-       "id": "401875522",
-       "match": "Telstar vs FC Groningen",
-       "league": "Eredivisie",
-       "time": "19:00",
-       "pick": "Over 1.5 buts",
-       "code": "O15",
-       "p": 92,
-       "ok": true,
-       "score": "1-1"
-      },
-      {
-       "id": "401900441",
-       "match": "Al Nassr vs Al Qadsiah",
-       "league": "Saudi Pro League",
-       "time": "17:30",
-       "pick": "Over 1.5 buts",
-       "code": "O15",
-       "p": 91,
-       "ok": null,
-       "score": null
-      },
-      {
-       "id": "401876064",
-       "match": "RKC Waalwijk vs Jong AZ",
-       "league": "Dutch Keuken Kampioen Divisie",
-       "time": "19:00",
-       "pick": "Over 1.5 buts",
-       "code": "O15",
-       "p": 91,
-       "ok": true,
-       "score": "4-0"
-      },
-      {
-       "id": "401877522",
-       "match": "FC Tokyo vs Kawasaki Frontale",
-       "league": "J1 League",
-       "time": "09:30",
-       "pick": "Double chance 12 (pas de nul)",
-       "code": "12",
-       "p": 91,
-       "ok": true,
-       "score": "1-0"
-      }
-     ],
-     "combined": 65.3,
-     "status": "en cours"
-    }
-   ]
   }
  ],
  "matches": [
@@ -2600,7 +2600,7 @@
    "kickoff": "2026-12-17T20:00Z",
    "prio": 2,
    "live_score": "5-0",
-   "minute": "HT"
+   "minute": "48'"
   },
   {
    "league": "Conference League",
@@ -2620,7 +2620,7 @@
    "kickoff": "2026-12-17T20:00Z",
    "prio": 2,
    "live_score": "3-0",
-   "minute": "HT"
+   "minute": "46'"
   },
   {
    "league": "Conference League",
@@ -2640,7 +2640,7 @@
    "kickoff": "2026-12-17T20:00Z",
    "prio": 2,
    "live_score": "2-2",
-   "minute": "HT"
+   "minute": "48'"
   },
   {
    "league": "Conference League",
@@ -2700,7 +2700,7 @@
    "kickoff": "2026-12-17T20:00Z",
    "prio": 2,
    "live_score": "2-0",
-   "minute": "HT"
+   "minute": "47'"
   },
   {
    "league": "Conference League",
@@ -2720,7 +2720,7 @@
    "kickoff": "2026-12-17T20:00Z",
    "prio": 2,
    "live_score": "1-0",
-   "minute": "HT"
+   "minute": "47'"
   },
   {
    "league": "Conference League",
@@ -2740,7 +2740,7 @@
    "kickoff": "2026-12-17T20:00Z",
    "prio": 2,
    "live_score": "0-0",
-   "minute": "HT"
+   "minute": "46'"
   },
   {
    "league": "Conference League",
@@ -2800,7 +2800,7 @@
    "kickoff": "2026-12-17T20:00Z",
    "prio": 2,
    "live_score": "0-1",
-   "minute": "HT"
+   "minute": "47'"
   },
   {
    "league": "Conference League",
@@ -2820,7 +2820,7 @@
    "kickoff": "2026-12-17T20:00Z",
    "prio": 2,
    "live_score": "0-1",
-   "minute": "HT"
+   "minute": "47'"
   },
   {
    "league": "Conference League",
@@ -2840,7 +2840,7 @@
    "kickoff": "2026-12-17T20:00Z",
    "prio": 2,
    "live_score": "0-1",
-   "minute": "HT"
+   "minute": "48'"
   },
   {
    "league": "Conference League",
@@ -2860,7 +2860,7 @@
    "kickoff": "2026-12-17T20:00Z",
    "prio": 2,
    "live_score": "0-1",
-   "minute": "HT"
+   "minute": "47'"
   },
   {
    "league": "League Two",
@@ -2883,6 +2883,26 @@
    "minute": "HT"
   },
   {
+   "league": "Guatemalan Liga Nacional",
+   "home": "Xelajú MC",
+   "away": "Municipal",
+   "status": "live",
+   "conf": 72,
+   "victoire": "Serré : Nul ou Xelajú MC",
+   "score_exact": "1-0 (13%) · 0-0 (13%)",
+   "double_chance": "1X 72%",
+   "corner": "N/D",
+   "over": "Under 2.5 66%",
+   "btts": "BTTS NON 60%",
+   "analyse": "2026-12-17 | Buts attendus Xelajú MC 1.4 - Municipal 0.7 | 1/N/2 : 42/30/28% | base sur 21 et 18 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (8 confrontations) : Xelajú MC 1V · 3N · Municipal 4V (scores : 0-1 x2, 0-2 x2, 1-1 x2)  ||  Xelajú MC : repos 4 j | prochains : Municipal (Guatemalan Liga Nacional, 3 j)  ||  Municipal : repos 5 j | prochains : Xelajú MC (Guatemalan Liga Nacional, 3 j)",
+   "day": "2026-12-17",
+   "kickoff": "2026-12-17T21:00Z",
+   "prio": 9,
+   "live_score": "0-0",
+   "minute": "1'"
+  },
+  {
    "league": "Taca de Portugal",
    "home": "Benfica",
    "away": "Tondela",
@@ -2900,25 +2920,7 @@
    "kickoff": "2026-12-17T20:45Z",
    "prio": 13,
    "live_score": "0-1",
-   "minute": "12'"
-  },
-  {
-   "league": "Guatemalan Liga Nacional",
-   "home": "Xelajú MC",
-   "away": "Municipal",
-   "status": "today",
-   "conf": 72,
-   "victoire": "Serré : Nul ou Xelajú MC",
-   "score_exact": "1-0 (13%) · 0-0 (13%)",
-   "double_chance": "1X 72%",
-   "corner": "N/D",
-   "over": "Under 2.5 66%",
-   "btts": "BTTS NON 60%",
-   "analyse": "2026-12-17 | Buts attendus Xelajú MC 1.4 - Municipal 0.7 | 1/N/2 : 42/30/28% | base sur 21 et 18 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (8 confrontations) : Xelajú MC 1V · 3N · Municipal 4V (scores : 0-1 x2, 0-2 x2, 1-1 x2)  ||  Xelajú MC : repos 4 j | prochains : Municipal (Guatemalan Liga Nacional, 3 j)  ||  Municipal : repos 5 j | prochains : Xelajú MC (Guatemalan Liga Nacional, 3 j)",
-   "day": "2026-12-17",
-   "kickoff": "2026-12-17T21:00Z",
-   "prio": 9
+   "minute": "21'"
   },
   {
    "league": "Serie A",
@@ -3620,6 +3622,24 @@
    "contexte": "Face-à-face (6 confrontations) : Valencia 1V · 5N · Espanyol 0V (scores : 2-2 x3, 1-1 x2, 3-2)  ||  Valencia : 11e/20 (16 pts en 13 m.) | repos 3 j  ||  Espanyol : 12e/20 (15 pts en 13 m.) | repos 5 j",
    "day": "2026-12-19",
    "kickoff": "2026-12-19T15:15Z",
+   "prio": 3
+  },
+  {
+   "league": "Serie A",
+   "home": "AC Milan",
+   "away": "Como",
+   "status": "today",
+   "conf": 75,
+   "victoire": "Serré : Nul ou AC Milan",
+   "score_exact": "1-1 (12%) · 1-0 (13%)",
+   "double_chance": "1X 75%",
+   "corner": "N/D",
+   "over": "Under 2.5 54%",
+   "btts": "BTTS OUI 51%",
+   "analyse": "2026-12-19 | Buts attendus AC Milan 1.4 - Como 1.1 | 1/N/2 : 49/26/25% | base sur 13 et 13 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (4 confrontations) : AC Milan 3V · 1N · Como 0V (scores : 2-1 x2, 3-1, 1-1)  ||  AC Milan : 3e/20 (28 pts en 13 m.) | repos 6 j  ||  Como : 4e/20 (28 pts en 13 m.) | repos 7 j",
+   "day": "2026-12-19",
+   "kickoff": "2026-12-19T17:00Z",
    "prio": 3
   },
   {
