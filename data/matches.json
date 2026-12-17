@@ -1,7 +1,7 @@
 {
- "date": "2026-12-17 00:47 UTC",
+ "date": "2026-12-17 00:55 UTC",
  "version": "V17",
- "ts": "2026-12-17T00:47:35.756195+00:00",
+ "ts": "2026-12-17T00:55:55.323750+00:00",
  "stats": {
   "n": 644,
   "n_avant": 330,
@@ -29,12 +29,12 @@
   "Matchs ignorés car illisibles : 0",
   "Matchs sans données masqués (remplacés par d'autres) : 44",
   "Matchs africains affichés (à venir / live) : 0",
-  "Matchs ajoutés par le filet « tous les matchs ESPN » : 52",
+  "Matchs ajoutés par le filet « tous les matchs ESPN » : 51",
   "Cartes à venir affichées : 40 (jours : 2026-12-17, 2026-12-18, 2026-12-19)",
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:3920~e:401932163\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 8 s"
+  "Durée du run : 6 s"
  ],
  "tickets": [
   {
@@ -2580,7 +2580,7 @@
    "kickoff": "2026-12-17T00:30Z",
    "prio": 12,
    "live_score": "0-0",
-   "minute": "17'"
+   "minute": "25'"
   },
   {
    "league": "Conference League",
@@ -3301,6 +3301,26 @@
    "day": "2026-12-18",
    "kickoff": "2026-12-18T19:00Z",
    "prio": 10
+  },
+  {
+   "league": "Bolivian Liga Profesional Promotion/Relegation Playoffs",
+   "home": "Mineros Potosí",
+   "away": "ABB",
+   "status": "finished",
+   "conf": 78,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "2-1 (8%) · 1-2 (8%)",
+   "double_chance": "12 78%",
+   "corner": "N/D",
+   "over": "Over 2.5 67%",
+   "btts": "BTTS OUI 67%",
+   "analyse": "Resultat 1-4 | 1X2 OK | DC OK | O/U OK | BTTS OK | Score RATE | pronostic fige avant match",
+   "contexte": "⚠️ Peu ou pas de données pour : Mineros Potosí (estimation neutre, très incertaine). Mineros Potosí  ||  ABB : repos 4 j",
+   "day": "2026-12-16",
+   "kickoff": "2026-12-16T23:00Z",
+   "prio": 13,
+   "live_score": "1-4",
+   "minute": "FT"
   },
   {
    "league": "Club Friendly",
@@ -4080,26 +4100,6 @@
    "kickoff": "2026-12-15T19:45Z",
    "prio": 9,
    "live_score": "1-4",
-   "minute": "FT"
-  },
-  {
-   "league": "League Two",
-   "home": "Colchester United",
-   "away": "Port Vale",
-   "status": "finished",
-   "conf": 74,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "1-2 (9%) · 2-1 (7%)",
-   "double_chance": "12 74%",
-   "corner": "N/D",
-   "over": "Under 2.5 54%",
-   "btts": "BTTS OUI 51%",
-   "analyse": "Resultat 2-1 | 1X2 OK | DC OK | O/U RATE | BTTS OK | Score OK | pronostic fige avant match",
-   "contexte": "Face-à-face (2 confrontations) : Colchester United 1V · 1N · Port Vale 0V (scores : 1-1, 2-1) - trop peu pour influer  ||  Colchester United : 24e/24 (11 pts en 15 m.) | enjeu fort (proche d'une zone cle) | repos 3 j | prochains : Fleetwood Town (League Two, 5 j), Barnet (League Two, 11 j), Crawley Town (League Two, 14 j)  ||  Port Vale : 5e/24 (26 pts en 15 m.) | enjeu fort (proche d'une zone cle) | repos 3 j | prochains : Rotherham United (League Two, 4 j), Cheltenham Town (League Two, 11 j), Bristol Rovers (League Two, 14 j)",
-   "day": "2026-12-15",
-   "kickoff": "2026-12-15T19:45Z",
-   "prio": 9,
-   "live_score": "2-1",
    "minute": "FT"
   }
  ]
