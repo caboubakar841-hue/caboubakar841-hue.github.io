@@ -1,7 +1,7 @@
 {
- "date": "2026-12-18 19:45 UTC",
+ "date": "2026-12-18 19:53 UTC",
  "version": "V17",
- "ts": "2026-12-18T19:45:24.169451+00:00",
+ "ts": "2026-12-18T19:53:51.161300+00:00",
  "stats": {
   "n": 613,
   "n_avant": 303,
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:20296~e:401915731\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 10 s"
+  "Durée du run : 6 s"
  ],
  "tickets": [
   {
@@ -2563,6 +2563,26 @@
  ],
  "matches": [
   {
+   "league": "Serie A",
+   "home": "Lecce",
+   "away": "Internazionale",
+   "status": "live",
+   "conf": 74,
+   "victoire": "Victoire Internazionale",
+   "score_exact": "1-2 (10%) · 1-3 (9%)",
+   "double_chance": "12 87%",
+   "corner": "N/D",
+   "over": "Over 2.5 76%",
+   "btts": "BTTS OUI 66%",
+   "analyse": "2026-12-18 | Buts attendus Lecce 1.4 - Internazionale 2.5 | 1/N/2 : 14/13/74% | base sur 13 et 13 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (8 confrontations) : Lecce 0V · 0N · Internazionale 8V (scores : 0-2 x4, 0-4 x2, 1-2)  ||  Lecce : 18e/20 (10 pts en 13 m.) | repos 6 j  ||  Internazionale : 2e/20 (28 pts en 13 m.) | repos 5 j",
+   "day": "2026-12-18",
+   "kickoff": "2026-12-18T19:45Z",
+   "prio": 3,
+   "live_score": "0-0",
+   "minute": "7'"
+  },
+  {
    "league": "Bundesliga",
    "home": "Bayern Munich",
    "away": "Werder Bremen",
@@ -2580,7 +2600,27 @@
    "kickoff": "2026-12-18T19:30Z",
    "prio": 3,
    "live_score": "1-0",
-   "minute": "14'"
+   "minute": "23'"
+  },
+  {
+   "league": "League One",
+   "home": "Cambridge United",
+   "away": "Stevenage",
+   "status": "live",
+   "conf": 50,
+   "victoire": "Victoire Stevenage",
+   "score_exact": "0-1 (15%) · 0-2 (10%)",
+   "double_chance": "12 77%",
+   "corner": "N/D",
+   "over": "Under 2.5 57%",
+   "btts": "BTTS NON 55%",
+   "analyse": "2026-12-18 | Buts attendus Cambridge United 1.0 - Stevenage 1.4 | 1/N/2 : 27/23/50% | base sur 14 et 13 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (4 confrontations) : Cambridge United 1V · 0N · Stevenage 3V (scores : 0-1 x2, 1-2, 2-0)  ||  Cambridge United : 12e/24 (20 pts en 14 m.) | repos 6 j | prochains : Notts County (League One, 8 j), Doncaster Rovers (League One, 11 j)  ||  Stevenage : 13e/24 (19 pts en 13 m.) | repos 6 j | prochains : Reading (League One, 8 j), Wycombe Wanderers (League One, 11 j), Bromley (League One, 14 j)",
+   "day": "2026-12-18",
+   "kickoff": "2026-12-18T19:45Z",
+   "prio": 9,
+   "live_score": "0-0",
+   "minute": "9'"
   },
   {
    "league": "Serie B",
@@ -2600,7 +2640,7 @@
    "kickoff": "2026-12-18T19:30Z",
    "prio": 9,
    "live_score": "0-1",
-   "minute": "14'"
+   "minute": "22'"
   },
   {
    "league": "Eredivisie",
@@ -2620,7 +2660,27 @@
    "kickoff": "2026-12-18T19:00Z",
    "prio": 9,
    "live_score": "2-0",
-   "minute": "44'"
+   "minute": "HT"
+  },
+  {
+   "league": "Pro League",
+   "home": "Antwerp",
+   "away": "OH Leuven",
+   "status": "live",
+   "conf": 71,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "2-1 (8%) · 1-2 (8%)",
+   "double_chance": "12 71%",
+   "corner": "N/D",
+   "over": "Under 2.5 52%",
+   "btts": "BTTS OUI 55%",
+   "analyse": "2026-12-18 | Buts attendus Antwerp 1.3 - OH Leuven 1.3 | 1/N/2 : 36/29/34% | base sur 10 et 10 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (8 confrontations) : Antwerp 3V · 3N · OH Leuven 2V (scores : 1-1 x2, 1-0, 2-2)  ||  Antwerp : 17e/18 (6 pts en 10 m.) | repos 6 j | prochains : KAA Gent (Pro League, 9 j)  ||  OH Leuven : 6e/18 (16 pts en 10 m.) | repos 7 j | prochains : KVC Westerlo (Pro League, 8 j)",
+   "day": "2026-12-18",
+   "kickoff": "2026-12-18T19:45Z",
+   "prio": 9,
+   "live_score": "0-0",
+   "minute": "8'"
   },
   {
    "league": "Dutch Keuken Kampioen Divisie",
@@ -2640,7 +2700,7 @@
    "kickoff": "2026-12-18T19:00Z",
    "prio": 10,
    "live_score": "0-1",
-   "minute": "44'"
+   "minute": "HT"
   },
   {
    "league": "Dutch Keuken Kampioen Divisie",
@@ -2659,8 +2719,8 @@
    "day": "2026-12-18",
    "kickoff": "2026-12-18T19:00Z",
    "prio": 10,
-   "live_score": "0-1",
-   "minute": "45'"
+   "live_score": "0-2",
+   "minute": "HT"
   },
   {
    "league": "Dutch Keuken Kampioen Divisie",
@@ -2680,7 +2740,7 @@
    "kickoff": "2026-12-18T19:00Z",
    "prio": 10,
    "live_score": "1-0",
-   "minute": "44'"
+   "minute": "HT"
   },
   {
    "league": "Dutch Keuken Kampioen Divisie",
@@ -2700,7 +2760,7 @@
    "kickoff": "2026-12-18T19:00Z",
    "prio": 10,
    "live_score": "1-0",
-   "minute": "43'"
+   "minute": "HT"
   },
   {
    "league": "Dutch Keuken Kampioen Divisie",
@@ -2720,7 +2780,7 @@
    "kickoff": "2026-12-18T19:00Z",
    "prio": 10,
    "live_score": "0-1",
-   "minute": "45'"
+   "minute": "HT"
   },
   {
    "league": "Dutch Keuken Kampioen Divisie",
@@ -2740,7 +2800,7 @@
    "kickoff": "2026-12-18T19:00Z",
    "prio": 10,
    "live_score": "1-2",
-   "minute": "43'"
+   "minute": "HT"
   },
   {
    "league": "Dutch Keuken Kampioen Divisie",
@@ -2760,7 +2820,7 @@
    "kickoff": "2026-12-18T19:00Z",
    "prio": 10,
    "live_score": "1-0",
-   "minute": "45'+1'"
+   "minute": "HT"
   },
   {
    "league": "Dutch Keuken Kampioen Divisie",
@@ -2780,7 +2840,7 @@
    "kickoff": "2026-12-18T19:00Z",
    "prio": 10,
    "live_score": "3-0",
-   "minute": "45'"
+   "minute": "HT"
   },
   {
    "league": "Scottish Championship",
@@ -2800,7 +2860,7 @@
    "kickoff": "2026-12-18T19:30Z",
    "prio": 10,
    "live_score": "0-0",
-   "minute": "16'"
+   "minute": "24'"
   },
   {
    "league": "Spanish Copa de la Reina",
@@ -2820,7 +2880,7 @@
    "kickoff": "2026-12-18T19:00Z",
    "prio": 13,
    "live_score": "0-1",
-   "minute": "45'+2'"
+   "minute": "HT"
   },
   {
    "league": "Spanish Copa de la Reina",
@@ -2840,61 +2900,7 @@
    "kickoff": "2026-12-18T19:30Z",
    "prio": 13,
    "live_score": "1-1",
-   "minute": "15'"
-  },
-  {
-   "league": "Serie A",
-   "home": "Lecce",
-   "away": "Internazionale",
-   "status": "today",
-   "conf": 74,
-   "victoire": "Victoire Internazionale",
-   "score_exact": "1-2 (10%) · 1-3 (9%)",
-   "double_chance": "12 87%",
-   "corner": "N/D",
-   "over": "Over 2.5 76%",
-   "btts": "BTTS OUI 66%",
-   "analyse": "2026-12-18 | Buts attendus Lecce 1.4 - Internazionale 2.5 | 1/N/2 : 14/13/74% | base sur 13 et 13 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (8 confrontations) : Lecce 0V · 0N · Internazionale 8V (scores : 0-2 x4, 0-4 x2, 1-2)  ||  Lecce : 18e/20 (10 pts en 13 m.) | repos 6 j  ||  Internazionale : 2e/20 (28 pts en 13 m.) | repos 5 j",
-   "day": "2026-12-18",
-   "kickoff": "2026-12-18T19:45Z",
-   "prio": 3
-  },
-  {
-   "league": "League One",
-   "home": "Cambridge United",
-   "away": "Stevenage",
-   "status": "today",
-   "conf": 50,
-   "victoire": "Victoire Stevenage",
-   "score_exact": "0-1 (15%) · 0-2 (10%)",
-   "double_chance": "12 77%",
-   "corner": "N/D",
-   "over": "Under 2.5 57%",
-   "btts": "BTTS NON 55%",
-   "analyse": "2026-12-18 | Buts attendus Cambridge United 1.0 - Stevenage 1.4 | 1/N/2 : 27/23/50% | base sur 14 et 13 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (4 confrontations) : Cambridge United 1V · 0N · Stevenage 3V (scores : 0-1 x2, 1-2, 2-0)  ||  Cambridge United : 12e/24 (20 pts en 14 m.) | repos 6 j | prochains : Notts County (League One, 8 j), Doncaster Rovers (League One, 11 j)  ||  Stevenage : 13e/24 (19 pts en 13 m.) | repos 6 j | prochains : Reading (League One, 8 j), Wycombe Wanderers (League One, 11 j), Bromley (League One, 14 j)",
-   "day": "2026-12-18",
-   "kickoff": "2026-12-18T19:45Z",
-   "prio": 9
-  },
-  {
-   "league": "Pro League",
-   "home": "Antwerp",
-   "away": "OH Leuven",
-   "status": "today",
-   "conf": 71,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "2-1 (8%) · 1-2 (8%)",
-   "double_chance": "12 71%",
-   "corner": "N/D",
-   "over": "Under 2.5 52%",
-   "btts": "BTTS OUI 55%",
-   "analyse": "2026-12-18 | Buts attendus Antwerp 1.3 - OH Leuven 1.3 | 1/N/2 : 36/29/34% | base sur 10 et 10 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (8 confrontations) : Antwerp 3V · 3N · OH Leuven 2V (scores : 1-1 x2, 1-0, 2-2)  ||  Antwerp : 17e/18 (6 pts en 10 m.) | repos 6 j | prochains : KAA Gent (Pro League, 9 j)  ||  OH Leuven : 6e/18 (16 pts en 10 m.) | repos 7 j | prochains : KVC Westerlo (Pro League, 8 j)",
-   "day": "2026-12-18",
-   "kickoff": "2026-12-18T19:45Z",
-   "prio": 9
+   "minute": "24'"
   },
   {
    "league": "Championship",
@@ -3558,6 +3564,60 @@
    "btts": "BTTS OUI 57%",
    "analyse": "2026-12-19 | Buts attendus Benevento 1.7 - Pisa 1.2 | 1/N/2 : 48/24/28% | base sur 15 et 15 matchs joues | modele Poisson, aucun aleatoire",
    "contexte": "Face-à-face (2 confrontations) : Benevento 0V · 1N · Pisa 1V (scores : 0-0, 0-2) - trop peu pour influer  ||  Benevento : 7e/20 (22 pts en 15 m.) | enjeu fort (proche d'une zone cle) | repos 7 j | prochains : Virtus Entella (Serie B, 8 j)  ||  Pisa : 10e/20 (21 pts en 15 m.) | enjeu fort (proche d'une zone cle) | repos 7 j | prochains : Cesena (Serie B, 8 j)",
+   "day": "2026-12-19",
+   "kickoff": "2026-12-19T14:00Z",
+   "prio": 9
+  },
+  {
+   "league": "Serie B",
+   "home": "Carrarese",
+   "away": "US Avellino",
+   "status": "today",
+   "conf": 71,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "1-0 (13%) · 0-1 (12%)",
+   "double_chance": "12 71%",
+   "corner": "N/D",
+   "over": "Under 2.5 63%",
+   "btts": "BTTS NON 56%",
+   "analyse": "2026-12-19 | Buts attendus Carrarese 1.1 - US Avellino 1.0 | 1/N/2 : 38/29/32% | base sur 15 et 15 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (2 confrontations) : Carrarese 1V · 0N · US Avellino 1V (scores : 3-4, 2-1) - trop peu pour influer  ||  Carrarese : 3e/20 (25 pts en 15 m.) | enjeu fort (proche d'une zone cle) | repos 6 j | prochains : Sudtirol (Serie B, 8 j)  ||  US Avellino : 6e/20 (23 pts en 15 m.) | enjeu fort (proche d'une zone cle) | repos 6 j | prochains : Juve Stabia (Serie B, 7 j)",
+   "day": "2026-12-19",
+   "kickoff": "2026-12-19T14:00Z",
+   "prio": 9
+  },
+  {
+   "league": "Serie B",
+   "home": "Juve Stabia",
+   "away": "Mantova",
+   "status": "today",
+   "conf": 75,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "1-2 (8%) · 2-1 (8%)",
+   "double_chance": "12 75%",
+   "corner": "N/D",
+   "over": "Over 2.5 51%",
+   "btts": "BTTS OUI 55%",
+   "analyse": "2026-12-19 | Buts attendus Juve Stabia 1.2 - Mantova 1.5 | 1/N/2 : 34/25/41% | base sur 15 et 15 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (4 confrontations) : Juve Stabia 2V · 1N · Mantova 1V (scores : 1-0, 1-1, 2-1)  ||  Juve Stabia : 13e/20 (20 pts en 15 m.) | repos 7 j | prochains : US Avellino (Serie B, 7 j)  ||  Mantova : 4e/20 (24 pts en 15 m.) | enjeu fort (proche d'une zone cle) | repos 7 j | prochains : Padova (Serie B, 8 j)",
+   "day": "2026-12-19",
+   "kickoff": "2026-12-19T14:00Z",
+   "prio": 9
+  },
+  {
+   "league": "Serie B",
+   "home": "Padova",
+   "away": "Cesena",
+   "status": "today",
+   "conf": 72,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "0-1 (11%) · 1-0 (11%)",
+   "double_chance": "12 72%",
+   "corner": "N/D",
+   "over": "Under 2.5 57%",
+   "btts": "BTTS NON 52%",
+   "analyse": "2026-12-19 | Buts attendus Padova 1.2 - Cesena 1.2 | 1/N/2 : 36/28/36% | base sur 15 et 15 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (2 confrontations) : Padova 1V · 1N · Cesena 0V (scores : 1-1, 4-3) - trop peu pour influer  ||  Padova : 18e/20 (13 pts en 15 m.) | enjeu fort (proche d'une zone cle) | repos 7 j | prochains : Mantova (Serie B, 8 j)  ||  Cesena : 15e/20 (18 pts en 15 m.) | repos 7 j | prochains : Pisa (Serie B, 8 j)",
    "day": "2026-12-19",
    "kickoff": "2026-12-19T14:00Z",
    "prio": 9
