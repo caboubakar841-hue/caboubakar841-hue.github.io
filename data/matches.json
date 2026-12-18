@@ -1,7 +1,7 @@
 {
- "date": "2026-12-18 21:40 UTC",
+ "date": "2026-12-18 21:49 UTC",
  "version": "V17",
- "ts": "2026-12-18T21:40:22.564854+00:00",
+ "ts": "2026-12-18T21:49:04.577417+00:00",
  "stats": {
   "n": 628,
   "n_avant": 318,
@@ -25,16 +25,16 @@
  },
  "diag": [
   "Compétitions suivies : 92 dont 16 découvertes automatiquement",
-  "Matchs trouvés aujourd'hui par compétition : fra.coupe_de_france 2, eng.2 1, fra.w.1 1",
+  "Matchs trouvés aujourd'hui par compétition : eng.2 1, fra.w.1 1, fra.coupe_de_france 1",
   "Matchs ignorés car illisibles : 0",
-  "Matchs sans données masqués (remplacés par d'autres) : 50",
+  "Matchs sans données masqués (remplacés par d'autres) : 51",
   "Matchs africains affichés (à venir / live) : 0",
-  "Matchs ajoutés par le filet « tous les matchs ESPN » : 57",
+  "Matchs ajoutés par le filet « tous les matchs ESPN » : 56",
   "Cartes à venir affichées : 40 (jours : 2026-12-18, 2026-12-19, 2026-12-20)",
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:20296~e:401915731\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 4 s"
+  "Durée du run : 3 s"
  ],
  "tickets": [
   {
@@ -2580,7 +2580,7 @@
    "kickoff": "2026-12-18T20:00Z",
    "prio": 9,
    "live_score": "2-0",
-   "minute": "82'"
+   "minute": "90'"
   },
   {
    "league": "Première Ligue féminine (F)",
@@ -2599,8 +2599,8 @@
    "day": "2026-12-18",
    "kickoff": "2026-12-18T20:00Z",
    "prio": 11,
-   "live_score": "0-0",
-   "minute": "83'"
+   "live_score": "0-1",
+   "minute": "90'+1'"
   },
   {
    "league": "Club Friendly",
