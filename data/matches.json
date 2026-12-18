@@ -1,7 +1,7 @@
 {
- "date": "2026-12-18 14:41 UTC",
+ "date": "2026-12-18 14:49 UTC",
  "version": "V17",
- "ts": "2026-12-18T14:41:20.363138+00:00",
+ "ts": "2026-12-18T14:49:43.852468+00:00",
  "stats": {
   "n": 608,
   "n_avant": 298,
@@ -2563,6 +2563,26 @@
  ],
  "matches": [
   {
+   "league": "Saudi Pro League",
+   "home": "Al Taawoun",
+   "away": "Al Faisaly",
+   "status": "live",
+   "conf": 68,
+   "victoire": "Victoire Al Taawoun",
+   "score_exact": "2-1 (10%) · 3-1 (7%)",
+   "double_chance": "1X 86%",
+   "corner": "N/D",
+   "over": "Over 2.5 62%",
+   "btts": "BTTS OUI 54%",
+   "analyse": "2026-12-18 | Buts attendus Al Taawoun 2.3 - Al Faisaly 0.9 | 1/N/2 : 68/18/14% | base sur 6 et 0 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "⚠️ Peu ou pas de données pour : Al Faisaly (estimation neutre, très incertaine). Al Taawoun : repos 9 j  ||  Al Faisaly",
+   "day": "2026-12-18",
+   "kickoff": "2026-12-18T14:45Z",
+   "prio": 13,
+   "live_score": "0-0",
+   "minute": "4'"
+  },
+  {
    "league": "Serie A",
    "home": "Frosinone",
    "away": "Lazio",
@@ -2995,24 +3015,6 @@
    "prio": 13
   },
   {
-   "league": "Saudi Pro League",
-   "home": "Al Taawoun",
-   "away": "Al Faisaly",
-   "status": "today",
-   "conf": 68,
-   "victoire": "Victoire Al Taawoun",
-   "score_exact": "2-1 (10%) · 3-1 (7%)",
-   "double_chance": "1X 86%",
-   "corner": "N/D",
-   "over": "Over 2.5 62%",
-   "btts": "BTTS OUI 54%",
-   "analyse": "2026-12-18 | Buts attendus Al Taawoun 2.3 - Al Faisaly 0.9 | 1/N/2 : 68/18/14% | base sur 6 et 0 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "⚠️ Peu ou pas de données pour : Al Faisaly (estimation neutre, très incertaine). Al Taawoun : repos 9 j  ||  Al Faisaly",
-   "day": "2026-12-18",
-   "kickoff": "2026-12-18T14:45Z",
-   "prio": 13
-  },
-  {
    "league": "Club Friendly",
    "home": "Guingamp",
    "away": "Caen",
@@ -3278,6 +3280,24 @@
    "btts": "BTTS NON 67%",
    "analyse": "2026-12-19 | Buts attendus Liverpool 1.0 - Tottenham Hotspur 0.8 | 1/N/2 : 51/27/23% | base sur 13 et 13 matchs joues | modele Poisson, aucun aleatoire",
    "contexte": "Face-à-face (8 confrontations) : Liverpool 6V · 1N · Tottenham Hotspur 1V (scores : 2-1 x2, 4-3, 1-2)  ||  Liverpool : repos 3 j | prochains : Hull City (Premier League, 7 j), Aston Villa (Premier League, 11 j)  ||  Tottenham Hotspur : 9e/20 (20 pts en 13 m.) | repos 5 j | prochains : AFC Bournemouth (Premier League, 7 j), Brighton & Hove Albion (Premier League, 10 j)",
+   "day": "2026-12-19",
+   "kickoff": "2026-12-19T17:30Z",
+   "prio": 3
+  },
+  {
+   "league": "La Liga",
+   "home": "Osasuna",
+   "away": "Villarreal",
+   "status": "today",
+   "conf": 62,
+   "victoire": "Victoire Villarreal",
+   "score_exact": "1-2 (10%) · 1-3 (7%)",
+   "double_chance": "X2 88%",
+   "corner": "N/D",
+   "over": "Over 2.5 58%",
+   "btts": "BTTS OUI 57%",
+   "analyse": "2026-12-19 | Buts attendus Osasuna 1.0 - Villarreal 2.1 | 1/N/2 : 12/25/62% | base sur 13 et 13 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (8 confrontations) : Osasuna 0V · 3N · Villarreal 5V (scores : 2-2 x2, 0-2, 0-3)  ||  Osasuna : 16e/20 (12 pts en 13 m.) | repos 3 j  ||  Villarreal : 5e/20 (22 pts en 13 m.) | repos 4 j",
    "day": "2026-12-19",
    "kickoff": "2026-12-19T17:30Z",
    "prio": 3
