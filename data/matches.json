@@ -1,7 +1,7 @@
 {
- "date": "2026-12-18 22:56 UTC",
+ "date": "2026-12-18 23:05 UTC",
  "version": "V17",
- "ts": "2026-12-18T22:56:41.527782+00:00",
+ "ts": "2026-12-18T23:05:06.374978+00:00",
  "stats": {
   "n": 630,
   "n_avant": 320,
@@ -30,13 +30,205 @@
   "Matchs sans données masqués (remplacés par d'autres) : 50",
   "Matchs africains affichés (à venir / live) : 0",
   "Matchs ajoutés par le filet « tous les matchs ESPN » : 57",
-  "Cartes à venir affichées : 40 (jours : 2026-12-18, 2026-12-19, 2026-12-20)",
+  "Cartes à venir affichées : 40 (jours : 2026-12-19, 2026-12-20)",
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:20296~e:401915731\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 5 s"
+  "Durée du run : 7 s"
  ],
  "tickets": [
+  {
+   "v": 2,
+   "day": "2026-12-19",
+   "eligible": 28,
+   "tickets": [
+    {
+     "name": "Ticket 10 matchs (risqué)",
+     "rule": "60 à 79 %",
+     "target": 10,
+     "n": 10,
+     "legs": [
+      {
+       "id": "401882760",
+       "match": "Osasuna vs Villarreal",
+       "league": "La Liga",
+       "time": "17:30",
+       "pick": "Double chance 12 (pas de nul)",
+       "code": "12",
+       "p": 75,
+       "ok": null,
+       "score": null
+      },
+      {
+       "id": "401884698",
+       "match": "Bayer Leverkusen vs Eintracht Frankfurt",
+       "league": "Bundesliga",
+       "time": "14:30",
+       "pick": "Over 2.5 buts",
+       "code": "O25",
+       "p": 75,
+       "ok": null,
+       "score": null
+      },
+      {
+       "id": "401880087",
+       "match": "Bristol City vs Cardiff City",
+       "league": "Championship",
+       "time": "12:30",
+       "pick": "Double chance X2 (nul ou Cardiff City)",
+       "code": "X2",
+       "p": 73,
+       "ok": null,
+       "score": null
+      },
+      {
+       "id": "401880083",
+       "match": "Millwall vs Charlton Athletic",
+       "league": "Championship",
+       "time": "12:30",
+       "pick": "Under 3.5 buts",
+       "code": "U35",
+       "p": 72,
+       "ok": null,
+       "score": null
+      },
+      {
+       "id": "401899488",
+       "match": "Benevento vs Pisa",
+       "league": "Serie B",
+       "time": "14:00",
+       "pick": "Double chance 1X (Benevento ou nul)",
+       "code": "1X",
+       "p": 72,
+       "ok": null,
+       "score": null
+      },
+      {
+       "id": "401875044",
+       "match": "AC Milan vs Como",
+       "league": "Serie A",
+       "time": "17:00",
+       "pick": "Over 1.5 buts",
+       "code": "O15",
+       "p": 72,
+       "ok": null,
+       "score": null
+      },
+      {
+       "id": "401879200",
+       "match": "Liverpool vs Tottenham Hotspur",
+       "league": "Premier League",
+       "time": "17:30",
+       "pick": "Under 2.5 buts",
+       "code": "U25",
+       "p": 72,
+       "ok": null,
+       "score": null
+      },
+      {
+       "id": "401878740",
+       "match": "AFC Bournemouth vs Coventry City",
+       "league": "Premier League",
+       "time": "15:00",
+       "pick": "Over 2.5 buts",
+       "code": "O25",
+       "p": 71,
+       "ok": null,
+       "score": null
+      },
+      {
+       "id": "401884699",
+       "match": "RB Leipzig vs Borussia Dortmund",
+       "league": "Bundesliga",
+       "time": "17:30",
+       "pick": "Double chance 1X (RB Leipzig ou nul)",
+       "code": "1X",
+       "p": 71,
+       "ok": null,
+       "score": null
+      },
+      {
+       "id": "401882758",
+       "match": "Sevilla vs Racing Santander",
+       "league": "La Liga",
+       "time": "13:00",
+       "pick": "Over 2.5 buts",
+       "code": "O25",
+       "p": 71,
+       "ok": null,
+       "score": null
+      }
+     ],
+     "combined": 4.0,
+     "status": "en cours"
+    },
+    {
+     "name": "Ticket 5 matchs (sûr)",
+     "rule": "80 % ou plus",
+     "target": 5,
+     "n": 5,
+     "legs": [
+      {
+       "id": "401882762",
+       "match": "Barcelona vs Real Sociedad",
+       "league": "La Liga",
+       "time": "20:00",
+       "pick": "Over 1.5 buts",
+       "code": "O15",
+       "p": 98,
+       "ok": null,
+       "score": null
+      },
+      {
+       "id": "401881210",
+       "match": "Northampton Town vs Exeter City",
+       "league": "League Two",
+       "time": "12:30",
+       "pick": "Under 3.5 buts",
+       "code": "U35",
+       "p": 96,
+       "ok": null,
+       "score": null
+      },
+      {
+       "id": "401884696",
+       "match": "FC Augsburg vs SC Paderborn 07",
+       "league": "Bundesliga",
+       "time": "14:30",
+       "pick": "Over 1.5 buts",
+       "code": "O15",
+       "p": 91,
+       "ok": null,
+       "score": null
+      },
+      {
+       "id": "401884692",
+       "match": "SV Elversberg vs Hamburg SV",
+       "league": "Bundesliga",
+       "time": "14:30",
+       "pick": "Over 1.5 buts",
+       "code": "O15",
+       "p": 90,
+       "ok": null,
+       "score": null
+      },
+      {
+       "id": "401901983",
+       "match": "Marumo Gallants vs Kaizer Chiefs",
+       "league": "South African Premiership",
+       "time": "13:30",
+       "pick": "Under 3.5 buts",
+       "code": "U35",
+       "p": 90,
+       "ok": null,
+       "score": null
+      }
+     ],
+     "combined": 69.8,
+     "status": "en cours"
+    }
+   ]
+  },
   {
    "v": 2,
    "day": "2026-12-18",
@@ -2367,219 +2559,9 @@
      "status": "perdu"
     }
    ]
-  },
-  {
-   "v": 2,
-   "day": "2026-12-05",
-   "eligible": 28,
-   "tickets": [
-    {
-     "name": "Ticket 10 matchs (risqué)",
-     "rule": "60 à 79 %",
-     "target": 10,
-     "n": 10,
-     "legs": [
-      {
-       "id": "401888232",
-       "match": "Konyaspor vs Gaziantep FK",
-       "league": "Super Lig",
-       "time": "10:30",
-       "pick": "Double chance 12 (pas de nul)",
-       "code": "12",
-       "p": 73,
-       "ok": true,
-       "score": "2-0"
-      },
-      {
-       "id": "401880119",
-       "match": "Middlesbrough vs Derby County",
-       "league": "Championship",
-       "time": "12:30",
-       "pick": "Victoire Middlesbrough",
-       "code": "H",
-       "p": 72,
-       "ok": false,
-       "score": "1-1"
-      },
-      {
-       "id": "401876385",
-       "match": "Lens vs Le Havre AC",
-       "league": "Ligue 1",
-       "time": "19:45",
-       "pick": "Over 2.5 buts",
-       "code": "O25",
-       "p": 72,
-       "ok": false,
-       "score": "0-1"
-      },
-      {
-       "id": "401876384",
-       "match": "Lille vs AJ Auxerre",
-       "league": "Ligue 1",
-       "time": "16:15",
-       "pick": "Over 1.5 buts",
-       "code": "O15",
-       "p": 72,
-       "ok": true,
-       "score": "1-1"
-      },
-      {
-       "id": "401884714",
-       "match": "Eintracht Frankfurt vs Werder Bremen",
-       "league": "Bundesliga",
-       "time": "17:30",
-       "pick": "Over 2.5 buts",
-       "code": "O25",
-       "p": 71,
-       "ok": true,
-       "score": "2-1"
-      },
-      {
-       "id": "401876678",
-       "match": "Dunkerque vs Red Star FC 93",
-       "league": "Ligue 2",
-       "time": "13:00",
-       "pick": "Under 3.5 buts",
-       "code": "U35",
-       "p": 71,
-       "ok": false,
-       "score": "3-2"
-      },
-      {
-       "id": "401885032",
-       "match": "Karlsruher SC vs Holstein Kiel",
-       "league": "2. Bundesliga",
-       "time": "12:00",
-       "pick": "Over 1.5 buts",
-       "code": "O15",
-       "p": 71,
-       "ok": false,
-       "score": "0-1"
-      },
-      {
-       "id": "401876379",
-       "match": "Strasbourg vs Lorient",
-       "league": "Ligue 1",
-       "time": "19:45",
-       "pick": "Double chance 12 (pas de nul)",
-       "code": "12",
-       "p": 71,
-       "ok": true,
-       "score": "0-2"
-      },
-      {
-       "id": "401880123",
-       "match": "Bristol City vs Swansea City",
-       "league": "Championship",
-       "time": "12:30",
-       "pick": "Over 1.5 buts",
-       "code": "O15",
-       "p": 71,
-       "ok": true,
-       "score": "2-4"
-      },
-      {
-       "id": "401884712",
-       "match": "1. FC Union Berlin vs Hamburg SV",
-       "league": "Bundesliga",
-       "time": "14:30",
-       "pick": "Under 3.5 buts",
-       "code": "U35",
-       "p": 71,
-       "ok": true,
-       "score": "1-2"
-      }
-     ],
-     "combined": 3.5,
-     "status": "perdu"
-    },
-    {
-     "name": "Ticket 5 matchs (sûr)",
-     "rule": "80 % ou plus",
-     "target": 5,
-     "n": 5,
-     "legs": [
-      {
-       "id": "401884716",
-       "match": "Bayer Leverkusen vs Borussia Mönchengladbach",
-       "league": "Bundesliga",
-       "time": "14:30",
-       "pick": "Over 1.5 buts",
-       "code": "O15",
-       "p": 95,
-       "ok": true,
-       "score": "3-1"
-      },
-      {
-       "id": "401884717",
-       "match": "RB Leipzig vs Mainz",
-       "league": "Bundesliga",
-       "time": "14:30",
-       "pick": "Over 1.5 buts",
-       "code": "O15",
-       "p": 95,
-       "ok": true,
-       "score": "1-3"
-      },
-      {
-       "id": "401875023",
-       "match": "Frosinone vs Internazionale",
-       "league": "Serie A",
-       "time": "17:00",
-       "pick": "Over 1.5 buts",
-       "code": "O15",
-       "p": 93,
-       "ok": true,
-       "score": "4-4"
-      },
-      {
-       "id": "401882783",
-       "match": "Barcelona vs Celta Vigo",
-       "league": "La Liga",
-       "time": "20:00",
-       "pick": "Double chance 1X (Barcelona ou nul)",
-       "code": "1X",
-       "p": 90,
-       "ok": true,
-       "score": "4-1"
-      },
-      {
-       "id": "401884715",
-       "match": "SC Freiburg vs TSG Hoffenheim",
-       "league": "Bundesliga",
-       "time": "14:30",
-       "pick": "Double chance 1X (SC Freiburg ou nul)",
-       "code": "1X",
-       "p": 90,
-       "ok": true,
-       "score": "1-1"
-      }
-     ],
-     "combined": 67.4,
-     "status": "gagné"
-    }
-   ]
   }
  ],
  "matches": [
-  {
-   "league": "Club Friendly",
-   "home": "Querétaro",
-   "away": "Puebla",
-   "status": "today",
-   "conf": 74,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "2-1 (9%) · 1-2 (8%)",
-   "double_chance": "12 74%",
-   "corner": "N/D",
-   "over": "Over 2.5 50%",
-   "btts": "BTTS OUI 55%",
-   "analyse": "2026-12-18 | Buts attendus Querétaro 1.4 - Puebla 1.3 | 1/N/2 : 40/26/34% | base sur 11 et 11 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Querétaro : repos 26 j  ||  Puebla : repos 28 j",
-   "day": "2026-12-18",
-   "kickoff": "2026-12-18T20:00Z",
-   "prio": 13
-  },
   {
    "league": "Premier League",
    "home": "Brentford",
@@ -3278,6 +3260,24 @@
    "btts": "BTTS OUI 51%",
    "analyse": "2026-12-19 | Buts attendus Burnley 1.0 - Stoke City 1.5 | 1/N/2 : 29/30/41% | base sur 17 et 17 matchs joues | modele Poisson, aucun aleatoire",
    "contexte": "Face-à-face (4 confrontations) : Burnley 2V · 2N · Stoke City 0V (scores : 1-1, 1-0, 2-0)  ||  Burnley : 19e/24 (14 pts en 17 m.) | enjeu fort (proche d'une zone cle) | repos 7 j | prochains : Bolton Wanderers (Championship, 7 j), Lincoln City (Championship, 10 j), Sheffield United (Championship, 13 j)  ||  Stoke City : 1e/24 (38 pts en 17 m.) | enjeu fort (proche d'une zone cle) | repos 7 j | prochains : Wrexham (Championship, 7 j), Bristol City (Championship, 10 j), West Bromwich Albion (Championship, 13 j)",
+   "day": "2026-12-19",
+   "kickoff": "2026-12-19T15:00Z",
+   "prio": 9
+  },
+  {
+   "league": "Championship",
+   "home": "Derby County",
+   "away": "Lincoln City",
+   "status": "today",
+   "conf": 73,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "1-0 (12%) · 0-1 (9%)",
+   "double_chance": "12 73%",
+   "corner": "N/D",
+   "over": "Under 2.5 55%",
+   "btts": "BTTS NON 50%",
+   "analyse": "2026-12-19 | Buts attendus Derby County 1.4 - Lincoln City 1.1 | 1/N/2 : 44/27/29% | base sur 17 et 17 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Derby County : 22e/24 (14 pts en 17 m.) | enjeu fort (proche d'une zone cle) | repos 7 j | prochains : Preston North End (Championship, 7 j), Sheffield United (Championship, 10 j), Blackburn Rovers (Championship, 13 j)  ||  Lincoln City : 18e/24 (16 pts en 17 m.) | enjeu fort (proche d'une zone cle) | repos 6 j | prochains : West Bromwich Albion (Championship, 7 j), Burnley (Championship, 10 j), Norwich City (Championship, 13 j)",
    "day": "2026-12-19",
    "kickoff": "2026-12-19T15:00Z",
    "prio": 9
