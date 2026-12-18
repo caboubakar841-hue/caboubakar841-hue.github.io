@@ -1,7 +1,7 @@
 {
- "date": "2026-12-18 17:56 UTC",
+ "date": "2026-12-18 18:04 UTC",
  "version": "V17",
- "ts": "2026-12-18T17:56:12.160157+00:00",
+ "ts": "2026-12-18T18:04:32.904799+00:00",
  "stats": {
   "n": 608,
   "n_avant": 298,
@@ -27,9 +27,9 @@
   "Compétitions suivies : 92 dont 16 découvertes automatiquement",
   "Matchs trouvés aujourd'hui par compétition : fra.coupe_de_france 9, ned.2 8, ita.1 2, ger.2 2, tur.1 2, eng.2 1, eng.3 1, ita.2 1, ger.1 1, ned.1 1, bel.1 1, fra.w.1 1",
   "Matchs ignorés car illisibles : 0",
-  "Matchs sans données masqués (remplacés par d'autres) : 50",
+  "Matchs sans données masqués (remplacés par d'autres) : 51",
   "Matchs africains affichés (à venir / live) : 0",
-  "Matchs ajoutés par le filet « tous les matchs ESPN » : 64",
+  "Matchs ajoutés par le filet « tous les matchs ESPN » : 62",
   "Cartes à venir affichées : 40 (jours : 2026-12-18, 2026-12-19, 2026-12-20)",
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:20296~e:401915731\"}",
   "Compétitions sans nom : aucune",
@@ -2579,8 +2579,8 @@
    "day": "2026-12-18",
    "kickoff": "2026-12-18T17:30Z",
    "prio": 3,
-   "live_score": "0-0",
-   "minute": "24'"
+   "live_score": "0-1",
+   "minute": "32'"
   },
   {
    "league": "2. Bundesliga",
@@ -2599,8 +2599,8 @@
    "day": "2026-12-18",
    "kickoff": "2026-12-18T17:30Z",
    "prio": 9,
-   "live_score": "0-0",
-   "minute": "26'"
+   "live_score": "1-0",
+   "minute": "35'"
   },
   {
    "league": "2. Bundesliga",
@@ -2620,7 +2620,7 @@
    "kickoff": "2026-12-18T17:30Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "26'"
+   "minute": "34'"
   },
   {
    "league": "Super Lig",
@@ -2640,7 +2640,7 @@
    "kickoff": "2026-12-18T17:00Z",
    "prio": 9,
    "live_score": "3-0",
-   "minute": "HT"
+   "minute": "46'"
   },
   {
    "league": "Super Lig",
@@ -3005,24 +3005,6 @@
    "prio": 13
   },
   {
-   "league": "Club Friendly",
-   "home": "Guingamp",
-   "away": "Caen",
-   "status": "today",
-   "conf": 77,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "2-1 (9%) · 1-2 (7%)",
-   "double_chance": "12 77%",
-   "corner": "N/D",
-   "over": "Over 2.5 62%",
-   "btts": "BTTS OUI 63%",
-   "analyse": "2026-12-18 | Buts attendus Guingamp 1.8 - Caen 1.4 | 1/N/2 : 46/23/31% | base sur 11 et 0 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "⚠️ Peu ou pas de données pour : Caen (estimation neutre, très incertaine). Guingamp : 13e/18 (13 pts en 11 m.) | repos 7 j  ||  Caen : repos 21 j",
-   "day": "2026-12-18",
-   "kickoff": "2026-12-18T16:00Z",
-   "prio": 13
-  },
-  {
    "league": "Spanish Copa de la Reina",
    "home": "FC Badalona",
    "away": "Sevilla",
@@ -3381,6 +3363,44 @@
    "day": "2026-12-19",
    "kickoff": "2026-12-19T10:30Z",
    "prio": 9
+  },
+  {
+   "league": "2. Bundesliga",
+   "home": "Karlsruher SC",
+   "away": "Dynamo Dresden",
+   "status": "today",
+   "conf": 76,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "1-2 (9%) · 2-1 (8%)",
+   "double_chance": "12 76%",
+   "corner": "N/D",
+   "over": "Over 2.5 59%",
+   "btts": "BTTS OUI 61%",
+   "analyse": "2026-12-19 | Buts attendus Karlsruher SC 1.4 - Dynamo Dresden 1.7 | 1/N/2 : 33/24/44% | base sur 12 et 12 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (2 confrontations) : Karlsruher SC 0V · 2N · Dynamo Dresden 0V (scores : 3-3 x2) - trop peu pour influer  ||  Karlsruher SC : 18e/18 (8 pts en 12 m.) | repos 7 j  ||  Dynamo Dresden : 8e/18 (16 pts en 12 m.) | repos 7 j",
+   "day": "2026-12-19",
+   "kickoff": "2026-12-19T12:00Z",
+   "prio": 9
+  },
+  {
+   "league": "Club Friendly",
+   "home": "Guingamp",
+   "away": "Caen",
+   "status": "finished",
+   "conf": 77,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "2-1 (9%) · 1-2 (7%)",
+   "double_chance": "12 77%",
+   "corner": "N/D",
+   "over": "Over 2.5 62%",
+   "btts": "BTTS OUI 63%",
+   "analyse": "Resultat 1-1 | 1X2 RATE | DC RATE | O/U RATE | BTTS OK | Score RATE | pronostic fige avant match",
+   "contexte": "⚠️ Peu ou pas de données pour : Caen (estimation neutre, très incertaine). Guingamp : 13e/18 (13 pts en 11 m.) | repos 7 j  ||  Caen : repos 21 j",
+   "day": "2026-12-18",
+   "kickoff": "2026-12-18T16:00Z",
+   "prio": 13,
+   "live_score": "1-1",
+   "minute": "FT"
   },
   {
    "league": "Saudi Pro League",
@@ -4160,26 +4180,6 @@
    "kickoff": "2026-12-16T16:00Z",
    "prio": 13,
    "live_score": "2-4",
-   "minute": "FT"
-  },
-  {
-   "league": "South African Premiership",
-   "home": "Polokwane City FC",
-   "away": "Golden Arrows",
-   "status": "finished",
-   "conf": 80,
-   "victoire": "Serré : Nul ou Golden Arrows",
-   "score_exact": "0-1 (17%) · 0-0 (14%)",
-   "double_chance": "X2 80%",
-   "corner": "N/D",
-   "over": "Under 2.5 68%",
-   "btts": "BTTS NON 62%",
-   "analyse": "Resultat 0-1 | 1X2 OK | DC OK | O/U OK | BTTS OK | Score OK | pronostic fige avant match",
-   "contexte": "⚠️ Peu ou pas de données pour : Polokwane City FC, Golden Arrows (estimation neutre, très incertaine). Face-à-face (6 confrontations) : Polokwane City FC 1V · 2N · Golden Arrows 3V (scores : 0-1 x2, 0-0 x2, 2-3)  ||  Polokwane City FC : repos 11 j | prochains : Orlando Pirates (South African Premiership, 6 j)  ||  Golden Arrows : repos 11 j | prochains : Sekhukhune United FC (South African Premiership, 3 j)",
-   "day": "2026-12-16",
-   "kickoff": "2026-12-16T16:00Z",
-   "prio": 9,
-   "live_score": "0-1",
    "minute": "FT"
   }
  ]
