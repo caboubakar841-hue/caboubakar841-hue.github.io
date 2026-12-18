@@ -1,31 +1,31 @@
 {
- "date": "2026-12-18 18:46 UTC",
+ "date": "2026-12-18 18:54 UTC",
  "version": "V17",
- "ts": "2026-12-18T18:46:24.270555+00:00",
+ "ts": "2026-12-18T18:54:49.084592+00:00",
  "stats": {
-  "n": 608,
-  "n_avant": 298,
+  "n": 610,
+  "n_avant": 300,
   "dc": 79,
   "over": 56,
   "btts": 53,
   "score": 17,
   "1x2": 56,
-  "n_fav": 300,
+  "n_fav": 302,
   "serre": 74,
   "n_serre": 308,
   "base_dom": 47,
   "n_euro": 30,
   "dc_euro": 63,
-  "n_ctx": 200,
-  "brier_ctx": 0.597,
-  "brier_base": 0.602,
-  "n_h2h": 169,
-  "brier_h2h": 0.589,
-  "brier_noh2h": 0.597
+  "n_ctx": 201,
+  "brier_ctx": 0.599,
+  "brier_base": 0.604,
+  "n_h2h": 170,
+  "brier_h2h": 0.591,
+  "brier_noh2h": 0.599
  },
  "diag": [
   "Compétitions suivies : 92 dont 16 découvertes automatiquement",
-  "Matchs trouvés aujourd'hui par compétition : fra.coupe_de_france 9, ned.2 8, ita.1 2, ger.2 2, tur.1 2, eng.2 1, eng.3 1, ita.2 1, ger.1 1, ned.1 1, bel.1 1, fra.w.1 1",
+  "Matchs trouvés aujourd'hui par compétition : fra.coupe_de_france 8, ned.2 8, ita.1 2, ger.2 2, eng.2 1, eng.3 1, ita.2 1, ger.1 1, ned.1 1, bel.1 1, fra.w.1 1, sco.2 1",
   "Matchs ignorés car illisibles : 0",
   "Matchs sans données masqués (remplacés par d'autres) : 51",
   "Matchs africains affichés (à venir / live) : 0",
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:20296~e:401915731\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 7 s"
+  "Durée du run : 8 s"
  ],
  "tickets": [
   {
@@ -56,8 +56,8 @@
        "pick": "Double chance 12 (pas de nul)",
        "code": "12",
        "p": 77,
-       "ok": null,
-       "score": null
+       "ok": false,
+       "score": "0-0"
       },
       {
        "id": "401875479",
@@ -160,7 +160,7 @@
       }
      ],
      "combined": 3.9,
-     "status": "en cours"
+     "status": "perdu"
     },
     {
      "name": "Ticket 5 matchs (sûr)",
@@ -220,8 +220,8 @@
        "pick": "Over 1.5 buts",
        "code": "O15",
        "p": 88,
-       "ok": null,
-       "score": null
+       "ok": true,
+       "score": "3-0"
       }
      ],
      "combined": 64.4,
@@ -2579,8 +2579,8 @@
    "day": "2026-12-18",
    "kickoff": "2026-12-18T17:30Z",
    "prio": 3,
-   "live_score": "0-4",
-   "minute": "57'"
+   "live_score": "0-6",
+   "minute": "65'"
   },
   {
    "league": "2. Bundesliga",
@@ -2599,8 +2599,8 @@
    "day": "2026-12-18",
    "kickoff": "2026-12-18T17:30Z",
    "prio": 9,
-   "live_score": "1-0",
-   "minute": "57'"
+   "live_score": "1-1",
+   "minute": "66'"
   },
   {
    "league": "2. Bundesliga",
@@ -2620,47 +2620,7 @@
    "kickoff": "2026-12-18T17:30Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "56'"
-  },
-  {
-   "league": "Super Lig",
-   "home": "Amed SFK",
-   "away": "Goztepe",
-   "status": "live",
-   "conf": 51,
-   "victoire": "Victoire Amed SFK",
-   "score_exact": "2-1 (9%) · 3-1 (6%)",
-   "double_chance": "12 79%",
-   "corner": "N/D",
-   "over": "Over 2.5 70%",
-   "btts": "BTTS OUI 69%",
-   "analyse": "2026-12-18 | Buts attendus Amed SFK 2.1 - Goztepe 1.5 | 1/N/2 : 51/21/28% | base sur 12 et 12 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Amed SFK : 4e/18 (24 pts en 12 m.) | repos 7 j  ||  Goztepe : 7e/18 (21 pts en 12 m.) | repos 5 j",
-   "day": "2026-12-18",
-   "kickoff": "2026-12-18T17:00Z",
-   "prio": 9,
-   "live_score": "3-0",
-   "minute": "88'"
-  },
-  {
-   "league": "Super Lig",
-   "home": "Kasimpasa",
-   "away": "Fenerbahce",
-   "status": "live",
-   "conf": 58,
-   "victoire": "Victoire Fenerbahce",
-   "score_exact": "1-2 (11%) · 1-3 (7%)",
-   "double_chance": "X2 82%",
-   "corner": "N/D",
-   "over": "Over 2.5 60%",
-   "btts": "BTTS OUI 60%",
-   "analyse": "2026-12-18 | Buts attendus Kasimpasa 1.2 - Fenerbahce 1.9 | 1/N/2 : 18/23/58% | base sur 12 et 12 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (8 confrontations) : Kasimpasa 0V · 2N · Fenerbahce 6V (scores : 0-2 x2, 1-1 x2, 0-6)  ||  Kasimpasa : 5e/18 (22 pts en 12 m.) | repos 6 j  ||  Fenerbahce : 6e/18 (21 pts en 12 m.) | repos 5 j",
-   "day": "2026-12-18",
-   "kickoff": "2026-12-18T17:00Z",
-   "prio": 9,
-   "live_score": "0-0",
-   "minute": "87'"
+   "minute": "64'"
   },
   {
    "league": "Bundesliga",
@@ -3381,6 +3341,46 @@
    "day": "2026-12-19",
    "kickoff": "2026-12-19T12:00Z",
    "prio": 9
+  },
+  {
+   "league": "Super Lig",
+   "home": "Amed SFK",
+   "away": "Goztepe",
+   "status": "finished",
+   "conf": 51,
+   "victoire": "Victoire Amed SFK",
+   "score_exact": "2-1 (9%) · 3-1 (6%)",
+   "double_chance": "12 79%",
+   "corner": "N/D",
+   "over": "Over 2.5 70%",
+   "btts": "BTTS OUI 69%",
+   "analyse": "Resultat 3-0 | 1X2 OK | DC OK | O/U OK | BTTS RATE | Score RATE | pronostic fige avant match",
+   "contexte": "Amed SFK : 4e/18 (24 pts en 12 m.) | repos 7 j  ||  Goztepe : 7e/18 (21 pts en 12 m.) | repos 5 j",
+   "day": "2026-12-18",
+   "kickoff": "2026-12-18T17:00Z",
+   "prio": 9,
+   "live_score": "3-0",
+   "minute": "FT"
+  },
+  {
+   "league": "Super Lig",
+   "home": "Kasimpasa",
+   "away": "Fenerbahce",
+   "status": "finished",
+   "conf": 58,
+   "victoire": "Victoire Fenerbahce",
+   "score_exact": "1-2 (11%) · 1-3 (7%)",
+   "double_chance": "X2 82%",
+   "corner": "N/D",
+   "over": "Over 2.5 60%",
+   "btts": "BTTS OUI 60%",
+   "analyse": "Resultat 0-0 | 1X2 RATE | DC OK | O/U RATE | BTTS RATE | Score RATE | pronostic fige avant match",
+   "contexte": "Face-à-face (8 confrontations) : Kasimpasa 0V · 2N · Fenerbahce 6V (scores : 0-2 x2, 1-1 x2, 0-6)  ||  Kasimpasa : 5e/18 (22 pts en 12 m.) | repos 6 j  ||  Fenerbahce : 6e/18 (21 pts en 12 m.) | repos 5 j",
+   "day": "2026-12-18",
+   "kickoff": "2026-12-18T17:00Z",
+   "prio": 9,
+   "live_score": "0-0",
+   "minute": "FT"
   },
   {
    "league": "Club Friendly",
@@ -4140,46 +4140,6 @@
    "kickoff": "2026-12-16T17:45Z",
    "prio": 13,
    "live_score": "0-3",
-   "minute": "FT"
-  },
-  {
-   "league": "Super League (GRE)",
-   "home": "Atromitos",
-   "away": "AEK Athens",
-   "status": "finished",
-   "conf": 66,
-   "victoire": "Victoire AEK Athens",
-   "score_exact": "1-2 (11%) · 1-3 (7%)",
-   "double_chance": "X2 85%",
-   "corner": "N/D",
-   "over": "Over 2.5 58%",
-   "btts": "BTTS OUI 54%",
-   "analyse": "Resultat 0-3 | 1X2 OK | DC OK | O/U OK | BTTS RATE | Score RATE | pronostic fige avant match",
-   "contexte": "Face-à-face (8 confrontations) : Atromitos 0V · 1N · AEK Athens 7V (scores : 0-1 x3, 1-2 x2, 0-5)  ||  Atromitos : 13e/14 (7 pts en 11 m.) | repos 3 j | prochains : Kifisia (Super League (GRE), 3 j)  ||  AEK Athens : 3e/14 (25 pts en 10 m.) | repos 3 j | prochains : Aris (Super League (GRE), 4 j), Olympiacos (Super League (GRE), 7 j)",
-   "day": "2026-12-16",
-   "kickoff": "2026-12-16T17:00Z",
-   "prio": 9,
-   "live_score": "0-3",
-   "minute": "FT"
-  },
-  {
-   "league": "Saudi Pro League",
-   "home": "Al Fayha",
-   "away": "Al Nassr",
-   "status": "finished",
-   "conf": 55,
-   "victoire": "Victoire Al Nassr",
-   "score_exact": "1-2 (8%) · 1-3 (7%)",
-   "double_chance": "12 81%",
-   "corner": "N/D",
-   "over": "Over 2.5 76%",
-   "btts": "BTTS OUI 73%",
-   "analyse": "Resultat 2-4 | 1X2 OK | DC OK | O/U OK | BTTS OK | Score RATE | pronostic fige avant match",
-   "contexte": "⚠️ Peu ou pas de données pour : Al Fayha (estimation neutre, très incertaine). Al Fayha  ||  Al Nassr : repos 8 j | prochains : Al Wasl (AFC Champions League, 11 j)",
-   "day": "2026-12-16",
-   "kickoff": "2026-12-16T16:00Z",
-   "prio": 13,
-   "live_score": "2-4",
    "minute": "FT"
   }
  ]
