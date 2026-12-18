@@ -1,7 +1,7 @@
 {
- "date": "2026-12-18 08:38 UTC",
+ "date": "2026-12-18 08:46 UTC",
  "version": "V17",
- "ts": "2026-12-18T08:38:07.442044+00:00",
+ "ts": "2026-12-18T08:46:30.474490+00:00",
  "stats": {
   "n": 607,
   "n_avant": 297,
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:20296~e:401915731\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 7 s"
+  "Durée du run : 3 s"
  ],
  "tickets": [
   {
@@ -2563,6 +2563,26 @@
  ],
  "matches": [
   {
+   "league": "A-League",
+   "home": "Sydney FC",
+   "away": "Perth Glory FC",
+   "status": "live",
+   "conf": 51,
+   "victoire": "Victoire Sydney FC",
+   "score_exact": "1-0 (17%) · 2-0 (11%)",
+   "double_chance": "1X 82%",
+   "corner": "N/D",
+   "over": "Under 2.5 65%",
+   "btts": "BTTS NON 59%",
+   "analyse": "2026-12-18 | Buts attendus Sydney FC 1.3 - Perth Glory FC 0.8 | 1/N/2 : 51/31/18% | base sur 7 et 7 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (8 confrontations) : Sydney FC 5V · 3N · Perth Glory FC 0V (scores : 0-0 x2, 4-1, 3-2)  ||  Sydney FC : repos 6 j | prochains : Macarthur FC (A-League, 10 j)  ||  Perth Glory FC : repos 7 j | prochains : Brisbane Roar FC (A-League, 12 j)",
+   "day": "2026-12-18",
+   "kickoff": "2026-12-18T08:40Z",
+   "prio": 12,
+   "live_score": "0-0",
+   "minute": "5'"
+  },
+  {
    "league": "Serie A",
    "home": "Frosinone",
    "away": "Lazio",
@@ -2959,24 +2979,6 @@
    "prio": 11
   },
   {
-   "league": "A-League",
-   "home": "Sydney FC",
-   "away": "Perth Glory FC",
-   "status": "today",
-   "conf": 51,
-   "victoire": "Victoire Sydney FC",
-   "score_exact": "1-0 (17%) · 2-0 (11%)",
-   "double_chance": "1X 82%",
-   "corner": "N/D",
-   "over": "Under 2.5 65%",
-   "btts": "BTTS NON 59%",
-   "analyse": "2026-12-18 | Buts attendus Sydney FC 1.3 - Perth Glory FC 0.8 | 1/N/2 : 51/31/18% | base sur 7 et 7 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (8 confrontations) : Sydney FC 5V · 3N · Perth Glory FC 0V (scores : 0-0 x2, 4-1, 3-2)  ||  Sydney FC : repos 6 j | prochains : Macarthur FC (A-League, 10 j)  ||  Perth Glory FC : repos 7 j | prochains : Brisbane Roar FC (A-League, 12 j)",
-   "day": "2026-12-18",
-   "kickoff": "2026-12-18T08:40Z",
-   "prio": 12
-  },
-  {
    "league": "Spanish Copa de la Reina",
    "home": "Deportivo",
    "away": "Athletic Club",
@@ -3280,6 +3282,24 @@
    "contexte": "Face-à-face (4 confrontations) : AC Milan 3V · 1N · Como 0V (scores : 2-1 x2, 3-1, 1-1)  ||  AC Milan : 3e/20 (28 pts en 13 m.) | repos 6 j  ||  Como : 4e/20 (28 pts en 13 m.) | repos 7 j",
    "day": "2026-12-19",
    "kickoff": "2026-12-19T17:00Z",
+   "prio": 3
+  },
+  {
+   "league": "Premier League",
+   "home": "Liverpool",
+   "away": "Tottenham Hotspur",
+   "status": "today",
+   "conf": 51,
+   "victoire": "Victoire Liverpool",
+   "score_exact": "1-0 (21%) · 2-0 (11%)",
+   "double_chance": "1X 77%",
+   "corner": "N/D",
+   "over": "Under 2.5 72%",
+   "btts": "BTTS NON 67%",
+   "analyse": "2026-12-19 | Buts attendus Liverpool 1.0 - Tottenham Hotspur 0.8 | 1/N/2 : 51/27/23% | base sur 13 et 13 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (8 confrontations) : Liverpool 6V · 1N · Tottenham Hotspur 1V (scores : 2-1 x2, 4-3, 1-2)  ||  Liverpool : repos 3 j | prochains : Hull City (Premier League, 7 j), Aston Villa (Premier League, 11 j)  ||  Tottenham Hotspur : 9e/20 (20 pts en 13 m.) | repos 5 j | prochains : AFC Bournemouth (Premier League, 7 j), Brighton & Hove Albion (Premier League, 10 j)",
+   "day": "2026-12-19",
+   "kickoff": "2026-12-19T17:30Z",
    "prio": 3
   },
   {
