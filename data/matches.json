@@ -1,7 +1,7 @@
 {
- "date": "2026-12-18 20:02 UTC",
+ "date": "2026-12-18 20:10 UTC",
  "version": "V17",
- "ts": "2026-12-18T20:02:17.401300+00:00",
+ "ts": "2026-12-18T20:10:42.372670+00:00",
  "stats": {
   "n": 613,
   "n_avant": 303,
@@ -2579,8 +2579,8 @@
    "day": "2026-12-18",
    "kickoff": "2026-12-18T19:45Z",
    "prio": 3,
-   "live_score": "0-0",
-   "minute": "15'"
+   "live_score": "0-2",
+   "minute": "24'"
   },
   {
    "league": "Bundesliga",
@@ -2600,7 +2600,27 @@
    "kickoff": "2026-12-18T19:30Z",
    "prio": 3,
    "live_score": "1-0",
-   "minute": "32'"
+   "minute": "40'"
+  },
+  {
+   "league": "Championship",
+   "home": "West Bromwich Albion",
+   "away": "Sheffield United",
+   "status": "live",
+   "conf": 76,
+   "victoire": "Serré : Nul ou West Bromwich Albion",
+   "score_exact": "1-0 (11%) · 0-0 (10%)",
+   "double_chance": "1X 76%",
+   "corner": "N/D",
+   "over": "Under 2.5 56%",
+   "btts": "BTTS NON 51%",
+   "analyse": "2026-12-18 | Buts attendus West Bromwich Albion 1.6 - Sheffield United 0.9 | 1/N/2 : 46/31/24% | base sur 17 et 17 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (6 confrontations) : West Bromwich Albion 1V · 3N · Sheffield United 2V (scores : 0-2 x2, 1-1 x2, 2-2)  ||  West Bromwich Albion : 4e/24 (32 pts en 17 m.) | enjeu fort (proche d'une zone cle) | repos 6 j | prochains : Lincoln City (Championship, 8 j), Preston North End (Championship, 11 j), Stoke City (Championship, 14 j)  ||  Sheffield United : 9e/24 (26 pts en 17 m.) | repos 6 j | prochains : Middlesbrough (Championship, 8 j), Derby County (Championship, 11 j), Burnley (Championship, 14 j)",
+   "day": "2026-12-18",
+   "kickoff": "2026-12-18T20:00Z",
+   "prio": 9,
+   "live_score": "1-0",
+   "minute": "8'"
   },
   {
    "league": "League One",
@@ -2620,7 +2640,7 @@
    "kickoff": "2026-12-18T19:45Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "17'"
+   "minute": "26'"
   },
   {
    "league": "Serie B",
@@ -2640,7 +2660,7 @@
    "kickoff": "2026-12-18T19:30Z",
    "prio": 9,
    "live_score": "0-1",
-   "minute": "31'"
+   "minute": "39'"
   },
   {
    "league": "Eredivisie",
@@ -2660,7 +2680,7 @@
    "kickoff": "2026-12-18T19:00Z",
    "prio": 9,
    "live_score": "2-0",
-   "minute": "HT"
+   "minute": "53'"
   },
   {
    "league": "Pro League",
@@ -2680,7 +2700,7 @@
    "kickoff": "2026-12-18T19:45Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "17'"
+   "minute": "25'"
   },
   {
    "league": "Dutch Keuken Kampioen Divisie",
@@ -2700,7 +2720,7 @@
    "kickoff": "2026-12-18T19:00Z",
    "prio": 10,
    "live_score": "0-1",
-   "minute": "HT"
+   "minute": "50'"
   },
   {
    "league": "Dutch Keuken Kampioen Divisie",
@@ -2720,7 +2740,7 @@
    "kickoff": "2026-12-18T19:00Z",
    "prio": 10,
    "live_score": "0-2",
-   "minute": "46'"
+   "minute": "54'"
   },
   {
    "league": "Dutch Keuken Kampioen Divisie",
@@ -2740,7 +2760,7 @@
    "kickoff": "2026-12-18T19:00Z",
    "prio": 10,
    "live_score": "1-0",
-   "minute": "HT"
+   "minute": "53'"
   },
   {
    "league": "Dutch Keuken Kampioen Divisie",
@@ -2760,7 +2780,7 @@
    "kickoff": "2026-12-18T19:00Z",
    "prio": 10,
    "live_score": "1-0",
-   "minute": "HT"
+   "minute": "52'"
   },
   {
    "league": "Dutch Keuken Kampioen Divisie",
@@ -2779,8 +2799,8 @@
    "day": "2026-12-18",
    "kickoff": "2026-12-18T19:00Z",
    "prio": 10,
-   "live_score": "0-1",
-   "minute": "HT"
+   "live_score": "1-1",
+   "minute": "51'"
   },
   {
    "league": "Dutch Keuken Kampioen Divisie",
@@ -2800,7 +2820,7 @@
    "kickoff": "2026-12-18T19:00Z",
    "prio": 10,
    "live_score": "1-2",
-   "minute": "HT"
+   "minute": "50'"
   },
   {
    "league": "Dutch Keuken Kampioen Divisie",
@@ -2819,8 +2839,8 @@
    "day": "2026-12-18",
    "kickoff": "2026-12-18T19:00Z",
    "prio": 10,
-   "live_score": "1-0",
-   "minute": "HT"
+   "live_score": "2-0",
+   "minute": "53'"
   },
   {
    "league": "Dutch Keuken Kampioen Divisie",
@@ -2840,7 +2860,7 @@
    "kickoff": "2026-12-18T19:00Z",
    "prio": 10,
    "live_score": "3-0",
-   "minute": "HT"
+   "minute": "53'"
   },
   {
    "league": "Scottish Championship",
@@ -2860,7 +2880,27 @@
    "kickoff": "2026-12-18T19:30Z",
    "prio": 10,
    "live_score": "0-0",
-   "minute": "32'"
+   "minute": "41'"
+  },
+  {
+   "league": "Première Ligue féminine (F)",
+   "home": "Marseille (F)",
+   "away": "Montpellier (F)",
+   "status": "live",
+   "conf": 73,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "2-1 (9%) · 1-2 (7%)",
+   "double_chance": "12 73%",
+   "corner": "N/D",
+   "over": "Under 2.5 53%",
+   "btts": "BTTS OUI 52%",
+   "analyse": "2026-12-18 | Buts attendus Marseille (F) 1.4 - Montpellier (F) 1.2 | 1/N/2 : 41/27/31% | base sur 11 et 11 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (3 confrontations) : Marseille (F) 1V · 1N · Montpellier (F) 1V (scores : 3-0, 1-2, 0-0)  ||  Marseille (F) : repos 7 j  ||  Montpellier (F) : repos 6 j",
+   "day": "2026-12-18",
+   "kickoff": "2026-12-18T20:00Z",
+   "prio": 11,
+   "live_score": "0-0",
+   "minute": "9'"
   },
   {
    "league": "Spanish Copa de la Reina",
@@ -2880,7 +2920,7 @@
    "kickoff": "2026-12-18T19:00Z",
    "prio": 13,
    "live_score": "0-1",
-   "minute": "46'"
+   "minute": "54'"
   },
   {
    "league": "Spanish Copa de la Reina",
@@ -2900,43 +2940,7 @@
    "kickoff": "2026-12-18T19:30Z",
    "prio": 13,
    "live_score": "1-1",
-   "minute": "32'"
-  },
-  {
-   "league": "Championship",
-   "home": "West Bromwich Albion",
-   "away": "Sheffield United",
-   "status": "today",
-   "conf": 76,
-   "victoire": "Serré : Nul ou West Bromwich Albion",
-   "score_exact": "1-0 (11%) · 0-0 (10%)",
-   "double_chance": "1X 76%",
-   "corner": "N/D",
-   "over": "Under 2.5 56%",
-   "btts": "BTTS NON 51%",
-   "analyse": "2026-12-18 | Buts attendus West Bromwich Albion 1.6 - Sheffield United 0.9 | 1/N/2 : 46/31/24% | base sur 17 et 17 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (6 confrontations) : West Bromwich Albion 1V · 3N · Sheffield United 2V (scores : 0-2 x2, 1-1 x2, 2-2)  ||  West Bromwich Albion : 4e/24 (32 pts en 17 m.) | enjeu fort (proche d'une zone cle) | repos 6 j | prochains : Lincoln City (Championship, 8 j), Preston North End (Championship, 11 j), Stoke City (Championship, 14 j)  ||  Sheffield United : 9e/24 (26 pts en 17 m.) | repos 6 j | prochains : Middlesbrough (Championship, 8 j), Derby County (Championship, 11 j), Burnley (Championship, 14 j)",
-   "day": "2026-12-18",
-   "kickoff": "2026-12-18T20:00Z",
-   "prio": 9
-  },
-  {
-   "league": "Première Ligue féminine (F)",
-   "home": "Marseille (F)",
-   "away": "Montpellier (F)",
-   "status": "today",
-   "conf": 73,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "2-1 (9%) · 1-2 (7%)",
-   "double_chance": "12 73%",
-   "corner": "N/D",
-   "over": "Under 2.5 53%",
-   "btts": "BTTS OUI 52%",
-   "analyse": "2026-12-18 | Buts attendus Marseille (F) 1.4 - Montpellier (F) 1.2 | 1/N/2 : 41/27/31% | base sur 11 et 11 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (3 confrontations) : Marseille (F) 1V · 1N · Montpellier (F) 1V (scores : 3-0, 1-2, 0-0)  ||  Marseille (F) : repos 7 j  ||  Montpellier (F) : repos 6 j",
-   "day": "2026-12-18",
-   "kickoff": "2026-12-18T20:00Z",
-   "prio": 11
+   "minute": "40'"
   },
   {
    "league": "Club Friendly",
@@ -3620,6 +3624,42 @@
    "contexte": "Face-à-face (2 confrontations) : Padova 1V · 1N · Cesena 0V (scores : 1-1, 4-3) - trop peu pour influer  ||  Padova : 18e/20 (13 pts en 15 m.) | enjeu fort (proche d'une zone cle) | repos 7 j | prochains : Mantova (Serie B, 8 j)  ||  Cesena : 15e/20 (18 pts en 15 m.) | repos 7 j | prochains : Pisa (Serie B, 8 j)",
    "day": "2026-12-19",
    "kickoff": "2026-12-19T14:00Z",
+   "prio": 9
+  },
+  {
+   "league": "Serie B",
+   "home": "Vicenza",
+   "away": "Sudtirol",
+   "status": "today",
+   "conf": 74,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "1-2 (9%) · 2-1 (7%)",
+   "double_chance": "12 74%",
+   "corner": "N/D",
+   "over": "Under 2.5 51%",
+   "btts": "BTTS OUI 53%",
+   "analyse": "2026-12-19 | Buts attendus Vicenza 1.2 - Sudtirol 1.4 | 1/N/2 : 32/26/42% | base sur 15 et 15 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Vicenza : 19e/20 (9 pts en 15 m.) | repos 7 j | prochains : Arezzo (Serie B, 8 j)  ||  Sudtirol : 11e/20 (21 pts en 15 m.) | enjeu fort (proche d'une zone cle) | repos 6 j | prochains : Carrarese (Serie B, 8 j)",
+   "day": "2026-12-19",
+   "kickoff": "2026-12-19T14:00Z",
+   "prio": 9
+  },
+  {
+   "league": "Championship",
+   "home": "Burnley",
+   "away": "Stoke City",
+   "status": "today",
+   "conf": 70,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "1-2 (8%) · 2-1 (7%)",
+   "double_chance": "12 70%",
+   "corner": "N/D",
+   "over": "Under 2.5 56%",
+   "btts": "BTTS OUI 51%",
+   "analyse": "2026-12-19 | Buts attendus Burnley 1.0 - Stoke City 1.5 | 1/N/2 : 30/30/39% | base sur 17 et 17 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (4 confrontations) : Burnley 2V · 2N · Stoke City 0V (scores : 1-1, 1-0, 2-0)  ||  Burnley : 19e/24 (14 pts en 17 m.) | enjeu fort (proche d'une zone cle) | repos 7 j | prochains : Bolton Wanderers (Championship, 7 j), Lincoln City (Championship, 10 j), Sheffield United (Championship, 13 j)  ||  Stoke City : 1e/24 (38 pts en 17 m.) | repos 7 j | prochains : Wrexham (Championship, 7 j), Bristol City (Championship, 10 j), West Bromwich Albion (Championship, 13 j)",
+   "day": "2026-12-19",
+   "kickoff": "2026-12-19T15:00Z",
    "prio": 9
   },
   {
