@@ -1,7 +1,7 @@
 {
- "date": "2026-12-18 19:37 UTC",
+ "date": "2026-12-18 19:45 UTC",
  "version": "V17",
- "ts": "2026-12-18T19:37:02.306780+00:00",
+ "ts": "2026-12-18T19:45:24.169451+00:00",
  "stats": {
   "n": 613,
   "n_avant": 303,
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:20296~e:401915731\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 4 s"
+  "Durée du run : 10 s"
  ],
  "tickets": [
   {
@@ -2579,8 +2579,8 @@
    "day": "2026-12-18",
    "kickoff": "2026-12-18T19:30Z",
    "prio": 3,
-   "live_score": "0-0",
-   "minute": "6'"
+   "live_score": "1-0",
+   "minute": "14'"
   },
   {
    "league": "Serie B",
@@ -2600,7 +2600,7 @@
    "kickoff": "2026-12-18T19:30Z",
    "prio": 9,
    "live_score": "0-1",
-   "minute": "5'"
+   "minute": "14'"
   },
   {
    "league": "Eredivisie",
@@ -2620,7 +2620,7 @@
    "kickoff": "2026-12-18T19:00Z",
    "prio": 9,
    "live_score": "2-0",
-   "minute": "36'"
+   "minute": "44'"
   },
   {
    "league": "Dutch Keuken Kampioen Divisie",
@@ -2640,7 +2640,7 @@
    "kickoff": "2026-12-18T19:00Z",
    "prio": 10,
    "live_score": "0-1",
-   "minute": "35'"
+   "minute": "44'"
   },
   {
    "league": "Dutch Keuken Kampioen Divisie",
@@ -2660,7 +2660,7 @@
    "kickoff": "2026-12-18T19:00Z",
    "prio": 10,
    "live_score": "0-1",
-   "minute": "37'"
+   "minute": "45'"
   },
   {
    "league": "Dutch Keuken Kampioen Divisie",
@@ -2680,7 +2680,7 @@
    "kickoff": "2026-12-18T19:00Z",
    "prio": 10,
    "live_score": "1-0",
-   "minute": "35'"
+   "minute": "44'"
   },
   {
    "league": "Dutch Keuken Kampioen Divisie",
@@ -2699,8 +2699,8 @@
    "day": "2026-12-18",
    "kickoff": "2026-12-18T19:00Z",
    "prio": 10,
-   "live_score": "0-0",
-   "minute": "34'"
+   "live_score": "1-0",
+   "minute": "43'"
   },
   {
    "league": "Dutch Keuken Kampioen Divisie",
@@ -2719,8 +2719,8 @@
    "day": "2026-12-18",
    "kickoff": "2026-12-18T19:00Z",
    "prio": 10,
-   "live_score": "0-0",
-   "minute": "36'"
+   "live_score": "0-1",
+   "minute": "45'"
   },
   {
    "league": "Dutch Keuken Kampioen Divisie",
@@ -2740,7 +2740,7 @@
    "kickoff": "2026-12-18T19:00Z",
    "prio": 10,
    "live_score": "1-2",
-   "minute": "34'"
+   "minute": "43'"
   },
   {
    "league": "Dutch Keuken Kampioen Divisie",
@@ -2760,7 +2760,7 @@
    "kickoff": "2026-12-18T19:00Z",
    "prio": 10,
    "live_score": "1-0",
-   "minute": "37'"
+   "minute": "45'+1'"
   },
   {
    "league": "Dutch Keuken Kampioen Divisie",
@@ -2780,7 +2780,7 @@
    "kickoff": "2026-12-18T19:00Z",
    "prio": 10,
    "live_score": "3-0",
-   "minute": "36'"
+   "minute": "45'"
   },
   {
    "league": "Scottish Championship",
@@ -2800,7 +2800,7 @@
    "kickoff": "2026-12-18T19:30Z",
    "prio": 10,
    "live_score": "0-0",
-   "minute": "7'"
+   "minute": "16'"
   },
   {
    "league": "Spanish Copa de la Reina",
@@ -2820,7 +2820,7 @@
    "kickoff": "2026-12-18T19:00Z",
    "prio": 13,
    "live_score": "0-1",
-   "minute": "39'"
+   "minute": "45'+2'"
   },
   {
    "league": "Spanish Copa de la Reina",
@@ -2839,8 +2839,8 @@
    "day": "2026-12-18",
    "kickoff": "2026-12-18T19:30Z",
    "prio": 13,
-   "live_score": "0-1",
-   "minute": "7'"
+   "live_score": "1-1",
+   "minute": "15'"
   },
   {
    "league": "Serie A",
