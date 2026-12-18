@@ -1,7 +1,7 @@
 {
- "date": "2026-12-18 19:03 UTC",
+ "date": "2026-12-18 19:11 UTC",
  "version": "V17",
- "ts": "2026-12-18T19:03:20.497719+00:00",
+ "ts": "2026-12-18T19:11:44.003113+00:00",
  "stats": {
   "n": 610,
   "n_avant": 300,
@@ -25,7 +25,7 @@
  },
  "diag": [
   "Compétitions suivies : 92 dont 16 découvertes automatiquement",
-  "Matchs trouvés aujourd'hui par compétition : fra.coupe_de_france 8, ned.2 8, ita.1 2, ger.2 2, eng.2 1, eng.3 1, ita.2 1, ger.1 1, ned.1 1, bel.1 1, fra.w.1 1, sco.2 1",
+  "Matchs trouvés aujourd'hui par compétition : ned.2 8, fra.coupe_de_france 7, ita.1 2, ger.2 2, eng.2 1, eng.3 1, ita.2 1, ger.1 1, ned.1 1, bel.1 1, fra.w.1 1, sco.2 1",
   "Matchs ignorés car illisibles : 0",
   "Matchs sans données masqués (remplacés par d'autres) : 51",
   "Matchs africains affichés (à venir / live) : 0",
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:20296~e:401915731\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 5 s"
+  "Durée du run : 6 s"
  ],
  "tickets": [
   {
@@ -2580,7 +2580,7 @@
    "kickoff": "2026-12-18T17:30Z",
    "prio": 3,
    "live_score": "0-6",
-   "minute": "74'"
+   "minute": "82'"
   },
   {
    "league": "2. Bundesliga",
@@ -2600,7 +2600,7 @@
    "kickoff": "2026-12-18T17:30Z",
    "prio": 9,
    "live_score": "1-2",
-   "minute": "74'"
+   "minute": "83'"
   },
   {
    "league": "2. Bundesliga",
@@ -2620,7 +2620,7 @@
    "kickoff": "2026-12-18T17:30Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "73'"
+   "minute": "81'"
   },
   {
    "league": "Eredivisie",
@@ -2640,7 +2640,7 @@
    "kickoff": "2026-12-18T19:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "2'"
+   "minute": "10'"
   },
   {
    "league": "Dutch Keuken Kampioen Divisie",
@@ -2659,8 +2659,8 @@
    "day": "2026-12-18",
    "kickoff": "2026-12-18T19:00Z",
    "prio": 10,
-   "live_score": "0-0",
-   "minute": "2'"
+   "live_score": "0-1",
+   "minute": "10'"
   },
   {
    "league": "Dutch Keuken Kampioen Divisie",
@@ -2680,7 +2680,7 @@
    "kickoff": "2026-12-18T19:00Z",
    "prio": 10,
    "live_score": "0-0",
-   "minute": "3'"
+   "minute": "12'"
   },
   {
    "league": "Dutch Keuken Kampioen Divisie",
@@ -2700,7 +2700,27 @@
    "kickoff": "2026-12-18T19:00Z",
    "prio": 10,
    "live_score": "0-0",
-   "minute": "2'"
+   "minute": "10'"
+  },
+  {
+   "league": "Dutch Keuken Kampioen Divisie",
+   "home": "Helmond Sport",
+   "away": "Jong AZ",
+   "status": "live",
+   "conf": 84,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "3-2 (6%) · 2-3 (5%)",
+   "double_chance": "12 84%",
+   "corner": "N/D",
+   "over": "Over 2.5 88%",
+   "btts": "BTTS OUI 84%",
+   "analyse": "2026-12-18 | Buts attendus Helmond Sport 2.7 - Jong AZ 2.3 | 1/N/2 : 48/16/35% | base sur 15 et 14 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (8 confrontations) : Helmond Sport 4V · 1N · Jong AZ 3V (scores : 1-1, 1-2, 3-1)  ||  Helmond Sport : repos 4 j  ||  Jong AZ : repos 7 j",
+   "day": "2026-12-18",
+   "kickoff": "2026-12-18T19:00Z",
+   "prio": 10,
+   "live_score": "0-0",
+   "minute": "9'"
   },
   {
    "league": "Dutch Keuken Kampioen Divisie",
@@ -2720,7 +2740,27 @@
    "kickoff": "2026-12-18T19:00Z",
    "prio": 10,
    "live_score": "0-0",
-   "minute": "2'"
+   "minute": "11'"
+  },
+  {
+   "league": "Dutch Keuken Kampioen Divisie",
+   "home": "MVV Maastricht",
+   "away": "TOP Oss",
+   "status": "live",
+   "conf": 79,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "1-2 (10%) · 2-1 (8%)",
+   "double_chance": "12 79%",
+   "corner": "N/D",
+   "over": "Over 2.5 56%",
+   "btts": "BTTS OUI 56%",
+   "analyse": "2026-12-18 | Buts attendus MVV Maastricht 1.2 - TOP Oss 1.7 | 1/N/2 : 30/21/49% | base sur 15 et 15 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (8 confrontations) : MVV Maastricht 3V · 1N · TOP Oss 4V (scores : 5-1, 1-0, 2-0)  ||  MVV Maastricht : repos 7 j  ||  TOP Oss : repos 7 j",
+   "day": "2026-12-18",
+   "kickoff": "2026-12-18T19:00Z",
+   "prio": 10,
+   "live_score": "1-0",
+   "minute": "9'"
   },
   {
    "league": "Dutch Keuken Kampioen Divisie",
@@ -2740,7 +2780,7 @@
    "kickoff": "2026-12-18T19:00Z",
    "prio": 10,
    "live_score": "0-0",
-   "minute": "4'"
+   "minute": "12'"
   },
   {
    "league": "Dutch Keuken Kampioen Divisie",
@@ -2759,8 +2799,8 @@
    "day": "2026-12-18",
    "kickoff": "2026-12-18T19:00Z",
    "prio": 10,
-   "live_score": "0-0",
-   "minute": "2'"
+   "live_score": "1-0",
+   "minute": "11'"
   },
   {
    "league": "Spanish Copa de la Reina",
@@ -2780,7 +2820,7 @@
    "kickoff": "2026-12-18T19:00Z",
    "prio": 13,
    "live_score": "0-1",
-   "minute": "3'"
+   "minute": "11'"
   },
   {
    "league": "Bundesliga",
@@ -2889,42 +2929,6 @@
    "day": "2026-12-18",
    "kickoff": "2026-12-18T20:00Z",
    "prio": 9
-  },
-  {
-   "league": "Dutch Keuken Kampioen Divisie",
-   "home": "Helmond Sport",
-   "away": "Jong AZ",
-   "status": "today",
-   "conf": 84,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "3-2 (6%) · 2-3 (5%)",
-   "double_chance": "12 84%",
-   "corner": "N/D",
-   "over": "Over 2.5 88%",
-   "btts": "BTTS OUI 84%",
-   "analyse": "2026-12-18 | Buts attendus Helmond Sport 2.7 - Jong AZ 2.3 | 1/N/2 : 48/16/35% | base sur 15 et 14 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (8 confrontations) : Helmond Sport 4V · 1N · Jong AZ 3V (scores : 1-1, 1-2, 3-1)  ||  Helmond Sport : repos 4 j  ||  Jong AZ : repos 7 j",
-   "day": "2026-12-18",
-   "kickoff": "2026-12-18T19:00Z",
-   "prio": 10
-  },
-  {
-   "league": "Dutch Keuken Kampioen Divisie",
-   "home": "MVV Maastricht",
-   "away": "TOP Oss",
-   "status": "today",
-   "conf": 79,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "1-2 (10%) · 2-1 (8%)",
-   "double_chance": "12 79%",
-   "corner": "N/D",
-   "over": "Over 2.5 56%",
-   "btts": "BTTS OUI 56%",
-   "analyse": "2026-12-18 | Buts attendus MVV Maastricht 1.2 - TOP Oss 1.7 | 1/N/2 : 30/21/49% | base sur 15 et 15 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (8 confrontations) : MVV Maastricht 3V · 1N · TOP Oss 4V (scores : 5-1, 1-0, 2-0)  ||  MVV Maastricht : repos 7 j  ||  TOP Oss : repos 7 j",
-   "day": "2026-12-18",
-   "kickoff": "2026-12-18T19:00Z",
-   "prio": 10
   },
   {
    "league": "Scottish Championship",
@@ -3498,6 +3502,42 @@
    "btts": "BTTS NON 53%",
    "analyse": "2026-12-19 | Buts attendus Barnsley 0.8 - Huddersfield Town 2.1 | 1/N/2 : 15/16/69% | base sur 15 et 14 matchs joues | modele Poisson, aucun aleatoire",
    "contexte": "Face-à-face (4 confrontations) : Barnsley 1V · 0N · Huddersfield Town 3V (scores : 1-2 x2, 0-2, 3-1)  ||  Barnsley : 24e/24 (5 pts en 15 m.) | repos 4 j | prochains : Mansfield Town (League One, 7 j), Burton Albion (League One, 10 j), Notts County (League One, 13 j)  ||  Huddersfield Town : 3e/24 (28 pts en 14 m.) | repos 7 j | prochains : Blackpool (League One, 7 j), Stockport County (League One, 10 j), Sheffield Wednesday (League One, 13 j)",
+   "day": "2026-12-19",
+   "kickoff": "2026-12-19T12:30Z",
+   "prio": 9
+  },
+  {
+   "league": "League One",
+   "home": "Sheffield Wednesday",
+   "away": "Luton Town",
+   "status": "today",
+   "conf": 74,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "1-2 (9%) · 2-1 (7%)",
+   "double_chance": "12 74%",
+   "corner": "N/D",
+   "over": "Under 2.5 51%",
+   "btts": "BTTS OUI 53%",
+   "analyse": "2026-12-19 | Buts attendus Sheffield Wednesday 1.2 - Luton Town 1.4 | 1/N/2 : 31/26/42% | base sur 15 et 14 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Sheffield Wednesday : 15e/24 (18 pts en 15 m.) | repos 9 j | prochains : Burton Albion (League One, 7 j), Mansfield Town (League One, 10 j), Huddersfield Town (League One, 13 j)  ||  Luton Town : 7e/24 (24 pts en 14 m.) | repos 7 j | prochains : Bromley (League One, 7 j), AFC Wimbledon (League One, 10 j)",
+   "day": "2026-12-19",
+   "kickoff": "2026-12-19T12:30Z",
+   "prio": 9
+  },
+  {
+   "league": "League Two",
+   "home": "Northampton Town",
+   "away": "Exeter City",
+   "status": "today",
+   "conf": 72,
+   "victoire": "Serré : Nul ou Northampton Town",
+   "score_exact": "0-0 (29%) · 1-0 (18%)",
+   "double_chance": "1X 72%",
+   "corner": "N/D",
+   "over": "Under 2.5 87%",
+   "btts": "BTTS NON 79%",
+   "analyse": "2026-12-19 | Buts attendus Northampton Town 0.6 - Exeter City 0.6 | 1/N/2 : 30/41/28% | base sur 15 et 15 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Northampton Town : 18e/24 (16 pts en 15 m.) | enjeu fort (proche d'une zone cle) | repos 7 j | prochains : Chesterfield (League Two, 7 j), Cheltenham Town (League Two, 10 j)  ||  Exeter City : 8e/24 (23 pts en 15 m.) | enjeu fort (proche d'une zone cle) | repos 7 j | prochains : Newport County (League Two, 7 j), Swindon Town (League Two, 10 j)",
    "day": "2026-12-19",
    "kickoff": "2026-12-19T12:30Z",
    "prio": 9
