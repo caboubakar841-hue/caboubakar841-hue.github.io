@@ -1,7 +1,7 @@
 {
- "date": "2026-12-18 18:38 UTC",
+ "date": "2026-12-18 18:46 UTC",
  "version": "V17",
- "ts": "2026-12-18T18:38:02.695211+00:00",
+ "ts": "2026-12-18T18:46:24.270555+00:00",
  "stats": {
   "n": 608,
   "n_avant": 298,
@@ -27,14 +27,14 @@
   "Compétitions suivies : 92 dont 16 découvertes automatiquement",
   "Matchs trouvés aujourd'hui par compétition : fra.coupe_de_france 9, ned.2 8, ita.1 2, ger.2 2, tur.1 2, eng.2 1, eng.3 1, ita.2 1, ger.1 1, ned.1 1, bel.1 1, fra.w.1 1",
   "Matchs ignorés car illisibles : 0",
-  "Matchs sans données masqués (remplacés par d'autres) : 10",
+  "Matchs sans données masqués (remplacés par d'autres) : 51",
   "Matchs africains affichés (à venir / live) : 0",
-  "Matchs ajoutés par le filet « tous les matchs ESPN » : 0",
+  "Matchs ajoutés par le filet « tous les matchs ESPN » : 62",
   "Cartes à venir affichées : 40 (jours : 2026-12-18, 2026-12-19, 2026-12-20)",
-  "Filet ESPN - format reçu : {}",
+  "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:20296~e:401915731\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 4 s"
+  "Durée du run : 7 s"
  ],
  "tickets": [
   {
@@ -2579,8 +2579,8 @@
    "day": "2026-12-18",
    "kickoff": "2026-12-18T17:30Z",
    "prio": 3,
-   "live_score": "0-3",
-   "minute": "48'"
+   "live_score": "0-4",
+   "minute": "57'"
   },
   {
    "league": "2. Bundesliga",
@@ -2600,7 +2600,7 @@
    "kickoff": "2026-12-18T17:30Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "49'"
+   "minute": "57'"
   },
   {
    "league": "2. Bundesliga",
@@ -2620,7 +2620,7 @@
    "kickoff": "2026-12-18T17:30Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "47'"
+   "minute": "56'"
   },
   {
    "league": "Super Lig",
@@ -2640,7 +2640,7 @@
    "kickoff": "2026-12-18T17:00Z",
    "prio": 9,
    "live_score": "3-0",
-   "minute": "79'"
+   "minute": "88'"
   },
   {
    "league": "Super Lig",
@@ -2660,7 +2660,7 @@
    "kickoff": "2026-12-18T17:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "79'"
+   "minute": "87'"
   },
   {
    "league": "Bundesliga",
@@ -2967,6 +2967,60 @@
    "day": "2026-12-18",
    "kickoff": "2026-12-18T20:00Z",
    "prio": 11
+  },
+  {
+   "league": "Spanish Copa de la Reina",
+   "home": "Deportivo",
+   "away": "Athletic Club",
+   "status": "today",
+   "conf": 75,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "1-2 (9%) · 2-1 (7%)",
+   "double_chance": "12 75%",
+   "corner": "N/D",
+   "over": "Under 2.5 51%",
+   "btts": "BTTS OUI 52%",
+   "analyse": "2026-12-18 | Buts attendus Deportivo 1.1 - Athletic Club 1.6 | 1/N/2 : 27/25/48% | base sur 13 et 13 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Deportivo : 14e/20 (14 pts en 13 m.) | repos 2 j | prochains : Real Madrid (La Liga, 2 j)  ||  Athletic Club : 6e/20 (21 pts en 13 m.) | repos 1 j | prochains : Real Betis (La Liga, 3 j)",
+   "day": "2026-12-18",
+   "kickoff": "2026-12-18T19:00Z",
+   "prio": 13
+  },
+  {
+   "league": "Club Friendly",
+   "home": "Querétaro",
+   "away": "Puebla",
+   "status": "today",
+   "conf": 74,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "2-1 (9%) · 1-2 (8%)",
+   "double_chance": "12 74%",
+   "corner": "N/D",
+   "over": "Over 2.5 50%",
+   "btts": "BTTS OUI 55%",
+   "analyse": "2026-12-18 | Buts attendus Querétaro 1.4 - Puebla 1.3 | 1/N/2 : 40/26/34% | base sur 11 et 11 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Querétaro : repos 26 j  ||  Puebla : repos 28 j",
+   "day": "2026-12-18",
+   "kickoff": "2026-12-18T20:00Z",
+   "prio": 13
+  },
+  {
+   "league": "Spanish Copa de la Reina",
+   "home": "FC Badalona",
+   "away": "Sevilla",
+   "status": "today",
+   "conf": 71,
+   "victoire": "Victoire Sevilla",
+   "score_exact": "1-2 (9%) · 1-3 (8%)",
+   "double_chance": "X2 87%",
+   "corner": "N/D",
+   "over": "Over 2.5 69%",
+   "btts": "BTTS OUI 58%",
+   "analyse": "2026-12-18 | Buts attendus FC Badalona 1.0 - Sevilla 2.5 | 1/N/2 : 13/16/71% | base sur 0 et 13 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "⚠️ Peu ou pas de données pour : FC Badalona (estimation neutre, très incertaine). FC Badalona  ||  Sevilla : 8e/20 (20 pts en 13 m.) | repos 3 j | prochains : Racing Santander (La Liga, 1 j)",
+   "day": "2026-12-18",
+   "kickoff": "2026-12-18T19:30Z",
+   "prio": 13
   },
   {
    "league": "Premier League",
@@ -3329,60 +3383,6 @@
    "prio": 9
   },
   {
-   "league": "2. Bundesliga",
-   "home": "St. Pauli",
-   "away": "Hertha Berlin",
-   "status": "today",
-   "conf": 72,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "0-1 (13%) · 1-0 (10%)",
-   "double_chance": "12 72%",
-   "corner": "N/D",
-   "over": "Under 2.5 60%",
-   "btts": "BTTS NON 54%",
-   "analyse": "2026-12-19 | Buts attendus St. Pauli 1.0 - Hertha Berlin 1.3 | 1/N/2 : 30/28/41% | base sur 12 et 12 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (1 confrontation) : St. Pauli 1V · 0N · Hertha Berlin 0V (scores : 2-1) - trop peu pour influer  ||  St. Pauli : 7e/18 (17 pts en 12 m.) | repos 6 j  ||  Hertha Berlin : 1e/18 (30 pts en 12 m.) | repos 7 j",
-   "day": "2026-12-19",
-   "kickoff": "2026-12-19T12:00Z",
-   "prio": 9
-  },
-  {
-   "league": "2. Bundesliga",
-   "home": "VfL Wolfsburg",
-   "away": "Arminia Bielefeld",
-   "status": "today",
-   "conf": 64,
-   "victoire": "Victoire VfL Wolfsburg",
-   "score_exact": "2-1 (10%) · 3-1 (7%)",
-   "double_chance": "1X 83%",
-   "corner": "N/D",
-   "over": "Over 2.5 66%",
-   "btts": "BTTS OUI 61%",
-   "analyse": "2026-12-19 | Buts attendus VfL Wolfsburg 2.3 - Arminia Bielefeld 1.1 | 1/N/2 : 64/19/17% | base sur 12 et 12 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "VfL Wolfsburg : 5e/18 (19 pts en 12 m.) | repos 6 j  ||  Arminia Bielefeld : 6e/18 (17 pts en 12 m.) | repos 8 j",
-   "day": "2026-12-19",
-   "kickoff": "2026-12-19T12:00Z",
-   "prio": 9
-  },
-  {
-   "league": "Championship",
-   "home": "Birmingham City",
-   "away": "West Ham United",
-   "status": "today",
-   "conf": 50,
-   "victoire": "Victoire Birmingham City",
-   "score_exact": "2-1 (9%) · 3-1 (6%)",
-   "double_chance": "12 78%",
-   "corner": "N/D",
-   "over": "Over 2.5 64%",
-   "btts": "BTTS OUI 64%",
-   "analyse": "2026-12-19 | Buts attendus Birmingham City 1.9 - West Ham United 1.4 | 1/N/2 : 50/22/27% | base sur 17 et 17 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Birmingham City : 5e/24 (30 pts en 17 m.) | enjeu fort (proche d'une zone cle) | repos 7 j | prochains : Blackburn Rovers (Championship, 7 j), Cardiff City (Championship, 10 j), Portsmouth (Championship, 13 j)  ||  West Ham United : 7e/24 (26 pts en 17 m.) | repos 7 j | prochains : Norwich City (Championship, 7 j), Southampton (Championship, 10 j), Bristol City (Championship, 13 j)",
-   "day": "2026-12-19",
-   "kickoff": "2026-12-19T12:30Z",
-   "prio": 9
-  },
-  {
    "league": "Club Friendly",
    "home": "Guingamp",
    "away": "Caen",
@@ -3398,7 +3398,7 @@
    "contexte": "⚠️ Peu ou pas de données pour : Caen (estimation neutre, très incertaine). Guingamp : 13e/18 (13 pts en 11 m.) | repos 7 j  ||  Caen : repos 21 j",
    "day": "2026-12-18",
    "kickoff": "2026-12-18T16:00Z",
-   "prio": 9,
+   "prio": 13,
    "live_score": "1-1",
    "minute": "FT"
   },
@@ -3418,7 +3418,7 @@
    "contexte": "⚠️ Peu ou pas de données pour : Al Faisaly (estimation neutre, très incertaine). Al Taawoun : repos 9 j  ||  Al Faisaly",
    "day": "2026-12-18",
    "kickoff": "2026-12-18T14:45Z",
-   "prio": 9,
+   "prio": 13,
    "live_score": "2-0",
    "minute": "FT"
   },
@@ -3478,7 +3478,7 @@
    "contexte": "⚠️ Peu ou pas de données pour : Tondela (estimation neutre, très incertaine). Benfica : 1e/18 (30 pts en 11 m.) | repos 3 j | prochains : Rio Ave (Liga Portugal, 4 j), Sporting CP (Liga Portugal, 12 j)  ||  Tondela",
    "day": "2026-12-17",
    "kickoff": "2026-12-17T20:45Z",
-   "prio": 9,
+   "prio": 13,
    "live_score": "3-1",
    "minute": "FT"
   },
@@ -3818,7 +3818,7 @@
    "contexte": "⚠️ Peu ou pas de données pour : Uniao Leiria (estimation neutre, très incertaine). Uniao Leiria  ||  FC Porto : 2e/18 (28 pts en 10 m.) | repos 4 j | prochains : FC Famalicao (Liga Portugal, 4 j), C.D. Nacional (Liga Portugal, 11 j)",
    "day": "2026-12-17",
    "kickoff": "2026-12-17T19:00Z",
-   "prio": 9,
+   "prio": 13,
    "live_score": "0-2",
    "minute": "FT"
   },
@@ -3838,7 +3838,7 @@
    "contexte": "⚠️ Peu ou pas de données pour : Excelsior '31 (estimation neutre, très incertaine). Excelsior '31  ||  NEC Nijmegen : 11e/18 (14 pts en 13 m.) | repos 4 j | prochains : ADO Den Haag (Eredivisie, 3 j)",
    "day": "2026-12-17",
    "kickoff": "2026-12-17T17:45Z",
-   "prio": 9,
+   "prio": 13,
    "live_score": "3-4",
    "minute": "FT"
   },
@@ -3858,7 +3858,7 @@
    "contexte": "⚠️ Peu ou pas de données pour : Kongsvinger (estimation neutre, très incertaine). Kongsvinger  ||  Hamarkameratene : repos 4 j",
    "day": "2026-12-17",
    "kickoff": "2026-12-17T17:00Z",
-   "prio": 9,
+   "prio": 13,
    "live_score": "1-1",
    "minute": "FT"
   },
@@ -3878,7 +3878,7 @@
    "contexte": "⚠️ Peu ou pas de données pour : Abha (estimation neutre, très incertaine). Al Hilal : repos 10 j  ||  Abha",
    "day": "2026-12-17",
    "kickoff": "2026-12-17T16:00Z",
-   "prio": 9,
+   "prio": 13,
    "live_score": "1-0",
    "minute": "FT"
   },
@@ -3898,7 +3898,7 @@
    "contexte": "⚠️ Peu ou pas de données pour : Al Riyadh (estimation neutre, très incertaine). Al Riyadh  ||  Al Ittihad : repos 10 j",
    "day": "2026-12-17",
    "kickoff": "2026-12-17T14:45Z",
-   "prio": 9,
+   "prio": 13,
    "live_score": "0-2",
    "minute": "FT"
   },
@@ -3998,7 +3998,7 @@
    "contexte": "⚠️ Peu ou pas de données pour : Mineros Potosí (estimation neutre, très incertaine). Mineros Potosí  ||  ABB : repos 4 j",
    "day": "2026-12-16",
    "kickoff": "2026-12-16T23:00Z",
-   "prio": 9,
+   "prio": 13,
    "live_score": "1-4",
    "minute": "FT"
   },
@@ -4018,7 +4018,7 @@
    "contexte": "Atlético de San Luis : repos 26 j  ||  Atlante : repos 26 j",
    "day": "2026-12-16",
    "kickoff": "2026-12-16T22:00Z",
-   "prio": 9,
+   "prio": 13,
    "live_score": "1-2",
    "minute": "FT"
   },
@@ -4038,7 +4038,7 @@
    "contexte": "⚠️ Peu ou pas de données pour : Atlético CP (estimation neutre, très incertaine). Sporting CP : 3e/18 (20 pts en 10 m.) | repos 4 j | prochains : Estoril (Liga Portugal, 6 j), Benfica (Liga Portugal, 13 j)  ||  Atlético CP",
    "day": "2026-12-16",
    "kickoff": "2026-12-16T20:45Z",
-   "prio": 9,
+   "prio": 13,
    "live_score": "7-1",
    "minute": "FT"
   },
@@ -4058,7 +4058,7 @@
    "contexte": "PSV Eindhoven : 1e/18 (28 pts en 12 m.) | repos 3 j | prochains : PEC Zwolle (Eredivisie, 4 j)  ||  Vitesse : repos 5 j | prochains : Almere City (Dutch Keuken Kampioen Divisie, 3 j)",
    "day": "2026-12-16",
    "kickoff": "2026-12-16T20:00Z",
-   "prio": 9,
+   "prio": 13,
    "live_score": "3-0",
    "minute": "FT"
   },
@@ -4098,7 +4098,7 @@
    "contexte": "⚠️ Peu ou pas de données pour : HSV Hoek (estimation neutre, très incertaine). HSV Hoek  ||  AZ Alkmaar : 9e/18 (15 pts en 12 m.) | repos 3 j | prochains : Excelsior (Eredivisie, 3 j)",
    "day": "2026-12-16",
    "kickoff": "2026-12-16T19:00Z",
-   "prio": 9,
+   "prio": 13,
    "live_score": "1-3",
    "minute": "FT"
   },
@@ -4118,7 +4118,7 @@
    "contexte": "⚠️ Peu ou pas de données pour : Lusitania (estimation neutre, très incertaine). Maritimo : 18e/18 (1 pts en 9 m.) | repos 4 j | prochains : Estrela (Liga Portugal, 4 j), Braga (Liga Portugal, 12 j)  ||  Lusitania",
    "day": "2026-12-16",
    "kickoff": "2026-12-16T18:00Z",
-   "prio": 9,
+   "prio": 13,
    "live_score": "4-1",
    "minute": "FT"
   },
@@ -4138,7 +4138,7 @@
    "contexte": "⚠️ Peu ou pas de données pour : GVVV (estimation neutre, très incertaine). GVVV  ||  Feyenoord Rotterdam : 6e/18 (18 pts en 12 m.) | repos 3 j | prochains : FC Twente (Eredivisie, 4 j)",
    "day": "2026-12-16",
    "kickoff": "2026-12-16T17:45Z",
-   "prio": 9,
+   "prio": 13,
    "live_score": "0-3",
    "minute": "FT"
   },
@@ -4178,7 +4178,7 @@
    "contexte": "⚠️ Peu ou pas de données pour : Al Fayha (estimation neutre, très incertaine). Al Fayha  ||  Al Nassr : repos 8 j | prochains : Al Wasl (AFC Champions League, 11 j)",
    "day": "2026-12-16",
    "kickoff": "2026-12-16T16:00Z",
-   "prio": 9,
+   "prio": 13,
    "live_score": "2-4",
    "minute": "FT"
   }
