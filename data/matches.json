@@ -1,31 +1,31 @@
 {
- "date": "2026-12-19 22:29 UTC",
+ "date": "2026-12-19 22:37 UTC",
  "version": "V17",
- "ts": "2026-12-19T22:29:15.443958+00:00",
+ "ts": "2026-12-19T22:37:40.352683+00:00",
  "stats": {
-  "n": 712,
-  "n_avant": 423,
+  "n": 713,
+  "n_avant": 424,
   "dc": 79,
   "over": 57,
   "btts": 54,
   "score": 17,
   "1x2": 56,
   "n_fav": 344,
-  "serre": 74,
-  "n_serre": 368,
+  "serre": 75,
+  "n_serre": 369,
   "base_dom": 45,
   "n_euro": 30,
   "dc_euro": 67,
-  "n_ctx": 291,
+  "n_ctx": 292,
   "brier_ctx": 0.599,
   "brier_base": 0.609,
-  "n_h2h": 241,
-  "brier_h2h": 0.59,
-  "brier_noh2h": 0.602
+  "n_h2h": 242,
+  "brier_h2h": 0.591,
+  "brier_noh2h": 0.603
  },
  "diag": [
   "Compétitions suivies : 92 dont 16 découvertes automatiquement",
-  "Matchs trouvés aujourd'hui par compétition : por.1 1, arg.2 1",
+  "Matchs trouvés aujourd'hui par compétition : arg.2 1",
   "Matchs ignorés car illisibles : 0",
   "Matchs sans données masqués (remplacés par d'autres) : 50",
   "Matchs africains affichés (à venir / live) : 0",
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:770~e:401938809\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 3 s"
+  "Durée du run : 8 s"
  ],
  "tickets": [
   {
@@ -2563,26 +2563,6 @@
  ],
  "matches": [
   {
-   "league": "Liga Portugal",
-   "home": "Arouca",
-   "away": "Casa Pia",
-   "status": "live",
-   "conf": 70,
-   "victoire": "Serré : Nul ou Casa Pia",
-   "score_exact": "0-1 (18%) · 0-0 (15%)",
-   "double_chance": "X2 70%",
-   "corner": "N/D",
-   "over": "Under 2.5 73%",
-   "btts": "BTTS NON 65%",
-   "analyse": "2026-12-19 | Buts attendus Arouca 1.0 - Casa Pia 0.8 | 1/N/2 : 30/31/39% | base sur 10 et 10 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (8 confrontations) : Arouca 1V · 2N · Casa Pia 5V (scores : 0-0 x2, 0-1 x2, 2-0)  ||  Arouca : 10e/18 (13 pts en 10 m.) | repos 8 j | prochains : Gil Vicente (Liga Portugal, 9 j)  ||  Casa Pia : 14e/18 (10 pts en 10 m.) | repos 6 j | prochains : FC Famalicao (Liga Portugal, 10 j)",
-   "day": "2026-12-19",
-   "kickoff": "2026-12-19T20:30Z",
-   "prio": 9,
-   "live_score": "1-1",
-   "minute": "90'+4'"
-  },
-  {
    "league": "Argentine Nacional B",
    "home": "Deportivo Madryn",
    "away": "Colón (Santa Fe)",
@@ -2600,7 +2580,7 @@
    "kickoff": "2026-12-19T20:30Z",
    "prio": 10,
    "live_score": "3-2",
-   "minute": "90'+2'"
+   "minute": "90'+10'"
   },
   {
    "league": "Club Friendly",
@@ -3321,6 +3301,26 @@
    "day": "2026-12-20",
    "kickoff": "2026-12-20T15:00Z",
    "prio": 9
+  },
+  {
+   "league": "Liga Portugal",
+   "home": "Arouca",
+   "away": "Casa Pia",
+   "status": "finished",
+   "conf": 70,
+   "victoire": "Serré : Nul ou Casa Pia",
+   "score_exact": "0-1 (18%) · 0-0 (15%)",
+   "double_chance": "X2 70%",
+   "corner": "N/D",
+   "over": "Under 2.5 73%",
+   "btts": "BTTS NON 65%",
+   "analyse": "Resultat 1-1 | 1X2 OK | DC OK | O/U OK | BTTS RATE | Score RATE | pronostic fige avant match",
+   "contexte": "Face-à-face (8 confrontations) : Arouca 1V · 2N · Casa Pia 5V (scores : 0-0 x2, 0-1 x2, 2-0)  ||  Arouca : 10e/18 (13 pts en 10 m.) | repos 8 j | prochains : Gil Vicente (Liga Portugal, 9 j)  ||  Casa Pia : 14e/18 (10 pts en 10 m.) | repos 6 j | prochains : FC Famalicao (Liga Portugal, 10 j)",
+   "day": "2026-12-19",
+   "kickoff": "2026-12-19T20:30Z",
+   "prio": 9,
+   "live_score": "1-1",
+   "minute": "FT"
   },
   {
    "league": "La Liga",
@@ -4100,26 +4100,6 @@
    "kickoff": "2026-12-19T15:00Z",
    "prio": 9,
    "live_score": "3-3",
-   "minute": "FT"
-  },
-  {
-   "league": "Championship",
-   "home": "Derby County",
-   "away": "Lincoln City",
-   "status": "finished",
-   "conf": 73,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "1-0 (12%) · 0-1 (9%)",
-   "double_chance": "12 73%",
-   "corner": "N/D",
-   "over": "Under 2.5 55%",
-   "btts": "BTTS NON 50%",
-   "analyse": "Resultat 1-1 | 1X2 RATE | DC RATE | O/U OK | BTTS RATE | Score RATE | pronostic fige avant match",
-   "contexte": "Derby County : 23e/24 (14 pts en 17 m.) | enjeu fort (proche d'une zone cle) | repos 7 j | prochains : Preston North End (Championship, 7 j), Sheffield United (Championship, 10 j), Blackburn Rovers (Championship, 13 j)  ||  Lincoln City : 18e/24 (16 pts en 17 m.) | enjeu fort (proche d'une zone cle) | repos 6 j | prochains : West Bromwich Albion (Championship, 7 j), Burnley (Championship, 10 j), Norwich City (Championship, 13 j)",
-   "day": "2026-12-19",
-   "kickoff": "2026-12-19T15:00Z",
-   "prio": 9,
-   "live_score": "1-1",
    "minute": "FT"
   }
  ]
