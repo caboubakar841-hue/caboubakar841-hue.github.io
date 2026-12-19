@@ -1,10 +1,10 @@
 {
- "date": "2026-12-19 17:59 UTC",
+ "date": "2026-12-19 18:07 UTC",
  "version": "V17",
- "ts": "2026-12-19T17:59:38.610654+00:00",
+ "ts": "2026-12-19T18:07:57.837579+00:00",
  "stats": {
-  "n": 685,
-  "n_avant": 396,
+  "n": 686,
+  "n_avant": 397,
   "dc": 79,
   "over": 57,
   "btts": 54,
@@ -12,7 +12,7 @@
   "1x2": 56,
   "n_fav": 329,
   "serre": 74,
-  "n_serre": 356,
+  "n_serre": 357,
   "base_dom": 46,
   "n_euro": 30,
   "dc_euro": 67,
@@ -25,7 +25,7 @@
  },
  "diag": [
   "Compétitions suivies : 92 dont 16 découvertes automatiquement",
-  "Matchs trouvés aujourd'hui par compétition : fra.coupe_de_france 6, fra.w.1 5, esp.2 3, bel.1 3, esp.1 2, ita.1 2, ita.2 2, ned.1 2, por.1 2, gre.1 2, eng.1 1, ger.1 1",
+  "Matchs trouvés aujourd'hui par compétition : fra.coupe_de_france 6, fra.w.1 5, esp.2 3, bel.1 3, esp.1 2, ita.1 2, ned.1 2, por.1 2, gre.1 2, eng.1 1, ita.2 1, ger.1 1",
   "Matchs ignorés car illisibles : 0",
   "Matchs sans données masqués (remplacés par d'autres) : 51",
   "Matchs africains affichés (à venir / live) : 0",
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:770~e:401938809\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 3 s"
+  "Durée du run : 6 s"
  ],
  "tickets": [
   {
@@ -2580,7 +2580,7 @@
    "kickoff": "2026-12-19T17:30Z",
    "prio": 3,
    "live_score": "0-0",
-   "minute": "29'"
+   "minute": "38'"
   },
   {
    "league": "La Liga",
@@ -2599,8 +2599,8 @@
    "day": "2026-12-19",
    "kickoff": "2026-12-19T17:30Z",
    "prio": 3,
-   "live_score": "1-1",
-   "minute": "29'"
+   "live_score": "1-3",
+   "minute": "37'"
   },
   {
    "league": "Serie A",
@@ -2640,7 +2640,7 @@
    "kickoff": "2026-12-19T17:30Z",
    "prio": 3,
    "live_score": "1-0",
-   "minute": "29'"
+   "minute": "37'"
   },
   {
    "league": "La Liga 2",
@@ -2659,8 +2659,8 @@
    "day": "2026-12-19",
    "kickoff": "2026-12-19T17:30Z",
    "prio": 9,
-   "live_score": "0-0",
-   "minute": "30'"
+   "live_score": "0-1",
+   "minute": "39'"
   },
   {
    "league": "La Liga 2",
@@ -2680,27 +2680,7 @@
    "kickoff": "2026-12-19T17:30Z",
    "prio": 9,
    "live_score": "1-1",
-   "minute": "30'"
-  },
-  {
-   "league": "Serie B",
-   "home": "Empoli",
-   "away": "Sampdoria",
-   "status": "live",
-   "conf": 75,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "1-2 (9%) · 2-1 (8%)",
-   "double_chance": "12 75%",
-   "corner": "N/D",
-   "over": "Over 2.5 56%",
-   "btts": "BTTS OUI 59%",
-   "analyse": "2026-12-19 | Buts attendus Empoli 1.3 - Sampdoria 1.6 | 1/N/2 : 33/25/42% | base sur 15 et 15 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (2 confrontations) : Empoli 0V · 1N · Sampdoria 1V (scores : 1-1, 0-1) - trop peu pour influer  ||  Empoli : 20e/20 (8 pts en 15 m.) | repos 6 j | prochains : Catanzaro (Serie B, 8 j)  ||  Sampdoria : 10e/20 (22 pts en 15 m.) | repos 7 j | prochains : Hellas Verona (Serie B, 8 j)",
-   "day": "2026-12-19",
-   "kickoff": "2026-12-19T16:15Z",
-   "prio": 9,
-   "live_score": "2-0",
-   "minute": "86'"
+   "minute": "38'"
   },
   {
    "league": "Eredivisie",
@@ -2720,7 +2700,27 @@
    "kickoff": "2026-12-19T17:45Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "13'"
+   "minute": "21'"
+  },
+  {
+   "league": "Liga Portugal",
+   "home": "Alverca",
+   "away": "Gil Vicente",
+   "status": "live",
+   "conf": 74,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "2-1 (9%) · 1-2 (7%)",
+   "double_chance": "12 74%",
+   "corner": "N/D",
+   "over": "Under 2.5 54%",
+   "btts": "BTTS OUI 50%",
+   "analyse": "2026-12-19 | Buts attendus Alverca 1.4 - Gil Vicente 1.1 | 1/N/2 : 45/26/28% | base sur 10 et 11 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (2 confrontations) : Alverca 0V · 1N · Gil Vicente 1V (scores : 0-4, 2-2) - trop peu pour influer  ||  Alverca : 7e/18 (16 pts en 10 m.) | repos 6 j | prochains : Estoril (Liga Portugal, 11 j)  ||  Gil Vicente : 9e/18 (14 pts en 11 m.) | repos 7 j | prochains : Arouca (Liga Portugal, 9 j)",
+   "day": "2026-12-19",
+   "kickoff": "2026-12-19T18:00Z",
+   "prio": 9,
+   "live_score": "0-0",
+   "minute": "5'"
   },
   {
    "league": "Pro League",
@@ -2739,8 +2739,8 @@
    "day": "2026-12-19",
    "kickoff": "2026-12-19T17:15Z",
    "prio": 9,
-   "live_score": "1-0",
-   "minute": "43'"
+   "live_score": "1-1",
+   "minute": "HT"
   },
   {
    "league": "Super League (GRE)",
@@ -2760,7 +2760,27 @@
    "kickoff": "2026-12-19T17:30Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "29'"
+   "minute": "37'"
+  },
+  {
+   "league": "Super League (GRE)",
+   "home": "Kifisia",
+   "away": "Atromitos",
+   "status": "live",
+   "conf": 63,
+   "victoire": "Victoire Kifisia",
+   "score_exact": "2-1 (9%) · 3-1 (7%)",
+   "double_chance": "12 84%",
+   "corner": "N/D",
+   "over": "Over 2.5 68%",
+   "btts": "BTTS OUI 60%",
+   "analyse": "2026-12-19 | Buts attendus Kifisia 2.4 - Atromitos 1.1 | 1/N/2 : 63/16/21% | base sur 13 et 12 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (8 confrontations) : Kifisia 4V · 1N · Atromitos 3V (scores : 2-1 x4, 0-3 x2, 0-1)  ||  Kifisia : 8e/14 (18 pts en 13 m.) | repos 5 j  ||  Atromitos : 13e/14 (7 pts en 12 m.) | repos 3 j",
+   "day": "2026-12-19",
+   "kickoff": "2026-12-19T18:00Z",
+   "prio": 9,
+   "live_score": "0-0",
+   "minute": "7'"
   },
   {
    "league": "Première Ligue féminine (F)",
@@ -2780,7 +2800,7 @@
    "kickoff": "2026-12-19T17:00Z",
    "prio": 11,
    "live_score": "0-0",
-   "minute": "HT"
+   "minute": "48'"
   },
   {
    "league": "Première Ligue féminine (F)",
@@ -2820,7 +2840,7 @@
    "kickoff": "2026-12-19T17:00Z",
    "prio": 11,
    "live_score": "0-0",
-   "minute": "HT"
+   "minute": "47'"
   },
   {
    "league": "Première Ligue féminine (F)",
@@ -2840,7 +2860,27 @@
    "kickoff": "2026-12-19T17:00Z",
    "prio": 11,
    "live_score": "0-0",
-   "minute": "HT"
+   "minute": "51'"
+  },
+  {
+   "league": "Spanish Copa de la Reina",
+   "home": "CD Argual",
+   "away": "Real Madrid",
+   "status": "live",
+   "conf": 89,
+   "victoire": "Victoire Real Madrid",
+   "score_exact": "0-3 (11%) · 0-4 (10%)",
+   "double_chance": "X2 96%",
+   "corner": "N/D",
+   "over": "Over 2.5 80%",
+   "btts": "BTTS NON 52%",
+   "analyse": "2026-12-19 | Buts attendus CD Argual 0.7 - Real Madrid 3.6 | 1/N/2 : 4/8/89% | base sur 0 et 13 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "⚠️ Peu ou pas de données pour : CD Argual (estimation neutre, très incertaine). CD Argual  ||  Real Madrid : 2e/20 (31 pts en 13 m.) | repos 2 j | prochains : Deportivo (La Liga, 1 j)",
+   "day": "2026-12-19",
+   "kickoff": "2026-12-19T18:00Z",
+   "prio": 13,
+   "live_score": "0-0",
+   "minute": "7'"
   },
   {
    "league": "Serie A",
@@ -2877,42 +2917,6 @@
    "day": "2026-12-19",
    "kickoff": "2026-12-19T20:00Z",
    "prio": 3
-  },
-  {
-   "league": "Liga Portugal",
-   "home": "Alverca",
-   "away": "Gil Vicente",
-   "status": "today",
-   "conf": 74,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "2-1 (9%) · 1-2 (7%)",
-   "double_chance": "12 74%",
-   "corner": "N/D",
-   "over": "Under 2.5 54%",
-   "btts": "BTTS OUI 50%",
-   "analyse": "2026-12-19 | Buts attendus Alverca 1.4 - Gil Vicente 1.1 | 1/N/2 : 45/26/28% | base sur 10 et 11 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (2 confrontations) : Alverca 0V · 1N · Gil Vicente 1V (scores : 0-4, 2-2) - trop peu pour influer  ||  Alverca : 7e/18 (16 pts en 10 m.) | repos 6 j | prochains : Estoril (Liga Portugal, 11 j)  ||  Gil Vicente : 9e/18 (14 pts en 11 m.) | repos 7 j | prochains : Arouca (Liga Portugal, 9 j)",
-   "day": "2026-12-19",
-   "kickoff": "2026-12-19T18:00Z",
-   "prio": 9
-  },
-  {
-   "league": "Super League (GRE)",
-   "home": "Kifisia",
-   "away": "Atromitos",
-   "status": "today",
-   "conf": 63,
-   "victoire": "Victoire Kifisia",
-   "score_exact": "2-1 (9%) · 3-1 (7%)",
-   "double_chance": "12 84%",
-   "corner": "N/D",
-   "over": "Over 2.5 68%",
-   "btts": "BTTS OUI 60%",
-   "analyse": "2026-12-19 | Buts attendus Kifisia 2.4 - Atromitos 1.1 | 1/N/2 : 63/16/21% | base sur 13 et 12 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (8 confrontations) : Kifisia 4V · 1N · Atromitos 3V (scores : 2-1 x4, 0-3 x2, 0-1)  ||  Kifisia : 8e/14 (18 pts en 13 m.) | repos 5 j  ||  Atromitos : 13e/14 (7 pts en 12 m.) | repos 3 j",
-   "day": "2026-12-19",
-   "kickoff": "2026-12-19T18:00Z",
-   "prio": 9
   },
   {
    "league": "Serie B",
@@ -3164,24 +3168,6 @@
    "contexte": "Once Caldas : repos 10 j  ||  América de Cali : repos 11 j",
    "day": "2026-12-19",
    "kickoff": "2026-12-19T23:00Z",
-   "prio": 13
-  },
-  {
-   "league": "Spanish Copa de la Reina",
-   "home": "CD Argual",
-   "away": "Real Madrid",
-   "status": "today",
-   "conf": 89,
-   "victoire": "Victoire Real Madrid",
-   "score_exact": "0-3 (11%) · 0-4 (10%)",
-   "double_chance": "X2 96%",
-   "corner": "N/D",
-   "over": "Over 2.5 80%",
-   "btts": "BTTS NON 52%",
-   "analyse": "2026-12-19 | Buts attendus CD Argual 0.7 - Real Madrid 3.6 | 1/N/2 : 4/8/89% | base sur 0 et 13 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "⚠️ Peu ou pas de données pour : CD Argual (estimation neutre, très incertaine). CD Argual  ||  Real Madrid : 2e/20 (31 pts en 13 m.) | repos 2 j | prochains : Deportivo (La Liga, 1 j)",
-   "day": "2026-12-19",
-   "kickoff": "2026-12-19T18:00Z",
    "prio": 13
   },
   {
@@ -3561,6 +3547,80 @@
    "day": "2026-12-20",
    "kickoff": "2026-12-20T00:00Z",
    "prio": 9
+  },
+  {
+   "league": "Salvadoran Primera Division",
+   "home": "CD FAS",
+   "away": "Internacional Santa Tecla",
+   "status": "today",
+   "conf": 76,
+   "victoire": "Serré : Nul ou CD FAS",
+   "score_exact": "1-0 (13%) · 0-0 (12%)",
+   "double_chance": "1X 76%",
+   "corner": "N/D",
+   "over": "Under 2.5 61%",
+   "btts": "BTTS NON 52%",
+   "analyse": "2026-12-20 | Buts attendus CD FAS 1.2 - Internacional Santa Tecla 1.1 | 1/N/2 : 43/33/24% | base sur 19 et 19 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (6 confrontations) : CD FAS 3V · 3N · Internacional Santa Tecla 0V (scores : 2-2 x3, 3-1 x2, 2-0)  ||  CD FAS : repos 7 j  ||  Internacional Santa Tecla : repos 7 j",
+   "day": "2026-12-20",
+   "kickoff": "2026-12-20T01:30Z",
+   "prio": 9
+  },
+  {
+   "league": "Super Lig",
+   "home": "Genclerbirligi",
+   "away": "Çorum FK",
+   "status": "today",
+   "conf": 77,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "1-2 (9%) · 2-1 (8%)",
+   "double_chance": "12 77%",
+   "corner": "N/D",
+   "over": "Over 2.5 62%",
+   "btts": "BTTS OUI 63%",
+   "analyse": "2026-12-20 | Buts attendus Genclerbirligi 1.5 - Çorum FK 1.7 | 1/N/2 : 35/23/42% | base sur 12 et 12 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Genclerbirligi : 16e/18 (8 pts en 12 m.) | repos 7 j  ||  Çorum FK : 13e/18 (15 pts en 12 m.) | repos 9 j",
+   "day": "2026-12-20",
+   "kickoff": "2026-12-20T10:30Z",
+   "prio": 9
+  },
+  {
+   "league": "Eredivisie",
+   "home": "NEC Nijmegen",
+   "away": "ADO Den Haag",
+   "status": "today",
+   "conf": 75,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "2-1 (9%) · 1-2 (8%)",
+   "double_chance": "12 75%",
+   "corner": "N/D",
+   "over": "Over 2.5 54%",
+   "btts": "BTTS OUI 58%",
+   "analyse": "2026-12-20 | Buts attendus NEC Nijmegen 1.5 - ADO Den Haag 1.4 | 1/N/2 : 41/25/34% | base sur 13 et 11 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "NEC Nijmegen : 11e/18 (14 pts en 13 m.) | repos 7 j  ||  ADO Den Haag : 16e/18 (9 pts en 11 m.) | repos 7 j",
+   "day": "2026-12-20",
+   "kickoff": "2026-12-20T11:15Z",
+   "prio": 9
+  },
+  {
+   "league": "Serie B",
+   "home": "Empoli",
+   "away": "Sampdoria",
+   "status": "finished",
+   "conf": 75,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "1-2 (9%) · 2-1 (8%)",
+   "double_chance": "12 75%",
+   "corner": "N/D",
+   "over": "Over 2.5 56%",
+   "btts": "BTTS OUI 59%",
+   "analyse": "Resultat 2-0 | 1X2 OK | DC OK | O/U RATE | BTTS RATE | Score RATE | pronostic fige avant match",
+   "contexte": "Face-à-face (2 confrontations) : Empoli 0V · 1N · Sampdoria 1V (scores : 1-1, 0-1) - trop peu pour influer  ||  Empoli : 20e/20 (8 pts en 15 m.) | repos 6 j | prochains : Catanzaro (Serie B, 8 j)  ||  Sampdoria : 10e/20 (22 pts en 15 m.) | repos 7 j | prochains : Hellas Verona (Serie B, 8 j)",
+   "day": "2026-12-19",
+   "kickoff": "2026-12-19T16:15Z",
+   "prio": 9,
+   "live_score": "2-0",
+   "minute": "FT"
   },
   {
    "league": "Super Lig",
@@ -4340,26 +4400,6 @@
    "kickoff": "2026-12-19T15:00Z",
    "prio": 10,
    "live_score": "0-1",
-   "minute": "FT"
-  },
-  {
-   "league": "Scottish Championship",
-   "home": "Livingston",
-   "away": "Dunfermline Athletic",
-   "status": "finished",
-   "conf": 73,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "1-2 (8%) · 2-1 (8%)",
-   "double_chance": "12 73%",
-   "corner": "N/D",
-   "over": "Over 2.5 54%",
-   "btts": "BTTS OUI 58%",
-   "analyse": "Resultat 0-2 | 1X2 OK | DC OK | O/U RATE | BTTS RATE | Score RATE | pronostic fige avant match",
-   "contexte": "⚠️ Peu ou pas de données pour : Livingston (estimation neutre, très incertaine). Face-à-face (6 confrontations) : Livingston 2V · 2N · Dunfermline Athletic 2V (scores : 2-0 x2, 0-0 x2, 0-3)  ||  Livingston : repos 7 j | prochains : Stenhousemuir (Scottish Championship, 7 j), Greenock Morton (Scottish Championship, 14 j)  ||  Dunfermline Athletic : repos 4 j | prochains : Raith Rovers (Scottish Championship, 7 j), Inverness Caledonian Thistle (Scottish Championship, 14 j)",
-   "day": "2026-12-19",
-   "kickoff": "2026-12-19T15:00Z",
-   "prio": 10,
-   "live_score": "0-2",
    "minute": "FT"
   }
  ]
