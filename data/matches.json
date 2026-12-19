@@ -1,40 +1,40 @@
 {
- "date": "2026-12-19 16:18 UTC",
+ "date": "2026-12-19 16:27 UTC",
  "version": "V17",
- "ts": "2026-12-19T16:18:40.447861+00:00",
+ "ts": "2026-12-19T16:27:08.970149+00:00",
  "stats": {
-  "n": 643,
-  "n_avant": 354,
+  "n": 646,
+  "n_avant": 357,
   "dc": 80,
   "over": 57,
-  "btts": 53,
+  "btts": 54,
   "score": 17,
   "1x2": 56,
-  "n_fav": 309,
+  "n_fav": 311,
   "serre": 75,
-  "n_serre": 334,
+  "n_serre": 335,
   "base_dom": 46,
   "n_euro": 30,
   "dc_euro": 67,
-  "n_ctx": 242,
-  "brier_ctx": 0.597,
-  "brier_base": 0.607,
-  "n_h2h": 204,
+  "n_ctx": 243,
+  "brier_ctx": 0.598,
+  "brier_base": 0.608,
+  "n_h2h": 205,
   "brier_h2h": 0.588,
-  "brier_noh2h": 0.601
+  "brier_noh2h": 0.602
  },
  "diag": [
   "Compétitions suivies : 92 dont 16 découvertes automatiquement",
-  "Matchs trouvés aujourd'hui par compétition : fra.coupe_de_france 11, eng.3 9, eng.4 9, eng.2 6, ger.1 5, fra.w.1 5, eng.1 4, esp.2 4, bel.1 4, sco.1 4, sco.2 4, esp.1 3",
+  "Matchs trouvés aujourd'hui par compétition : eng.3 9, eng.4 9, fra.coupe_de_france 8, eng.2 6, fra.w.1 5, eng.1 4, esp.2 4, bel.1 4, sco.1 4, sco.2 4, esp.1 3, ned.1 3",
   "Matchs ignorés car illisibles : 0",
-  "Matchs sans données masqués (remplacés par d'autres) : 50",
+  "Matchs sans données masqués (remplacés par d'autres) : 51",
   "Matchs africains affichés (à venir / live) : 0",
-  "Matchs ajoutés par le filet « tous les matchs ESPN » : 48",
+  "Matchs ajoutés par le filet « tous les matchs ESPN » : 47",
   "Cartes à venir affichées : 40 (jours : 2026-12-19, 2026-12-20, 2026-12-21)",
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:770~e:401938809\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 7 s"
+  "Durée du run : 3 s"
  ],
  "tickets": [
   {
@@ -198,8 +198,8 @@
        "pick": "Over 1.5 buts",
        "code": "O15",
        "p": 91,
-       "ok": null,
-       "score": null
+       "ok": true,
+       "score": "3-2"
       },
       {
        "id": "401884692",
@@ -209,8 +209,8 @@
        "pick": "Over 1.5 buts",
        "code": "O15",
        "p": 90,
-       "ok": null,
-       "score": null
+       "ok": true,
+       "score": "1-1"
       },
       {
        "id": "401901983",
@@ -2580,7 +2580,7 @@
    "kickoff": "2026-12-19T15:00Z",
    "prio": 3,
    "live_score": "1-0",
-   "minute": "61'"
+   "minute": "70'"
   },
   {
    "league": "Premier League",
@@ -2600,7 +2600,7 @@
    "kickoff": "2026-12-19T15:00Z",
    "prio": 3,
    "live_score": "0-0",
-   "minute": "55'"
+   "minute": "64'"
   },
   {
    "league": "Premier League",
@@ -2620,7 +2620,7 @@
    "kickoff": "2026-12-19T15:00Z",
    "prio": 3,
    "live_score": "1-0",
-   "minute": "56'"
+   "minute": "64'"
   },
   {
    "league": "La Liga",
@@ -2640,7 +2640,7 @@
    "kickoff": "2026-12-19T15:15Z",
    "prio": 3,
    "live_score": "0-2",
-   "minute": "HT"
+   "minute": "50'"
   },
   {
    "league": "Bundesliga",
@@ -2659,68 +2659,8 @@
    "day": "2026-12-19",
    "kickoff": "2026-12-19T14:30Z",
    "prio": 3,
-   "live_score": "3-0",
-   "minute": "89'"
-  },
-  {
-   "league": "Bundesliga",
-   "home": "FC Augsburg",
-   "away": "SC Paderborn 07",
-   "status": "live",
-   "conf": 65,
-   "victoire": "Victoire FC Augsburg",
-   "score_exact": "2-1 (8%) · 3-1 (8%)",
-   "double_chance": "12 83%",
-   "corner": "N/D",
-   "over": "Over 2.5 78%",
-   "btts": "BTTS OUI 70%",
-   "analyse": "2026-12-19 | Buts attendus FC Augsburg 2.7 - SC Paderborn 07 1.4 | 1/N/2 : 65/17/18% | base sur 12 et 12 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "FC Augsburg : 11e/18 (15 pts en 12 m.) | repos 7 j  ||  SC Paderborn 07 : 15e/18 (12 pts en 12 m.) | repos 7 j",
-   "day": "2026-12-19",
-   "kickoff": "2026-12-19T14:30Z",
-   "prio": 3,
-   "live_score": "3-2",
-   "minute": "90'+1'"
-  },
-  {
-   "league": "Bundesliga",
-   "home": "Mainz",
-   "away": "FC Cologne",
-   "status": "live",
-   "conf": 71,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "1-2 (8%) · 2-1 (8%)",
-   "double_chance": "12 71%",
-   "corner": "N/D",
-   "over": "Over 2.5 61%",
-   "btts": "BTTS OUI 66%",
-   "analyse": "2026-12-19 | Buts attendus Mainz 1.7 - FC Cologne 1.5 | 1/N/2 : 37/29/34% | base sur 12 et 11 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (6 confrontations) : Mainz 1V · 3N · FC Cologne 2V (scores : 1-1 x2, 5-0, 0-0)  ||  Mainz : 12e/18 (15 pts en 12 m.) | repos 6 j  ||  FC Cologne : 14e/18 (13 pts en 11 m.) | repos 7 j",
-   "day": "2026-12-19",
-   "kickoff": "2026-12-19T14:30Z",
-   "prio": 3,
-   "live_score": "2-2",
-   "minute": "89'"
-  },
-  {
-   "league": "Bundesliga",
-   "home": "SV Elversberg",
-   "away": "Hamburg SV",
-   "status": "live",
-   "conf": 69,
-   "victoire": "Victoire SV Elversberg",
-   "score_exact": "2-1 (9%) · 3-1 (8%)",
-   "double_chance": "1X 85%",
-   "corner": "N/D",
-   "over": "Over 2.5 75%",
-   "btts": "BTTS OUI 66%",
-   "analyse": "2026-12-19 | Buts attendus SV Elversberg 2.7 - Hamburg SV 1.2 | 1/N/2 : 69/16/15% | base sur 12 et 12 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "SV Elversberg : 8e/18 (16 pts en 12 m.) | repos 7 j  ||  Hamburg SV : 10e/18 (16 pts en 12 m.) | repos 8 j",
-   "day": "2026-12-19",
-   "kickoff": "2026-12-19T14:30Z",
-   "prio": 3,
-   "live_score": "1-1",
-   "minute": "89'"
+   "live_score": "4-1",
+   "minute": "90'+7'"
   },
   {
    "league": "Championship",
@@ -2739,8 +2679,8 @@
    "day": "2026-12-19",
    "kickoff": "2026-12-19T15:00Z",
    "prio": 9,
-   "live_score": "1-2",
-   "minute": "58'"
+   "live_score": "2-3",
+   "minute": "67'"
   },
   {
    "league": "Championship",
@@ -2759,8 +2699,8 @@
    "day": "2026-12-19",
    "kickoff": "2026-12-19T15:00Z",
    "prio": 9,
-   "live_score": "0-0",
-   "minute": "60'"
+   "live_score": "0-1",
+   "minute": "68'"
   },
   {
    "league": "Championship",
@@ -2780,7 +2720,7 @@
    "kickoff": "2026-12-19T15:00Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "60'"
+   "minute": "68'"
   },
   {
    "league": "Championship",
@@ -2800,7 +2740,7 @@
    "kickoff": "2026-12-19T15:00Z",
    "prio": 9,
    "live_score": "2-1",
-   "minute": "57'"
+   "minute": "65'"
   },
   {
    "league": "Championship",
@@ -2819,8 +2759,8 @@
    "day": "2026-12-19",
    "kickoff": "2026-12-19T15:00Z",
    "prio": 9,
-   "live_score": "2-1",
-   "minute": "59'"
+   "live_score": "3-2",
+   "minute": "68'"
   },
   {
    "league": "Championship",
@@ -2839,8 +2779,8 @@
    "day": "2026-12-19",
    "kickoff": "2026-12-19T15:00Z",
    "prio": 9,
-   "live_score": "0-0",
-   "minute": "61'"
+   "live_score": "2-0",
+   "minute": "70'"
   },
   {
    "league": "League One",
@@ -2860,7 +2800,7 @@
    "kickoff": "2026-12-19T15:00Z",
    "prio": 9,
    "live_score": "0-1",
-   "minute": "60'"
+   "minute": "69'"
   },
   {
    "league": "League One",
@@ -2880,7 +2820,7 @@
    "kickoff": "2026-12-19T15:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "60'"
+   "minute": "69'"
   },
   {
    "league": "League One",
@@ -2900,7 +2840,7 @@
    "kickoff": "2026-12-19T15:00Z",
    "prio": 9,
    "live_score": "0-1",
-   "minute": "61'"
+   "minute": "70'"
   },
   {
    "league": "League One",
@@ -2920,7 +2860,7 @@
    "kickoff": "2026-12-19T15:00Z",
    "prio": 9,
    "live_score": "0-1",
-   "minute": "61'"
+   "minute": "70'"
   },
   {
    "league": "League One",
@@ -2940,7 +2880,7 @@
    "kickoff": "2026-12-19T15:00Z",
    "prio": 9,
    "live_score": "1-2",
-   "minute": "62'"
+   "minute": "71'"
   },
   {
    "league": "League One",
@@ -2960,7 +2900,7 @@
    "kickoff": "2026-12-19T15:00Z",
    "prio": 9,
    "live_score": "2-1",
-   "minute": "61'"
+   "minute": "69'"
   },
   {
    "league": "League One",
@@ -2980,7 +2920,7 @@
    "kickoff": "2026-12-19T15:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "61'"
+   "minute": "69'"
   },
   {
    "league": "League One",
@@ -3000,7 +2940,7 @@
    "kickoff": "2026-12-19T15:00Z",
    "prio": 9,
    "live_score": "0-1",
-   "minute": "60'"
+   "minute": "69'"
   },
   {
    "league": "League One",
@@ -3019,8 +2959,8 @@
    "day": "2026-12-19",
    "kickoff": "2026-12-19T15:00Z",
    "prio": 9,
-   "live_score": "0-0",
-   "minute": "59'"
+   "live_score": "0-1",
+   "minute": "68'"
   },
   {
    "league": "League Two",
@@ -3039,8 +2979,8 @@
    "day": "2026-12-19",
    "kickoff": "2026-12-19T15:00Z",
    "prio": 9,
-   "live_score": "2-0",
-   "minute": "58'"
+   "live_score": "2-1",
+   "minute": "67'"
   },
   {
    "league": "League Two",
@@ -3060,7 +3000,7 @@
    "kickoff": "2026-12-19T15:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "61'"
+   "minute": "69'"
   },
   {
    "league": "League Two",
@@ -3079,8 +3019,8 @@
    "day": "2026-12-19",
    "kickoff": "2026-12-19T15:00Z",
    "prio": 9,
-   "live_score": "1-0",
-   "minute": "60'"
+   "live_score": "1-1",
+   "minute": "69'"
   },
   {
    "league": "League Two",
@@ -3100,7 +3040,7 @@
    "kickoff": "2026-12-19T15:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "61'"
+   "minute": "70'"
   },
   {
    "league": "League Two",
@@ -3120,7 +3060,7 @@
    "kickoff": "2026-12-19T15:00Z",
    "prio": 9,
    "live_score": "2-1",
-   "minute": "59'"
+   "minute": "68'"
   },
   {
    "league": "League Two",
@@ -3139,8 +3079,8 @@
    "day": "2026-12-19",
    "kickoff": "2026-12-19T15:00Z",
    "prio": 9,
-   "live_score": "0-0",
-   "minute": "60'"
+   "live_score": "1-0",
+   "minute": "69'"
   },
   {
    "league": "League Two",
@@ -3160,7 +3100,7 @@
    "kickoff": "2026-12-19T15:00Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "61'"
+   "minute": "70'"
   },
   {
    "league": "League Two",
@@ -3179,8 +3119,8 @@
    "day": "2026-12-19",
    "kickoff": "2026-12-19T15:00Z",
    "prio": 9,
-   "live_score": "0-0",
-   "minute": "57'"
+   "live_score": "1-0",
+   "minute": "66'"
   },
   {
    "league": "League Two",
@@ -3200,7 +3140,7 @@
    "kickoff": "2026-12-19T15:00Z",
    "prio": 9,
    "live_score": "3-0",
-   "minute": "62'"
+   "minute": "71'"
   },
   {
    "league": "La Liga 2",
@@ -3220,7 +3160,7 @@
    "kickoff": "2026-12-19T15:15Z",
    "prio": 9,
    "live_score": "0-1",
-   "minute": "HT"
+   "minute": "49'"
   },
   {
    "league": "Serie B",
@@ -3240,7 +3180,7 @@
    "kickoff": "2026-12-19T16:15Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "2'"
+   "minute": "10'"
   },
   {
    "league": "Eredivisie",
@@ -3280,7 +3220,7 @@
    "kickoff": "2026-12-19T15:00Z",
    "prio": 9,
    "live_score": "1-1",
-   "minute": "62'"
+   "minute": "70'"
   },
   {
    "league": "Super Lig",
@@ -3300,7 +3240,7 @@
    "kickoff": "2026-12-19T16:00Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "18'"
+   "minute": "27'"
   },
   {
    "league": "Scottish Premiership",
@@ -3320,7 +3260,7 @@
    "kickoff": "2026-12-19T15:00Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "58'"
+   "minute": "66'"
   },
   {
    "league": "Scottish Premiership",
@@ -3340,7 +3280,7 @@
    "kickoff": "2026-12-19T15:00Z",
    "prio": 9,
    "live_score": "2-0",
-   "minute": "58'"
+   "minute": "66'"
   },
   {
    "league": "Scottish Premiership",
@@ -3360,7 +3300,7 @@
    "kickoff": "2026-12-19T15:00Z",
    "prio": 9,
    "live_score": "2-0",
-   "minute": "58'"
+   "minute": "66'"
   },
   {
    "league": "Scottish Premiership",
@@ -3379,8 +3319,8 @@
    "day": "2026-12-19",
    "kickoff": "2026-12-19T15:00Z",
    "prio": 9,
-   "live_score": "2-1",
-   "minute": "61'"
+   "live_score": "2-2",
+   "minute": "69'"
   },
   {
    "league": "Super League (GRE)",
@@ -3400,7 +3340,7 @@
    "kickoff": "2026-12-19T15:00Z",
    "prio": 9,
    "live_score": "2-2",
-   "minute": "60'"
+   "minute": "68'"
   },
   {
    "league": "Dutch Keuken Kampioen Divisie",
@@ -3420,7 +3360,7 @@
    "kickoff": "2026-12-19T15:30Z",
    "prio": 10,
    "live_score": "1-0",
-   "minute": "45'+1'"
+   "minute": "HT"
   },
   {
    "league": "Scottish Championship",
@@ -3440,7 +3380,7 @@
    "kickoff": "2026-12-19T15:00Z",
    "prio": 10,
    "live_score": "0-1",
-   "minute": "62'"
+   "minute": "70'"
   },
   {
    "league": "Scottish Championship",
@@ -3460,7 +3400,7 @@
    "kickoff": "2026-12-19T15:00Z",
    "prio": 10,
    "live_score": "0-2",
-   "minute": "63'"
+   "minute": "71'"
   },
   {
    "league": "Scottish Championship",
@@ -3479,8 +3419,8 @@
    "day": "2026-12-19",
    "kickoff": "2026-12-19T15:00Z",
    "prio": 10,
-   "live_score": "1-0",
-   "minute": "62'"
+   "live_score": "1-1",
+   "minute": "70'"
   },
   {
    "league": "Scottish Championship",
@@ -3500,7 +3440,7 @@
    "kickoff": "2026-12-19T15:00Z",
    "prio": 10,
    "live_score": "1-1",
-   "minute": "59'"
+   "minute": "68'"
   },
   {
    "league": "Serie A",
@@ -4221,6 +4161,66 @@
    "day": "2026-12-20",
    "kickoff": "2026-12-20T14:00Z",
    "prio": 3
+  },
+  {
+   "league": "Bundesliga",
+   "home": "FC Augsburg",
+   "away": "SC Paderborn 07",
+   "status": "finished",
+   "conf": 65,
+   "victoire": "Victoire FC Augsburg",
+   "score_exact": "2-1 (8%) · 3-1 (8%)",
+   "double_chance": "12 83%",
+   "corner": "N/D",
+   "over": "Over 2.5 78%",
+   "btts": "BTTS OUI 70%",
+   "analyse": "Resultat 3-2 | 1X2 OK | DC OK | O/U OK | BTTS OK | Score RATE | pronostic fige avant match",
+   "contexte": "FC Augsburg : 11e/18 (15 pts en 12 m.) | repos 7 j  ||  SC Paderborn 07 : 15e/18 (12 pts en 12 m.) | repos 7 j",
+   "day": "2026-12-19",
+   "kickoff": "2026-12-19T14:30Z",
+   "prio": 3,
+   "live_score": "3-2",
+   "minute": "FT"
+  },
+  {
+   "league": "Bundesliga",
+   "home": "Mainz",
+   "away": "FC Cologne",
+   "status": "finished",
+   "conf": 71,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "1-2 (8%) · 2-1 (8%)",
+   "double_chance": "12 71%",
+   "corner": "N/D",
+   "over": "Over 2.5 61%",
+   "btts": "BTTS OUI 66%",
+   "analyse": "Resultat 2-2 | 1X2 RATE | DC RATE | O/U OK | BTTS OK | Score RATE | pronostic fige avant match",
+   "contexte": "Face-à-face (6 confrontations) : Mainz 1V · 3N · FC Cologne 2V (scores : 1-1 x2, 5-0, 0-0)  ||  Mainz : 12e/18 (15 pts en 12 m.) | repos 6 j  ||  FC Cologne : 14e/18 (13 pts en 11 m.) | repos 7 j",
+   "day": "2026-12-19",
+   "kickoff": "2026-12-19T14:30Z",
+   "prio": 3,
+   "live_score": "2-2",
+   "minute": "FT"
+  },
+  {
+   "league": "Bundesliga",
+   "home": "SV Elversberg",
+   "away": "Hamburg SV",
+   "status": "finished",
+   "conf": 69,
+   "victoire": "Victoire SV Elversberg",
+   "score_exact": "2-1 (9%) · 3-1 (8%)",
+   "double_chance": "1X 85%",
+   "corner": "N/D",
+   "over": "Over 2.5 75%",
+   "btts": "BTTS OUI 66%",
+   "analyse": "Resultat 1-1 | 1X2 RATE | DC OK | O/U RATE | BTTS OK | Score RATE | pronostic fige avant match",
+   "contexte": "SV Elversberg : 8e/18 (16 pts en 12 m.) | repos 7 j  ||  Hamburg SV : 10e/18 (16 pts en 12 m.) | repos 8 j",
+   "day": "2026-12-19",
+   "kickoff": "2026-12-19T14:30Z",
+   "prio": 3,
+   "live_score": "1-1",
+   "minute": "FT"
   },
   {
    "league": "Serie A",
@@ -4960,66 +4960,6 @@
    "kickoff": "2026-12-19T05:00Z",
    "prio": 12,
    "live_score": "0-0",
-   "minute": "FT"
-  },
-  {
-   "league": "J1 League",
-   "home": "Nagoya Grampus",
-   "away": "Sanfrecce Hiroshima",
-   "status": "finished",
-   "conf": 82,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "0-3 (4%) · 3-0 (2%)",
-   "double_chance": "12 82%",
-   "corner": "N/D",
-   "over": "Over 2.5 51%",
-   "btts": "BTTS NON 50%",
-   "analyse": "Resultat 0-4 | 1X2 OK | DC OK | O/U OK | BTTS OK | Score RATE | pronostic fige avant match",
-   "contexte": "Face-à-face (8 confrontations) : Nagoya Grampus 4V · 0N · Sanfrecce Hiroshima 4V (scores : 2-1 x3, 1-3, 3-2)  ||  Nagoya Grampus : repos 6 j  ||  Sanfrecce Hiroshima : repos 6 j",
-   "day": "2026-12-19",
-   "kickoff": "2026-12-19T05:00Z",
-   "prio": 12,
-   "live_score": "0-4",
-   "minute": "FT"
-  },
-  {
-   "league": "J1 League",
-   "home": "JEF United Ichihara-Chiba",
-   "away": "Cerezo Osaka",
-   "status": "finished",
-   "conf": 67,
-   "victoire": "Victoire JEF United Ichihara-Chiba",
-   "score_exact": "2-1 (9%) · 3-1 (8%)",
-   "double_chance": "1X 84%",
-   "corner": "N/D",
-   "over": "Over 2.5 69%",
-   "btts": "BTTS OUI 62%",
-   "analyse": "Resultat 1-0 | 1X2 OK | DC OK | O/U RATE | BTTS RATE | Score RATE | pronostic fige avant match",
-   "contexte": "Face-à-face (1 confrontation) : JEF United Ichihara-Chiba 0V · 1N · Cerezo Osaka 0V (scores : 2-2) - trop peu pour influer  ||  JEF United Ichihara-Chiba : repos 6 j  ||  Cerezo Osaka : repos 7 j",
-   "day": "2026-12-19",
-   "kickoff": "2026-12-19T04:00Z",
-   "prio": 12,
-   "live_score": "1-0",
-   "minute": "FT"
-  },
-  {
-   "league": "J1 League",
-   "home": "Kyoto Sanga",
-   "away": "Fagiano Okayama",
-   "status": "finished",
-   "conf": 80,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "2-1 (10%) · 1-2 (8%)",
-   "double_chance": "12 80%",
-   "corner": "N/D",
-   "over": "Over 2.5 53%",
-   "btts": "BTTS OUI 54%",
-   "analyse": "Resultat 5-1 | 1X2 OK | DC OK | O/U OK | BTTS OK | Score RATE | pronostic fige avant match",
-   "contexte": "Face-à-face (5 confrontations) : Kyoto Sanga 3V · 0N · Fagiano Okayama 2V (scores : 0-2, 5-0, 0-1)  ||  Kyoto Sanga : repos 6 j  ||  Fagiano Okayama : repos 6 j",
-   "day": "2026-12-19",
-   "kickoff": "2026-12-19T04:00Z",
-   "prio": 12,
-   "live_score": "5-1",
    "minute": "FT"
   }
  ]
