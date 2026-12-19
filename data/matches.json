@@ -1,7 +1,7 @@
 {
- "date": "2026-12-19 03:54 UTC",
+ "date": "2026-12-19 04:02 UTC",
  "version": "V17",
- "ts": "2026-12-19T03:54:09.231574+00:00",
+ "ts": "2026-12-19T04:02:36.766874+00:00",
  "stats": {
   "n": 601,
   "n_avant": 312,
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:770~e:401938809\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 7 s"
+  "Durée du run : 4 s"
  ],
  "tickets": [
   {
@@ -2580,7 +2580,27 @@
    "kickoff": "2026-12-19T02:00Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "73'"
+   "minute": "81'"
+  },
+  {
+   "league": "A-League",
+   "home": "Wellington Phoenix",
+   "away": "Auckland FC",
+   "status": "live",
+   "conf": 82,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "1-2 (9%) · 2-1 (7%)",
+   "double_chance": "12 82%",
+   "corner": "N/D",
+   "over": "Over 2.5 58%",
+   "btts": "BTTS OUI 54%",
+   "analyse": "2026-12-19 | Buts attendus Wellington Phoenix 2.2 - Auckland FC 0.9 | 1/N/2 : 48/18/33% | base sur 7 et 7 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (7 confrontations) : Wellington Phoenix 0V · 1N · Auckland FC 6V (scores : 1-2 x2, 0-2, 1-6)  ||  Wellington Phoenix : repos 6 j | prochains : Melbourne Victory (A-League, 10 j), Newcastle Jets (A-League, 14 j)  ||  Auckland FC : repos 7 j | prochains : Melbourne City FC (A-League, 8 j), Adelaide United FC (A-League, 13 j)",
+   "day": "2026-12-19",
+   "kickoff": "2026-12-19T04:00Z",
+   "prio": 12,
+   "live_score": "0-0",
+   "minute": "2'"
   },
   {
    "league": "Mexican Liga BBVA MX Femenil",
@@ -2600,7 +2620,7 @@
    "kickoff": "2026-12-19T02:00Z",
    "prio": 13,
    "live_score": "2-3",
-   "minute": "85'"
+   "minute": "90'+4'"
   },
   {
    "league": "Premier League",
