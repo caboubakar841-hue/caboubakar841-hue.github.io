@@ -1,7 +1,7 @@
 {
- "date": "2026-12-19 11:47 UTC",
+ "date": "2026-12-19 11:55 UTC",
  "version": "V17",
- "ts": "2026-12-19T11:47:37.455133+00:00",
+ "ts": "2026-12-19T11:55:59.540435+00:00",
  "stats": {
   "n": 616,
   "n_avant": 327,
@@ -27,14 +27,14 @@
   "Compétitions suivies : 92 dont 16 découvertes automatiquement",
   "Matchs trouvés aujourd'hui par compétition : fra.coupe_de_france 12, eng.2 11, eng.3 11, eng.4 10, ita.2 7, eng.1 5, esp.2 5, ger.1 5, fra.w.1 5, esp.1 4, ger.2 4, bel.1 4",
   "Matchs ignorés car illisibles : 0",
-  "Matchs sans données masqués (remplacés par d'autres) : 51",
+  "Matchs sans données masqués (remplacés par d'autres) : 10",
   "Matchs africains affichés (à venir / live) : 0",
-  "Matchs ajoutés par le filet « tous les matchs ESPN » : 56",
+  "Matchs ajoutés par le filet « tous les matchs ESPN » : 0",
   "Cartes à venir affichées : 40 (jours : 2026-12-19, 2026-12-20, 2026-12-21)",
-  "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:770~e:401938809\"}",
+  "Filet ESPN - format reçu : {}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 3 s"
+  "Durée du run : 4 s"
  ],
  "tickets": [
   {
@@ -2580,7 +2580,7 @@
    "kickoff": "2026-12-19T10:30Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "57'"
+   "minute": "65'"
   },
   {
    "league": "Premier League",
@@ -3598,7 +3598,7 @@
    "contexte": "Monterrey : repos 12 j  ||  América : repos 20 j",
    "day": "2026-12-19",
    "kickoff": "2026-12-19T02:00Z",
-   "prio": 13,
+   "prio": 9,
    "live_score": "2-4",
    "minute": "FT"
   },
@@ -3778,7 +3778,7 @@
    "contexte": "⚠️ Peu ou pas de données pour : FC Badalona (estimation neutre, très incertaine). FC Badalona  ||  Sevilla : 8e/20 (20 pts en 13 m.) | repos 3 j | prochains : Racing Santander (La Liga, 1 j)",
    "day": "2026-12-18",
    "kickoff": "2026-12-18T19:30Z",
-   "prio": 13,
+   "prio": 9,
    "live_score": "1-1",
    "minute": "FT"
   },
@@ -3978,7 +3978,7 @@
    "contexte": "Deportivo : 14e/20 (14 pts en 13 m.) | repos 2 j | prochains : Real Madrid (La Liga, 2 j)  ||  Athletic Club : 6e/20 (21 pts en 13 m.) | repos 1 j | prochains : Real Betis (La Liga, 3 j)",
    "day": "2026-12-18",
    "kickoff": "2026-12-18T19:00Z",
-   "prio": 13,
+   "prio": 9,
    "live_score": "2-1",
    "minute": "FT"
   },
@@ -4098,7 +4098,7 @@
    "contexte": "⚠️ Peu ou pas de données pour : Caen (estimation neutre, très incertaine). Guingamp : 13e/18 (13 pts en 11 m.) | repos 7 j  ||  Caen : repos 21 j",
    "day": "2026-12-18",
    "kickoff": "2026-12-18T16:00Z",
-   "prio": 13,
+   "prio": 9,
    "live_score": "1-1",
    "minute": "FT"
   }
