@@ -1,10 +1,10 @@
 {
- "date": "2026-12-19 04:02 UTC",
+ "date": "2026-12-19 04:11 UTC",
  "version": "V17",
- "ts": "2026-12-19T04:02:36.766874+00:00",
+ "ts": "2026-12-19T04:11:00.234426+00:00",
  "stats": {
-  "n": 601,
-  "n_avant": 312,
+  "n": 602,
+  "n_avant": 313,
   "dc": 80,
   "over": 56,
   "btts": 54,
@@ -12,7 +12,7 @@
   "1x2": 56,
   "n_fav": 295,
   "serre": 75,
-  "n_serre": 306,
+  "n_serre": 307,
   "base_dom": 47,
   "n_euro": 30,
   "dc_euro": 67,
@@ -29,12 +29,12 @@
   "Matchs ignorés car illisibles : 0",
   "Matchs sans données masqués (remplacés par d'autres) : 51",
   "Matchs africains affichés (à venir / live) : 0",
-  "Matchs ajoutés par le filet « tous les matchs ESPN » : 59",
+  "Matchs ajoutés par le filet « tous les matchs ESPN » : 58",
   "Cartes à venir affichées : 40 (jours : 2026-12-19, 2026-12-20, 2026-12-21)",
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:770~e:401938809\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 4 s"
+  "Durée du run : 7 s"
  ],
  "tickets": [
   {
@@ -2580,7 +2580,47 @@
    "kickoff": "2026-12-19T02:00Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "81'"
+   "minute": "90'"
+  },
+  {
+   "league": "J1 League",
+   "home": "JEF United Ichihara-Chiba",
+   "away": "Cerezo Osaka",
+   "status": "live",
+   "conf": 67,
+   "victoire": "Victoire JEF United Ichihara-Chiba",
+   "score_exact": "2-1 (9%) · 3-1 (8%)",
+   "double_chance": "1X 84%",
+   "corner": "N/D",
+   "over": "Over 2.5 69%",
+   "btts": "BTTS OUI 62%",
+   "analyse": "2026-12-19 | Buts attendus JEF United Ichihara-Chiba 2.5 - Cerezo Osaka 1.1 | 1/N/2 : 67/18/16% | base sur 14 et 14 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (1 confrontation) : JEF United Ichihara-Chiba 0V · 1N · Cerezo Osaka 0V (scores : 2-2) - trop peu pour influer  ||  JEF United Ichihara-Chiba : repos 6 j  ||  Cerezo Osaka : repos 7 j",
+   "day": "2026-12-19",
+   "kickoff": "2026-12-19T04:00Z",
+   "prio": 12,
+   "live_score": "0-0",
+   "minute": "8'"
+  },
+  {
+   "league": "J1 League",
+   "home": "Kyoto Sanga",
+   "away": "Fagiano Okayama",
+   "status": "live",
+   "conf": 80,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "2-1 (10%) · 1-2 (8%)",
+   "double_chance": "12 80%",
+   "corner": "N/D",
+   "over": "Over 2.5 53%",
+   "btts": "BTTS OUI 54%",
+   "analyse": "2026-12-19 | Buts attendus Kyoto Sanga 1.5 - Fagiano Okayama 1.2 | 1/N/2 : 48/20/31% | base sur 13 et 14 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (5 confrontations) : Kyoto Sanga 3V · 0N · Fagiano Okayama 2V (scores : 0-2, 5-0, 0-1)  ||  Kyoto Sanga : repos 6 j  ||  Fagiano Okayama : repos 6 j",
+   "day": "2026-12-19",
+   "kickoff": "2026-12-19T04:00Z",
+   "prio": 12,
+   "live_score": "0-0",
+   "minute": "7'"
   },
   {
    "league": "A-League",
@@ -2599,28 +2639,8 @@
    "day": "2026-12-19",
    "kickoff": "2026-12-19T04:00Z",
    "prio": 12,
-   "live_score": "0-0",
-   "minute": "2'"
-  },
-  {
-   "league": "Mexican Liga BBVA MX Femenil",
-   "home": "Monterrey",
-   "away": "América",
-   "status": "live",
-   "conf": 77,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "2-1 (9%) · 1-2 (7%)",
-   "double_chance": "12 77%",
-   "corner": "N/D",
-   "over": "Over 2.5 64%",
-   "btts": "BTTS OUI 64%",
-   "analyse": "2026-12-19 | Buts attendus Monterrey 1.8 - América 1.4 | 1/N/2 : 47/23/31% | base sur 15 et 13 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Monterrey : repos 12 j  ||  América : repos 20 j",
-   "day": "2026-12-19",
-   "kickoff": "2026-12-19T02:00Z",
-   "prio": 13,
-   "live_score": "2-3",
-   "minute": "90'+4'"
+   "live_score": "0-1",
+   "minute": "10'"
   },
   {
    "league": "Premier League",
@@ -3341,6 +3361,26 @@
    "day": "2026-12-19",
    "kickoff": "2026-12-19T15:00Z",
    "prio": 9
+  },
+  {
+   "league": "Mexican Liga BBVA MX Femenil",
+   "home": "Monterrey",
+   "away": "América",
+   "status": "finished",
+   "conf": 77,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "2-1 (9%) · 1-2 (7%)",
+   "double_chance": "12 77%",
+   "corner": "N/D",
+   "over": "Over 2.5 64%",
+   "btts": "BTTS OUI 64%",
+   "analyse": "Resultat 2-4 | 1X2 OK | DC OK | O/U OK | BTTS OK | Score RATE | pronostic fige avant match",
+   "contexte": "Monterrey : repos 12 j  ||  América : repos 20 j",
+   "day": "2026-12-19",
+   "kickoff": "2026-12-19T02:00Z",
+   "prio": 13,
+   "live_score": "2-4",
+   "minute": "FT"
   },
   {
    "league": "Championship",
@@ -4120,26 +4160,6 @@
    "kickoff": "2026-12-17T20:00Z",
    "prio": 2,
    "live_score": "0-0",
-   "minute": "FT"
-  },
-  {
-   "league": "Conference League",
-   "home": "KAA Gent",
-   "away": "SK Brann",
-   "status": "finished",
-   "conf": 64,
-   "victoire": "Victoire KAA Gent",
-   "score_exact": "3-0 (8%) · 4-0 (4%)",
-   "double_chance": "1X 85%",
-   "corner": "N/D",
-   "over": "Over 2.5 52%",
-   "btts": "BTTS NON 52%",
-   "analyse": "Resultat 2-0 | 1X2 OK | DC OK | O/U RATE | BTTS OK | Score RATE | pronostic fige avant match",
-   "contexte": "⚠️ Coupe d'Europe : forces comparées via des coefficients de championnat estimés (moins fiable). KAA Gent : 4e/18 (20 pts en 11 m.) | repos 4 j | prochains : KVC Westerlo (Pro League, 3 j), Antwerp (Pro League, 10 j)  ||  SK Brann : repos 4 j",
-   "day": "2026-12-17",
-   "kickoff": "2026-12-17T20:00Z",
-   "prio": 2,
-   "live_score": "2-0",
    "minute": "FT"
   }
  ]
