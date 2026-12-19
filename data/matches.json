@@ -1,7 +1,7 @@
 {
- "date": "2026-12-19 23:44 UTC",
+ "date": "2026-12-19 23:53 UTC",
  "version": "V17",
- "ts": "2026-12-19T23:44:51.074941+00:00",
+ "ts": "2026-12-19T23:53:17.005081+00:00",
  "stats": {
   "n": 715,
   "n_avant": 426,
@@ -2579,8 +2579,8 @@
    "day": "2026-12-19",
    "kickoff": "2026-12-19T23:00Z",
    "prio": 13,
-   "live_score": "0-0",
-   "minute": "44'"
+   "live_score": "1-0",
+   "minute": "HT"
   },
   {
    "league": "Argentine Trofeo de Campeones",
