@@ -1,31 +1,31 @@
 {
- "date": "2026-12-19 21:47 UTC",
+ "date": "2026-12-19 21:55 UTC",
  "version": "V17",
- "ts": "2026-12-19T21:47:08.247625+00:00",
+ "ts": "2026-12-19T21:55:29.203838+00:00",
  "stats": {
-  "n": 708,
-  "n_avant": 419,
+  "n": 710,
+  "n_avant": 421,
   "dc": 79,
   "over": 57,
   "btts": 54,
   "score": 17,
   "1x2": 56,
-  "n_fav": 340,
+  "n_fav": 342,
   "serre": 74,
   "n_serre": 368,
   "base_dom": 45,
   "n_euro": 30,
   "dc_euro": 67,
-  "n_ctx": 287,
+  "n_ctx": 289,
   "brier_ctx": 0.6,
   "brier_base": 0.609,
-  "n_h2h": 238,
-  "brier_h2h": 0.593,
-  "brier_noh2h": 0.605
+  "n_h2h": 239,
+  "brier_h2h": 0.591,
+  "brier_noh2h": 0.602
  },
  "diag": [
   "Compétitions suivies : 92 dont 16 découvertes automatiquement",
-  "Matchs trouvés aujourd'hui par compétition : esp.1 1, esp.2 1, ned.1 1, por.1 1, fra.w.1 1, fra.coupe_de_france 1, arg.2 1",
+  "Matchs trouvés aujourd'hui par compétition : esp.1 1, ned.1 1, por.1 1, arg.2 1",
   "Matchs ignorés car illisibles : 0",
   "Matchs sans données masqués (remplacés par d'autres) : 50",
   "Matchs africains affichés (à venir / live) : 0",
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:770~e:401938809\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 4 s"
+  "Durée du run : 6 s"
  ],
  "tickets": [
   {
@@ -2580,27 +2580,7 @@
    "kickoff": "2026-12-19T20:00Z",
    "prio": 3,
    "live_score": "3-0",
-   "minute": "80'"
-  },
-  {
-   "league": "La Liga 2",
-   "home": "Almería",
-   "away": "Real Valladolid",
-   "status": "live",
-   "conf": 60,
-   "victoire": "Victoire Almería",
-   "score_exact": "2-1 (10%) · 3-1 (7%)",
-   "double_chance": "1X 81%",
-   "corner": "N/D",
-   "over": "Over 2.5 64%",
-   "btts": "BTTS OUI 61%",
-   "analyse": "2026-12-19 | Buts attendus Almería 2.2 - Real Valladolid 1.2 | 1/N/2 : 60/20/19% | base sur 15 et 15 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (2 confrontations) : Almería 1V · 0N · Real Valladolid 1V (scores : 1-3, 1-0) - trop peu pour influer  ||  Almería : 2e/22 (36 pts en 15 m.) | repos 8 j | prochains : Granada (La Liga 2, 14 j)  ||  Real Valladolid : 9e/22 (24 pts en 15 m.) | enjeu fort (proche d'une zone cle) | repos 6 j | prochains : Burgos (La Liga 2, 14 j)",
-   "day": "2026-12-19",
-   "kickoff": "2026-12-19T20:00Z",
-   "prio": 9,
-   "live_score": "1-3",
-   "minute": "86'"
+   "minute": "88'"
   },
   {
    "league": "Eredivisie",
@@ -2620,7 +2600,7 @@
    "kickoff": "2026-12-19T20:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "85'"
+   "minute": "90'+4'"
   },
   {
    "league": "Liga Portugal",
@@ -2640,7 +2620,7 @@
    "kickoff": "2026-12-19T20:30Z",
    "prio": 9,
    "live_score": "1-1",
-   "minute": "52'"
+   "minute": "61'"
   },
   {
    "league": "Argentine Nacional B",
@@ -2659,28 +2639,8 @@
    "day": "2026-12-19",
    "kickoff": "2026-12-19T20:30Z",
    "prio": 10,
-   "live_score": "1-1",
-   "minute": "50'"
-  },
-  {
-   "league": "Première Ligue féminine (F)",
-   "home": "OL Lyonnes (F)",
-   "away": "FC Fleury 91 (F)",
-   "status": "live",
-   "conf": 87,
-   "victoire": "Victoire OL Lyonnes (F)",
-   "score_exact": "3-1 (8%) · 4-1 (7%)",
-   "double_chance": "1X 94%",
-   "corner": "N/D",
-   "over": "Over 2.5 90%",
-   "btts": "BTTS OUI 71%",
-   "analyse": "2026-12-19 | Buts attendus OL Lyonnes (F) 3.9 - FC Fleury 91 (F) 1.3 | 1/N/2 : 87/7/6% | base sur 10 et 10 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (8 confrontations) : OL Lyonnes (F) 8V · 0N · FC Fleury 91 (F) 0V (scores : 4-0 x2, 2-1, 3-1)  ||  OL Lyonnes (F) : repos 7 j  ||  FC Fleury 91 (F) : repos 7 j",
-   "day": "2026-12-19",
-   "kickoff": "2026-12-19T20:00Z",
-   "prio": 11,
-   "live_score": "5-0",
-   "minute": "86'"
+   "live_score": "2-1",
+   "minute": "58'"
   },
   {
    "league": "Club Friendly",
@@ -3253,7 +3213,7 @@
    "over": "Under 2.5 71%",
    "btts": "BTTS NON 64%",
    "analyse": "2026-12-20 | Buts attendus Albacete 0.8 - Mallorca 1.0 | 1/N/2 : 30/32/38% | base sur 15 et 15 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Albacete : 14e/22 (18 pts en 15 m.) | repos 4 j  ||  Mallorca : 7e/22 (25 pts en 15 m.) | enjeu fort (proche d'une zone cle) | repos 7 j",
+   "contexte": "Albacete : 14e/22 (18 pts en 15 m.) | repos 4 j  ||  Mallorca : 8e/22 (25 pts en 15 m.) | enjeu fort (proche d'une zone cle) | repos 7 j",
    "day": "2026-12-20",
    "kickoff": "2026-12-20T13:00Z",
    "prio": 9
@@ -3401,6 +3361,46 @@
    "day": "2026-12-20",
    "kickoff": "2026-12-20T15:00Z",
    "prio": 9
+  },
+  {
+   "league": "La Liga 2",
+   "home": "Almería",
+   "away": "Real Valladolid",
+   "status": "finished",
+   "conf": 60,
+   "victoire": "Victoire Almería",
+   "score_exact": "2-1 (10%) · 3-1 (7%)",
+   "double_chance": "1X 81%",
+   "corner": "N/D",
+   "over": "Over 2.5 64%",
+   "btts": "BTTS OUI 61%",
+   "analyse": "Resultat 1-3 | 1X2 RATE | DC RATE | O/U OK | BTTS OK | Score RATE | pronostic fige avant match",
+   "contexte": "Face-à-face (2 confrontations) : Almería 1V · 0N · Real Valladolid 1V (scores : 1-3, 1-0) - trop peu pour influer  ||  Almería : 2e/22 (36 pts en 15 m.) | repos 8 j | prochains : Granada (La Liga 2, 14 j)  ||  Real Valladolid : 9e/22 (24 pts en 15 m.) | enjeu fort (proche d'une zone cle) | repos 6 j | prochains : Burgos (La Liga 2, 14 j)",
+   "day": "2026-12-19",
+   "kickoff": "2026-12-19T20:00Z",
+   "prio": 9,
+   "live_score": "1-3",
+   "minute": "FT"
+  },
+  {
+   "league": "Première Ligue féminine (F)",
+   "home": "OL Lyonnes (F)",
+   "away": "FC Fleury 91 (F)",
+   "status": "finished",
+   "conf": 87,
+   "victoire": "Victoire OL Lyonnes (F)",
+   "score_exact": "3-1 (8%) · 4-1 (7%)",
+   "double_chance": "1X 94%",
+   "corner": "N/D",
+   "over": "Over 2.5 90%",
+   "btts": "BTTS OUI 71%",
+   "analyse": "Resultat 5-0 | 1X2 OK | DC OK | O/U OK | BTTS RATE | Score RATE | pronostic fige avant match",
+   "contexte": "Face-à-face (8 confrontations) : OL Lyonnes (F) 8V · 0N · FC Fleury 91 (F) 0V (scores : 4-0 x2, 2-1, 3-1)  ||  OL Lyonnes (F) : repos 7 j  ||  FC Fleury 91 (F) : repos 7 j",
+   "day": "2026-12-19",
+   "kickoff": "2026-12-19T20:00Z",
+   "prio": 11,
+   "live_score": "5-0",
+   "minute": "FT"
   },
   {
    "league": "Serie A",
@@ -4160,46 +4160,6 @@
    "kickoff": "2026-12-19T15:00Z",
    "prio": 9,
    "live_score": "3-1",
-   "minute": "FT"
-  },
-  {
-   "league": "Championship",
-   "home": "Southampton",
-   "away": "Blackburn Rovers",
-   "status": "finished",
-   "conf": 58,
-   "victoire": "Victoire Southampton",
-   "score_exact": "2-1 (10%) · 3-1 (6%)",
-   "double_chance": "1X 80%",
-   "corner": "N/D",
-   "over": "Over 2.5 57%",
-   "btts": "BTTS OUI 55%",
-   "analyse": "Resultat 3-2 | 1X2 OK | DC OK | O/U OK | BTTS OK | Score RATE | pronostic fige avant match",
-   "contexte": "Face-à-face (4 confrontations) : Southampton 2V · 1N · Blackburn Rovers 1V (scores : 4-0, 0-0, 1-2)  ||  Southampton : 7e/24 (29 pts en 17 m.) | repos 7 j | prochains : Charlton Athletic (Championship, 7 j), West Ham United (Championship, 10 j), Cardiff City (Championship, 13 j)  ||  Blackburn Rovers : 15e/24 (24 pts en 17 m.) | repos 7 j | prochains : Birmingham City (Championship, 7 j), Wrexham (Championship, 10 j), Derby County (Championship, 13 j)",
-   "day": "2026-12-19",
-   "kickoff": "2026-12-19T15:00Z",
-   "prio": 9,
-   "live_score": "3-2",
-   "minute": "FT"
-  },
-  {
-   "league": "Championship",
-   "home": "Wrexham",
-   "away": "Queens Park Rangers",
-   "status": "finished",
-   "conf": 71,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "1-0 (14%) · 0-1 (11%)",
-   "double_chance": "12 71%",
-   "corner": "N/D",
-   "over": "Under 2.5 64%",
-   "btts": "BTTS NON 57%",
-   "analyse": "Resultat 2-1 | 1X2 OK | DC OK | O/U RATE | BTTS RATE | Score RATE | pronostic fige avant match",
-   "contexte": "Face-à-face (2 confrontations) : Wrexham 1V · 0N · Queens Park Rangers 1V (scores : 1-3, 3-2) - trop peu pour influer  ||  Wrexham : 14e/24 (24 pts en 17 m.) | repos 8 j | prochains : Stoke City (Championship, 7 j), Blackburn Rovers (Championship, 10 j), Bolton Wanderers (Championship, 13 j)  ||  Queens Park Rangers : 16e/24 (22 pts en 17 m.) | repos 7 j | prochains : Bristol City (Championship, 7 j), Swansea City (Championship, 10 j), Watford (Championship, 13 j)",
-   "day": "2026-12-19",
-   "kickoff": "2026-12-19T15:00Z",
-   "prio": 9,
-   "live_score": "2-1",
    "minute": "FT"
   }
  ]
