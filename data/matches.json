@@ -1,40 +1,40 @@
 {
- "date": "2026-12-19 14:28 UTC",
+ "date": "2026-12-19 14:36 UTC",
  "version": "V17",
- "ts": "2026-12-19T14:28:12.865233+00:00",
+ "ts": "2026-12-19T14:36:41.652438+00:00",
  "stats": {
-  "n": 628,
-  "n_avant": 339,
+  "n": 630,
+  "n_avant": 341,
   "dc": 80,
   "over": 57,
-  "btts": 54,
+  "btts": 53,
   "score": 17,
   "1x2": 56,
-  "n_fav": 304,
+  "n_fav": 306,
   "serre": 75,
   "n_serre": 324,
   "base_dom": 46,
   "n_euro": 30,
   "dc_euro": 67,
-  "n_ctx": 233,
-  "brier_ctx": 0.601,
-  "brier_base": 0.611,
-  "n_h2h": 199,
-  "brier_h2h": 0.591,
-  "brier_noh2h": 0.604
+  "n_ctx": 235,
+  "brier_ctx": 0.597,
+  "brier_base": 0.607,
+  "n_h2h": 201,
+  "brier_h2h": 0.587,
+  "brier_noh2h": 0.6
  },
  "diag": [
   "Compétitions suivies : 92 dont 16 découvertes automatiquement",
-  "Matchs trouvés aujourd'hui par compétition : fra.coupe_de_france 11, eng.3 10, eng.4 9, ita.2 7, eng.2 6, esp.2 5, ger.1 5, fra.w.1 5, eng.1 4, esp.1 4, bel.1 4, sco.1 4",
+  "Matchs trouvés aujourd'hui par compétition : fra.coupe_de_france 11, eng.3 9, eng.4 9, ita.2 7, eng.2 6, esp.2 5, ger.1 5, fra.w.1 5, eng.1 4, esp.1 4, bel.1 4, sco.1 4",
   "Matchs ignorés car illisibles : 0",
   "Matchs sans données masqués (remplacés par d'autres) : 51",
   "Matchs africains affichés (à venir / live) : 0",
-  "Matchs ajoutés par le filet « tous les matchs ESPN » : 52",
+  "Matchs ajoutés par le filet « tous les matchs ESPN » : 51",
   "Cartes à venir affichées : 40 (jours : 2026-12-19, 2026-12-20, 2026-12-21)",
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:770~e:401938809\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 7 s"
+  "Durée du run : 5 s"
  ],
  "tickets": [
   {
@@ -2580,7 +2580,7 @@
    "kickoff": "2026-12-19T13:00Z",
    "prio": 3,
    "live_score": "2-0",
-   "minute": "67'"
+   "minute": "75'"
   },
   {
    "league": "Serie A",
@@ -2600,27 +2600,87 @@
    "kickoff": "2026-12-19T14:00Z",
    "prio": 3,
    "live_score": "0-0",
-   "minute": "28'"
+   "minute": "36'"
   },
   {
-   "league": "League One",
-   "home": "Barnsley",
-   "away": "Huddersfield Town",
+   "league": "Bundesliga",
+   "home": "Bayer Leverkusen",
+   "away": "Eintracht Frankfurt",
+   "status": "live",
+   "conf": 75,
+   "victoire": "Victoire Bayer Leverkusen",
+   "score_exact": "2-1 (10%) · 3-1 (9%)",
+   "double_chance": "12 88%",
+   "corner": "N/D",
+   "over": "Over 2.5 75%",
+   "btts": "BTTS OUI 62%",
+   "analyse": "2026-12-19 | Buts attendus Bayer Leverkusen 2.7 - Eintracht Frankfurt 1.1 | 1/N/2 : 75/12/13% | base sur 12 et 12 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (8 confrontations) : Bayer Leverkusen 7V · 0N · Eintracht Frankfurt 1V (scores : 3-1 x3, 1-5, 3-0)  ||  Bayer Leverkusen : 1e/18 (28 pts en 12 m.) | repos 6 j  ||  Eintracht Frankfurt : 7e/18 (19 pts en 12 m.) | repos 7 j",
+   "day": "2026-12-19",
+   "kickoff": "2026-12-19T14:30Z",
+   "prio": 3,
+   "live_score": "0-0",
+   "minute": "6'"
+  },
+  {
+   "league": "Bundesliga",
+   "home": "FC Augsburg",
+   "away": "SC Paderborn 07",
+   "status": "live",
+   "conf": 65,
+   "victoire": "Victoire FC Augsburg",
+   "score_exact": "2-1 (8%) · 3-1 (8%)",
+   "double_chance": "12 83%",
+   "corner": "N/D",
+   "over": "Over 2.5 78%",
+   "btts": "BTTS OUI 70%",
+   "analyse": "2026-12-19 | Buts attendus FC Augsburg 2.7 - SC Paderborn 07 1.4 | 1/N/2 : 65/17/18% | base sur 12 et 12 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "FC Augsburg : 11e/18 (15 pts en 12 m.) | repos 7 j  ||  SC Paderborn 07 : 15e/18 (12 pts en 12 m.) | repos 7 j",
+   "day": "2026-12-19",
+   "kickoff": "2026-12-19T14:30Z",
+   "prio": 3,
+   "live_score": "0-0",
+   "minute": "7'"
+  },
+  {
+   "league": "Bundesliga",
+   "home": "Mainz",
+   "away": "FC Cologne",
+   "status": "live",
+   "conf": 71,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "1-2 (8%) · 2-1 (8%)",
+   "double_chance": "12 71%",
+   "corner": "N/D",
+   "over": "Over 2.5 61%",
+   "btts": "BTTS OUI 66%",
+   "analyse": "2026-12-19 | Buts attendus Mainz 1.7 - FC Cologne 1.5 | 1/N/2 : 37/29/34% | base sur 12 et 11 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (6 confrontations) : Mainz 1V · 3N · FC Cologne 2V (scores : 1-1 x2, 5-0, 0-0)  ||  Mainz : 12e/18 (15 pts en 12 m.) | repos 6 j  ||  FC Cologne : 14e/18 (13 pts en 11 m.) | repos 7 j",
+   "day": "2026-12-19",
+   "kickoff": "2026-12-19T14:30Z",
+   "prio": 3,
+   "live_score": "1-0",
+   "minute": "7'"
+  },
+  {
+   "league": "Bundesliga",
+   "home": "SV Elversberg",
+   "away": "Hamburg SV",
    "status": "live",
    "conf": 69,
-   "victoire": "Victoire Huddersfield Town",
-   "score_exact": "0-3 (9%) · 0-4 (5%)",
-   "double_chance": "X2 85%",
+   "victoire": "Victoire SV Elversberg",
+   "score_exact": "2-1 (9%) · 3-1 (8%)",
+   "double_chance": "1X 85%",
    "corner": "N/D",
-   "over": "Over 2.5 56%",
-   "btts": "BTTS NON 53%",
-   "analyse": "2026-12-19 | Buts attendus Barnsley 0.8 - Huddersfield Town 2.1 | 1/N/2 : 15/16/69% | base sur 15 et 14 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (4 confrontations) : Barnsley 1V · 0N · Huddersfield Town 3V (scores : 1-2 x2, 0-2, 3-1)  ||  Barnsley : 24e/24 (5 pts en 15 m.) | repos 4 j | prochains : Mansfield Town (League One, 7 j), Burton Albion (League One, 10 j), Notts County (League One, 13 j)  ||  Huddersfield Town : 3e/24 (28 pts en 14 m.) | repos 7 j | prochains : Blackpool (League One, 7 j), Stockport County (League One, 10 j), Sheffield Wednesday (League One, 13 j)",
+   "over": "Over 2.5 75%",
+   "btts": "BTTS OUI 66%",
+   "analyse": "2026-12-19 | Buts attendus SV Elversberg 2.7 - Hamburg SV 1.2 | 1/N/2 : 69/16/15% | base sur 12 et 12 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "SV Elversberg : 8e/18 (16 pts en 12 m.) | repos 7 j  ||  Hamburg SV : 10e/18 (16 pts en 12 m.) | repos 8 j",
    "day": "2026-12-19",
-   "kickoff": "2026-12-19T12:30Z",
-   "prio": 9,
-   "live_score": "3-3",
-   "minute": "90'+4'"
+   "kickoff": "2026-12-19T14:30Z",
+   "prio": 3,
+   "live_score": "0-0",
+   "minute": "6'"
   },
   {
    "league": "La Liga 2",
@@ -2640,7 +2700,7 @@
    "kickoff": "2026-12-19T13:00Z",
    "prio": 9,
    "live_score": "0-1",
-   "minute": "66'"
+   "minute": "75'"
   },
   {
    "league": "Serie B",
@@ -2660,7 +2720,7 @@
    "kickoff": "2026-12-19T14:00Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "26'"
+   "minute": "35'"
   },
   {
    "league": "Serie B",
@@ -2680,7 +2740,7 @@
    "kickoff": "2026-12-19T14:00Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "26'"
+   "minute": "35'"
   },
   {
    "league": "Serie B",
@@ -2700,7 +2760,7 @@
    "kickoff": "2026-12-19T14:00Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "26'"
+   "minute": "35'"
   },
   {
    "league": "Serie B",
@@ -2720,7 +2780,7 @@
    "kickoff": "2026-12-19T14:00Z",
    "prio": 9,
    "live_score": "2-0",
-   "minute": "26'"
+   "minute": "35'"
   },
   {
    "league": "Serie B",
@@ -2740,7 +2800,7 @@
    "kickoff": "2026-12-19T14:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "25'"
+   "minute": "33'"
   },
   {
    "league": "Super Lig",
@@ -2760,7 +2820,7 @@
    "kickoff": "2026-12-19T13:00Z",
    "prio": 9,
    "live_score": "1-1",
-   "minute": "68'"
+   "minute": "77'"
   },
   {
    "league": "South African Premiership",
@@ -2780,7 +2840,7 @@
    "kickoff": "2026-12-19T13:30Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "HT"
+   "minute": "47'"
   },
   {
    "league": "South African Premiership",
@@ -2800,7 +2860,7 @@
    "kickoff": "2026-12-19T13:30Z",
    "prio": 9,
    "live_score": "0-1",
-   "minute": "HT"
+   "minute": "49'"
   },
   {
    "league": "Indian Football League",
@@ -2820,7 +2880,7 @@
    "kickoff": "2026-12-19T13:00Z",
    "prio": 10,
    "live_score": "2-2",
-   "minute": "69'"
+   "minute": "78'"
   },
   {
    "league": "Women's Super League (F)",
@@ -2840,27 +2900,7 @@
    "kickoff": "2026-12-19T12:45Z",
    "prio": 11,
    "live_score": "0-1",
-   "minute": "85'"
-  },
-  {
-   "league": "Women's Super League (F)",
-   "home": "Brighton & Hove Albion (F)",
-   "away": "Chelsea (F)",
-   "status": "live",
-   "conf": 75,
-   "victoire": "Victoire Chelsea (F)",
-   "score_exact": "0-3 (9%) · 0-4 (5%)",
-   "double_chance": "X2 91%",
-   "corner": "N/D",
-   "over": "Over 2.5 60%",
-   "btts": "BTTS NON 51%",
-   "analyse": "2026-12-19 | Buts attendus Brighton & Hove Albion (F) 0.8 - Chelsea (F) 2.2 | 1/N/2 : 9/17/75% | base sur 12 et 12 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (8 confrontations) : Brighton & Hove Albion (F) 0V · 1N · Chelsea (F) 7V (scores : 2-4 x2, 0-3 x2, 0-2)  ||  Brighton & Hove Albion (F) : repos 6 j  ||  Chelsea (F) : repos 7 j",
-   "day": "2026-12-19",
-   "kickoff": "2026-12-19T12:45Z",
-   "prio": 11,
-   "live_score": "1-2",
-   "minute": "87'"
+   "minute": "90'+4'"
   },
   {
    "league": "Dutch Vrouwen Eredivisie",
@@ -2880,79 +2920,7 @@
    "kickoff": "2026-12-19T13:00Z",
    "prio": 13,
    "live_score": "1-4",
-   "minute": "64'"
-  },
-  {
-   "league": "Bundesliga",
-   "home": "Bayer Leverkusen",
-   "away": "Eintracht Frankfurt",
-   "status": "today",
-   "conf": 75,
-   "victoire": "Victoire Bayer Leverkusen",
-   "score_exact": "2-1 (10%) · 3-1 (9%)",
-   "double_chance": "12 88%",
-   "corner": "N/D",
-   "over": "Over 2.5 75%",
-   "btts": "BTTS OUI 62%",
-   "analyse": "2026-12-19 | Buts attendus Bayer Leverkusen 2.7 - Eintracht Frankfurt 1.1 | 1/N/2 : 75/12/13% | base sur 12 et 12 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (8 confrontations) : Bayer Leverkusen 7V · 0N · Eintracht Frankfurt 1V (scores : 3-1 x3, 1-5, 3-0)  ||  Bayer Leverkusen : 1e/18 (28 pts en 12 m.) | repos 6 j  ||  Eintracht Frankfurt : 7e/18 (19 pts en 12 m.) | repos 7 j",
-   "day": "2026-12-19",
-   "kickoff": "2026-12-19T14:30Z",
-   "prio": 3
-  },
-  {
-   "league": "Bundesliga",
-   "home": "FC Augsburg",
-   "away": "SC Paderborn 07",
-   "status": "today",
-   "conf": 65,
-   "victoire": "Victoire FC Augsburg",
-   "score_exact": "2-1 (8%) · 3-1 (8%)",
-   "double_chance": "12 83%",
-   "corner": "N/D",
-   "over": "Over 2.5 78%",
-   "btts": "BTTS OUI 70%",
-   "analyse": "2026-12-19 | Buts attendus FC Augsburg 2.7 - SC Paderborn 07 1.4 | 1/N/2 : 65/17/18% | base sur 12 et 12 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "FC Augsburg : 11e/18 (15 pts en 12 m.) | repos 7 j  ||  SC Paderborn 07 : 15e/18 (12 pts en 12 m.) | repos 7 j",
-   "day": "2026-12-19",
-   "kickoff": "2026-12-19T14:30Z",
-   "prio": 3
-  },
-  {
-   "league": "Bundesliga",
-   "home": "Mainz",
-   "away": "FC Cologne",
-   "status": "today",
-   "conf": 71,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "1-2 (8%) · 2-1 (8%)",
-   "double_chance": "12 71%",
-   "corner": "N/D",
-   "over": "Over 2.5 61%",
-   "btts": "BTTS OUI 66%",
-   "analyse": "2026-12-19 | Buts attendus Mainz 1.7 - FC Cologne 1.5 | 1/N/2 : 37/29/34% | base sur 12 et 11 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (6 confrontations) : Mainz 1V · 3N · FC Cologne 2V (scores : 1-1 x2, 5-0, 0-0)  ||  Mainz : 12e/18 (15 pts en 12 m.) | repos 6 j  ||  FC Cologne : 14e/18 (13 pts en 11 m.) | repos 7 j",
-   "day": "2026-12-19",
-   "kickoff": "2026-12-19T14:30Z",
-   "prio": 3
-  },
-  {
-   "league": "Bundesliga",
-   "home": "SV Elversberg",
-   "away": "Hamburg SV",
-   "status": "today",
-   "conf": 69,
-   "victoire": "Victoire SV Elversberg",
-   "score_exact": "2-1 (9%) · 3-1 (8%)",
-   "double_chance": "1X 85%",
-   "corner": "N/D",
-   "over": "Over 2.5 75%",
-   "btts": "BTTS OUI 66%",
-   "analyse": "2026-12-19 | Buts attendus SV Elversberg 2.7 - Hamburg SV 1.2 | 1/N/2 : 69/16/15% | base sur 12 et 12 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "SV Elversberg : 8e/18 (16 pts en 12 m.) | repos 7 j  ||  Hamburg SV : 10e/18 (16 pts en 12 m.) | repos 8 j",
-   "day": "2026-12-19",
-   "kickoff": "2026-12-19T14:30Z",
-   "prio": 3
+   "minute": "74'"
   },
   {
    "league": "Premier League",
@@ -3363,7 +3331,7 @@
    "over": "Over 2.5 60%",
    "btts": "BTTS OUI 61%",
    "analyse": "2026-12-19 | Buts attendus Stockport County 1.8 - Milton Keynes Dons 1.3 | 1/N/2 : 49/23/28% | base sur 15 et 15 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Stockport County : 2e/24 (30 pts en 15 m.) | repos 7 j | prochains : Bradford City (League One, 7 j), Huddersfield Town (League One, 10 j), Burton Albion (League One, 14 j)  ||  Milton Keynes Dons : 4e/24 (25 pts en 15 m.) | enjeu fort (proche d'une zone cle) | repos 4 j | prochains : Leyton Orient (League One, 7 j), Plymouth Argyle (League One, 10 j), Reading (League One, 13 j)",
+   "contexte": "Stockport County : 3e/24 (30 pts en 15 m.) | repos 7 j | prochains : Bradford City (League One, 7 j), Huddersfield Town (League One, 10 j), Burton Albion (League One, 14 j)  ||  Milton Keynes Dons : 4e/24 (25 pts en 15 m.) | enjeu fort (proche d'une zone cle) | repos 4 j | prochains : Leyton Orient (League One, 7 j), Plymouth Argyle (League One, 10 j), Reading (League One, 13 j)",
    "day": "2026-12-19",
    "kickoff": "2026-12-19T15:00Z",
    "prio": 9
@@ -3603,6 +3571,98 @@
    "prio": 9
   },
   {
+   "league": "Scottish Premiership",
+   "home": "Hibernian",
+   "away": "St Johnstone",
+   "status": "today",
+   "conf": 76,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "2-1 (9%) · 1-2 (8%)",
+   "double_chance": "12 76%",
+   "corner": "N/D",
+   "over": "Over 2.5 62%",
+   "btts": "BTTS OUI 64%",
+   "analyse": "2026-12-19 | Buts attendus Hibernian 1.5 - St Johnstone 1.7 | 1/N/2 : 38/24/39% | base sur 13 et 13 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (8 confrontations) : Hibernian 4V · 2N · St Johnstone 2V (scores : 1-2 x2, 1-1 x2, 1-0)  ||  Hibernian : 10e/12 (11 pts en 13 m.) | repos 12 j | prochains : Heart of Midlothian (Scottish Premiership, 8 j), St Mirren (Scottish Premiership, 11 j), Falkirk (Scottish Premiership, 14 j)  ||  St Johnstone : 7e/12 (16 pts en 13 m.) | repos 14 j | prochains : Aberdeen (Scottish Premiership, 7 j), Heart of Midlothian (Scottish Premiership, 11 j), Motherwell (Scottish Premiership, 14 j)",
+   "day": "2026-12-19",
+   "kickoff": "2026-12-19T15:00Z",
+   "prio": 9
+  },
+  {
+   "league": "Scottish Premiership",
+   "home": "Motherwell",
+   "away": "Dundee",
+   "status": "today",
+   "conf": 78,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "1-2 (9%) · 2-1 (8%)",
+   "double_chance": "12 78%",
+   "corner": "N/D",
+   "over": "Over 2.5 52%",
+   "btts": "BTTS OUI 54%",
+   "analyse": "2026-12-19 | Buts attendus Motherwell 1.3 - Dundee 1.4 | 1/N/2 : 37/22/41% | base sur 14 et 13 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (8 confrontations) : Motherwell 3V · 1N · Dundee 4V (scores : 2-1 x2, 1-2 x2, 0-1)  ||  Motherwell : 12e/12 (9 pts en 14 m.) | repos 6 j | prochains : Celtic (Scottish Premiership, 7 j), Aberdeen (Scottish Premiership, 11 j), St Johnstone (Scottish Premiership, 14 j)  ||  Dundee : 9e/12 (13 pts en 13 m.) | repos 7 j | prochains : St Mirren (Scottish Premiership, 7 j), Rangers (Scottish Premiership, 11 j), Dundee United (Scottish Premiership, 14 j)",
+   "day": "2026-12-19",
+   "kickoff": "2026-12-19T15:00Z",
+   "prio": 9
+  },
+  {
+   "league": "Scottish Premiership",
+   "home": "St Mirren",
+   "away": "Falkirk",
+   "status": "today",
+   "conf": 58,
+   "victoire": "Victoire Falkirk",
+   "score_exact": "0-1 (12%) · 0-2 (11%)",
+   "double_chance": "12 82%",
+   "corner": "N/D",
+   "over": "Under 2.5 50%",
+   "btts": "BTTS NON 56%",
+   "analyse": "2026-12-19 | Buts attendus St Mirren 0.7 - Falkirk 1.9 | 1/N/2 : 24/18/58% | base sur 14 et 14 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (4 confrontations) : St Mirren 3V · 0N · Falkirk 1V (scores : 2-1 x2, 0-2, 2-0)  ||  St Mirren : 11e/12 (10 pts en 14 m.) | repos 7 j | prochains : Dundee (Scottish Premiership, 7 j), Hibernian (Scottish Premiership, 11 j)  ||  Falkirk : 4e/12 (25 pts en 14 m.) | repos 7 j | prochains : Dundee United (Scottish Premiership, 7 j), Kilmarnock (Scottish Premiership, 11 j), Hibernian (Scottish Premiership, 14 j)",
+   "day": "2026-12-19",
+   "kickoff": "2026-12-19T15:00Z",
+   "prio": 9
+  },
+  {
+   "league": "Super League (GRE)",
+   "home": "Volos NFC",
+   "away": "Levadiakos",
+   "status": "today",
+   "conf": 71,
+   "victoire": "Serré : Nul ou Levadiakos",
+   "score_exact": "0-1 (22%) · 0-0 (17%)",
+   "double_chance": "X2 71%",
+   "corner": "N/D",
+   "over": "Under 2.5 78%",
+   "btts": "BTTS NON 72%",
+   "analyse": "2026-12-19 | Buts attendus Volos NFC 0.8 - Levadiakos 0.7 | 1/N/2 : 29/29/42% | base sur 12 et 12 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (8 confrontations) : Volos NFC 1V · 1N · Levadiakos 6V (scores : 1-2 x2, 1-0, 2-3)  ||  Volos NFC : 14e/14 (3 pts en 12 m.) | repos 6 j  ||  Levadiakos : 12e/14 (8 pts en 12 m.) | repos 7 j",
+   "day": "2026-12-19",
+   "kickoff": "2026-12-19T15:00Z",
+   "prio": 9
+  },
+  {
+   "league": "Women's Super League (F)",
+   "home": "Brighton & Hove Albion (F)",
+   "away": "Chelsea (F)",
+   "status": "finished",
+   "conf": 75,
+   "victoire": "Victoire Chelsea (F)",
+   "score_exact": "0-3 (9%) · 0-4 (5%)",
+   "double_chance": "X2 91%",
+   "corner": "N/D",
+   "over": "Over 2.5 60%",
+   "btts": "BTTS NON 51%",
+   "analyse": "Resultat 1-2 | 1X2 OK | DC OK | O/U OK | BTTS RATE | Score RATE | pronostic fige avant match",
+   "contexte": "Face-à-face (8 confrontations) : Brighton & Hove Albion (F) 0V · 1N · Chelsea (F) 7V (scores : 2-4 x2, 0-3 x2, 0-2)  ||  Brighton & Hove Albion (F) : repos 6 j  ||  Chelsea (F) : repos 7 j",
+   "day": "2026-12-19",
+   "kickoff": "2026-12-19T12:45Z",
+   "prio": 11,
+   "live_score": "1-2",
+   "minute": "FT"
+  },
+  {
    "league": "Premier League",
    "home": "Brentford",
    "away": "Newcastle United",
@@ -3720,6 +3780,26 @@
    "kickoff": "2026-12-19T12:30Z",
    "prio": 9,
    "live_score": "3-2",
+   "minute": "FT"
+  },
+  {
+   "league": "League One",
+   "home": "Barnsley",
+   "away": "Huddersfield Town",
+   "status": "finished",
+   "conf": 69,
+   "victoire": "Victoire Huddersfield Town",
+   "score_exact": "0-3 (9%) · 0-4 (5%)",
+   "double_chance": "X2 85%",
+   "corner": "N/D",
+   "over": "Over 2.5 56%",
+   "btts": "BTTS NON 53%",
+   "analyse": "Resultat 3-4 | 1X2 OK | DC OK | O/U OK | BTTS RATE | Score RATE | pronostic fige avant match",
+   "contexte": "Face-à-face (4 confrontations) : Barnsley 1V · 0N · Huddersfield Town 3V (scores : 1-2 x2, 0-2, 3-1)  ||  Barnsley : 24e/24 (5 pts en 15 m.) | repos 4 j | prochains : Mansfield Town (League One, 7 j), Burton Albion (League One, 10 j), Notts County (League One, 13 j)  ||  Huddersfield Town : 3e/24 (28 pts en 14 m.) | repos 7 j | prochains : Blackpool (League One, 7 j), Stockport County (League One, 10 j), Sheffield Wednesday (League One, 13 j)",
+   "day": "2026-12-19",
+   "kickoff": "2026-12-19T12:30Z",
+   "prio": 9,
+   "live_score": "3-4",
    "minute": "FT"
   },
   {
@@ -4360,46 +4440,6 @@
    "kickoff": "2026-12-18T19:00Z",
    "prio": 10,
    "live_score": "0-3",
-   "minute": "FT"
-  },
-  {
-   "league": "Dutch Keuken Kampioen Divisie",
-   "home": "FC Dordrecht",
-   "away": "FC Den Bosch",
-   "status": "finished",
-   "conf": 76,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "2-1 (10%) · 1-2 (6%)",
-   "double_chance": "12 76%",
-   "corner": "N/D",
-   "over": "Over 2.5 59%",
-   "btts": "BTTS OUI 61%",
-   "analyse": "Resultat 2-2 | 1X2 RATE | DC RATE | O/U OK | BTTS OK | Score RATE | pronostic fige avant match",
-   "contexte": "Face-à-face (8 confrontations) : FC Dordrecht 5V · 2N · FC Den Bosch 1V (scores : 3-2 x2, 1-3, 5-1)  ||  FC Dordrecht : repos 7 j  ||  FC Den Bosch : repos 7 j",
-   "day": "2026-12-18",
-   "kickoff": "2026-12-18T19:00Z",
-   "prio": 10,
-   "live_score": "2-2",
-   "minute": "FT"
-  },
-  {
-   "league": "Dutch Keuken Kampioen Divisie",
-   "home": "FC Volendam",
-   "away": "FC Emmen",
-   "status": "finished",
-   "conf": 64,
-   "victoire": "Victoire FC Volendam",
-   "score_exact": "2-1 (8%) · 3-1 (7%)",
-   "double_chance": "12 86%",
-   "corner": "N/D",
-   "over": "Over 2.5 77%",
-   "btts": "BTTS OUI 68%",
-   "analyse": "Resultat 1-1 | 1X2 RATE | DC RATE | O/U RATE | BTTS OK | Score RATE | pronostic fige avant match",
-   "contexte": "Face-à-face (3 confrontations) : FC Volendam 1V · 0N · FC Emmen 2V (scores : 0-1, 2-1, 3-5)  ||  FC Volendam : repos 4 j  ||  FC Emmen : repos 4 j",
-   "day": "2026-12-18",
-   "kickoff": "2026-12-18T19:00Z",
-   "prio": 10,
-   "live_score": "1-1",
    "minute": "FT"
   }
  ]
