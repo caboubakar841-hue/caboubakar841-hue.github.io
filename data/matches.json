@@ -1,31 +1,31 @@
 {
- "date": "2026-12-19 19:49 UTC",
+ "date": "2026-12-19 19:57 UTC",
  "version": "V17",
- "ts": "2026-12-19T19:49:19.752893+00:00",
+ "ts": "2026-12-19T19:57:36.989600+00:00",
  "stats": {
-  "n": 700,
-  "n_avant": 411,
+  "n": 701,
+  "n_avant": 412,
   "dc": 79,
   "over": 57,
   "btts": 54,
   "score": 17,
   "1x2": 57,
-  "n_fav": 336,
+  "n_fav": 337,
   "serre": 74,
   "n_serre": 364,
-  "base_dom": 45,
+  "base_dom": 46,
   "n_euro": 30,
   "dc_euro": 67,
-  "n_ctx": 282,
-  "brier_ctx": 0.597,
-  "brier_base": 0.606,
-  "n_h2h": 233,
-  "brier_h2h": 0.589,
-  "brier_noh2h": 0.6
+  "n_ctx": 283,
+  "brier_ctx": 0.595,
+  "brier_base": 0.604,
+  "n_h2h": 234,
+  "brier_h2h": 0.587,
+  "brier_noh2h": 0.598
  },
  "diag": [
   "Compétitions suivies : 92 dont 16 découvertes automatiquement",
-  "Matchs trouvés aujourd'hui par compétition : por.1 2, bel.1 2, esp.1 1, esp.2 1, ita.1 1, ita.2 1, ger.2 1, ned.1 1, gre.1 1, fra.w.1 1, fra.coupe_de_france 1, ned.2 1",
+  "Matchs trouvés aujourd'hui par compétition : por.1 2, bel.1 2, esp.1 1, esp.2 1, ita.1 1, ita.2 1, ger.2 1, ned.1 1, fra.w.1 1, fra.coupe_de_france 1, ned.2 1, arg.2 1",
   "Matchs ignorés car illisibles : 0",
   "Matchs sans données masqués (remplacés par d'autres) : 51",
   "Matchs africains affichés (à venir / live) : 0",
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:770~e:401938809\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 3 s"
+  "Durée du run : 6 s"
  ],
  "tickets": [
   {
@@ -2580,7 +2580,7 @@
    "kickoff": "2026-12-19T19:45Z",
    "prio": 3,
    "live_score": "0-0",
-   "minute": "4'"
+   "minute": "12'"
   },
   {
    "league": "Serie B",
@@ -2600,7 +2600,7 @@
    "kickoff": "2026-12-19T18:30Z",
    "prio": 9,
    "live_score": "0-2",
-   "minute": "57'"
+   "minute": "65'"
   },
   {
    "league": "2. Bundesliga",
@@ -2620,7 +2620,7 @@
    "kickoff": "2026-12-19T19:30Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "19'"
+   "minute": "27'"
   },
   {
    "league": "Liga Portugal",
@@ -2640,7 +2640,7 @@
    "kickoff": "2026-12-19T18:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "83'"
+   "minute": "90'+1'"
   },
   {
    "league": "Pro League",
@@ -2660,7 +2660,7 @@
    "kickoff": "2026-12-19T19:45Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "4'"
+   "minute": "13'"
   },
   {
    "league": "Pro League",
@@ -2680,27 +2680,7 @@
    "kickoff": "2026-12-19T19:45Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "4'"
-  },
-  {
-   "league": "Super League (GRE)",
-   "home": "Kifisia",
-   "away": "Atromitos",
-   "status": "live",
-   "conf": 63,
-   "victoire": "Victoire Kifisia",
-   "score_exact": "2-1 (9%) · 3-1 (7%)",
-   "double_chance": "12 84%",
-   "corner": "N/D",
-   "over": "Over 2.5 68%",
-   "btts": "BTTS OUI 60%",
-   "analyse": "2026-12-19 | Buts attendus Kifisia 2.4 - Atromitos 1.1 | 1/N/2 : 63/16/21% | base sur 13 et 12 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (8 confrontations) : Kifisia 4V · 1N · Atromitos 3V (scores : 2-1 x4, 0-3 x2, 0-1)  ||  Kifisia : 8e/14 (18 pts en 13 m.) | repos 5 j  ||  Atromitos : 13e/14 (7 pts en 12 m.) | repos 3 j",
-   "day": "2026-12-19",
-   "kickoff": "2026-12-19T18:00Z",
-   "prio": 9,
-   "live_score": "2-1",
-   "minute": "87'"
+   "minute": "13'"
   },
   {
    "league": "Dutch Keuken Kampioen Divisie",
@@ -2740,7 +2720,7 @@
    "kickoff": "2026-12-19T18:00Z",
    "prio": 13,
    "live_score": "0-1",
-   "minute": "90'"
+   "minute": "90'+9'"
   },
   {
    "league": "CAF Confederation Cup",
@@ -3481,6 +3461,26 @@
    "day": "2026-12-20",
    "kickoff": "2026-12-20T13:00Z",
    "prio": 9
+  },
+  {
+   "league": "Super League (GRE)",
+   "home": "Kifisia",
+   "away": "Atromitos",
+   "status": "finished",
+   "conf": 63,
+   "victoire": "Victoire Kifisia",
+   "score_exact": "2-1 (9%) · 3-1 (7%)",
+   "double_chance": "12 84%",
+   "corner": "N/D",
+   "over": "Over 2.5 68%",
+   "btts": "BTTS OUI 60%",
+   "analyse": "Resultat 2-1 | 1X2 OK | DC OK | O/U OK | BTTS OK | Score OK | pronostic fige avant match",
+   "contexte": "Face-à-face (8 confrontations) : Kifisia 4V · 1N · Atromitos 3V (scores : 2-1 x4, 0-3 x2, 0-1)  ||  Kifisia : 8e/14 (18 pts en 13 m.) | repos 5 j  ||  Atromitos : 13e/14 (7 pts en 12 m.) | repos 3 j",
+   "day": "2026-12-19",
+   "kickoff": "2026-12-19T18:00Z",
+   "prio": 9,
+   "live_score": "2-1",
+   "minute": "FT"
   },
   {
    "league": "Eredivisie",
@@ -4260,26 +4260,6 @@
    "kickoff": "2026-12-19T15:00Z",
    "prio": 9,
    "live_score": "3-1",
-   "minute": "FT"
-  },
-  {
-   "league": "League Two",
-   "home": "Gillingham",
-   "away": "Cheltenham Town",
-   "status": "finished",
-   "conf": 50,
-   "victoire": "Victoire Gillingham",
-   "score_exact": "2-1 (8%) · 3-1 (6%)",
-   "double_chance": "1X 79%",
-   "corner": "N/D",
-   "over": "Over 2.5 68%",
-   "btts": "BTTS OUI 69%",
-   "analyse": "Resultat 1-0 | 1X2 OK | DC OK | O/U RATE | BTTS RATE | Score RATE | pronostic fige avant match",
-   "contexte": "Face-à-face (4 confrontations) : Gillingham 0V · 3N · Cheltenham Town 1V (scores : 1-1 x2, 2-2, 1-2)  ||  Gillingham : 8e/24 (24 pts en 15 m.) | enjeu fort (proche d'une zone cle) | repos 7 j | prochains : Crawley Town (League Two, 7 j), Barnet (League Two, 10 j), Exeter City (League Two, 14 j)  ||  Cheltenham Town : 15e/24 (20 pts en 15 m.) | repos 7 j | prochains : Port Vale (League Two, 7 j), Northampton Town (League Two, 10 j), Walsall (League Two, 13 j)",
-   "day": "2026-12-19",
-   "kickoff": "2026-12-19T15:00Z",
-   "prio": 9,
-   "live_score": "1-0",
    "minute": "FT"
   }
  ]
