@@ -1,10 +1,10 @@
 {
- "date": "2026-12-19 15:44 UTC",
+ "date": "2026-12-19 15:53 UTC",
  "version": "V17",
- "ts": "2026-12-19T15:44:53.503970+00:00",
+ "ts": "2026-12-19T15:53:19.308330+00:00",
  "stats": {
-  "n": 637,
-  "n_avant": 348,
+  "n": 638,
+  "n_avant": 349,
   "dc": 80,
   "over": 57,
   "btts": 53,
@@ -12,11 +12,11 @@
   "1x2": 56,
   "n_fav": 309,
   "serre": 75,
-  "n_serre": 328,
+  "n_serre": 329,
   "base_dom": 46,
   "n_euro": 30,
   "dc_euro": 67,
-  "n_ctx": 237,
+  "n_ctx": 238,
   "brier_ctx": 0.598,
   "brier_base": 0.608,
   "n_h2h": 203,
@@ -25,7 +25,7 @@
  },
  "diag": [
   "Compétitions suivies : 92 dont 16 découvertes automatiquement",
-  "Matchs trouvés aujourd'hui par compétition : fra.coupe_de_france 11, eng.3 9, eng.4 9, ita.2 7, eng.2 6, ger.1 5, fra.w.1 5, eng.1 4, esp.2 4, bel.1 4, sco.1 4, sco.2 4",
+  "Matchs trouvés aujourd'hui par compétition : fra.coupe_de_france 11, eng.3 9, eng.4 9, eng.2 6, ita.2 6, ger.1 5, fra.w.1 5, eng.1 4, esp.2 4, bel.1 4, sco.1 4, sco.2 4",
   "Matchs ignorés car illisibles : 0",
   "Matchs sans données masqués (remplacés par d'autres) : 51",
   "Matchs africains affichés (à venir / live) : 0",
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:770~e:401938809\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 4 s"
+  "Durée du run : 3 s"
  ],
  "tickets": [
   {
@@ -2579,8 +2579,8 @@
    "day": "2026-12-19",
    "kickoff": "2026-12-19T15:00Z",
    "prio": 3,
-   "live_score": "0-0",
-   "minute": "45'"
+   "live_score": "1-0",
+   "minute": "HT"
   },
   {
    "league": "Premier League",
@@ -2600,7 +2600,7 @@
    "kickoff": "2026-12-19T15:00Z",
    "prio": 3,
    "live_score": "0-0",
-   "minute": "45'"
+   "minute": "HT"
   },
   {
    "league": "Premier League",
@@ -2620,7 +2620,7 @@
    "kickoff": "2026-12-19T15:00Z",
    "prio": 3,
    "live_score": "1-0",
-   "minute": "43'"
+   "minute": "HT"
   },
   {
    "league": "La Liga",
@@ -2640,7 +2640,7 @@
    "kickoff": "2026-12-19T15:15Z",
    "prio": 3,
    "live_score": "0-1",
-   "minute": "27'"
+   "minute": "35'"
   },
   {
    "league": "Serie A",
@@ -2659,8 +2659,8 @@
    "day": "2026-12-19",
    "kickoff": "2026-12-19T14:00Z",
    "prio": 3,
-   "live_score": "1-1",
-   "minute": "87'"
+   "live_score": "3-1",
+   "minute": "90'+5'"
   },
   {
    "league": "Bundesliga",
@@ -2680,7 +2680,7 @@
    "kickoff": "2026-12-19T14:30Z",
    "prio": 3,
    "live_score": "1-0",
-   "minute": "56'"
+   "minute": "64'"
   },
   {
    "league": "Bundesliga",
@@ -2699,8 +2699,8 @@
    "day": "2026-12-19",
    "kickoff": "2026-12-19T14:30Z",
    "prio": 3,
-   "live_score": "0-1",
-   "minute": "57'"
+   "live_score": "1-1",
+   "minute": "65'"
   },
   {
    "league": "Bundesliga",
@@ -2720,7 +2720,7 @@
    "kickoff": "2026-12-19T14:30Z",
    "prio": 3,
    "live_score": "2-1",
-   "minute": "56'"
+   "minute": "64'"
   },
   {
    "league": "Bundesliga",
@@ -2740,7 +2740,7 @@
    "kickoff": "2026-12-19T14:30Z",
    "prio": 3,
    "live_score": "1-1",
-   "minute": "55'"
+   "minute": "64'"
   },
   {
    "league": "Championship",
@@ -2760,7 +2760,7 @@
    "kickoff": "2026-12-19T15:00Z",
    "prio": 9,
    "live_score": "0-2",
-   "minute": "45'"
+   "minute": "HT"
   },
   {
    "league": "Championship",
@@ -2780,7 +2780,7 @@
    "kickoff": "2026-12-19T15:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "45'"
+   "minute": "HT"
   },
   {
    "league": "Championship",
@@ -2800,7 +2800,7 @@
    "kickoff": "2026-12-19T15:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "45'"
+   "minute": "HT"
   },
   {
    "league": "Championship",
@@ -2820,7 +2820,7 @@
    "kickoff": "2026-12-19T15:00Z",
    "prio": 9,
    "live_score": "1-1",
-   "minute": "44'"
+   "minute": "HT"
   },
   {
    "league": "Championship",
@@ -2840,7 +2840,7 @@
    "kickoff": "2026-12-19T15:00Z",
    "prio": 9,
    "live_score": "1-1",
-   "minute": "44'"
+   "minute": "HT"
   },
   {
    "league": "Championship",
@@ -2860,7 +2860,7 @@
    "kickoff": "2026-12-19T15:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "45'"
+   "minute": "HT"
   },
   {
    "league": "League One",
@@ -2880,7 +2880,7 @@
    "kickoff": "2026-12-19T15:00Z",
    "prio": 9,
    "live_score": "0-1",
-   "minute": "45'"
+   "minute": "HT"
   },
   {
    "league": "League One",
@@ -2900,7 +2900,7 @@
    "kickoff": "2026-12-19T15:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "43'"
+   "minute": "HT"
   },
   {
    "league": "League One",
@@ -2920,7 +2920,7 @@
    "kickoff": "2026-12-19T15:00Z",
    "prio": 9,
    "live_score": "0-1",
-   "minute": "45'"
+   "minute": "HT"
   },
   {
    "league": "League One",
@@ -2940,7 +2940,7 @@
    "kickoff": "2026-12-19T15:00Z",
    "prio": 9,
    "live_score": "0-1",
-   "minute": "44'"
+   "minute": "HT"
   },
   {
    "league": "League One",
@@ -2960,7 +2960,7 @@
    "kickoff": "2026-12-19T15:00Z",
    "prio": 9,
    "live_score": "1-2",
-   "minute": "45'"
+   "minute": "HT"
   },
   {
    "league": "League One",
@@ -2980,7 +2980,7 @@
    "kickoff": "2026-12-19T15:00Z",
    "prio": 9,
    "live_score": "1-1",
-   "minute": "44'"
+   "minute": "HT"
   },
   {
    "league": "League One",
@@ -3000,7 +3000,7 @@
    "kickoff": "2026-12-19T15:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "44'"
+   "minute": "HT"
   },
   {
    "league": "League One",
@@ -3020,7 +3020,7 @@
    "kickoff": "2026-12-19T15:00Z",
    "prio": 9,
    "live_score": "0-1",
-   "minute": "45'"
+   "minute": "HT"
   },
   {
    "league": "League One",
@@ -3040,7 +3040,7 @@
    "kickoff": "2026-12-19T15:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "42'"
+   "minute": "HT"
   },
   {
    "league": "League Two",
@@ -3059,8 +3059,8 @@
    "day": "2026-12-19",
    "kickoff": "2026-12-19T15:00Z",
    "prio": 9,
-   "live_score": "1-0",
-   "minute": "45'"
+   "live_score": "2-0",
+   "minute": "HT"
   },
   {
    "league": "League Two",
@@ -3080,7 +3080,7 @@
    "kickoff": "2026-12-19T15:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "45'"
+   "minute": "HT"
   },
   {
    "league": "League Two",
@@ -3100,7 +3100,7 @@
    "kickoff": "2026-12-19T15:00Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "45'"
+   "minute": "HT"
   },
   {
    "league": "League Two",
@@ -3120,7 +3120,7 @@
    "kickoff": "2026-12-19T15:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "44'"
+   "minute": "HT"
   },
   {
    "league": "League Two",
@@ -3140,7 +3140,7 @@
    "kickoff": "2026-12-19T15:00Z",
    "prio": 9,
    "live_score": "2-0",
-   "minute": "44'"
+   "minute": "HT"
   },
   {
    "league": "League Two",
@@ -3160,7 +3160,7 @@
    "kickoff": "2026-12-19T15:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "44'"
+   "minute": "HT"
   },
   {
    "league": "League Two",
@@ -3180,7 +3180,7 @@
    "kickoff": "2026-12-19T15:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "44'"
+   "minute": "HT"
   },
   {
    "league": "League Two",
@@ -3200,7 +3200,7 @@
    "kickoff": "2026-12-19T15:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "45'"
+   "minute": "HT"
   },
   {
    "league": "League Two",
@@ -3220,7 +3220,7 @@
    "kickoff": "2026-12-19T15:00Z",
    "prio": 9,
    "live_score": "2-0",
-   "minute": "45'"
+   "minute": "HT"
   },
   {
    "league": "La Liga 2",
@@ -3240,7 +3240,7 @@
    "kickoff": "2026-12-19T15:15Z",
    "prio": 9,
    "live_score": "0-1",
-   "minute": "29'"
+   "minute": "38'"
   },
   {
    "league": "Serie B",
@@ -3260,7 +3260,7 @@
    "kickoff": "2026-12-19T14:00Z",
    "prio": 9,
    "live_score": "4-1",
-   "minute": "82'"
+   "minute": "90'"
   },
   {
    "league": "Serie B",
@@ -3280,7 +3280,7 @@
    "kickoff": "2026-12-19T14:00Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "78'"
+   "minute": "87'"
   },
   {
    "league": "Serie B",
@@ -3300,27 +3300,7 @@
    "kickoff": "2026-12-19T14:00Z",
    "prio": 9,
    "live_score": "1-1",
-   "minute": "82'"
-  },
-  {
-   "league": "Serie B",
-   "home": "Padova",
-   "away": "Cesena",
-   "status": "live",
-   "conf": 72,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "0-1 (11%) · 1-0 (11%)",
-   "double_chance": "12 72%",
-   "corner": "N/D",
-   "over": "Under 2.5 57%",
-   "btts": "BTTS NON 52%",
-   "analyse": "2026-12-19 | Buts attendus Padova 1.2 - Cesena 1.2 | 1/N/2 : 36/28/36% | base sur 15 et 15 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (2 confrontations) : Padova 1V · 1N · Cesena 0V (scores : 1-1, 4-3) - trop peu pour influer  ||  Padova : 18e/20 (13 pts en 15 m.) | enjeu fort (proche d'une zone cle) | repos 7 j | prochains : Mantova (Serie B, 8 j)  ||  Cesena : 15e/20 (18 pts en 15 m.) | repos 7 j | prochains : Pisa (Serie B, 8 j)",
-   "day": "2026-12-19",
-   "kickoff": "2026-12-19T14:00Z",
-   "prio": 9,
-   "live_score": "2-0",
-   "minute": "86'"
+   "minute": "90'"
   },
   {
    "league": "Serie B",
@@ -3340,7 +3320,7 @@
    "kickoff": "2026-12-19T14:00Z",
    "prio": 9,
    "live_score": "0-1",
-   "minute": "85'"
+   "minute": "90'+4'"
   },
   {
    "league": "Eredivisie",
@@ -3360,7 +3340,7 @@
    "kickoff": "2026-12-19T15:30Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "14'"
+   "minute": "23'"
   },
   {
    "league": "Pro League",
@@ -3380,7 +3360,7 @@
    "kickoff": "2026-12-19T15:00Z",
    "prio": 9,
    "live_score": "0-1",
-   "minute": "45'"
+   "minute": "HT"
   },
   {
    "league": "Scottish Premiership",
@@ -3400,7 +3380,7 @@
    "kickoff": "2026-12-19T15:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "43'"
+   "minute": "HT"
   },
   {
    "league": "Scottish Premiership",
@@ -3420,7 +3400,7 @@
    "kickoff": "2026-12-19T15:00Z",
    "prio": 9,
    "live_score": "2-0",
-   "minute": "42'"
+   "minute": "HT"
   },
   {
    "league": "Scottish Premiership",
@@ -3440,7 +3420,7 @@
    "kickoff": "2026-12-19T15:00Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "43'"
+   "minute": "HT"
   },
   {
    "league": "Scottish Premiership",
@@ -3460,7 +3440,7 @@
    "kickoff": "2026-12-19T15:00Z",
    "prio": 9,
    "live_score": "2-0",
-   "minute": "45'"
+   "minute": "HT"
   },
   {
    "league": "Super League (GRE)",
@@ -3480,7 +3460,7 @@
    "kickoff": "2026-12-19T15:00Z",
    "prio": 9,
    "live_score": "2-2",
-   "minute": "44'"
+   "minute": "HT"
   },
   {
    "league": "Dutch Keuken Kampioen Divisie",
@@ -3500,7 +3480,7 @@
    "kickoff": "2026-12-19T15:30Z",
    "prio": 10,
    "live_score": "1-0",
-   "minute": "12'"
+   "minute": "21'"
   },
   {
    "league": "Scottish Championship",
@@ -3520,7 +3500,7 @@
    "kickoff": "2026-12-19T15:00Z",
    "prio": 10,
    "live_score": "0-0",
-   "minute": "44'"
+   "minute": "HT"
   },
   {
    "league": "Scottish Championship",
@@ -3540,7 +3520,7 @@
    "kickoff": "2026-12-19T15:00Z",
    "prio": 10,
    "live_score": "0-2",
-   "minute": "45'+1'"
+   "minute": "HT"
   },
   {
    "league": "Scottish Championship",
@@ -3560,7 +3540,7 @@
    "kickoff": "2026-12-19T15:00Z",
    "prio": 10,
    "live_score": "1-0",
-   "minute": "45'"
+   "minute": "HT"
   },
   {
    "league": "Scottish Championship",
@@ -3580,7 +3560,7 @@
    "kickoff": "2026-12-19T15:00Z",
    "prio": 10,
    "live_score": "1-1",
-   "minute": "43'"
+   "minute": "HT"
   },
   {
    "league": "Serie A",
@@ -4301,6 +4281,26 @@
    "day": "2026-12-20",
    "kickoff": "2026-12-20T13:00Z",
    "prio": 3
+  },
+  {
+   "league": "Serie B",
+   "home": "Padova",
+   "away": "Cesena",
+   "status": "finished",
+   "conf": 72,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "0-1 (11%) · 1-0 (11%)",
+   "double_chance": "12 72%",
+   "corner": "N/D",
+   "over": "Under 2.5 57%",
+   "btts": "BTTS NON 52%",
+   "analyse": "Resultat 2-0 | 1X2 OK | DC OK | O/U OK | BTTS OK | Score RATE | pronostic fige avant match",
+   "contexte": "Face-à-face (2 confrontations) : Padova 1V · 1N · Cesena 0V (scores : 1-1, 4-3) - trop peu pour influer  ||  Padova : 18e/20 (13 pts en 15 m.) | enjeu fort (proche d'une zone cle) | repos 7 j | prochains : Mantova (Serie B, 8 j)  ||  Cesena : 15e/20 (18 pts en 15 m.) | repos 7 j | prochains : Pisa (Serie B, 8 j)",
+   "day": "2026-12-19",
+   "kickoff": "2026-12-19T14:00Z",
+   "prio": 9,
+   "live_score": "2-0",
+   "minute": "FT"
   },
   {
    "league": "South African Premiership",
@@ -5080,26 +5080,6 @@
    "kickoff": "2026-12-18T20:00Z",
    "prio": 11,
    "live_score": "1-1",
-   "minute": "FT"
-  },
-  {
-   "league": "League One",
-   "home": "Cambridge United",
-   "away": "Stevenage",
-   "status": "finished",
-   "conf": 50,
-   "victoire": "Victoire Stevenage",
-   "score_exact": "0-1 (15%) · 0-2 (10%)",
-   "double_chance": "12 77%",
-   "corner": "N/D",
-   "over": "Under 2.5 57%",
-   "btts": "BTTS NON 55%",
-   "analyse": "Resultat 1-0 | 1X2 RATE | DC OK | O/U OK | BTTS OK | Score RATE | pronostic fige avant match",
-   "contexte": "Face-à-face (4 confrontations) : Cambridge United 1V · 0N · Stevenage 3V (scores : 0-1 x2, 1-2, 2-0)  ||  Cambridge United : 12e/24 (20 pts en 14 m.) | repos 6 j | prochains : Notts County (League One, 8 j), Doncaster Rovers (League One, 11 j)  ||  Stevenage : 13e/24 (19 pts en 13 m.) | repos 6 j | prochains : Reading (League One, 8 j), Wycombe Wanderers (League One, 11 j), Bromley (League One, 14 j)",
-   "day": "2026-12-18",
-   "kickoff": "2026-12-18T19:45Z",
-   "prio": 9,
-   "live_score": "1-0",
    "minute": "FT"
   }
  ]
