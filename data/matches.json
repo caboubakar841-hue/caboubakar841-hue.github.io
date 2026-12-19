@@ -1,40 +1,40 @@
 {
- "date": "2026-12-19 20:47 UTC",
+ "date": "2026-12-19 20:56 UTC",
  "version": "V17",
- "ts": "2026-12-19T20:47:59.240996+00:00",
+ "ts": "2026-12-19T20:56:31.991968+00:00",
  "stats": {
-  "n": 703,
-  "n_avant": 414,
-  "dc": 80,
+  "n": 704,
+  "n_avant": 415,
+  "dc": 79,
   "over": 57,
   "btts": 54,
   "score": 17,
   "1x2": 57,
-  "n_fav": 337,
+  "n_fav": 338,
   "serre": 75,
   "n_serre": 366,
   "base_dom": 45,
   "n_euro": 30,
   "dc_euro": 67,
-  "n_ctx": 284,
-  "brier_ctx": 0.595,
-  "brier_base": 0.604,
-  "n_h2h": 235,
-  "brier_h2h": 0.587,
-  "brier_noh2h": 0.598
+  "n_ctx": 285,
+  "brier_ctx": 0.598,
+  "brier_base": 0.606,
+  "n_h2h": 236,
+  "brier_h2h": 0.59,
+  "brier_noh2h": 0.601
  },
  "diag": [
   "Compétitions suivies : 92 dont 16 découvertes automatiquement",
-  "Matchs trouvés aujourd'hui par compétition : bel.1 2, esp.1 1, esp.2 1, ita.1 1, ger.2 1, ned.1 1, por.1 1, fra.w.1 1, fra.coupe_de_france 1, ned.2 1, arg.2 1",
+  "Matchs trouvés aujourd'hui par compétition : bel.1 2, esp.1 1, esp.2 1, ita.1 1, ger.2 1, ned.1 1, por.1 1, fra.w.1 1, fra.coupe_de_france 1, arg.2 1",
   "Matchs ignorés car illisibles : 0",
   "Matchs sans données masqués (remplacés par d'autres) : 51",
   "Matchs africains affichés (à venir / live) : 0",
-  "Matchs ajoutés par le filet « tous les matchs ESPN » : 39",
+  "Matchs ajoutés par le filet « tous les matchs ESPN » : 35",
   "Cartes à venir affichées : 40 (jours : 2026-12-19, 2026-12-20, 2026-12-21)",
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:770~e:401938809\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 13 s"
+  "Durée du run : 3 s"
  ],
  "tickets": [
   {
@@ -2580,7 +2580,7 @@
    "kickoff": "2026-12-19T20:00Z",
    "prio": 3,
    "live_score": "2-0",
-   "minute": "43'"
+   "minute": "HT"
   },
   {
    "league": "Serie A",
@@ -2600,7 +2600,7 @@
    "kickoff": "2026-12-19T19:45Z",
    "prio": 3,
    "live_score": "0-2",
-   "minute": "HT"
+   "minute": "52'"
   },
   {
    "league": "La Liga 2",
@@ -2620,7 +2620,7 @@
    "kickoff": "2026-12-19T20:00Z",
    "prio": 9,
    "live_score": "0-3",
-   "minute": "45'+2'"
+   "minute": "HT"
   },
   {
    "league": "2. Bundesliga",
@@ -2639,8 +2639,8 @@
    "day": "2026-12-19",
    "kickoff": "2026-12-19T19:30Z",
    "prio": 9,
-   "live_score": "0-1",
-   "minute": "57'"
+   "live_score": "1-2",
+   "minute": "65'"
   },
   {
    "league": "Eredivisie",
@@ -2660,7 +2660,7 @@
    "kickoff": "2026-12-19T20:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "45'"
+   "minute": "HT"
   },
   {
    "league": "Liga Portugal",
@@ -2680,7 +2680,7 @@
    "kickoff": "2026-12-19T20:30Z",
    "prio": 9,
    "live_score": "1-1",
-   "minute": "16'"
+   "minute": "24'"
   },
   {
    "league": "Pro League",
@@ -2699,8 +2699,8 @@
    "day": "2026-12-19",
    "kickoff": "2026-12-19T19:45Z",
    "prio": 9,
-   "live_score": "1-1",
-   "minute": "HT"
+   "live_score": "2-1",
+   "minute": "54'"
   },
   {
    "league": "Pro League",
@@ -2719,28 +2719,8 @@
    "day": "2026-12-19",
    "kickoff": "2026-12-19T19:45Z",
    "prio": 9,
-   "live_score": "1-1",
-   "minute": "HT"
-  },
-  {
-   "league": "Dutch Keuken Kampioen Divisie",
-   "home": "Almere City",
-   "away": "Vitesse",
-   "status": "live",
-   "conf": 70,
-   "victoire": "Victoire Almere City",
-   "score_exact": "2-1 (10%) · 3-1 (8%)",
-   "double_chance": "1X 89%",
-   "corner": "N/D",
-   "over": "Over 2.5 64%",
-   "btts": "BTTS OUI 55%",
-   "analyse": "2026-12-19 | Buts attendus Almere City 2.4 - Vitesse 0.9 | 1/N/2 : 70/19/11% | base sur 14 et 14 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (3 confrontations) : Almere City 2V · 1N · Vitesse 0V (scores : 2-2, 3-1, 3-0)  ||  Almere City : repos 8 j  ||  Vitesse : repos 8 j",
-   "day": "2026-12-19",
-   "kickoff": "2026-12-19T19:00Z",
-   "prio": 10,
-   "live_score": "0-1",
-   "minute": "90'+1'"
+   "live_score": "1-2",
+   "minute": "53'"
   },
   {
    "league": "Argentine Nacional B",
@@ -2760,7 +2740,7 @@
    "kickoff": "2026-12-19T20:30Z",
    "prio": 10,
    "live_score": "1-0",
-   "minute": "13'"
+   "minute": "21'"
   },
   {
    "league": "Première Ligue féminine (F)",
@@ -2780,27 +2760,7 @@
    "kickoff": "2026-12-19T20:00Z",
    "prio": 11,
    "live_score": "4-0",
-   "minute": "45'+2'"
-  },
-  {
-   "league": "CAF Confederation Cup",
-   "home": "Durban City",
-   "away": "Al Ahli Tripoli",
-   "status": "live",
-   "conf": 77,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "1-2 (9%) · 2-1 (8%)",
-   "double_chance": "12 77%",
-   "corner": "N/D",
-   "over": "Over 2.5 64%",
-   "btts": "BTTS OUI 65%",
-   "analyse": "2026-12-19 | Buts attendus Durban City 1.5 - Al Ahli Tripoli 1.7 | 1/N/2 : 34/23/43% | base sur 2 et 0 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "⚠️ Peu ou pas de données pour : Al Ahli Tripoli (estimation neutre, très incertaine). Durban City : repos 4 j | prochains : Chippa United (South African Premiership, 4 j)  ||  Al Ahli Tripoli",
-   "day": "2026-12-19",
-   "kickoff": "2026-12-19T19:00Z",
-   "prio": 13,
-   "live_score": "0-5",
-   "minute": "90'"
+   "minute": "HT"
   },
   {
    "league": "Club Friendly",
@@ -3521,6 +3481,46 @@
    "day": "2026-12-20",
    "kickoff": "2026-12-20T14:00Z",
    "prio": 9
+  },
+  {
+   "league": "Dutch Keuken Kampioen Divisie",
+   "home": "Almere City",
+   "away": "Vitesse",
+   "status": "finished",
+   "conf": 70,
+   "victoire": "Victoire Almere City",
+   "score_exact": "2-1 (10%) · 3-1 (8%)",
+   "double_chance": "1X 89%",
+   "corner": "N/D",
+   "over": "Over 2.5 64%",
+   "btts": "BTTS OUI 55%",
+   "analyse": "Resultat 0-1 | 1X2 RATE | DC RATE | O/U RATE | BTTS RATE | Score RATE | pronostic fige avant match",
+   "contexte": "Face-à-face (3 confrontations) : Almere City 2V · 1N · Vitesse 0V (scores : 2-2, 3-1, 3-0)  ||  Almere City : repos 8 j  ||  Vitesse : repos 8 j",
+   "day": "2026-12-19",
+   "kickoff": "2026-12-19T19:00Z",
+   "prio": 10,
+   "live_score": "0-1",
+   "minute": "FT"
+  },
+  {
+   "league": "CAF Confederation Cup",
+   "home": "Durban City",
+   "away": "Al Ahli Tripoli",
+   "status": "finished",
+   "conf": 77,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "1-2 (9%) · 2-1 (8%)",
+   "double_chance": "12 77%",
+   "corner": "N/D",
+   "over": "Over 2.5 64%",
+   "btts": "BTTS OUI 65%",
+   "analyse": "Resultat 0-5 | 1X2 OK | DC OK | O/U OK | BTTS RATE | Score RATE | pronostic fige avant match",
+   "contexte": "⚠️ Peu ou pas de données pour : Al Ahli Tripoli (estimation neutre, très incertaine). Durban City : repos 4 j | prochains : Chippa United (South African Premiership, 4 j)  ||  Al Ahli Tripoli",
+   "day": "2026-12-19",
+   "kickoff": "2026-12-19T19:00Z",
+   "prio": 13,
+   "live_score": "0-5",
+   "minute": "FT"
   },
   {
    "league": "Serie B",
@@ -4280,46 +4280,6 @@
    "kickoff": "2026-12-19T15:00Z",
    "prio": 9,
    "live_score": "2-2",
-   "minute": "FT"
-  },
-  {
-   "league": "League One",
-   "home": "Reading",
-   "away": "Leicester City",
-   "status": "finished",
-   "conf": 78,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "2-1 (9%) · 1-2 (7%)",
-   "double_chance": "12 78%",
-   "corner": "N/D",
-   "over": "Over 2.5 64%",
-   "btts": "BTTS OUI 64%",
-   "analyse": "Resultat 2-1 | 1X2 OK | DC OK | O/U OK | BTTS OK | Score OK | pronostic fige avant match",
-   "contexte": "Reading : 7e/24 (24 pts en 16 m.) | enjeu fort (proche d'une zone cle) | repos 7 j | prochains : Stevenage (League One, 7 j), Peterborough United (League One, 10 j), Milton Keynes Dons (League One, 13 j)  ||  Leicester City : 8e/24 (24 pts en 14 m.) | repos 9 j | prochains : AFC Wimbledon (League One, 7 j), Leyton Orient (League One, 10 j), Wycombe Wanderers (League One, 13 j)",
-   "day": "2026-12-19",
-   "kickoff": "2026-12-19T15:00Z",
-   "prio": 9,
-   "live_score": "2-1",
-   "minute": "FT"
-  },
-  {
-   "league": "League One",
-   "home": "Stockport County",
-   "away": "Milton Keynes Dons",
-   "status": "finished",
-   "conf": 77,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "2-1 (9%) · 1-2 (7%)",
-   "double_chance": "12 77%",
-   "corner": "N/D",
-   "over": "Over 2.5 60%",
-   "btts": "BTTS OUI 61%",
-   "analyse": "Resultat 2-0 | 1X2 OK | DC OK | O/U RATE | BTTS RATE | Score RATE | pronostic fige avant match",
-   "contexte": "Stockport County : 3e/24 (30 pts en 15 m.) | repos 7 j | prochains : Bradford City (League One, 7 j), Huddersfield Town (League One, 10 j), Burton Albion (League One, 14 j)  ||  Milton Keynes Dons : 4e/24 (25 pts en 15 m.) | enjeu fort (proche d'une zone cle) | repos 4 j | prochains : Leyton Orient (League One, 7 j), Plymouth Argyle (League One, 10 j), Reading (League One, 13 j)",
-   "day": "2026-12-19",
-   "kickoff": "2026-12-19T15:00Z",
-   "prio": 9,
-   "live_score": "2-0",
    "minute": "FT"
   }
  ]
