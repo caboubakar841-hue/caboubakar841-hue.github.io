@@ -1,27 +1,27 @@
 {
- "date": "2026-12-19 17:51 UTC",
+ "date": "2026-12-19 17:59 UTC",
  "version": "V17",
- "ts": "2026-12-19T17:51:12.779408+00:00",
+ "ts": "2026-12-19T17:59:38.610654+00:00",
  "stats": {
-  "n": 684,
-  "n_avant": 395,
+  "n": 685,
+  "n_avant": 396,
   "dc": 79,
   "over": 57,
   "btts": 54,
   "score": 17,
   "1x2": 56,
-  "n_fav": 328,
+  "n_fav": 329,
   "serre": 74,
   "n_serre": 356,
   "base_dom": 46,
   "n_euro": 30,
   "dc_euro": 67,
-  "n_ctx": 270,
-  "brier_ctx": 0.597,
-  "brier_base": 0.604,
-  "n_h2h": 223,
-  "brier_h2h": 0.592,
-  "brier_noh2h": 0.6
+  "n_ctx": 271,
+  "brier_ctx": 0.6,
+  "brier_base": 0.607,
+  "n_h2h": 224,
+  "brier_h2h": 0.595,
+  "brier_noh2h": 0.603
  },
  "diag": [
   "Compétitions suivies : 92 dont 16 découvertes automatiquement",
@@ -29,12 +29,12 @@
   "Matchs ignorés car illisibles : 0",
   "Matchs sans données masqués (remplacés par d'autres) : 51",
   "Matchs africains affichés (à venir / live) : 0",
-  "Matchs ajoutés par le filet « tous les matchs ESPN » : 47",
+  "Matchs ajoutés par le filet « tous les matchs ESPN » : 45",
   "Cartes à venir affichées : 40 (jours : 2026-12-19, 2026-12-20, 2026-12-21)",
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:770~e:401938809\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 6 s"
+  "Durée du run : 3 s"
  ],
  "tickets": [
   {
@@ -2580,7 +2580,7 @@
    "kickoff": "2026-12-19T17:30Z",
    "prio": 3,
    "live_score": "0-0",
-   "minute": "21'"
+   "minute": "29'"
   },
   {
    "league": "La Liga",
@@ -2600,7 +2600,7 @@
    "kickoff": "2026-12-19T17:30Z",
    "prio": 3,
    "live_score": "1-1",
-   "minute": "20'"
+   "minute": "29'"
   },
   {
    "league": "Serie A",
@@ -2640,7 +2640,7 @@
    "kickoff": "2026-12-19T17:30Z",
    "prio": 3,
    "live_score": "1-0",
-   "minute": "21'"
+   "minute": "29'"
   },
   {
    "league": "La Liga 2",
@@ -2660,7 +2660,7 @@
    "kickoff": "2026-12-19T17:30Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "22'"
+   "minute": "30'"
   },
   {
    "league": "La Liga 2",
@@ -2679,8 +2679,8 @@
    "day": "2026-12-19",
    "kickoff": "2026-12-19T17:30Z",
    "prio": 9,
-   "live_score": "1-0",
-   "minute": "21'"
+   "live_score": "1-1",
+   "minute": "30'"
   },
   {
    "league": "Serie B",
@@ -2699,8 +2699,8 @@
    "day": "2026-12-19",
    "kickoff": "2026-12-19T16:15Z",
    "prio": 9,
-   "live_score": "1-0",
-   "minute": "78'"
+   "live_score": "2-0",
+   "minute": "86'"
   },
   {
    "league": "Eredivisie",
@@ -2720,7 +2720,7 @@
    "kickoff": "2026-12-19T17:45Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "4'"
+   "minute": "13'"
   },
   {
    "league": "Pro League",
@@ -2740,27 +2740,7 @@
    "kickoff": "2026-12-19T17:15Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "35'"
-  },
-  {
-   "league": "Super Lig",
-   "home": "Galatasaray",
-   "away": "Alanyaspor",
-   "status": "live",
-   "conf": 79,
-   "victoire": "Victoire Galatasaray",
-   "score_exact": "2-1 (9%) · 3-1 (8%)",
-   "double_chance": "1X 93%",
-   "corner": "N/D",
-   "over": "Over 2.5 67%",
-   "btts": "BTTS OUI 51%",
-   "analyse": "2026-12-19 | Buts attendus Galatasaray 2.6 - Alanyaspor 0.8 | 1/N/2 : 79/14/7% | base sur 11 et 12 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (8 confrontations) : Galatasaray 7V · 1N · Alanyaspor 0V (scores : 4-0 x2, 1-0 x2, 2-2)  ||  Galatasaray : 2e/18 (28 pts en 11 m.) | repos 7 j  ||  Alanyaspor : 14e/18 (9 pts en 12 m.) | repos 7 j",
-   "day": "2026-12-19",
-   "kickoff": "2026-12-19T16:00Z",
-   "prio": 9,
-   "live_score": "1-1",
-   "minute": "90'+2'"
+   "minute": "43'"
   },
   {
    "league": "Super League (GRE)",
@@ -2780,7 +2760,7 @@
    "kickoff": "2026-12-19T17:30Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "20'"
+   "minute": "29'"
   },
   {
    "league": "Première Ligue féminine (F)",
@@ -2820,7 +2800,7 @@
    "kickoff": "2026-12-19T17:00Z",
    "prio": 11,
    "live_score": "1-1",
-   "minute": "45'+5'"
+   "minute": "HT"
   },
   {
    "league": "Première Ligue féminine (F)",
@@ -3581,6 +3561,26 @@
    "day": "2026-12-20",
    "kickoff": "2026-12-20T00:00Z",
    "prio": 9
+  },
+  {
+   "league": "Super Lig",
+   "home": "Galatasaray",
+   "away": "Alanyaspor",
+   "status": "finished",
+   "conf": 79,
+   "victoire": "Victoire Galatasaray",
+   "score_exact": "2-1 (9%) · 3-1 (8%)",
+   "double_chance": "1X 93%",
+   "corner": "N/D",
+   "over": "Over 2.5 67%",
+   "btts": "BTTS OUI 51%",
+   "analyse": "Resultat 1-1 | 1X2 RATE | DC OK | O/U RATE | BTTS OK | Score RATE | pronostic fige avant match",
+   "contexte": "Face-à-face (8 confrontations) : Galatasaray 7V · 1N · Alanyaspor 0V (scores : 4-0 x2, 1-0 x2, 2-2)  ||  Galatasaray : 2e/18 (28 pts en 11 m.) | repos 7 j  ||  Alanyaspor : 14e/18 (9 pts en 12 m.) | repos 7 j",
+   "day": "2026-12-19",
+   "kickoff": "2026-12-19T16:00Z",
+   "prio": 9,
+   "live_score": "1-1",
+   "minute": "FT"
   },
   {
    "league": "Eredivisie",
@@ -4360,26 +4360,6 @@
    "kickoff": "2026-12-19T15:00Z",
    "prio": 10,
    "live_score": "0-2",
-   "minute": "FT"
-  },
-  {
-   "league": "Scottish Championship",
-   "home": "Partick Thistle",
-   "away": "Ayr United",
-   "status": "finished",
-   "conf": 61,
-   "victoire": "Victoire Partick Thistle",
-   "score_exact": "2-1 (10%) · 3-1 (6%)",
-   "double_chance": "1X 83%",
-   "corner": "N/D",
-   "over": "Over 2.5 54%",
-   "btts": "BTTS OUI 52%",
-   "analyse": "Resultat 2-1 | 1X2 OK | DC OK | O/U OK | BTTS OK | Score OK | pronostic fige avant match",
-   "contexte": "⚠️ Peu ou pas de données pour : Partick Thistle, Ayr United (estimation neutre, très incertaine). Face-à-face (8 confrontations) : Partick Thistle 5V · 2N · Ayr United 1V (scores : 2-1 x2, 1-0 x2, 1-2)  ||  Partick Thistle : repos 8 j | prochains : Queen's Park (Scottish Championship, 7 j), Stenhousemuir (Scottish Championship, 14 j)  ||  Ayr United : repos 7 j | prochains : Greenock Morton (Scottish Championship, 4 j), Queen's Park (Scottish Championship, 14 j)",
-   "day": "2026-12-19",
-   "kickoff": "2026-12-19T15:00Z",
-   "prio": 10,
-   "live_score": "2-1",
    "minute": "FT"
   }
  ]
