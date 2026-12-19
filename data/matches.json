@@ -1,7 +1,7 @@
 {
- "date": "2026-12-19 02:11 UTC",
+ "date": "2026-12-19 02:19 UTC",
  "version": "V17",
- "ts": "2026-12-19T02:11:27.129462+00:00",
+ "ts": "2026-12-19T02:19:53.497924+00:00",
  "stats": {
   "n": 601,
   "n_avant": 312,
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:770~e:401938809\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 3 s"
+  "Durée du run : 7 s"
  ],
  "tickets": [
   {
@@ -2563,6 +2563,26 @@
  ],
  "matches": [
   {
+   "league": "MLS",
+   "home": "Vancouver Whitecaps",
+   "away": "New England Revolution",
+   "status": "live",
+   "conf": 51,
+   "victoire": "Victoire Vancouver Whitecaps",
+   "score_exact": "2-1 (10%) · 3-1 (6%)",
+   "double_chance": "12 76%",
+   "corner": "N/D",
+   "over": "Over 2.5 54%",
+   "btts": "BTTS OUI 56%",
+   "analyse": "2026-12-19 | Buts attendus Vancouver Whitecaps 1.7 - New England Revolution 1.1 | 1/N/2 : 51/24/25% | base sur 17 et 17 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (2 confrontations) : Vancouver Whitecaps 0V · 1N · New England Revolution 1V (scores : 0-0, 2-3) - trop peu pour influer  ||  Vancouver Whitecaps : repos 6 j  ||  New England Revolution : repos 6 j",
+   "day": "2026-12-19",
+   "kickoff": "2026-12-19T02:00Z",
+   "prio": 9,
+   "live_score": "0-0",
+   "minute": "3'"
+  },
+  {
    "league": "Mexican Liga BBVA MX Femenil",
    "home": "Monterrey",
    "away": "América",
@@ -2580,7 +2600,7 @@
    "kickoff": "2026-12-19T02:00Z",
    "prio": 13,
    "live_score": "0-0",
-   "minute": "4'"
+   "minute": "12'"
   },
   {
    "league": "Premier League",
@@ -2887,24 +2907,6 @@
    "day": "2026-12-19",
    "kickoff": "2026-12-19T20:00Z",
    "prio": 3
-  },
-  {
-   "league": "MLS",
-   "home": "Vancouver Whitecaps",
-   "away": "New England Revolution",
-   "status": "today",
-   "conf": 51,
-   "victoire": "Victoire Vancouver Whitecaps",
-   "score_exact": "2-1 (10%) · 3-1 (6%)",
-   "double_chance": "12 76%",
-   "corner": "N/D",
-   "over": "Over 2.5 54%",
-   "btts": "BTTS OUI 56%",
-   "analyse": "2026-12-19 | Buts attendus Vancouver Whitecaps 1.7 - New England Revolution 1.1 | 1/N/2 : 51/24/25% | base sur 17 et 17 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (2 confrontations) : Vancouver Whitecaps 0V · 1N · New England Revolution 1V (scores : 0-0, 2-3) - trop peu pour influer  ||  Vancouver Whitecaps : repos 6 j  ||  New England Revolution : repos 6 j",
-   "day": "2026-12-19",
-   "kickoff": "2026-12-19T02:00Z",
-   "prio": 9
   },
   {
    "league": "Super Lig",
@@ -3298,6 +3300,24 @@
    "btts": "BTTS NON 50%",
    "analyse": "2026-12-19 | Buts attendus Derby County 1.4 - Lincoln City 1.1 | 1/N/2 : 45/27/29% | base sur 17 et 17 matchs joues | modele Poisson, aucun aleatoire",
    "contexte": "Derby County : 22e/24 (14 pts en 17 m.) | enjeu fort (proche d'une zone cle) | repos 7 j | prochains : Preston North End (Championship, 7 j), Sheffield United (Championship, 10 j), Blackburn Rovers (Championship, 13 j)  ||  Lincoln City : 18e/24 (16 pts en 17 m.) | enjeu fort (proche d'une zone cle) | repos 6 j | prochains : West Bromwich Albion (Championship, 7 j), Burnley (Championship, 10 j), Norwich City (Championship, 13 j)",
+   "day": "2026-12-19",
+   "kickoff": "2026-12-19T15:00Z",
+   "prio": 9
+  },
+  {
+   "league": "Championship",
+   "home": "Middlesbrough",
+   "away": "Portsmouth",
+   "status": "today",
+   "conf": 74,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "1-0 (13%) · 0-1 (12%)",
+   "double_chance": "12 74%",
+   "corner": "N/D",
+   "over": "Under 2.5 61%",
+   "btts": "BTTS NON 58%",
+   "analyse": "2026-12-19 | Buts attendus Middlesbrough 1.5 - Portsmouth 0.8 | 1/N/2 : 44/26/29% | base sur 17 et 17 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (4 confrontations) : Middlesbrough 0V · 1N · Portsmouth 3V (scores : 0-1 x2, 2-2, 1-2)  ||  Middlesbrough : 2e/24 (35 pts en 17 m.) | enjeu fort (proche d'une zone cle) | repos 7 j | prochains : Sheffield United (Championship, 7 j), Bolton Wanderers (Championship, 10 j), Preston North End (Championship, 13 j)  ||  Portsmouth : 10e/24 (26 pts en 17 m.) | repos 7 j | prochains : Watford (Championship, 7 j), Millwall (Championship, 10 j), Birmingham City (Championship, 13 j)",
    "day": "2026-12-19",
    "kickoff": "2026-12-19T15:00Z",
    "prio": 9
