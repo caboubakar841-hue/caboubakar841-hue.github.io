@@ -1,18 +1,18 @@
 {
- "date": "2026-12-19 13:45 UTC",
+ "date": "2026-12-19 13:54 UTC",
  "version": "V17",
- "ts": "2026-12-19T13:45:39.652630+00:00",
+ "ts": "2026-12-19T13:54:26.966492+00:00",
  "stats": {
-  "n": 617,
-  "n_avant": 328,
+  "n": 619,
+  "n_avant": 330,
   "dc": 80,
   "over": 57,
   "btts": 54,
   "score": 17,
-  "1x2": 57,
-  "n_fav": 300,
+  "1x2": 56,
+  "n_fav": 301,
   "serre": 75,
-  "n_serre": 317,
+  "n_serre": 318,
   "base_dom": 47,
   "n_euro": 30,
   "dc_euro": 67,
@@ -25,7 +25,7 @@
  },
  "diag": [
   "Compétitions suivies : 92 dont 16 découvertes automatiquement",
-  "Matchs trouvés aujourd'hui par compétition : fra.coupe_de_france 12, eng.2 11, eng.3 11, eng.4 10, ita.2 7, eng.1 5, esp.2 5, ger.1 5, fra.w.1 5, esp.1 4, ger.2 4, bel.1 4",
+  "Matchs trouvés aujourd'hui par compétition : fra.coupe_de_france 12, eng.2 11, eng.3 11, eng.4 10, ita.2 7, eng.1 5, esp.2 5, ger.1 5, fra.w.1 5, esp.1 4, bel.1 4, sco.1 4",
   "Matchs ignorés car illisibles : 0",
   "Matchs sans données masqués (remplacés par d'autres) : 51",
   "Matchs africains affichés (à venir / live) : 0",
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:770~e:401938809\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 9 s"
+  "Durée du run : 7 s"
  ],
  "tickets": [
   {
@@ -2579,8 +2579,8 @@
    "day": "2026-12-19",
    "kickoff": "2026-12-19T12:30Z",
    "prio": 3,
-   "live_score": "1-3",
-   "minute": "55'"
+   "live_score": "1-4",
+   "minute": "64'"
   },
   {
    "league": "La Liga",
@@ -2600,7 +2600,7 @@
    "kickoff": "2026-12-19T13:00Z",
    "prio": 3,
    "live_score": "2-0",
-   "minute": "44'"
+   "minute": "HT"
   },
   {
    "league": "Championship",
@@ -2620,7 +2620,7 @@
    "kickoff": "2026-12-19T12:30Z",
    "prio": 9,
    "live_score": "0-2",
-   "minute": "56'"
+   "minute": "65'"
   },
   {
    "league": "Championship",
@@ -2639,8 +2639,8 @@
    "day": "2026-12-19",
    "kickoff": "2026-12-19T12:30Z",
    "prio": 9,
-   "live_score": "1-2",
-   "minute": "58'"
+   "live_score": "1-3",
+   "minute": "67'"
   },
   {
    "league": "Championship",
@@ -2660,7 +2660,7 @@
    "kickoff": "2026-12-19T12:30Z",
    "prio": 9,
    "live_score": "1-1",
-   "minute": "58'"
+   "minute": "67'"
   },
   {
    "league": "Championship",
@@ -2680,7 +2680,7 @@
    "kickoff": "2026-12-19T12:30Z",
    "prio": 9,
    "live_score": "1-1",
-   "minute": "57'"
+   "minute": "66'"
   },
   {
    "league": "Championship",
@@ -2700,7 +2700,7 @@
    "kickoff": "2026-12-19T12:30Z",
    "prio": 9,
    "live_score": "3-2",
-   "minute": "57'"
+   "minute": "66'"
   },
   {
    "league": "League One",
@@ -2719,8 +2719,8 @@
    "day": "2026-12-19",
    "kickoff": "2026-12-19T12:30Z",
    "prio": 9,
-   "live_score": "2-1",
-   "minute": "52'"
+   "live_score": "2-3",
+   "minute": "61'"
   },
   {
    "league": "League One",
@@ -2740,7 +2740,7 @@
    "kickoff": "2026-12-19T12:30Z",
    "prio": 9,
    "live_score": "1-1",
-   "minute": "55'"
+   "minute": "64'"
   },
   {
    "league": "League Two",
@@ -2760,7 +2760,7 @@
    "kickoff": "2026-12-19T12:30Z",
    "prio": 9,
    "live_score": "2-2",
-   "minute": "57'"
+   "minute": "66'"
   },
   {
    "league": "La Liga 2",
@@ -2780,27 +2780,7 @@
    "kickoff": "2026-12-19T13:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "45'+1'"
-  },
-  {
-   "league": "2. Bundesliga",
-   "home": "Karlsruher SC",
-   "away": "Dynamo Dresden",
-   "status": "live",
-   "conf": 76,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "1-2 (9%) · 2-1 (7%)",
-   "double_chance": "12 76%",
-   "corner": "N/D",
-   "over": "Over 2.5 58%",
-   "btts": "BTTS OUI 60%",
-   "analyse": "2026-12-19 | Buts attendus Karlsruher SC 1.3 - Dynamo Dresden 1.7 | 1/N/2 : 31/24/46% | base sur 11 et 12 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (2 confrontations) : Karlsruher SC 0V · 2N · Dynamo Dresden 0V (scores : 3-3 x2) - trop peu pour influer  ||  Karlsruher SC : 18e/18 (7 pts en 11 m.) | repos 7 j  ||  Dynamo Dresden : 7e/18 (16 pts en 12 m.) | repos 7 j",
-   "day": "2026-12-19",
-   "kickoff": "2026-12-19T12:00Z",
-   "prio": 9,
-   "live_score": "3-3",
-   "minute": "87'"
+   "minute": "HT"
   },
   {
    "league": "2. Bundesliga",
@@ -2819,28 +2799,8 @@
    "day": "2026-12-19",
    "kickoff": "2026-12-19T12:00Z",
    "prio": 9,
-   "live_score": "1-3",
-   "minute": "86'"
-  },
-  {
-   "league": "2. Bundesliga",
-   "home": "VfL Wolfsburg",
-   "away": "Arminia Bielefeld",
-   "status": "live",
-   "conf": 62,
-   "victoire": "Victoire VfL Wolfsburg",
-   "score_exact": "2-1 (10%) · 3-1 (7%)",
-   "double_chance": "1X 82%",
-   "corner": "N/D",
-   "over": "Over 2.5 63%",
-   "btts": "BTTS OUI 59%",
-   "analyse": "2026-12-19 | Buts attendus VfL Wolfsburg 2.2 - Arminia Bielefeld 1.1 | 1/N/2 : 62/20/18% | base sur 12 et 11 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "VfL Wolfsburg : 5e/18 (19 pts en 12 m.) | repos 6 j  ||  Arminia Bielefeld : 8e/18 (16 pts en 11 m.) | repos 8 j",
-   "day": "2026-12-19",
-   "kickoff": "2026-12-19T12:00Z",
-   "prio": 9,
-   "live_score": "1-1",
-   "minute": "84'"
+   "live_score": "1-4",
+   "minute": "90'+5'"
   },
   {
    "league": "Super Lig",
@@ -2860,7 +2820,7 @@
    "kickoff": "2026-12-19T13:00Z",
    "prio": 9,
    "live_score": "1-1",
-   "minute": "45'"
+   "minute": "HT"
   },
   {
    "league": "South African Premiership",
@@ -2880,7 +2840,7 @@
    "kickoff": "2026-12-19T13:30Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "15'"
+   "minute": "24'"
   },
   {
    "league": "South African Premiership",
@@ -2900,7 +2860,7 @@
    "kickoff": "2026-12-19T13:30Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "15'"
+   "minute": "24'"
   },
   {
    "league": "Indian Football League",
@@ -2920,7 +2880,7 @@
    "kickoff": "2026-12-19T13:00Z",
    "prio": 10,
    "live_score": "1-1",
-   "minute": "45'+1'"
+   "minute": "HT"
   },
   {
    "league": "Women's Super League (F)",
@@ -2940,7 +2900,7 @@
    "kickoff": "2026-12-19T12:45Z",
    "prio": 11,
    "live_score": "0-0",
-   "minute": "HT"
+   "minute": "51'"
   },
   {
    "league": "Women's Super League (F)",
@@ -2960,7 +2920,7 @@
    "kickoff": "2026-12-19T12:45Z",
    "prio": 11,
    "live_score": "1-1",
-   "minute": "HT"
+   "minute": "53'"
   },
   {
    "league": "Dutch Vrouwen Eredivisie",
@@ -2979,8 +2939,8 @@
    "day": "2026-12-19",
    "kickoff": "2026-12-19T13:00Z",
    "prio": 13,
-   "live_score": "0-2",
-   "minute": "44'"
+   "live_score": "0-3",
+   "minute": "HT"
   },
   {
    "league": "Serie A",
@@ -3701,6 +3661,46 @@
    "day": "2026-12-19",
    "kickoff": "2026-12-19T15:00Z",
    "prio": 9
+  },
+  {
+   "league": "2. Bundesliga",
+   "home": "Karlsruher SC",
+   "away": "Dynamo Dresden",
+   "status": "finished",
+   "conf": 76,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "1-2 (9%) · 2-1 (7%)",
+   "double_chance": "12 76%",
+   "corner": "N/D",
+   "over": "Over 2.5 58%",
+   "btts": "BTTS OUI 60%",
+   "analyse": "Resultat 3-4 | 1X2 OK | DC OK | O/U OK | BTTS OK | Score RATE | pronostic fige avant match",
+   "contexte": "Face-à-face (2 confrontations) : Karlsruher SC 0V · 2N · Dynamo Dresden 0V (scores : 3-3 x2) - trop peu pour influer  ||  Karlsruher SC : 18e/18 (7 pts en 11 m.) | repos 7 j  ||  Dynamo Dresden : 7e/18 (16 pts en 12 m.) | repos 7 j",
+   "day": "2026-12-19",
+   "kickoff": "2026-12-19T12:00Z",
+   "prio": 9,
+   "live_score": "3-4",
+   "minute": "FT"
+  },
+  {
+   "league": "2. Bundesliga",
+   "home": "VfL Wolfsburg",
+   "away": "Arminia Bielefeld",
+   "status": "finished",
+   "conf": 62,
+   "victoire": "Victoire VfL Wolfsburg",
+   "score_exact": "2-1 (10%) · 3-1 (7%)",
+   "double_chance": "1X 82%",
+   "corner": "N/D",
+   "over": "Over 2.5 63%",
+   "btts": "BTTS OUI 59%",
+   "analyse": "Resultat 1-1 | 1X2 RATE | DC OK | O/U RATE | BTTS OK | Score RATE | pronostic fige avant match",
+   "contexte": "VfL Wolfsburg : 5e/18 (19 pts en 12 m.) | repos 6 j  ||  Arminia Bielefeld : 8e/18 (16 pts en 11 m.) | repos 8 j",
+   "day": "2026-12-19",
+   "kickoff": "2026-12-19T12:00Z",
+   "prio": 9,
+   "live_score": "1-1",
+   "minute": "FT"
   },
   {
    "league": "Super Lig",
@@ -4460,46 +4460,6 @@
    "kickoff": "2026-12-18T17:30Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "FT"
-  },
-  {
-   "league": "Super Lig",
-   "home": "Amed SFK",
-   "away": "Goztepe",
-   "status": "finished",
-   "conf": 51,
-   "victoire": "Victoire Amed SFK",
-   "score_exact": "2-1 (9%) · 3-1 (6%)",
-   "double_chance": "12 79%",
-   "corner": "N/D",
-   "over": "Over 2.5 70%",
-   "btts": "BTTS OUI 69%",
-   "analyse": "Resultat 3-0 | 1X2 OK | DC OK | O/U OK | BTTS RATE | Score RATE | pronostic fige avant match",
-   "contexte": "Amed SFK : 4e/18 (24 pts en 12 m.) | repos 7 j  ||  Goztepe : 7e/18 (21 pts en 12 m.) | repos 5 j",
-   "day": "2026-12-18",
-   "kickoff": "2026-12-18T17:00Z",
-   "prio": 9,
-   "live_score": "3-0",
-   "minute": "FT"
-  },
-  {
-   "league": "Super Lig",
-   "home": "Kasimpasa",
-   "away": "Fenerbahce",
-   "status": "finished",
-   "conf": 58,
-   "victoire": "Victoire Fenerbahce",
-   "score_exact": "1-2 (11%) · 1-3 (7%)",
-   "double_chance": "X2 82%",
-   "corner": "N/D",
-   "over": "Over 2.5 60%",
-   "btts": "BTTS OUI 60%",
-   "analyse": "Resultat 0-0 | 1X2 RATE | DC OK | O/U RATE | BTTS RATE | Score RATE | pronostic fige avant match",
-   "contexte": "Face-à-face (8 confrontations) : Kasimpasa 0V · 2N · Fenerbahce 6V (scores : 0-2 x2, 1-1 x2, 0-6)  ||  Kasimpasa : 5e/18 (22 pts en 12 m.) | repos 6 j  ||  Fenerbahce : 6e/18 (21 pts en 12 m.) | repos 5 j",
-   "day": "2026-12-18",
-   "kickoff": "2026-12-18T17:00Z",
-   "prio": 9,
-   "live_score": "0-0",
    "minute": "FT"
   }
  ]
