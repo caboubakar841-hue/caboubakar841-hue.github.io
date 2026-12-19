@@ -1,7 +1,7 @@
 {
- "date": "2026-12-19 22:03 UTC",
+ "date": "2026-12-19 22:12 UTC",
  "version": "V17",
- "ts": "2026-12-19T22:03:54.203793+00:00",
+ "ts": "2026-12-19T22:12:13.327899+00:00",
  "stats": {
   "n": 712,
   "n_avant": 423,
@@ -2580,7 +2580,7 @@
    "kickoff": "2026-12-19T20:30Z",
    "prio": 9,
    "live_score": "1-1",
-   "minute": "69'"
+   "minute": "77'"
   },
   {
    "league": "Argentine Nacional B",
@@ -2599,8 +2599,8 @@
    "day": "2026-12-19",
    "kickoff": "2026-12-19T20:30Z",
    "prio": 10,
-   "live_score": "3-1",
-   "minute": "67'"
+   "live_score": "3-2",
+   "minute": "75'"
   },
   {
    "league": "Club Friendly",
