@@ -1,7 +1,7 @@
 {
- "date": "2026-12-19 18:41 UTC",
+ "date": "2026-12-19 18:50 UTC",
  "version": "V17",
- "ts": "2026-12-19T18:41:37.431376+00:00",
+ "ts": "2026-12-19T18:50:00.943508+00:00",
  "stats": {
   "n": 686,
   "n_avant": 397,
@@ -25,7 +25,7 @@
  },
  "diag": [
   "Compétitions suivies : 92 dont 16 découvertes automatiquement",
-  "Matchs trouvés aujourd'hui par compétition : fra.coupe_de_france 6, fra.w.1 5, esp.2 3, bel.1 3, esp.1 2, ita.1 2, ned.1 2, por.1 2, gre.1 2, eng.1 1, ita.2 1, ger.1 1",
+  "Matchs trouvés aujourd'hui par compétition : fra.w.1 5, fra.coupe_de_france 5, esp.2 3, bel.1 3, esp.1 2, ita.1 2, ned.1 2, por.1 2, gre.1 2, eng.1 1, ita.2 1, ger.1 1",
   "Matchs ignorés car illisibles : 0",
   "Matchs sans données masqués (remplacés par d'autres) : 51",
   "Matchs africains affichés (à venir / live) : 0",
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:770~e:401938809\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 6 s"
+  "Durée du run : 4 s"
  ],
  "tickets": [
   {
@@ -2579,8 +2579,8 @@
    "day": "2026-12-19",
    "kickoff": "2026-12-19T17:30Z",
    "prio": 3,
-   "live_score": "1-0",
-   "minute": "55'"
+   "live_score": "1-1",
+   "minute": "63'"
   },
   {
    "league": "La Liga",
@@ -2600,7 +2600,7 @@
    "kickoff": "2026-12-19T17:30Z",
    "prio": 3,
    "live_score": "1-3",
-   "minute": "47'"
+   "minute": "56'"
   },
   {
    "league": "Serie A",
@@ -2620,7 +2620,7 @@
    "kickoff": "2026-12-19T17:00Z",
    "prio": 3,
    "live_score": "1-1",
-   "minute": "79'"
+   "minute": "87'"
   },
   {
    "league": "Bundesliga",
@@ -2640,7 +2640,7 @@
    "kickoff": "2026-12-19T17:30Z",
    "prio": 3,
    "live_score": "1-0",
-   "minute": "51'"
+   "minute": "59'"
   },
   {
    "league": "La Liga 2",
@@ -2659,8 +2659,8 @@
    "day": "2026-12-19",
    "kickoff": "2026-12-19T17:30Z",
    "prio": 9,
-   "live_score": "0-1",
-   "minute": "54'"
+   "live_score": "1-1",
+   "minute": "63'"
   },
   {
    "league": "La Liga 2",
@@ -2680,7 +2680,7 @@
    "kickoff": "2026-12-19T17:30Z",
    "prio": 9,
    "live_score": "1-2",
-   "minute": "52'"
+   "minute": "61'"
   },
   {
    "league": "Serie B",
@@ -2699,8 +2699,8 @@
    "day": "2026-12-19",
    "kickoff": "2026-12-19T18:30Z",
    "prio": 9,
-   "live_score": "0-0",
-   "minute": "7'"
+   "live_score": "0-1",
+   "minute": "15'"
   },
   {
    "league": "Eredivisie",
@@ -2720,7 +2720,7 @@
    "kickoff": "2026-12-19T17:45Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "HT"
+   "minute": "47'"
   },
   {
    "league": "Liga Portugal",
@@ -2740,7 +2740,7 @@
    "kickoff": "2026-12-19T18:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "38'"
+   "minute": "45'+2'"
   },
   {
    "league": "Pro League",
@@ -2760,7 +2760,7 @@
    "kickoff": "2026-12-19T17:15Z",
    "prio": 9,
    "live_score": "2-3",
-   "minute": "67'"
+   "minute": "76'"
   },
   {
    "league": "Super League (GRE)",
@@ -2780,7 +2780,7 @@
    "kickoff": "2026-12-19T17:30Z",
    "prio": 9,
    "live_score": "0-1",
-   "minute": "53'"
+   "minute": "62'"
   },
   {
    "league": "Super League (GRE)",
@@ -2800,7 +2800,7 @@
    "kickoff": "2026-12-19T18:00Z",
    "prio": 9,
    "live_score": "0-1",
-   "minute": "40'"
+   "minute": "HT"
   },
   {
    "league": "Première Ligue féminine (F)",
@@ -2820,7 +2820,7 @@
    "kickoff": "2026-12-19T17:00Z",
    "prio": 11,
    "live_score": "0-0",
-   "minute": "82'"
+   "minute": "90'+1'"
   },
   {
    "league": "Première Ligue féminine (F)",
@@ -2840,7 +2840,7 @@
    "kickoff": "2026-12-19T17:00Z",
    "prio": 11,
    "live_score": "2-4",
-   "minute": "80'"
+   "minute": "88'"
   },
   {
    "league": "Première Ligue féminine (F)",
@@ -2860,7 +2860,7 @@
    "kickoff": "2026-12-19T17:00Z",
    "prio": 11,
    "live_score": "1-0",
-   "minute": "81'"
+   "minute": "89'"
   },
   {
    "league": "Première Ligue féminine (F)",
@@ -2880,7 +2880,7 @@
    "kickoff": "2026-12-19T17:00Z",
    "prio": 11,
    "live_score": "0-1",
-   "minute": "85'"
+   "minute": "90'+4'"
   },
   {
    "league": "Spanish Copa de la Reina",
@@ -2900,7 +2900,7 @@
    "kickoff": "2026-12-19T18:00Z",
    "prio": 13,
    "live_score": "0-1",
-   "minute": "41'"
+   "minute": "HT"
   },
   {
    "league": "Serie A",
