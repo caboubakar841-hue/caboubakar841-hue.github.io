@@ -1,7 +1,7 @@
 {
- "date": "2026-12-19 02:19 UTC",
+ "date": "2026-12-19 02:28 UTC",
  "version": "V17",
- "ts": "2026-12-19T02:19:53.497924+00:00",
+ "ts": "2026-12-19T02:28:16.608399+00:00",
  "stats": {
   "n": 601,
   "n_avant": 312,
@@ -2580,7 +2580,7 @@
    "kickoff": "2026-12-19T02:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "3'"
+   "minute": "11'"
   },
   {
    "league": "Mexican Liga BBVA MX Femenil",
@@ -2599,8 +2599,8 @@
    "day": "2026-12-19",
    "kickoff": "2026-12-19T02:00Z",
    "prio": 13,
-   "live_score": "0-0",
-   "minute": "12'"
+   "live_score": "1-0",
+   "minute": "21'"
   },
   {
    "league": "Premier League",
