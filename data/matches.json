@@ -1,7 +1,7 @@
 {
- "date": "2026-12-19 02:28 UTC",
+ "date": "2026-12-19 02:36 UTC",
  "version": "V17",
- "ts": "2026-12-19T02:28:16.608399+00:00",
+ "ts": "2026-12-19T02:36:39.875715+00:00",
  "stats": {
   "n": 601,
   "n_avant": 312,
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:770~e:401938809\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 7 s"
+  "Durée du run : 40 s"
  ],
  "tickets": [
   {
@@ -2580,7 +2580,7 @@
    "kickoff": "2026-12-19T02:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "11'"
+   "minute": "19'"
   },
   {
    "league": "Mexican Liga BBVA MX Femenil",
@@ -2599,8 +2599,8 @@
    "day": "2026-12-19",
    "kickoff": "2026-12-19T02:00Z",
    "prio": 13,
-   "live_score": "1-0",
-   "minute": "21'"
+   "live_score": "2-0",
+   "minute": "30'"
   },
   {
    "league": "Premier League",
@@ -2615,7 +2615,7 @@
    "over": "Over 2.5 55%",
    "btts": "BTTS NON 51%",
    "analyse": "2026-12-19 | Buts attendus Brentford 2.0 - Newcastle United 0.9 | 1/N/2 : 56/15/29% | base sur 13 et 13 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (8 confrontations) : Brentford 3V · 0N · Newcastle United 5V (scores : 1-2 x2, 1-5, 0-1)  ||  Brentford : 5e/20 (21 pts en 13 m.) | repos 7 j | prochains : Ipswich Town (Premier League, 7 j), Coventry City (Premier League, 11 j)  ||  Newcastle United : 11e/20 (18 pts en 13 m.) | repos 7 j | prochains : Manchester City (Premier League, 7 j), Nottingham Forest (Premier League, 11 j)",
+   "contexte": "Face-à-face (8 confrontations) : Brentford 3V · 0N · Newcastle United 5V (scores : 1-2 x2, 1-5, 0-1)  ||  Brentford : 5e/20 (21 pts en 13 m.) | repos 7 j | prochains : Ipswich Town (Premier League, 7 j), Coventry City (Premier League, 11 j), Crystal Palace (Premier League, 14 j)  ||  Newcastle United : 11e/20 (18 pts en 13 m.) | repos 7 j | prochains : Manchester City (Premier League, 7 j), Nottingham Forest (Premier League, 11 j)",
    "day": "2026-12-19",
    "kickoff": "2026-12-19T12:30Z",
    "prio": 3
@@ -2741,7 +2741,7 @@
    "over": "Over 2.5 71%",
    "btts": "BTTS OUI 63%",
    "analyse": "2026-12-19 | Buts attendus AFC Bournemouth 2.5 - Coventry City 1.1 | 1/N/2 : 68/17/15% | base sur 13 et 13 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "AFC Bournemouth : 7e/20 (21 pts en 13 m.) | repos 3 j | prochains : Tottenham Hotspur (Premier League, 7 j), Crystal Palace (Premier League, 11 j)  ||  Coventry City : 13e/20 (15 pts en 13 m.) | repos 6 j | prochains : Chelsea (Premier League, 8 j), Brentford (Premier League, 11 j)",
+   "contexte": "AFC Bournemouth : 7e/20 (21 pts en 13 m.) | repos 3 j | prochains : Tottenham Hotspur (Premier League, 7 j), Crystal Palace (Premier League, 11 j), Aston Villa (Premier League, 14 j)  ||  Coventry City : 13e/20 (15 pts en 13 m.) | repos 6 j | prochains : Chelsea (Premier League, 8 j), Brentford (Premier League, 11 j), Liverpool (Premier League, 14 j)",
    "day": "2026-12-19",
    "kickoff": "2026-12-19T15:00Z",
    "prio": 3
@@ -2759,7 +2759,7 @@
    "over": "Under 2.5 68%",
    "btts": "BTTS NON 66%",
    "analyse": "2026-12-19 | Buts attendus Leeds United 1.3 - Fulham 0.7 | 1/N/2 : 47/25/29% | base sur 13 et 13 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (4 confrontations) : Leeds United 1V · 0N · Fulham 3V (scores : 2-3, 1-2, 0-1)  ||  Leeds United : 8e/20 (20 pts en 13 m.) | repos 7 j | prochains : Aston Villa (Premier League, 7 j), Hull City (Premier League, 10 j), Everton (Premier League, 13 j)  ||  Fulham : 16e/20 (13 pts en 13 m.) | repos 7 j | prochains : Brighton & Hove Albion (Premier League, 7 j), Arsenal (Premier League, 11 j)",
+   "contexte": "Face-à-face (4 confrontations) : Leeds United 1V · 0N · Fulham 3V (scores : 2-3, 1-2, 0-1)  ||  Leeds United : 8e/20 (20 pts en 13 m.) | repos 7 j | prochains : Aston Villa (Premier League, 7 j), Hull City (Premier League, 10 j), Everton (Premier League, 13 j)  ||  Fulham : 16e/20 (13 pts en 13 m.) | repos 7 j | prochains : Brighton & Hove Albion (Premier League, 7 j), Arsenal (Premier League, 11 j), Nottingham Forest (Premier League, 14 j)",
    "day": "2026-12-19",
    "kickoff": "2026-12-19T15:00Z",
    "prio": 3
@@ -2777,7 +2777,7 @@
    "over": "Over 2.5 54%",
    "btts": "BTTS OUI 57%",
    "analyse": "2026-12-19 | Buts attendus Manchester City 1.6 - Hull City 1.3 | 1/N/2 : 44/25/31% | base sur 13 et 13 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Manchester City : 4e/20 (22 pts en 13 m.) | repos 4 j | prochains : Newcastle United (Premier League, 7 j), Everton (Premier League, 10 j)  ||  Hull City : 10e/20 (18 pts en 13 m.) | repos 5 j | prochains : Liverpool (Premier League, 7 j), Leeds United (Premier League, 10 j)",
+   "contexte": "Manchester City : 4e/20 (22 pts en 13 m.) | repos 4 j | prochains : Newcastle United (Premier League, 7 j), Everton (Premier League, 10 j)  ||  Hull City : 10e/20 (18 pts en 13 m.) | repos 5 j | prochains : Liverpool (Premier League, 7 j), Leeds United (Premier League, 10 j), Sunderland (Premier League, 14 j)",
    "day": "2026-12-19",
    "kickoff": "2026-12-19T15:00Z",
    "prio": 3
@@ -2795,7 +2795,7 @@
    "over": "Under 2.5 72%",
    "btts": "BTTS NON 59%",
    "analyse": "2026-12-19 | Buts attendus Valencia 1.0 - Espanyol 0.9 | 1/N/2 : 32/43/25% | base sur 13 et 13 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (6 confrontations) : Valencia 1V · 5N · Espanyol 0V (scores : 2-2 x3, 1-1 x2, 3-2)  ||  Valencia : 11e/20 (16 pts en 13 m.) | repos 3 j  ||  Espanyol : 12e/20 (15 pts en 13 m.) | repos 5 j",
+   "contexte": "Face-à-face (6 confrontations) : Valencia 1V · 5N · Espanyol 0V (scores : 2-2 x3, 1-1 x2, 3-2)  ||  Valencia : 11e/20 (16 pts en 13 m.) | repos 3 j | prochains : Levante (La Liga, 14 j)  ||  Espanyol : 12e/20 (15 pts en 13 m.) | repos 5 j | prochains : Barcelona (La Liga, 14 j)",
    "day": "2026-12-19",
    "kickoff": "2026-12-19T15:15Z",
    "prio": 3
@@ -2813,7 +2813,7 @@
    "over": "Under 2.5 57%",
    "btts": "BTTS NON 52%",
    "analyse": "2026-12-19 | Buts attendus AC Milan 1.4 - Como 1.0 | 1/N/2 : 50/27/23% | base sur 13 et 12 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (4 confrontations) : AC Milan 3V · 1N · Como 0V (scores : 2-1 x2, 3-1, 1-1)  ||  AC Milan : 3e/20 (28 pts en 13 m.) | repos 6 j  ||  Como : 5e/20 (25 pts en 12 m.) | repos 7 j",
+   "contexte": "Face-à-face (4 confrontations) : AC Milan 3V · 1N · Como 0V (scores : 2-1 x2, 3-1, 1-1)  ||  AC Milan : 3e/20 (28 pts en 13 m.) | repos 6 j | prochains : Monza (Serie A, 14 j)  ||  Como : 5e/20 (25 pts en 12 m.) | repos 7 j",
    "day": "2026-12-19",
    "kickoff": "2026-12-19T17:00Z",
    "prio": 3
@@ -2831,7 +2831,7 @@
    "over": "Under 2.5 71%",
    "btts": "BTTS NON 67%",
    "analyse": "2026-12-19 | Buts attendus Liverpool 1.0 - Tottenham Hotspur 0.8 | 1/N/2 : 49/27/24% | base sur 12 et 13 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (8 confrontations) : Liverpool 6V · 1N · Tottenham Hotspur 1V (scores : 2-1 x2, 4-3, 1-2)  ||  Liverpool : repos 3 j | prochains : Hull City (Premier League, 7 j), Aston Villa (Premier League, 11 j)  ||  Tottenham Hotspur : 9e/20 (20 pts en 13 m.) | repos 5 j | prochains : AFC Bournemouth (Premier League, 7 j), Brighton & Hove Albion (Premier League, 10 j)",
+   "contexte": "Face-à-face (8 confrontations) : Liverpool 6V · 1N · Tottenham Hotspur 1V (scores : 2-1 x2, 4-3, 1-2)  ||  Liverpool : repos 3 j | prochains : Hull City (Premier League, 7 j), Aston Villa (Premier League, 11 j), Coventry City (Premier League, 14 j)  ||  Tottenham Hotspur : 9e/20 (20 pts en 13 m.) | repos 5 j | prochains : AFC Bournemouth (Premier League, 7 j), Brighton & Hove Albion (Premier League, 10 j)",
    "day": "2026-12-19",
    "kickoff": "2026-12-19T17:30Z",
    "prio": 3
@@ -2849,7 +2849,7 @@
    "over": "Over 2.5 58%",
    "btts": "BTTS OUI 56%",
    "analyse": "2026-12-19 | Buts attendus Osasuna 1.0 - Villarreal 2.1 | 1/N/2 : 12/25/62% | base sur 13 et 13 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (8 confrontations) : Osasuna 0V · 3N · Villarreal 5V (scores : 2-2 x2, 0-2, 0-3)  ||  Osasuna : 16e/20 (12 pts en 13 m.) | repos 3 j  ||  Villarreal : 4e/20 (22 pts en 13 m.) | repos 4 j",
+   "contexte": "Face-à-face (8 confrontations) : Osasuna 0V · 3N · Villarreal 5V (scores : 2-2 x2, 0-2, 0-3)  ||  Osasuna : 16e/20 (12 pts en 13 m.) | repos 3 j | prochains : Real Sociedad (La Liga, 14 j)  ||  Villarreal : 4e/20 (22 pts en 13 m.) | repos 4 j",
    "day": "2026-12-19",
    "kickoff": "2026-12-19T17:30Z",
    "prio": 3
@@ -2885,7 +2885,7 @@
    "over": "Over 2.5 63%",
    "btts": "BTTS OUI 65%",
    "analyse": "2026-12-19 | Buts attendus AS Roma 2.4 - Juventus 1.1 | 1/N/2 : 51/31/19% | base sur 13 et 13 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (8 confrontations) : AS Roma 1V · 5N · Juventus 2V (scores : 1-1 x3, 1-0, 0-1)  ||  AS Roma : 4e/20 (27 pts en 13 m.) | repos 6 j  ||  Juventus : 8e/20 (18 pts en 13 m.) | repos 5 j",
+   "contexte": "Face-à-face (8 confrontations) : AS Roma 1V · 5N · Juventus 2V (scores : 1-1 x3, 1-0, 0-1)  ||  AS Roma : 4e/20 (27 pts en 13 m.) | repos 6 j | prochains : Frosinone (Serie A, 14 j)  ||  Juventus : 8e/20 (18 pts en 13 m.) | repos 5 j",
    "day": "2026-12-19",
    "kickoff": "2026-12-19T19:45Z",
    "prio": 3
@@ -2903,7 +2903,7 @@
    "over": "Over 2.5 94%",
    "btts": "BTTS OUI 76%",
    "analyse": "2026-12-19 | Buts attendus Barcelona 4.7 - Real Sociedad 1.4 | 1/N/2 : 80/5/15% | base sur 14 et 13 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (8 confrontations) : Barcelona 5V · 0N · Real Sociedad 3V (scores : 1-2 x2, 4-1, 1-0)  ||  Barcelona : 1e/20 (39 pts en 14 m.) | repos 4 j  ||  Real Sociedad : 7e/20 (21 pts en 13 m.) | repos 3 j",
+   "contexte": "Face-à-face (8 confrontations) : Barcelona 5V · 0N · Real Sociedad 3V (scores : 1-2 x2, 4-1, 1-0)  ||  Barcelona : 1e/20 (39 pts en 14 m.) | repos 4 j | prochains : Espanyol (La Liga, 14 j)  ||  Real Sociedad : 7e/20 (21 pts en 13 m.) | repos 3 j | prochains : Osasuna (La Liga, 14 j)",
    "day": "2026-12-19",
    "kickoff": "2026-12-19T20:00Z",
    "prio": 3
@@ -3101,7 +3101,7 @@
    "over": "Under 2.5 51%",
    "btts": "BTTS OUI 53%",
    "analyse": "2026-12-19 | Buts attendus Sheffield Wednesday 1.2 - Luton Town 1.4 | 1/N/2 : 32/26/42% | base sur 15 et 14 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Sheffield Wednesday : 15e/24 (18 pts en 15 m.) | repos 9 j | prochains : Burton Albion (League One, 7 j), Mansfield Town (League One, 10 j), Huddersfield Town (League One, 13 j)  ||  Luton Town : 7e/24 (24 pts en 14 m.) | repos 7 j | prochains : Bromley (League One, 7 j), AFC Wimbledon (League One, 10 j)",
+   "contexte": "Sheffield Wednesday : 15e/24 (18 pts en 15 m.) | repos 9 j | prochains : Burton Albion (League One, 7 j), Mansfield Town (League One, 10 j), Huddersfield Town (League One, 13 j)  ||  Luton Town : 7e/24 (24 pts en 14 m.) | repos 7 j | prochains : Bromley (League One, 7 j), AFC Wimbledon (League One, 10 j), Plymouth Argyle (League One, 14 j)",
    "day": "2026-12-19",
    "kickoff": "2026-12-19T12:30Z",
    "prio": 9
@@ -3119,7 +3119,7 @@
    "over": "Under 2.5 87%",
    "btts": "BTTS NON 79%",
    "analyse": "2026-12-19 | Buts attendus Northampton Town 0.6 - Exeter City 0.6 | 1/N/2 : 30/41/28% | base sur 15 et 15 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Northampton Town : 18e/24 (16 pts en 15 m.) | enjeu fort (proche d'une zone cle) | repos 7 j | prochains : Chesterfield (League Two, 7 j), Cheltenham Town (League Two, 10 j)  ||  Exeter City : 8e/24 (23 pts en 15 m.) | enjeu fort (proche d'une zone cle) | repos 7 j | prochains : Newport County (League Two, 7 j), Swindon Town (League Two, 10 j)",
+   "contexte": "Northampton Town : 18e/24 (16 pts en 15 m.) | enjeu fort (proche d'une zone cle) | repos 7 j | prochains : Chesterfield (League Two, 7 j), Cheltenham Town (League Two, 10 j), Bristol Rovers (League Two, 14 j)  ||  Exeter City : 8e/24 (23 pts en 15 m.) | enjeu fort (proche d'une zone cle) | repos 7 j | prochains : Newport County (League Two, 7 j), Swindon Town (League Two, 10 j), Gillingham (League Two, 14 j)",
    "day": "2026-12-19",
    "kickoff": "2026-12-19T12:30Z",
    "prio": 9
@@ -3137,7 +3137,7 @@
    "over": "Under 2.5 59%",
    "btts": "BTTS NON 53%",
    "analyse": "2026-12-19 | Buts attendus CD Sabadell 1.2 - Las Palmas 1.1 | 1/N/2 : 40/28/31% | base sur 15 et 14 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "CD Sabadell : 15e/22 (17 pts en 15 m.) | repos 7 j  ||  Las Palmas : 11e/22 (20 pts en 14 m.) | repos 7 j",
+   "contexte": "CD Sabadell : 15e/22 (17 pts en 15 m.) | repos 7 j | prochains : Girona (La Liga 2, 14 j)  ||  Las Palmas : 11e/22 (20 pts en 14 m.) | repos 7 j",
    "day": "2026-12-19",
    "kickoff": "2026-12-19T13:00Z",
    "prio": 9
