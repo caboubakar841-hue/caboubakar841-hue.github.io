@@ -1,7 +1,7 @@
 {
- "date": "2026-12-19 14:02 UTC",
+ "date": "2026-12-19 14:11 UTC",
  "version": "V17",
- "ts": "2026-12-19T14:02:56.823307+00:00",
+ "ts": "2026-12-19T14:11:18.648648+00:00",
  "stats": {
   "n": 620,
   "n_avant": 331,
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:770~e:401938809\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 3 s"
+  "Durée du run : 6 s"
  ],
  "tickets": [
   {
@@ -2580,7 +2580,7 @@
    "kickoff": "2026-12-19T12:30Z",
    "prio": 3,
    "live_score": "1-4",
-   "minute": "73'"
+   "minute": "81'"
   },
   {
    "league": "La Liga",
@@ -2600,7 +2600,7 @@
    "kickoff": "2026-12-19T13:00Z",
    "prio": 3,
    "live_score": "2-0",
-   "minute": "HT"
+   "minute": "50'"
   },
   {
    "league": "Serie A",
@@ -2620,7 +2620,7 @@
    "kickoff": "2026-12-19T14:00Z",
    "prio": 3,
    "live_score": "0-0",
-   "minute": "3'"
+   "minute": "11'"
   },
   {
    "league": "Championship",
@@ -2640,7 +2640,7 @@
    "kickoff": "2026-12-19T12:30Z",
    "prio": 9,
    "live_score": "0-2",
-   "minute": "73'"
+   "minute": "81'"
   },
   {
    "league": "Championship",
@@ -2659,8 +2659,8 @@
    "day": "2026-12-19",
    "kickoff": "2026-12-19T12:30Z",
    "prio": 9,
-   "live_score": "1-3",
-   "minute": "75'"
+   "live_score": "1-4",
+   "minute": "83'"
   },
   {
    "league": "Championship",
@@ -2680,7 +2680,7 @@
    "kickoff": "2026-12-19T12:30Z",
    "prio": 9,
    "live_score": "1-1",
-   "minute": "75'"
+   "minute": "83'"
   },
   {
    "league": "Championship",
@@ -2700,7 +2700,7 @@
    "kickoff": "2026-12-19T12:30Z",
    "prio": 9,
    "live_score": "1-1",
-   "minute": "75'"
+   "minute": "83'"
   },
   {
    "league": "Championship",
@@ -2720,7 +2720,7 @@
    "kickoff": "2026-12-19T12:30Z",
    "prio": 9,
    "live_score": "3-2",
-   "minute": "74'"
+   "minute": "83'"
   },
   {
    "league": "League One",
@@ -2740,7 +2740,7 @@
    "kickoff": "2026-12-19T12:30Z",
    "prio": 9,
    "live_score": "2-3",
-   "minute": "69'"
+   "minute": "77'"
   },
   {
    "league": "League One",
@@ -2760,7 +2760,7 @@
    "kickoff": "2026-12-19T12:30Z",
    "prio": 9,
    "live_score": "1-1",
-   "minute": "72'"
+   "minute": "80'"
   },
   {
    "league": "League Two",
@@ -2780,7 +2780,7 @@
    "kickoff": "2026-12-19T12:30Z",
    "prio": 9,
    "live_score": "2-2",
-   "minute": "74'"
+   "minute": "82'"
   },
   {
    "league": "La Liga 2",
@@ -2800,7 +2800,27 @@
    "kickoff": "2026-12-19T13:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "HT"
+   "minute": "49'"
+  },
+  {
+   "league": "Serie B",
+   "home": "Benevento",
+   "away": "Pisa",
+   "status": "live",
+   "conf": 76,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "2-1 (9%) · 1-2 (7%)",
+   "double_chance": "12 76%",
+   "corner": "N/D",
+   "over": "Over 2.5 55%",
+   "btts": "BTTS OUI 57%",
+   "analyse": "2026-12-19 | Buts attendus Benevento 1.7 - Pisa 1.2 | 1/N/2 : 48/24/28% | base sur 15 et 15 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (2 confrontations) : Benevento 0V · 1N · Pisa 1V (scores : 0-0, 0-2) - trop peu pour influer  ||  Benevento : 7e/20 (22 pts en 15 m.) | enjeu fort (proche d'une zone cle) | repos 7 j | prochains : Virtus Entella (Serie B, 8 j)  ||  Pisa : 11e/20 (21 pts en 15 m.) | enjeu fort (proche d'une zone cle) | repos 7 j | prochains : Cesena (Serie B, 8 j)",
+   "day": "2026-12-19",
+   "kickoff": "2026-12-19T14:00Z",
+   "prio": 9,
+   "live_score": "0-0",
+   "minute": "9'"
   },
   {
    "league": "Serie B",
@@ -2820,7 +2840,7 @@
    "kickoff": "2026-12-19T14:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "1'"
+   "minute": "9'"
   },
   {
    "league": "Serie B",
@@ -2840,7 +2860,7 @@
    "kickoff": "2026-12-19T14:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "1'"
+   "minute": "9'"
   },
   {
    "league": "Serie B",
@@ -2859,8 +2879,28 @@
    "day": "2026-12-19",
    "kickoff": "2026-12-19T14:00Z",
    "prio": 9,
+   "live_score": "1-0",
+   "minute": "9'"
+  },
+  {
+   "league": "Serie B",
+   "home": "Vicenza",
+   "away": "Sudtirol",
+   "status": "live",
+   "conf": 74,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "1-2 (9%) · 2-1 (7%)",
+   "double_chance": "12 74%",
+   "corner": "N/D",
+   "over": "Under 2.5 51%",
+   "btts": "BTTS OUI 53%",
+   "analyse": "2026-12-19 | Buts attendus Vicenza 1.2 - Sudtirol 1.4 | 1/N/2 : 32/26/42% | base sur 15 et 15 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Vicenza : 19e/20 (9 pts en 15 m.) | repos 7 j | prochains : Arezzo (Serie B, 8 j)  ||  Sudtirol : 12e/20 (21 pts en 15 m.) | enjeu fort (proche d'une zone cle) | repos 6 j | prochains : Carrarese (Serie B, 8 j)",
+   "day": "2026-12-19",
+   "kickoff": "2026-12-19T14:00Z",
+   "prio": 9,
    "live_score": "0-0",
-   "minute": "1'"
+   "minute": "8'"
   },
   {
    "league": "Super Lig",
@@ -2880,7 +2920,7 @@
    "kickoff": "2026-12-19T13:00Z",
    "prio": 9,
    "live_score": "1-1",
-   "minute": "HT"
+   "minute": "51'"
   },
   {
    "league": "South African Premiership",
@@ -2900,7 +2940,7 @@
    "kickoff": "2026-12-19T13:30Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "32'"
+   "minute": "41'"
   },
   {
    "league": "South African Premiership",
@@ -2919,8 +2959,8 @@
    "day": "2026-12-19",
    "kickoff": "2026-12-19T13:30Z",
    "prio": 9,
-   "live_score": "0-0",
-   "minute": "33'"
+   "live_score": "0-1",
+   "minute": "41'"
   },
   {
    "league": "Indian Football League",
@@ -2940,7 +2980,7 @@
    "kickoff": "2026-12-19T13:00Z",
    "prio": 10,
    "live_score": "1-1",
-   "minute": "HT"
+   "minute": "53'"
   },
   {
    "league": "Women's Super League (F)",
@@ -2960,7 +3000,7 @@
    "kickoff": "2026-12-19T12:45Z",
    "prio": 11,
    "live_score": "0-0",
-   "minute": "60'"
+   "minute": "68'"
   },
   {
    "league": "Women's Super League (F)",
@@ -2980,7 +3020,7 @@
    "kickoff": "2026-12-19T12:45Z",
    "prio": 11,
    "live_score": "1-2",
-   "minute": "62'"
+   "minute": "70'"
   },
   {
    "league": "Dutch Vrouwen Eredivisie",
@@ -3000,7 +3040,7 @@
    "kickoff": "2026-12-19T13:00Z",
    "prio": 13,
    "live_score": "0-3",
-   "minute": "HT"
+   "minute": "48'"
   },
   {
    "league": "Bundesliga",
@@ -3253,42 +3293,6 @@
    "day": "2026-12-19",
    "kickoff": "2026-12-19T20:00Z",
    "prio": 3
-  },
-  {
-   "league": "Serie B",
-   "home": "Benevento",
-   "away": "Pisa",
-   "status": "today",
-   "conf": 76,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "2-1 (9%) · 1-2 (7%)",
-   "double_chance": "12 76%",
-   "corner": "N/D",
-   "over": "Over 2.5 55%",
-   "btts": "BTTS OUI 57%",
-   "analyse": "2026-12-19 | Buts attendus Benevento 1.7 - Pisa 1.2 | 1/N/2 : 48/24/28% | base sur 15 et 15 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (2 confrontations) : Benevento 0V · 1N · Pisa 1V (scores : 0-0, 0-2) - trop peu pour influer  ||  Benevento : 7e/20 (22 pts en 15 m.) | enjeu fort (proche d'une zone cle) | repos 7 j | prochains : Virtus Entella (Serie B, 8 j)  ||  Pisa : 11e/20 (21 pts en 15 m.) | enjeu fort (proche d'une zone cle) | repos 7 j | prochains : Cesena (Serie B, 8 j)",
-   "day": "2026-12-19",
-   "kickoff": "2026-12-19T14:00Z",
-   "prio": 9
-  },
-  {
-   "league": "Serie B",
-   "home": "Vicenza",
-   "away": "Sudtirol",
-   "status": "today",
-   "conf": 74,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "1-2 (9%) · 2-1 (7%)",
-   "double_chance": "12 74%",
-   "corner": "N/D",
-   "over": "Under 2.5 51%",
-   "btts": "BTTS OUI 53%",
-   "analyse": "2026-12-19 | Buts attendus Vicenza 1.2 - Sudtirol 1.4 | 1/N/2 : 32/26/42% | base sur 15 et 15 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Vicenza : 19e/20 (9 pts en 15 m.) | repos 7 j | prochains : Arezzo (Serie B, 8 j)  ||  Sudtirol : 12e/20 (21 pts en 15 m.) | enjeu fort (proche d'une zone cle) | repos 6 j | prochains : Carrarese (Serie B, 8 j)",
-   "day": "2026-12-19",
-   "kickoff": "2026-12-19T14:00Z",
-   "prio": 9
   },
   {
    "league": "Championship",
@@ -3718,6 +3722,42 @@
    "btts": "BTTS OUI 53%",
    "analyse": "2026-12-19 | Buts attendus York City 1.9 - Crawley Town 1.0 | 1/N/2 : 59/22/19% | base sur 15 et 14 matchs joues | modele Poisson, aucun aleatoire",
    "contexte": "York City : 13e/24 (20 pts en 15 m.) | repos 7 j | prochains : Oldham Athletic (League Two, 7 j), Fleetwood Town (League Two, 10 j), Salford City (League Two, 13 j)  ||  Crawley Town : 20e/24 (14 pts en 14 m.) | repos 7 j | prochains : Gillingham (League Two, 7 j), Colchester United (League Two, 10 j), Swindon Town (League Two, 13 j)",
+   "day": "2026-12-19",
+   "kickoff": "2026-12-19T15:00Z",
+   "prio": 9
+  },
+  {
+   "league": "Pro League",
+   "home": "Waasland-Beveren",
+   "away": "KV Mechelen",
+   "status": "today",
+   "conf": 69,
+   "victoire": "Victoire Waasland-Beveren",
+   "score_exact": "2-1 (10%) · 3-1 (8%)",
+   "double_chance": "1X 87%",
+   "corner": "N/D",
+   "over": "Over 2.5 63%",
+   "btts": "BTTS OUI 53%",
+   "analyse": "2026-12-19 | Buts attendus Waasland-Beveren 2.3 - KV Mechelen 0.9 | 1/N/2 : 69/18/13% | base sur 10 et 10 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Waasland-Beveren : 7e/18 (14 pts en 10 m.) | repos 7 j | prochains : RAAL La Louvière (Pro League, 7 j)  ||  KV Mechelen : 15e/18 (10 pts en 10 m.) | repos 6 j | prochains : Zulte-Waregem (Pro League, 8 j)",
+   "day": "2026-12-19",
+   "kickoff": "2026-12-19T15:00Z",
+   "prio": 9
+  },
+  {
+   "league": "Scottish Premiership",
+   "home": "Dundee United",
+   "away": "Kilmarnock",
+   "status": "today",
+   "conf": 69,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "1-2 (8%) · 2-1 (7%)",
+   "double_chance": "12 69%",
+   "corner": "N/D",
+   "over": "Over 2.5 62%",
+   "btts": "BTTS OUI 68%",
+   "analyse": "2026-12-19 | Buts attendus Dundee United 1.7 - Kilmarnock 1.6 | 1/N/2 : 33/31/36% | base sur 12 et 14 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (8 confrontations) : Dundee United 1V · 4N · Kilmarnock 3V (scores : 1-1 x3, 3-3, 0-1)  ||  Dundee United : 5e/12 (19 pts en 12 m.) | repos 7 j | prochains : Falkirk (Scottish Premiership, 7 j), Celtic (Scottish Premiership, 11 j), Dundee (Scottish Premiership, 14 j)  ||  Kilmarnock : 6e/12 (18 pts en 14 m.) | repos 7 j | prochains : Rangers (Scottish Premiership, 7 j), Falkirk (Scottish Premiership, 11 j), Heart of Midlothian (Scottish Premiership, 14 j)",
    "day": "2026-12-19",
    "kickoff": "2026-12-19T15:00Z",
    "prio": 9
