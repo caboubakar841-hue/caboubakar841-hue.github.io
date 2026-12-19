@@ -1,7 +1,7 @@
 {
- "date": "2026-12-19 13:28 UTC",
+ "date": "2026-12-19 13:37 UTC",
  "version": "V17",
- "ts": "2026-12-19T13:28:56.450156+00:00",
+ "ts": "2026-12-19T13:37:20.026584+00:00",
  "stats": {
   "n": 617,
   "n_avant": 328,
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:770~e:401938809\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 6 s"
+  "Durée du run : 3 s"
  ],
  "tickets": [
   {
@@ -2580,7 +2580,7 @@
    "kickoff": "2026-12-19T12:30Z",
    "prio": 3,
    "live_score": "1-1",
-   "minute": "HT"
+   "minute": "47'"
   },
   {
    "league": "La Liga",
@@ -2599,8 +2599,8 @@
    "day": "2026-12-19",
    "kickoff": "2026-12-19T13:00Z",
    "prio": 3,
-   "live_score": "1-0",
-   "minute": "27'"
+   "live_score": "2-0",
+   "minute": "36'"
   },
   {
    "league": "Championship",
@@ -2620,7 +2620,7 @@
    "kickoff": "2026-12-19T12:30Z",
    "prio": 9,
    "live_score": "0-1",
-   "minute": "HT"
+   "minute": "48'"
   },
   {
    "league": "Championship",
@@ -2640,7 +2640,7 @@
    "kickoff": "2026-12-19T12:30Z",
    "prio": 9,
    "live_score": "1-1",
-   "minute": "HT"
+   "minute": "50'"
   },
   {
    "league": "Championship",
@@ -2660,7 +2660,7 @@
    "kickoff": "2026-12-19T12:30Z",
    "prio": 9,
    "live_score": "1-1",
-   "minute": "HT"
+   "minute": "50'"
   },
   {
    "league": "Championship",
@@ -2680,7 +2680,7 @@
    "kickoff": "2026-12-19T12:30Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "HT"
+   "minute": "49'"
   },
   {
    "league": "Championship",
@@ -2700,7 +2700,7 @@
    "kickoff": "2026-12-19T12:30Z",
    "prio": 9,
    "live_score": "3-1",
-   "minute": "HT"
+   "minute": "49'"
   },
   {
    "league": "League One",
@@ -2740,7 +2740,7 @@
    "kickoff": "2026-12-19T12:30Z",
    "prio": 9,
    "live_score": "1-1",
-   "minute": "HT"
+   "minute": "47'"
   },
   {
    "league": "League Two",
@@ -2760,7 +2760,7 @@
    "kickoff": "2026-12-19T12:30Z",
    "prio": 9,
    "live_score": "1-2",
-   "minute": "HT"
+   "minute": "49'"
   },
   {
    "league": "La Liga 2",
@@ -2780,7 +2780,7 @@
    "kickoff": "2026-12-19T13:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "29'"
+   "minute": "37'"
   },
   {
    "league": "2. Bundesliga",
@@ -2799,8 +2799,8 @@
    "day": "2026-12-19",
    "kickoff": "2026-12-19T12:00Z",
    "prio": 9,
-   "live_score": "2-3",
-   "minute": "70'"
+   "live_score": "3-3",
+   "minute": "78'"
   },
   {
    "league": "2. Bundesliga",
@@ -2819,8 +2819,8 @@
    "day": "2026-12-19",
    "kickoff": "2026-12-19T12:00Z",
    "prio": 9,
-   "live_score": "0-2",
-   "minute": "70'"
+   "live_score": "1-2",
+   "minute": "78'"
   },
   {
    "league": "2. Bundesliga",
@@ -2840,7 +2840,7 @@
    "kickoff": "2026-12-19T12:00Z",
    "prio": 9,
    "live_score": "1-1",
-   "minute": "68'"
+   "minute": "76'"
   },
   {
    "league": "Super Lig",
@@ -2859,8 +2859,48 @@
    "day": "2026-12-19",
    "kickoff": "2026-12-19T13:00Z",
    "prio": 9,
-   "live_score": "0-1",
-   "minute": "28'"
+   "live_score": "1-1",
+   "minute": "37'"
+  },
+  {
+   "league": "South African Premiership",
+   "home": "Marumo Gallants",
+   "away": "Kaizer Chiefs",
+   "status": "live",
+   "conf": 73,
+   "victoire": "Serré : Nul ou Marumo Gallants",
+   "score_exact": "0-0 (19%) · 1-0 (15%)",
+   "double_chance": "1X 73%",
+   "corner": "N/D",
+   "over": "Under 2.5 75%",
+   "btts": "BTTS NON 65%",
+   "analyse": "2026-12-19 | Buts attendus Marumo Gallants 1.0 - Kaizer Chiefs 0.7 | 1/N/2 : 36/37/27% | base sur 3 et 3 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (6 confrontations) : Marumo Gallants 1V · 3N · Kaizer Chiefs 2V (scores : 1-1 x3, 1-2, 2-1)  ||  Marumo Gallants : repos 4 j  ||  Kaizer Chiefs : repos 4 j",
+   "day": "2026-12-19",
+   "kickoff": "2026-12-19T13:30Z",
+   "prio": 9,
+   "live_score": "0-0",
+   "minute": "7'"
+  },
+  {
+   "league": "South African Premiership",
+   "home": "Sekhukhune United FC",
+   "away": "Golden Arrows",
+   "status": "live",
+   "conf": 71,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "0-1 (19%) · 1-0 (18%)",
+   "double_chance": "12 71%",
+   "corner": "N/D",
+   "over": "Under 2.5 79%",
+   "btts": "BTTS NON 74%",
+   "analyse": "2026-12-19 | Buts attendus Sekhukhune United FC 0.6 - Golden Arrows 0.9 | 1/N/2 : 31/29/40% | base sur 2 et 2 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "⚠️ Peu ou pas de données pour : Sekhukhune United FC, Golden Arrows (estimation neutre, très incertaine). Face-à-face (8 confrontations) : Sekhukhune United FC 4V · 1N · Golden Arrows 3V (scores : 1-0 x3, 0-1 x2, 0-0)  ||  Sekhukhune United FC : repos 14 j  ||  Golden Arrows : repos 3 j",
+   "day": "2026-12-19",
+   "kickoff": "2026-12-19T13:30Z",
+   "prio": 9,
+   "live_score": "0-0",
+   "minute": "7'"
   },
   {
    "league": "Indian Football League",
@@ -2880,7 +2920,7 @@
    "kickoff": "2026-12-19T13:00Z",
    "prio": 10,
    "live_score": "1-1",
-   "minute": "29'"
+   "minute": "38'"
   },
   {
    "league": "Women's Super League (F)",
@@ -2900,7 +2940,7 @@
    "kickoff": "2026-12-19T12:45Z",
    "prio": 11,
    "live_score": "0-0",
-   "minute": "44'"
+   "minute": "HT"
   },
   {
    "league": "Women's Super League (F)",
@@ -2920,7 +2960,7 @@
    "kickoff": "2026-12-19T12:45Z",
    "prio": 11,
    "live_score": "1-1",
-   "minute": "43'"
+   "minute": "HT"
   },
   {
    "league": "Dutch Vrouwen Eredivisie",
@@ -2940,7 +2980,7 @@
    "kickoff": "2026-12-19T13:00Z",
    "prio": 13,
    "live_score": "0-1",
-   "minute": "28'"
+   "minute": "35'"
   },
   {
    "league": "Serie A",
@@ -3211,24 +3251,6 @@
    "day": "2026-12-19",
    "kickoff": "2026-12-19T20:00Z",
    "prio": 3
-  },
-  {
-   "league": "South African Premiership",
-   "home": "Marumo Gallants",
-   "away": "Kaizer Chiefs",
-   "status": "today",
-   "conf": 73,
-   "victoire": "Serré : Nul ou Marumo Gallants",
-   "score_exact": "0-0 (19%) · 1-0 (15%)",
-   "double_chance": "1X 73%",
-   "corner": "N/D",
-   "over": "Under 2.5 75%",
-   "btts": "BTTS NON 65%",
-   "analyse": "2026-12-19 | Buts attendus Marumo Gallants 1.0 - Kaizer Chiefs 0.7 | 1/N/2 : 36/37/27% | base sur 3 et 3 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (6 confrontations) : Marumo Gallants 1V · 3N · Kaizer Chiefs 2V (scores : 1-1 x3, 1-2, 2-1)  ||  Marumo Gallants : repos 4 j  ||  Kaizer Chiefs : repos 4 j",
-   "day": "2026-12-19",
-   "kickoff": "2026-12-19T13:30Z",
-   "prio": 9
   },
   {
    "league": "Serie B",
@@ -3658,6 +3680,24 @@
    "btts": "BTTS NON 56%",
    "analyse": "2026-12-19 | Buts attendus Newport County 1.8 - Oldham Athletic 0.7 | 1/N/2 : 63/22/14% | base sur 15 et 15 matchs joues | modele Poisson, aucun aleatoire",
    "contexte": "Face-à-face (2 confrontations) : Newport County 1V · 0N · Oldham Athletic 1V (scores : 0-3, 3-2) - trop peu pour influer  ||  Newport County : 12e/24 (20 pts en 15 m.) | repos 7 j | prochains : Exeter City (League Two, 7 j), Shrewsbury Town (League Two, 10 j), Barnet (League Two, 13 j)  ||  Oldham Athletic : 21e/24 (13 pts en 15 m.) | enjeu fort (proche d'une zone cle) | repos 7 j | prochains : York City (League Two, 7 j), Grimsby Town (League Two, 10 j), Crewe Alexandra (League Two, 13 j)",
+   "day": "2026-12-19",
+   "kickoff": "2026-12-19T15:00Z",
+   "prio": 9
+  },
+  {
+   "league": "League Two",
+   "home": "Port Vale",
+   "away": "Rotherham United",
+   "status": "today",
+   "conf": 69,
+   "victoire": "Victoire Port Vale",
+   "score_exact": "2-1 (10%) · 3-1 (8%)",
+   "double_chance": "1X 87%",
+   "corner": "N/D",
+   "over": "Over 2.5 65%",
+   "btts": "BTTS OUI 56%",
+   "analyse": "2026-12-19 | Buts attendus Port Vale 2.4 - Rotherham United 1.0 | 1/N/2 : 69/18/13% | base sur 15 et 14 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Port Vale : 4e/24 (26 pts en 15 m.) | enjeu fort (proche d'une zone cle) | repos 4 j | prochains : Cheltenham Town (League Two, 7 j), Bristol Rovers (League Two, 10 j), Fleetwood Town (League Two, 13 j)  ||  Rotherham United : 23e/24 (11 pts en 14 m.) | repos 7 j | prochains : Rochdale (League Two, 7 j), Accrington Stanley (League Two, 10 j), Colchester United (League Two, 13 j)",
    "day": "2026-12-19",
    "kickoff": "2026-12-19T15:00Z",
    "prio": 9
