@@ -1,7 +1,7 @@
 {
- "date": "2026-12-19 20:06 UTC",
+ "date": "2026-12-19 20:14 UTC",
  "version": "V17",
- "ts": "2026-12-19T20:06:03.156562+00:00",
+ "ts": "2026-12-19T20:14:22.140211+00:00",
  "stats": {
   "n": 702,
   "n_avant": 413,
@@ -2579,8 +2579,8 @@
    "day": "2026-12-19",
    "kickoff": "2026-12-19T20:00Z",
    "prio": 3,
-   "live_score": "0-0",
-   "minute": "2'"
+   "live_score": "2-0",
+   "minute": "10'"
   },
   {
    "league": "Serie A",
@@ -2600,7 +2600,7 @@
    "kickoff": "2026-12-19T19:45Z",
    "prio": 3,
    "live_score": "0-1",
-   "minute": "21'"
+   "minute": "29'"
   },
   {
    "league": "La Liga 2",
@@ -2619,8 +2619,8 @@
    "day": "2026-12-19",
    "kickoff": "2026-12-19T20:00Z",
    "prio": 9,
-   "live_score": "0-0",
-   "minute": "5'"
+   "live_score": "0-2",
+   "minute": "13'"
   },
   {
    "league": "Serie B",
@@ -2640,7 +2640,7 @@
    "kickoff": "2026-12-19T18:30Z",
    "prio": 9,
    "live_score": "0-2",
-   "minute": "74'"
+   "minute": "82'"
   },
   {
    "league": "2. Bundesliga",
@@ -2660,7 +2660,7 @@
    "kickoff": "2026-12-19T19:30Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "35'"
+   "minute": "44'"
   },
   {
    "league": "Eredivisie",
@@ -2680,7 +2680,7 @@
    "kickoff": "2026-12-19T20:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "3'"
+   "minute": "11'"
   },
   {
    "league": "Pro League",
@@ -2700,7 +2700,7 @@
    "kickoff": "2026-12-19T19:45Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "21'"
+   "minute": "29'"
   },
   {
    "league": "Pro League",
@@ -2720,7 +2720,7 @@
    "kickoff": "2026-12-19T19:45Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "21'"
+   "minute": "29'"
   },
   {
    "league": "Dutch Keuken Kampioen Divisie",
@@ -2740,7 +2740,7 @@
    "kickoff": "2026-12-19T19:00Z",
    "prio": 10,
    "live_score": "0-0",
-   "minute": "49'"
+   "minute": "57'"
   },
   {
    "league": "Première Ligue féminine (F)",
@@ -2759,8 +2759,8 @@
    "day": "2026-12-19",
    "kickoff": "2026-12-19T20:00Z",
    "prio": 11,
-   "live_score": "0-0",
-   "minute": "5'"
+   "live_score": "1-0",
+   "minute": "14'"
   },
   {
    "league": "CAF Confederation Cup",
@@ -2780,7 +2780,7 @@
    "kickoff": "2026-12-19T19:00Z",
    "prio": 13,
    "live_score": "0-2",
-   "minute": "48'"
+   "minute": "56'"
   },
   {
    "league": "Liga Portugal",
