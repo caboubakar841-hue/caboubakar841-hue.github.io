@@ -1,7 +1,7 @@
 {
- "date": "2026-12-19 21:13 UTC",
+ "date": "2026-12-19 21:21 UTC",
  "version": "V17",
- "ts": "2026-12-19T21:13:27.586353+00:00",
+ "ts": "2026-12-19T21:21:48.816923+00:00",
  "stats": {
   "n": 704,
   "n_avant": 415,
@@ -27,14 +27,14 @@
   "Compétitions suivies : 92 dont 16 découvertes automatiquement",
   "Matchs trouvés aujourd'hui par compétition : bel.1 2, esp.1 1, esp.2 1, ita.1 1, ger.2 1, ned.1 1, por.1 1, fra.w.1 1, fra.coupe_de_france 1, arg.2 1",
   "Matchs ignorés car illisibles : 0",
-  "Matchs sans données masqués (remplacés par d'autres) : 50",
+  "Matchs sans données masqués (remplacés par d'autres) : 51",
   "Matchs africains affichés (à venir / live) : 0",
-  "Matchs ajoutés par le filet « tous les matchs ESPN » : 35",
+  "Matchs ajoutés par le filet « tous les matchs ESPN » : 33",
   "Cartes à venir affichées : 40 (jours : 2026-12-19, 2026-12-20, 2026-12-21)",
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:770~e:401938809\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 4 s"
+  "Durée du run : 7 s"
  ],
  "tickets": [
   {
@@ -2579,8 +2579,8 @@
    "day": "2026-12-19",
    "kickoff": "2026-12-19T20:00Z",
    "prio": 3,
-   "live_score": "2-0",
-   "minute": "46'"
+   "live_score": "3-0",
+   "minute": "55'"
   },
   {
    "league": "Serie A",
@@ -2600,7 +2600,7 @@
    "kickoff": "2026-12-19T19:45Z",
    "prio": 3,
    "live_score": "0-2",
-   "minute": "68'"
+   "minute": "77'"
   },
   {
    "league": "La Liga 2",
@@ -2620,7 +2620,7 @@
    "kickoff": "2026-12-19T20:00Z",
    "prio": 9,
    "live_score": "0-3",
-   "minute": "52'"
+   "minute": "61'"
   },
   {
    "league": "2. Bundesliga",
@@ -2639,8 +2639,8 @@
    "day": "2026-12-19",
    "kickoff": "2026-12-19T19:30Z",
    "prio": 9,
-   "live_score": "2-2",
-   "minute": "83'"
+   "live_score": "2-3",
+   "minute": "90'+1'"
   },
   {
    "league": "Eredivisie",
@@ -2660,7 +2660,7 @@
    "kickoff": "2026-12-19T20:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "51'"
+   "minute": "60'"
   },
   {
    "league": "Liga Portugal",
@@ -2680,7 +2680,7 @@
    "kickoff": "2026-12-19T20:30Z",
    "prio": 9,
    "live_score": "1-1",
-   "minute": "41'"
+   "minute": "45'+4'"
   },
   {
    "league": "Pro League",
@@ -2700,7 +2700,7 @@
    "kickoff": "2026-12-19T19:45Z",
    "prio": 9,
    "live_score": "2-1",
-   "minute": "70'"
+   "minute": "79'"
   },
   {
    "league": "Pro League",
@@ -2720,7 +2720,7 @@
    "kickoff": "2026-12-19T19:45Z",
    "prio": 9,
    "live_score": "1-3",
-   "minute": "70'"
+   "minute": "78'"
   },
   {
    "league": "Argentine Nacional B",
@@ -2740,7 +2740,7 @@
    "kickoff": "2026-12-19T20:30Z",
    "prio": 10,
    "live_score": "1-1",
-   "minute": "38'"
+   "minute": "45'+1'"
   },
   {
    "league": "Première Ligue féminine (F)",
@@ -2760,7 +2760,7 @@
    "kickoff": "2026-12-19T20:00Z",
    "prio": 11,
    "live_score": "4-0",
-   "minute": "53'"
+   "minute": "61'"
   },
   {
    "league": "Club Friendly",
@@ -2814,24 +2814,6 @@
    "contexte": "Once Caldas : repos 10 j  ||  América de Cali : repos 11 j",
    "day": "2026-12-19",
    "kickoff": "2026-12-19T23:00Z",
-   "prio": 13
-  },
-  {
-   "league": "Club Friendly",
-   "home": "SC Penedense",
-   "away": "CRB",
-   "status": "today",
-   "conf": 79,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "1-2 (9%) · 2-1 (7%)",
-   "double_chance": "12 79%",
-   "corner": "N/D",
-   "over": "Over 2.5 72%",
-   "btts": "BTTS OUI 71%",
-   "analyse": "2026-12-19 | Buts attendus SC Penedense 1.7 - CRB 2.1 | 1/N/2 : 32/21/47% | base sur 0 et 13 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "⚠️ Peu ou pas de données pour : SC Penedense (estimation neutre, très incertaine). SC Penedense  ||  CRB : repos 35 j",
-   "day": "2026-12-19",
-   "kickoff": "2026-12-19T18:15Z",
    "prio": 13
   },
   {
@@ -3483,6 +3465,24 @@
    "prio": 9
   },
   {
+   "league": "Pro League",
+   "home": "Sint-Truidense",
+   "away": "KV Kortrijk",
+   "status": "today",
+   "conf": 64,
+   "victoire": "Victoire Sint-Truidense",
+   "score_exact": "2-1 (9%) · 3-1 (7%)",
+   "double_chance": "1X 87%",
+   "corner": "N/D",
+   "over": "Over 2.5 63%",
+   "btts": "BTTS OUI 57%",
+   "analyse": "2026-12-20 | Buts attendus Sint-Truidense 2.4 - KV Kortrijk 0.9 | 1/N/2 : 64/23/13% | base sur 10 et 10 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (8 confrontations) : Sint-Truidense 4V · 3N · KV Kortrijk 1V (scores : 1-0 x3, 0-0, 1-1)  ||  Sint-Truidense : 16e/18 (9 pts en 10 m.) | repos 3 j | prochains : Anderlecht (Pro League, 7 j)  ||  KV Kortrijk : 18e/18 (6 pts en 10 m.) | repos 8 j | prochains : Cercle Brugge KSV (Pro League, 6 j)",
+   "day": "2026-12-20",
+   "kickoff": "2026-12-20T15:00Z",
+   "prio": 9
+  },
+  {
    "league": "Dutch Keuken Kampioen Divisie",
    "home": "Almere City",
    "away": "Vitesse",
@@ -3540,6 +3540,26 @@
    "kickoff": "2026-12-19T18:30Z",
    "prio": 9,
    "live_score": "0-2",
+   "minute": "FT"
+  },
+  {
+   "league": "Club Friendly",
+   "home": "SC Penedense",
+   "away": "CRB",
+   "status": "finished",
+   "conf": 79,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "1-2 (9%) · 2-1 (7%)",
+   "double_chance": "12 79%",
+   "corner": "N/D",
+   "over": "Over 2.5 72%",
+   "btts": "BTTS OUI 71%",
+   "analyse": "Resultat 2-0 | 1X2 OK | DC OK | O/U RATE | BTTS RATE | Score RATE | pronostic fige avant match",
+   "contexte": "⚠️ Peu ou pas de données pour : SC Penedense (estimation neutre, très incertaine). SC Penedense  ||  CRB : repos 35 j",
+   "day": "2026-12-19",
+   "kickoff": "2026-12-19T18:15Z",
+   "prio": 13,
+   "live_score": "2-0",
    "minute": "FT"
   },
   {
@@ -4260,26 +4280,6 @@
    "kickoff": "2026-12-19T15:00Z",
    "prio": 9,
    "live_score": "0-1",
-   "minute": "FT"
-  },
-  {
-   "league": "League One",
-   "home": "Plymouth Argyle",
-   "away": "Mansfield Town",
-   "status": "finished",
-   "conf": 72,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "0-1 (12%) · 1-0 (11%)",
-   "double_chance": "12 72%",
-   "corner": "N/D",
-   "over": "Under 2.5 60%",
-   "btts": "BTTS NON 54%",
-   "analyse": "Resultat 2-2 | 1X2 RATE | DC RATE | O/U RATE | BTTS RATE | Score RATE | pronostic fige avant match",
-   "contexte": "Face-à-face (2 confrontations) : Plymouth Argyle 0V · 1N · Mansfield Town 1V (scores : 0-2, 1-1) - trop peu pour influer  ||  Plymouth Argyle : 11e/24 (21 pts en 15 m.) | repos 7 j | prochains : Oxford United (League One, 7 j), Milton Keynes Dons (League One, 10 j), Luton Town (League One, 14 j)  ||  Mansfield Town : 19e/24 (14 pts en 13 m.) | repos 7 j | prochains : Leyton Orient (League One, 3 j), Barnsley (League One, 7 j), Sheffield Wednesday (League One, 10 j)",
-   "day": "2026-12-19",
-   "kickoff": "2026-12-19T15:00Z",
-   "prio": 9,
-   "live_score": "2-2",
    "minute": "FT"
   }
  ]
