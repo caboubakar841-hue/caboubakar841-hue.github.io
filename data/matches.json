@@ -1,10 +1,10 @@
 {
- "date": "2026-12-19 13:54 UTC",
+ "date": "2026-12-19 14:02 UTC",
  "version": "V17",
- "ts": "2026-12-19T13:54:26.966492+00:00",
+ "ts": "2026-12-19T14:02:56.823307+00:00",
  "stats": {
-  "n": 619,
-  "n_avant": 330,
+  "n": 620,
+  "n_avant": 331,
   "dc": 80,
   "over": 57,
   "btts": 54,
@@ -12,7 +12,7 @@
   "1x2": 56,
   "n_fav": 301,
   "serre": 75,
-  "n_serre": 318,
+  "n_serre": 319,
   "base_dom": 47,
   "n_euro": 30,
   "dc_euro": 67,
@@ -25,7 +25,7 @@
  },
  "diag": [
   "Compétitions suivies : 92 dont 16 découvertes automatiquement",
-  "Matchs trouvés aujourd'hui par compétition : fra.coupe_de_france 12, eng.2 11, eng.3 11, eng.4 10, ita.2 7, eng.1 5, esp.2 5, ger.1 5, fra.w.1 5, esp.1 4, bel.1 4, sco.1 4",
+  "Matchs trouvés aujourd'hui par compétition : eng.2 11, eng.3 11, fra.coupe_de_france 11, eng.4 10, ita.2 7, eng.1 5, esp.2 5, ger.1 5, fra.w.1 5, esp.1 4, bel.1 4, sco.1 4",
   "Matchs ignorés car illisibles : 0",
   "Matchs sans données masqués (remplacés par d'autres) : 51",
   "Matchs africains affichés (à venir / live) : 0",
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:770~e:401938809\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 7 s"
+  "Durée du run : 3 s"
  ],
  "tickets": [
   {
@@ -2580,7 +2580,7 @@
    "kickoff": "2026-12-19T12:30Z",
    "prio": 3,
    "live_score": "1-4",
-   "minute": "64'"
+   "minute": "73'"
   },
   {
    "league": "La Liga",
@@ -2603,6 +2603,26 @@
    "minute": "HT"
   },
   {
+   "league": "Serie A",
+   "home": "Sassuolo",
+   "away": "Parma",
+   "status": "live",
+   "conf": 74,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "2-1 (9%) · 1-2 (7%)",
+   "double_chance": "12 74%",
+   "corner": "N/D",
+   "over": "Over 2.5 50%",
+   "btts": "BTTS OUI 54%",
+   "analyse": "2026-12-19 | Buts attendus Sassuolo 1.5 - Parma 1.2 | 1/N/2 : 43/26/32% | base sur 13 et 13 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (2 confrontations) : Sassuolo 0V · 1N · Parma 1V (scores : 1-1, 0-1) - trop peu pour influer  ||  Sassuolo : 19e/20 (9 pts en 13 m.) | repos 7 j  ||  Parma : 16e/20 (11 pts en 13 m.) | repos 6 j",
+   "day": "2026-12-19",
+   "kickoff": "2026-12-19T14:00Z",
+   "prio": 3,
+   "live_score": "0-0",
+   "minute": "3'"
+  },
+  {
    "league": "Championship",
    "home": "Birmingham City",
    "away": "West Ham United",
@@ -2620,7 +2640,7 @@
    "kickoff": "2026-12-19T12:30Z",
    "prio": 9,
    "live_score": "0-2",
-   "minute": "65'"
+   "minute": "73'"
   },
   {
    "league": "Championship",
@@ -2640,7 +2660,7 @@
    "kickoff": "2026-12-19T12:30Z",
    "prio": 9,
    "live_score": "1-3",
-   "minute": "67'"
+   "minute": "75'"
   },
   {
    "league": "Championship",
@@ -2660,7 +2680,7 @@
    "kickoff": "2026-12-19T12:30Z",
    "prio": 9,
    "live_score": "1-1",
-   "minute": "67'"
+   "minute": "75'"
   },
   {
    "league": "Championship",
@@ -2680,7 +2700,7 @@
    "kickoff": "2026-12-19T12:30Z",
    "prio": 9,
    "live_score": "1-1",
-   "minute": "66'"
+   "minute": "75'"
   },
   {
    "league": "Championship",
@@ -2700,7 +2720,7 @@
    "kickoff": "2026-12-19T12:30Z",
    "prio": 9,
    "live_score": "3-2",
-   "minute": "66'"
+   "minute": "74'"
   },
   {
    "league": "League One",
@@ -2720,7 +2740,7 @@
    "kickoff": "2026-12-19T12:30Z",
    "prio": 9,
    "live_score": "2-3",
-   "minute": "61'"
+   "minute": "69'"
   },
   {
    "league": "League One",
@@ -2740,7 +2760,7 @@
    "kickoff": "2026-12-19T12:30Z",
    "prio": 9,
    "live_score": "1-1",
-   "minute": "64'"
+   "minute": "72'"
   },
   {
    "league": "League Two",
@@ -2760,7 +2780,7 @@
    "kickoff": "2026-12-19T12:30Z",
    "prio": 9,
    "live_score": "2-2",
-   "minute": "66'"
+   "minute": "74'"
   },
   {
    "league": "La Liga 2",
@@ -2783,24 +2803,64 @@
    "minute": "HT"
   },
   {
-   "league": "2. Bundesliga",
-   "home": "St. Pauli",
-   "away": "Hertha Berlin",
+   "league": "Serie B",
+   "home": "Carrarese",
+   "away": "US Avellino",
    "status": "live",
    "conf": 71,
    "victoire": "Serré : pas de nul (12)",
-   "score_exact": "0-1 (14%) · 1-0 (11%)",
+   "score_exact": "1-0 (13%) · 0-1 (12%)",
    "double_chance": "12 71%",
    "corner": "N/D",
    "over": "Under 2.5 63%",
    "btts": "BTTS NON 56%",
-   "analyse": "2026-12-19 | Buts attendus St. Pauli 1.0 - Hertha Berlin 1.2 | 1/N/2 : 29/29/42% | base sur 11 et 12 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (1 confrontation) : St. Pauli 1V · 0N · Hertha Berlin 0V (scores : 2-1) - trop peu pour influer  ||  St. Pauli : 9e/18 (16 pts en 11 m.) | repos 6 j  ||  Hertha Berlin : 1e/18 (30 pts en 12 m.) | repos 7 j",
+   "analyse": "2026-12-19 | Buts attendus Carrarese 1.1 - US Avellino 1.0 | 1/N/2 : 38/29/32% | base sur 15 et 15 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (2 confrontations) : Carrarese 1V · 0N · US Avellino 1V (scores : 3-4, 2-1) - trop peu pour influer  ||  Carrarese : 3e/20 (25 pts en 15 m.) | enjeu fort (proche d'une zone cle) | repos 6 j | prochains : Sudtirol (Serie B, 8 j)  ||  US Avellino : 6e/20 (23 pts en 15 m.) | enjeu fort (proche d'une zone cle) | repos 6 j | prochains : Juve Stabia (Serie B, 7 j)",
    "day": "2026-12-19",
-   "kickoff": "2026-12-19T12:00Z",
+   "kickoff": "2026-12-19T14:00Z",
    "prio": 9,
-   "live_score": "1-4",
-   "minute": "90'+5'"
+   "live_score": "0-0",
+   "minute": "1'"
+  },
+  {
+   "league": "Serie B",
+   "home": "Juve Stabia",
+   "away": "Mantova",
+   "status": "live",
+   "conf": 75,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "1-2 (8%) · 2-1 (8%)",
+   "double_chance": "12 75%",
+   "corner": "N/D",
+   "over": "Over 2.5 51%",
+   "btts": "BTTS OUI 55%",
+   "analyse": "2026-12-19 | Buts attendus Juve Stabia 1.2 - Mantova 1.5 | 1/N/2 : 34/25/41% | base sur 15 et 15 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (4 confrontations) : Juve Stabia 2V · 1N · Mantova 1V (scores : 1-0, 1-1, 2-1)  ||  Juve Stabia : 13e/20 (20 pts en 15 m.) | repos 7 j | prochains : US Avellino (Serie B, 7 j)  ||  Mantova : 4e/20 (24 pts en 15 m.) | enjeu fort (proche d'une zone cle) | repos 7 j | prochains : Padova (Serie B, 8 j)",
+   "day": "2026-12-19",
+   "kickoff": "2026-12-19T14:00Z",
+   "prio": 9,
+   "live_score": "0-0",
+   "minute": "1'"
+  },
+  {
+   "league": "Serie B",
+   "home": "Padova",
+   "away": "Cesena",
+   "status": "live",
+   "conf": 72,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "0-1 (11%) · 1-0 (11%)",
+   "double_chance": "12 72%",
+   "corner": "N/D",
+   "over": "Under 2.5 57%",
+   "btts": "BTTS NON 52%",
+   "analyse": "2026-12-19 | Buts attendus Padova 1.2 - Cesena 1.2 | 1/N/2 : 36/28/36% | base sur 15 et 15 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (2 confrontations) : Padova 1V · 1N · Cesena 0V (scores : 1-1, 4-3) - trop peu pour influer  ||  Padova : 18e/20 (13 pts en 15 m.) | enjeu fort (proche d'une zone cle) | repos 7 j | prochains : Mantova (Serie B, 8 j)  ||  Cesena : 15e/20 (18 pts en 15 m.) | repos 7 j | prochains : Pisa (Serie B, 8 j)",
+   "day": "2026-12-19",
+   "kickoff": "2026-12-19T14:00Z",
+   "prio": 9,
+   "live_score": "0-0",
+   "minute": "1'"
   },
   {
    "league": "Super Lig",
@@ -2840,7 +2900,7 @@
    "kickoff": "2026-12-19T13:30Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "24'"
+   "minute": "32'"
   },
   {
    "league": "South African Premiership",
@@ -2860,7 +2920,7 @@
    "kickoff": "2026-12-19T13:30Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "24'"
+   "minute": "33'"
   },
   {
    "league": "Indian Football League",
@@ -2900,7 +2960,7 @@
    "kickoff": "2026-12-19T12:45Z",
    "prio": 11,
    "live_score": "0-0",
-   "minute": "51'"
+   "minute": "60'"
   },
   {
    "league": "Women's Super League (F)",
@@ -2919,8 +2979,8 @@
    "day": "2026-12-19",
    "kickoff": "2026-12-19T12:45Z",
    "prio": 11,
-   "live_score": "1-1",
-   "minute": "53'"
+   "live_score": "1-2",
+   "minute": "62'"
   },
   {
    "league": "Dutch Vrouwen Eredivisie",
@@ -2941,24 +3001,6 @@
    "prio": 13,
    "live_score": "0-3",
    "minute": "HT"
-  },
-  {
-   "league": "Serie A",
-   "home": "Sassuolo",
-   "away": "Parma",
-   "status": "today",
-   "conf": 74,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "2-1 (9%) · 1-2 (7%)",
-   "double_chance": "12 74%",
-   "corner": "N/D",
-   "over": "Over 2.5 50%",
-   "btts": "BTTS OUI 54%",
-   "analyse": "2026-12-19 | Buts attendus Sassuolo 1.5 - Parma 1.2 | 1/N/2 : 43/26/32% | base sur 13 et 13 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (2 confrontations) : Sassuolo 0V · 1N · Parma 1V (scores : 1-1, 0-1) - trop peu pour influer  ||  Sassuolo : 19e/20 (9 pts en 13 m.) | repos 7 j  ||  Parma : 16e/20 (11 pts en 13 m.) | repos 6 j",
-   "day": "2026-12-19",
-   "kickoff": "2026-12-19T14:00Z",
-   "prio": 3
   },
   {
    "league": "Bundesliga",
@@ -3226,60 +3268,6 @@
    "btts": "BTTS OUI 57%",
    "analyse": "2026-12-19 | Buts attendus Benevento 1.7 - Pisa 1.2 | 1/N/2 : 48/24/28% | base sur 15 et 15 matchs joues | modele Poisson, aucun aleatoire",
    "contexte": "Face-à-face (2 confrontations) : Benevento 0V · 1N · Pisa 1V (scores : 0-0, 0-2) - trop peu pour influer  ||  Benevento : 7e/20 (22 pts en 15 m.) | enjeu fort (proche d'une zone cle) | repos 7 j | prochains : Virtus Entella (Serie B, 8 j)  ||  Pisa : 11e/20 (21 pts en 15 m.) | enjeu fort (proche d'une zone cle) | repos 7 j | prochains : Cesena (Serie B, 8 j)",
-   "day": "2026-12-19",
-   "kickoff": "2026-12-19T14:00Z",
-   "prio": 9
-  },
-  {
-   "league": "Serie B",
-   "home": "Carrarese",
-   "away": "US Avellino",
-   "status": "today",
-   "conf": 71,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "1-0 (13%) · 0-1 (12%)",
-   "double_chance": "12 71%",
-   "corner": "N/D",
-   "over": "Under 2.5 63%",
-   "btts": "BTTS NON 56%",
-   "analyse": "2026-12-19 | Buts attendus Carrarese 1.1 - US Avellino 1.0 | 1/N/2 : 38/29/32% | base sur 15 et 15 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (2 confrontations) : Carrarese 1V · 0N · US Avellino 1V (scores : 3-4, 2-1) - trop peu pour influer  ||  Carrarese : 3e/20 (25 pts en 15 m.) | enjeu fort (proche d'une zone cle) | repos 6 j | prochains : Sudtirol (Serie B, 8 j)  ||  US Avellino : 6e/20 (23 pts en 15 m.) | enjeu fort (proche d'une zone cle) | repos 6 j | prochains : Juve Stabia (Serie B, 7 j)",
-   "day": "2026-12-19",
-   "kickoff": "2026-12-19T14:00Z",
-   "prio": 9
-  },
-  {
-   "league": "Serie B",
-   "home": "Juve Stabia",
-   "away": "Mantova",
-   "status": "today",
-   "conf": 75,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "1-2 (8%) · 2-1 (8%)",
-   "double_chance": "12 75%",
-   "corner": "N/D",
-   "over": "Over 2.5 51%",
-   "btts": "BTTS OUI 55%",
-   "analyse": "2026-12-19 | Buts attendus Juve Stabia 1.2 - Mantova 1.5 | 1/N/2 : 34/25/41% | base sur 15 et 15 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (4 confrontations) : Juve Stabia 2V · 1N · Mantova 1V (scores : 1-0, 1-1, 2-1)  ||  Juve Stabia : 13e/20 (20 pts en 15 m.) | repos 7 j | prochains : US Avellino (Serie B, 7 j)  ||  Mantova : 4e/20 (24 pts en 15 m.) | enjeu fort (proche d'une zone cle) | repos 7 j | prochains : Padova (Serie B, 8 j)",
-   "day": "2026-12-19",
-   "kickoff": "2026-12-19T14:00Z",
-   "prio": 9
-  },
-  {
-   "league": "Serie B",
-   "home": "Padova",
-   "away": "Cesena",
-   "status": "today",
-   "conf": 72,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "0-1 (11%) · 1-0 (11%)",
-   "double_chance": "12 72%",
-   "corner": "N/D",
-   "over": "Under 2.5 57%",
-   "btts": "BTTS NON 52%",
-   "analyse": "2026-12-19 | Buts attendus Padova 1.2 - Cesena 1.2 | 1/N/2 : 36/28/36% | base sur 15 et 15 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (2 confrontations) : Padova 1V · 1N · Cesena 0V (scores : 1-1, 4-3) - trop peu pour influer  ||  Padova : 18e/20 (13 pts en 15 m.) | enjeu fort (proche d'une zone cle) | repos 7 j | prochains : Mantova (Serie B, 8 j)  ||  Cesena : 15e/20 (18 pts en 15 m.) | repos 7 j | prochains : Pisa (Serie B, 8 j)",
    "day": "2026-12-19",
    "kickoff": "2026-12-19T14:00Z",
    "prio": 9
@@ -3663,6 +3651,78 @@
    "prio": 9
   },
   {
+   "league": "League Two",
+   "home": "Rochdale",
+   "away": "Bristol Rovers",
+   "status": "today",
+   "conf": 57,
+   "victoire": "Victoire Rochdale",
+   "score_exact": "2-1 (10%) · 3-1 (6%)",
+   "double_chance": "1X 80%",
+   "corner": "N/D",
+   "over": "Over 2.5 52%",
+   "btts": "BTTS OUI 51%",
+   "analyse": "2026-12-19 | Buts attendus Rochdale 1.8 - Bristol Rovers 1.0 | 1/N/2 : 57/23/20% | base sur 15 et 15 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Rochdale : 17e/24 (18 pts en 15 m.) | repos 7 j | prochains : Rotherham United (League Two, 7 j), Salford City (League Two, 10 j), Chesterfield (League Two, 13 j)  ||  Bristol Rovers : 24e/24 (11 pts en 15 m.) | enjeu fort (proche d'une zone cle) | repos 7 j | prochains : Walsall (League Two, 7 j), Port Vale (League Two, 10 j), Northampton Town (League Two, 14 j)",
+   "day": "2026-12-19",
+   "kickoff": "2026-12-19T15:00Z",
+   "prio": 9
+  },
+  {
+   "league": "League Two",
+   "home": "Swindon Town",
+   "away": "Tranmere Rovers",
+   "status": "today",
+   "conf": 72,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "1-0 (13%) · 0-1 (12%)",
+   "double_chance": "12 72%",
+   "corner": "N/D",
+   "over": "Under 2.5 62%",
+   "btts": "BTTS NON 57%",
+   "analyse": "2026-12-19 | Buts attendus Swindon Town 0.9 - Tranmere Rovers 1.3 | 1/N/2 : 34/28/39% | base sur 15 et 15 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (8 confrontations) : Swindon Town 4V · 2N · Tranmere Rovers 2V (scores : 1-1 x2, 3-1 x2, 0-1)  ||  Swindon Town : 22e/24 (12 pts en 15 m.) | enjeu fort (proche d'une zone cle) | repos 7 j | prochains : Shrewsbury Town (League Two, 7 j), Exeter City (League Two, 10 j), Crawley Town (League Two, 13 j)  ||  Tranmere Rovers : 5e/24 (25 pts en 15 m.) | enjeu fort (proche d'une zone cle) | repos 7 j | prochains : Accrington Stanley (League Two, 7 j), Crewe Alexandra (League Two, 10 j), Grimsby Town (League Two, 13 j)",
+   "day": "2026-12-19",
+   "kickoff": "2026-12-19T15:00Z",
+   "prio": 9
+  },
+  {
+   "league": "League Two",
+   "home": "Walsall",
+   "away": "Shrewsbury Town",
+   "status": "today",
+   "conf": 67,
+   "victoire": "Victoire Walsall",
+   "score_exact": "2-1 (10%) · 3-1 (7%)",
+   "double_chance": "1X 86%",
+   "corner": "N/D",
+   "over": "Over 2.5 61%",
+   "btts": "BTTS OUI 54%",
+   "analyse": "2026-12-19 | Buts attendus Walsall 2.2 - Shrewsbury Town 0.9 | 1/N/2 : 67/19/14% | base sur 14 et 15 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (2 confrontations) : Walsall 1V · 1N · Shrewsbury Town 0V (scores : 1-1, 2-1) - trop peu pour influer  ||  Walsall : 9e/24 (22 pts en 14 m.) | repos 7 j | prochains : Bristol Rovers (League Two, 7 j), Chesterfield (League Two, 10 j), Cheltenham Town (League Two, 13 j)  ||  Shrewsbury Town : 16e/24 (18 pts en 15 m.) | repos 7 j | prochains : Swindon Town (League Two, 7 j), Newport County (League Two, 10 j), Accrington Stanley (League Two, 13 j)",
+   "day": "2026-12-19",
+   "kickoff": "2026-12-19T15:00Z",
+   "prio": 9
+  },
+  {
+   "league": "League Two",
+   "home": "York City",
+   "away": "Crawley Town",
+   "status": "today",
+   "conf": 59,
+   "victoire": "Victoire York City",
+   "score_exact": "2-1 (10%) · 3-1 (6%)",
+   "double_chance": "1X 81%",
+   "corner": "N/D",
+   "over": "Over 2.5 55%",
+   "btts": "BTTS OUI 53%",
+   "analyse": "2026-12-19 | Buts attendus York City 1.9 - Crawley Town 1.0 | 1/N/2 : 59/22/19% | base sur 15 et 14 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "York City : 13e/24 (20 pts en 15 m.) | repos 7 j | prochains : Oldham Athletic (League Two, 7 j), Fleetwood Town (League Two, 10 j), Salford City (League Two, 13 j)  ||  Crawley Town : 20e/24 (14 pts en 14 m.) | repos 7 j | prochains : Gillingham (League Two, 7 j), Colchester United (League Two, 10 j), Swindon Town (League Two, 13 j)",
+   "day": "2026-12-19",
+   "kickoff": "2026-12-19T15:00Z",
+   "prio": 9
+  },
+  {
    "league": "2. Bundesliga",
    "home": "Karlsruher SC",
    "away": "Dynamo Dresden",
@@ -3680,6 +3740,26 @@
    "kickoff": "2026-12-19T12:00Z",
    "prio": 9,
    "live_score": "3-4",
+   "minute": "FT"
+  },
+  {
+   "league": "2. Bundesliga",
+   "home": "St. Pauli",
+   "away": "Hertha Berlin",
+   "status": "finished",
+   "conf": 71,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "0-1 (14%) · 1-0 (11%)",
+   "double_chance": "12 71%",
+   "corner": "N/D",
+   "over": "Under 2.5 63%",
+   "btts": "BTTS NON 56%",
+   "analyse": "Resultat 1-4 | 1X2 OK | DC OK | O/U RATE | BTTS RATE | Score RATE | pronostic fige avant match",
+   "contexte": "Face-à-face (1 confrontation) : St. Pauli 1V · 0N · Hertha Berlin 0V (scores : 2-1) - trop peu pour influer  ||  St. Pauli : 9e/18 (16 pts en 11 m.) | repos 6 j  ||  Hertha Berlin : 1e/18 (30 pts en 12 m.) | repos 7 j",
+   "day": "2026-12-19",
+   "kickoff": "2026-12-19T12:00Z",
+   "prio": 9,
+   "live_score": "1-4",
    "minute": "FT"
   },
   {
@@ -4440,26 +4520,6 @@
    "kickoff": "2026-12-18T17:30Z",
    "prio": 9,
    "live_score": "2-2",
-   "minute": "FT"
-  },
-  {
-   "league": "2. Bundesliga",
-   "home": "Energie Cottbus",
-   "away": "Holstein Kiel",
-   "status": "finished",
-   "conf": 73,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "1-0 (12%) · 0-1 (10%)",
-   "double_chance": "12 73%",
-   "corner": "N/D",
-   "over": "Under 2.5 57%",
-   "btts": "BTTS NON 52%",
-   "analyse": "Resultat 1-0 | 1X2 OK | DC OK | O/U OK | BTTS OK | Score OK | pronostic fige avant match",
-   "contexte": "Energie Cottbus : 15e/18 (11 pts en 12 m.) | repos 6 j  ||  Holstein Kiel : 11e/18 (15 pts en 12 m.) | repos 6 j",
-   "day": "2026-12-18",
-   "kickoff": "2026-12-18T17:30Z",
-   "prio": 9,
-   "live_score": "1-0",
    "minute": "FT"
   }
  ]
