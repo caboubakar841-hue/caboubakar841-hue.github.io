@@ -1,10 +1,10 @@
 {
- "date": "2026-12-19 07:25 UTC",
+ "date": "2026-12-19 07:34 UTC",
  "version": "V17",
- "ts": "2026-12-19T07:25:55.546721+00:00",
+ "ts": "2026-12-19T07:34:18.801935+00:00",
  "stats": {
-  "n": 609,
-  "n_avant": 320,
+  "n": 610,
+  "n_avant": 321,
   "dc": 80,
   "over": 57,
   "btts": 54,
@@ -12,7 +12,7 @@
   "1x2": 56,
   "n_fav": 298,
   "serre": 76,
-  "n_serre": 311,
+  "n_serre": 312,
   "base_dom": 47,
   "n_euro": 30,
   "dc_euro": 67,
@@ -25,7 +25,7 @@
  },
  "diag": [
   "Compétitions suivies : 92 dont 16 découvertes automatiquement",
-  "Matchs trouvés aujourd'hui par compétition : fra.coupe_de_france 12, eng.2 11, eng.3 11, eng.4 10, ita.2 7, eng.1 5, esp.2 5, ger.1 5, fra.w.1 5, jpn.1 5, esp.1 4, ger.2 4",
+  "Matchs trouvés aujourd'hui par compétition : fra.coupe_de_france 12, eng.2 11, eng.3 11, eng.4 10, ita.2 7, eng.1 5, esp.2 5, ger.1 5, fra.w.1 5, esp.1 4, ger.2 4, bel.1 4",
   "Matchs ignorés car illisibles : 0",
   "Matchs sans données masqués (remplacés par d'autres) : 51",
   "Matchs africains affichés (à venir / live) : 0",
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:770~e:401938809\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 5 s"
+  "Durée du run : 3 s"
  ],
  "tickets": [
   {
@@ -2564,26 +2564,6 @@
  "matches": [
   {
    "league": "J1 League",
-   "home": "V-Varen Nagasaki",
-   "away": "Urawa Red Diamonds",
-   "status": "live",
-   "conf": 73,
-   "victoire": "Serré : Nul ou V-Varen Nagasaki",
-   "score_exact": "1-0 (14%) · 0-0 (11%)",
-   "double_chance": "1X 73%",
-   "corner": "N/D",
-   "over": "Under 2.5 62%",
-   "btts": "BTTS NON 56%",
-   "analyse": "2026-12-19 | Buts attendus V-Varen Nagasaki 1.3 - Urawa Red Diamonds 0.9 | 1/N/2 : 45/28/27% | base sur 14 et 14 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (1 confrontation) : V-Varen Nagasaki 0V · 0N · Urawa Red Diamonds 1V (scores : 0-1) - trop peu pour influer  ||  V-Varen Nagasaki : repos 6 j  ||  Urawa Red Diamonds : repos 6 j",
-   "day": "2026-12-19",
-   "kickoff": "2026-12-19T05:30Z",
-   "prio": 12,
-   "live_score": "1-1",
-   "minute": "90'+6'"
-  },
-  {
-   "league": "J1 League",
    "home": "Kashima Antlers",
    "away": "Tokyo Verdy 1969",
    "status": "live",
@@ -2599,8 +2579,8 @@
    "day": "2026-12-19",
    "kickoff": "2026-12-19T06:00Z",
    "prio": 12,
-   "live_score": "2-0",
-   "minute": "65'"
+   "live_score": "2-1",
+   "minute": "73'"
   },
   {
    "league": "J1 League",
@@ -2620,7 +2600,7 @@
    "kickoff": "2026-12-19T06:00Z",
    "prio": 12,
    "live_score": "2-1",
-   "minute": "66'"
+   "minute": "74'"
   },
   {
    "league": "J1 League",
@@ -2640,7 +2620,7 @@
    "kickoff": "2026-12-19T07:00Z",
    "prio": 12,
    "live_score": "0-0",
-   "minute": "23'"
+   "minute": "31'"
   },
   {
    "league": "J1 League",
@@ -2660,7 +2640,7 @@
    "kickoff": "2026-12-19T07:00Z",
    "prio": 12,
    "live_score": "0-0",
-   "minute": "23'"
+   "minute": "31'"
   },
   {
    "league": "A-League",
@@ -2679,8 +2659,8 @@
    "day": "2026-12-19",
    "kickoff": "2026-12-19T06:00Z",
    "prio": 12,
-   "live_score": "0-2",
-   "minute": "68'"
+   "live_score": "0-3",
+   "minute": "77'"
   },
   {
    "league": "Premier League",
@@ -3416,6 +3396,26 @@
    "btts": "BTTS NON 50%",
    "analyse": "Resultat 1-1 | 1X2 OK | DC OK | O/U OK | BTTS RATE | Score RATE | pronostic fige avant match",
    "contexte": "Face-à-face (7 confrontations) : Avispa Fukuoka 1V · 3N · Shimizu S-Pulse 3V (scores : 1-3 x2, 1-1 x2, 3-2)  ||  Avispa Fukuoka : repos 6 j  ||  Shimizu S-Pulse : repos 7 j",
+   "day": "2026-12-19",
+   "kickoff": "2026-12-19T05:30Z",
+   "prio": 12,
+   "live_score": "1-1",
+   "minute": "FT"
+  },
+  {
+   "league": "J1 League",
+   "home": "V-Varen Nagasaki",
+   "away": "Urawa Red Diamonds",
+   "status": "finished",
+   "conf": 73,
+   "victoire": "Serré : Nul ou V-Varen Nagasaki",
+   "score_exact": "1-0 (14%) · 0-0 (11%)",
+   "double_chance": "1X 73%",
+   "corner": "N/D",
+   "over": "Under 2.5 62%",
+   "btts": "BTTS NON 56%",
+   "analyse": "Resultat 1-1 | 1X2 OK | DC OK | O/U OK | BTTS RATE | Score RATE | pronostic fige avant match",
+   "contexte": "Face-à-face (1 confrontation) : V-Varen Nagasaki 0V · 0N · Urawa Red Diamonds 1V (scores : 0-1) - trop peu pour influer  ||  V-Varen Nagasaki : repos 6 j  ||  Urawa Red Diamonds : repos 6 j",
    "day": "2026-12-19",
    "kickoff": "2026-12-19T05:30Z",
    "prio": 12,
@@ -4180,26 +4180,6 @@
    "kickoff": "2026-12-17T20:00Z",
    "prio": 2,
    "live_score": "1-2",
-   "minute": "FT"
-  },
-  {
-   "league": "Conference League",
-   "home": "AS Monaco",
-   "away": "Lincoln Red Imps",
-   "status": "finished",
-   "conf": 74,
-   "victoire": "Victoire AS Monaco",
-   "score_exact": "2-1 (9%) · 3-1 (8%)",
-   "double_chance": "1X 89%",
-   "corner": "N/D",
-   "over": "Over 2.5 73%",
-   "btts": "BTTS OUI 60%",
-   "analyse": "Resultat 6-0 | 1X2 OK | DC OK | O/U OK | BTTS RATE | Score RATE | pronostic fige avant match",
-   "contexte": "⚠️ Coupe d'Europe : forces comparées via des coefficients de championnat estimés (moins fiable). ⚠️ Peu ou pas de données pour : Lincoln Red Imps (estimation neutre, très incertaine). AS Monaco : 12e/18 (17 pts en 12 m.) | repos 4 j | prochains : Riviera (Coupe de France, 3 j)  ||  Lincoln Red Imps : repos 7 j",
-   "day": "2026-12-17",
-   "kickoff": "2026-12-17T20:00Z",
-   "prio": 2,
-   "live_score": "6-0",
    "minute": "FT"
   }
  ]
