@@ -1,7 +1,7 @@
 {
- "date": "2026-12-19 15:28 UTC",
+ "date": "2026-12-19 15:36 UTC",
  "version": "V17",
- "ts": "2026-12-19T15:28:11.446407+00:00",
+ "ts": "2026-12-19T15:36:34.341210+00:00",
  "stats": {
   "n": 637,
   "n_avant": 348,
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:770~e:401938809\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 3 s"
+  "Durée du run : 4 s"
  ],
  "tickets": [
   {
@@ -2580,7 +2580,7 @@
    "kickoff": "2026-12-19T15:00Z",
    "prio": 3,
    "live_score": "0-0",
-   "minute": "28'"
+   "minute": "36'"
   },
   {
    "league": "Premier League",
@@ -2600,7 +2600,7 @@
    "kickoff": "2026-12-19T15:00Z",
    "prio": 3,
    "live_score": "0-0",
-   "minute": "28'"
+   "minute": "37'"
   },
   {
    "league": "Premier League",
@@ -2620,7 +2620,7 @@
    "kickoff": "2026-12-19T15:00Z",
    "prio": 3,
    "live_score": "0-0",
-   "minute": "27'"
+   "minute": "35'"
   },
   {
    "league": "La Liga",
@@ -2640,7 +2640,7 @@
    "kickoff": "2026-12-19T15:15Z",
    "prio": 3,
    "live_score": "0-1",
-   "minute": "10'"
+   "minute": "18'"
   },
   {
    "league": "Serie A",
@@ -2660,7 +2660,7 @@
    "kickoff": "2026-12-19T14:00Z",
    "prio": 3,
    "live_score": "1-1",
-   "minute": "70'"
+   "minute": "79'"
   },
   {
    "league": "Bundesliga",
@@ -2680,7 +2680,7 @@
    "kickoff": "2026-12-19T14:30Z",
    "prio": 3,
    "live_score": "1-0",
-   "minute": "HT"
+   "minute": "47'"
   },
   {
    "league": "Bundesliga",
@@ -2700,7 +2700,7 @@
    "kickoff": "2026-12-19T14:30Z",
    "prio": 3,
    "live_score": "0-1",
-   "minute": "HT"
+   "minute": "49'"
   },
   {
    "league": "Bundesliga",
@@ -2720,7 +2720,7 @@
    "kickoff": "2026-12-19T14:30Z",
    "prio": 3,
    "live_score": "2-1",
-   "minute": "HT"
+   "minute": "47'"
   },
   {
    "league": "Bundesliga",
@@ -2740,7 +2740,7 @@
    "kickoff": "2026-12-19T14:30Z",
    "prio": 3,
    "live_score": "0-0",
-   "minute": "HT"
+   "minute": "47'"
   },
   {
    "league": "Championship",
@@ -2759,8 +2759,8 @@
    "day": "2026-12-19",
    "kickoff": "2026-12-19T15:00Z",
    "prio": 9,
-   "live_score": "0-1",
-   "minute": "28'"
+   "live_score": "0-2",
+   "minute": "36'"
   },
   {
    "league": "Championship",
@@ -2780,7 +2780,7 @@
    "kickoff": "2026-12-19T15:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "28'"
+   "minute": "37'"
   },
   {
    "league": "Championship",
@@ -2800,7 +2800,7 @@
    "kickoff": "2026-12-19T15:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "28'"
+   "minute": "36'"
   },
   {
    "league": "Championship",
@@ -2820,7 +2820,7 @@
    "kickoff": "2026-12-19T15:00Z",
    "prio": 9,
    "live_score": "0-1",
-   "minute": "27'"
+   "minute": "35'"
   },
   {
    "league": "Championship",
@@ -2840,7 +2840,7 @@
    "kickoff": "2026-12-19T15:00Z",
    "prio": 9,
    "live_score": "1-1",
-   "minute": "28'"
+   "minute": "36'"
   },
   {
    "league": "Championship",
@@ -2860,7 +2860,7 @@
    "kickoff": "2026-12-19T15:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "28'"
+   "minute": "36'"
   },
   {
    "league": "League One",
@@ -2879,8 +2879,8 @@
    "day": "2026-12-19",
    "kickoff": "2026-12-19T15:00Z",
    "prio": 9,
-   "live_score": "0-0",
-   "minute": "28'"
+   "live_score": "0-1",
+   "minute": "36'"
   },
   {
    "league": "League One",
@@ -2900,7 +2900,7 @@
    "kickoff": "2026-12-19T15:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "26'"
+   "minute": "35'"
   },
   {
    "league": "League One",
@@ -2920,7 +2920,7 @@
    "kickoff": "2026-12-19T15:00Z",
    "prio": 9,
    "live_score": "0-1",
-   "minute": "28'"
+   "minute": "36'"
   },
   {
    "league": "League One",
@@ -2940,7 +2940,7 @@
    "kickoff": "2026-12-19T15:00Z",
    "prio": 9,
    "live_score": "0-1",
-   "minute": "27'"
+   "minute": "36'"
   },
   {
    "league": "League One",
@@ -2959,8 +2959,8 @@
    "day": "2026-12-19",
    "kickoff": "2026-12-19T15:00Z",
    "prio": 9,
-   "live_score": "0-2",
-   "minute": "28'"
+   "live_score": "1-2",
+   "minute": "36'"
   },
   {
    "league": "League One",
@@ -2979,8 +2979,8 @@
    "day": "2026-12-19",
    "kickoff": "2026-12-19T15:00Z",
    "prio": 9,
-   "live_score": "1-0",
-   "minute": "27'"
+   "live_score": "1-1",
+   "minute": "36'"
   },
   {
    "league": "League One",
@@ -3000,7 +3000,7 @@
    "kickoff": "2026-12-19T15:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "28'"
+   "minute": "36'"
   },
   {
    "league": "League One",
@@ -3020,7 +3020,7 @@
    "kickoff": "2026-12-19T15:00Z",
    "prio": 9,
    "live_score": "0-1",
-   "minute": "28'"
+   "minute": "36'"
   },
   {
    "league": "League One",
@@ -3040,7 +3040,7 @@
    "kickoff": "2026-12-19T15:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "26'"
+   "minute": "34'"
   },
   {
    "league": "League Two",
@@ -3060,7 +3060,7 @@
    "kickoff": "2026-12-19T15:00Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "28'"
+   "minute": "36'"
   },
   {
    "league": "League Two",
@@ -3080,7 +3080,7 @@
    "kickoff": "2026-12-19T15:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "28'"
+   "minute": "36'"
   },
   {
    "league": "League Two",
@@ -3100,7 +3100,7 @@
    "kickoff": "2026-12-19T15:00Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "28'"
+   "minute": "36'"
   },
   {
    "league": "League Two",
@@ -3120,7 +3120,7 @@
    "kickoff": "2026-12-19T15:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "27'"
+   "minute": "36'"
   },
   {
    "league": "League Two",
@@ -3139,8 +3139,8 @@
    "day": "2026-12-19",
    "kickoff": "2026-12-19T15:00Z",
    "prio": 9,
-   "live_score": "0-0",
-   "minute": "28'"
+   "live_score": "1-0",
+   "minute": "36'"
   },
   {
    "league": "League Two",
@@ -3160,7 +3160,7 @@
    "kickoff": "2026-12-19T15:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "28'"
+   "minute": "36'"
   },
   {
    "league": "League Two",
@@ -3180,7 +3180,7 @@
    "kickoff": "2026-12-19T15:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "28'"
+   "minute": "36'"
   },
   {
    "league": "League Two",
@@ -3200,7 +3200,7 @@
    "kickoff": "2026-12-19T15:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "28'"
+   "minute": "36'"
   },
   {
    "league": "League Two",
@@ -3219,8 +3219,8 @@
    "day": "2026-12-19",
    "kickoff": "2026-12-19T15:00Z",
    "prio": 9,
-   "live_score": "1-0",
-   "minute": "28'"
+   "live_score": "2-0",
+   "minute": "36'"
   },
   {
    "league": "La Liga 2",
@@ -3240,7 +3240,7 @@
    "kickoff": "2026-12-19T15:15Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "13'"
+   "minute": "21'"
   },
   {
    "league": "Serie B",
@@ -3260,7 +3260,7 @@
    "kickoff": "2026-12-19T14:00Z",
    "prio": 9,
    "live_score": "3-1",
-   "minute": "65'"
+   "minute": "73'"
   },
   {
    "league": "Serie B",
@@ -3280,7 +3280,7 @@
    "kickoff": "2026-12-19T14:00Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "61'"
+   "minute": "70'"
   },
   {
    "league": "Serie B",
@@ -3300,7 +3300,7 @@
    "kickoff": "2026-12-19T14:00Z",
    "prio": 9,
    "live_score": "1-1",
-   "minute": "65'"
+   "minute": "73'"
   },
   {
    "league": "Serie B",
@@ -3320,7 +3320,7 @@
    "kickoff": "2026-12-19T14:00Z",
    "prio": 9,
    "live_score": "2-0",
-   "minute": "69'"
+   "minute": "78'"
   },
   {
    "league": "Serie B",
@@ -3340,7 +3340,27 @@
    "kickoff": "2026-12-19T14:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "69'"
+   "minute": "77'"
+  },
+  {
+   "league": "Eredivisie",
+   "home": "Excelsior",
+   "away": "AZ Alkmaar",
+   "status": "live",
+   "conf": 54,
+   "victoire": "Victoire AZ Alkmaar",
+   "score_exact": "1-2 (10%) · 1-3 (6%)",
+   "double_chance": "X2 78%",
+   "corner": "N/D",
+   "over": "Over 2.5 60%",
+   "btts": "BTTS OUI 61%",
+   "analyse": "2026-12-19 | Buts attendus Excelsior 1.2 - AZ Alkmaar 2.0 | 1/N/2 : 22/25/54% | base sur 12 et 12 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (6 confrontations) : Excelsior 1V · 2N · AZ Alkmaar 3V (scores : 1-1 x2, 2-1, 0-5)  ||  Excelsior : 12e/18 (14 pts en 12 m.) | repos 7 j  ||  AZ Alkmaar : 9e/18 (15 pts en 12 m.) | repos 6 j",
+   "day": "2026-12-19",
+   "kickoff": "2026-12-19T15:30Z",
+   "prio": 9,
+   "live_score": "1-0",
+   "minute": "6'"
   },
   {
    "league": "Pro League",
@@ -3359,8 +3379,8 @@
    "day": "2026-12-19",
    "kickoff": "2026-12-19T15:00Z",
    "prio": 9,
-   "live_score": "0-0",
-   "minute": "28'"
+   "live_score": "0-1",
+   "minute": "36'"
   },
   {
    "league": "Scottish Premiership",
@@ -3380,7 +3400,7 @@
    "kickoff": "2026-12-19T15:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "26'"
+   "minute": "34'"
   },
   {
    "league": "Scottish Premiership",
@@ -3400,7 +3420,7 @@
    "kickoff": "2026-12-19T15:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "25'"
+   "minute": "34'"
   },
   {
    "league": "Scottish Premiership",
@@ -3420,7 +3440,7 @@
    "kickoff": "2026-12-19T15:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "26'"
+   "minute": "35'"
   },
   {
    "league": "Scottish Premiership",
@@ -3440,7 +3460,7 @@
    "kickoff": "2026-12-19T15:00Z",
    "prio": 9,
    "live_score": "2-0",
-   "minute": "28'"
+   "minute": "37'"
   },
   {
    "league": "Super League (GRE)",
@@ -3459,8 +3479,28 @@
    "day": "2026-12-19",
    "kickoff": "2026-12-19T15:00Z",
    "prio": 9,
-   "live_score": "0-1",
-   "minute": "28'"
+   "live_score": "1-2",
+   "minute": "36'"
+  },
+  {
+   "league": "Dutch Keuken Kampioen Divisie",
+   "home": "VVV-Venlo",
+   "away": "Jong FC Utrecht",
+   "status": "live",
+   "conf": 55,
+   "victoire": "Victoire VVV-Venlo",
+   "score_exact": "2-1 (7%) · 3-1 (6%)",
+   "double_chance": "1X 81%",
+   "corner": "N/D",
+   "over": "Over 2.5 79%",
+   "btts": "BTTS OUI 77%",
+   "analyse": "2026-12-19 | Buts attendus VVV-Venlo 2.8 - Jong FC Utrecht 1.6 | 1/N/2 : 55/27/19% | base sur 14 et 14 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (8 confrontations) : VVV-Venlo 3V · 4N · Jong FC Utrecht 1V (scores : 0-0 x2, 1-1, 4-1)  ||  VVV-Venlo : repos 8 j  ||  Jong FC Utrecht : repos 8 j",
+   "day": "2026-12-19",
+   "kickoff": "2026-12-19T15:30Z",
+   "prio": 10,
+   "live_score": "1-0",
+   "minute": "4'"
   },
   {
    "league": "Scottish Championship",
@@ -3480,7 +3520,7 @@
    "kickoff": "2026-12-19T15:00Z",
    "prio": 10,
    "live_score": "0-0",
-   "minute": "28'"
+   "minute": "36'"
   },
   {
    "league": "Scottish Championship",
@@ -3500,7 +3540,7 @@
    "kickoff": "2026-12-19T15:00Z",
    "prio": 10,
    "live_score": "0-2",
-   "minute": "30'"
+   "minute": "38'"
   },
   {
    "league": "Scottish Championship",
@@ -3520,7 +3560,7 @@
    "kickoff": "2026-12-19T15:00Z",
    "prio": 10,
    "live_score": "1-0",
-   "minute": "28'"
+   "minute": "37'"
   },
   {
    "league": "Scottish Championship",
@@ -3540,7 +3580,7 @@
    "kickoff": "2026-12-19T15:00Z",
    "prio": 10,
    "live_score": "1-1",
-   "minute": "27'"
+   "minute": "35'"
   },
   {
    "league": "Serie A",
@@ -3649,24 +3689,6 @@
    "day": "2026-12-19",
    "kickoff": "2026-12-19T20:00Z",
    "prio": 3
-  },
-  {
-   "league": "Eredivisie",
-   "home": "Excelsior",
-   "away": "AZ Alkmaar",
-   "status": "today",
-   "conf": 54,
-   "victoire": "Victoire AZ Alkmaar",
-   "score_exact": "1-2 (10%) · 1-3 (6%)",
-   "double_chance": "X2 78%",
-   "corner": "N/D",
-   "over": "Over 2.5 60%",
-   "btts": "BTTS OUI 61%",
-   "analyse": "2026-12-19 | Buts attendus Excelsior 1.2 - AZ Alkmaar 2.0 | 1/N/2 : 22/25/54% | base sur 12 et 12 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (6 confrontations) : Excelsior 1V · 2N · AZ Alkmaar 3V (scores : 1-1 x2, 2-1, 0-5)  ||  Excelsior : 12e/18 (14 pts en 12 m.) | repos 7 j  ||  AZ Alkmaar : 9e/18 (15 pts en 12 m.) | repos 6 j",
-   "day": "2026-12-19",
-   "kickoff": "2026-12-19T15:30Z",
-   "prio": 9
   },
   {
    "league": "Super Lig",
@@ -3976,24 +3998,6 @@
   },
   {
    "league": "Dutch Keuken Kampioen Divisie",
-   "home": "VVV-Venlo",
-   "away": "Jong FC Utrecht",
-   "status": "today",
-   "conf": 55,
-   "victoire": "Victoire VVV-Venlo",
-   "score_exact": "2-1 (7%) · 3-1 (6%)",
-   "double_chance": "1X 81%",
-   "corner": "N/D",
-   "over": "Over 2.5 79%",
-   "btts": "BTTS OUI 77%",
-   "analyse": "2026-12-19 | Buts attendus VVV-Venlo 2.8 - Jong FC Utrecht 1.6 | 1/N/2 : 55/27/19% | base sur 14 et 14 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (8 confrontations) : VVV-Venlo 3V · 4N · Jong FC Utrecht 1V (scores : 0-0 x2, 1-1, 4-1)  ||  VVV-Venlo : repos 8 j  ||  Jong FC Utrecht : repos 8 j",
-   "day": "2026-12-19",
-   "kickoff": "2026-12-19T15:30Z",
-   "prio": 10
-  },
-  {
-   "league": "Dutch Keuken Kampioen Divisie",
    "home": "Almere City",
    "away": "Vitesse",
    "status": "today",
@@ -4261,6 +4265,42 @@
    "day": "2026-12-19",
    "kickoff": "2026-12-19T19:00Z",
    "prio": 13
+  },
+  {
+   "league": "Serie A",
+   "home": "Fiorentina",
+   "away": "Bologna",
+   "status": "today",
+   "conf": 79,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "1-2 (9%) · 2-1 (8%)",
+   "double_chance": "12 79%",
+   "corner": "N/D",
+   "over": "Over 2.5 60%",
+   "btts": "BTTS OUI 61%",
+   "analyse": "2026-12-20 | Buts attendus Fiorentina 1.5 - Bologna 1.6 | 1/N/2 : 36/21/44% | base sur 13 et 13 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (8 confrontations) : Fiorentina 3V · 1N · Bologna 4V (scores : 1-2 x2, 2-1 x2, 0-2)  ||  Fiorentina : 15e/20 (12 pts en 13 m.) | repos 4 j | prochains : Lazio (Serie A, 13 j)  ||  Bologna : 7e/20 (22 pts en 13 m.) | repos 5 j",
+   "day": "2026-12-20",
+   "kickoff": "2026-12-20T11:30Z",
+   "prio": 3
+  },
+  {
+   "league": "La Liga",
+   "home": "Rayo Vallecano",
+   "away": "Málaga",
+   "status": "today",
+   "conf": 52,
+   "victoire": "Victoire Rayo Vallecano",
+   "score_exact": "2-1 (10%) · 3-1 (6%)",
+   "double_chance": "12 77%",
+   "corner": "N/D",
+   "over": "Over 2.5 57%",
+   "btts": "BTTS OUI 58%",
+   "analyse": "2026-12-20 | Buts attendus Rayo Vallecano 1.8 - Málaga 1.2 | 1/N/2 : 52/23/25% | base sur 13 et 13 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Rayo Vallecano : 9e/20 (17 pts en 13 m.) | repos 8 j | prochains : Atlético Madrid (La Liga, 13 j)  ||  Málaga : 20e/20 (4 pts en 13 m.) | repos 5 j",
+   "day": "2026-12-20",
+   "kickoff": "2026-12-20T13:00Z",
+   "prio": 3
   },
   {
    "league": "South African Premiership",
