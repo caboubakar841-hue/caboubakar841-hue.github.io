@@ -1,18 +1,18 @@
 {
- "date": "2026-12-20 13:05 UTC",
+ "date": "2026-12-20 13:13 UTC",
  "version": "V17",
- "ts": "2026-12-20T13:05:22.908187+00:00",
+ "ts": "2026-12-20T13:13:45.231972+00:00",
  "stats": {
-  "n": 633,
-  "n_avant": 429,
+  "n": 636,
+  "n_avant": 432,
   "dc": 79,
   "over": 58,
-  "btts": 54,
+  "btts": 53,
   "score": 17,
-  "1x2": 58,
-  "n_fav": 305,
+  "1x2": 59,
+  "n_fav": 307,
   "serre": 74,
-  "n_serre": 328,
+  "n_serre": 329,
   "base_dom": 46,
   "n_euro": 30,
   "dc_euro": 60,
@@ -25,16 +25,16 @@
  },
  "diag": [
   "Compétitions suivies : 92 dont 16 découvertes automatiquement",
-  "Matchs trouvés aujourd'hui par compétition : fra.coupe_de_france 11, esp.1 5, esp.2 5, ita.1 5, ned.1 5, eng.w.1 5, eng.1 4, bel.1 4, gre.1 4, ger.1 3, ger.2 3, por.1 3",
+  "Matchs trouvés aujourd'hui par compétition : fra.coupe_de_france 11, esp.1 5, esp.2 5, ita.1 5, eng.w.1 5, eng.1 4, ned.1 4, bel.1 4, gre.1 4, ger.1 3, ger.2 3, por.1 3",
   "Matchs ignorés car illisibles : 0",
   "Matchs sans données masqués (remplacés par d'autres) : 42",
   "Matchs africains affichés (à venir / live) : 0",
-  "Matchs ajoutés par le filet « tous les matchs ESPN » : 29",
+  "Matchs ajoutés par le filet « tous les matchs ESPN » : 27",
   "Cartes à venir affichées : 40 (jours : 2026-12-20, 2026-12-21, 2026-12-22)",
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:700~e:401879203\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 6 s"
+  "Durée du run : 3 s"
  ],
  "tickets": [
   {
@@ -2580,7 +2580,7 @@
    "kickoff": "2026-12-20T13:00Z",
    "prio": 3,
    "live_score": "0-1",
-   "minute": "4'"
+   "minute": "12'"
   },
   {
    "league": "Serie A",
@@ -2600,7 +2600,7 @@
    "kickoff": "2026-12-20T11:30Z",
    "prio": 3,
    "live_score": "1-2",
-   "minute": "72'"
+   "minute": "80'"
   },
   {
    "league": "League Two",
@@ -2620,7 +2620,7 @@
    "kickoff": "2026-12-20T13:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "5'"
+   "minute": "14'"
   },
   {
    "league": "La Liga 2",
@@ -2640,7 +2640,7 @@
    "kickoff": "2026-12-20T13:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "3'"
+   "minute": "12'"
   },
   {
    "league": "2. Bundesliga",
@@ -2660,7 +2660,7 @@
    "kickoff": "2026-12-20T12:30Z",
    "prio": 9,
    "live_score": "0-1",
-   "minute": "33'"
+   "minute": "41'"
   },
   {
    "league": "2. Bundesliga",
@@ -2680,7 +2680,7 @@
    "kickoff": "2026-12-20T12:30Z",
    "prio": 9,
    "live_score": "1-1",
-   "minute": "35'"
+   "minute": "44'"
   },
   {
    "league": "2. Bundesliga",
@@ -2700,27 +2700,7 @@
    "kickoff": "2026-12-20T12:30Z",
    "prio": 9,
    "live_score": "2-0",
-   "minute": "35'"
-  },
-  {
-   "league": "Eredivisie",
-   "home": "NEC Nijmegen",
-   "away": "ADO Den Haag",
-   "status": "live",
-   "conf": 75,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "2-1 (9%) · 1-2 (8%)",
-   "double_chance": "12 75%",
-   "corner": "N/D",
-   "over": "Over 2.5 55%",
-   "btts": "BTTS OUI 58%",
-   "analyse": "2026-12-20 | Buts attendus NEC Nijmegen 1.6 - ADO Den Haag 1.3 | 1/N/2 : 43/25/32% | base sur 12 et 11 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "NEC Nijmegen : 11e/18 (14 pts en 12 m.) | repos 7 j  ||  ADO Den Haag : 17e/18 (9 pts en 11 m.) | repos 7 j",
-   "day": "2026-12-20",
-   "kickoff": "2026-12-20T11:15Z",
-   "prio": 9,
-   "live_score": "3-0",
-   "minute": "90'+1'"
+   "minute": "44'"
   },
   {
    "league": "Pro League",
@@ -2740,7 +2720,7 @@
    "kickoff": "2026-12-20T12:30Z",
    "prio": 9,
    "live_score": "0-1",
-   "minute": "32'"
+   "minute": "40'"
   },
   {
    "league": "Super Lig",
@@ -2760,7 +2740,7 @@
    "kickoff": "2026-12-20T13:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "5'"
+   "minute": "13'"
   },
   {
    "league": "Scottish Premiership",
@@ -2780,7 +2760,7 @@
    "kickoff": "2026-12-20T12:00Z",
    "prio": 9,
    "live_score": "0-2",
-   "minute": "48'"
+   "minute": "56'"
   },
   {
    "league": "Indian Super League",
@@ -2800,7 +2780,7 @@
    "kickoff": "2026-12-20T11:30Z",
    "prio": 9,
    "live_score": "1-1",
-   "minute": "75'"
+   "minute": "83'"
   },
   {
    "league": "Indian Football League",
@@ -2820,7 +2800,7 @@
    "kickoff": "2026-12-20T13:00Z",
    "prio": 10,
    "live_score": "0-0",
-   "minute": "3'"
+   "minute": "12'"
   },
   {
    "league": "Women's Super League (F)",
@@ -2839,8 +2819,8 @@
    "day": "2026-12-20",
    "kickoff": "2026-12-20T12:00Z",
    "prio": 11,
-   "live_score": "0-1",
-   "minute": "47'"
+   "live_score": "0-2",
+   "minute": "55'"
   },
   {
    "league": "Women's Super League (F)",
@@ -2860,7 +2840,7 @@
    "kickoff": "2026-12-20T12:00Z",
    "prio": 11,
    "live_score": "1-1",
-   "minute": "HT"
+   "minute": "53'"
   },
   {
    "league": "Spanish Copa de la Reina",
@@ -2880,47 +2860,7 @@
    "kickoff": "2026-12-20T12:00Z",
    "prio": 13,
    "live_score": "1-3",
-   "minute": "HT"
-  },
-  {
-   "league": "Dutch Vrouwen Eredivisie",
-   "home": "FC Twente",
-   "away": "AZ Alkmaar",
-   "status": "live",
-   "conf": 54,
-   "victoire": "Victoire FC Twente",
-   "score_exact": "2-1 (10%) · 3-1 (6%)",
-   "double_chance": "1X 78%",
-   "corner": "N/D",
-   "over": "Over 2.5 53%",
-   "btts": "BTTS OUI 53%",
-   "analyse": "2026-12-20 | Buts attendus FC Twente 1.8 - AZ Alkmaar 1.0 | 1/N/2 : 54/24/22% | base sur 12 et 13 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "FC Twente : 4e/18 (24 pts en 12 m.) | repos 3 j | prochains : Feyenoord Rotterdam (Eredivisie, 0 j)  ||  AZ Alkmaar : 6e/18 (18 pts en 13 m.) | repos 1 j",
-   "day": "2026-12-20",
-   "kickoff": "2026-12-20T11:15Z",
-   "prio": 13,
-   "live_score": "1-0",
-   "minute": "90'"
-  },
-  {
-   "league": "Dutch Vrouwen Eredivisie",
-   "home": "PSV Eindhoven",
-   "away": "Feyenoord Rotterdam",
-   "status": "live",
-   "conf": 66,
-   "victoire": "Victoire PSV Eindhoven",
-   "score_exact": "2-1 (8%) · 3-1 (7%)",
-   "double_chance": "12 84%",
-   "corner": "N/D",
-   "over": "Over 2.5 82%",
-   "btts": "BTTS OUI 75%",
-   "analyse": "2026-12-20 | Buts attendus PSV Eindhoven 2.9 - Feyenoord Rotterdam 1.6 | 1/N/2 : 66/16/18% | base sur 11 et 11 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "PSV Eindhoven : 3e/18 (25 pts en 11 m.) | repos 7 j | prochains : PEC Zwolle (Eredivisie, 0 j)  ||  Feyenoord Rotterdam : 9e/18 (15 pts en 11 m.) | repos 7 j | prochains : FC Twente (Eredivisie, 0 j)",
-   "day": "2026-12-20",
-   "kickoff": "2026-12-20T11:15Z",
-   "prio": 13,
-   "live_score": "1-0",
-   "minute": "89'"
+   "minute": "48'"
   },
   {
    "league": "Premier League",
@@ -3205,7 +3145,7 @@
    "over": "Over 2.5 77%",
    "btts": "BTTS OUI 77%",
    "analyse": "2026-12-20 | Buts attendus Feyenoord Rotterdam 1.9 - FC Twente 2.2 | 1/N/2 : 35/25/40% | base sur 11 et 12 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (8 confrontations) : Feyenoord Rotterdam 3V · 3N · FC Twente 2V (scores : 1-1 x2, 2-0, 1-2)  ||  Feyenoord Rotterdam : 9e/18 (15 pts en 11 m.) | repos 7 j  ||  FC Twente : 4e/18 (24 pts en 12 m.) | repos 3 j",
+   "contexte": "Face-à-face (8 confrontations) : Feyenoord Rotterdam 3V · 3N · FC Twente 2V (scores : 1-1 x2, 2-0, 1-2)  ||  Feyenoord Rotterdam : 10e/18 (15 pts en 11 m.) | repos 7 j  ||  FC Twente : 4e/18 (24 pts en 12 m.) | repos 3 j",
    "day": "2026-12-20",
    "kickoff": "2026-12-20T13:30Z",
    "prio": 9
@@ -3223,7 +3163,7 @@
    "over": "Over 2.5 87%",
    "btts": "BTTS OUI 82%",
    "analyse": "2026-12-20 | Buts attendus SC Cambuur 2.8 - FC Groningen 2.1 | 1/N/2 : 54/18/28% | base sur 12 et 12 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (2 confrontations) : SC Cambuur 1V · 0N · FC Groningen 1V (scores : 0-1, 1-0) - trop peu pour influer  ||  SC Cambuur : 5e/18 (19 pts en 12 m.) | repos 7 j  ||  FC Groningen : 10e/18 (14 pts en 12 m.) | repos 7 j",
+   "contexte": "Face-à-face (2 confrontations) : SC Cambuur 1V · 0N · FC Groningen 1V (scores : 0-1, 1-0) - trop peu pour influer  ||  SC Cambuur : 5e/18 (19 pts en 12 m.) | repos 7 j  ||  FC Groningen : 11e/18 (14 pts en 12 m.) | repos 7 j",
    "day": "2026-12-20",
    "kickoff": "2026-12-20T13:30Z",
    "prio": 9
@@ -3641,6 +3581,66 @@
    "day": "2026-12-20",
    "kickoff": "2026-12-20T13:30Z",
    "prio": 9
+  },
+  {
+   "league": "Eredivisie",
+   "home": "NEC Nijmegen",
+   "away": "ADO Den Haag",
+   "status": "finished",
+   "conf": 75,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "2-1 (9%) · 1-2 (8%)",
+   "double_chance": "12 75%",
+   "corner": "N/D",
+   "over": "Over 2.5 55%",
+   "btts": "BTTS OUI 58%",
+   "analyse": "Resultat 3-0 | 1X2 OK | DC OK | O/U OK | BTTS RATE | Score RATE | pronostic fige avant match",
+   "contexte": "NEC Nijmegen : 11e/18 (14 pts en 12 m.) | repos 7 j  ||  ADO Den Haag : 17e/18 (9 pts en 11 m.) | repos 7 j",
+   "day": "2026-12-20",
+   "kickoff": "2026-12-20T11:15Z",
+   "prio": 9,
+   "live_score": "3-0",
+   "minute": "FT"
+  },
+  {
+   "league": "Dutch Vrouwen Eredivisie",
+   "home": "FC Twente",
+   "away": "AZ Alkmaar",
+   "status": "finished",
+   "conf": 54,
+   "victoire": "Victoire FC Twente",
+   "score_exact": "2-1 (10%) · 3-1 (6%)",
+   "double_chance": "1X 78%",
+   "corner": "N/D",
+   "over": "Over 2.5 53%",
+   "btts": "BTTS OUI 53%",
+   "analyse": "Resultat 1-0 | 1X2 OK | DC OK | O/U RATE | BTTS RATE | Score RATE | pronostic fige avant match",
+   "contexte": "FC Twente : 4e/18 (24 pts en 12 m.) | repos 3 j | prochains : Feyenoord Rotterdam (Eredivisie, 0 j)  ||  AZ Alkmaar : 6e/18 (18 pts en 13 m.) | repos 1 j",
+   "day": "2026-12-20",
+   "kickoff": "2026-12-20T11:15Z",
+   "prio": 13,
+   "live_score": "1-0",
+   "minute": "FT"
+  },
+  {
+   "league": "Dutch Vrouwen Eredivisie",
+   "home": "PSV Eindhoven",
+   "away": "Feyenoord Rotterdam",
+   "status": "finished",
+   "conf": 66,
+   "victoire": "Victoire PSV Eindhoven",
+   "score_exact": "2-1 (8%) · 3-1 (7%)",
+   "double_chance": "12 84%",
+   "corner": "N/D",
+   "over": "Over 2.5 82%",
+   "btts": "BTTS OUI 75%",
+   "analyse": "Resultat 1-0 | 1X2 OK | DC OK | O/U RATE | BTTS RATE | Score RATE | pronostic fige avant match",
+   "contexte": "PSV Eindhoven : 3e/18 (25 pts en 11 m.) | repos 7 j | prochains : PEC Zwolle (Eredivisie, 0 j)  ||  Feyenoord Rotterdam : 9e/18 (15 pts en 11 m.) | repos 7 j | prochains : FC Twente (Eredivisie, 0 j)",
+   "day": "2026-12-20",
+   "kickoff": "2026-12-20T11:15Z",
+   "prio": 13,
+   "live_score": "1-0",
+   "minute": "FT"
   },
   {
    "league": "Spanish Copa de la Reina",
@@ -4380,66 +4380,6 @@
    "kickoff": "2026-12-19T17:30Z",
    "prio": 9,
    "live_score": "1-2",
-   "minute": "FT"
-  },
-  {
-   "league": "Pro League",
-   "home": "Cercle Brugge KSV",
-   "away": "Zulte-Waregem",
-   "status": "finished",
-   "conf": 79,
-   "victoire": "Serré : Nul ou Cercle Brugge KSV",
-   "score_exact": "2-2 (9%) · 2-1 (8%)",
-   "double_chance": "1X 79%",
-   "corner": "N/D",
-   "over": "Over 2.5 60%",
-   "btts": "BTTS OUI 65%",
-   "analyse": "Resultat 3-3 | 1X2 OK | DC OK | O/U OK | BTTS OK | Score RATE | pronostic fige avant match",
-   "contexte": "Face-à-face (6 confrontations) : Cercle Brugge KSV 1V · 4N · Zulte-Waregem 1V (scores : 1-1 x3, 3-2, 2-2)  ||  Cercle Brugge KSV : 10e/18 (13 pts en 10 m.) | repos 7 j | prochains : KV Kortrijk (Pro League, 7 j)  ||  Zulte-Waregem : 15e/18 (10 pts en 10 m.) | repos 7 j | prochains : KV Mechelen (Pro League, 8 j)",
-   "day": "2026-12-19",
-   "kickoff": "2026-12-19T17:15Z",
-   "prio": 9,
-   "live_score": "3-3",
-   "minute": "FT"
-  },
-  {
-   "league": "Serie A",
-   "home": "AC Milan",
-   "away": "Como",
-   "status": "finished",
-   "conf": 77,
-   "victoire": "Serré : Nul ou AC Milan",
-   "score_exact": "1-0 (14%) · 0-0 (9%)",
-   "double_chance": "1X 77%",
-   "corner": "N/D",
-   "over": "Under 2.5 57%",
-   "btts": "BTTS NON 52%",
-   "analyse": "Resultat 1-1 | 1X2 OK | DC OK | O/U OK | BTTS RATE | Score RATE | pronostic fige avant match",
-   "contexte": "Face-à-face (4 confrontations) : AC Milan 3V · 1N · Como 0V (scores : 2-1 x2, 3-1, 1-1)  ||  AC Milan : 3e/20 (28 pts en 13 m.) | repos 6 j | prochains : Monza (Serie A, 14 j)  ||  Como : 5e/20 (25 pts en 12 m.) | repos 7 j",
-   "day": "2026-12-19",
-   "kickoff": "2026-12-19T17:00Z",
-   "prio": 3,
-   "live_score": "1-1",
-   "minute": "FT"
-  },
-  {
-   "league": "Première Ligue féminine (F)",
-   "home": "Le Havre AC (F)",
-   "away": "Toulouse (F)",
-   "status": "finished",
-   "conf": 51,
-   "victoire": "Victoire Le Havre AC (F)",
-   "score_exact": "2-1 (9%) · 3-1 (6%)",
-   "double_chance": "12 78%",
-   "corner": "N/D",
-   "over": "Over 2.5 66%",
-   "btts": "BTTS OUI 65%",
-   "analyse": "Resultat 0-0 | 1X2 RATE | DC RATE | O/U RATE | BTTS RATE | Score RATE | pronostic fige avant match",
-   "contexte": "Face-à-face (1 confrontation) : Le Havre AC (F) 1V · 0N · Toulouse (F) 0V (scores : 2-1) - trop peu pour influer  ||  Le Havre AC (F) : repos 7 j  ||  Toulouse (F) : repos 7 j",
-   "day": "2026-12-19",
-   "kickoff": "2026-12-19T17:00Z",
-   "prio": 11,
-   "live_score": "0-0",
    "minute": "FT"
   }
  ]
