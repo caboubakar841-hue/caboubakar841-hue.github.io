@@ -1,31 +1,31 @@
 {
- "date": "2026-12-20 15:20 UTC",
+ "date": "2026-12-20 15:28 UTC",
  "version": "V17",
- "ts": "2026-12-20T15:20:25.755855+00:00",
+ "ts": "2026-12-20T15:28:49.214023+00:00",
  "stats": {
-  "n": 650,
-  "n_avant": 446,
+  "n": 653,
+  "n_avant": 449,
   "dc": 80,
   "over": 58,
   "btts": 54,
   "score": 17,
   "1x2": 59,
-  "n_fav": 313,
+  "n_fav": 314,
   "serre": 74,
-  "n_serre": 337,
+  "n_serre": 339,
   "base_dom": 46,
   "n_euro": 30,
   "dc_euro": 60,
-  "n_ctx": 303,
+  "n_ctx": 304,
   "brier_ctx": 0.6,
-  "brier_base": 0.609,
-  "n_h2h": 251,
+  "brier_base": 0.608,
+  "n_h2h": 252,
   "brier_h2h": 0.588,
   "brier_noh2h": 0.599
  },
  "diag": [
   "Compétitions suivies : 92 dont 16 découvertes automatiquement",
-  "Matchs trouvés aujourd'hui par compétition : fra.coupe_de_france 11, eng.1 4, esp.1 4, esp.2 4, ita.1 4, ned.1 4, gre.1 4, ger.1 3, por.1 3, bel.1 3, eng.w.1 3, ita.2 2",
+  "Matchs trouvés aujourd'hui par compétition : fra.coupe_de_france 11, eng.1 4, esp.1 4, esp.2 4, ita.1 4, gre.1 4, ger.1 3, por.1 3, bel.1 3, eng.w.1 3, ita.2 2, ned.1 2",
   "Matchs ignorés car illisibles : 0",
   "Matchs sans données masqués (remplacés par d'autres) : 42",
   "Matchs africains affichés (à venir / live) : 0",
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:700~e:401879203\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 3 s"
+  "Durée du run : 12 s"
  ],
  "tickets": [
   {
@@ -187,8 +187,8 @@
        "pick": "Under 3.5 buts",
        "code": "U35",
        "p": 96,
-       "ok": null,
-       "score": null
+       "ok": true,
+       "score": "2-0"
       },
       {
        "id": "401875504",
@@ -198,8 +198,8 @@
        "pick": "Over 1.5 buts",
        "code": "O15",
        "p": 96,
-       "ok": null,
-       "score": null
+       "ok": true,
+       "score": "1-2"
       },
       {
        "id": "401896801",
@@ -220,8 +220,8 @@
        "pick": "Over 1.5 buts",
        "code": "O15",
        "p": 92,
-       "ok": null,
-       "score": null
+       "ok": true,
+       "score": "1-4"
       }
      ],
      "combined": 77.2,
@@ -2579,8 +2579,8 @@
    "day": "2026-12-20",
    "kickoff": "2026-12-20T14:00Z",
    "prio": 3,
-   "live_score": "2-0",
-   "minute": "61'"
+   "live_score": "3-0",
+   "minute": "69'"
   },
   {
    "league": "Premier League",
@@ -2599,8 +2599,8 @@
    "day": "2026-12-20",
    "kickoff": "2026-12-20T14:00Z",
    "prio": 3,
-   "live_score": "1-0",
-   "minute": "56'"
+   "live_score": "2-0",
+   "minute": "65'"
   },
   {
    "league": "Premier League",
@@ -2620,7 +2620,7 @@
    "kickoff": "2026-12-20T14:00Z",
    "prio": 3,
    "live_score": "1-2",
-   "minute": "60'"
+   "minute": "68'"
   },
   {
    "league": "La Liga",
@@ -2640,7 +2640,7 @@
    "kickoff": "2026-12-20T15:15Z",
    "prio": 3,
    "live_score": "0-0",
-   "minute": "5'"
+   "minute": "14'"
   },
   {
    "league": "Serie A",
@@ -2659,8 +2659,8 @@
    "day": "2026-12-20",
    "kickoff": "2026-12-20T14:00Z",
    "prio": 3,
-   "live_score": "2-0",
-   "minute": "60'"
+   "live_score": "1-0",
+   "minute": "69'"
   },
   {
    "league": "Serie A",
@@ -2679,8 +2679,8 @@
    "day": "2026-12-20",
    "kickoff": "2026-12-20T14:00Z",
    "prio": 3,
-   "live_score": "1-1",
-   "minute": "61'"
+   "live_score": "1-2",
+   "minute": "70'"
   },
   {
    "league": "Bundesliga",
@@ -2720,7 +2720,7 @@
    "kickoff": "2026-12-20T15:15Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "4'"
+   "minute": "12'"
   },
   {
    "league": "Serie B",
@@ -2739,48 +2739,8 @@
    "day": "2026-12-20",
    "kickoff": "2026-12-20T14:00Z",
    "prio": 9,
-   "live_score": "0-1",
-   "minute": "62'"
-  },
-  {
-   "league": "Eredivisie",
-   "home": "Feyenoord Rotterdam",
-   "away": "FC Twente",
-   "status": "live",
-   "conf": 75,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "2-1 (7%) · 1-2 (7%)",
-   "double_chance": "12 75%",
-   "corner": "N/D",
-   "over": "Over 2.5 77%",
-   "btts": "BTTS OUI 77%",
-   "analyse": "2026-12-20 | Buts attendus Feyenoord Rotterdam 1.9 - FC Twente 2.2 | 1/N/2 : 35/25/40% | base sur 11 et 12 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (8 confrontations) : Feyenoord Rotterdam 3V · 3N · FC Twente 2V (scores : 1-1 x2, 2-0, 1-2)  ||  Feyenoord Rotterdam : 10e/18 (15 pts en 11 m.) | repos 7 j  ||  FC Twente : 4e/18 (24 pts en 12 m.) | repos 3 j",
-   "day": "2026-12-20",
-   "kickoff": "2026-12-20T13:30Z",
-   "prio": 9,
-   "live_score": "1-4",
-   "minute": "90'"
-  },
-  {
-   "league": "Eredivisie",
-   "home": "SC Cambuur",
-   "away": "FC Groningen",
-   "status": "live",
-   "conf": 54,
-   "victoire": "Victoire SC Cambuur",
-   "score_exact": "2-1 (6%) · 3-2 (6%)",
-   "double_chance": "12 82%",
-   "corner": "N/D",
-   "over": "Over 2.5 87%",
-   "btts": "BTTS OUI 82%",
-   "analyse": "2026-12-20 | Buts attendus SC Cambuur 2.8 - FC Groningen 2.1 | 1/N/2 : 54/18/28% | base sur 12 et 12 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (2 confrontations) : SC Cambuur 1V · 0N · FC Groningen 1V (scores : 0-1, 1-0) - trop peu pour influer  ||  SC Cambuur : 5e/18 (19 pts en 12 m.) | repos 7 j  ||  FC Groningen : 11e/18 (14 pts en 12 m.) | repos 7 j",
-   "day": "2026-12-20",
-   "kickoff": "2026-12-20T13:30Z",
-   "prio": 9,
-   "live_score": "1-2",
-   "minute": "89'"
+   "live_score": "1-1",
+   "minute": "71'"
   },
   {
    "league": "Pro League",
@@ -2799,8 +2759,8 @@
    "day": "2026-12-20",
    "kickoff": "2026-12-20T15:00Z",
    "prio": 9,
-   "live_score": "0-0",
-   "minute": "19'"
+   "live_score": "2-0",
+   "minute": "28'"
   },
   {
    "league": "Scottish Premiership",
@@ -2839,48 +2799,8 @@
    "day": "2026-12-20",
    "kickoff": "2026-12-20T15:00Z",
    "prio": 9,
-   "live_score": "0-0",
-   "minute": "20'"
-  },
-  {
-   "league": "South African Premiership",
-   "home": "Richards Bay FC",
-   "away": "Siwelele",
-   "status": "live",
-   "conf": 71,
-   "victoire": "Serré : Nul ou Richards Bay FC",
-   "score_exact": "0-0 (28%) · 1-0 (18%)",
-   "double_chance": "1X 71%",
-   "corner": "N/D",
-   "over": "Under 2.5 86%",
-   "btts": "BTTS NON 78%",
-   "analyse": "2026-12-20 | Buts attendus Richards Bay FC 0.6 - Siwelele 0.6 | 1/N/2 : 30/41/29% | base sur 3 et 3 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (2 confrontations) : Richards Bay FC 0V · 2N · Siwelele 0V (scores : 0-0, 1-1) - trop peu pour influer  ||  Richards Bay FC : repos 4 j  ||  Siwelele : repos 5 j",
-   "day": "2026-12-20",
-   "kickoff": "2026-12-20T13:30Z",
-   "prio": 9,
-   "live_score": "2-0",
-   "minute": "90'+3'"
-  },
-  {
-   "league": "South African Premiership",
-   "home": "TS Galaxy FC",
-   "away": "Milford FC",
-   "status": "live",
-   "conf": 73,
-   "victoire": "Serré : Nul ou TS Galaxy FC",
-   "score_exact": "0-0 (18%) · 1-0 (18%)",
-   "double_chance": "1X 73%",
-   "corner": "N/D",
-   "over": "Under 2.5 76%",
-   "btts": "BTTS NON 68%",
-   "analyse": "2026-12-20 | Buts attendus TS Galaxy FC 1.0 - Milford FC 0.7 | 1/N/2 : 40/34/27% | base sur 2 et 3 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "⚠️ Peu ou pas de données pour : TS Galaxy FC (estimation neutre, très incertaine). TS Galaxy FC : repos 5 j  ||  Milford FC : repos 5 j",
-   "day": "2026-12-20",
-   "kickoff": "2026-12-20T13:30Z",
-   "prio": 9,
-   "live_score": "0-1",
-   "minute": "88'"
+   "live_score": "1-0",
+   "minute": "29'"
   },
   {
    "league": "Indian Super League",
@@ -2900,7 +2820,7 @@
    "kickoff": "2026-12-20T14:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "63'"
+   "minute": "72'"
   },
   {
    "league": "Women's Super League (F)",
@@ -2920,7 +2840,7 @@
    "kickoff": "2026-12-20T14:00Z",
    "prio": 11,
    "live_score": "1-1",
-   "minute": "63'"
+   "minute": "72'"
   },
   {
    "league": "Women's Super League (F)",
@@ -2940,7 +2860,7 @@
    "kickoff": "2026-12-20T14:00Z",
    "prio": 11,
    "live_score": "0-1",
-   "minute": "62'"
+   "minute": "71'"
   },
   {
    "league": "Women's Super League (F)",
@@ -3335,7 +3255,7 @@
    "over": "Over 2.5 72%",
    "btts": "BTTS OUI 53%",
    "analyse": "2026-12-20 | Buts attendus PSV Eindhoven 2.8 - PEC Zwolle 0.9 | 1/N/2 : 79/10/11% | base sur 11 et 11 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (6 confrontations) : PSV Eindhoven 5V · 0N · PEC Zwolle 1V (scores : 4-0 x2, 7-1, 6-0)  ||  PSV Eindhoven : 3e/18 (25 pts en 11 m.) | repos 7 j  ||  PEC Zwolle : 12e/18 (13 pts en 11 m.) | repos 8 j",
+   "contexte": "Face-à-face (6 confrontations) : PSV Eindhoven 5V · 0N · PEC Zwolle 1V (scores : 4-0 x2, 7-1, 6-0)  ||  PSV Eindhoven : 4e/18 (25 pts en 11 m.) | repos 7 j  ||  PEC Zwolle : 12e/18 (13 pts en 11 m.) | repos 8 j",
    "day": "2026-12-20",
    "kickoff": "2026-12-20T19:00Z",
    "prio": 9
@@ -3681,6 +3601,86 @@
    "day": "2026-12-21",
    "kickoff": "2026-12-21T14:45Z",
    "prio": 13
+  },
+  {
+   "league": "Eredivisie",
+   "home": "Feyenoord Rotterdam",
+   "away": "FC Twente",
+   "status": "finished",
+   "conf": 75,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "2-1 (7%) · 1-2 (7%)",
+   "double_chance": "12 75%",
+   "corner": "N/D",
+   "over": "Over 2.5 77%",
+   "btts": "BTTS OUI 77%",
+   "analyse": "Resultat 1-4 | 1X2 OK | DC OK | O/U OK | BTTS OK | Score RATE | pronostic fige avant match",
+   "contexte": "Face-à-face (8 confrontations) : Feyenoord Rotterdam 3V · 3N · FC Twente 2V (scores : 1-1 x2, 2-0, 1-2)  ||  Feyenoord Rotterdam : 10e/18 (15 pts en 11 m.) | repos 7 j  ||  FC Twente : 4e/18 (24 pts en 12 m.) | repos 3 j",
+   "day": "2026-12-20",
+   "kickoff": "2026-12-20T13:30Z",
+   "prio": 9,
+   "live_score": "1-4",
+   "minute": "FT"
+  },
+  {
+   "league": "Eredivisie",
+   "home": "SC Cambuur",
+   "away": "FC Groningen",
+   "status": "finished",
+   "conf": 54,
+   "victoire": "Victoire SC Cambuur",
+   "score_exact": "2-1 (6%) · 3-2 (6%)",
+   "double_chance": "12 82%",
+   "corner": "N/D",
+   "over": "Over 2.5 87%",
+   "btts": "BTTS OUI 82%",
+   "analyse": "Resultat 1-2 | 1X2 RATE | DC OK | O/U OK | BTTS OK | Score RATE | pronostic fige avant match",
+   "contexte": "Face-à-face (2 confrontations) : SC Cambuur 1V · 0N · FC Groningen 1V (scores : 0-1, 1-0) - trop peu pour influer  ||  SC Cambuur : 5e/18 (19 pts en 12 m.) | repos 7 j  ||  FC Groningen : 11e/18 (14 pts en 12 m.) | repos 7 j",
+   "day": "2026-12-20",
+   "kickoff": "2026-12-20T13:30Z",
+   "prio": 9,
+   "live_score": "1-2",
+   "minute": "FT"
+  },
+  {
+   "league": "South African Premiership",
+   "home": "Richards Bay FC",
+   "away": "Siwelele",
+   "status": "finished",
+   "conf": 71,
+   "victoire": "Serré : Nul ou Richards Bay FC",
+   "score_exact": "0-0 (28%) · 1-0 (18%)",
+   "double_chance": "1X 71%",
+   "corner": "N/D",
+   "over": "Under 2.5 86%",
+   "btts": "BTTS NON 78%",
+   "analyse": "Resultat 2-0 | 1X2 OK | DC OK | O/U OK | BTTS OK | Score RATE | pronostic fige avant match",
+   "contexte": "Face-à-face (2 confrontations) : Richards Bay FC 0V · 2N · Siwelele 0V (scores : 0-0, 1-1) - trop peu pour influer  ||  Richards Bay FC : repos 4 j  ||  Siwelele : repos 5 j",
+   "day": "2026-12-20",
+   "kickoff": "2026-12-20T13:30Z",
+   "prio": 9,
+   "live_score": "2-0",
+   "minute": "FT"
+  },
+  {
+   "league": "South African Premiership",
+   "home": "TS Galaxy FC",
+   "away": "Milford FC",
+   "status": "finished",
+   "conf": 73,
+   "victoire": "Serré : Nul ou TS Galaxy FC",
+   "score_exact": "0-0 (18%) · 1-0 (18%)",
+   "double_chance": "1X 73%",
+   "corner": "N/D",
+   "over": "Under 2.5 76%",
+   "btts": "BTTS NON 68%",
+   "analyse": "Resultat 0-1 | 1X2 RATE | DC RATE | O/U OK | BTTS OK | Score RATE | pronostic fige avant match",
+   "contexte": "⚠️ Peu ou pas de données pour : TS Galaxy FC (estimation neutre, très incertaine). TS Galaxy FC : repos 5 j  ||  Milford FC : repos 5 j",
+   "day": "2026-12-20",
+   "kickoff": "2026-12-20T13:30Z",
+   "prio": 9,
+   "live_score": "0-1",
+   "minute": "FT"
   },
   {
    "league": "League Two",
@@ -4400,86 +4400,6 @@
    "kickoff": "2026-12-19T20:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "FT"
-  },
-  {
-   "league": "Première Ligue féminine (F)",
-   "home": "OL Lyonnes (F)",
-   "away": "FC Fleury 91 (F)",
-   "status": "finished",
-   "conf": 87,
-   "victoire": "Victoire OL Lyonnes (F)",
-   "score_exact": "3-1 (8%) · 4-1 (7%)",
-   "double_chance": "1X 94%",
-   "corner": "N/D",
-   "over": "Over 2.5 90%",
-   "btts": "BTTS OUI 71%",
-   "analyse": "Resultat 5-0 | 1X2 OK | DC OK | O/U OK | BTTS RATE | Score RATE | pronostic fige avant match",
-   "contexte": "Face-à-face (8 confrontations) : OL Lyonnes (F) 8V · 0N · FC Fleury 91 (F) 0V (scores : 4-0 x2, 2-1, 3-1)  ||  OL Lyonnes (F) : repos 7 j  ||  FC Fleury 91 (F) : repos 7 j",
-   "day": "2026-12-19",
-   "kickoff": "2026-12-19T20:00Z",
-   "prio": 11,
-   "live_score": "5-0",
-   "minute": "FT"
-  },
-  {
-   "league": "Serie A",
-   "home": "AS Roma",
-   "away": "Juventus",
-   "status": "finished",
-   "conf": 51,
-   "victoire": "Victoire AS Roma",
-   "score_exact": "2-1 (7%) · 3-1 (6%)",
-   "double_chance": "1X 81%",
-   "corner": "N/D",
-   "over": "Over 2.5 63%",
-   "btts": "BTTS OUI 65%",
-   "analyse": "Resultat 0-3 | 1X2 RATE | DC RATE | O/U OK | BTTS RATE | Score RATE | pronostic fige avant match",
-   "contexte": "Face-à-face (8 confrontations) : AS Roma 1V · 5N · Juventus 2V (scores : 1-1 x3, 1-0, 0-1)  ||  AS Roma : 4e/20 (27 pts en 13 m.) | repos 6 j | prochains : Frosinone (Serie A, 14 j)  ||  Juventus : 8e/20 (18 pts en 13 m.) | repos 5 j",
-   "day": "2026-12-19",
-   "kickoff": "2026-12-19T19:45Z",
-   "prio": 3,
-   "live_score": "0-3",
-   "minute": "FT"
-  },
-  {
-   "league": "Pro League",
-   "home": "Lommel SK",
-   "away": "RAAL La Louvière",
-   "status": "finished",
-   "conf": 56,
-   "victoire": "Victoire Lommel SK",
-   "score_exact": "2-1 (10%) · 3-1 (6%)",
-   "double_chance": "12 78%",
-   "corner": "N/D",
-   "over": "Over 2.5 59%",
-   "btts": "BTTS OUI 58%",
-   "analyse": "Resultat 3-3 | 1X2 RATE | DC RATE | O/U OK | BTTS OK | Score RATE | pronostic fige avant match",
-   "contexte": "Lommel SK : 14e/18 (10 pts en 9 m.) | repos 7 j | prochains : Racing Genk (Pro League, 8 j)  ||  RAAL La Louvière : 15e/18 (10 pts en 10 m.) | repos 7 j | prochains : Waasland-Beveren (Pro League, 7 j)",
-   "day": "2026-12-19",
-   "kickoff": "2026-12-19T19:45Z",
-   "prio": 9,
-   "live_score": "3-3",
-   "minute": "FT"
-  },
-  {
-   "league": "Pro League",
-   "home": "Royal Charleroi SC",
-   "away": "Racing Genk",
-   "status": "finished",
-   "conf": 74,
-   "victoire": "Serré : Nul ou Royal Charleroi SC",
-   "score_exact": "1-1 (15%) · 1-0 (9%)",
-   "double_chance": "1X 74%",
-   "corner": "N/D",
-   "over": "Under 2.5 50%",
-   "btts": "BTTS OUI 57%",
-   "analyse": "Resultat 2-3 | 1X2 RATE | DC RATE | O/U RATE | BTTS OK | Score RATE | pronostic fige avant match",
-   "contexte": "Face-à-face (8 confrontations) : Royal Charleroi SC 2V · 4N · Racing Genk 2V (scores : 1-1 x2, 0-0, 0-1)  ||  Royal Charleroi SC : 5e/18 (17 pts en 10 m.) | repos 6 j | prochains : Club Brugge (Pro League, 7 j)  ||  Racing Genk : 11e/18 (12 pts en 10 m.) | repos 8 j | prochains : Lommel SK (Pro League, 8 j)",
-   "day": "2026-12-19",
-   "kickoff": "2026-12-19T19:45Z",
-   "prio": 9,
-   "live_score": "2-3",
    "minute": "FT"
   }
  ]
