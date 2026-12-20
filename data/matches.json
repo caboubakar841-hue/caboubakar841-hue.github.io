@@ -1,7 +1,7 @@
 {
- "date": "2026-12-20 11:58 UTC",
+ "date": "2026-12-20 12:06 UTC",
  "version": "V17",
- "ts": "2026-12-20T11:58:30.081802+00:00",
+ "ts": "2026-12-20T12:06:51.813656+00:00",
  "stats": {
   "n": 628,
   "n_avant": 424,
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:700~e:401879203\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 2 s"
+  "Durée du run : 3 s"
  ],
  "tickets": [
   {
@@ -2580,7 +2580,7 @@
    "kickoff": "2026-12-20T11:30Z",
    "prio": 3,
    "live_score": "1-0",
-   "minute": "26'"
+   "minute": "35'"
   },
   {
    "league": "Eredivisie",
@@ -2600,7 +2600,7 @@
    "kickoff": "2026-12-20T11:15Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "41'"
+   "minute": "HT"
   },
   {
    "league": "Super Lig",
@@ -2620,7 +2620,27 @@
    "kickoff": "2026-12-20T10:30Z",
    "prio": 9,
    "live_score": "2-1",
-   "minute": "67'"
+   "minute": "75'"
+  },
+  {
+   "league": "Scottish Premiership",
+   "home": "Aberdeen",
+   "away": "Celtic",
+   "status": "live",
+   "conf": 68,
+   "victoire": "Victoire Celtic",
+   "score_exact": "1-2 (11%) · 1-3 (8%)",
+   "double_chance": "X2 86%",
+   "corner": "N/D",
+   "over": "Over 2.5 66%",
+   "btts": "BTTS OUI 60%",
+   "analyse": "2026-12-20 | Buts attendus Aberdeen 1.2 - Celtic 2.2 | 1/N/2 : 14/18/68% | base sur 13 et 12 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (8 confrontations) : Aberdeen 0V · 1N · Celtic 7V (scores : 1-5 x2, 2-2, 0-1)  ||  Aberdeen : 8e/12 (14 pts en 13 m.) | repos 8 j | prochains : St Johnstone (Scottish Premiership, 6 j), Motherwell (Scottish Premiership, 10 j), St Mirren (Scottish Premiership, 14 j)  ||  Celtic : 3e/12 (25 pts en 12 m.) | repos 10 j | prochains : Motherwell (Scottish Premiership, 6 j), Dundee United (Scottish Premiership, 10 j), Rangers (Scottish Premiership, 14 j)",
+   "day": "2026-12-20",
+   "kickoff": "2026-12-20T12:00Z",
+   "prio": 9,
+   "live_score": "0-0",
+   "minute": "7'"
   },
   {
    "league": "Indian Super League",
@@ -2640,7 +2660,7 @@
    "kickoff": "2026-12-20T11:30Z",
    "prio": 9,
    "live_score": "0-1",
-   "minute": "27'"
+   "minute": "36'"
   },
   {
    "league": "Indian Football League",
@@ -2660,7 +2680,47 @@
    "kickoff": "2026-12-20T10:30Z",
    "prio": 10,
    "live_score": "2-0",
-   "minute": "68'"
+   "minute": "76'"
+  },
+  {
+   "league": "Women's Super League (F)",
+   "home": "Charlton Athletic (F)",
+   "away": "Arsenal (F)",
+   "status": "live",
+   "conf": 69,
+   "victoire": "Victoire Arsenal (F)",
+   "score_exact": "0-1 (15%) · 0-2 (15%)",
+   "double_chance": "X2 89%",
+   "corner": "N/D",
+   "over": "Under 2.5 53%",
+   "btts": "BTTS NON 61%",
+   "analyse": "2026-12-20 | Buts attendus Charlton Athletic (F) 0.6 - Arsenal (F) 1.9 | 1/N/2 : 11/20/69% | base sur 12 et 12 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Charlton Athletic (F) : repos 9 j  ||  Arsenal (F) : repos 9 j",
+   "day": "2026-12-20",
+   "kickoff": "2026-12-20T12:00Z",
+   "prio": 11,
+   "live_score": "0-0",
+   "minute": "5'"
+  },
+  {
+   "league": "Women's Super League (F)",
+   "home": "Manchester City (F)",
+   "away": "Everton (F)",
+   "status": "live",
+   "conf": 66,
+   "victoire": "Victoire Manchester City (F)",
+   "score_exact": "3-0 (8%) · 4-0 (4%)",
+   "double_chance": "1X 85%",
+   "corner": "N/D",
+   "over": "Over 2.5 54%",
+   "btts": "BTTS NON 51%",
+   "analyse": "2026-12-20 | Buts attendus Manchester City (F) 1.9 - Everton (F) 0.9 | 1/N/2 : 66/19/15% | base sur 12 et 12 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (8 confrontations) : Manchester City (F) 6V · 1N · Everton (F) 1V (scores : 2-1 x3, 3-2, 4-1)  ||  Manchester City (F) : repos 7 j  ||  Everton (F) : repos 9 j",
+   "day": "2026-12-20",
+   "kickoff": "2026-12-20T12:00Z",
+   "prio": 11,
+   "live_score": "0-0",
+   "minute": "7'"
   },
   {
    "league": "Spanish Copa de la Reina",
@@ -2700,7 +2760,7 @@
    "kickoff": "2026-12-20T11:00Z",
    "prio": 13,
    "live_score": "1-0",
-   "minute": "HT"
+   "minute": "48'"
   },
   {
    "league": "Spanish Copa de la Reina",
@@ -2720,7 +2780,27 @@
    "kickoff": "2026-12-20T11:00Z",
    "prio": 13,
    "live_score": "1-1",
-   "minute": "HT"
+   "minute": "48'"
+  },
+  {
+   "league": "Spanish Copa de la Reina",
+   "home": "Eibar",
+   "away": "Tenerife",
+   "status": "live",
+   "conf": 65,
+   "victoire": "Victoire Eibar",
+   "score_exact": "2-1 (10%) · 3-1 (7%)",
+   "double_chance": "1X 85%",
+   "corner": "N/D",
+   "over": "Over 2.5 60%",
+   "btts": "BTTS OUI 54%",
+   "analyse": "2026-12-20 | Buts attendus Eibar 2.1 - Tenerife 0.9 | 1/N/2 : 65/20/15% | base sur 16 et 14 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Eibar : 5e/22 (26 pts en 16 m.) | enjeu fort (proche d'une zone cle) | repos 1 j | prochains : Real Sociedad II (La Liga 2, 13 j)  ||  Tenerife : 17e/22 (16 pts en 14 m.) | repos 3 j | prochains : Real Oviedo (La Liga 2, 0 j), Las Palmas (La Liga 2, 14 j)",
+   "day": "2026-12-20",
+   "kickoff": "2026-12-20T12:00Z",
+   "prio": 13,
+   "live_score": "0-0",
+   "minute": "5'"
   },
   {
    "league": "Dutch Vrouwen Eredivisie",
@@ -2740,7 +2820,7 @@
    "kickoff": "2026-12-20T11:15Z",
    "prio": 13,
    "live_score": "1-0",
-   "minute": "42'"
+   "minute": "HT"
   },
   {
    "league": "Dutch Vrouwen Eredivisie",
@@ -2760,7 +2840,7 @@
    "kickoff": "2026-12-20T11:15Z",
    "prio": 13,
    "live_score": "1-0",
-   "minute": "41'"
+   "minute": "HT"
   },
   {
    "league": "La Liga",
@@ -3049,24 +3129,6 @@
    "day": "2026-12-20",
    "kickoff": "2026-12-20T20:00Z",
    "prio": 3
-  },
-  {
-   "league": "Scottish Premiership",
-   "home": "Aberdeen",
-   "away": "Celtic",
-   "status": "today",
-   "conf": 68,
-   "victoire": "Victoire Celtic",
-   "score_exact": "1-2 (11%) · 1-3 (8%)",
-   "double_chance": "X2 86%",
-   "corner": "N/D",
-   "over": "Over 2.5 66%",
-   "btts": "BTTS OUI 60%",
-   "analyse": "2026-12-20 | Buts attendus Aberdeen 1.2 - Celtic 2.2 | 1/N/2 : 14/18/68% | base sur 13 et 12 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (8 confrontations) : Aberdeen 0V · 1N · Celtic 7V (scores : 1-5 x2, 2-2, 0-1)  ||  Aberdeen : 8e/12 (14 pts en 13 m.) | repos 8 j | prochains : St Johnstone (Scottish Premiership, 6 j), Motherwell (Scottish Premiership, 10 j), St Mirren (Scottish Premiership, 14 j)  ||  Celtic : 3e/12 (25 pts en 12 m.) | repos 10 j | prochains : Motherwell (Scottish Premiership, 6 j), Dundee United (Scottish Premiership, 10 j), Rangers (Scottish Premiership, 14 j)",
-   "day": "2026-12-20",
-   "kickoff": "2026-12-20T12:00Z",
-   "prio": 9
   },
   {
    "league": "2. Bundesliga",
@@ -3478,6 +3540,24 @@
    "btts": "BTTS OUI 66%",
    "analyse": "2026-12-20 | Buts attendus FC Andorra 1.7 - Cádiz 1.6 | 1/N/2 : 42/23/35% | base sur 14 et 15 matchs joues | modele Poisson, aucun aleatoire",
    "contexte": "Face-à-face (2 confrontations) : FC Andorra 1V · 1N · Cádiz 0V (scores : 0-0, 1-0) - trop peu pour influer  ||  FC Andorra : 16e/22 (17 pts en 14 m.) | repos 3 j | prochains : Córdoba (La Liga 2, 14 j)  ||  Cádiz : 18e/22 (12 pts en 15 m.) | enjeu fort (proche d'une zone cle) | repos 3 j | prochains : Albacete (La Liga 2, 14 j)",
+   "day": "2026-12-20",
+   "kickoff": "2026-12-20T17:30Z",
+   "prio": 9
+  },
+  {
+   "league": "La Liga 2",
+   "home": "Sporting Gijón",
+   "away": "Leganés",
+   "status": "today",
+   "conf": 76,
+   "victoire": "Serré : Nul ou Sporting Gijón",
+   "score_exact": "1-1 (14%) · 1-0 (10%)",
+   "double_chance": "1X 76%",
+   "corner": "N/D",
+   "over": "Under 2.5 52%",
+   "btts": "BTTS OUI 53%",
+   "analyse": "2026-12-20 | Buts attendus Sporting Gijón 1.7 - Leganés 1.0 | 1/N/2 : 46/30/24% | base sur 14 et 14 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (6 confrontations) : Sporting Gijón 1V · 3N · Leganés 2V (scores : 2-2, 0-1, 1-1)  ||  Sporting Gijón : 15e/22 (18 pts en 14 m.) | repos 3 j | prochains : Mallorca (La Liga 2, 14 j)  ||  Leganés : 20e/22 (12 pts en 14 m.) | repos 8 j",
    "day": "2026-12-20",
    "kickoff": "2026-12-20T17:30Z",
    "prio": 9
