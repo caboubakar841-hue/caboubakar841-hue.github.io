@@ -1,10 +1,10 @@
 {
- "date": "2026-12-20 16:14 UTC",
+ "date": "2026-12-20 16:22 UTC",
  "version": "V17",
- "ts": "2026-12-20T16:14:01.417819+00:00",
+ "ts": "2026-12-20T16:22:21.336095+00:00",
  "stats": {
-  "n": 662,
-  "n_avant": 458,
+  "n": 663,
+  "n_avant": 459,
   "dc": 80,
   "over": 58,
   "btts": 54,
@@ -12,16 +12,16 @@
   "1x2": 58,
   "n_fav": 318,
   "serre": 74,
-  "n_serre": 344,
+  "n_serre": 345,
   "base_dom": 46,
   "n_euro": 30,
   "dc_euro": 60,
-  "n_ctx": 308,
+  "n_ctx": 309,
   "brier_ctx": 0.602,
-  "brier_base": 0.61,
-  "n_h2h": 255,
-  "brier_h2h": 0.589,
-  "brier_noh2h": 0.599
+  "brier_base": 0.609,
+  "n_h2h": 256,
+  "brier_h2h": 0.59,
+  "brier_noh2h": 0.598
  },
  "diag": [
   "Compétitions suivies : 92 dont 16 découvertes automatiquement",
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:700~e:401879203\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 3 s"
+  "Durée du run : 5 s"
  ],
  "tickets": [
   {
@@ -2580,7 +2580,7 @@
    "kickoff": "2026-12-20T15:15Z",
    "prio": 3,
    "live_score": "0-1",
-   "minute": "HT"
+   "minute": "48'"
   },
   {
    "league": "Bundesliga",
@@ -2600,7 +2600,7 @@
    "kickoff": "2026-12-20T14:30Z",
    "prio": 3,
    "live_score": "1-1",
-   "minute": "84'"
+   "minute": "90'+2'"
   },
   {
    "league": "La Liga 2",
@@ -2620,7 +2620,27 @@
    "kickoff": "2026-12-20T15:15Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "HT"
+   "minute": "50'"
+  },
+  {
+   "league": "Serie B",
+   "home": "Palermo",
+   "away": "Virtus Entella",
+   "status": "live",
+   "conf": 68,
+   "victoire": "Victoire Palermo",
+   "score_exact": "2-1 (10%) · 3-1 (7%)",
+   "double_chance": "1X 87%",
+   "corner": "N/D",
+   "over": "Over 2.5 60%",
+   "btts": "BTTS OUI 52%",
+   "analyse": "2026-12-20 | Buts attendus Palermo 2.2 - Virtus Entella 0.9 | 1/N/2 : 68/19/13% | base sur 15 et 15 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (2 confrontations) : Palermo 1V · 1N · Virtus Entella 0V (scores : 1-1, 3-0) - trop peu pour influer  ||  Palermo : 2e/20 (32 pts en 15 m.) | repos 5 j | prochains : Modena (Serie B, 7 j)  ||  Virtus Entella : 18e/20 (14 pts en 15 m.) | enjeu fort (proche d'une zone cle) | repos 7 j | prochains : Benevento (Serie B, 7 j)",
+   "day": "2026-12-20",
+   "kickoff": "2026-12-20T16:15Z",
+   "prio": 9,
+   "live_score": "0-0",
+   "minute": "5'"
   },
   {
    "league": "Eredivisie",
@@ -2640,7 +2660,7 @@
    "kickoff": "2026-12-20T15:45Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "27'"
+   "minute": "36'"
   },
   {
    "league": "Liga Portugal",
@@ -2660,7 +2680,7 @@
    "kickoff": "2026-12-20T15:30Z",
    "prio": 9,
    "live_score": "0-1",
-   "minute": "43'"
+   "minute": "HT"
   },
   {
    "league": "Pro League",
@@ -2679,8 +2699,8 @@
    "day": "2026-12-20",
    "kickoff": "2026-12-20T15:00Z",
    "prio": 9,
-   "live_score": "3-0",
-   "minute": "54'"
+   "live_score": "4-0",
+   "minute": "63'"
   },
   {
    "league": "Super Lig",
@@ -2700,7 +2720,7 @@
    "kickoff": "2026-12-20T16:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "13'"
+   "minute": "22'"
   },
   {
    "league": "Scottish Premiership",
@@ -2720,7 +2740,7 @@
    "kickoff": "2026-12-20T14:30Z",
    "prio": 9,
    "live_score": "4-1",
-   "minute": "84'"
+   "minute": "90'+3'"
   },
   {
    "league": "Super League (GRE)",
@@ -2739,8 +2759,8 @@
    "day": "2026-12-20",
    "kickoff": "2026-12-20T15:00Z",
    "prio": 9,
-   "live_score": "1-0",
-   "minute": "55'"
+   "live_score": "3-0",
+   "minute": "64'"
   },
   {
    "league": "Super League (GRE)",
@@ -2760,27 +2780,7 @@
    "kickoff": "2026-12-20T15:30Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "42'"
-  },
-  {
-   "league": "Women's Super League (F)",
-   "home": "Manchester United (F)",
-   "away": "Tottenham Hotspur (F)",
-   "status": "live",
-   "conf": 72,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "2-1 (10%) · 1-2 (6%)",
-   "double_chance": "12 72%",
-   "corner": "N/D",
-   "over": "Over 2.5 58%",
-   "btts": "BTTS OUI 62%",
-   "analyse": "2026-12-20 | Buts attendus Manchester United (F) 1.4 - Tottenham Hotspur (F) 1.7 | 1/N/2 : 41/28/31% | base sur 11 et 12 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (8 confrontations) : Manchester United (F) 5V · 3N · Tottenham Hotspur (F) 0V (scores : 3-0 x2, 2-1, 4-0)  ||  Manchester United (F) : repos 7 j  ||  Tottenham Hotspur (F) : repos 9 j",
-   "day": "2026-12-20",
-   "kickoff": "2026-12-20T14:30Z",
-   "prio": 11,
-   "live_score": "0-1",
-   "minute": "88'"
+   "minute": "HT"
   },
   {
    "league": "Dutch Vrouwen Eredivisie",
@@ -2799,8 +2799,8 @@
    "day": "2026-12-20",
    "kickoff": "2026-12-20T15:45Z",
    "prio": 13,
-   "live_score": "2-0",
-   "minute": "28'"
+   "live_score": "3-0",
+   "minute": "37'"
   },
   {
    "league": "Dutch Vrouwen Eredivisie",
@@ -2820,7 +2820,7 @@
    "kickoff": "2026-12-20T15:45Z",
    "prio": 13,
    "live_score": "0-0",
-   "minute": "29'"
+   "minute": "37'"
   },
   {
    "league": "CAF Champions League",
@@ -2840,7 +2840,7 @@
    "kickoff": "2026-12-20T16:00Z",
    "prio": 13,
    "live_score": "0-0",
-   "minute": "14'"
+   "minute": "22'"
   },
   {
    "league": "Premier League",
@@ -2985,24 +2985,6 @@
    "day": "2026-12-20",
    "kickoff": "2026-12-20T20:00Z",
    "prio": 3
-  },
-  {
-   "league": "Serie B",
-   "home": "Palermo",
-   "away": "Virtus Entella",
-   "status": "today",
-   "conf": 68,
-   "victoire": "Victoire Palermo",
-   "score_exact": "2-1 (10%) · 3-1 (7%)",
-   "double_chance": "1X 87%",
-   "corner": "N/D",
-   "over": "Over 2.5 60%",
-   "btts": "BTTS OUI 52%",
-   "analyse": "2026-12-20 | Buts attendus Palermo 2.2 - Virtus Entella 0.9 | 1/N/2 : 68/19/13% | base sur 15 et 15 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (2 confrontations) : Palermo 1V · 1N · Virtus Entella 0V (scores : 1-1, 3-0) - trop peu pour influer  ||  Palermo : 2e/20 (32 pts en 15 m.) | repos 5 j | prochains : Modena (Serie B, 7 j)  ||  Virtus Entella : 18e/20 (14 pts en 15 m.) | enjeu fort (proche d'une zone cle) | repos 7 j | prochains : Benevento (Serie B, 7 j)",
-   "day": "2026-12-20",
-   "kickoff": "2026-12-20T16:15Z",
-   "prio": 9
   },
   {
    "league": "Super League (GRE)",
@@ -3561,6 +3543,44 @@
    "day": "2026-12-22",
    "kickoff": "2026-12-22T20:45Z",
    "prio": 9
+  },
+  {
+   "league": "Club Friendly",
+   "home": "Tigres UANL",
+   "away": "FC Juárez",
+   "status": "today",
+   "conf": 74,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "2-1 (9%) · 1-2 (8%)",
+   "double_chance": "12 74%",
+   "corner": "N/D",
+   "over": "Under 2.5 52%",
+   "btts": "BTTS OUI 53%",
+   "analyse": "2026-12-22 | Buts attendus Tigres UANL 1.4 - FC Juárez 1.2 | 1/N/2 : 41/26/33% | base sur 11 et 10 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Tigres UANL : repos 30 j  ||  FC Juárez : repos 31 j",
+   "day": "2026-12-22",
+   "kickoff": "2026-12-22T14:00Z",
+   "prio": 13
+  },
+  {
+   "league": "Women's Super League (F)",
+   "home": "Manchester United (F)",
+   "away": "Tottenham Hotspur (F)",
+   "status": "finished",
+   "conf": 72,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "2-1 (10%) · 1-2 (6%)",
+   "double_chance": "12 72%",
+   "corner": "N/D",
+   "over": "Over 2.5 58%",
+   "btts": "BTTS OUI 62%",
+   "analyse": "Resultat 0-1 | 1X2 OK | DC OK | O/U RATE | BTTS RATE | Score RATE | pronostic fige avant match",
+   "contexte": "Face-à-face (8 confrontations) : Manchester United (F) 5V · 3N · Tottenham Hotspur (F) 0V (scores : 3-0 x2, 2-1, 4-0)  ||  Manchester United (F) : repos 7 j  ||  Tottenham Hotspur (F) : repos 9 j",
+   "day": "2026-12-20",
+   "kickoff": "2026-12-20T14:30Z",
+   "prio": 11,
+   "live_score": "0-1",
+   "minute": "FT"
   },
   {
    "league": "Premier League",
@@ -4340,26 +4360,6 @@
    "kickoff": "2026-12-20T02:00Z",
    "prio": 13,
    "live_score": "4-0",
-   "minute": "FT"
-  },
-  {
-   "league": "Salvadoran Primera Division",
-   "home": "CD FAS",
-   "away": "Internacional Santa Tecla",
-   "status": "finished",
-   "conf": 76,
-   "victoire": "Serré : Nul ou CD FAS",
-   "score_exact": "1-0 (13%) · 0-0 (11%)",
-   "double_chance": "1X 76%",
-   "corner": "N/D",
-   "over": "Under 2.5 59%",
-   "btts": "BTTS NON 51%",
-   "analyse": "Resultat 0-0 | 1X2 OK | DC OK | O/U OK | BTTS OK | Score OK | pronostic fige avant match",
-   "contexte": "Face-à-face (6 confrontations) : CD FAS 3V · 3N · Internacional Santa Tecla 0V (scores : 2-2 x3, 3-1 x2, 2-0)  ||  CD FAS : repos 7 j  ||  Internacional Santa Tecla : repos 7 j",
-   "day": "2026-12-20",
-   "kickoff": "2026-12-20T01:30Z",
-   "prio": 9,
-   "live_score": "0-0",
    "minute": "FT"
   }
  ]
