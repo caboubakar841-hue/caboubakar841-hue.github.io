@@ -1,31 +1,31 @@
 {
- "date": "2026-12-20 17:04 UTC",
+ "date": "2026-12-20 17:12 UTC",
  "version": "V17",
- "ts": "2026-12-20T17:04:31.609828+00:00",
+ "ts": "2026-12-20T17:12:54.841333+00:00",
  "stats": {
-  "n": 667,
-  "n_avant": 463,
+  "n": 669,
+  "n_avant": 465,
   "dc": 80,
   "over": 58,
   "btts": 54,
   "score": 17,
   "1x2": 59,
-  "n_fav": 321,
-  "serre": 75,
-  "n_serre": 346,
+  "n_fav": 322,
+  "serre": 74,
+  "n_serre": 347,
   "base_dom": 46,
   "n_euro": 30,
   "dc_euro": 60,
-  "n_ctx": 313,
+  "n_ctx": 315,
   "brier_ctx": 0.598,
   "brier_base": 0.604,
-  "n_h2h": 260,
+  "n_h2h": 262,
   "brier_h2h": 0.584,
   "brier_noh2h": 0.592
  },
  "diag": [
   "Compétitions suivies : 92 dont 16 découvertes automatiquement",
-  "Matchs trouvés aujourd'hui par compétition : fra.coupe_de_france 6, esp.1 4, esp.2 4, por.1 3, gre.1 3, ita.1 2, ger.1 2, ned.1 2, bel.1 2, eng.1 1, ita.2 1, tur.1 1",
+  "Matchs trouvés aujourd'hui par compétition : fra.coupe_de_france 6, esp.1 3, esp.2 3, por.1 3, gre.1 3, ita.1 2, ger.1 2, ned.1 2, bel.1 2, eng.1 1, ita.2 1, tur.1 1",
   "Matchs ignorés car illisibles : 0",
   "Matchs sans données masqués (remplacés par d'autres) : 42",
   "Matchs africains affichés (à venir / live) : 0",
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:700~e:401879203\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 5 s"
+  "Durée du run : 7 s"
  ],
  "tickets": [
   {
@@ -2580,27 +2580,7 @@
    "kickoff": "2026-12-20T16:30Z",
    "prio": 3,
    "live_score": "2-0",
-   "minute": "34'"
-  },
-  {
-   "league": "La Liga",
-   "home": "Celta Vigo",
-   "away": "Atlético Madrid",
-   "status": "live",
-   "conf": 58,
-   "victoire": "Victoire Atlético Madrid",
-   "score_exact": "1-2 (10%) · 1-3 (6%)",
-   "double_chance": "X2 81%",
-   "corner": "N/D",
-   "over": "Over 2.5 52%",
-   "btts": "BTTS OUI 52%",
-   "analyse": "2026-12-20 | Buts attendus Celta Vigo 1.0 - Atlético Madrid 1.8 | 1/N/2 : 19/24/58% | base sur 12 et 13 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (8 confrontations) : Celta Vigo 1V · 2N · Atlético Madrid 5V (scores : 0-1 x3, 1-1 x2, 1-4)  ||  Celta Vigo : 14e/20 (12 pts en 12 m.) | repos 6 j | prochains : Deportivo (La Liga, 14 j)  ||  Atlético Madrid : 3e/20 (28 pts en 13 m.) | repos 4 j | prochains : Rayo Vallecano (La Liga, 13 j)",
-   "day": "2026-12-20",
-   "kickoff": "2026-12-20T15:15Z",
-   "prio": 3,
-   "live_score": "0-2",
-   "minute": "90'+1'"
+   "minute": "43'"
   },
   {
    "league": "Serie A",
@@ -2620,7 +2600,7 @@
    "kickoff": "2026-12-20T17:00Z",
    "prio": 3,
    "live_score": "0-0",
-   "minute": "4'"
+   "minute": "12'"
   },
   {
    "league": "Bundesliga",
@@ -2640,27 +2620,7 @@
    "kickoff": "2026-12-20T16:30Z",
    "prio": 3,
    "live_score": "0-2",
-   "minute": "34'"
-  },
-  {
-   "league": "La Liga 2",
-   "home": "Tenerife",
-   "away": "Real Oviedo",
-   "status": "live",
-   "conf": 77,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "1-2 (9%) · 2-1 (8%)",
-   "double_chance": "12 77%",
-   "corner": "N/D",
-   "over": "Over 2.5 54%",
-   "btts": "BTTS OUI 56%",
-   "analyse": "2026-12-20 | Buts attendus Tenerife 1.5 - Real Oviedo 1.3 | 1/N/2 : 40/23/37% | base sur 14 et 15 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (6 confrontations) : Tenerife 2V · 1N · Real Oviedo 3V (scores : 0-1 x2, 1-0 x2, 0-0)  ||  Tenerife : 17e/22 (16 pts en 14 m.) | repos 3 j | prochains : Las Palmas (La Liga 2, 14 j)  ||  Real Oviedo : 10e/22 (21 pts en 15 m.) | repos 8 j | prochains : Castellón (La Liga 2, 14 j)",
-   "day": "2026-12-20",
-   "kickoff": "2026-12-20T15:15Z",
-   "prio": 9,
-   "live_score": "0-0",
-   "minute": "90'+2'"
+   "minute": "43'"
   },
   {
    "league": "Serie B",
@@ -2680,7 +2640,7 @@
    "kickoff": "2026-12-20T16:15Z",
    "prio": 9,
    "live_score": "3-0",
-   "minute": "45'+2'"
+   "minute": "HT"
   },
   {
    "league": "Eredivisie",
@@ -2700,7 +2660,7 @@
    "kickoff": "2026-12-20T15:45Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "60'"
+   "minute": "68'"
   },
   {
    "league": "Liga Portugal",
@@ -2719,8 +2679,8 @@
    "day": "2026-12-20",
    "kickoff": "2026-12-20T15:30Z",
    "prio": 9,
-   "live_score": "0-1",
-   "minute": "72'"
+   "live_score": "1-1",
+   "minute": "80'"
   },
   {
    "league": "Super Lig",
@@ -2739,8 +2699,8 @@
    "day": "2026-12-20",
    "kickoff": "2026-12-20T16:00Z",
    "prio": 9,
-   "live_score": "1-0",
-   "minute": "47'"
+   "live_score": "2-0",
+   "minute": "55'"
   },
   {
    "league": "Super League (GRE)",
@@ -2759,8 +2719,8 @@
    "day": "2026-12-20",
    "kickoff": "2026-12-20T15:30Z",
    "prio": 9,
-   "live_score": "2-0",
-   "minute": "75'"
+   "live_score": "3-0",
+   "minute": "83'"
   },
   {
    "league": "Super League (GRE)",
@@ -2780,7 +2740,7 @@
    "kickoff": "2026-12-20T16:30Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "34'"
+   "minute": "42'"
   },
   {
    "league": "Dutch Vrouwen Eredivisie",
@@ -2799,8 +2759,8 @@
    "day": "2026-12-20",
    "kickoff": "2026-12-20T15:45Z",
    "prio": 13,
-   "live_score": "3-0",
-   "minute": "59'"
+   "live_score": "5-0",
+   "minute": "68'"
   },
   {
    "league": "Dutch Vrouwen Eredivisie",
@@ -2820,7 +2780,7 @@
    "kickoff": "2026-12-20T15:45Z",
    "prio": 13,
    "live_score": "0-2",
-   "minute": "61'"
+   "minute": "69'"
   },
   {
    "league": "CAF Champions League",
@@ -2839,8 +2799,8 @@
    "day": "2026-12-20",
    "kickoff": "2026-12-20T16:00Z",
    "prio": 13,
-   "live_score": "0-0",
-   "minute": "HT"
+   "live_score": "0-1",
+   "minute": "54'"
   },
   {
    "league": "La Liga",
@@ -2945,7 +2905,7 @@
    "over": "Over 2.5 65%",
    "btts": "BTTS OUI 66%",
    "analyse": "2026-12-20 | Buts attendus FC Andorra 1.7 - Cádiz 1.6 | 1/N/2 : 42/23/35% | base sur 14 et 15 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (2 confrontations) : FC Andorra 1V · 1N · Cádiz 0V (scores : 0-0, 1-0) - trop peu pour influer  ||  FC Andorra : 16e/22 (17 pts en 14 m.) | repos 3 j | prochains : Córdoba (La Liga 2, 14 j)  ||  Cádiz : 18e/22 (12 pts en 15 m.) | enjeu fort (proche d'une zone cle) | repos 3 j | prochains : Albacete (La Liga 2, 14 j)",
+   "contexte": "Face-à-face (2 confrontations) : FC Andorra 1V · 1N · Cádiz 0V (scores : 0-0, 1-0) - trop peu pour influer  ||  FC Andorra : 17e/22 (17 pts en 14 m.) | repos 3 j | prochains : Córdoba (La Liga 2, 14 j)  ||  Cádiz : 18e/22 (12 pts en 15 m.) | enjeu fort (proche d'une zone cle) | repos 3 j | prochains : Albacete (La Liga 2, 14 j)",
    "day": "2026-12-20",
    "kickoff": "2026-12-20T17:30Z",
    "prio": 9
@@ -3561,6 +3521,46 @@
    "day": "2026-12-22",
    "kickoff": "2026-12-22T19:00Z",
    "prio": 13
+  },
+  {
+   "league": "La Liga",
+   "home": "Celta Vigo",
+   "away": "Atlético Madrid",
+   "status": "finished",
+   "conf": 58,
+   "victoire": "Victoire Atlético Madrid",
+   "score_exact": "1-2 (10%) · 1-3 (6%)",
+   "double_chance": "X2 81%",
+   "corner": "N/D",
+   "over": "Over 2.5 52%",
+   "btts": "BTTS OUI 52%",
+   "analyse": "Resultat 0-2 | 1X2 OK | DC OK | O/U RATE | BTTS RATE | Score RATE | pronostic fige avant match",
+   "contexte": "Face-à-face (8 confrontations) : Celta Vigo 1V · 2N · Atlético Madrid 5V (scores : 0-1 x3, 1-1 x2, 1-4)  ||  Celta Vigo : 14e/20 (12 pts en 12 m.) | repos 6 j | prochains : Deportivo (La Liga, 14 j)  ||  Atlético Madrid : 3e/20 (28 pts en 13 m.) | repos 4 j | prochains : Rayo Vallecano (La Liga, 13 j)",
+   "day": "2026-12-20",
+   "kickoff": "2026-12-20T15:15Z",
+   "prio": 3,
+   "live_score": "0-2",
+   "minute": "FT"
+  },
+  {
+   "league": "La Liga 2",
+   "home": "Tenerife",
+   "away": "Real Oviedo",
+   "status": "finished",
+   "conf": 77,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "1-2 (9%) · 2-1 (8%)",
+   "double_chance": "12 77%",
+   "corner": "N/D",
+   "over": "Over 2.5 54%",
+   "btts": "BTTS OUI 56%",
+   "analyse": "Resultat 0-0 | 1X2 RATE | DC RATE | O/U RATE | BTTS RATE | Score RATE | pronostic fige avant match",
+   "contexte": "Face-à-face (6 confrontations) : Tenerife 2V · 1N · Real Oviedo 3V (scores : 0-1 x2, 1-0 x2, 0-0)  ||  Tenerife : 17e/22 (16 pts en 14 m.) | repos 3 j | prochains : Las Palmas (La Liga 2, 14 j)  ||  Real Oviedo : 10e/22 (21 pts en 15 m.) | repos 8 j | prochains : Castellón (La Liga 2, 14 j)",
+   "day": "2026-12-20",
+   "kickoff": "2026-12-20T15:15Z",
+   "prio": 9,
+   "live_score": "0-0",
+   "minute": "FT"
   },
   {
    "league": "Pro League",
@@ -4320,46 +4320,6 @@
    "kickoff": "2026-12-20T11:00Z",
    "prio": 13,
    "live_score": "1-4",
-   "minute": "FT"
-  },
-  {
-   "league": "Spanish Copa de la Reina",
-   "home": "Celta Vigo",
-   "away": "Granada",
-   "status": "finished",
-   "conf": 57,
-   "victoire": "Victoire Celta Vigo",
-   "score_exact": "1-0 (13%) · 2-0 (11%)",
-   "double_chance": "1X 81%",
-   "corner": "N/D",
-   "over": "Under 2.5 54%",
-   "btts": "BTTS NON 54%",
-   "analyse": "Resultat 1-1 | 1X2 RATE | DC OK | O/U OK | BTTS RATE | Score RATE | pronostic fige avant match",
-   "contexte": "Celta Vigo : 14e/20 (12 pts en 12 m.) | repos 6 j | prochains : Atlético Madrid (La Liga, 0 j), Deportivo (La Liga, 14 j)  ||  Granada : 6e/22 (25 pts en 15 m.) | enjeu fort (proche d'une zone cle) | repos 3 j | prochains : Castellón (La Liga 2, 0 j), Almería (La Liga 2, 13 j)",
-   "day": "2026-12-20",
-   "kickoff": "2026-12-20T11:00Z",
-   "prio": 13,
-   "live_score": "1-1",
-   "minute": "FT"
-  },
-  {
-   "league": "Super Lig",
-   "home": "Genclerbirligi",
-   "away": "Çorum FK",
-   "status": "finished",
-   "conf": 77,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "1-2 (9%) · 2-1 (8%)",
-   "double_chance": "12 77%",
-   "corner": "N/D",
-   "over": "Over 2.5 62%",
-   "btts": "BTTS OUI 64%",
-   "analyse": "Resultat 2-1 | 1X2 OK | DC OK | O/U OK | BTTS OK | Score OK | pronostic fige avant match",
-   "contexte": "Genclerbirligi : 16e/18 (8 pts en 12 m.) | repos 7 j  ||  Çorum FK : 12e/18 (15 pts en 12 m.) | repos 9 j",
-   "day": "2026-12-20",
-   "kickoff": "2026-12-20T10:30Z",
-   "prio": 9,
-   "live_score": "2-1",
    "minute": "FT"
   }
  ]
