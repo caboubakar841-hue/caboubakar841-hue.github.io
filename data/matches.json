@@ -1,7 +1,7 @@
 {
- "date": "2026-12-20 11:24 UTC",
+ "date": "2026-12-20 11:33 UTC",
  "version": "V17",
- "ts": "2026-12-20T11:24:48.366949+00:00",
+ "ts": "2026-12-20T11:33:11.789345+00:00",
  "stats": {
   "n": 628,
   "n_avant": 424,
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:700~e:401879203\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 6 s"
+  "Durée du run : 5 s"
  ],
  "tickets": [
   {
@@ -2563,6 +2563,26 @@
  ],
  "matches": [
   {
+   "league": "Serie A",
+   "home": "Fiorentina",
+   "away": "Bologna",
+   "status": "live",
+   "conf": 79,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "1-2 (9%) · 2-1 (8%)",
+   "double_chance": "12 79%",
+   "corner": "N/D",
+   "over": "Over 2.5 60%",
+   "btts": "BTTS OUI 61%",
+   "analyse": "2026-12-20 | Buts attendus Fiorentina 1.5 - Bologna 1.6 | 1/N/2 : 37/21/42% | base sur 12 et 13 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (8 confrontations) : Fiorentina 3V · 1N · Bologna 4V (scores : 1-2 x2, 2-1 x2, 0-2)  ||  Fiorentina : 15e/20 (12 pts en 12 m.) | repos 4 j | prochains : Lazio (Serie A, 13 j)  ||  Bologna : 7e/20 (22 pts en 13 m.) | repos 5 j | prochains : Juventus (Serie A, 14 j)",
+   "day": "2026-12-20",
+   "kickoff": "2026-12-20T11:30Z",
+   "prio": 3,
+   "live_score": "0-0",
+   "minute": "1'"
+  },
+  {
    "league": "Eredivisie",
    "home": "NEC Nijmegen",
    "away": "ADO Den Haag",
@@ -2580,7 +2600,7 @@
    "kickoff": "2026-12-20T11:15Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "8'"
+   "minute": "16'"
   },
   {
    "league": "Super Lig",
@@ -2601,6 +2621,26 @@
    "prio": 9,
    "live_score": "1-1",
    "minute": "HT"
+  },
+  {
+   "league": "Indian Super League",
+   "home": "Sporting Club Delhi",
+   "away": "Churchill Brothers",
+   "status": "live",
+   "conf": 54,
+   "victoire": "Victoire Sporting Club Delhi",
+   "score_exact": "2-1 (10%) · 3-1 (6%)",
+   "double_chance": "12 77%",
+   "corner": "N/D",
+   "over": "Over 2.5 56%",
+   "btts": "BTTS OUI 56%",
+   "analyse": "2026-12-20 | Buts attendus Sporting Club Delhi 1.8 - Churchill Brothers 1.1 | 1/N/2 : 54/23/23% | base sur 2 et 3 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "⚠️ Peu ou pas de données pour : Sporting Club Delhi (estimation neutre, très incertaine). Sporting Club Delhi : repos 4 j  ||  Churchill Brothers : repos 7 j",
+   "day": "2026-12-20",
+   "kickoff": "2026-12-20T11:30Z",
+   "prio": 9,
+   "live_score": "0-0",
+   "minute": "2'"
   },
   {
    "league": "Indian Football League",
@@ -2640,7 +2680,7 @@
    "kickoff": "2026-12-20T11:00Z",
    "prio": 13,
    "live_score": "0-1",
-   "minute": "23'"
+   "minute": "32'"
   },
   {
    "league": "Spanish Copa de la Reina",
@@ -2660,7 +2700,7 @@
    "kickoff": "2026-12-20T11:00Z",
    "prio": 13,
    "live_score": "1-0",
-   "minute": "23'"
+   "minute": "32'"
   },
   {
    "league": "Spanish Copa de la Reina",
@@ -2680,7 +2720,7 @@
    "kickoff": "2026-12-20T11:00Z",
    "prio": 13,
    "live_score": "0-0",
-   "minute": "24'"
+   "minute": "33'"
   },
   {
    "league": "Dutch Vrouwen Eredivisie",
@@ -2699,8 +2739,8 @@
    "day": "2026-12-20",
    "kickoff": "2026-12-20T11:15Z",
    "prio": 13,
-   "live_score": "0-0",
-   "minute": "9'"
+   "live_score": "1-0",
+   "minute": "17'"
   },
   {
    "league": "Dutch Vrouwen Eredivisie",
@@ -2720,25 +2760,7 @@
    "kickoff": "2026-12-20T11:15Z",
    "prio": 13,
    "live_score": "0-0",
-   "minute": "8'"
-  },
-  {
-   "league": "Serie A",
-   "home": "Fiorentina",
-   "away": "Bologna",
-   "status": "today",
-   "conf": 79,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "1-2 (9%) · 2-1 (8%)",
-   "double_chance": "12 79%",
-   "corner": "N/D",
-   "over": "Over 2.5 60%",
-   "btts": "BTTS OUI 61%",
-   "analyse": "2026-12-20 | Buts attendus Fiorentina 1.5 - Bologna 1.6 | 1/N/2 : 37/21/42% | base sur 12 et 13 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (8 confrontations) : Fiorentina 3V · 1N · Bologna 4V (scores : 1-2 x2, 2-1 x2, 0-2)  ||  Fiorentina : 15e/20 (12 pts en 12 m.) | repos 4 j | prochains : Lazio (Serie A, 13 j)  ||  Bologna : 7e/20 (22 pts en 13 m.) | repos 5 j | prochains : Juventus (Serie A, 14 j)",
-   "day": "2026-12-20",
-   "kickoff": "2026-12-20T11:30Z",
-   "prio": 3
+   "minute": "16'"
   },
   {
    "league": "La Liga",
@@ -3440,6 +3462,24 @@
    "contexte": "Face-à-face (1 confrontation) : OFI Crete 0V · 0N · Kalamata 1V (scores : 3-4) - trop peu pour influer  ||  OFI Crete : 5e/14 (21 pts en 12 m.) | repos 6 j  ||  Kalamata : 7e/14 (19 pts en 12 m.) | repos 8 j",
    "day": "2026-12-20",
    "kickoff": "2026-12-20T16:30Z",
+   "prio": 9
+  },
+  {
+   "league": "La Liga 2",
+   "home": "FC Andorra",
+   "away": "Cádiz",
+   "status": "today",
+   "conf": 77,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "2-1 (9%) · 1-2 (8%)",
+   "double_chance": "12 77%",
+   "corner": "N/D",
+   "over": "Over 2.5 65%",
+   "btts": "BTTS OUI 66%",
+   "analyse": "2026-12-20 | Buts attendus FC Andorra 1.7 - Cádiz 1.6 | 1/N/2 : 42/23/35% | base sur 14 et 15 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (2 confrontations) : FC Andorra 1V · 1N · Cádiz 0V (scores : 0-0, 1-0) - trop peu pour influer  ||  FC Andorra : 16e/22 (17 pts en 14 m.) | repos 3 j | prochains : Córdoba (La Liga 2, 14 j)  ||  Cádiz : 18e/22 (12 pts en 15 m.) | enjeu fort (proche d'une zone cle) | repos 3 j | prochains : Albacete (La Liga 2, 14 j)",
+   "day": "2026-12-20",
+   "kickoff": "2026-12-20T17:30Z",
    "prio": 9
   },
   {
