@@ -1,10 +1,10 @@
 {
- "date": "2026-12-20 14:46 UTC",
+ "date": "2026-12-20 14:55 UTC",
  "version": "V17",
- "ts": "2026-12-20T14:46:41.144980+00:00",
+ "ts": "2026-12-20T14:55:03.490720+00:00",
  "stats": {
-  "n": 645,
-  "n_avant": 441,
+  "n": 646,
+  "n_avant": 442,
   "dc": 80,
   "over": 58,
   "btts": 54,
@@ -12,29 +12,29 @@
   "1x2": 59,
   "n_fav": 313,
   "serre": 74,
-  "n_serre": 332,
+  "n_serre": 333,
   "base_dom": 46,
   "n_euro": 30,
   "dc_euro": 60,
-  "n_ctx": 300,
+  "n_ctx": 301,
   "brier_ctx": 0.599,
-  "brier_base": 0.607,
-  "n_h2h": 248,
-  "brier_h2h": 0.586,
-  "brier_noh2h": 0.597
+  "brier_base": 0.608,
+  "n_h2h": 249,
+  "brier_h2h": 0.587,
+  "brier_noh2h": 0.598
  },
  "diag": [
   "Compétitions suivies : 92 dont 16 découvertes automatiquement",
   "Matchs trouvés aujourd'hui par compétition : fra.coupe_de_france 11, esp.1 5, esp.2 5, eng.1 4, ita.1 4, ned.1 4, gre.1 4, ger.1 3, por.1 3, bel.1 3, eng.w.1 3, ita.2 2",
   "Matchs ignorés car illisibles : 0",
-  "Matchs sans données masqués (remplacés par d'autres) : 42",
+  "Matchs sans données masqués (remplacés par d'autres) : 10",
   "Matchs africains affichés (à venir / live) : 0",
-  "Matchs ajoutés par le filet « tous les matchs ESPN » : 25",
+  "Matchs ajoutés par le filet « tous les matchs ESPN » : 0",
   "Cartes à venir affichées : 40 (jours : 2026-12-20, 2026-12-21, 2026-12-22)",
-  "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:700~e:401879203\"}",
+  "Filet ESPN - format reçu : {}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 7 s"
+  "Durée du run : 13 s"
  ],
  "tickets": [
   {
@@ -144,8 +144,8 @@
        "pick": "Double chance 1X (Colchester United ou nul)",
        "code": "1X",
        "p": 71,
-       "ok": null,
-       "score": null
+       "ok": false,
+       "score": "0-1"
       },
       {
        "id": "401884693",
@@ -160,7 +160,7 @@
       }
      ],
      "combined": 4.2,
-     "status": "en cours"
+     "status": "perdu"
     },
     {
      "name": "Ticket 5 matchs (sûr)",
@@ -2580,7 +2580,7 @@
    "kickoff": "2026-12-20T14:00Z",
    "prio": 3,
    "live_score": "1-0",
-   "minute": "45'+1'"
+   "minute": "HT"
   },
   {
    "league": "Premier League",
@@ -2600,7 +2600,7 @@
    "kickoff": "2026-12-20T14:00Z",
    "prio": 3,
    "live_score": "1-0",
-   "minute": "45'+1'"
+   "minute": "HT"
   },
   {
    "league": "Premier League",
@@ -2619,8 +2619,8 @@
    "day": "2026-12-20",
    "kickoff": "2026-12-20T14:00Z",
    "prio": 3,
-   "live_score": "0-1",
-   "minute": "45'+2'"
+   "live_score": "0-2",
+   "minute": "HT"
   },
   {
    "league": "La Liga",
@@ -2640,7 +2640,7 @@
    "kickoff": "2026-12-20T13:00Z",
    "prio": 3,
    "live_score": "3-2",
-   "minute": "86'"
+   "minute": "90'+5'"
   },
   {
    "league": "Serie A",
@@ -2660,7 +2660,7 @@
    "kickoff": "2026-12-20T14:00Z",
    "prio": 3,
    "live_score": "1-0",
-   "minute": "45'"
+   "minute": "HT"
   },
   {
    "league": "Serie A",
@@ -2680,7 +2680,7 @@
    "kickoff": "2026-12-20T14:00Z",
    "prio": 3,
    "live_score": "1-1",
-   "minute": "45'+1'"
+   "minute": "HT"
   },
   {
    "league": "Bundesliga",
@@ -2700,27 +2700,7 @@
    "kickoff": "2026-12-20T14:30Z",
    "prio": 3,
    "live_score": "1-0",
-   "minute": "17'"
-  },
-  {
-   "league": "League Two",
-   "home": "Colchester United",
-   "away": "Fleetwood Town",
-   "status": "live",
-   "conf": 72,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "1-0 (13%) · 0-1 (10%)",
-   "double_chance": "12 72%",
-   "corner": "N/D",
-   "over": "Under 2.5 59%",
-   "btts": "BTTS NON 54%",
-   "analyse": "2026-12-20 | Buts attendus Colchester United 1.3 - Fleetwood Town 1.0 | 1/N/2 : 44/28/29% | base sur 14 et 14 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (4 confrontations) : Colchester United 2V · 1N · Fleetwood Town 1V (scores : 0-0, 3-0, 2-4)  ||  Colchester United : 18e/24 (14 pts en 14 m.) | repos 5 j | prochains : Barnet (League Two, 6 j), Crawley Town (League Two, 9 j), Rotherham United (League Two, 12 j)  ||  Fleetwood Town : 17e/24 (18 pts en 14 m.) | repos 3 j | prochains : Crewe Alexandra (League Two, 6 j), York City (League Two, 9 j), Port Vale (League Two, 12 j)",
-   "day": "2026-12-20",
-   "kickoff": "2026-12-20T13:00Z",
-   "prio": 9,
-   "live_score": "0-1",
-   "minute": "90'+2'"
+   "minute": "25'"
   },
   {
    "league": "La Liga 2",
@@ -2739,8 +2719,8 @@
    "day": "2026-12-20",
    "kickoff": "2026-12-20T13:00Z",
    "prio": 9,
-   "live_score": "0-1",
-   "minute": "86'"
+   "live_score": "1-1",
+   "minute": "90'+4'"
   },
   {
    "league": "Serie B",
@@ -2760,7 +2740,7 @@
    "kickoff": "2026-12-20T14:00Z",
    "prio": 9,
    "live_score": "0-1",
-   "minute": "45'"
+   "minute": "HT"
   },
   {
    "league": "Eredivisie",
@@ -2780,7 +2760,7 @@
    "kickoff": "2026-12-20T13:30Z",
    "prio": 9,
    "live_score": "1-1",
-   "minute": "56'"
+   "minute": "64'"
   },
   {
    "league": "Eredivisie",
@@ -2799,8 +2779,8 @@
    "day": "2026-12-20",
    "kickoff": "2026-12-20T13:30Z",
    "prio": 9,
-   "live_score": "1-0",
-   "minute": "55'"
+   "live_score": "1-1",
+   "minute": "64'"
   },
   {
    "league": "Super Lig",
@@ -2819,8 +2799,8 @@
    "day": "2026-12-20",
    "kickoff": "2026-12-20T13:00Z",
    "prio": 9,
-   "live_score": "1-0",
-   "minute": "86'"
+   "live_score": "1-1",
+   "minute": "90'+4'"
   },
   {
    "league": "Scottish Premiership",
@@ -2839,8 +2819,8 @@
    "day": "2026-12-20",
    "kickoff": "2026-12-20T14:30Z",
    "prio": 9,
-   "live_score": "0-0",
-   "minute": "14'"
+   "live_score": "2-0",
+   "minute": "22'"
   },
   {
    "league": "South African Premiership",
@@ -2860,7 +2840,7 @@
    "kickoff": "2026-12-20T13:30Z",
    "prio": 9,
    "live_score": "2-0",
-   "minute": "59'"
+   "minute": "67'"
   },
   {
    "league": "South African Premiership",
@@ -2880,7 +2860,7 @@
    "kickoff": "2026-12-20T13:30Z",
    "prio": 9,
    "live_score": "0-1",
-   "minute": "54'"
+   "minute": "63'"
   },
   {
    "league": "Indian Super League",
@@ -2900,7 +2880,7 @@
    "kickoff": "2026-12-20T14:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "45'+1'"
+   "minute": "HT"
   },
   {
    "league": "Indian Football League",
@@ -2919,8 +2899,8 @@
    "day": "2026-12-20",
    "kickoff": "2026-12-20T13:00Z",
    "prio": 10,
-   "live_score": "1-0",
-   "minute": "88'"
+   "live_score": "2-0",
+   "minute": "90'+6'"
   },
   {
    "league": "Women's Super League (F)",
@@ -2940,7 +2920,7 @@
    "kickoff": "2026-12-20T14:00Z",
    "prio": 11,
    "live_score": "1-0",
-   "minute": "45'+1'"
+   "minute": "HT"
   },
   {
    "league": "Women's Super League (F)",
@@ -2960,7 +2940,7 @@
    "kickoff": "2026-12-20T14:00Z",
    "prio": 11,
    "live_score": "0-1",
-   "minute": "45'+1'"
+   "minute": "HT"
   },
   {
    "league": "Women's Super League (F)",
@@ -2979,8 +2959,8 @@
    "day": "2026-12-20",
    "kickoff": "2026-12-20T14:30Z",
    "prio": 11,
-   "live_score": "0-0",
-   "minute": "16'"
+   "live_score": "0-1",
+   "minute": "25'"
   },
   {
    "league": "La Liga",
@@ -3487,96 +3467,6 @@
    "prio": 11
   },
   {
-   "league": "Dutch Vrouwen Eredivisie",
-   "home": "Ajax Amsterdam",
-   "away": "FC Utrecht",
-   "status": "today",
-   "conf": 75,
-   "victoire": "Victoire Ajax Amsterdam",
-   "score_exact": "2-1 (9%) · 3-1 (8%)",
-   "double_chance": "1X 89%",
-   "corner": "N/D",
-   "over": "Over 2.5 74%",
-   "btts": "BTTS OUI 60%",
-   "analyse": "2026-12-20 | Buts attendus Ajax Amsterdam 2.8 - FC Utrecht 1.0 | 1/N/2 : 75/14/11% | base sur 12 et 13 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Ajax Amsterdam : 2e/18 (28 pts en 12 m.) | repos 3 j  ||  FC Utrecht : 7e/18 (18 pts en 13 m.) | repos 1 j",
-   "day": "2026-12-20",
-   "kickoff": "2026-12-20T15:45Z",
-   "prio": 13
-  },
-  {
-   "league": "Dutch Vrouwen Eredivisie",
-   "home": "Heerenveen",
-   "away": "De Graafschap",
-   "status": "today",
-   "conf": 67,
-   "victoire": "Victoire Heerenveen",
-   "score_exact": "3-0 (9%) · 4-0 (4%)",
-   "double_chance": "1X 87%",
-   "corner": "N/D",
-   "over": "Over 2.5 52%",
-   "btts": "BTTS NON 55%",
-   "analyse": "2026-12-20 | Buts attendus Heerenveen 2.0 - De Graafschap 0.7 | 1/N/2 : 67/20/13% | base sur 13 et 15 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Heerenveen : 1e/18 (29 pts en 13 m.) | repos 1 j  ||  De Graafschap : repos 2 j",
-   "day": "2026-12-20",
-   "kickoff": "2026-12-20T15:45Z",
-   "prio": 13
-  },
-  {
-   "league": "CAF Champions League",
-   "home": "Colombe Sportiv Du Dja Et Lobo",
-   "away": "Orlando Pirates",
-   "status": "today",
-   "conf": 75,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "1-2 (9%) · 2-1 (8%)",
-   "double_chance": "12 75%",
-   "corner": "N/D",
-   "over": "Over 2.5 52%",
-   "btts": "BTTS OUI 56%",
-   "analyse": "2026-12-20 | Buts attendus Colombe Sportiv Du Dja Et Lobo 1.3 - Orlando Pirates 1.5 | 1/N/2 : 32/25/42% | base sur 0 et 1 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "⚠️ Peu ou pas de données pour : Colombe Sportiv Du Dja Et Lobo (estimation neutre, très incertaine). Colombe Sportiv Du Dja Et Lobo  ||  Orlando Pirates : repos 4 j | prochains : Polokwane City FC (South African Premiership, 2 j)",
-   "day": "2026-12-20",
-   "kickoff": "2026-12-20T16:00Z",
-   "prio": 13
-  },
-  {
-   "league": "Spanish Copa de la Reina",
-   "home": "Dux Logroño",
-   "away": "Barcelona",
-   "status": "today",
-   "conf": 95,
-   "victoire": "Victoire Barcelona",
-   "score_exact": "1-5 (7%) · 1-4 (7%)",
-   "double_chance": "X2 98%",
-   "corner": "N/D",
-   "over": "Over 2.5 93%",
-   "btts": "BTTS OUI 56%",
-   "analyse": "2026-12-20 | Buts attendus Dux Logroño 0.8 - Barcelona 5.2 | 1/N/2 : 2/3/95% | base sur 0 et 15 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "⚠️ Peu ou pas de données pour : Dux Logroño (estimation neutre, très incertaine). Dux Logroño  ||  Barcelona : 1e/20 (42 pts en 15 m.) | repos 1 j | prochains : Espanyol (La Liga, 13 j)",
-   "day": "2026-12-20",
-   "kickoff": "2026-12-20T19:00Z",
-   "prio": 13
-  },
-  {
-   "league": "Bolivian Liga Profesional Promotion/Relegation Playoffs",
-   "home": "ABB",
-   "away": "Mineros Potosí",
-   "status": "today",
-   "conf": 78,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "2-1 (9%) · 1-2 (7%)",
-   "double_chance": "12 78%",
-   "corner": "N/D",
-   "over": "Over 2.5 67%",
-   "btts": "BTTS OUI 67%",
-   "analyse": "2026-12-20 | Buts attendus ABB 1.9 - Mineros Potosí 1.6 | 1/N/2 : 46/22/32% | base sur 12 et 0 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "⚠️ Peu ou pas de données pour : Mineros Potosí (estimation neutre, très incertaine). ABB : repos 8 j  ||  Mineros Potosí",
-   "day": "2026-12-20",
-   "kickoff": "2026-12-20T19:00Z",
-   "prio": 13
-  },
-  {
    "league": "Premier League",
    "home": "Chelsea",
    "away": "Aston Villa",
@@ -3701,6 +3591,116 @@
    "day": "2026-12-21",
    "kickoff": "2026-12-21T19:30Z",
    "prio": 9
+  },
+  {
+   "league": "Liga Portugal",
+   "home": "FC Famalicao",
+   "away": "FC Porto",
+   "status": "today",
+   "conf": 63,
+   "victoire": "Victoire FC Porto",
+   "score_exact": "1-2 (9%) · 1-3 (7%)",
+   "double_chance": "X2 87%",
+   "corner": "N/D",
+   "over": "Over 2.5 70%",
+   "btts": "BTTS OUI 66%",
+   "analyse": "2026-12-21 | Buts attendus FC Famalicao 1.3 - FC Porto 2.4 | 1/N/2 : 13/24/63% | base sur 9 et 9 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (8 confrontations) : FC Famalicao 0V · 3N · FC Porto 5V (scores : 2-2 x2, 1-4, 2-4)  ||  FC Famalicao : 8e/18 (14 pts en 9 m.) | repos 8 j | prochains : Casa Pia (Liga Portugal, 8 j)  ||  FC Porto : 2e/18 (25 pts en 9 m.) | repos 8 j | prochains : C.D. Nacional (Liga Portugal, 7 j)",
+   "day": "2026-12-21",
+   "kickoff": "2026-12-21T20:45Z",
+   "prio": 9
+  },
+  {
+   "league": "Indian Football League",
+   "home": "Bengaluru United FC",
+   "away": "Chanmari FC",
+   "status": "today",
+   "conf": 52,
+   "victoire": "Victoire Chanmari FC",
+   "score_exact": "1-2 (8%) · 1-3 (6%)",
+   "double_chance": "12 80%",
+   "corner": "N/D",
+   "over": "Over 2.5 75%",
+   "btts": "BTTS OUI 72%",
+   "analyse": "2026-12-21 | Buts attendus Bengaluru United FC 1.6 - Chanmari FC 2.3 | 1/N/2 : 28/20/52% | base sur 7 et 6 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Bengaluru United FC : repos 7 j | prochains : Gokulam Kerala FC (Indian Football League, 13 j)  ||  Chanmari FC : repos 6 j | prochains : Real Kashmir (Indian Football League, 12 j)",
+   "day": "2026-12-21",
+   "kickoff": "2026-12-21T13:00Z",
+   "prio": 10
+  },
+  {
+   "league": "A-League",
+   "home": "Macarthur FC",
+   "away": "Central Coast Mariners FC",
+   "status": "today",
+   "conf": 74,
+   "victoire": "Serré : Nul ou Macarthur FC",
+   "score_exact": "1-0 (12%) · 0-0 (10%)",
+   "double_chance": "1X 74%",
+   "corner": "N/D",
+   "over": "Under 2.5 59%",
+   "btts": "BTTS NON 56%",
+   "analyse": "2026-12-21 | Buts attendus Macarthur FC 1.7 - Central Coast Mariners FC 0.7 | 1/N/2 : 46/28/26% | base sur 7 et 7 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (8 confrontations) : Macarthur FC 1V · 3N · Central Coast Mariners FC 4V (scores : 1-1 x2, 1-2, 1-4)  ||  Macarthur FC : repos 10 j | prochains : Sydney FC (A-League, 7 j), Western Sydney Wanderers FC (A-League, 11 j)  ||  Central Coast Mariners FC : repos 9 j | prochains : Adelaide United FC (A-League, 6 j), Melbourne City FC (A-League, 10 j)",
+   "day": "2026-12-21",
+   "kickoff": "2026-12-21T08:00Z",
+   "prio": 12
+  },
+  {
+   "league": "Indian Super League",
+   "home": "Bengaluru FC",
+   "away": "Punjab FC",
+   "status": "today",
+   "conf": 75,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "0-1 (11%) · 1-0 (10%)",
+   "double_chance": "12 75%",
+   "corner": "N/D",
+   "over": "Under 2.5 54%",
+   "btts": "BTTS NON 50%",
+   "analyse": "2026-12-22 | Buts attendus Bengaluru FC 1.4 - Punjab FC 1.1 | 1/N/2 : 39/25/36% | base sur 3 et 3 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (5 confrontations) : Bengaluru FC 1V · 1N · Punjab FC 3V (scores : 3-3, 1-3, 1-0)  ||  Bengaluru FC : repos 5 j | prochains : Kerala Blasters FC (Indian Super League, 12 j)  ||  Punjab FC : repos 8 j",
+   "day": "2026-12-22",
+   "kickoff": "2026-12-22T11:30Z",
+   "prio": 9
+  },
+  {
+   "league": "Indian Super League",
+   "home": "FC GOA",
+   "away": "Mohun Bagan Super Giant",
+   "status": "today",
+   "conf": 80,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "2-1 (9%) · 1-2 (8%)",
+   "double_chance": "12 80%",
+   "corner": "N/D",
+   "over": "Over 2.5 69%",
+   "btts": "BTTS OUI 68%",
+   "analyse": "2026-12-22 | Buts attendus FC GOA 1.9 - Mohun Bagan Super Giant 1.6 | 1/N/2 : 44/20/36% | base sur 4 et 4 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (7 confrontations) : FC GOA 3V · 1N · Mohun Bagan Super Giant 3V (scores : 3-0, 1-2, 4-1)  ||  FC GOA : repos 9 j  ||  Mohun Bagan Super Giant : repos 5 j",
+   "day": "2026-12-22",
+   "kickoff": "2026-12-22T14:00Z",
+   "prio": 9
+  },
+  {
+   "league": "League Two",
+   "home": "Colchester United",
+   "away": "Fleetwood Town",
+   "status": "finished",
+   "conf": 72,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "1-0 (13%) · 0-1 (10%)",
+   "double_chance": "12 72%",
+   "corner": "N/D",
+   "over": "Under 2.5 59%",
+   "btts": "BTTS NON 54%",
+   "analyse": "Resultat 0-1 | 1X2 OK | DC OK | O/U OK | BTTS OK | Score OK | pronostic fige avant match",
+   "contexte": "Face-à-face (4 confrontations) : Colchester United 2V · 1N · Fleetwood Town 1V (scores : 0-0, 3-0, 2-4)  ||  Colchester United : 18e/24 (14 pts en 14 m.) | repos 5 j | prochains : Barnet (League Two, 6 j), Crawley Town (League Two, 9 j), Rotherham United (League Two, 12 j)  ||  Fleetwood Town : 17e/24 (18 pts en 14 m.) | repos 3 j | prochains : Crewe Alexandra (League Two, 6 j), York City (League Two, 9 j), Port Vale (League Two, 12 j)",
+   "day": "2026-12-20",
+   "kickoff": "2026-12-20T13:00Z",
+   "prio": 9,
+   "live_score": "0-1",
+   "minute": "FT"
   },
   {
    "league": "2. Bundesliga",
@@ -3858,7 +3858,7 @@
    "contexte": "Eibar : 5e/22 (26 pts en 16 m.) | enjeu fort (proche d'une zone cle) | repos 1 j | prochains : Real Sociedad II (La Liga 2, 13 j)  ||  Tenerife : 17e/22 (16 pts en 14 m.) | repos 3 j | prochains : Real Oviedo (La Liga 2, 0 j), Las Palmas (La Liga 2, 14 j)",
    "day": "2026-12-20",
    "kickoff": "2026-12-20T12:00Z",
-   "prio": 13,
+   "prio": 9,
    "live_score": "1-4",
    "minute": "FT"
   },
@@ -3938,7 +3938,7 @@
    "contexte": "FC Twente : 4e/18 (24 pts en 12 m.) | repos 3 j | prochains : Feyenoord Rotterdam (Eredivisie, 0 j)  ||  AZ Alkmaar : 6e/18 (18 pts en 13 m.) | repos 1 j",
    "day": "2026-12-20",
    "kickoff": "2026-12-20T11:15Z",
-   "prio": 13,
+   "prio": 9,
    "live_score": "1-0",
    "minute": "FT"
   },
@@ -3958,7 +3958,7 @@
    "contexte": "PSV Eindhoven : 3e/18 (25 pts en 11 m.) | repos 7 j | prochains : PEC Zwolle (Eredivisie, 0 j)  ||  Feyenoord Rotterdam : 9e/18 (15 pts en 11 m.) | repos 7 j | prochains : FC Twente (Eredivisie, 0 j)",
    "day": "2026-12-20",
    "kickoff": "2026-12-20T11:15Z",
-   "prio": 13,
+   "prio": 9,
    "live_score": "1-0",
    "minute": "FT"
   },
@@ -3978,7 +3978,7 @@
    "contexte": "Alavés : 12e/20 (14 pts en 13 m.) | repos 4 j | prochains : Elche (La Liga, 0 j)  ||  Atlético Madrid : 3e/20 (28 pts en 13 m.) | repos 4 j | prochains : Celta Vigo (La Liga, 0 j), Rayo Vallecano (La Liga, 13 j)",
    "day": "2026-12-20",
    "kickoff": "2026-12-20T11:00Z",
-   "prio": 13,
+   "prio": 9,
    "live_score": "0-1",
    "minute": "FT"
   },
@@ -3998,7 +3998,7 @@
    "contexte": "Valencia : 11e/20 (16 pts en 14 m.) | repos 1 j | prochains : Levante (La Liga, 13 j)  ||  Real Sociedad : 7e/20 (21 pts en 14 m.) | repos 1 j | prochains : Osasuna (La Liga, 13 j)",
    "day": "2026-12-20",
    "kickoff": "2026-12-20T11:00Z",
-   "prio": 13,
+   "prio": 9,
    "live_score": "1-4",
    "minute": "FT"
   },
@@ -4018,7 +4018,7 @@
    "contexte": "Celta Vigo : 14e/20 (12 pts en 12 m.) | repos 6 j | prochains : Atlético Madrid (La Liga, 0 j), Deportivo (La Liga, 14 j)  ||  Granada : 6e/22 (25 pts en 15 m.) | enjeu fort (proche d'une zone cle) | repos 3 j | prochains : Castellón (La Liga 2, 0 j), Almería (La Liga 2, 13 j)",
    "day": "2026-12-20",
    "kickoff": "2026-12-20T11:00Z",
-   "prio": 13,
+   "prio": 9,
    "live_score": "1-1",
    "minute": "FT"
   },
@@ -4103,26 +4103,6 @@
    "minute": "FT"
   },
   {
-   "league": "Australian A-League Women",
-   "home": "Wellington Phoenix",
-   "away": "Brisbane Roar",
-   "status": "finished",
-   "conf": 71,
-   "victoire": "Victoire Wellington Phoenix",
-   "score_exact": "2-1 (9%) · 3-1 (8%)",
-   "double_chance": "1X 87%",
-   "corner": "N/D",
-   "over": "Over 2.5 72%",
-   "btts": "BTTS OUI 61%",
-   "analyse": "Resultat 4-0 | 1X2 OK | DC OK | O/U OK | BTTS RATE | Score RATE | calcule apres coup, sans voir le match",
-   "contexte": "⚠️ Peu ou pas de données pour : Brisbane Roar (estimation neutre, très incertaine). ",
-   "day": "2026-12-20",
-   "kickoff": "2026-12-20T02:00Z",
-   "prio": 13,
-   "live_score": "4-0",
-   "minute": "FT"
-  },
-  {
    "league": "Salvadoran Primera Division",
    "home": "CD FAS",
    "away": "Internacional Santa Tecla",
@@ -4178,7 +4158,7 @@
    "contexte": "River Plate : repos 7 j  ||  Belgrano (Córdoba) : repos 29 j",
    "day": "2026-12-19",
    "kickoff": "2026-12-19T23:00Z",
-   "prio": 13,
+   "prio": 9,
    "live_score": "4-0",
    "minute": "FT"
   },
@@ -4198,7 +4178,7 @@
    "contexte": "Once Caldas : repos 10 j  ||  América de Cali : repos 11 j",
    "day": "2026-12-19",
    "kickoff": "2026-12-19T23:00Z",
-   "prio": 13,
+   "prio": 9,
    "live_score": "1-0",
    "minute": "FT"
   },
@@ -4218,7 +4198,7 @@
    "contexte": "Cruz Azul : repos 6 j  ||  Necaxa : repos 27 j",
    "day": "2026-12-19",
    "kickoff": "2026-12-19T21:00Z",
-   "prio": 13,
+   "prio": 9,
    "live_score": "0-0",
    "minute": "FT"
   },
@@ -4458,7 +4438,7 @@
    "contexte": "⚠️ Peu ou pas de données pour : Al Ahli Tripoli (estimation neutre, très incertaine). Durban City : repos 4 j | prochains : Chippa United (South African Premiership, 4 j)  ||  Al Ahli Tripoli",
    "day": "2026-12-19",
    "kickoff": "2026-12-19T19:00Z",
-   "prio": 13,
+   "prio": 9,
    "live_score": "0-5",
    "minute": "FT"
   },
@@ -4498,7 +4478,7 @@
    "contexte": "⚠️ Peu ou pas de données pour : SC Penedense (estimation neutre, très incertaine). SC Penedense  ||  CRB : repos 35 j",
    "day": "2026-12-19",
    "kickoff": "2026-12-19T18:15Z",
-   "prio": 13,
+   "prio": 9,
    "live_score": "2-0",
    "minute": "FT"
   }
