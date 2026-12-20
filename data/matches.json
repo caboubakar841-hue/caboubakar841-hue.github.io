@@ -1,7 +1,7 @@
 {
- "date": "2026-12-20 08:45 UTC",
+ "date": "2026-12-20 08:53 UTC",
  "version": "V17",
- "ts": "2026-12-20T08:45:12.453245+00:00",
+ "ts": "2026-12-20T08:53:36.644734+00:00",
  "stats": {
   "n": 626,
   "n_avant": 422,
@@ -27,14 +27,14 @@
   "Compétitions suivies : 92 dont 16 découvertes automatiquement",
   "Matchs trouvés aujourd'hui par compétition : fra.coupe_de_france 11, esp.1 5, esp.2 5, ita.1 5, ned.1 5, eng.w.1 5, eng.1 4, bel.1 4, gre.1 4, rsa.1 4, ger.1 3, ger.2 3",
   "Matchs ignorés car illisibles : 0",
-  "Matchs sans données masqués (remplacés par d'autres) : 42",
+  "Matchs sans données masqués (remplacés par d'autres) : 10",
   "Matchs africains affichés (à venir / live) : 0",
-  "Matchs ajoutés par le filet « tous les matchs ESPN » : 32",
+  "Matchs ajoutés par le filet « tous les matchs ESPN » : 0",
   "Cartes à venir affichées : 40 (jours : 2026-12-20, 2026-12-21, 2026-12-22)",
-  "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:700~e:401879203\"}",
+  "Filet ESPN - format reçu : {}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 6 s"
+  "Durée du run : 16 s"
  ],
  "tickets": [
   {
@@ -2580,7 +2580,7 @@
    "kickoff": "2026-12-20T08:00Z",
    "prio": 12,
    "live_score": "0-0",
-   "minute": "45'"
+   "minute": "HT"
   },
   {
    "league": "Serie A",
@@ -3303,26 +3303,6 @@
    "prio": 9
   },
   {
-   "league": "Australian A-League Women",
-   "home": "Wellington Phoenix",
-   "away": "Brisbane Roar",
-   "status": "finished",
-   "conf": 71,
-   "victoire": "Victoire Wellington Phoenix",
-   "score_exact": "2-1 (9%) · 3-1 (8%)",
-   "double_chance": "1X 87%",
-   "corner": "N/D",
-   "over": "Over 2.5 72%",
-   "btts": "BTTS OUI 61%",
-   "analyse": "Resultat 4-0 | 1X2 OK | DC OK | O/U OK | BTTS RATE | Score RATE | calcule apres coup, sans voir le match",
-   "contexte": "⚠️ Peu ou pas de données pour : Brisbane Roar (estimation neutre, très incertaine). ",
-   "day": "2026-12-20",
-   "kickoff": "2026-12-20T02:00Z",
-   "prio": 13,
-   "live_score": "4-0",
-   "minute": "FT"
-  },
-  {
    "league": "Salvadoran Primera Division",
    "home": "CD FAS",
    "away": "Internacional Santa Tecla",
@@ -3378,7 +3358,7 @@
    "contexte": "River Plate : repos 7 j  ||  Belgrano (Córdoba) : repos 29 j",
    "day": "2026-12-19",
    "kickoff": "2026-12-19T23:00Z",
-   "prio": 13,
+   "prio": 9,
    "live_score": "4-0",
    "minute": "FT"
   },
@@ -3398,7 +3378,7 @@
    "contexte": "Once Caldas : repos 10 j  ||  América de Cali : repos 11 j",
    "day": "2026-12-19",
    "kickoff": "2026-12-19T23:00Z",
-   "prio": 13,
+   "prio": 9,
    "live_score": "1-0",
    "minute": "FT"
   },
@@ -3418,7 +3398,7 @@
    "contexte": "Cruz Azul : repos 6 j  ||  Necaxa : repos 27 j",
    "day": "2026-12-19",
    "kickoff": "2026-12-19T21:00Z",
-   "prio": 13,
+   "prio": 9,
    "live_score": "0-0",
    "minute": "FT"
   },
@@ -3658,7 +3638,7 @@
    "contexte": "⚠️ Peu ou pas de données pour : Al Ahli Tripoli (estimation neutre, très incertaine). Durban City : repos 4 j | prochains : Chippa United (South African Premiership, 4 j)  ||  Al Ahli Tripoli",
    "day": "2026-12-19",
    "kickoff": "2026-12-19T19:00Z",
-   "prio": 13,
+   "prio": 9,
    "live_score": "0-5",
    "minute": "FT"
   },
@@ -3698,7 +3678,7 @@
    "contexte": "⚠️ Peu ou pas de données pour : SC Penedense (estimation neutre, très incertaine). SC Penedense  ||  CRB : repos 35 j",
    "day": "2026-12-19",
    "kickoff": "2026-12-19T18:15Z",
-   "prio": 13,
+   "prio": 9,
    "live_score": "2-0",
    "minute": "FT"
   },
@@ -3758,7 +3738,7 @@
    "contexte": "⚠️ Peu ou pas de données pour : CD Argual (estimation neutre, très incertaine). CD Argual  ||  Real Madrid : 2e/20 (31 pts en 13 m.) | repos 2 j | prochains : Deportivo (La Liga, 1 j)",
    "day": "2026-12-19",
    "kickoff": "2026-12-19T18:00Z",
-   "prio": 13,
+   "prio": 9,
    "live_score": "0-1",
    "minute": "FT"
   },
@@ -4100,6 +4080,26 @@
    "kickoff": "2026-12-19T15:30Z",
    "prio": 10,
    "live_score": "2-3",
+   "minute": "FT"
+  },
+  {
+   "league": "Club Friendly",
+   "home": "Dorados de Sinaloa",
+   "away": "FC Juárez",
+   "status": "finished",
+   "conf": 77,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "1-2 (8%) · 2-1 (8%)",
+   "double_chance": "12 77%",
+   "corner": "N/D",
+   "over": "Over 2.5 66%",
+   "btts": "BTTS OUI 67%",
+   "analyse": "Resultat 1-1 | 1X2 RATE | DC RATE | O/U RATE | BTTS OK | Score RATE | pronostic fige avant match",
+   "contexte": "Dorados de Sinaloa : repos 50 j  ||  FC Juárez : repos 29 j",
+   "day": "2026-12-19",
+   "kickoff": "2026-12-19T15:30Z",
+   "prio": 9,
+   "live_score": "1-1",
    "minute": "FT"
   }
  ]
