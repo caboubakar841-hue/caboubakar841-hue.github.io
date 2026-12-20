@@ -1,7 +1,7 @@
 {
- "date": "2026-12-20 21:17 UTC",
+ "date": "2026-12-20 21:26 UTC",
  "version": "V17",
- "ts": "2026-12-20T21:17:48.760063+00:00",
+ "ts": "2026-12-20T21:26:12.819873+00:00",
  "stats": {
   "n": 690,
   "n_avant": 486,
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:700~e:401879203\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 4 s"
+  "Durée du run : 7 s"
  ],
  "tickets": [
   {
@@ -2524,8 +2524,8 @@
    "day": "2026-12-20",
    "kickoff": "2026-12-20T20:00Z",
    "prio": 3,
-   "live_score": "0-1",
-   "minute": "59'"
+   "live_score": "0-2",
+   "minute": "67'"
   },
   {
    "league": "Serie A",
@@ -2545,7 +2545,7 @@
    "kickoff": "2026-12-20T19:45Z",
    "prio": 3,
    "live_score": "2-2",
-   "minute": "72'"
+   "minute": "81'"
   },
   {
    "league": "La Liga 2",
@@ -2564,8 +2564,8 @@
    "day": "2026-12-20",
    "kickoff": "2026-12-20T20:00Z",
    "prio": 9,
-   "live_score": "0-0",
-   "minute": "60'"
+   "live_score": "1-0",
+   "minute": "69'"
   },
   {
    "league": "Liga Portugal",
@@ -2605,7 +2605,7 @@
    "kickoff": "2026-12-20T20:00Z",
    "prio": 11,
    "live_score": "0-1",
-   "minute": "50'"
+   "minute": "59'"
   },
   {
    "league": "Premier League",
