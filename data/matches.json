@@ -1,7 +1,7 @@
 {
- "date": "2026-12-20 02:41 UTC",
+ "date": "2026-12-20 02:50 UTC",
  "version": "V17",
- "ts": "2026-12-20T02:41:58.483216+00:00",
+ "ts": "2026-12-20T02:50:21.023199+00:00",
  "stats": {
   "n": 625,
   "n_avant": 421,
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:700~e:401879203\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 4 s"
+  "Durée du run : 20 s"
  ],
  "tickets": [
   {
@@ -2580,7 +2580,7 @@
    "kickoff": "2026-12-20T01:30Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "50'"
+   "minute": "59'"
   },
   {
    "league": "Australian A-League Women",
@@ -2600,7 +2600,7 @@
    "kickoff": "2026-12-20T02:00Z",
    "prio": 13,
    "live_score": "1-0",
-   "minute": "36'"
+   "minute": "44'"
   },
   {
    "league": "Serie A",
@@ -2615,7 +2615,7 @@
    "over": "Over 2.5 60%",
    "btts": "BTTS OUI 61%",
    "analyse": "2026-12-20 | Buts attendus Fiorentina 1.5 - Bologna 1.6 | 1/N/2 : 37/21/42% | base sur 12 et 13 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (8 confrontations) : Fiorentina 3V · 1N · Bologna 4V (scores : 1-2 x2, 2-1 x2, 0-2)  ||  Fiorentina : 15e/20 (12 pts en 12 m.) | repos 4 j | prochains : Lazio (Serie A, 13 j)  ||  Bologna : 7e/20 (22 pts en 13 m.) | repos 5 j",
+   "contexte": "Face-à-face (8 confrontations) : Fiorentina 3V · 1N · Bologna 4V (scores : 1-2 x2, 2-1 x2, 0-2)  ||  Fiorentina : 15e/20 (12 pts en 12 m.) | repos 4 j | prochains : Lazio (Serie A, 13 j)  ||  Bologna : 7e/20 (22 pts en 13 m.) | repos 5 j | prochains : Juventus (Serie A, 14 j)",
    "day": "2026-12-20",
    "kickoff": "2026-12-20T11:30Z",
    "prio": 3
@@ -2633,7 +2633,7 @@
    "over": "Over 2.5 54%",
    "btts": "BTTS OUI 56%",
    "analyse": "2026-12-20 | Buts attendus Rayo Vallecano 1.7 - Málaga 1.2 | 1/N/2 : 50/24/26% | base sur 12 et 13 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Rayo Vallecano : 13e/20 (14 pts en 12 m.) | repos 8 j | prochains : Atlético Madrid (La Liga, 13 j)  ||  Málaga : 20e/20 (4 pts en 13 m.) | repos 5 j",
+   "contexte": "Rayo Vallecano : 13e/20 (14 pts en 12 m.) | repos 8 j | prochains : Atlético Madrid (La Liga, 13 j)  ||  Málaga : 20e/20 (4 pts en 13 m.) | repos 5 j | prochains : Elche (La Liga, 14 j)",
    "day": "2026-12-20",
    "kickoff": "2026-12-20T13:00Z",
    "prio": 3
@@ -2759,7 +2759,7 @@
    "over": "Over 2.5 52%",
    "btts": "BTTS OUI 52%",
    "analyse": "2026-12-20 | Buts attendus Celta Vigo 1.0 - Atlético Madrid 1.8 | 1/N/2 : 19/24/58% | base sur 12 et 13 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (8 confrontations) : Celta Vigo 1V · 2N · Atlético Madrid 5V (scores : 0-1 x3, 1-1 x2, 1-4)  ||  Celta Vigo : 14e/20 (12 pts en 12 m.) | repos 6 j  ||  Atlético Madrid : 3e/20 (28 pts en 13 m.) | repos 4 j | prochains : Rayo Vallecano (La Liga, 13 j)",
+   "contexte": "Face-à-face (8 confrontations) : Celta Vigo 1V · 2N · Atlético Madrid 5V (scores : 0-1 x3, 1-1 x2, 1-4)  ||  Celta Vigo : 14e/20 (12 pts en 12 m.) | repos 6 j | prochains : Deportivo (La Liga, 14 j)  ||  Atlético Madrid : 3e/20 (28 pts en 13 m.) | repos 4 j | prochains : Rayo Vallecano (La Liga, 13 j)",
    "day": "2026-12-20",
    "kickoff": "2026-12-20T15:15Z",
    "prio": 3
@@ -2813,7 +2813,7 @@
    "over": "Over 2.5 51%",
    "btts": "BTTS NON 51%",
    "analyse": "2026-12-20 | Buts attendus Genoa 1.8 - Udinese 0.9 | 1/N/2 : 60/22/19% | base sur 12 et 13 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (6 confrontations) : Genoa 4V · 1N · Udinese 1V (scores : 2-0 x2, 2-2, 1-0)  ||  Genoa : 10e/20 (17 pts en 12 m.) | repos 6 j | prochains : Cagliari (Serie A, 13 j)  ||  Udinese : 20e/20 (5 pts en 13 m.) | repos 9 j",
+   "contexte": "Face-à-face (6 confrontations) : Genoa 4V · 1N · Udinese 1V (scores : 2-0 x2, 2-2, 1-0)  ||  Genoa : 10e/20 (17 pts en 12 m.) | repos 6 j | prochains : Cagliari (Serie A, 13 j)  ||  Udinese : 20e/20 (5 pts en 13 m.) | repos 9 j | prochains : Atalanta (Serie A, 14 j)",
    "day": "2026-12-20",
    "kickoff": "2026-12-20T17:00Z",
    "prio": 3
@@ -2831,7 +2831,7 @@
    "over": "Over 2.5 51%",
    "btts": "BTTS OUI 55%",
    "analyse": "2026-12-20 | Buts attendus Alavés 1.4 - Elche 1.3 | 1/N/2 : 40/26/34% | base sur 13 et 13 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (2 confrontations) : Alavés 1V · 1N · Elche 0V (scores : 3-1, 1-1) - trop peu pour influer  ||  Alavés : 12e/20 (14 pts en 13 m.) | repos 4 j  ||  Elche : 16e/20 (11 pts en 13 m.) | repos 9 j",
+   "contexte": "Face-à-face (2 confrontations) : Alavés 1V · 1N · Elche 0V (scores : 3-1, 1-1) - trop peu pour influer  ||  Alavés : 12e/20 (14 pts en 13 m.) | repos 4 j  ||  Elche : 16e/20 (11 pts en 13 m.) | repos 9 j | prochains : Málaga (La Liga, 14 j)",
    "day": "2026-12-20",
    "kickoff": "2026-12-20T17:30Z",
    "prio": 3
@@ -2849,7 +2849,7 @@
    "over": "Under 2.5 58%",
    "btts": "BTTS NON 53%",
    "analyse": "2026-12-20 | Buts attendus Getafe 1.0 - Levante 1.4 | 1/N/2 : 27/27/46% | base sur 13 et 13 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (2 confrontations) : Getafe 0V · 1N · Levante 1V (scores : 1-1, 0-1) - trop peu pour influer  ||  Getafe : 18e/20 (10 pts en 13 m.) | repos 3 j  ||  Levante : 19e/20 (9 pts en 13 m.) | repos 8 j | prochains : Valencia (La Liga, 13 j)",
+   "contexte": "Face-à-face (2 confrontations) : Getafe 0V · 1N · Levante 1V (scores : 1-1, 0-1) - trop peu pour influer  ||  Getafe : 18e/20 (10 pts en 13 m.) | repos 3 j | prochains : Real Madrid (La Liga, 14 j)  ||  Levante : 19e/20 (9 pts en 13 m.) | repos 8 j | prochains : Valencia (La Liga, 13 j)",
    "day": "2026-12-20",
    "kickoff": "2026-12-20T17:30Z",
    "prio": 3
@@ -2885,7 +2885,7 @@
    "over": "Over 2.5 55%",
    "btts": "BTTS OUI 55%",
    "analyse": "2026-12-20 | Buts attendus Atalanta 1.4 - Napoli 1.4 | 1/N/2 : 38/18/44% | base sur 12 et 12 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (8 confrontations) : Atalanta 3V · 0N · Napoli 5V (scores : 1-2 x2, 3-0 x2, 0-2)  ||  Atalanta : 11e/20 (16 pts en 12 m.) | repos 3 j  ||  Napoli : 9e/20 (17 pts en 12 m.) | repos 4 j",
+   "contexte": "Face-à-face (8 confrontations) : Atalanta 3V · 0N · Napoli 5V (scores : 1-2 x2, 3-0 x2, 0-2)  ||  Atalanta : 11e/20 (16 pts en 12 m.) | repos 3 j | prochains : Udinese (Serie A, 14 j)  ||  Napoli : 9e/20 (17 pts en 12 m.) | repos 4 j | prochains : Parma (Serie A, 14 j)",
    "day": "2026-12-20",
    "kickoff": "2026-12-20T19:45Z",
    "prio": 3
@@ -2903,7 +2903,7 @@
    "over": "Over 2.5 57%",
    "btts": "BTTS NON 53%",
    "analyse": "2026-12-20 | Buts attendus Deportivo 0.8 - Real Madrid 2.2 | 1/N/2 : 11/18/70% | base sur 12 et 13 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Deportivo : 17e/20 (11 pts en 12 m.) | repos 4 j  ||  Real Madrid : 2e/20 (31 pts en 13 m.) | repos 3 j",
+   "contexte": "Deportivo : 17e/20 (11 pts en 12 m.) | repos 4 j | prochains : Celta Vigo (La Liga, 14 j)  ||  Real Madrid : 2e/20 (31 pts en 13 m.) | repos 3 j | prochains : Getafe (La Liga, 14 j)",
    "day": "2026-12-20",
    "kickoff": "2026-12-20T20:00Z",
    "prio": 3
@@ -2975,7 +2975,7 @@
    "over": "Over 2.5 66%",
    "btts": "BTTS OUI 60%",
    "analyse": "2026-12-20 | Buts attendus Aberdeen 1.2 - Celtic 2.2 | 1/N/2 : 14/18/68% | base sur 13 et 12 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (8 confrontations) : Aberdeen 0V · 1N · Celtic 7V (scores : 1-5 x2, 2-2, 0-1)  ||  Aberdeen : 8e/12 (14 pts en 13 m.) | repos 8 j | prochains : St Johnstone (Scottish Premiership, 6 j), Motherwell (Scottish Premiership, 10 j)  ||  Celtic : 3e/12 (25 pts en 12 m.) | repos 10 j | prochains : Motherwell (Scottish Premiership, 6 j), Dundee United (Scottish Premiership, 10 j)",
+   "contexte": "Face-à-face (8 confrontations) : Aberdeen 0V · 1N · Celtic 7V (scores : 1-5 x2, 2-2, 0-1)  ||  Aberdeen : 8e/12 (14 pts en 13 m.) | repos 8 j | prochains : St Johnstone (Scottish Premiership, 6 j), Motherwell (Scottish Premiership, 10 j), St Mirren (Scottish Premiership, 14 j)  ||  Celtic : 3e/12 (25 pts en 12 m.) | repos 10 j | prochains : Motherwell (Scottish Premiership, 6 j), Dundee United (Scottish Premiership, 10 j), Rangers (Scottish Premiership, 14 j)",
    "day": "2026-12-20",
    "kickoff": "2026-12-20T12:00Z",
    "prio": 9
@@ -3083,7 +3083,7 @@
    "over": "Under 2.5 69%",
    "btts": "BTTS NON 62%",
    "analyse": "2026-12-20 | Buts attendus Albacete 0.9 - Mallorca 1.0 | 1/N/2 : 32/31/37% | base sur 15 et 14 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Albacete : 14e/22 (18 pts en 15 m.) | repos 4 j  ||  Mallorca : 8e/22 (24 pts en 14 m.) | repos 7 j",
+   "contexte": "Albacete : 14e/22 (18 pts en 15 m.) | repos 4 j | prochains : Cádiz (La Liga 2, 14 j)  ||  Mallorca : 8e/22 (24 pts en 14 m.) | repos 7 j | prochains : Sporting Gijón (La Liga 2, 14 j)",
    "day": "2026-12-20",
    "kickoff": "2026-12-20T13:00Z",
    "prio": 9
@@ -3191,7 +3191,7 @@
    "over": "Over 2.5 66%",
    "btts": "BTTS OUI 63%",
    "analyse": "2026-12-20 | Buts attendus Odisha FC 1.3 - Kerala Blasters FC 2.1 | 1/N/2 : 24/19/57% | base sur 3 et 4 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (7 confrontations) : Odisha FC 2V · 1N · Kerala Blasters FC 4V (scores : 2-1 x2, 1-2 x2, 0-1)  ||  Odisha FC : repos 4 j  ||  Kerala Blasters FC : repos 6 j",
+   "contexte": "Face-à-face (7 confrontations) : Odisha FC 2V · 1N · Kerala Blasters FC 4V (scores : 2-1 x2, 1-2 x2, 0-1)  ||  Odisha FC : repos 4 j | prochains : East Bengal FC (Indian Super League, 14 j)  ||  Kerala Blasters FC : repos 6 j | prochains : Bengaluru FC (Indian Super League, 14 j)",
    "day": "2026-12-20",
    "kickoff": "2026-12-20T14:00Z",
    "prio": 9
@@ -3209,7 +3209,7 @@
    "over": "Over 2.5 73%",
    "btts": "BTTS OUI 73%",
    "analyse": "2026-12-20 | Buts attendus Rangers 2.1 - Heart of Midlothian 1.8 | 1/N/2 : 43/22/35% | base sur 12 et 13 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (8 confrontations) : Rangers 3V · 2N · Heart of Midlothian 3V (scores : 1-2 x2, 0-0, 1-0)  ||  Rangers : 1e/12 (32 pts en 12 m.) | repos 13 j | prochains : Kilmarnock (Scottish Premiership, 6 j), Dundee (Scottish Premiership, 10 j)  ||  Heart of Midlothian : 2e/12 (26 pts en 13 m.) | repos 3 j | prochains : Hibernian (Scottish Premiership, 7 j), St Johnstone (Scottish Premiership, 10 j), Kilmarnock (Scottish Premiership, 13 j)",
+   "contexte": "Face-à-face (8 confrontations) : Rangers 3V · 2N · Heart of Midlothian 3V (scores : 1-2 x2, 0-0, 1-0)  ||  Rangers : 1e/12 (32 pts en 12 m.) | repos 13 j | prochains : Kilmarnock (Scottish Premiership, 6 j), Dundee (Scottish Premiership, 10 j), Celtic (Scottish Premiership, 14 j)  ||  Heart of Midlothian : 2e/12 (26 pts en 13 m.) | repos 3 j | prochains : Hibernian (Scottish Premiership, 7 j), St Johnstone (Scottish Premiership, 10 j), Kilmarnock (Scottish Premiership, 13 j)",
    "day": "2026-12-20",
    "kickoff": "2026-12-20T14:30Z",
    "prio": 9
@@ -3263,7 +3263,7 @@
    "over": "Over 2.5 54%",
    "btts": "BTTS OUI 56%",
    "analyse": "2026-12-20 | Buts attendus Tenerife 1.5 - Real Oviedo 1.3 | 1/N/2 : 40/23/37% | base sur 14 et 15 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (6 confrontations) : Tenerife 2V · 1N · Real Oviedo 3V (scores : 0-1 x2, 1-0 x2, 0-0)  ||  Tenerife : 17e/22 (16 pts en 14 m.) | repos 3 j  ||  Real Oviedo : 10e/22 (21 pts en 15 m.) | repos 8 j",
+   "contexte": "Face-à-face (6 confrontations) : Tenerife 2V · 1N · Real Oviedo 3V (scores : 0-1 x2, 1-0 x2, 0-0)  ||  Tenerife : 17e/22 (16 pts en 14 m.) | repos 3 j | prochains : Las Palmas (La Liga 2, 14 j)  ||  Real Oviedo : 10e/22 (21 pts en 15 m.) | repos 8 j | prochains : Castellón (La Liga 2, 14 j)",
    "day": "2026-12-20",
    "kickoff": "2026-12-20T15:15Z",
    "prio": 9
@@ -3281,7 +3281,7 @@
    "over": "Over 2.5 51%",
    "btts": "BTTS OUI 57%",
    "analyse": "2026-12-20 | Buts attendus C.D. Nacional 1.2 - Moreirense 1.6 | 1/N/2 : 33/29/38% | base sur 9 et 10 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (4 confrontations) : C.D. Nacional 2V · 2N · Moreirense 0V (scores : 1-1 x2, 1-0, 3-2)  ||  C.D. Nacional : 11e/18 (12 pts en 9 m.) | repos 7 j | prochains : FC Porto (Liga Portugal, 8 j)  ||  Moreirense : 14e/18 (11 pts en 10 m.) | repos 7 j",
+   "contexte": "Face-à-face (4 confrontations) : C.D. Nacional 2V · 2N · Moreirense 0V (scores : 1-1 x2, 1-0, 3-2)  ||  C.D. Nacional : 11e/18 (12 pts en 9 m.) | repos 7 j | prochains : FC Porto (Liga Portugal, 8 j)  ||  Moreirense : 14e/18 (11 pts en 10 m.) | repos 7 j | prochains : Académico de Viseu (Liga Portugal, 14 j)",
    "day": "2026-12-20",
    "kickoff": "2026-12-20T15:30Z",
    "prio": 9
