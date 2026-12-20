@@ -1,7 +1,7 @@
 {
- "date": "2026-12-20 16:05 UTC",
+ "date": "2026-12-20 16:14 UTC",
  "version": "V17",
- "ts": "2026-12-20T16:05:35.618571+00:00",
+ "ts": "2026-12-20T16:14:01.417819+00:00",
  "stats": {
   "n": 662,
   "n_avant": 458,
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:700~e:401879203\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 6 s"
+  "Durée du run : 3 s"
  ],
  "tickets": [
   {
@@ -2600,7 +2600,7 @@
    "kickoff": "2026-12-20T14:30Z",
    "prio": 3,
    "live_score": "1-1",
-   "minute": "75'"
+   "minute": "84'"
   },
   {
    "league": "La Liga 2",
@@ -2640,7 +2640,7 @@
    "kickoff": "2026-12-20T15:45Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "19'"
+   "minute": "27'"
   },
   {
    "league": "Liga Portugal",
@@ -2660,7 +2660,7 @@
    "kickoff": "2026-12-20T15:30Z",
    "prio": 9,
    "live_score": "0-1",
-   "minute": "34'"
+   "minute": "43'"
   },
   {
    "league": "Pro League",
@@ -2679,8 +2679,8 @@
    "day": "2026-12-20",
    "kickoff": "2026-12-20T15:00Z",
    "prio": 9,
-   "live_score": "2-0",
-   "minute": "HT"
+   "live_score": "3-0",
+   "minute": "54'"
   },
   {
    "league": "Super Lig",
@@ -2700,7 +2700,7 @@
    "kickoff": "2026-12-20T16:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "5'"
+   "minute": "13'"
   },
   {
    "league": "Scottish Premiership",
@@ -2719,8 +2719,8 @@
    "day": "2026-12-20",
    "kickoff": "2026-12-20T14:30Z",
    "prio": 9,
-   "live_score": "4-0",
-   "minute": "76'"
+   "live_score": "4-1",
+   "minute": "84'"
   },
   {
    "league": "Super League (GRE)",
@@ -2740,7 +2740,7 @@
    "kickoff": "2026-12-20T15:00Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "47'"
+   "minute": "55'"
   },
   {
    "league": "Super League (GRE)",
@@ -2760,7 +2760,7 @@
    "kickoff": "2026-12-20T15:30Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "34'"
+   "minute": "42'"
   },
   {
    "league": "Women's Super League (F)",
@@ -2780,7 +2780,7 @@
    "kickoff": "2026-12-20T14:30Z",
    "prio": 11,
    "live_score": "0-1",
-   "minute": "79'"
+   "minute": "88'"
   },
   {
    "league": "Dutch Vrouwen Eredivisie",
@@ -2799,8 +2799,8 @@
    "day": "2026-12-20",
    "kickoff": "2026-12-20T15:45Z",
    "prio": 13,
-   "live_score": "1-0",
-   "minute": "20'"
+   "live_score": "2-0",
+   "minute": "28'"
   },
   {
    "league": "Dutch Vrouwen Eredivisie",
@@ -2820,7 +2820,7 @@
    "kickoff": "2026-12-20T15:45Z",
    "prio": 13,
    "live_score": "0-0",
-   "minute": "20'"
+   "minute": "29'"
   },
   {
    "league": "CAF Champions League",
@@ -2840,7 +2840,7 @@
    "kickoff": "2026-12-20T16:00Z",
    "prio": 13,
    "live_score": "0-0",
-   "minute": "6'"
+   "minute": "14'"
   },
   {
    "league": "Premier League",
