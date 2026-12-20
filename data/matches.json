@@ -1,16 +1,16 @@
 {
- "date": "2026-12-20 10:51 UTC",
+ "date": "2026-12-20 10:59 UTC",
  "version": "V17",
- "ts": "2026-12-20T10:51:23.877314+00:00",
+ "ts": "2026-12-20T10:59:48.191464+00:00",
  "stats": {
-  "n": 627,
-  "n_avant": 423,
+  "n": 628,
+  "n_avant": 424,
   "dc": 79,
   "over": 58,
   "btts": 54,
   "score": 17,
   "1x2": 58,
-  "n_fav": 302,
+  "n_fav": 303,
   "serre": 74,
   "n_serre": 325,
   "base_dom": 46,
@@ -25,7 +25,7 @@
  },
  "diag": [
   "Compétitions suivies : 92 dont 16 découvertes automatiquement",
-  "Matchs trouvés aujourd'hui par compétition : fra.coupe_de_france 11, esp.1 5, esp.2 5, ita.1 5, ned.1 5, eng.w.1 5, eng.1 4, bel.1 4, gre.1 4, rsa.1 4, ger.1 3, ger.2 3",
+  "Matchs trouvés aujourd'hui par compétition : fra.coupe_de_france 11, esp.1 5, esp.2 5, ita.1 5, ned.1 5, eng.w.1 5, eng.1 4, bel.1 4, gre.1 4, ger.1 3, ger.2 3, por.1 3",
   "Matchs ignorés car illisibles : 0",
   "Matchs sans données masqués (remplacés par d'autres) : 42",
   "Matchs africains affichés (à venir / live) : 0",
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:700~e:401879203\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 5 s"
+  "Durée du run : 3 s"
  ],
  "tickets": [
   {
@@ -78,8 +78,8 @@
        "pick": "Double chance 12 (pas de nul)",
        "code": "12",
        "p": 74,
-       "ok": null,
-       "score": null
+       "ok": true,
+       "score": "1-0"
       },
       {
        "id": "401879198",
@@ -2579,28 +2579,8 @@
    "day": "2026-12-20",
    "kickoff": "2026-12-20T10:30Z",
    "prio": 9,
-   "live_score": "0-0",
-   "minute": "19'"
-  },
-  {
-   "league": "South African Premiership",
-   "home": "AmaZulu",
-   "away": "Kruger United",
-   "status": "live",
-   "conf": 56,
-   "victoire": "Victoire AmaZulu",
-   "score_exact": "1-0 (16%) · 2-0 (12%)",
-   "double_chance": "1X 82%",
-   "corner": "N/D",
-   "over": "Under 2.5 62%",
-   "btts": "BTTS NON 60%",
-   "analyse": "2026-12-20 | Buts attendus AmaZulu 1.5 - Kruger United 0.7 | 1/N/2 : 56/26/18% | base sur 3 et 3 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "AmaZulu : repos 5 j  ||  Kruger United : repos 5 j",
-   "day": "2026-12-20",
-   "kickoff": "2026-12-20T09:00Z",
-   "prio": 9,
-   "live_score": "1-0",
-   "minute": "89'"
+   "live_score": "1-1",
+   "minute": "28'"
   },
   {
    "league": "Indian Football League",
@@ -2620,7 +2600,7 @@
    "kickoff": "2026-12-20T10:30Z",
    "prio": 10,
    "live_score": "1-0",
-   "minute": "20'"
+   "minute": "28'"
   },
   {
    "league": "Serie A",
@@ -3341,6 +3321,26 @@
    "day": "2026-12-20",
    "kickoff": "2026-12-20T16:15Z",
    "prio": 9
+  },
+  {
+   "league": "South African Premiership",
+   "home": "AmaZulu",
+   "away": "Kruger United",
+   "status": "finished",
+   "conf": 56,
+   "victoire": "Victoire AmaZulu",
+   "score_exact": "1-0 (16%) · 2-0 (12%)",
+   "double_chance": "1X 82%",
+   "corner": "N/D",
+   "over": "Under 2.5 62%",
+   "btts": "BTTS NON 60%",
+   "analyse": "Resultat 1-0 | 1X2 OK | DC OK | O/U OK | BTTS OK | Score OK | pronostic fige avant match",
+   "contexte": "AmaZulu : repos 5 j  ||  Kruger United : repos 5 j",
+   "day": "2026-12-20",
+   "kickoff": "2026-12-20T09:00Z",
+   "prio": 9,
+   "live_score": "1-0",
+   "minute": "FT"
   },
   {
    "league": "A-League",
@@ -4120,26 +4120,6 @@
    "kickoff": "2026-12-19T16:00Z",
    "prio": 9,
    "live_score": "1-1",
-   "minute": "FT"
-  },
-  {
-   "league": "Eredivisie",
-   "home": "Excelsior",
-   "away": "AZ Alkmaar",
-   "status": "finished",
-   "conf": 54,
-   "victoire": "Victoire AZ Alkmaar",
-   "score_exact": "1-2 (10%) · 1-3 (6%)",
-   "double_chance": "X2 78%",
-   "corner": "N/D",
-   "over": "Over 2.5 60%",
-   "btts": "BTTS OUI 61%",
-   "analyse": "Resultat 1-3 | 1X2 OK | DC OK | O/U OK | BTTS OK | Score OK | pronostic fige avant match",
-   "contexte": "Face-à-face (6 confrontations) : Excelsior 1V · 2N · AZ Alkmaar 3V (scores : 1-1 x2, 2-1, 0-5)  ||  Excelsior : 12e/18 (14 pts en 12 m.) | repos 7 j  ||  AZ Alkmaar : 9e/18 (15 pts en 12 m.) | repos 6 j",
-   "day": "2026-12-19",
-   "kickoff": "2026-12-19T15:30Z",
-   "prio": 9,
-   "live_score": "1-3",
    "minute": "FT"
   }
  ]
