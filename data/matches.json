@@ -1,7 +1,7 @@
 {
- "date": "2026-12-20 03:49 UTC",
+ "date": "2026-12-20 03:58 UTC",
  "version": "V17",
- "ts": "2026-12-20T03:49:47.743280+00:00",
+ "ts": "2026-12-20T03:58:10.707412+00:00",
  "stats": {
   "n": 625,
   "n_avant": 421,
@@ -29,12 +29,12 @@
   "Matchs ignorés car illisibles : 0",
   "Matchs sans données masqués (remplacés par d'autres) : 42",
   "Matchs africains affichés (à venir / live) : 0",
-  "Matchs ajoutés par le filet « tous les matchs ESPN » : 34",
+  "Matchs ajoutés par le filet « tous les matchs ESPN » : 33",
   "Cartes à venir affichées : 40 (jours : 2026-12-20, 2026-12-21, 2026-12-22)",
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:700~e:401879203\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 4 s"
+  "Durée du run : 3 s"
  ],
  "tickets": [
   {
@@ -2580,27 +2580,7 @@
    "kickoff": "2026-12-20T01:30Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "ET-HT"
-  },
-  {
-   "league": "Australian A-League Women",
-   "home": "Wellington Phoenix",
-   "away": "Brisbane Roar",
-   "status": "live",
-   "conf": 71,
-   "victoire": "Victoire Wellington Phoenix",
-   "score_exact": "2-1 (9%) · 3-1 (8%)",
-   "double_chance": "1X 87%",
-   "corner": "N/D",
-   "over": "Over 2.5 72%",
-   "btts": "BTTS OUI 61%",
-   "analyse": "2026-12-20 | Buts attendus Wellington Phoenix 2.6 - Brisbane Roar 1.1 | 1/N/2 : 71/16/13% | base sur 8 et 0 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "⚠️ Peu ou pas de données pour : Brisbane Roar (estimation neutre, très incertaine). Wellington Phoenix : repos 1 j | prochains : Melbourne Victory (A-League, 9 j), Newcastle Jets (A-League, 13 j)  ||  Brisbane Roar",
-   "day": "2026-12-20",
-   "kickoff": "2026-12-20T02:00Z",
-   "prio": 13,
-   "live_score": "4-0",
-   "minute": "85'"
+   "minute": "111'"
   },
   {
    "league": "Serie A",
@@ -3321,6 +3301,26 @@
    "day": "2026-12-20",
    "kickoff": "2026-12-20T15:45Z",
    "prio": 9
+  },
+  {
+   "league": "Australian A-League Women",
+   "home": "Wellington Phoenix",
+   "away": "Brisbane Roar",
+   "status": "finished",
+   "conf": 71,
+   "victoire": "Victoire Wellington Phoenix",
+   "score_exact": "2-1 (9%) · 3-1 (8%)",
+   "double_chance": "1X 87%",
+   "corner": "N/D",
+   "over": "Over 2.5 72%",
+   "btts": "BTTS OUI 61%",
+   "analyse": "Resultat 4-0 | 1X2 OK | DC OK | O/U OK | BTTS RATE | Score RATE | calcule apres coup, sans voir le match",
+   "contexte": "⚠️ Peu ou pas de données pour : Brisbane Roar (estimation neutre, très incertaine). ",
+   "day": "2026-12-20",
+   "kickoff": "2026-12-20T02:00Z",
+   "prio": 13,
+   "live_score": "4-0",
+   "minute": "FT"
   },
   {
    "league": "Honduran Liga Nacional",
@@ -4100,26 +4100,6 @@
    "kickoff": "2026-12-19T15:30Z",
    "prio": 13,
    "live_score": "1-1",
-   "minute": "FT"
-  },
-  {
-   "league": "La Liga",
-   "home": "Valencia",
-   "away": "Espanyol",
-   "status": "finished",
-   "conf": 75,
-   "victoire": "Serré : Nul ou Valencia",
-   "score_exact": "0-0 (20%) · 1-0 (13%)",
-   "double_chance": "1X 75%",
-   "corner": "N/D",
-   "over": "Under 2.5 72%",
-   "btts": "BTTS NON 59%",
-   "analyse": "Resultat 0-2 | 1X2 RATE | DC RATE | O/U OK | BTTS OK | Score RATE | pronostic fige avant match",
-   "contexte": "Face-à-face (6 confrontations) : Valencia 1V · 5N · Espanyol 0V (scores : 2-2 x3, 1-1 x2, 3-2)  ||  Valencia : 11e/20 (16 pts en 13 m.) | repos 3 j | prochains : Levante (La Liga, 14 j)  ||  Espanyol : 12e/20 (15 pts en 13 m.) | repos 5 j | prochains : Barcelona (La Liga, 14 j)",
-   "day": "2026-12-19",
-   "kickoff": "2026-12-19T15:15Z",
-   "prio": 3,
-   "live_score": "0-2",
    "minute": "FT"
   }
  ]
