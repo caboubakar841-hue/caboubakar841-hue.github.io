@@ -1,31 +1,31 @@
 {
- "date": "2026-12-20 16:47 UTC",
+ "date": "2026-12-20 16:56 UTC",
  "version": "V17",
- "ts": "2026-12-20T16:47:44.696862+00:00",
+ "ts": "2026-12-20T16:56:07.093746+00:00",
  "stats": {
-  "n": 665,
-  "n_avant": 461,
+  "n": 667,
+  "n_avant": 463,
   "dc": 80,
   "over": 58,
   "btts": 54,
   "score": 17,
   "1x2": 59,
-  "n_fav": 319,
+  "n_fav": 321,
   "serre": 75,
   "n_serre": 346,
   "base_dom": 46,
   "n_euro": 30,
   "dc_euro": 60,
-  "n_ctx": 311,
-  "brier_ctx": 0.601,
-  "brier_base": 0.607,
-  "n_h2h": 258,
-  "brier_h2h": 0.588,
-  "brier_noh2h": 0.596
+  "n_ctx": 313,
+  "brier_ctx": 0.598,
+  "brier_base": 0.604,
+  "n_h2h": 260,
+  "brier_h2h": 0.584,
+  "brier_noh2h": 0.592
  },
  "diag": [
   "Compétitions suivies : 92 dont 16 découvertes automatiquement",
-  "Matchs trouvés aujourd'hui par compétition : fra.coupe_de_france 6, esp.1 4, esp.2 4, gre.1 4, por.1 3, bel.1 3, ita.1 2, ger.1 2, ned.1 2, eng.1 1, ita.2 1, tur.1 1",
+  "Matchs trouvés aujourd'hui par compétition : fra.coupe_de_france 6, esp.1 4, esp.2 4, por.1 3, gre.1 3, ita.1 2, ger.1 2, ned.1 2, bel.1 2, eng.1 1, ita.2 1, tur.1 1",
   "Matchs ignorés car illisibles : 0",
   "Matchs sans données masqués (remplacés par d'autres) : 42",
   "Matchs africains affichés (à venir / live) : 0",
@@ -56,8 +56,8 @@
        "pick": "Double chance 12 (pas de nul)",
        "code": "12",
        "p": 76,
-       "ok": null,
-       "score": null
+       "ok": true,
+       "score": "5-1"
       },
       {
        "id": "401884697",
@@ -176,8 +176,8 @@
        "pick": "Double chance 1X (Olympiacos ou nul)",
        "code": "1X",
        "p": 98,
-       "ok": null,
-       "score": null
+       "ok": true,
+       "score": "4-0"
       },
       {
        "id": "401901979",
@@ -2580,7 +2580,7 @@
    "kickoff": "2026-12-20T16:30Z",
    "prio": 3,
    "live_score": "1-0",
-   "minute": "18'"
+   "minute": "26'"
   },
   {
    "league": "La Liga",
@@ -2600,7 +2600,7 @@
    "kickoff": "2026-12-20T15:15Z",
    "prio": 3,
    "live_score": "0-1",
-   "minute": "74'"
+   "minute": "82'"
   },
   {
    "league": "Bundesliga",
@@ -2620,7 +2620,7 @@
    "kickoff": "2026-12-20T16:30Z",
    "prio": 3,
    "live_score": "0-2",
-   "minute": "18'"
+   "minute": "26'"
   },
   {
    "league": "La Liga 2",
@@ -2640,7 +2640,7 @@
    "kickoff": "2026-12-20T15:15Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "75'"
+   "minute": "84'"
   },
   {
    "league": "Serie B",
@@ -2660,7 +2660,7 @@
    "kickoff": "2026-12-20T16:15Z",
    "prio": 9,
    "live_score": "2-0",
-   "minute": "30'"
+   "minute": "39'"
   },
   {
    "league": "Eredivisie",
@@ -2680,7 +2680,7 @@
    "kickoff": "2026-12-20T15:45Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "HT"
+   "minute": "52'"
   },
   {
    "league": "Liga Portugal",
@@ -2700,27 +2700,7 @@
    "kickoff": "2026-12-20T15:30Z",
    "prio": 9,
    "live_score": "0-1",
-   "minute": "55'"
-  },
-  {
-   "league": "Pro League",
-   "home": "Sint-Truidense",
-   "away": "KV Kortrijk",
-   "status": "live",
-   "conf": 60,
-   "victoire": "Victoire Sint-Truidense",
-   "score_exact": "2-1 (9%) · 3-1 (7%)",
-   "double_chance": "1X 85%",
-   "corner": "N/D",
-   "over": "Over 2.5 61%",
-   "btts": "BTTS OUI 58%",
-   "analyse": "2026-12-20 | Buts attendus Sint-Truidense 2.2 - KV Kortrijk 1.0 | 1/N/2 : 60/24/15% | base sur 9 et 10 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (8 confrontations) : Sint-Truidense 4V · 3N · KV Kortrijk 1V (scores : 1-0 x3, 0-0, 1-1)  ||  Sint-Truidense : 17e/18 (6 pts en 9 m.) | repos 3 j | prochains : Anderlecht (Pro League, 7 j)  ||  KV Kortrijk : 18e/18 (6 pts en 10 m.) | repos 8 j | prochains : Cercle Brugge KSV (Pro League, 6 j)",
-   "day": "2026-12-20",
-   "kickoff": "2026-12-20T15:00Z",
-   "prio": 9,
-   "live_score": "5-1",
-   "minute": "88'"
+   "minute": "64'"
   },
   {
    "league": "Super Lig",
@@ -2740,27 +2720,7 @@
    "kickoff": "2026-12-20T16:00Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "45'+2'"
-  },
-  {
-   "league": "Super League (GRE)",
-   "home": "Olympiacos",
-   "away": "Panetolikos",
-   "status": "live",
-   "conf": 87,
-   "victoire": "Victoire Olympiacos",
-   "score_exact": "3-0 (14%) · 4-0 (11%)",
-   "double_chance": "1X 98%",
-   "corner": "N/D",
-   "over": "Over 2.5 68%",
-   "btts": "BTTS NON 63%",
-   "analyse": "2026-12-20 | Buts attendus Olympiacos 3.0 - Panetolikos 0.5 | 1/N/2 : 87/10/2% | base sur 10 et 12 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (8 confrontations) : Olympiacos 7V · 1N · Panetolikos 0V (scores : 2-0 x3, 6-1, 3-1)  ||  Olympiacos : 3e/14 (25 pts en 10 m.) | repos 7 j | prochains : AEK Athens (Super League (GRE), 3 j)  ||  Panetolikos : 12e/14 (9 pts en 12 m.) | repos 8 j",
-   "day": "2026-12-20",
-   "kickoff": "2026-12-20T15:00Z",
-   "prio": 9,
-   "live_score": "3-0",
-   "minute": "89'"
+   "minute": "HT"
   },
   {
    "league": "Super League (GRE)",
@@ -2780,7 +2740,7 @@
    "kickoff": "2026-12-20T15:30Z",
    "prio": 9,
    "live_score": "2-0",
-   "minute": "57'"
+   "minute": "66'"
   },
   {
    "league": "Super League (GRE)",
@@ -2800,7 +2760,7 @@
    "kickoff": "2026-12-20T16:30Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "18'"
+   "minute": "26'"
   },
   {
    "league": "Dutch Vrouwen Eredivisie",
@@ -2820,7 +2780,7 @@
    "kickoff": "2026-12-20T15:45Z",
    "prio": 13,
    "live_score": "3-0",
-   "minute": "HT"
+   "minute": "51'"
   },
   {
    "league": "Dutch Vrouwen Eredivisie",
@@ -2839,8 +2799,8 @@
    "day": "2026-12-20",
    "kickoff": "2026-12-20T15:45Z",
    "prio": 13,
-   "live_score": "0-1",
-   "minute": "HT"
+   "live_score": "0-2",
+   "minute": "52'"
   },
   {
    "league": "CAF Champions League",
@@ -3037,7 +2997,7 @@
    "over": "Under 2.5 52%",
    "btts": "BTTS OUI 53%",
    "analyse": "2026-12-20 | Buts attendus Aris 1.1 - AEK Athens 1.5 | 1/N/2 : 20/29/51% | base sur 11 et 10 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (8 confrontations) : Aris 0V · 3N · AEK Athens 5V (scores : 3-3, 0-2, 1-2)  ||  Aris : 8e/14 (19 pts en 11 m.) | repos 8 j  ||  AEK Athens : 2e/14 (25 pts en 10 m.) | repos 4 j | prochains : Olympiacos (Super League (GRE), 3 j)",
+   "contexte": "Face-à-face (8 confrontations) : Aris 0V · 3N · AEK Athens 5V (scores : 3-3, 0-2, 1-2)  ||  Aris : 8e/14 (19 pts en 11 m.) | repos 8 j  ||  AEK Athens : 3e/14 (25 pts en 10 m.) | repos 4 j | prochains : Olympiacos (Super League (GRE), 3 j)",
    "day": "2026-12-20",
    "kickoff": "2026-12-20T17:30Z",
    "prio": 9
@@ -3581,6 +3541,46 @@
    "day": "2026-12-22",
    "kickoff": "2026-12-22T20:00Z",
    "prio": 13
+  },
+  {
+   "league": "Pro League",
+   "home": "Sint-Truidense",
+   "away": "KV Kortrijk",
+   "status": "finished",
+   "conf": 60,
+   "victoire": "Victoire Sint-Truidense",
+   "score_exact": "2-1 (9%) · 3-1 (7%)",
+   "double_chance": "1X 85%",
+   "corner": "N/D",
+   "over": "Over 2.5 61%",
+   "btts": "BTTS OUI 58%",
+   "analyse": "Resultat 5-1 | 1X2 OK | DC OK | O/U OK | BTTS OK | Score RATE | pronostic fige avant match",
+   "contexte": "Face-à-face (8 confrontations) : Sint-Truidense 4V · 3N · KV Kortrijk 1V (scores : 1-0 x3, 0-0, 1-1)  ||  Sint-Truidense : 17e/18 (6 pts en 9 m.) | repos 3 j | prochains : Anderlecht (Pro League, 7 j)  ||  KV Kortrijk : 18e/18 (6 pts en 10 m.) | repos 8 j | prochains : Cercle Brugge KSV (Pro League, 6 j)",
+   "day": "2026-12-20",
+   "kickoff": "2026-12-20T15:00Z",
+   "prio": 9,
+   "live_score": "5-1",
+   "minute": "FT"
+  },
+  {
+   "league": "Super League (GRE)",
+   "home": "Olympiacos",
+   "away": "Panetolikos",
+   "status": "finished",
+   "conf": 87,
+   "victoire": "Victoire Olympiacos",
+   "score_exact": "3-0 (14%) · 4-0 (11%)",
+   "double_chance": "1X 98%",
+   "corner": "N/D",
+   "over": "Over 2.5 68%",
+   "btts": "BTTS NON 63%",
+   "analyse": "Resultat 4-0 | 1X2 OK | DC OK | O/U OK | BTTS OK | Score OK | pronostic fige avant match",
+   "contexte": "Face-à-face (8 confrontations) : Olympiacos 7V · 1N · Panetolikos 0V (scores : 2-0 x3, 6-1, 3-1)  ||  Olympiacos : 3e/14 (25 pts en 10 m.) | repos 7 j | prochains : AEK Athens (Super League (GRE), 3 j)  ||  Panetolikos : 12e/14 (9 pts en 12 m.) | repos 8 j",
+   "day": "2026-12-20",
+   "kickoff": "2026-12-20T15:00Z",
+   "prio": 9,
+   "live_score": "4-0",
+   "minute": "FT"
   },
   {
    "league": "Bundesliga",
@@ -4340,46 +4340,6 @@
    "kickoff": "2026-12-20T10:30Z",
    "prio": 9,
    "live_score": "2-1",
-   "minute": "FT"
-  },
-  {
-   "league": "Indian Football League",
-   "home": "Real Kashmir",
-   "away": "Rajasthan United FC",
-   "status": "finished",
-   "conf": 81,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "2-1 (9%) · 1-2 (9%)",
-   "double_chance": "12 81%",
-   "corner": "N/D",
-   "over": "Over 2.5 52%",
-   "btts": "BTTS OUI 53%",
-   "analyse": "Resultat 3-0 | 1X2 OK | DC OK | O/U OK | BTTS RATE | Score RATE | pronostic fige avant match",
-   "contexte": "Face-à-face (7 confrontations) : Real Kashmir 4V · 0N · Rajasthan United FC 3V (scores : 2-0 x3, 0-1 x2, 1-0)  ||  Real Kashmir : repos 12 j | prochains : Chanmari FC (Indian Football League, 13 j)  ||  Rajasthan United FC : repos 6 j",
-   "day": "2026-12-20",
-   "kickoff": "2026-12-20T10:30Z",
-   "prio": 10,
-   "live_score": "3-0",
-   "minute": "FT"
-  },
-  {
-   "league": "South African Premiership",
-   "home": "AmaZulu",
-   "away": "Kruger United",
-   "status": "finished",
-   "conf": 56,
-   "victoire": "Victoire AmaZulu",
-   "score_exact": "1-0 (16%) · 2-0 (12%)",
-   "double_chance": "1X 82%",
-   "corner": "N/D",
-   "over": "Under 2.5 62%",
-   "btts": "BTTS NON 60%",
-   "analyse": "Resultat 1-0 | 1X2 OK | DC OK | O/U OK | BTTS OK | Score OK | pronostic fige avant match",
-   "contexte": "AmaZulu : repos 5 j  ||  Kruger United : repos 5 j",
-   "day": "2026-12-20",
-   "kickoff": "2026-12-20T09:00Z",
-   "prio": 9,
-   "live_score": "1-0",
    "minute": "FT"
   }
  ]
