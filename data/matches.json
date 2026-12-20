@@ -1,7 +1,7 @@
 {
- "date": "2026-12-20 16:56 UTC",
+ "date": "2026-12-20 17:04 UTC",
  "version": "V17",
- "ts": "2026-12-20T16:56:07.093746+00:00",
+ "ts": "2026-12-20T17:04:31.609828+00:00",
  "stats": {
   "n": 667,
   "n_avant": 463,
@@ -2579,8 +2579,8 @@
    "day": "2026-12-20",
    "kickoff": "2026-12-20T16:30Z",
    "prio": 3,
-   "live_score": "1-0",
-   "minute": "26'"
+   "live_score": "2-0",
+   "minute": "34'"
   },
   {
    "league": "La Liga",
@@ -2599,8 +2599,28 @@
    "day": "2026-12-20",
    "kickoff": "2026-12-20T15:15Z",
    "prio": 3,
-   "live_score": "0-1",
-   "minute": "82'"
+   "live_score": "0-2",
+   "minute": "90'+1'"
+  },
+  {
+   "league": "Serie A",
+   "home": "Genoa",
+   "away": "Udinese",
+   "status": "live",
+   "conf": 60,
+   "victoire": "Victoire Genoa",
+   "score_exact": "3-0 (7%) · 4-0 (3%)",
+   "double_chance": "1X 81%",
+   "corner": "N/D",
+   "over": "Over 2.5 51%",
+   "btts": "BTTS NON 51%",
+   "analyse": "2026-12-20 | Buts attendus Genoa 1.8 - Udinese 0.9 | 1/N/2 : 60/22/19% | base sur 12 et 13 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (6 confrontations) : Genoa 4V · 1N · Udinese 1V (scores : 2-0 x2, 2-2, 1-0)  ||  Genoa : 11e/20 (17 pts en 12 m.) | repos 6 j | prochains : Cagliari (Serie A, 13 j)  ||  Udinese : 20e/20 (5 pts en 13 m.) | repos 9 j | prochains : Atalanta (Serie A, 14 j)",
+   "day": "2026-12-20",
+   "kickoff": "2026-12-20T17:00Z",
+   "prio": 3,
+   "live_score": "0-0",
+   "minute": "4'"
   },
   {
    "league": "Bundesliga",
@@ -2620,7 +2640,7 @@
    "kickoff": "2026-12-20T16:30Z",
    "prio": 3,
    "live_score": "0-2",
-   "minute": "26'"
+   "minute": "34'"
   },
   {
    "league": "La Liga 2",
@@ -2640,7 +2660,7 @@
    "kickoff": "2026-12-20T15:15Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "84'"
+   "minute": "90'+2'"
   },
   {
    "league": "Serie B",
@@ -2659,8 +2679,8 @@
    "day": "2026-12-20",
    "kickoff": "2026-12-20T16:15Z",
    "prio": 9,
-   "live_score": "2-0",
-   "minute": "39'"
+   "live_score": "3-0",
+   "minute": "45'+2'"
   },
   {
    "league": "Eredivisie",
@@ -2680,7 +2700,7 @@
    "kickoff": "2026-12-20T15:45Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "52'"
+   "minute": "60'"
   },
   {
    "league": "Liga Portugal",
@@ -2700,7 +2720,7 @@
    "kickoff": "2026-12-20T15:30Z",
    "prio": 9,
    "live_score": "0-1",
-   "minute": "64'"
+   "minute": "72'"
   },
   {
    "league": "Super Lig",
@@ -2720,7 +2740,7 @@
    "kickoff": "2026-12-20T16:00Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "HT"
+   "minute": "47'"
   },
   {
    "league": "Super League (GRE)",
@@ -2740,7 +2760,7 @@
    "kickoff": "2026-12-20T15:30Z",
    "prio": 9,
    "live_score": "2-0",
-   "minute": "66'"
+   "minute": "75'"
   },
   {
    "league": "Super League (GRE)",
@@ -2760,7 +2780,7 @@
    "kickoff": "2026-12-20T16:30Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "26'"
+   "minute": "34'"
   },
   {
    "league": "Dutch Vrouwen Eredivisie",
@@ -2780,7 +2800,7 @@
    "kickoff": "2026-12-20T15:45Z",
    "prio": 13,
    "live_score": "3-0",
-   "minute": "51'"
+   "minute": "59'"
   },
   {
    "league": "Dutch Vrouwen Eredivisie",
@@ -2800,7 +2820,7 @@
    "kickoff": "2026-12-20T15:45Z",
    "prio": 13,
    "live_score": "0-2",
-   "minute": "52'"
+   "minute": "61'"
   },
   {
    "league": "CAF Champions League",
@@ -2821,24 +2841,6 @@
    "prio": 13,
    "live_score": "0-0",
    "minute": "HT"
-  },
-  {
-   "league": "Serie A",
-   "home": "Genoa",
-   "away": "Udinese",
-   "status": "today",
-   "conf": 60,
-   "victoire": "Victoire Genoa",
-   "score_exact": "3-0 (7%) · 4-0 (3%)",
-   "double_chance": "1X 81%",
-   "corner": "N/D",
-   "over": "Over 2.5 51%",
-   "btts": "BTTS NON 51%",
-   "analyse": "2026-12-20 | Buts attendus Genoa 1.8 - Udinese 0.9 | 1/N/2 : 60/22/19% | base sur 12 et 13 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (6 confrontations) : Genoa 4V · 1N · Udinese 1V (scores : 2-0 x2, 2-2, 1-0)  ||  Genoa : 11e/20 (17 pts en 12 m.) | repos 6 j | prochains : Cagliari (Serie A, 13 j)  ||  Udinese : 20e/20 (5 pts en 13 m.) | repos 9 j | prochains : Atalanta (Serie A, 14 j)",
-   "day": "2026-12-20",
-   "kickoff": "2026-12-20T17:00Z",
-   "prio": 3
   },
   {
    "league": "La Liga",
@@ -3540,6 +3542,24 @@
    "contexte": "Internazionale : 3e/20 (28 pts en 13 m.) | repos 4 j | prochains : Sassuolo (Serie A, 12 j)  ||  Lazio : 1e/20 (36 pts en 14 m.) | repos 4 j | prochains : Fiorentina (Serie A, 11 j)",
    "day": "2026-12-22",
    "kickoff": "2026-12-22T20:00Z",
+   "prio": 13
+  },
+  {
+   "league": "English EFL Trophy",
+   "home": "Luton Town",
+   "away": "Crystal Palace U21",
+   "status": "today",
+   "conf": 66,
+   "victoire": "Victoire Luton Town",
+   "score_exact": "2-1 (9%) · 3-1 (8%)",
+   "double_chance": "1X 84%",
+   "corner": "N/D",
+   "over": "Over 2.5 72%",
+   "btts": "BTTS OUI 65%",
+   "analyse": "2026-12-22 | Buts attendus Luton Town 2.6 - Crystal Palace U21 1.2 | 1/N/2 : 66/17/16% | base sur 14 et 0 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "⚠️ Peu ou pas de données pour : Crystal Palace U21 (estimation neutre, très incertaine). Luton Town : 6e/24 (24 pts en 14 m.) | repos 3 j | prochains : Bromley (League One, 4 j), AFC Wimbledon (League One, 7 j), Plymouth Argyle (League One, 11 j)  ||  Crystal Palace U21",
+   "day": "2026-12-22",
+   "kickoff": "2026-12-22T19:00Z",
    "prio": 13
   },
   {
