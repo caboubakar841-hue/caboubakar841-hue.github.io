@@ -1,7 +1,7 @@
 {
- "date": "2026-12-20 13:38 UTC",
+ "date": "2026-12-20 13:47 UTC",
  "version": "V17",
- "ts": "2026-12-20T13:38:58.348492+00:00",
+ "ts": "2026-12-20T13:47:21.508173+00:00",
  "stats": {
   "n": 637,
   "n_avant": 433,
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:700~e:401879203\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 6 s"
+  "Durée du run : 3 s"
  ],
  "tickets": [
   {
@@ -2580,7 +2580,7 @@
    "kickoff": "2026-12-20T13:00Z",
    "prio": 3,
    "live_score": "1-1",
-   "minute": "37'"
+   "minute": "45'+1'"
   },
   {
    "league": "League Two",
@@ -2600,7 +2600,7 @@
    "kickoff": "2026-12-20T13:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "39'"
+   "minute": "HT"
   },
   {
    "league": "La Liga 2",
@@ -2620,7 +2620,7 @@
    "kickoff": "2026-12-20T13:00Z",
    "prio": 9,
    "live_score": "0-1",
-   "minute": "37'"
+   "minute": "45'+1'"
   },
   {
    "league": "2. Bundesliga",
@@ -2640,7 +2640,7 @@
    "kickoff": "2026-12-20T12:30Z",
    "prio": 9,
    "live_score": "1-1",
-   "minute": "HT"
+   "minute": "52'"
   },
   {
    "league": "2. Bundesliga",
@@ -2680,7 +2680,7 @@
    "kickoff": "2026-12-20T12:30Z",
    "prio": 9,
    "live_score": "2-0",
-   "minute": "49'"
+   "minute": "57'"
   },
   {
    "league": "Eredivisie",
@@ -2699,8 +2699,8 @@
    "day": "2026-12-20",
    "kickoff": "2026-12-20T13:30Z",
    "prio": 9,
-   "live_score": "0-0",
-   "minute": "8'"
+   "live_score": "1-0",
+   "minute": "16'"
   },
   {
    "league": "Eredivisie",
@@ -2720,7 +2720,7 @@
    "kickoff": "2026-12-20T13:30Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "7'"
+   "minute": "15'"
   },
   {
    "league": "Pro League",
@@ -2740,7 +2740,7 @@
    "kickoff": "2026-12-20T12:30Z",
    "prio": 9,
    "live_score": "0-1",
-   "minute": "46'"
+   "minute": "54'"
   },
   {
    "league": "Super Lig",
@@ -2760,7 +2760,7 @@
    "kickoff": "2026-12-20T13:00Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "39'"
+   "minute": "45'+2'"
   },
   {
    "league": "Scottish Premiership",
@@ -2779,8 +2779,8 @@
    "day": "2026-12-20",
    "kickoff": "2026-12-20T12:00Z",
    "prio": 9,
-   "live_score": "0-2",
-   "minute": "82'"
+   "live_score": "0-3",
+   "minute": "90'"
   },
   {
    "league": "South African Premiership",
@@ -2800,7 +2800,7 @@
    "kickoff": "2026-12-20T13:30Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "9'"
+   "minute": "17'"
   },
   {
    "league": "South African Premiership",
@@ -2820,7 +2820,7 @@
    "kickoff": "2026-12-20T13:30Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "9'"
+   "minute": "17'"
   },
   {
    "league": "Indian Football League",
@@ -2840,7 +2840,7 @@
    "kickoff": "2026-12-20T13:00Z",
    "prio": 10,
    "live_score": "0-0",
-   "minute": "37'"
+   "minute": "45'"
   },
   {
    "league": "Women's Super League (F)",
@@ -2860,7 +2860,7 @@
    "kickoff": "2026-12-20T12:00Z",
    "prio": 11,
    "live_score": "0-3",
-   "minute": "80'"
+   "minute": "89'"
   },
   {
    "league": "Women's Super League (F)",
@@ -2879,8 +2879,8 @@
    "day": "2026-12-20",
    "kickoff": "2026-12-20T12:00Z",
    "prio": 11,
-   "live_score": "3-1",
-   "minute": "78'"
+   "live_score": "4-1",
+   "minute": "86'"
   },
   {
    "league": "Spanish Copa de la Reina",
@@ -2900,7 +2900,7 @@
    "kickoff": "2026-12-20T12:00Z",
    "prio": 13,
    "live_score": "1-4",
-   "minute": "74'"
+   "minute": "82'"
   },
   {
    "league": "Premier League",
@@ -3551,24 +3551,6 @@
    "prio": 9
   },
   {
-   "league": "South African Premiership",
-   "home": "Stellenbosch",
-   "away": "Mamelodi Sundowns",
-   "status": "today",
-   "conf": 61,
-   "victoire": "Victoire Mamelodi Sundowns",
-   "score_exact": "0-1 (21%) · 0-2 (14%)",
-   "double_chance": "X2 88%",
-   "corner": "N/D",
-   "over": "Under 2.5 68%",
-   "btts": "BTTS NON 66%",
-   "analyse": "2026-12-20 | Buts attendus Stellenbosch 0.6 - Mamelodi Sundowns 1.4 | 1/N/2 : 12/27/61% | base sur 1 et 2 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "⚠️ Peu ou pas de données pour : Stellenbosch, Mamelodi Sundowns (estimation neutre, très incertaine). Face-à-face (8 confrontations) : Stellenbosch 0V · 2N · Mamelodi Sundowns 6V (scores : 0-1 x3, 0-3 x2, 1-1 x2)  ||  Stellenbosch : repos 5 j  ||  Mamelodi Sundowns : repos 15 j",
-   "day": "2026-12-20",
-   "kickoff": "2026-12-20T13:30Z",
-   "prio": 9
-  },
-  {
    "league": "Women's Super League (F)",
    "home": "Liverpool (F)",
    "away": "Crystal Palace (F)",
@@ -3620,6 +3602,24 @@
    "contexte": "Face-à-face (8 confrontations) : Manchester United (F) 5V · 3N · Tottenham Hotspur (F) 0V (scores : 3-0 x2, 2-1, 4-0)  ||  Manchester United (F) : repos 7 j  ||  Tottenham Hotspur (F) : repos 9 j",
    "day": "2026-12-20",
    "kickoff": "2026-12-20T14:30Z",
+   "prio": 11
+  },
+  {
+   "league": "Argentine Primera B",
+   "home": "Arsenal Sarandi",
+   "away": "Camioneros",
+   "status": "today",
+   "conf": 83,
+   "victoire": "Serré : Nul ou Arsenal Sarandi",
+   "score_exact": "0-0 (45%) · 1-0 (22%)",
+   "double_chance": "1X 83%",
+   "corner": "N/D",
+   "over": "Under 2.5 95%",
+   "btts": "BTTS NON 90%",
+   "analyse": "2026-12-20 | Buts attendus Arsenal Sarandi 0.5 - Camioneros 0.3 | 1/N/2 : 30/52/17% | base sur 3 et 3 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (2 confrontations) : Arsenal Sarandi 2V · 0N · Camioneros 0V (scores : 2-1 x2) - trop peu pour influer  ||  Arsenal Sarandi : repos 7 j  ||  Camioneros : repos 7 j",
+   "day": "2026-12-20",
+   "kickoff": "2026-12-20T20:00Z",
    "prio": 11
   },
   {
