@@ -1,18 +1,18 @@
 {
- "date": "2026-12-20 01:00 UTC",
+ "date": "2026-12-20 01:09 UTC",
  "version": "V17",
- "ts": "2026-12-20T01:00:51.878453+00:00",
+ "ts": "2026-12-20T01:09:14.900170+00:00",
  "stats": {
-  "n": 623,
-  "n_avant": 419,
+  "n": 624,
+  "n_avant": 420,
   "dc": 79,
-  "over": 57,
-  "btts": 53,
-  "score": 16,
+  "over": 58,
+  "btts": 54,
+  "score": 17,
   "1x2": 58,
   "n_fav": 301,
   "serre": 74,
-  "n_serre": 322,
+  "n_serre": 323,
   "base_dom": 46,
   "n_euro": 30,
   "dc_euro": 60,
@@ -29,12 +29,12 @@
   "Matchs ignorés car illisibles : 0",
   "Matchs sans données masqués (remplacés par d'autres) : 42",
   "Matchs africains affichés (à venir / live) : 0",
-  "Matchs ajoutés par le filet « tous les matchs ESPN » : 35",
+  "Matchs ajoutés par le filet « tous les matchs ESPN » : 34",
   "Cartes à venir affichées : 40 (jours : 2026-12-20, 2026-12-21, 2026-12-22)",
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:700~e:401879203\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 3 s"
+  "Durée du run : 4 s"
  ],
  "tickets": [
   {
@@ -2580,27 +2580,7 @@
    "kickoff": "2026-12-20T00:00Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "HT"
-  },
-  {
-   "league": "Copa Colombia",
-   "home": "Once Caldas",
-   "away": "América de Cali",
-   "status": "live",
-   "conf": 72,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "0-1 (13%) · 1-0 (10%)",
-   "double_chance": "12 72%",
-   "corner": "N/D",
-   "over": "Under 2.5 60%",
-   "btts": "BTTS NON 54%",
-   "analyse": "2026-12-19 | Buts attendus Once Caldas 1.0 - América de Cali 1.3 | 1/N/2 : 30/28/42% | base sur 19 et 17 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Once Caldas : repos 10 j  ||  América de Cali : repos 11 j",
-   "day": "2026-12-19",
-   "kickoff": "2026-12-19T23:00Z",
-   "prio": 13,
-   "live_score": "1-0",
-   "minute": "Pens"
+   "minute": "52'"
   },
   {
    "league": "Serie A",
@@ -3340,6 +3320,26 @@
    "kickoff": "2026-12-19T23:00Z",
    "prio": 13,
    "live_score": "4-0",
+   "minute": "FT"
+  },
+  {
+   "league": "Copa Colombia",
+   "home": "Once Caldas",
+   "away": "América de Cali",
+   "status": "finished",
+   "conf": 72,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "0-1 (13%) · 1-0 (10%)",
+   "double_chance": "12 72%",
+   "corner": "N/D",
+   "over": "Under 2.5 60%",
+   "btts": "BTTS NON 54%",
+   "analyse": "Resultat 1-0 | 1X2 OK | DC OK | O/U OK | BTTS OK | Score OK | pronostic fige avant match",
+   "contexte": "Once Caldas : repos 10 j  ||  América de Cali : repos 11 j",
+   "day": "2026-12-19",
+   "kickoff": "2026-12-19T23:00Z",
+   "prio": 13,
+   "live_score": "1-0",
    "minute": "FT"
   },
   {
@@ -4100,26 +4100,6 @@
    "kickoff": "2026-12-19T15:15Z",
    "prio": 9,
    "live_score": "0-2",
-   "minute": "FT"
-  },
-  {
-   "league": "Premier League",
-   "home": "AFC Bournemouth",
-   "away": "Coventry City",
-   "status": "finished",
-   "conf": 68,
-   "victoire": "Victoire AFC Bournemouth",
-   "score_exact": "2-1 (9%) · 3-1 (8%)",
-   "double_chance": "1X 85%",
-   "corner": "N/D",
-   "over": "Over 2.5 71%",
-   "btts": "BTTS OUI 63%",
-   "analyse": "Resultat 1-1 | 1X2 RATE | DC OK | O/U RATE | BTTS OK | Score RATE | pronostic fige avant match",
-   "contexte": "AFC Bournemouth : 8e/20 (21 pts en 13 m.) | repos 3 j | prochains : Tottenham Hotspur (Premier League, 7 j), Crystal Palace (Premier League, 11 j), Aston Villa (Premier League, 14 j)  ||  Coventry City : 13e/20 (15 pts en 13 m.) | repos 6 j | prochains : Chelsea (Premier League, 8 j), Brentford (Premier League, 11 j), Liverpool (Premier League, 14 j)",
-   "day": "2026-12-19",
-   "kickoff": "2026-12-19T15:00Z",
-   "prio": 3,
-   "live_score": "1-1",
    "minute": "FT"
   }
  ]
