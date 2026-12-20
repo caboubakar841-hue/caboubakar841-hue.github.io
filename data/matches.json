@@ -1,7 +1,7 @@
 {
- "date": "2026-12-20 19:10 UTC",
+ "date": "2026-12-20 19:18 UTC",
  "version": "V17",
- "ts": "2026-12-20T19:10:30.088705+00:00",
+ "ts": "2026-12-20T19:18:55.046980+00:00",
  "stats": {
   "n": 680,
   "n_avant": 476,
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:700~e:401879203\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 5 s"
+  "Durée du run : 3 s"
  ],
  "tickets": [
   {
@@ -2580,7 +2580,7 @@
    "kickoff": "2026-12-20T17:30Z",
    "prio": 3,
    "live_score": "2-0",
-   "minute": "82'"
+   "minute": "90'+1'"
   },
   {
    "league": "La Liga",
@@ -2600,7 +2600,7 @@
    "kickoff": "2026-12-20T17:30Z",
    "prio": 3,
    "live_score": "0-0",
-   "minute": "80'"
+   "minute": "88'"
   },
   {
    "league": "Bundesliga",
@@ -2620,7 +2620,7 @@
    "kickoff": "2026-12-20T18:30Z",
    "prio": 3,
    "live_score": "1-0",
-   "minute": "40'"
+   "minute": "HT"
   },
   {
    "league": "La Liga 2",
@@ -2640,7 +2640,7 @@
    "kickoff": "2026-12-20T17:30Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "81'"
+   "minute": "90'"
   },
   {
    "league": "La Liga 2",
@@ -2660,7 +2660,7 @@
    "kickoff": "2026-12-20T17:30Z",
    "prio": 9,
    "live_score": "3-0",
-   "minute": "83'"
+   "minute": "90'+1'"
   },
   {
    "league": "Eredivisie",
@@ -2680,7 +2680,7 @@
    "kickoff": "2026-12-20T19:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "8'"
+   "minute": "16'"
   },
   {
    "league": "Liga Portugal",
@@ -2699,8 +2699,8 @@
    "day": "2026-12-20",
    "kickoff": "2026-12-20T18:00Z",
    "prio": 9,
-   "live_score": "0-1",
-   "minute": "47'"
+   "live_score": "1-1",
+   "minute": "55'"
   },
   {
    "league": "Pro League",
@@ -2720,7 +2720,7 @@
    "kickoff": "2026-12-20T17:30Z",
    "prio": 9,
    "live_score": "2-2",
-   "minute": "78'"
+   "minute": "87'"
   },
   {
    "league": "Pro League",
@@ -2760,7 +2760,7 @@
    "kickoff": "2026-12-20T17:30Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "79'"
+   "minute": "88'"
   },
   {
    "league": "Spanish Copa de la Reina",
@@ -2779,8 +2779,8 @@
    "day": "2026-12-20",
    "kickoff": "2026-12-20T19:00Z",
    "prio": 13,
-   "live_score": "0-1",
-   "minute": "10'"
+   "live_score": "0-2",
+   "minute": "18'"
   },
   {
    "league": "Serie A",
