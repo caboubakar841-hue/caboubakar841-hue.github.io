@@ -1,10 +1,10 @@
 {
- "date": "2026-12-20 20:01 UTC",
+ "date": "2026-12-20 20:10 UTC",
  "version": "V17",
- "ts": "2026-12-20T20:01:37.177428+00:00",
+ "ts": "2026-12-20T20:10:05.261030+00:00",
  "stats": {
-  "n": 687,
-  "n_avant": 483,
+  "n": 688,
+  "n_avant": 484,
   "dc": 79,
   "over": 58,
   "btts": 54,
@@ -12,29 +12,29 @@
   "1x2": 59,
   "n_fav": 334,
   "serre": 74,
-  "n_serre": 353,
-  "base_dom": 46,
+  "n_serre": 354,
+  "base_dom": 47,
   "n_euro": 30,
   "dc_euro": 60,
-  "n_ctx": 326,
-  "brier_ctx": 0.597,
+  "n_ctx": 327,
+  "brier_ctx": 0.598,
   "brier_base": 0.605,
-  "n_h2h": 271,
-  "brier_h2h": 0.586,
-  "brier_noh2h": 0.595
+  "n_h2h": 272,
+  "brier_h2h": 0.587,
+  "brier_noh2h": 0.596
  },
  "diag": [
   "Compétitions suivies : 92 dont 16 découvertes automatiquement",
-  "Matchs trouvés aujourd'hui par compétition : esp.1 1, esp.2 1, ita.1 1, ger.1 1, ned.1 1, por.1 1, bel.1 1, fra.coupe_de_france 1, arg.3 1",
+  "Matchs trouvés aujourd'hui par compétition : esp.1 1, esp.2 1, ita.1 1, ger.1 1, ned.1 1, por.1 1, fra.coupe_de_france 1, arg.3 1",
   "Matchs ignorés car illisibles : 0",
   "Matchs sans données masqués (remplacés par d'autres) : 42",
   "Matchs africains affichés (à venir / live) : 0",
   "Matchs ajoutés par le filet « tous les matchs ESPN » : 16",
-  "Cartes à venir affichées : 28 (jours : 2026-12-20, 2026-12-21, 2026-12-22)",
+  "Cartes à venir affichées : 26 (jours : 2026-12-20, 2026-12-21, 2026-12-22)",
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:700~e:401879203\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 8 s"
+  "Durée du run : 6 s"
  ],
  "tickets": [
   {
@@ -2580,7 +2580,7 @@
    "kickoff": "2026-12-20T20:00Z",
    "prio": 3,
    "live_score": "0-0",
-   "minute": "1'"
+   "minute": "9'"
   },
   {
    "league": "Serie A",
@@ -2600,7 +2600,7 @@
    "kickoff": "2026-12-20T19:45Z",
    "prio": 3,
    "live_score": "0-1",
-   "minute": "17'"
+   "minute": "25'"
   },
   {
    "league": "Bundesliga",
@@ -2620,7 +2620,27 @@
    "kickoff": "2026-12-20T18:30Z",
    "prio": 3,
    "live_score": "1-1",
-   "minute": "73'"
+   "minute": "82'"
+  },
+  {
+   "league": "La Liga 2",
+   "home": "Castellón",
+   "away": "Granada",
+   "status": "live",
+   "conf": 64,
+   "victoire": "Victoire Castellón",
+   "score_exact": "1-0 (16%) · 2-0 (15%)",
+   "double_chance": "1X 85%",
+   "corner": "N/D",
+   "over": "Under 2.5 59%",
+   "btts": "BTTS NON 67%",
+   "analyse": "2026-12-20 | Buts attendus Castellón 1.9 - Granada 0.5 | 1/N/2 : 64/21/15% | base sur 15 et 15 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (4 confrontations) : Castellón 1V · 1N · Granada 2V (scores : 2-3, 1-2, 0-0)  ||  Castellón : 1e/22 (36 pts en 15 m.) | repos 4 j | prochains : Real Oviedo (La Liga 2, 14 j)  ||  Granada : 7e/22 (25 pts en 15 m.) | enjeu fort (proche d'une zone cle) | repos 3 j | prochains : Almería (La Liga 2, 13 j)",
+   "day": "2026-12-20",
+   "kickoff": "2026-12-20T20:00Z",
+   "prio": 9,
+   "live_score": "0-0",
+   "minute": "8'"
   },
   {
    "league": "Eredivisie",
@@ -2640,27 +2660,27 @@
    "kickoff": "2026-12-20T19:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "HT"
+   "minute": "50'"
   },
   {
-   "league": "Pro League",
-   "home": "KVC Westerlo",
-   "away": "KAA Gent",
+   "league": "Argentine Primera B",
+   "home": "Arsenal Sarandi",
+   "away": "Camioneros",
    "status": "live",
-   "conf": 76,
-   "victoire": "Serré : Nul ou KAA Gent",
-   "score_exact": "1-2 (10%) · 2-2 (8%)",
-   "double_chance": "X2 76%",
+   "conf": 83,
+   "victoire": "Serré : Nul ou Arsenal Sarandi",
+   "score_exact": "0-0 (45%) · 1-0 (22%)",
+   "double_chance": "1X 83%",
    "corner": "N/D",
-   "over": "Over 2.5 63%",
-   "btts": "BTTS OUI 66%",
-   "analyse": "2026-12-20 | Buts attendus KVC Westerlo 1.5 - KAA Gent 1.8 | 1/N/2 : 24/27/49% | base sur 9 et 10 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (8 confrontations) : KVC Westerlo 0V · 3N · KAA Gent 5V (scores : 2-2 x2, 1-3, 0-3)  ||  KVC Westerlo : 14e/18 (10 pts en 9 m.) | repos 7 j | prochains : OH Leuven (Pro League, 6 j)  ||  KAA Gent : 4e/18 (17 pts en 10 m.) | repos 3 j | prochains : Antwerp (Pro League, 7 j)",
+   "over": "Under 2.5 95%",
+   "btts": "BTTS NON 90%",
+   "analyse": "2026-12-20 | Buts attendus Arsenal Sarandi 0.5 - Camioneros 0.3 | 1/N/2 : 30/52/17% | base sur 3 et 3 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (2 confrontations) : Arsenal Sarandi 2V · 0N · Camioneros 0V (scores : 2-1 x2) - trop peu pour influer  ||  Arsenal Sarandi : repos 7 j  ||  Camioneros : repos 7 j",
    "day": "2026-12-20",
-   "kickoff": "2026-12-20T18:15Z",
-   "prio": 9,
-   "live_score": "3-0",
-   "minute": "87'"
+   "kickoff": "2026-12-20T20:00Z",
+   "prio": 11,
+   "live_score": "0-0",
+   "minute": "10'"
   },
   {
    "league": "Spanish Copa de la Reina",
@@ -2680,25 +2700,7 @@
    "kickoff": "2026-12-20T19:00Z",
    "prio": 13,
    "live_score": "0-4",
-   "minute": "HT"
-  },
-  {
-   "league": "La Liga 2",
-   "home": "Castellón",
-   "away": "Granada",
-   "status": "today",
-   "conf": 64,
-   "victoire": "Victoire Castellón",
-   "score_exact": "1-0 (16%) · 2-0 (15%)",
-   "double_chance": "1X 85%",
-   "corner": "N/D",
-   "over": "Under 2.5 59%",
-   "btts": "BTTS NON 67%",
-   "analyse": "2026-12-20 | Buts attendus Castellón 1.9 - Granada 0.5 | 1/N/2 : 64/21/15% | base sur 15 et 15 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (4 confrontations) : Castellón 1V · 1N · Granada 2V (scores : 2-3, 1-2, 0-0)  ||  Castellón : 1e/22 (36 pts en 15 m.) | repos 4 j | prochains : Real Oviedo (La Liga 2, 14 j)  ||  Granada : 7e/22 (25 pts en 15 m.) | enjeu fort (proche d'une zone cle) | repos 3 j | prochains : Almería (La Liga 2, 13 j)",
-   "day": "2026-12-20",
-   "kickoff": "2026-12-20T20:00Z",
-   "prio": 9
+   "minute": "50'"
   },
   {
    "league": "Liga Portugal",
@@ -2717,24 +2719,6 @@
    "day": "2026-12-20",
    "kickoff": "2026-12-20T20:30Z",
    "prio": 9
-  },
-  {
-   "league": "Argentine Primera B",
-   "home": "Arsenal Sarandi",
-   "away": "Camioneros",
-   "status": "today",
-   "conf": 83,
-   "victoire": "Serré : Nul ou Arsenal Sarandi",
-   "score_exact": "0-0 (45%) · 1-0 (22%)",
-   "double_chance": "1X 83%",
-   "corner": "N/D",
-   "over": "Under 2.5 95%",
-   "btts": "BTTS NON 90%",
-   "analyse": "2026-12-20 | Buts attendus Arsenal Sarandi 0.5 - Camioneros 0.3 | 1/N/2 : 30/52/17% | base sur 3 et 3 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (2 confrontations) : Arsenal Sarandi 2V · 0N · Camioneros 0V (scores : 2-1 x2) - trop peu pour influer  ||  Arsenal Sarandi : repos 7 j  ||  Camioneros : repos 7 j",
-   "day": "2026-12-20",
-   "kickoff": "2026-12-20T20:00Z",
-   "prio": 11
   },
   {
    "league": "Bolivian Liga Profesional Promotion/Relegation Playoffs",
@@ -3185,6 +3169,26 @@
    "day": "2026-12-22",
    "kickoff": "2026-12-22T19:00Z",
    "prio": 13
+  },
+  {
+   "league": "Pro League",
+   "home": "KVC Westerlo",
+   "away": "KAA Gent",
+   "status": "finished",
+   "conf": 76,
+   "victoire": "Serré : Nul ou KAA Gent",
+   "score_exact": "1-2 (10%) · 2-2 (8%)",
+   "double_chance": "X2 76%",
+   "corner": "N/D",
+   "over": "Over 2.5 63%",
+   "btts": "BTTS OUI 66%",
+   "analyse": "Resultat 3-2 | 1X2 RATE | DC RATE | O/U OK | BTTS OK | Score RATE | pronostic fige avant match",
+   "contexte": "Face-à-face (8 confrontations) : KVC Westerlo 0V · 3N · KAA Gent 5V (scores : 2-2 x2, 1-3, 0-3)  ||  KVC Westerlo : 14e/18 (10 pts en 9 m.) | repos 7 j | prochains : OH Leuven (Pro League, 6 j)  ||  KAA Gent : 4e/18 (17 pts en 10 m.) | repos 3 j | prochains : Antwerp (Pro League, 7 j)",
+   "day": "2026-12-20",
+   "kickoff": "2026-12-20T18:15Z",
+   "prio": 9,
+   "live_score": "3-2",
+   "minute": "FT"
   },
   {
    "league": "Liga Portugal",
@@ -3962,26 +3966,6 @@
    "contexte": "⚠️ Peu ou pas de données pour : TS Galaxy FC (estimation neutre, très incertaine). TS Galaxy FC : repos 5 j  ||  Milford FC : repos 5 j",
    "day": "2026-12-20",
    "kickoff": "2026-12-20T13:30Z",
-   "prio": 9,
-   "live_score": "0-1",
-   "minute": "FT"
-  },
-  {
-   "league": "League Two",
-   "home": "Colchester United",
-   "away": "Fleetwood Town",
-   "status": "finished",
-   "conf": 72,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "1-0 (13%) · 0-1 (10%)",
-   "double_chance": "12 72%",
-   "corner": "N/D",
-   "over": "Under 2.5 59%",
-   "btts": "BTTS NON 54%",
-   "analyse": "Resultat 0-1 | 1X2 OK | DC OK | O/U OK | BTTS OK | Score OK | pronostic fige avant match",
-   "contexte": "Face-à-face (4 confrontations) : Colchester United 2V · 1N · Fleetwood Town 1V (scores : 0-0, 3-0, 2-4)  ||  Colchester United : 18e/24 (14 pts en 14 m.) | repos 5 j | prochains : Barnet (League Two, 6 j), Crawley Town (League Two, 9 j), Rotherham United (League Two, 12 j)  ||  Fleetwood Town : 17e/24 (18 pts en 14 m.) | repos 3 j | prochains : Crewe Alexandra (League Two, 6 j), York City (League Two, 9 j), Port Vale (League Two, 12 j)",
-   "day": "2026-12-20",
-   "kickoff": "2026-12-20T13:00Z",
    "prio": 9,
    "live_score": "0-1",
    "minute": "FT"
