@@ -1,31 +1,31 @@
 {
- "date": "2026-12-20 13:22 UTC",
+ "date": "2026-12-20 13:30 UTC",
  "version": "V17",
- "ts": "2026-12-20T13:22:07.935788+00:00",
+ "ts": "2026-12-20T13:30:30.003514+00:00",
  "stats": {
-  "n": 636,
-  "n_avant": 432,
+  "n": 637,
+  "n_avant": 433,
   "dc": 79,
   "over": 58,
-  "btts": 53,
+  "btts": 54,
   "score": 17,
   "1x2": 59,
   "n_fav": 307,
   "serre": 74,
-  "n_serre": 329,
+  "n_serre": 330,
   "base_dom": 46,
   "n_euro": 30,
   "dc_euro": 60,
-  "n_ctx": 293,
-  "brier_ctx": 0.602,
+  "n_ctx": 294,
+  "brier_ctx": 0.601,
   "brier_base": 0.61,
-  "n_h2h": 242,
+  "n_h2h": 243,
   "brier_h2h": 0.592,
   "brier_noh2h": 0.602
  },
  "diag": [
   "Compétitions suivies : 92 dont 16 découvertes automatiquement",
-  "Matchs trouvés aujourd'hui par compétition : fra.coupe_de_france 11, esp.1 5, esp.2 5, ita.1 5, eng.w.1 5, eng.1 4, ned.1 4, bel.1 4, gre.1 4, ger.1 3, ger.2 3, por.1 3",
+  "Matchs trouvés aujourd'hui par compétition : fra.coupe_de_france 11, esp.1 5, esp.2 5, eng.w.1 5, eng.1 4, ita.1 4, ned.1 4, bel.1 4, gre.1 4, ger.1 3, ger.2 3, por.1 3",
   "Matchs ignorés car illisibles : 0",
   "Matchs sans données masqués (remplacés par d'autres) : 42",
   "Matchs africains affichés (à venir / live) : 0",
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:700~e:401879203\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 3 s"
+  "Durée du run : 8 s"
  ],
  "tickets": [
   {
@@ -2579,28 +2579,8 @@
    "day": "2026-12-20",
    "kickoff": "2026-12-20T13:00Z",
    "prio": 3,
-   "live_score": "0-1",
-   "minute": "20'"
-  },
-  {
-   "league": "Serie A",
-   "home": "Fiorentina",
-   "away": "Bologna",
-   "status": "live",
-   "conf": 79,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "1-2 (9%) · 2-1 (8%)",
-   "double_chance": "12 79%",
-   "corner": "N/D",
-   "over": "Over 2.5 60%",
-   "btts": "BTTS OUI 61%",
-   "analyse": "2026-12-20 | Buts attendus Fiorentina 1.5 - Bologna 1.6 | 1/N/2 : 37/21/42% | base sur 12 et 13 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (8 confrontations) : Fiorentina 3V · 1N · Bologna 4V (scores : 1-2 x2, 2-1 x2, 0-2)  ||  Fiorentina : 15e/20 (12 pts en 12 m.) | repos 4 j | prochains : Lazio (Serie A, 13 j)  ||  Bologna : 7e/20 (22 pts en 13 m.) | repos 5 j | prochains : Juventus (Serie A, 14 j)",
-   "day": "2026-12-20",
-   "kickoff": "2026-12-20T11:30Z",
-   "prio": 3,
-   "live_score": "1-3",
-   "minute": "89'"
+   "live_score": "1-1",
+   "minute": "29'"
   },
   {
    "league": "League Two",
@@ -2620,7 +2600,7 @@
    "kickoff": "2026-12-20T13:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "22'"
+   "minute": "30'"
   },
   {
    "league": "La Liga 2",
@@ -2639,8 +2619,8 @@
    "day": "2026-12-20",
    "kickoff": "2026-12-20T13:00Z",
    "prio": 9,
-   "live_score": "0-0",
-   "minute": "20'"
+   "live_score": "0-1",
+   "minute": "28'"
   },
   {
    "league": "2. Bundesliga",
@@ -2660,7 +2640,7 @@
    "kickoff": "2026-12-20T12:30Z",
    "prio": 9,
    "live_score": "1-1",
-   "minute": "45'+4'"
+   "minute": "HT"
   },
   {
    "league": "2. Bundesliga",
@@ -2679,8 +2659,8 @@
    "day": "2026-12-20",
    "kickoff": "2026-12-20T12:30Z",
    "prio": 9,
-   "live_score": "1-1",
-   "minute": "45'+7'"
+   "live_score": "2-1",
+   "minute": "45'+15'"
   },
   {
    "league": "2. Bundesliga",
@@ -2740,7 +2720,7 @@
    "kickoff": "2026-12-20T13:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "22'"
+   "minute": "30'"
   },
   {
    "league": "Scottish Premiership",
@@ -2760,27 +2740,7 @@
    "kickoff": "2026-12-20T12:00Z",
    "prio": 9,
    "live_score": "0-2",
-   "minute": "65'"
-  },
-  {
-   "league": "Indian Super League",
-   "home": "Sporting Club Delhi",
-   "away": "Churchill Brothers",
-   "status": "live",
-   "conf": 54,
-   "victoire": "Victoire Sporting Club Delhi",
-   "score_exact": "2-1 (10%) · 3-1 (6%)",
-   "double_chance": "12 77%",
-   "corner": "N/D",
-   "over": "Over 2.5 56%",
-   "btts": "BTTS OUI 56%",
-   "analyse": "2026-12-20 | Buts attendus Sporting Club Delhi 1.8 - Churchill Brothers 1.1 | 1/N/2 : 54/23/23% | base sur 2 et 3 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "⚠️ Peu ou pas de données pour : Sporting Club Delhi (estimation neutre, très incertaine). Sporting Club Delhi : repos 4 j  ||  Churchill Brothers : repos 7 j",
-   "day": "2026-12-20",
-   "kickoff": "2026-12-20T11:30Z",
-   "prio": 9,
-   "live_score": "1-1",
-   "minute": "90'+2'"
+   "minute": "73'"
   },
   {
    "league": "Indian Football League",
@@ -2800,7 +2760,7 @@
    "kickoff": "2026-12-20T13:00Z",
    "prio": 10,
    "live_score": "0-0",
-   "minute": "21'"
+   "minute": "29'"
   },
   {
    "league": "Women's Super League (F)",
@@ -2819,8 +2779,8 @@
    "day": "2026-12-20",
    "kickoff": "2026-12-20T12:00Z",
    "prio": 11,
-   "live_score": "0-2",
-   "minute": "63'"
+   "live_score": "0-3",
+   "minute": "72'"
   },
   {
    "league": "Women's Super League (F)",
@@ -2839,8 +2799,8 @@
    "day": "2026-12-20",
    "kickoff": "2026-12-20T12:00Z",
    "prio": 11,
-   "live_score": "2-1",
-   "minute": "61'"
+   "live_score": "3-1",
+   "minute": "70'"
   },
   {
    "league": "Spanish Copa de la Reina",
@@ -2859,8 +2819,8 @@
    "day": "2026-12-20",
    "kickoff": "2026-12-20T12:00Z",
    "prio": 13,
-   "live_score": "1-3",
-   "minute": "57'"
+   "live_score": "1-4",
+   "minute": "65'"
   },
   {
    "league": "Premier League",
@@ -3581,6 +3541,46 @@
    "day": "2026-12-20",
    "kickoff": "2026-12-20T13:30Z",
    "prio": 9
+  },
+  {
+   "league": "Serie A",
+   "home": "Fiorentina",
+   "away": "Bologna",
+   "status": "finished",
+   "conf": 79,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "1-2 (9%) · 2-1 (8%)",
+   "double_chance": "12 79%",
+   "corner": "N/D",
+   "over": "Over 2.5 60%",
+   "btts": "BTTS OUI 61%",
+   "analyse": "Resultat 1-3 | 1X2 OK | DC OK | O/U OK | BTTS OK | Score RATE | pronostic fige avant match",
+   "contexte": "Face-à-face (8 confrontations) : Fiorentina 3V · 1N · Bologna 4V (scores : 1-2 x2, 2-1 x2, 0-2)  ||  Fiorentina : 15e/20 (12 pts en 12 m.) | repos 4 j | prochains : Lazio (Serie A, 13 j)  ||  Bologna : 7e/20 (22 pts en 13 m.) | repos 5 j | prochains : Juventus (Serie A, 14 j)",
+   "day": "2026-12-20",
+   "kickoff": "2026-12-20T11:30Z",
+   "prio": 3,
+   "live_score": "1-3",
+   "minute": "FT"
+  },
+  {
+   "league": "Indian Super League",
+   "home": "Sporting Club Delhi",
+   "away": "Churchill Brothers",
+   "status": "finished",
+   "conf": 54,
+   "victoire": "Victoire Sporting Club Delhi",
+   "score_exact": "2-1 (10%) · 3-1 (6%)",
+   "double_chance": "12 77%",
+   "corner": "N/D",
+   "over": "Over 2.5 56%",
+   "btts": "BTTS OUI 56%",
+   "analyse": "Resultat 1-2 | 1X2 RATE | DC OK | O/U OK | BTTS OK | Score RATE | pronostic fige avant match",
+   "contexte": "⚠️ Peu ou pas de données pour : Sporting Club Delhi (estimation neutre, très incertaine). Sporting Club Delhi : repos 4 j  ||  Churchill Brothers : repos 7 j",
+   "day": "2026-12-20",
+   "kickoff": "2026-12-20T11:30Z",
+   "prio": 9,
+   "live_score": "1-2",
+   "minute": "FT"
   },
   {
    "league": "Eredivisie",
@@ -4340,46 +4340,6 @@
    "kickoff": "2026-12-19T17:30Z",
    "prio": 9,
    "live_score": "2-2",
-   "minute": "FT"
-  },
-  {
-   "league": "Bundesliga",
-   "home": "RB Leipzig",
-   "away": "Borussia Dortmund",
-   "status": "finished",
-   "conf": 77,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "2-1 (9%) · 1-2 (7%)",
-   "double_chance": "12 77%",
-   "corner": "N/D",
-   "over": "Over 2.5 68%",
-   "btts": "BTTS OUI 68%",
-   "analyse": "Resultat 2-0 | 1X2 OK | DC OK | O/U RATE | BTTS RATE | Score RATE | pronostic fige avant match",
-   "contexte": "Face-à-face (8 confrontations) : RB Leipzig 4V · 2N · Borussia Dortmund 2V (scores : 1-2 x2, 3-0, 3-2)  ||  RB Leipzig : 5e/18 (19 pts en 12 m.) | repos 7 j  ||  Borussia Dortmund : 2e/18 (27 pts en 12 m.) | repos 7 j",
-   "day": "2026-12-19",
-   "kickoff": "2026-12-19T17:30Z",
-   "prio": 3,
-   "live_score": "2-0",
-   "minute": "FT"
-  },
-  {
-   "league": "Super League (GRE)",
-   "home": "Asteras Tripoli",
-   "away": "PAOK",
-   "status": "finished",
-   "conf": 55,
-   "victoire": "Victoire PAOK",
-   "score_exact": "1-2 (11%) · 1-3 (6%)",
-   "double_chance": "X2 80%",
-   "corner": "N/D",
-   "over": "Over 2.5 52%",
-   "btts": "BTTS OUI 54%",
-   "analyse": "Resultat 1-2 | 1X2 OK | DC OK | O/U OK | BTTS OK | Score OK | pronostic fige avant match",
-   "contexte": "Face-à-face (8 confrontations) : Asteras Tripoli 0V · 2N · PAOK 6V (scores : 1-2 x2, 0-2 x2, 2-2)  ||  Asteras Tripoli : 11e/14 (9 pts en 12 m.) | repos 7 j  ||  PAOK : 5e/14 (19 pts en 12 m.) | repos 6 j",
-   "day": "2026-12-19",
-   "kickoff": "2026-12-19T17:30Z",
-   "prio": 9,
-   "live_score": "1-2",
    "minute": "FT"
   }
  ]
