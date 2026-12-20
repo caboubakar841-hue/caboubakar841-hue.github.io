@@ -1,7 +1,7 @@
 {
- "date": "2026-12-20 16:39 UTC",
+ "date": "2026-12-20 16:47 UTC",
  "version": "V17",
- "ts": "2026-12-20T16:39:15.631845+00:00",
+ "ts": "2026-12-20T16:47:44.696862+00:00",
  "stats": {
   "n": 665,
   "n_avant": 461,
@@ -2580,7 +2580,7 @@
    "kickoff": "2026-12-20T16:30Z",
    "prio": 3,
    "live_score": "1-0",
-   "minute": "9'"
+   "minute": "18'"
   },
   {
    "league": "La Liga",
@@ -2600,7 +2600,7 @@
    "kickoff": "2026-12-20T15:15Z",
    "prio": 3,
    "live_score": "0-1",
-   "minute": "66'"
+   "minute": "74'"
   },
   {
    "league": "Bundesliga",
@@ -2619,8 +2619,8 @@
    "day": "2026-12-20",
    "kickoff": "2026-12-20T16:30Z",
    "prio": 3,
-   "live_score": "0-1",
-   "minute": "9'"
+   "live_score": "0-2",
+   "minute": "18'"
   },
   {
    "league": "La Liga 2",
@@ -2640,7 +2640,7 @@
    "kickoff": "2026-12-20T15:15Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "67'"
+   "minute": "75'"
   },
   {
    "league": "Serie B",
@@ -2659,8 +2659,8 @@
    "day": "2026-12-20",
    "kickoff": "2026-12-20T16:15Z",
    "prio": 9,
-   "live_score": "1-0",
-   "minute": "22'"
+   "live_score": "2-0",
+   "minute": "30'"
   },
   {
    "league": "Eredivisie",
@@ -2700,7 +2700,7 @@
    "kickoff": "2026-12-20T15:30Z",
    "prio": 9,
    "live_score": "0-1",
-   "minute": "47'"
+   "minute": "55'"
   },
   {
    "league": "Pro League",
@@ -2720,7 +2720,7 @@
    "kickoff": "2026-12-20T15:00Z",
    "prio": 9,
    "live_score": "5-1",
-   "minute": "80'"
+   "minute": "88'"
   },
   {
    "league": "Super Lig",
@@ -2739,8 +2739,8 @@
    "day": "2026-12-20",
    "kickoff": "2026-12-20T16:00Z",
    "prio": 9,
-   "live_score": "0-0",
-   "minute": "39'"
+   "live_score": "1-0",
+   "minute": "45'+2'"
   },
   {
    "league": "Super League (GRE)",
@@ -2760,7 +2760,7 @@
    "kickoff": "2026-12-20T15:00Z",
    "prio": 9,
    "live_score": "3-0",
-   "minute": "81'"
+   "minute": "89'"
   },
   {
    "league": "Super League (GRE)",
@@ -2779,8 +2779,8 @@
    "day": "2026-12-20",
    "kickoff": "2026-12-20T15:30Z",
    "prio": 9,
-   "live_score": "1-0",
-   "minute": "49'"
+   "live_score": "2-0",
+   "minute": "57'"
   },
   {
    "league": "Super League (GRE)",
@@ -2800,7 +2800,7 @@
    "kickoff": "2026-12-20T16:30Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "9'"
+   "minute": "18'"
   },
   {
    "league": "Dutch Vrouwen Eredivisie",
@@ -2860,7 +2860,7 @@
    "kickoff": "2026-12-20T16:00Z",
    "prio": 13,
    "live_score": "0-0",
-   "minute": "39'"
+   "minute": "HT"
   },
   {
    "league": "Serie A",
