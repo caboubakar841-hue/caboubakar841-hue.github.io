@@ -1,31 +1,31 @@
 {
- "date": "2026-12-20 18:20 UTC",
+ "date": "2026-12-20 18:28 UTC",
  "version": "V17",
- "ts": "2026-12-20T18:20:18.998646+00:00",
+ "ts": "2026-12-20T18:28:40.930043+00:00",
  "stats": {
-  "n": 677,
-  "n_avant": 473,
+  "n": 679,
+  "n_avant": 475,
   "dc": 80,
   "over": 58,
   "btts": 54,
   "score": 17,
   "1x2": 59,
-  "n_fav": 329,
+  "n_fav": 330,
   "serre": 74,
-  "n_serre": 348,
+  "n_serre": 349,
   "base_dom": 46,
   "n_euro": 30,
   "dc_euro": 60,
-  "n_ctx": 319,
-  "brier_ctx": 0.596,
-  "brier_base": 0.604,
-  "n_h2h": 265,
-  "brier_h2h": 0.585,
-  "brier_noh2h": 0.594
+  "n_ctx": 321,
+  "brier_ctx": 0.594,
+  "brier_base": 0.602,
+  "n_h2h": 267,
+  "brier_h2h": 0.582,
+  "brier_noh2h": 0.592
  },
  "diag": [
   "Compétitions suivies : 92 dont 16 découvertes automatiquement",
-  "Matchs trouvés aujourd'hui par compétition : fra.coupe_de_france 6, esp.1 3, esp.2 3, ita.1 2, ger.1 2, por.1 2, bel.1 2, eng.1 1, ned.1 1, gre.1 1, arg.3 1",
+  "Matchs trouvés aujourd'hui par compétition : esp.1 3, esp.2 3, ita.1 2, por.1 2, bel.1 2, ger.1 1, ned.1 1, gre.1 1, fra.coupe_de_france 1, arg.3 1",
   "Matchs ignorés car illisibles : 0",
   "Matchs sans données masqués (remplacés par d'autres) : 42",
   "Matchs africains affichés (à venir / live) : 0",
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:700~e:401879203\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 4 s"
+  "Durée du run : 5 s"
  ],
  "tickets": [
   {
@@ -122,8 +122,8 @@
        "pick": "Victoire Arsenal",
        "code": "H",
        "p": 72,
-       "ok": null,
-       "score": null
+       "ok": true,
+       "score": "3-2"
       },
       {
        "id": "401875045",
@@ -2563,26 +2563,6 @@
  ],
  "matches": [
   {
-   "league": "Premier League",
-   "home": "Arsenal",
-   "away": "Manchester United",
-   "status": "live",
-   "conf": 72,
-   "victoire": "Victoire Arsenal",
-   "score_exact": "3-0 (9%) · 4-0 (6%)",
-   "double_chance": "1X 86%",
-   "corner": "N/D",
-   "over": "Over 2.5 64%",
-   "btts": "BTTS NON 51%",
-   "analyse": "2026-12-20 | Buts attendus Arsenal 2.5 - Manchester United 0.8 | 1/N/2 : 72/14/14% | base sur 13 et 13 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (8 confrontations) : Arsenal 5V · 1N · Manchester United 2V (scores : 1-0 x2, 1-3, 3-2)  ||  Arsenal : 1e/20 (28 pts en 13 m.) | repos 7 j | prochains : Crystal Palace (Premier League, 7 j), Fulham (Premier League, 10 j), Ipswich Town (Premier League, 13 j)  ||  Manchester United : 20e/20 (8 pts en 13 m.) | repos 7 j | prochains : Nottingham Forest (Premier League, 7 j), Sunderland (Premier League, 10 j), Brighton & Hove Albion (Premier League, 13 j)",
-   "day": "2026-12-20",
-   "kickoff": "2026-12-20T16:30Z",
-   "prio": 3,
-   "live_score": "3-2",
-   "minute": "90'"
-  },
-  {
    "league": "La Liga",
    "home": "Alavés",
    "away": "Elche",
@@ -2639,28 +2619,8 @@
    "day": "2026-12-20",
    "kickoff": "2026-12-20T17:00Z",
    "prio": 3,
-   "live_score": "0-0",
-   "minute": "63'"
-  },
-  {
-   "league": "Bundesliga",
-   "home": "1. FC Union Berlin",
-   "away": "TSG Hoffenheim",
-   "status": "live",
-   "conf": 82,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "1-2 (9%) · 2-1 (9%)",
-   "double_chance": "12 82%",
-   "corner": "N/D",
-   "over": "Over 2.5 54%",
-   "btts": "BTTS OUI 53%",
-   "analyse": "2026-12-20 | Buts attendus 1. FC Union Berlin 1.2 - TSG Hoffenheim 1.5 | 1/N/2 : 36/18/46% | base sur 11 et 11 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (8 confrontations) : 1. FC Union Berlin 4V · 0N · TSG Hoffenheim 4V (scores : 2-4 x2, 3-1, 0-2)  ||  1. FC Union Berlin : 18e/18 (6 pts en 11 m.) | repos 8 j  ||  TSG Hoffenheim : 10e/18 (16 pts en 11 m.) | repos 7 j",
-   "day": "2026-12-20",
-   "kickoff": "2026-12-20T16:30Z",
-   "prio": 3,
-   "live_score": "1-5",
-   "minute": "90'+1'"
+   "live_score": "0-1",
+   "minute": "71'"
   },
   {
    "league": "La Liga 2",
@@ -2720,7 +2680,7 @@
    "kickoff": "2026-12-20T18:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "17'"
+   "minute": "25'"
   },
   {
    "league": "Pro League",
@@ -2760,7 +2720,7 @@
    "kickoff": "2026-12-20T18:15Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "4'"
+   "minute": "13'"
   },
   {
    "league": "Super League (GRE)",
@@ -3375,6 +3335,46 @@
    "day": "2026-12-22",
    "kickoff": "2026-12-22T19:00Z",
    "prio": 13
+  },
+  {
+   "league": "Premier League",
+   "home": "Arsenal",
+   "away": "Manchester United",
+   "status": "finished",
+   "conf": 72,
+   "victoire": "Victoire Arsenal",
+   "score_exact": "3-0 (9%) · 4-0 (6%)",
+   "double_chance": "1X 86%",
+   "corner": "N/D",
+   "over": "Over 2.5 64%",
+   "btts": "BTTS NON 51%",
+   "analyse": "Resultat 3-2 | 1X2 OK | DC OK | O/U OK | BTTS RATE | Score RATE | pronostic fige avant match",
+   "contexte": "Face-à-face (8 confrontations) : Arsenal 5V · 1N · Manchester United 2V (scores : 1-0 x2, 1-3, 3-2)  ||  Arsenal : 1e/20 (28 pts en 13 m.) | repos 7 j | prochains : Crystal Palace (Premier League, 7 j), Fulham (Premier League, 10 j), Ipswich Town (Premier League, 13 j)  ||  Manchester United : 20e/20 (8 pts en 13 m.) | repos 7 j | prochains : Nottingham Forest (Premier League, 7 j), Sunderland (Premier League, 10 j), Brighton & Hove Albion (Premier League, 13 j)",
+   "day": "2026-12-20",
+   "kickoff": "2026-12-20T16:30Z",
+   "prio": 3,
+   "live_score": "3-2",
+   "minute": "FT"
+  },
+  {
+   "league": "Bundesliga",
+   "home": "1. FC Union Berlin",
+   "away": "TSG Hoffenheim",
+   "status": "finished",
+   "conf": 82,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "1-2 (9%) · 2-1 (9%)",
+   "double_chance": "12 82%",
+   "corner": "N/D",
+   "over": "Over 2.5 54%",
+   "btts": "BTTS OUI 53%",
+   "analyse": "Resultat 1-5 | 1X2 OK | DC OK | O/U OK | BTTS OK | Score RATE | pronostic fige avant match",
+   "contexte": "Face-à-face (8 confrontations) : 1. FC Union Berlin 4V · 0N · TSG Hoffenheim 4V (scores : 2-4 x2, 3-1, 0-2)  ||  1. FC Union Berlin : 18e/18 (6 pts en 11 m.) | repos 8 j  ||  TSG Hoffenheim : 10e/18 (16 pts en 11 m.) | repos 7 j",
+   "day": "2026-12-20",
+   "kickoff": "2026-12-20T16:30Z",
+   "prio": 3,
+   "live_score": "1-5",
+   "minute": "FT"
   },
   {
    "league": "Super League (GRE)",
@@ -4134,46 +4134,6 @@
    "kickoff": "2026-12-20T12:30Z",
    "prio": 9,
    "live_score": "0-2",
-   "minute": "FT"
-  },
-  {
-   "league": "Scottish Premiership",
-   "home": "Aberdeen",
-   "away": "Celtic",
-   "status": "finished",
-   "conf": 68,
-   "victoire": "Victoire Celtic",
-   "score_exact": "1-2 (11%) · 1-3 (8%)",
-   "double_chance": "X2 86%",
-   "corner": "N/D",
-   "over": "Over 2.5 66%",
-   "btts": "BTTS OUI 60%",
-   "analyse": "Resultat 0-3 | 1X2 OK | DC OK | O/U OK | BTTS RATE | Score RATE | pronostic fige avant match",
-   "contexte": "Face-à-face (8 confrontations) : Aberdeen 0V · 1N · Celtic 7V (scores : 1-5 x2, 2-2, 0-1)  ||  Aberdeen : 8e/12 (14 pts en 13 m.) | repos 8 j | prochains : St Johnstone (Scottish Premiership, 6 j), Motherwell (Scottish Premiership, 10 j), St Mirren (Scottish Premiership, 14 j)  ||  Celtic : 3e/12 (25 pts en 12 m.) | repos 10 j | prochains : Motherwell (Scottish Premiership, 6 j), Dundee United (Scottish Premiership, 10 j), Rangers (Scottish Premiership, 14 j)",
-   "day": "2026-12-20",
-   "kickoff": "2026-12-20T12:00Z",
-   "prio": 9,
-   "live_score": "0-3",
-   "minute": "FT"
-  },
-  {
-   "league": "Women's Super League (F)",
-   "home": "Charlton Athletic (F)",
-   "away": "Arsenal (F)",
-   "status": "finished",
-   "conf": 69,
-   "victoire": "Victoire Arsenal (F)",
-   "score_exact": "0-1 (15%) · 0-2 (15%)",
-   "double_chance": "X2 89%",
-   "corner": "N/D",
-   "over": "Under 2.5 53%",
-   "btts": "BTTS NON 61%",
-   "analyse": "Resultat 0-3 | 1X2 OK | DC OK | O/U RATE | BTTS OK | Score RATE | pronostic fige avant match",
-   "contexte": "Charlton Athletic (F) : repos 9 j  ||  Arsenal (F) : repos 9 j",
-   "day": "2026-12-20",
-   "kickoff": "2026-12-20T12:00Z",
-   "prio": 11,
-   "live_score": "0-3",
    "minute": "FT"
   }
  ]
