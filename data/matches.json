@@ -1,7 +1,7 @@
 {
- "date": "2026-12-21 16:33 UTC",
+ "date": "2026-12-21 16:41 UTC",
  "version": "V17",
- "ts": "2026-12-21T16:33:24.714330+00:00",
+ "ts": "2026-12-21T16:41:47.839278+00:00",
  "stats": {
   "n": 613,
   "n_avant": 489,
@@ -29,12 +29,12 @@
   "Matchs ignorés car illisibles : 0",
   "Matchs sans données masqués (remplacés par d'autres) : 24",
   "Matchs africains affichés (à venir / live) : 0",
-  "Matchs ajoutés par le filet « tous les matchs ESPN » : 20",
+  "Matchs ajoutés par le filet « tous les matchs ESPN » : 19",
   "Cartes à venir affichées : 27 (jours : 2026-12-21, 2026-12-22, 2026-12-23)",
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:700~e:401878739\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 4 s"
+  "Durée du run : 5 s"
  ],
  "tickets": [
   {
@@ -2508,26 +2508,6 @@
  ],
  "matches": [
   {
-   "league": "Saudi Pro League",
-   "home": "Al Riyadh",
-   "away": "Al Hilal",
-   "status": "live",
-   "conf": 76,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "1-2 (10%) · 2-1 (7%)",
-   "double_chance": "12 76%",
-   "corner": "N/D",
-   "over": "Over 2.5 57%",
-   "btts": "BTTS OUI 58%",
-   "analyse": "2026-12-21 | Buts attendus Al Riyadh 1.2 - Al Hilal 1.7 | 1/N/2 : 27/24/50% | base sur 0 et 6 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "⚠️ Peu ou pas de données pour : Al Riyadh (estimation neutre, très incertaine). Al Riyadh  ||  Al Hilal : repos 14 j",
-   "day": "2026-12-21",
-   "kickoff": "2026-12-21T14:45Z",
-   "prio": 13,
-   "live_score": "0-4",
-   "minute": "88'"
-  },
-  {
    "league": "Premier League",
    "home": "Chelsea",
    "away": "Aston Villa",
@@ -3012,6 +2992,26 @@
    "day": "2026-12-23",
    "kickoff": "2026-12-23T20:00Z",
    "prio": 13
+  },
+  {
+   "league": "Saudi Pro League",
+   "home": "Al Riyadh",
+   "away": "Al Hilal",
+   "status": "finished",
+   "conf": 76,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "1-2 (10%) · 2-1 (7%)",
+   "double_chance": "12 76%",
+   "corner": "N/D",
+   "over": "Over 2.5 57%",
+   "btts": "BTTS OUI 58%",
+   "analyse": "Resultat 0-4 | 1X2 OK | DC OK | O/U OK | BTTS RATE | Score RATE | pronostic fige avant match",
+   "contexte": "⚠️ Peu ou pas de données pour : Al Riyadh (estimation neutre, très incertaine). Al Riyadh  ||  Al Hilal : repos 14 j",
+   "day": "2026-12-21",
+   "kickoff": "2026-12-21T14:45Z",
+   "prio": 13,
+   "live_score": "0-4",
+   "minute": "FT"
   },
   {
    "league": "Indian Super League",
@@ -3791,26 +3791,6 @@
    "kickoff": "2026-12-20T14:30Z",
    "prio": 9,
    "live_score": "4-1",
-   "minute": "FT"
-  },
-  {
-   "league": "Women's Super League (F)",
-   "home": "Manchester United (F)",
-   "away": "Tottenham Hotspur (F)",
-   "status": "finished",
-   "conf": 72,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "2-1 (10%) · 1-2 (6%)",
-   "double_chance": "12 72%",
-   "corner": "N/D",
-   "over": "Over 2.5 58%",
-   "btts": "BTTS OUI 62%",
-   "analyse": "Resultat 0-1 | 1X2 OK | DC OK | O/U RATE | BTTS RATE | Score RATE | pronostic fige avant match",
-   "contexte": "Face-à-face (8 confrontations) : Manchester United (F) 5V · 3N · Tottenham Hotspur (F) 0V (scores : 3-0 x2, 2-1, 4-0)  ||  Manchester United (F) : repos 7 j  ||  Tottenham Hotspur (F) : repos 9 j",
-   "day": "2026-12-20",
-   "kickoff": "2026-12-20T14:30Z",
-   "prio": 11,
-   "live_score": "0-1",
    "minute": "FT"
   }
  ]
