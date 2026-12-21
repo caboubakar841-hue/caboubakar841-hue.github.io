@@ -1,7 +1,7 @@
 {
- "date": "2026-12-21 19:29 UTC",
+ "date": "2026-12-21 19:38 UTC",
  "version": "V17",
- "ts": "2026-12-21T19:29:55.231773+00:00",
+ "ts": "2026-12-21T19:38:16.819969+00:00",
  "stats": {
   "n": 614,
   "n_avant": 490,
@@ -30,11 +30,11 @@
   "Matchs sans données masqués (remplacés par d'autres) : 24",
   "Matchs africains affichés (à venir / live) : 0",
   "Matchs ajoutés par le filet « tous les matchs ESPN » : 17",
-  "Cartes à venir affichées : 23 (jours : 2026-12-21, 2026-12-22, 2026-12-23)",
+  "Cartes à venir affichées : 22 (jours : 2026-12-21, 2026-12-22, 2026-12-23)",
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:700~e:401878739\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 4 s"
+  "Durée du run : 3 s"
  ],
  "tickets": [
   {
@@ -2508,6 +2508,26 @@
  ],
  "matches": [
   {
+   "league": "La Liga 2",
+   "home": "RC Celta Fortuna",
+   "away": "Eldense",
+   "status": "live",
+   "conf": 75,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "1-2 (9%) · 2-1 (8%)",
+   "double_chance": "12 75%",
+   "corner": "N/D",
+   "over": "Over 2.5 55%",
+   "btts": "BTTS OUI 58%",
+   "analyse": "2026-12-21 | Buts attendus RC Celta Fortuna 1.4 - Eldense 1.5 | 1/N/2 : 36/25/39% | base sur 14 et 14 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "RC Celta Fortuna : 21e/22 (9 pts en 14 m.) | repos 9 j | prochains : Leganés (La Liga 2, 14 j)  ||  Eldense : 16e/22 (19 pts en 14 m.) | repos 7 j | prochains : Ceuta (La Liga 2, 14 j)",
+   "day": "2026-12-21",
+   "kickoff": "2026-12-21T19:30Z",
+   "prio": 9,
+   "live_score": "0-0",
+   "minute": "6'"
+  },
+  {
    "league": "Liga Portugal",
    "home": "Rio Ave",
    "away": "Benfica",
@@ -2525,7 +2545,7 @@
    "kickoff": "2026-12-21T18:45Z",
    "prio": 9,
    "live_score": "1-2",
-   "minute": "43'"
+   "minute": "HT"
   },
   {
    "league": "Premier League",
@@ -2562,24 +2582,6 @@
    "day": "2026-12-21",
    "kickoff": "2026-12-21T20:00Z",
    "prio": 3
-  },
-  {
-   "league": "La Liga 2",
-   "home": "RC Celta Fortuna",
-   "away": "Eldense",
-   "status": "today",
-   "conf": 75,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "1-2 (9%) · 2-1 (8%)",
-   "double_chance": "12 75%",
-   "corner": "N/D",
-   "over": "Over 2.5 55%",
-   "btts": "BTTS OUI 58%",
-   "analyse": "2026-12-21 | Buts attendus RC Celta Fortuna 1.4 - Eldense 1.5 | 1/N/2 : 36/25/39% | base sur 14 et 14 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "RC Celta Fortuna : 21e/22 (9 pts en 14 m.) | repos 9 j | prochains : Leganés (La Liga 2, 14 j)  ||  Eldense : 16e/22 (19 pts en 14 m.) | repos 7 j | prochains : Ceuta (La Liga 2, 14 j)",
-   "day": "2026-12-21",
-   "kickoff": "2026-12-21T19:30Z",
-   "prio": 9
   },
   {
    "league": "Liga Portugal",
