@@ -1,10 +1,10 @@
 {
- "date": "2026-12-21 21:54 UTC",
+ "date": "2026-12-21 22:02 UTC",
  "version": "V17",
- "ts": "2026-12-21T21:54:26.208690+00:00",
+ "ts": "2026-12-21T22:02:51.965631+00:00",
  "stats": {
-  "n": 616,
-  "n_avant": 492,
+  "n": 618,
+  "n_avant": 494,
   "dc": 79,
   "over": 60,
   "btts": 55,
@@ -12,20 +12,20 @@
   "1x2": 59,
   "n_fav": 291,
   "serre": 74,
-  "n_serre": 325,
+  "n_serre": 327,
   "base_dom": 45,
   "n_euro": 30,
   "dc_euro": 63,
-  "n_ctx": 329,
-  "brier_ctx": 0.598,
+  "n_ctx": 331,
+  "brier_ctx": 0.597,
   "brier_base": 0.604,
-  "n_h2h": 274,
-  "brier_h2h": 0.587,
+  "n_h2h": 276,
+  "brier_h2h": 0.586,
   "brier_noh2h": 0.595
  },
  "diag": [
   "Compétitions suivies : 92 dont 16 découvertes automatiquement",
-  "Matchs trouvés aujourd'hui par compétition : eng.1 1, esp.1 1, por.1 1",
+  "Matchs trouvés aujourd'hui par compétition : por.1 1",
   "Matchs ignorés car illisibles : 0",
   "Matchs sans données masqués (remplacés par d'autres) : 24",
   "Matchs africains affichés (à venir / live) : 0",
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:700~e:401878739\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 5 s"
+  "Durée du run : 6 s"
  ],
  "tickets": [
   {
@@ -215,8 +215,8 @@
        "pick": "Double chance 1X (Athletic Club ou nul)",
        "code": "1X",
        "p": 68,
-       "ok": null,
-       "score": null
+       "ok": true,
+       "score": "2-1"
       },
       {
        "id": "401883300",
@@ -258,8 +258,8 @@
        "pick": "Over 1.5 buts",
        "code": "O15",
        "p": 91,
-       "ok": null,
-       "score": null
+       "ok": true,
+       "score": "0-2"
       },
       {
        "id": "401930669",
@@ -2442,46 +2442,6 @@
  ],
  "matches": [
   {
-   "league": "Premier League",
-   "home": "Chelsea",
-   "away": "Aston Villa",
-   "status": "live",
-   "conf": 82,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "1-2 (8%) · 2-1 (7%)",
-   "double_chance": "12 82%",
-   "corner": "N/D",
-   "over": "Over 2.5 77%",
-   "btts": "BTTS OUI 75%",
-   "analyse": "2026-12-21 | Buts attendus Chelsea 2.1 - Aston Villa 1.9 | 1/N/2 : 42/18/40% | base sur 12 et 12 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (8 confrontations) : Chelsea 3V · 1N · Aston Villa 4V (scores : 1-2 x2, 2-0, 0-2)  ||  Chelsea : 12e/20 (17 pts en 12 m.) | repos 9 j | prochains : Coventry City (Premier League, 6 j), Ipswich Town (Premier League, 9 j), Newcastle United (Premier League, 13 j)  ||  Aston Villa : 6e/20 (21 pts en 12 m.) | repos 8 j | prochains : Leeds United (Premier League, 5 j), Liverpool (Premier League, 9 j), AFC Bournemouth (Premier League, 12 j)",
-   "day": "2026-12-21",
-   "kickoff": "2026-12-21T20:00Z",
-   "prio": 3,
-   "live_score": "0-2",
-   "minute": "90'+6'"
-  },
-  {
-   "league": "La Liga",
-   "home": "Athletic Club",
-   "away": "Real Betis",
-   "status": "live",
-   "conf": 72,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "2-1 (9%) · 1-2 (7%)",
-   "double_chance": "12 72%",
-   "corner": "N/D",
-   "over": "Over 2.5 58%",
-   "btts": "BTTS OUI 62%",
-   "analyse": "2026-12-21 | Buts attendus Athletic Club 1.6 - Real Betis 1.4 | 1/N/2 : 41/28/31% | base sur 12 et 12 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (8 confrontations) : Athletic Club 3V · 3N · Real Betis 2V (scores : 2-1 x2, 0-0, 0-1)  ||  Athletic Club : 8e/20 (18 pts en 12 m.) | repos 4 j | prochains : Racing Santander (La Liga, 13 j)  ||  Real Betis : 6e/20 (22 pts en 12 m.) | repos 6 j | prochains : Alavés (La Liga, 14 j)",
-   "day": "2026-12-21",
-   "kickoff": "2026-12-21T20:00Z",
-   "prio": 3,
-   "live_score": "2-1",
-   "minute": "90'+1'"
-  },
-  {
    "league": "Liga Portugal",
    "home": "FC Famalicao",
    "away": "FC Porto",
@@ -2498,8 +2458,8 @@
    "day": "2026-12-21",
    "kickoff": "2026-12-21T20:45Z",
    "prio": 9,
-   "live_score": "1-3",
-   "minute": "46'"
+   "live_score": "2-3",
+   "minute": "54'"
   },
   {
    "league": "Indian Super League",
@@ -2842,6 +2802,46 @@
    "day": "2026-12-23",
    "kickoff": "2026-12-23T20:00Z",
    "prio": 13
+  },
+  {
+   "league": "Premier League",
+   "home": "Chelsea",
+   "away": "Aston Villa",
+   "status": "finished",
+   "conf": 82,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "1-2 (8%) · 2-1 (7%)",
+   "double_chance": "12 82%",
+   "corner": "N/D",
+   "over": "Over 2.5 77%",
+   "btts": "BTTS OUI 75%",
+   "analyse": "Resultat 0-2 | 1X2 OK | DC OK | O/U RATE | BTTS RATE | Score RATE | pronostic fige avant match",
+   "contexte": "Face-à-face (8 confrontations) : Chelsea 3V · 1N · Aston Villa 4V (scores : 1-2 x2, 2-0, 0-2)  ||  Chelsea : 12e/20 (17 pts en 12 m.) | repos 9 j | prochains : Coventry City (Premier League, 6 j), Ipswich Town (Premier League, 9 j), Newcastle United (Premier League, 13 j)  ||  Aston Villa : 6e/20 (21 pts en 12 m.) | repos 8 j | prochains : Leeds United (Premier League, 5 j), Liverpool (Premier League, 9 j), AFC Bournemouth (Premier League, 12 j)",
+   "day": "2026-12-21",
+   "kickoff": "2026-12-21T20:00Z",
+   "prio": 3,
+   "live_score": "0-2",
+   "minute": "FT"
+  },
+  {
+   "league": "La Liga",
+   "home": "Athletic Club",
+   "away": "Real Betis",
+   "status": "finished",
+   "conf": 72,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "2-1 (9%) · 1-2 (7%)",
+   "double_chance": "12 72%",
+   "corner": "N/D",
+   "over": "Over 2.5 58%",
+   "btts": "BTTS OUI 62%",
+   "analyse": "Resultat 2-1 | 1X2 OK | DC OK | O/U OK | BTTS OK | Score OK | pronostic fige avant match",
+   "contexte": "Face-à-face (8 confrontations) : Athletic Club 3V · 3N · Real Betis 2V (scores : 2-1 x2, 0-0, 0-1)  ||  Athletic Club : 8e/20 (18 pts en 12 m.) | repos 4 j | prochains : Racing Santander (La Liga, 13 j)  ||  Real Betis : 6e/20 (22 pts en 12 m.) | repos 6 j | prochains : Alavés (La Liga, 14 j)",
+   "day": "2026-12-21",
+   "kickoff": "2026-12-21T20:00Z",
+   "prio": 3,
+   "live_score": "2-1",
+   "minute": "FT"
   },
   {
    "league": "La Liga 2",
@@ -3601,46 +3601,6 @@
    "kickoff": "2026-12-20T15:30Z",
    "prio": 9,
    "live_score": "1-1",
-   "minute": "FT"
-  },
-  {
-   "league": "Super League (GRE)",
-   "home": "Panathinaikos",
-   "away": "Iraklis",
-   "status": "finished",
-   "conf": 81,
-   "victoire": "Victoire Panathinaikos",
-   "score_exact": "3-0 (12%) · 4-0 (8%)",
-   "double_chance": "1X 94%",
-   "corner": "N/D",
-   "over": "Over 2.5 61%",
-   "btts": "BTTS NON 60%",
-   "analyse": "Resultat 3-1 | 1X2 OK | DC OK | O/U OK | BTTS RATE | Score RATE | pronostic fige avant match",
-   "contexte": "Face-à-face (1 confrontation) : Panathinaikos 1V · 0N · Iraklis 0V (scores : 2-1) - trop peu pour influer  ||  Panathinaikos : 1e/14 (36 pts en 13 m.) | repos 3 j  ||  Iraklis : 9e/14 (12 pts en 12 m.) | repos 8 j",
-   "day": "2026-12-20",
-   "kickoff": "2026-12-20T15:30Z",
-   "prio": 9,
-   "live_score": "3-1",
-   "minute": "FT"
-  },
-  {
-   "league": "La Liga",
-   "home": "Celta Vigo",
-   "away": "Atlético Madrid",
-   "status": "finished",
-   "conf": 58,
-   "victoire": "Victoire Atlético Madrid",
-   "score_exact": "1-2 (10%) · 1-3 (6%)",
-   "double_chance": "X2 81%",
-   "corner": "N/D",
-   "over": "Over 2.5 52%",
-   "btts": "BTTS OUI 52%",
-   "analyse": "Resultat 0-2 | 1X2 OK | DC OK | O/U RATE | BTTS RATE | Score RATE | pronostic fige avant match",
-   "contexte": "Face-à-face (8 confrontations) : Celta Vigo 1V · 2N · Atlético Madrid 5V (scores : 0-1 x3, 1-1 x2, 1-4)  ||  Celta Vigo : 14e/20 (12 pts en 12 m.) | repos 6 j | prochains : Deportivo (La Liga, 14 j)  ||  Atlético Madrid : 3e/20 (28 pts en 13 m.) | repos 4 j | prochains : Rayo Vallecano (La Liga, 13 j)",
-   "day": "2026-12-20",
-   "kickoff": "2026-12-20T15:15Z",
-   "prio": 3,
-   "live_score": "0-2",
    "minute": "FT"
   }
  ]
