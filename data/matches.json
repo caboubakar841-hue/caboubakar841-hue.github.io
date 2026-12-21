@@ -1,7 +1,7 @@
 {
- "date": "2026-12-21 20:46 UTC",
+ "date": "2026-12-21 20:54 UTC",
  "version": "V17",
- "ts": "2026-12-21T20:46:06.690857+00:00",
+ "ts": "2026-12-21T20:54:33.102086+00:00",
  "stats": {
   "n": 615,
   "n_avant": 491,
@@ -30,13 +30,139 @@
   "Matchs sans données masqués (remplacés par d'autres) : 24",
   "Matchs africains affichés (à venir / live) : 0",
   "Matchs ajoutés par le filet « tous les matchs ESPN » : 17",
-  "Cartes à venir affichées : 20 (jours : 2026-12-21, 2026-12-22, 2026-12-23)",
+  "Cartes à venir affichées : 19 (jours : 2026-12-22, 2026-12-23)",
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:700~e:401878739\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 5 s"
+  "Durée du run : 6 s"
  ],
  "tickets": [
+  {
+   "v": 2,
+   "day": "2026-12-22",
+   "eligible": 6,
+   "tickets": [
+    {
+     "name": "Ticket 10 matchs (risqué)",
+     "rule": "60 à 79 %",
+     "target": 10,
+     "n": 4,
+     "legs": [
+      {
+       "id": "401885363",
+       "match": "Braga vs Académico de Viseu",
+       "league": "Liga Portugal",
+       "time": "18:45",
+       "pick": "Over 1.5 buts",
+       "code": "O15",
+       "p": 73,
+       "ok": null,
+       "score": null
+      },
+      {
+       "id": "401925379",
+       "match": "Bengaluru FC vs Punjab FC",
+       "league": "Indian Super League",
+       "time": "11:30",
+       "pick": "Over 1.5 buts",
+       "code": "O15",
+       "p": 71,
+       "ok": null,
+       "score": null
+      },
+      {
+       "id": "401880833",
+       "match": "Mansfield Town vs Leyton Orient",
+       "league": "League One",
+       "time": "19:45",
+       "pick": "Double chance 12 (pas de nul)",
+       "code": "12",
+       "p": 71,
+       "ok": null,
+       "score": null
+      },
+      {
+       "id": "401945609",
+       "match": "Tigres UANL vs FC Juárez",
+       "league": "Club Friendly",
+       "time": "14:00",
+       "pick": "Double chance 1X (Tigres UANL ou nul)",
+       "code": "1X",
+       "p": 68,
+       "ok": null,
+       "score": null
+      }
+     ],
+     "combined": 25.1,
+     "status": "en cours"
+    },
+    {
+     "name": "Ticket 5 matchs (sûr)",
+     "rule": "80 % ou plus",
+     "target": 5,
+     "n": 5,
+     "legs": [
+      {
+       "id": "401928184",
+       "match": "Internazionale vs Lazio",
+       "league": "Italian Supercoppa",
+       "time": "20:00",
+       "pick": "Over 1.5 buts",
+       "code": "O15",
+       "p": 95,
+       "ok": null,
+       "score": null
+      },
+      {
+       "id": "401885358",
+       "match": "Sporting CP vs Estoril",
+       "league": "Liga Portugal",
+       "time": "20:45",
+       "pick": "Double chance 1X (Sporting CP ou nul)",
+       "code": "1X",
+       "p": 89,
+       "ok": null,
+       "score": null
+      },
+      {
+       "id": "401936562",
+       "match": "Barnet vs Leicester City",
+       "league": "English EFL Trophy",
+       "time": "19:00",
+       "pick": "Over 1.5 buts",
+       "code": "O15",
+       "p": 87,
+       "ok": null,
+       "score": null
+      },
+      {
+       "id": "401925378",
+       "match": "FC GOA vs Mohun Bagan Super Giant",
+       "league": "Indian Super League",
+       "time": "14:00",
+       "pick": "Over 1.5 buts",
+       "code": "O15",
+       "p": 87,
+       "ok": null,
+       "score": null
+      },
+      {
+       "id": "401936575",
+       "match": "Notts County vs Blackpool",
+       "league": "English EFL Trophy",
+       "time": "19:00",
+       "pick": "Double chance 1X (Notts County ou nul)",
+       "code": "1X",
+       "p": 86,
+       "ok": null,
+       "score": null
+      }
+     ],
+     "combined": 54.7,
+     "status": "en cours"
+    }
+   ]
+  },
   {
    "v": 2,
    "day": "2026-12-21",
@@ -2312,198 +2438,6 @@
      "status": "perdu"
     }
    ]
-  },
-  {
-   "v": 2,
-   "day": "2026-12-08",
-   "eligible": 26,
-   "tickets": [
-    {
-     "name": "Ticket 10 matchs (risqué)",
-     "rule": "60 à 79 %",
-     "target": 10,
-     "n": 10,
-     "legs": [
-      {
-       "id": "401899508",
-       "match": "Ascoli vs Juve Stabia",
-       "league": "Serie B",
-       "time": "16:15",
-       "pick": "Under 3.5 buts",
-       "code": "U35",
-       "p": 73,
-       "ok": false,
-       "score": "3-3"
-      },
-      {
-       "id": "401936454",
-       "match": "Universitario vs Alianza Lima",
-       "league": "Liga Perou",
-       "time": "23:00",
-       "pick": "Double chance 12 (pas de nul)",
-       "code": "12",
-       "p": 73,
-       "ok": true,
-       "score": "0-1"
-      },
-      {
-       "id": "401880105",
-       "match": "Wrexham vs Charlton Athletic",
-       "league": "Championship",
-       "time": "19:45",
-       "pick": "Double chance 12 (pas de nul)",
-       "code": "12",
-       "p": 73,
-       "ok": true,
-       "score": "2-0"
-      },
-      {
-       "id": "401880112",
-       "match": "Birmingham City vs Watford",
-       "league": "Championship",
-       "time": "20:00",
-       "pick": "Under 3.5 buts",
-       "code": "U35",
-       "p": 73,
-       "ok": false,
-       "score": "3-3"
-      },
-      {
-       "id": "401899507",
-       "match": "Benevento vs Padova",
-       "league": "Serie B",
-       "time": "11:30",
-       "pick": "Over 1.5 buts",
-       "code": "O15",
-       "p": 72,
-       "ok": true,
-       "score": "3-1"
-      },
-      {
-       "id": "401882439",
-       "match": "FC Badalona (F) vs Valencia (F)",
-       "league": "Liga F (F)",
-       "time": "12:00",
-       "pick": "Over 1.5 buts",
-       "code": "O15",
-       "p": 72,
-       "ok": true,
-       "score": "3-2"
-      },
-      {
-       "id": "401930677",
-       "match": "Gokulam Kerala FC vs Real Kashmir",
-       "league": "Indian Football League",
-       "time": "13:00",
-       "pick": "Double chance X2 (nul ou Real Kashmir)",
-       "code": "X2",
-       "p": 72,
-       "ok": true,
-       "score": "0-1"
-      },
-      {
-       "id": "401899506",
-       "match": "Carrarese vs Pisa",
-       "league": "Serie B",
-       "time": "14:00",
-       "pick": "Double chance 12 (pas de nul)",
-       "code": "12",
-       "p": 71,
-       "ok": true,
-       "score": "2-0"
-      },
-      {
-       "id": "401915286",
-       "match": "Aston Villa vs Paris Saint-Germain",
-       "league": "Ligue des champions",
-       "time": "20:00",
-       "pick": "Double chance X2 (nul ou Paris Saint-Germain)",
-       "code": "X2",
-       "p": 71,
-       "ok": true,
-       "score": "1-1"
-      },
-      {
-       "id": "401912567",
-       "match": "Al-Gharafa vs Al Nassr",
-       "league": "AFC Champions League",
-       "time": "16:00",
-       "pick": "Double chance X2 (nul ou Al Nassr)",
-       "code": "X2",
-       "p": 71,
-       "ok": true,
-       "score": "1-3"
-      }
-     ],
-     "combined": 3.9,
-     "status": "perdu"
-    },
-    {
-     "name": "Ticket 5 matchs (sûr)",
-     "rule": "80 % ou plus",
-     "target": 5,
-     "n": 5,
-     "legs": [
-      {
-       "id": "401915285",
-       "match": "Barcelona vs Manchester City",
-       "league": "Ligue des champions",
-       "time": "20:00",
-       "pick": "Over 1.5 buts",
-       "code": "O15",
-       "p": 96,
-       "ok": true,
-       "score": "2-1"
-      },
-      {
-       "id": "401882438",
-       "match": "Real Madrid (F) vs Madrid CFF (F)",
-       "league": "Liga F (F)",
-       "time": "18:00",
-       "pick": "Over 1.5 buts",
-       "code": "O15",
-       "p": 96,
-       "ok": true,
-       "score": "8-0"
-      },
-      {
-       "id": "401882440",
-       "match": "Barcelona (F) vs Espanyol (F)",
-       "league": "Liga F (F)",
-       "time": "17:00",
-       "pick": "Double chance 1X (Barcelona (F) ou nul)",
-       "code": "1X",
-       "p": 95,
-       "ok": true,
-       "score": "4-1"
-      },
-      {
-       "id": "401915371",
-       "match": "Manchester United vs RB Leipzig",
-       "league": "Ligue des champions",
-       "time": "20:00",
-       "pick": "Over 1.5 buts",
-       "code": "O15",
-       "p": 94,
-       "ok": true,
-       "score": "1-1"
-      },
-      {
-       "id": "401915290",
-       "match": "Viking FK vs Feyenoord Rotterdam",
-       "league": "Ligue des champions",
-       "time": "17:45",
-       "pick": "Over 1.5 buts",
-       "code": "O15",
-       "p": 91,
-       "ok": true,
-       "score": "3-2"
-      }
-     ],
-     "combined": 75.4,
-     "status": "gagné"
-    }
-   ]
   }
  ],
  "matches": [
@@ -2525,7 +2459,7 @@
    "kickoff": "2026-12-21T20:00Z",
    "prio": 3,
    "live_score": "0-2",
-   "minute": "45'+1'"
+   "minute": "HT"
   },
   {
    "league": "La Liga",
@@ -2545,7 +2479,7 @@
    "kickoff": "2026-12-21T20:00Z",
    "prio": 3,
    "live_score": "0-1",
-   "minute": "44'"
+   "minute": "HT"
   },
   {
    "league": "La Liga 2",
@@ -2565,13 +2499,13 @@
    "kickoff": "2026-12-21T19:30Z",
    "prio": 9,
    "live_score": "1-3",
-   "minute": "52'"
+   "minute": "61'"
   },
   {
    "league": "Liga Portugal",
    "home": "FC Famalicao",
    "away": "FC Porto",
-   "status": "today",
+   "status": "live",
    "conf": 63,
    "victoire": "Victoire FC Porto",
    "score_exact": "1-2 (9%) · 1-3 (7%)",
@@ -2583,7 +2517,9 @@
    "contexte": "Face-à-face (8 confrontations) : FC Famalicao 0V · 3N · FC Porto 5V (scores : 2-2 x2, 1-4, 2-4)  ||  FC Famalicao : 8e/18 (14 pts en 9 m.) | repos 8 j | prochains : Casa Pia (Liga Portugal, 8 j)  ||  FC Porto : 2e/18 (25 pts en 9 m.) | repos 8 j | prochains : C.D. Nacional (Liga Portugal, 7 j)",
    "day": "2026-12-21",
    "kickoff": "2026-12-21T20:45Z",
-   "prio": 9
+   "prio": 9,
+   "live_score": "0-0",
+   "minute": "6'"
   },
   {
    "league": "Indian Super League",
