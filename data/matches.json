@@ -1,7 +1,7 @@
 {
- "date": "2026-12-21 03:02 UTC",
+ "date": "2026-12-21 03:11 UTC",
  "version": "V17",
- "ts": "2026-12-21T03:02:28.861303+00:00",
+ "ts": "2026-12-21T03:11:15.016807+00:00",
  "stats": {
   "n": 610,
   "n_avant": 486,
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:700~e:401878739\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 26 s"
+  "Durée du run : 4 s"
  ],
  "tickets": [
   {
@@ -2648,7 +2648,7 @@
    "analyse": "2026-12-21 | Buts attendus Bengaluru United FC 1.7 - Chanmari FC 2.2 | 1/N/2 : 29/20/50% | base sur 7 et 6 matchs joues | modele Poisson, aucun aleatoire",
    "contexte": "Bengaluru United FC : repos 7 j | prochains : Gokulam Kerala FC (Indian Football League, 13 j)  ||  Chanmari FC : repos 6 j | prochains : Real Kashmir (Indian Football League, 12 j)",
    "day": "2026-12-21",
-   "kickoff": "2026-12-21T13:00Z",
+   "kickoff": "2026-12-21T10:00Z",
    "prio": 10
   },
   {
