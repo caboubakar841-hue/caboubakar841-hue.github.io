@@ -1,16 +1,16 @@
 {
- "date": "2026-12-22 21:00 UTC",
+ "date": "2026-12-22 21:09 UTC",
  "version": "V17",
- "ts": "2026-12-22T21:00:35.791151+00:00",
+ "ts": "2026-12-22T21:09:06.561355+00:00",
  "stats": {
-  "n": 595,
-  "n_avant": 499,
-  "dc": 78,
+  "n": 596,
+  "n_avant": 500,
+  "dc": 79,
   "over": 60,
   "btts": 55,
   "score": 17,
   "1x2": 59,
-  "n_fav": 284,
+  "n_fav": 285,
   "serre": 73,
   "n_serre": 311,
   "base_dom": 44,
@@ -29,12 +29,12 @@
   "Matchs ignorés car illisibles : 0",
   "Matchs sans données masqués (remplacés par d'autres) : 16",
   "Matchs africains affichés (à venir / live) : 0",
-  "Matchs ajoutés par le filet « tous les matchs ESPN » : 13",
+  "Matchs ajoutés par le filet « tous les matchs ESPN » : 12",
   "Cartes à venir affichées : 9 (jours : 2026-12-23, 2026-12-24)",
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:700~e:401879202\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 6 s"
+  "Durée du run : 3 s"
  ],
  "tickets": [
   {
@@ -2381,8 +2381,8 @@
    "day": "2026-12-22",
    "kickoff": "2026-12-22T19:45Z",
    "prio": 9,
-   "live_score": "1-0",
-   "minute": "59'"
+   "live_score": "1-1",
+   "minute": "68'"
   },
   {
    "league": "Liga Portugal",
@@ -2402,7 +2402,7 @@
    "kickoff": "2026-12-22T20:45Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "10'"
+   "minute": "19'"
   },
   {
    "league": "Italian Supercoppa",
@@ -2422,27 +2422,7 @@
    "kickoff": "2026-12-22T20:00Z",
    "prio": 13,
    "live_score": "0-1",
-   "minute": "HT"
-  },
-  {
-   "league": "English EFL Trophy",
-   "home": "Notts County",
-   "away": "Blackpool",
-   "status": "live",
-   "conf": 65,
-   "victoire": "Victoire Notts County",
-   "score_exact": "3-0 (8%) · 4-0 (4%)",
-   "double_chance": "1X 86%",
-   "corner": "N/D",
-   "over": "Over 2.5 51%",
-   "btts": "BTTS NON 54%",
-   "analyse": "2026-12-22 | Buts attendus Notts County 1.9 - Blackpool 0.8 | 1/N/2 : 65/21/14% | base sur 13 et 14 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Notts County : 15e/24 (18 pts en 13 m.) | repos 3 j | prochains : Cambridge United (League One, 4 j), Wigan Athletic (League One, 7 j), Barnsley (League One, 10 j)  ||  Blackpool : 23e/24 (7 pts en 14 m.) | repos 3 j | prochains : Huddersfield Town (League One, 4 j), Bradford City (League One, 7 j), Doncaster Rovers (League One, 10 j)",
-   "day": "2026-12-22",
-   "kickoff": "2026-12-22T19:00Z",
-   "prio": 13,
-   "live_score": "2-2",
-   "minute": "Pens"
+   "minute": "48'"
   },
   {
    "league": "Super League (GRE)",
@@ -2644,6 +2624,26 @@
    "kickoff": "2026-12-22T19:00Z",
    "prio": 13,
    "live_score": "5-1",
+   "minute": "FT"
+  },
+  {
+   "league": "English EFL Trophy",
+   "home": "Notts County",
+   "away": "Blackpool",
+   "status": "finished",
+   "conf": 65,
+   "victoire": "Victoire Notts County",
+   "score_exact": "3-0 (8%) · 4-0 (4%)",
+   "double_chance": "1X 86%",
+   "corner": "N/D",
+   "over": "Over 2.5 51%",
+   "btts": "BTTS NON 54%",
+   "analyse": "Resultat 2-2 | 1X2 RATE | DC OK | O/U OK | BTTS RATE | Score RATE | pronostic fige avant match",
+   "contexte": "Notts County : 15e/24 (18 pts en 13 m.) | repos 3 j | prochains : Cambridge United (League One, 4 j), Wigan Athletic (League One, 7 j), Barnsley (League One, 10 j)  ||  Blackpool : 23e/24 (7 pts en 14 m.) | repos 3 j | prochains : Huddersfield Town (League One, 4 j), Bradford City (League One, 7 j), Doncaster Rovers (League One, 10 j)",
+   "day": "2026-12-22",
+   "kickoff": "2026-12-22T19:00Z",
+   "prio": 13,
+   "live_score": "2-2",
    "minute": "FT"
   },
   {
@@ -3384,26 +3384,6 @@
    "kickoff": "2026-12-20T16:30Z",
    "prio": 3,
    "live_score": "3-2",
-   "minute": "FT"
-  },
-  {
-   "league": "Bundesliga",
-   "home": "1. FC Union Berlin",
-   "away": "TSG Hoffenheim",
-   "status": "finished",
-   "conf": 82,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "1-2 (9%) · 2-1 (9%)",
-   "double_chance": "12 82%",
-   "corner": "N/D",
-   "over": "Over 2.5 54%",
-   "btts": "BTTS OUI 53%",
-   "analyse": "Resultat 1-5 | 1X2 OK | DC OK | O/U OK | BTTS OK | Score RATE | pronostic fige avant match",
-   "contexte": "Face-à-face (8 confrontations) : 1. FC Union Berlin 4V · 0N · TSG Hoffenheim 4V (scores : 2-4 x2, 3-1, 0-2)  ||  1. FC Union Berlin : 18e/18 (6 pts en 11 m.) | repos 8 j  ||  TSG Hoffenheim : 10e/18 (16 pts en 11 m.) | repos 7 j",
-   "day": "2026-12-20",
-   "kickoff": "2026-12-20T16:30Z",
-   "prio": 3,
-   "live_score": "1-5",
    "minute": "FT"
   }
  ]
