@@ -1,7 +1,7 @@
 {
- "date": "2026-12-22 19:10 UTC",
+ "date": "2026-12-22 19:18 UTC",
  "version": "V17",
- "ts": "2026-12-22T19:10:10.011909+00:00",
+ "ts": "2026-12-22T19:18:37.961313+00:00",
  "stats": {
   "n": 593,
   "n_avant": 497,
@@ -2459,7 +2459,7 @@
    "kickoff": "2026-12-22T18:45Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "27'"
+   "minute": "35'"
   },
   {
    "league": "English EFL Trophy",
@@ -2479,7 +2479,7 @@
    "kickoff": "2026-12-22T19:00Z",
    "prio": 13,
    "live_score": "0-0",
-   "minute": "10'"
+   "minute": "18'"
   },
   {
    "league": "English EFL Trophy",
@@ -2499,7 +2499,7 @@
    "kickoff": "2026-12-22T19:00Z",
    "prio": 13,
    "live_score": "0-0",
-   "minute": "9'"
+   "minute": "18'"
   },
   {
    "league": "English EFL Trophy",
@@ -2519,7 +2519,7 @@
    "kickoff": "2026-12-22T19:00Z",
    "prio": 13,
    "live_score": "0-0",
-   "minute": "10'"
+   "minute": "19'"
   },
   {
    "league": "English EFL Trophy",
@@ -2539,7 +2539,7 @@
    "kickoff": "2026-12-22T19:00Z",
    "prio": 13,
    "live_score": "0-0",
-   "minute": "10'"
+   "minute": "18'"
   },
   {
    "league": "League One",
