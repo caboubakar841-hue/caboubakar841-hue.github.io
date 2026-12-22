@@ -1,7 +1,7 @@
 {
- "date": "2026-12-22 19:43 UTC",
+ "date": "2026-12-22 19:52 UTC",
  "version": "V17",
- "ts": "2026-12-22T19:43:47.653894+00:00",
+ "ts": "2026-12-22T19:52:28.777741+00:00",
  "stats": {
   "n": 593,
   "n_avant": 497,
@@ -30,7 +30,7 @@
   "Matchs sans données masqués (remplacés par d'autres) : 16",
   "Matchs africains affichés (à venir / live) : 0",
   "Matchs ajoutés par le filet « tous les matchs ESPN » : 16",
-  "Cartes à venir affichées : 12 (jours : 2026-12-22, 2026-12-23, 2026-12-24)",
+  "Cartes à venir affichées : 11 (jours : 2026-12-22, 2026-12-23, 2026-12-24)",
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:700~e:401879202\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
@@ -2442,6 +2442,26 @@
  ],
  "matches": [
   {
+   "league": "League One",
+   "home": "Mansfield Town",
+   "away": "Leyton Orient",
+   "status": "live",
+   "conf": 71,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "0-1 (14%) · 1-0 (12%)",
+   "double_chance": "12 71%",
+   "corner": "N/D",
+   "over": "Under 2.5 65%",
+   "btts": "BTTS NON 58%",
+   "analyse": "2026-12-22 | Buts attendus Mansfield Town 1.1 - Leyton Orient 1.0 | 1/N/2 : 34/29/37% | base sur 13 et 13 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (4 confrontations) : Mansfield Town 1V · 1N · Leyton Orient 2V (scores : 0-3, 2-3, 4-1)  ||  Mansfield Town : 19e/24 (15 pts en 13 m.) | repos 3 j | prochains : Barnsley (League One, 4 j), Sheffield Wednesday (League One, 7 j), Cambridge United (League One, 11 j)  ||  Leyton Orient : 13e/24 (19 pts en 13 m.) | repos 3 j | prochains : Milton Keynes Dons (League One, 4 j), Leicester City (League One, 7 j), Oxford United (League One, 10 j)",
+   "day": "2026-12-22",
+   "kickoff": "2026-12-22T19:45Z",
+   "prio": 9,
+   "live_score": "0-0",
+   "minute": "8'"
+  },
+  {
    "league": "Liga Portugal",
    "home": "Braga",
    "away": "Académico de Viseu",
@@ -2459,7 +2479,7 @@
    "kickoff": "2026-12-22T18:45Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "HT"
+   "minute": "50'"
   },
   {
    "league": "English EFL Trophy",
@@ -2479,7 +2499,7 @@
    "kickoff": "2026-12-22T19:00Z",
    "prio": 13,
    "live_score": "0-2",
-   "minute": "44'"
+   "minute": "HT"
   },
   {
    "league": "English EFL Trophy",
@@ -2499,7 +2519,7 @@
    "kickoff": "2026-12-22T19:00Z",
    "prio": 13,
    "live_score": "2-0",
-   "minute": "43'"
+   "minute": "HT"
   },
   {
    "league": "English EFL Trophy",
@@ -2519,7 +2539,7 @@
    "kickoff": "2026-12-22T19:00Z",
    "prio": 13,
    "live_score": "1-0",
-   "minute": "44'"
+   "minute": "HT"
   },
   {
    "league": "English EFL Trophy",
@@ -2538,26 +2558,8 @@
    "day": "2026-12-22",
    "kickoff": "2026-12-22T19:00Z",
    "prio": 13,
-   "live_score": "1-0",
-   "minute": "43'"
-  },
-  {
-   "league": "League One",
-   "home": "Mansfield Town",
-   "away": "Leyton Orient",
-   "status": "today",
-   "conf": 71,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "0-1 (14%) · 1-0 (12%)",
-   "double_chance": "12 71%",
-   "corner": "N/D",
-   "over": "Under 2.5 65%",
-   "btts": "BTTS NON 58%",
-   "analyse": "2026-12-22 | Buts attendus Mansfield Town 1.1 - Leyton Orient 1.0 | 1/N/2 : 34/29/37% | base sur 13 et 13 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (4 confrontations) : Mansfield Town 1V · 1N · Leyton Orient 2V (scores : 0-3, 2-3, 4-1)  ||  Mansfield Town : 19e/24 (15 pts en 13 m.) | repos 3 j | prochains : Barnsley (League One, 4 j), Sheffield Wednesday (League One, 7 j), Cambridge United (League One, 11 j)  ||  Leyton Orient : 13e/24 (19 pts en 13 m.) | repos 3 j | prochains : Milton Keynes Dons (League One, 4 j), Leicester City (League One, 7 j), Oxford United (League One, 10 j)",
-   "day": "2026-12-22",
-   "kickoff": "2026-12-22T19:45Z",
-   "prio": 9
+   "live_score": "3-0",
+   "minute": "HT"
   },
   {
    "league": "Liga Portugal",
