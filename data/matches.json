@@ -1,10 +1,10 @@
 {
- "date": "2026-12-22 20:43 UTC",
+ "date": "2026-12-22 20:52 UTC",
  "version": "V17",
- "ts": "2026-12-22T20:43:47.065502+00:00",
+ "ts": "2026-12-22T20:52:12.681770+00:00",
  "stats": {
-  "n": 594,
-  "n_avant": 498,
+  "n": 595,
+  "n_avant": 499,
   "dc": 78,
   "over": 60,
   "btts": 55,
@@ -12,7 +12,7 @@
   "1x2": 59,
   "n_fav": 284,
   "serre": 73,
-  "n_serre": 310,
+  "n_serre": 311,
   "base_dom": 44,
   "n_euro": 30,
   "dc_euro": 63,
@@ -29,14 +29,129 @@
   "Matchs ignorés car illisibles : 0",
   "Matchs sans données masqués (remplacés par d'autres) : 16",
   "Matchs africains affichés (à venir / live) : 0",
-  "Matchs ajoutés par le filet « tous les matchs ESPN » : 16",
-  "Cartes à venir affichées : 10 (jours : 2026-12-22, 2026-12-23, 2026-12-24)",
+  "Matchs ajoutés par le filet « tous les matchs ESPN » : 15",
+  "Cartes à venir affichées : 9 (jours : 2026-12-23, 2026-12-24)",
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:700~e:401879202\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 4 s"
+  "Durée du run : 7 s"
  ],
  "tickets": [
+  {
+   "v": 2,
+   "day": "2026-12-23",
+   "eligible": 4,
+   "tickets": [
+    {
+     "name": "Ticket 10 matchs (risqué)",
+     "rule": "60 à 79 %",
+     "target": 10,
+     "n": 4,
+     "legs": [
+      {
+       "id": "401942555",
+       "match": "Puebla vs Necaxa",
+       "league": "Club Friendly",
+       "time": "20:00",
+       "pick": "Double chance 1X (Puebla ou nul)",
+       "code": "1X",
+       "p": 71,
+       "ok": null,
+       "score": null
+      },
+      {
+       "id": "401942560",
+       "match": "Atlético de San Luis vs Club Jaiba Brava",
+       "league": "Club Friendly",
+       "time": "20:00",
+       "pick": "Over 1.5 buts",
+       "code": "O15",
+       "p": 70,
+       "ok": null,
+       "score": null
+      },
+      {
+       "id": "401942562",
+       "match": "Querétaro vs Atlante",
+       "league": "Club Friendly",
+       "time": "20:00",
+       "pick": "Double chance 1X (Querétaro ou nul)",
+       "code": "1X",
+       "p": 70,
+       "ok": null,
+       "score": null
+      },
+      {
+       "id": "401878500",
+       "match": "Ayr United vs Greenock Morton",
+       "league": "Scottish Championship",
+       "time": "19:45",
+       "pick": "Over 1.5 buts",
+       "code": "O15",
+       "p": 67,
+       "ok": null,
+       "score": null
+      }
+     ],
+     "combined": 23.4,
+     "status": "en cours"
+    },
+    {
+     "name": "Ticket 5 matchs (sûr)",
+     "rule": "80 % ou plus",
+     "target": 5,
+     "n": 4,
+     "legs": [
+      {
+       "id": "401944366",
+       "match": "Santos vs Cruz Azul Hidalgo",
+       "league": "Club Friendly",
+       "time": "20:00",
+       "pick": "Over 1.5 buts",
+       "code": "O15",
+       "p": 85,
+       "ok": null,
+       "score": null
+      },
+      {
+       "id": "401944636",
+       "match": "América vs Monterrey",
+       "league": "Mexican Liga BBVA MX Femenil",
+       "time": "02:00",
+       "pick": "Over 1.5 buts",
+       "code": "O15",
+       "p": 83,
+       "ok": null,
+       "score": null
+      },
+      {
+       "id": "401878501",
+       "match": "Arbroath vs Inverness Caledonian Thistle",
+       "league": "Scottish Championship",
+       "time": "19:30",
+       "pick": "Over 1.5 buts",
+       "code": "O15",
+       "p": 81,
+       "ok": null,
+       "score": null
+      },
+      {
+       "id": "401896717",
+       "match": "Olympiacos vs AEK Athens",
+       "league": "Super League (GRE)",
+       "time": "18:00",
+       "pick": "Double chance 1X (Olympiacos ou nul)",
+       "code": "1X",
+       "p": 80,
+       "ok": null,
+       "score": null
+      }
+     ],
+     "combined": 46.3,
+     "status": "en cours"
+    }
+   ]
+  },
   {
    "v": 2,
    "day": "2026-12-22",
@@ -2246,198 +2361,6 @@
      "status": "en cours"
     }
    ]
-  },
-  {
-   "v": 2,
-   "day": "2026-12-09",
-   "eligible": 20,
-   "tickets": [
-    {
-     "name": "Ticket 10 matchs (risqué)",
-     "rule": "60 à 79 %",
-     "target": 10,
-     "n": 10,
-     "legs": [
-      {
-       "id": "401899501",
-       "match": "Palermo vs Cremonese",
-       "league": "Serie B",
-       "time": "19:00",
-       "pick": "Double chance 12 (pas de nul)",
-       "code": "12",
-       "p": 78,
-       "ok": false,
-       "score": "2-2"
-      },
-      {
-       "id": "401936579",
-       "match": "Plymouth Argyle vs Peterborough United",
-       "league": "English EFL Trophy",
-       "time": "19:00",
-       "pick": "Double chance 1X (Plymouth Argyle ou nul)",
-       "code": "1X",
-       "p": 76,
-       "ok": null,
-       "score": null
-      },
-      {
-       "id": "401880102",
-       "match": "Preston North End vs Portsmouth",
-       "league": "Championship",
-       "time": "19:45",
-       "pick": "Double chance 12 (pas de nul)",
-       "code": "12",
-       "p": 75,
-       "ok": true,
-       "score": "0-1"
-      },
-      {
-       "id": "401930676",
-       "match": "Bengaluru United FC vs Shillong Lajong FC",
-       "league": "Indian Football League",
-       "time": "10:00",
-       "pick": "Double chance X2 (nul ou Shillong Lajong FC)",
-       "code": "X2",
-       "p": 74,
-       "ok": false,
-       "score": "1-0"
-      },
-      {
-       "id": "401880103",
-       "match": "Lincoln City vs Stoke City",
-       "league": "Championship",
-       "time": "19:45",
-       "pick": "Double chance 12 (pas de nul)",
-       "code": "12",
-       "p": 73,
-       "ok": true,
-       "score": "2-0"
-      },
-      {
-       "id": "401882849",
-       "match": "Rayo Vallecano vs Athletic Club",
-       "league": "La Liga",
-       "time": "19:00",
-       "pick": "Over 1.5 buts",
-       "code": "O15",
-       "p": 73,
-       "ok": true,
-       "score": "0-5"
-      },
-      {
-       "id": "401899503",
-       "match": "Hellas Verona vs US Avellino",
-       "league": "Serie B",
-       "time": "18:00",
-       "pick": "Under 3.5 buts",
-       "code": "U35",
-       "p": 72,
-       "ok": true,
-       "score": "1-0"
-      },
-      {
-       "id": "401915365",
-       "match": "VfB Stuttgart vs Lille",
-       "league": "Ligue des champions",
-       "time": "20:00",
-       "pick": "Over 1.5 buts",
-       "code": "O15",
-       "p": 72,
-       "ok": false,
-       "score": "0-1"
-      },
-      {
-       "id": "401937811",
-       "match": "América de Cali vs Atlético Bucaramanga",
-       "league": "Liga Colombia",
-       "time": "01:15",
-       "pick": "Under 3.5 buts",
-       "code": "U35",
-       "p": 72,
-       "ok": true,
-       "score": "1-2"
-      },
-      {
-       "id": "401915367",
-       "match": "Arsenal vs Real Madrid",
-       "league": "Ligue des champions",
-       "time": "20:00",
-       "pick": "Under 3.5 buts",
-       "code": "U35",
-       "p": 72,
-       "ok": false,
-       "score": "2-4"
-      }
-     ],
-     "combined": 4.7,
-     "status": "perdu"
-    },
-    {
-     "name": "Ticket 5 matchs (sûr)",
-     "rule": "80 % ou plus",
-     "target": 5,
-     "n": 5,
-     "legs": [
-      {
-       "id": "401880101",
-       "match": "Southampton vs Burnley",
-       "league": "Championship",
-       "time": "20:00",
-       "pick": "Double chance 1X (Southampton ou nul)",
-       "code": "1X",
-       "p": 90,
-       "ok": true,
-       "score": "1-1"
-      },
-      {
-       "id": "401931552",
-       "match": "Palmeiras vs Toluca",
-       "league": "FIFA Intercontinental Cup",
-       "time": "17:00",
-       "pick": "Over 1.5 buts",
-       "code": "O15",
-       "p": 89,
-       "ok": null,
-       "score": null
-      },
-      {
-       "id": "401915369",
-       "match": "Liverpool vs FC Porto",
-       "league": "Ligue des champions",
-       "time": "20:00",
-       "pick": "Over 1.5 buts",
-       "code": "O15",
-       "p": 87,
-       "ok": true,
-       "score": "1-2"
-      },
-      {
-       "id": "401915366",
-       "match": "PSV Eindhoven vs Atlético Madrid",
-       "league": "Ligue des champions",
-       "time": "20:00",
-       "pick": "Over 1.5 buts",
-       "code": "O15",
-       "p": 87,
-       "ok": true,
-       "score": "1-1"
-      },
-      {
-       "id": "401937812",
-       "match": "Millonarios vs Deportivo Cali",
-       "league": "Liga Colombia",
-       "time": "01:15",
-       "pick": "Under 3.5 buts",
-       "code": "U35",
-       "p": 86,
-       "ok": false,
-       "score": "2-2"
-      }
-     ],
-     "combined": 52.1,
-     "status": "perdu"
-    }
-   ]
   }
  ],
  "matches": [
@@ -2459,7 +2382,27 @@
    "kickoff": "2026-12-22T19:45Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "HT"
+   "minute": "51'"
+  },
+  {
+   "league": "Liga Portugal",
+   "home": "Sporting CP",
+   "away": "Estoril",
+   "status": "live",
+   "conf": 74,
+   "victoire": "Victoire Sporting CP",
+   "score_exact": "2-1 (12%) · 3-1 (8%)",
+   "double_chance": "1X 88%",
+   "corner": "N/D",
+   "over": "Over 2.5 61%",
+   "btts": "BTTS OUI 52%",
+   "analyse": "2026-12-22 | Buts attendus Sporting CP 2.1 - Estoril 1.0 | 1/N/2 : 74/14/12% | base sur 9 et 8 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (8 confrontations) : Sporting CP 8V · 0N · Estoril 0V (scores : 2-0 x2, 1-0 x2, 3-0 x2)  ||  Sporting CP : 3e/18 (17 pts en 9 m.) | repos 10 j | prochains : Benfica (Liga Portugal, 7 j), Santa Clara (Liga Portugal, 11 j)  ||  Estoril : 17e/18 (4 pts en 8 m.) | repos 10 j | prochains : Alverca (Liga Portugal, 8 j), Maritimo (Liga Portugal, 13 j)",
+   "day": "2026-12-22",
+   "kickoff": "2026-12-22T20:45Z",
+   "prio": 9,
+   "live_score": "0-0",
+   "minute": "2'"
   },
   {
    "league": "Italian Supercoppa",
@@ -2479,27 +2422,7 @@
    "kickoff": "2026-12-22T20:00Z",
    "prio": 13,
    "live_score": "0-1",
-   "minute": "41'"
-  },
-  {
-   "league": "English EFL Trophy",
-   "home": "Barnet",
-   "away": "Leicester City",
-   "status": "live",
-   "conf": 79,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "2-1 (9%) · 1-2 (7%)",
-   "double_chance": "12 79%",
-   "corner": "N/D",
-   "over": "Over 2.5 70%",
-   "btts": "BTTS OUI 69%",
-   "analyse": "2026-12-22 | Buts attendus Barnet 2.0 - Leicester City 1.6 | 1/N/2 : 49/21/30% | base sur 14 et 14 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Barnet : 4e/24 (28 pts en 14 m.) | repos 3 j | prochains : Colchester United (League Two, 4 j), Gillingham (League Two, 7 j), Newport County (League Two, 10 j)  ||  Leicester City : 8e/24 (24 pts en 14 m.) | repos 3 j | prochains : AFC Wimbledon (League One, 4 j), Leyton Orient (League One, 7 j), Wycombe Wanderers (League One, 10 j)",
-   "day": "2026-12-22",
-   "kickoff": "2026-12-22T19:00Z",
-   "prio": 13,
-   "live_score": "1-5",
-   "minute": "87'"
+   "minute": "HT"
   },
   {
    "league": "English EFL Trophy",
@@ -2518,8 +2441,8 @@
    "day": "2026-12-22",
    "kickoff": "2026-12-22T19:00Z",
    "prio": 13,
-   "live_score": "4-0",
-   "minute": "82'"
+   "live_score": "5-1",
+   "minute": "90'+1'"
   },
   {
    "league": "English EFL Trophy",
@@ -2538,8 +2461,8 @@
    "day": "2026-12-22",
    "kickoff": "2026-12-22T19:00Z",
    "prio": 13,
-   "live_score": "1-2",
-   "minute": "86'"
+   "live_score": "2-2",
+   "minute": "90'+5'"
   },
   {
    "league": "English EFL Trophy",
@@ -2559,25 +2482,7 @@
    "kickoff": "2026-12-22T19:00Z",
    "prio": 13,
    "live_score": "3-1",
-   "minute": "85'"
-  },
-  {
-   "league": "Liga Portugal",
-   "home": "Sporting CP",
-   "away": "Estoril",
-   "status": "today",
-   "conf": 74,
-   "victoire": "Victoire Sporting CP",
-   "score_exact": "2-1 (12%) · 3-1 (8%)",
-   "double_chance": "1X 88%",
-   "corner": "N/D",
-   "over": "Over 2.5 61%",
-   "btts": "BTTS OUI 52%",
-   "analyse": "2026-12-22 | Buts attendus Sporting CP 2.1 - Estoril 1.0 | 1/N/2 : 74/14/12% | base sur 9 et 8 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (8 confrontations) : Sporting CP 8V · 0N · Estoril 0V (scores : 2-0 x2, 1-0 x2, 3-0 x2)  ||  Sporting CP : 3e/18 (17 pts en 9 m.) | repos 10 j | prochains : Benfica (Liga Portugal, 7 j), Santa Clara (Liga Portugal, 11 j)  ||  Estoril : 17e/18 (4 pts en 8 m.) | repos 10 j | prochains : Alverca (Liga Portugal, 8 j), Maritimo (Liga Portugal, 13 j)",
-   "day": "2026-12-22",
-   "kickoff": "2026-12-22T20:45Z",
-   "prio": 9
+   "minute": "90'+4'"
   },
   {
    "league": "Super League (GRE)",
@@ -2740,6 +2645,26 @@
    "day": "2026-12-24",
    "kickoff": "2026-12-24T01:00Z",
    "prio": 13
+  },
+  {
+   "league": "English EFL Trophy",
+   "home": "Barnet",
+   "away": "Leicester City",
+   "status": "finished",
+   "conf": 79,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "2-1 (9%) · 1-2 (7%)",
+   "double_chance": "12 79%",
+   "corner": "N/D",
+   "over": "Over 2.5 70%",
+   "btts": "BTTS OUI 69%",
+   "analyse": "Resultat 1-5 | 1X2 OK | DC OK | O/U OK | BTTS OK | Score RATE | pronostic fige avant match",
+   "contexte": "Barnet : 4e/24 (28 pts en 14 m.) | repos 3 j | prochains : Colchester United (League Two, 4 j), Gillingham (League Two, 7 j), Newport County (League Two, 10 j)  ||  Leicester City : 8e/24 (24 pts en 14 m.) | repos 3 j | prochains : AFC Wimbledon (League One, 4 j), Leyton Orient (League One, 7 j), Wycombe Wanderers (League One, 10 j)",
+   "day": "2026-12-22",
+   "kickoff": "2026-12-22T19:00Z",
+   "prio": 13,
+   "live_score": "1-5",
+   "minute": "FT"
   },
   {
    "league": "Liga Portugal",
@@ -3519,26 +3444,6 @@
    "kickoff": "2026-12-20T16:15Z",
    "prio": 9,
    "live_score": "5-0",
-   "minute": "FT"
-  },
-  {
-   "league": "Super Lig",
-   "home": "Besiktas",
-   "away": "Caykur Rizespor",
-   "status": "finished",
-   "conf": 59,
-   "victoire": "Victoire Besiktas",
-   "score_exact": "2-1 (9%) · 3-1 (7%)",
-   "double_chance": "1X 81%",
-   "corner": "N/D",
-   "over": "Over 2.5 71%",
-   "btts": "BTTS OUI 68%",
-   "analyse": "Resultat 3-0 | 1X2 OK | DC OK | O/U OK | BTTS RATE | Score RATE | pronostic fige avant match",
-   "contexte": "Face-à-face (6 confrontations) : Besiktas 3V · 2N · Caykur Rizespor 1V (scores : 4-0, 3-2, 1-1)  ||  Besiktas : 4e/18 (23 pts en 11 m.) | repos 6 j  ||  Caykur Rizespor : 10e/18 (17 pts en 12 m.) | repos 7 j",
-   "day": "2026-12-20",
-   "kickoff": "2026-12-20T16:00Z",
-   "prio": 9,
-   "live_score": "3-0",
    "minute": "FT"
   }
  ]
