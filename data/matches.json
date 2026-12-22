@@ -1,10 +1,10 @@
 {
- "date": "2026-12-22 15:56 UTC",
+ "date": "2026-12-22 16:04 UTC",
  "version": "V17",
- "ts": "2026-12-22T15:56:27.691901+00:00",
+ "ts": "2026-12-22T16:04:54.982719+00:00",
  "stats": {
-  "n": 591,
-  "n_avant": 495,
+  "n": 592,
+  "n_avant": 496,
   "dc": 78,
   "over": 60,
   "btts": 55,
@@ -12,20 +12,20 @@
   "1x2": 59,
   "n_fav": 284,
   "serre": 73,
-  "n_serre": 307,
+  "n_serre": 308,
   "base_dom": 44,
   "n_euro": 30,
   "dc_euro": 63,
-  "n_ctx": 332,
+  "n_ctx": 333,
   "brier_ctx": 0.597,
-  "brier_base": 0.604,
-  "n_h2h": 277,
+  "brier_base": 0.603,
+  "n_h2h": 278,
   "brier_h2h": 0.586,
-  "brier_noh2h": 0.595
+  "brier_noh2h": 0.594
  },
  "diag": [
   "Compétitions suivies : 92 dont 16 découvertes automatiquement",
-  "Matchs trouvés aujourd'hui par compétition : por.1 2, eng.3 1, ind.1 1",
+  "Matchs trouvés aujourd'hui par compétition : por.1 2, eng.3 1",
   "Matchs ignorés car illisibles : 0",
   "Matchs sans données masqués (remplacés par d'autres) : 17",
   "Matchs africains affichés (à venir / live) : 0",
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:700~e:401879202\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 4 s"
+  "Durée du run : 7 s"
  ],
  "tickets": [
   {
@@ -143,8 +143,8 @@
        "pick": "Over 1.5 buts",
        "code": "O15",
        "p": 87,
-       "ok": null,
-       "score": null
+       "ok": true,
+       "score": "2-1"
       },
       {
        "id": "401936575",
@@ -2442,26 +2442,6 @@
  ],
  "matches": [
   {
-   "league": "Indian Super League",
-   "home": "FC GOA",
-   "away": "Mohun Bagan Super Giant",
-   "status": "live",
-   "conf": 80,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "2-1 (9%) · 1-2 (8%)",
-   "double_chance": "12 80%",
-   "corner": "N/D",
-   "over": "Over 2.5 70%",
-   "btts": "BTTS OUI 69%",
-   "analyse": "2026-12-22 | Buts attendus FC GOA 2.0 - Mohun Bagan Super Giant 1.6 | 1/N/2 : 45/20/35% | base sur 4 et 4 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (7 confrontations) : FC GOA 3V · 1N · Mohun Bagan Super Giant 3V (scores : 3-0, 1-2, 4-1)  ||  FC GOA : repos 9 j  ||  Mohun Bagan Super Giant : repos 5 j",
-   "day": "2026-12-22",
-   "kickoff": "2026-12-22T14:00Z",
-   "prio": 9,
-   "live_score": "2-1",
-   "minute": "90'+7'"
-  },
-  {
    "league": "Liga Portugal",
    "home": "Braga",
    "away": "Académico de Viseu",
@@ -2784,6 +2764,26 @@
    "day": "2026-12-24",
    "kickoff": "2026-12-24T01:00Z",
    "prio": 13
+  },
+  {
+   "league": "Indian Super League",
+   "home": "FC GOA",
+   "away": "Mohun Bagan Super Giant",
+   "status": "finished",
+   "conf": 80,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "2-1 (9%) · 1-2 (8%)",
+   "double_chance": "12 80%",
+   "corner": "N/D",
+   "over": "Over 2.5 70%",
+   "btts": "BTTS OUI 69%",
+   "analyse": "Resultat 2-1 | 1X2 OK | DC OK | O/U OK | BTTS OK | Score OK | pronostic fige avant match",
+   "contexte": "Face-à-face (7 confrontations) : FC GOA 3V · 1N · Mohun Bagan Super Giant 3V (scores : 3-0, 1-2, 4-1)  ||  FC GOA : repos 9 j  ||  Mohun Bagan Super Giant : repos 5 j",
+   "day": "2026-12-22",
+   "kickoff": "2026-12-22T14:00Z",
+   "prio": 9,
+   "live_score": "2-1",
+   "minute": "FT"
   },
   {
    "league": "Indian Super League",
@@ -3563,26 +3563,6 @@
    "kickoff": "2026-12-20T15:45Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "FT"
-  },
-  {
-   "league": "Dutch Vrouwen Eredivisie",
-   "home": "Ajax Amsterdam",
-   "away": "FC Utrecht",
-   "status": "finished",
-   "conf": 75,
-   "victoire": "Victoire Ajax Amsterdam",
-   "score_exact": "2-1 (9%) · 3-1 (8%)",
-   "double_chance": "1X 89%",
-   "corner": "N/D",
-   "over": "Over 2.5 74%",
-   "btts": "BTTS OUI 60%",
-   "analyse": "Resultat 5-0 | 1X2 OK | DC OK | O/U OK | BTTS RATE | Score RATE | pronostic fige avant match",
-   "contexte": "Ajax Amsterdam : 2e/18 (28 pts en 12 m.) | repos 3 j  ||  FC Utrecht : 7e/18 (18 pts en 13 m.) | repos 1 j",
-   "day": "2026-12-20",
-   "kickoff": "2026-12-20T15:45Z",
-   "prio": 9,
-   "live_score": "5-0",
    "minute": "FT"
   }
  ]
