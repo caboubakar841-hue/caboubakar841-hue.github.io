@@ -1,7 +1,7 @@
 {
- "date": "2026-12-22 16:55 UTC",
+ "date": "2026-12-22 17:03 UTC",
  "version": "V17",
- "ts": "2026-12-22T16:55:28.880460+00:00",
+ "ts": "2026-12-22T17:03:58.260760+00:00",
  "stats": {
   "n": 592,
   "n_avant": 496,
@@ -30,11 +30,11 @@
   "Matchs sans données masqués (remplacés par d'autres) : 17",
   "Matchs africains affichés (à venir / live) : 0",
   "Matchs ajoutés par le filet « tous les matchs ESPN » : 18",
-  "Cartes à venir affichées : 18 (jours : 2026-12-22, 2026-12-23, 2026-12-24)",
+  "Cartes à venir affichées : 17 (jours : 2026-12-22, 2026-12-23, 2026-12-24)",
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:700~e:401879202\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 5 s"
+  "Durée du run : 3 s"
  ],
  "tickets": [
   {
@@ -2494,24 +2494,6 @@
    "day": "2026-12-22",
    "kickoff": "2026-12-22T20:45Z",
    "prio": 9
-  },
-  {
-   "league": "Club Friendly",
-   "home": "Tigres UANL",
-   "away": "FC Juárez",
-   "status": "today",
-   "conf": 74,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "2-1 (9%) · 1-2 (7%)",
-   "double_chance": "12 74%",
-   "corner": "N/D",
-   "over": "Under 2.5 52%",
-   "btts": "BTTS OUI 52%",
-   "analyse": "2026-12-22 | Buts attendus Tigres UANL 1.4 - FC Juárez 1.2 | 1/N/2 : 42/26/32% | base sur 10 et 10 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Tigres UANL : repos 30 j  ||  FC Juárez : repos 31 j",
-   "day": "2026-12-22",
-   "kickoff": "2026-12-22T14:00Z",
-   "prio": 13
   },
   {
    "league": "English EFL Trophy",
