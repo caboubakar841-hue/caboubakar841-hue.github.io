@@ -1,7 +1,7 @@
 {
- "date": "2026-12-22 20:52 UTC",
+ "date": "2026-12-22 21:00 UTC",
  "version": "V17",
- "ts": "2026-12-22T20:52:12.681770+00:00",
+ "ts": "2026-12-22T21:00:35.791151+00:00",
  "stats": {
   "n": 595,
   "n_avant": 499,
@@ -29,12 +29,12 @@
   "Matchs ignorés car illisibles : 0",
   "Matchs sans données masqués (remplacés par d'autres) : 16",
   "Matchs africains affichés (à venir / live) : 0",
-  "Matchs ajoutés par le filet « tous les matchs ESPN » : 15",
+  "Matchs ajoutés par le filet « tous les matchs ESPN » : 13",
   "Cartes à venir affichées : 9 (jours : 2026-12-23, 2026-12-24)",
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:700~e:401879202\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 7 s"
+  "Durée du run : 6 s"
  ],
  "tickets": [
   {
@@ -2382,7 +2382,7 @@
    "kickoff": "2026-12-22T19:45Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "51'"
+   "minute": "59'"
   },
   {
    "league": "Liga Portugal",
@@ -2402,7 +2402,7 @@
    "kickoff": "2026-12-22T20:45Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "2'"
+   "minute": "10'"
   },
   {
    "league": "Italian Supercoppa",
@@ -2426,26 +2426,6 @@
   },
   {
    "league": "English EFL Trophy",
-   "home": "Luton Town",
-   "away": "Crystal Palace U21",
-   "status": "live",
-   "conf": 67,
-   "victoire": "Victoire Luton Town",
-   "score_exact": "2-1 (9%) · 3-1 (8%)",
-   "double_chance": "1X 84%",
-   "corner": "N/D",
-   "over": "Over 2.5 72%",
-   "btts": "BTTS OUI 65%",
-   "analyse": "2026-12-22 | Buts attendus Luton Town 2.6 - Crystal Palace U21 1.2 | 1/N/2 : 67/17/16% | base sur 14 et 0 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "⚠️ Peu ou pas de données pour : Crystal Palace U21 (estimation neutre, très incertaine). Luton Town : 6e/24 (24 pts en 14 m.) | repos 3 j | prochains : Bromley (League One, 4 j), AFC Wimbledon (League One, 7 j), Plymouth Argyle (League One, 11 j)  ||  Crystal Palace U21",
-   "day": "2026-12-22",
-   "kickoff": "2026-12-22T19:00Z",
-   "prio": 13,
-   "live_score": "5-1",
-   "minute": "90'+1'"
-  },
-  {
-   "league": "English EFL Trophy",
    "home": "Notts County",
    "away": "Blackpool",
    "status": "live",
@@ -2462,27 +2442,7 @@
    "kickoff": "2026-12-22T19:00Z",
    "prio": 13,
    "live_score": "2-2",
-   "minute": "90'+5'"
-  },
-  {
-   "league": "English EFL Trophy",
-   "home": "Wycombe Wanderers",
-   "away": "Arsenal U21",
-   "status": "live",
-   "conf": 60,
-   "victoire": "Victoire Wycombe Wanderers",
-   "score_exact": "2-1 (9%) · 3-1 (7%)",
-   "double_chance": "12 81%",
-   "corner": "N/D",
-   "over": "Over 2.5 75%",
-   "btts": "BTTS OUI 70%",
-   "analyse": "2026-12-22 | Buts attendus Wycombe Wanderers 2.5 - Arsenal U21 1.5 | 1/N/2 : 60/19/21% | base sur 14 et 0 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "⚠️ Peu ou pas de données pour : Arsenal U21 (estimation neutre, très incertaine). Wycombe Wanderers : 10e/24 (21 pts en 14 m.) | repos 3 j | prochains : Peterborough United (League One, 4 j), Stevenage (League One, 7 j), Leicester City (League One, 10 j)  ||  Arsenal U21",
-   "day": "2026-12-22",
-   "kickoff": "2026-12-22T19:00Z",
-   "prio": 13,
-   "live_score": "3-1",
-   "minute": "90'+4'"
+   "minute": "Pens"
   },
   {
    "league": "Super League (GRE)",
@@ -2664,6 +2624,46 @@
    "kickoff": "2026-12-22T19:00Z",
    "prio": 13,
    "live_score": "1-5",
+   "minute": "FT"
+  },
+  {
+   "league": "English EFL Trophy",
+   "home": "Luton Town",
+   "away": "Crystal Palace U21",
+   "status": "finished",
+   "conf": 67,
+   "victoire": "Victoire Luton Town",
+   "score_exact": "2-1 (9%) · 3-1 (8%)",
+   "double_chance": "1X 84%",
+   "corner": "N/D",
+   "over": "Over 2.5 72%",
+   "btts": "BTTS OUI 65%",
+   "analyse": "Resultat 5-1 | 1X2 OK | DC OK | O/U OK | BTTS OK | Score RATE | pronostic fige avant match",
+   "contexte": "⚠️ Peu ou pas de données pour : Crystal Palace U21 (estimation neutre, très incertaine). Luton Town : 6e/24 (24 pts en 14 m.) | repos 3 j | prochains : Bromley (League One, 4 j), AFC Wimbledon (League One, 7 j), Plymouth Argyle (League One, 11 j)  ||  Crystal Palace U21",
+   "day": "2026-12-22",
+   "kickoff": "2026-12-22T19:00Z",
+   "prio": 13,
+   "live_score": "5-1",
+   "minute": "FT"
+  },
+  {
+   "league": "English EFL Trophy",
+   "home": "Wycombe Wanderers",
+   "away": "Arsenal U21",
+   "status": "finished",
+   "conf": 60,
+   "victoire": "Victoire Wycombe Wanderers",
+   "score_exact": "2-1 (9%) · 3-1 (7%)",
+   "double_chance": "12 81%",
+   "corner": "N/D",
+   "over": "Over 2.5 75%",
+   "btts": "BTTS OUI 70%",
+   "analyse": "Resultat 3-1 | 1X2 OK | DC OK | O/U OK | BTTS OK | Score OK | pronostic fige avant match",
+   "contexte": "⚠️ Peu ou pas de données pour : Arsenal U21 (estimation neutre, très incertaine). Wycombe Wanderers : 10e/24 (21 pts en 14 m.) | repos 3 j | prochains : Peterborough United (League One, 4 j), Stevenage (League One, 7 j), Leicester City (League One, 10 j)  ||  Arsenal U21",
+   "day": "2026-12-22",
+   "kickoff": "2026-12-22T19:00Z",
+   "prio": 13,
+   "live_score": "3-1",
    "minute": "FT"
   },
   {
@@ -3404,46 +3404,6 @@
    "kickoff": "2026-12-20T16:30Z",
    "prio": 3,
    "live_score": "1-5",
-   "minute": "FT"
-  },
-  {
-   "league": "Super League (GRE)",
-   "home": "OFI Crete",
-   "away": "Kalamata",
-   "status": "finished",
-   "conf": 54,
-   "victoire": "Victoire OFI Crete",
-   "score_exact": "2-1 (10%) · 3-1 (6%)",
-   "double_chance": "1X 77%",
-   "corner": "N/D",
-   "over": "Over 2.5 54%",
-   "btts": "BTTS OUI 54%",
-   "analyse": "Resultat 1-0 | 1X2 OK | DC OK | O/U RATE | BTTS RATE | Score RATE | pronostic fige avant match",
-   "contexte": "Face-à-face (1 confrontation) : OFI Crete 0V · 0N · Kalamata 1V (scores : 3-4) - trop peu pour influer  ||  OFI Crete : 5e/14 (21 pts en 12 m.) | repos 6 j  ||  Kalamata : 7e/14 (19 pts en 12 m.) | repos 8 j",
-   "day": "2026-12-20",
-   "kickoff": "2026-12-20T16:30Z",
-   "prio": 9,
-   "live_score": "1-0",
-   "minute": "FT"
-  },
-  {
-   "league": "Serie B",
-   "home": "Palermo",
-   "away": "Virtus Entella",
-   "status": "finished",
-   "conf": 68,
-   "victoire": "Victoire Palermo",
-   "score_exact": "2-1 (10%) · 3-1 (7%)",
-   "double_chance": "1X 87%",
-   "corner": "N/D",
-   "over": "Over 2.5 60%",
-   "btts": "BTTS OUI 52%",
-   "analyse": "Resultat 5-0 | 1X2 OK | DC OK | O/U OK | BTTS RATE | Score RATE | pronostic fige avant match",
-   "contexte": "Face-à-face (2 confrontations) : Palermo 1V · 1N · Virtus Entella 0V (scores : 1-1, 3-0) - trop peu pour influer  ||  Palermo : 2e/20 (32 pts en 15 m.) | repos 5 j | prochains : Modena (Serie B, 7 j)  ||  Virtus Entella : 18e/20 (14 pts en 15 m.) | enjeu fort (proche d'une zone cle) | repos 7 j | prochains : Benevento (Serie B, 7 j)",
-   "day": "2026-12-20",
-   "kickoff": "2026-12-20T16:15Z",
-   "prio": 9,
-   "live_score": "5-0",
    "minute": "FT"
   }
  ]
