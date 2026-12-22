@@ -1,7 +1,7 @@
 {
- "date": "2026-12-22 13:58 UTC",
+ "date": "2026-12-22 14:06 UTC",
  "version": "V17",
- "ts": "2026-12-22T13:58:04.075827+00:00",
+ "ts": "2026-12-22T14:06:33.541777+00:00",
  "stats": {
   "n": 591,
   "n_avant": 495,
@@ -30,11 +30,11 @@
   "Matchs sans données masqués (remplacés par d'autres) : 17",
   "Matchs africains affichés (à venir / live) : 0",
   "Matchs ajoutés par le filet « tous les matchs ESPN » : 18",
-  "Cartes à venir affichées : 19 (jours : 2026-12-22, 2026-12-23, 2026-12-24)",
+  "Cartes à venir affichées : 18 (jours : 2026-12-22, 2026-12-23, 2026-12-24)",
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:700~e:401879202\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 12 s"
+  "Durée du run : 5 s"
  ],
  "tickets": [
   {
@@ -2445,7 +2445,7 @@
    "league": "Indian Super League",
    "home": "FC GOA",
    "away": "Mohun Bagan Super Giant",
-   "status": "today",
+   "status": "live",
    "conf": 80,
    "victoire": "Serré : pas de nul (12)",
    "score_exact": "2-1 (9%) · 1-2 (8%)",
@@ -2457,7 +2457,9 @@
    "contexte": "Face-à-face (7 confrontations) : FC GOA 3V · 1N · Mohun Bagan Super Giant 3V (scores : 3-0, 1-2, 4-1)  ||  FC GOA : repos 9 j  ||  Mohun Bagan Super Giant : repos 5 j",
    "day": "2026-12-22",
    "kickoff": "2026-12-22T14:00Z",
-   "prio": 9
+   "prio": 9,
+   "live_score": "0-0",
+   "minute": "6'"
   },
   {
    "league": "Liga Portugal",
