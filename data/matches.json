@@ -1,7 +1,7 @@
 {
- "date": "2026-12-23 08:47 UTC",
+ "date": "2026-12-23 08:56 UTC",
  "version": "V17",
- "ts": "2026-12-23T08:47:50.178514+00:00",
+ "ts": "2026-12-23T08:56:16.675529+00:00",
  "stats": {
   "n": 567,
   "n_avant": 504,
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:8103~e:401928184\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 5 s"
+  "Durée du run : 3 s"
  ],
  "tickets": [
   {
@@ -2420,6 +2420,24 @@
   },
   {
    "league": "Club Friendly",
+   "home": "Santos",
+   "away": "Cruz Azul Hidalgo",
+   "status": "today",
+   "conf": 78,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "2-1 (9%) · 1-2 (7%)",
+   "double_chance": "12 78%",
+   "corner": "N/D",
+   "over": "Over 2.5 64%",
+   "btts": "BTTS OUI 64%",
+   "analyse": "2026-12-23 | Buts attendus Santos 1.9 - Cruz Azul Hidalgo 1.4 | 1/N/2 : 49/22/28% | base sur 2 et 8 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Santos : repos 21 j  ||  Cruz Azul Hidalgo : repos 53 j",
+   "day": "2026-12-23",
+   "kickoff": "2026-12-23T20:00Z",
+   "prio": 13
+  },
+  {
+   "league": "Club Friendly",
    "home": "Atlético de San Luis",
    "away": "Club Jaiba Brava",
    "status": "today",
@@ -2433,25 +2451,7 @@
    "analyse": "2026-12-23 | Buts attendus Atlético de San Luis 1.5 - Club Jaiba Brava 0.9 | 1/N/2 : 51/26/23% | base sur 10 et 8 matchs joues | modele Poisson, aucun aleatoire",
    "contexte": "Atlético de San Luis : repos 33 j  ||  Club Jaiba Brava : repos 53 j",
    "day": "2026-12-23",
-   "kickoff": "2026-12-23T20:00Z",
-   "prio": 13
-  },
-  {
-   "league": "Club Friendly",
-   "home": "Puebla",
-   "away": "Necaxa",
-   "status": "today",
-   "conf": 74,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "2-1 (9%) · 1-2 (7%)",
-   "double_chance": "12 74%",
-   "corner": "N/D",
-   "over": "Under 2.5 52%",
-   "btts": "BTTS OUI 52%",
-   "analyse": "2026-12-23 | Buts attendus Puebla 1.5 - Necaxa 1.1 | 1/N/2 : 45/26/29% | base sur 11 et 10 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Puebla : repos 33 j  ||  Necaxa : repos 31 j",
-   "day": "2026-12-23",
-   "kickoff": "2026-12-23T20:00Z",
+   "kickoff": "2026-12-23T21:00Z",
    "prio": 13
   },
   {
@@ -2469,25 +2469,25 @@
    "analyse": "2026-12-23 | Buts attendus Querétaro 1.6 - Atlante 1.3 | 1/N/2 : 46/24/30% | base sur 11 et 10 matchs joues | modele Poisson, aucun aleatoire",
    "contexte": "Querétaro : repos 31 j  ||  Atlante : repos 33 j",
    "day": "2026-12-23",
-   "kickoff": "2026-12-23T20:00Z",
+   "kickoff": "2026-12-23T21:00Z",
    "prio": 13
   },
   {
    "league": "Club Friendly",
-   "home": "Santos",
-   "away": "Cruz Azul Hidalgo",
+   "home": "Puebla",
+   "away": "Necaxa",
    "status": "today",
-   "conf": 78,
+   "conf": 74,
    "victoire": "Serré : pas de nul (12)",
    "score_exact": "2-1 (9%) · 1-2 (7%)",
-   "double_chance": "12 78%",
+   "double_chance": "12 74%",
    "corner": "N/D",
-   "over": "Over 2.5 64%",
-   "btts": "BTTS OUI 64%",
-   "analyse": "2026-12-23 | Buts attendus Santos 1.9 - Cruz Azul Hidalgo 1.4 | 1/N/2 : 49/22/28% | base sur 2 et 8 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Santos : repos 21 j  ||  Cruz Azul Hidalgo : repos 53 j",
+   "over": "Under 2.5 52%",
+   "btts": "BTTS OUI 52%",
+   "analyse": "2026-12-23 | Buts attendus Puebla 1.5 - Necaxa 1.1 | 1/N/2 : 45/26/29% | base sur 11 et 10 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Puebla : repos 33 j  ||  Necaxa : repos 31 j",
    "day": "2026-12-23",
-   "kickoff": "2026-12-23T20:00Z",
+   "kickoff": "2026-12-23T21:30Z",
    "prio": 13
   },
   {
