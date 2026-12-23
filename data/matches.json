@@ -1,10 +1,10 @@
 {
- "date": "2026-12-23 04:01 UTC",
+ "date": "2026-12-23 04:10 UTC",
  "version": "V17",
- "ts": "2026-12-23T04:01:57.590318+00:00",
+ "ts": "2026-12-23T04:10:21.163404+00:00",
  "stats": {
-  "n": 566,
-  "n_avant": 503,
+  "n": 567,
+  "n_avant": 504,
   "dc": 78,
   "over": 60,
   "btts": 55,
@@ -12,7 +12,7 @@
   "1x2": 60,
   "n_fav": 263,
   "serre": 73,
-  "n_serre": 303,
+  "n_serre": 304,
   "base_dom": 44,
   "n_euro": 23,
   "dc_euro": 65,
@@ -29,12 +29,12 @@
   "Matchs ignorés car illisibles : 0",
   "Matchs sans données masqués (remplacés par d'autres) : 15",
   "Matchs africains affichés (à venir / live) : 0",
-  "Matchs ajoutés par le filet « tous les matchs ESPN » : 9",
+  "Matchs ajoutés par le filet « tous les matchs ESPN » : 8",
   "Cartes à venir affichées : 8 (jours : 2026-12-23, 2026-12-24)",
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:8103~e:401928184\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 6 s"
+  "Durée du run : 3 s"
  ],
  "tickets": [
   {
@@ -2365,26 +2365,6 @@
  ],
  "matches": [
   {
-   "league": "Mexican Liga BBVA MX Femenil",
-   "home": "América",
-   "away": "Monterrey",
-   "status": "live",
-   "conf": 77,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "2-1 (9%) · 1-2 (8%)",
-   "double_chance": "12 77%",
-   "corner": "N/D",
-   "over": "Over 2.5 62%",
-   "btts": "BTTS OUI 64%",
-   "analyse": "2026-12-23 | Buts attendus América 1.7 - Monterrey 1.5 | 1/N/2 : 43/23/34% | base sur 13 et 15 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "América : repos 24 j  ||  Monterrey : repos 16 j",
-   "day": "2026-12-23",
-   "kickoff": "2026-12-23T02:00Z",
-   "prio": 13,
-   "live_score": "3-3",
-   "minute": "90'+3'"
-  },
-  {
    "league": "Super League (GRE)",
    "home": "Olympiacos",
    "away": "AEK Athens",
@@ -2527,6 +2507,26 @@
    "day": "2026-12-24",
    "kickoff": "2026-12-24T01:00Z",
    "prio": 13
+  },
+  {
+   "league": "Mexican Liga BBVA MX Femenil",
+   "home": "América",
+   "away": "Monterrey",
+   "status": "finished",
+   "conf": 77,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "2-1 (9%) · 1-2 (8%)",
+   "double_chance": "12 77%",
+   "corner": "N/D",
+   "over": "Over 2.5 62%",
+   "btts": "BTTS OUI 64%",
+   "analyse": "Resultat 3-3 | 1X2 RATE | DC RATE | O/U OK | BTTS OK | Score RATE | pronostic fige avant match",
+   "contexte": "América : repos 24 j  ||  Monterrey : repos 16 j",
+   "day": "2026-12-23",
+   "kickoff": "2026-12-23T02:00Z",
+   "prio": 13,
+   "live_score": "3-3",
+   "minute": "FT"
   },
   {
    "league": "Liga Portugal",
@@ -3306,26 +3306,6 @@
    "kickoff": "2026-12-20T17:30Z",
    "prio": 9,
    "live_score": "3-0",
-   "minute": "FT"
-  },
-  {
-   "league": "Pro League",
-   "home": "Union St.-Gilloise",
-   "away": "Club Brugge",
-   "status": "finished",
-   "conf": 56,
-   "victoire": "Victoire Union St.-Gilloise",
-   "score_exact": "2-1 (8%) · 3-1 (7%)",
-   "double_chance": "1X 80%",
-   "corner": "N/D",
-   "over": "Over 2.5 69%",
-   "btts": "BTTS OUI 67%",
-   "analyse": "Resultat 2-2 | 1X2 RATE | DC OK | O/U OK | BTTS OK | Score RATE | pronostic fige avant match",
-   "contexte": "Face-à-face (8 confrontations) : Union St.-Gilloise 3V · 3N · Club Brugge 2V (scores : 1-0 x2, 1-1, 2-2)  ||  Union St.-Gilloise : 2e/18 (25 pts en 9 m.) | repos 7 j | prochains : Standard Liege (Pro League, 6 j)  ||  Club Brugge : 3e/18 (22 pts en 9 m.) | repos 7 j | prochains : Royal Charleroi SC (Pro League, 6 j)",
-   "day": "2026-12-20",
-   "kickoff": "2026-12-20T17:30Z",
-   "prio": 9,
-   "live_score": "2-2",
    "minute": "FT"
   }
  ]
