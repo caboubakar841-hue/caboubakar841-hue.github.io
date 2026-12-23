@@ -1,7 +1,7 @@
 {
- "date": "2026-12-23 01:55 UTC",
+ "date": "2026-12-23 02:03 UTC",
  "version": "V17",
- "ts": "2026-12-23T01:55:29.487011+00:00",
+ "ts": "2026-12-23T02:03:51.241140+00:00",
  "stats": {
   "n": 566,
   "n_avant": 503,
@@ -27,14 +27,14 @@
   "Compétitions suivies : 92 dont 16 découvertes automatiquement",
   "Matchs trouvés aujourd'hui par compétition : sco.2 2, gre.1 1",
   "Matchs ignorés car illisibles : 0",
-  "Matchs sans données masqués (remplacés par d'autres) : 16",
+  "Matchs sans données masqués (remplacés par d'autres) : 15",
   "Matchs africains affichés (à venir / live) : 0",
-  "Matchs ajoutés par le filet « tous les matchs ESPN » : 11",
+  "Matchs ajoutés par le filet « tous les matchs ESPN » : 9",
   "Cartes à venir affichées : 9 (jours : 2026-12-23, 2026-12-24)",
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:8103~e:401928184\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 5 s"
+  "Durée du run : 3 s"
  ],
  "tickets": [
   {
