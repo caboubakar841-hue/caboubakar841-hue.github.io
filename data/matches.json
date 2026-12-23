@@ -1,7 +1,7 @@
 {
- "date": "2026-12-23 22:53 UTC",
+ "date": "2026-12-23 23:02 UTC",
  "version": "V17",
- "ts": "2026-12-23T22:53:52.671664+00:00",
+ "ts": "2026-12-23T23:02:18.075697+00:00",
  "stats": {
   "n": 573,
   "n_avant": 510,
@@ -27,7 +27,7 @@
   "Compétitions suivies : 92 dont 16 découvertes automatiquement",
   "Matchs trouvés aujourd'hui par compétition : aucun",
   "Matchs ignorés car illisibles : 0",
-  "Matchs sans données masqués (remplacés par d'autres) : 15",
+  "Matchs sans données masqués (remplacés par d'autres) : 14",
   "Matchs africains affichés (à venir / live) : 0",
   "Matchs ajoutés par le filet « tous les matchs ESPN » : 3",
   "Cartes à venir affichées : 2 (jours : 2026-12-23, 2026-12-24)",
