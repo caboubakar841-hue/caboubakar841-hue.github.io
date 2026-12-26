@@ -1,31 +1,31 @@
 {
- "date": "2026-12-26 21:51 UTC",
+ "date": "2026-12-26 22:00 UTC",
  "version": "V17",
- "ts": "2026-12-26T21:51:55.722405+00:00",
+ "ts": "2026-12-26T22:00:25.420658+00:00",
  "stats": {
-  "n": 543,
-  "n_avant": 493,
+  "n": 544,
+  "n_avant": 494,
   "dc": 78,
   "over": 60,
-  "btts": 55,
+  "btts": 56,
   "score": 17,
   "1x2": 60,
   "n_fav": 258,
   "serre": 73,
-  "n_serre": 285,
+  "n_serre": 286,
   "base_dom": 42,
   "n_euro": 3,
   "dc_euro": 33,
-  "n_ctx": 320,
+  "n_ctx": 321,
   "brier_ctx": 0.602,
   "brier_base": 0.612,
-  "n_h2h": 267,
+  "n_h2h": 268,
   "brier_h2h": 0.591,
   "brier_noh2h": 0.603
  },
  "diag": [
   "Compétitions suivies : 92 dont 16 découvertes automatiquement",
-  "Matchs trouvés aujourd'hui par compétition : eng.1 1",
+  "Matchs trouvés aujourd'hui par compétition : aucun",
   "Matchs ignorés car illisibles : 0",
   "Matchs sans données masqués (remplacés par d'autres) : 27",
   "Matchs africains affichés (à venir / live) : 0",
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:700~e:401878737\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 7 s"
+  "Durée du run : 5 s"
  ],
  "tickets": [
   {
@@ -2211,26 +2211,6 @@
  "matches": [
   {
    "league": "Premier League",
-   "home": "Newcastle United",
-   "away": "Manchester City",
-   "status": "live",
-   "conf": 76,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "1-2 (10%) · 2-1 (7%)",
-   "double_chance": "12 76%",
-   "corner": "N/D",
-   "over": "Over 2.5 61%",
-   "btts": "BTTS OUI 63%",
-   "analyse": "2026-12-26 | Buts attendus Newcastle United 1.6 - Manchester City 1.5 | 1/N/2 : 32/24/44% | base sur 13 et 13 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (8 confrontations) : Newcastle United 1V · 2N · Manchester City 5V (scores : 3-3, 0-2, 0-1)  ||  Newcastle United : 10e/20 (20 pts en 13 m.) | repos 7 j | prochains : Nottingham Forest (Premier League, 4 j), Chelsea (Premier League, 8 j), Manchester United (Premier League, 12 j)  ||  Manchester City : 6e/20 (22 pts en 13 m.) | repos 7 j | prochains : Everton (Premier League, 3 j), Tottenham Hotspur (Premier League, 8 j), Leeds United (Premier League, 11 j)",
-   "day": "2026-12-26",
-   "kickoff": "2026-12-26T20:00Z",
-   "prio": 3,
-   "live_score": "1-2",
-   "minute": "90'+2'"
-  },
-  {
-   "league": "Premier League",
    "home": "Coventry City",
    "away": "Chelsea",
    "status": "today",
@@ -2714,6 +2694,26 @@
    "day": "2026-12-28",
    "kickoff": "2026-12-28T20:00Z",
    "prio": 13
+  },
+  {
+   "league": "Premier League",
+   "home": "Newcastle United",
+   "away": "Manchester City",
+   "status": "finished",
+   "conf": 76,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "1-2 (10%) · 2-1 (7%)",
+   "double_chance": "12 76%",
+   "corner": "N/D",
+   "over": "Over 2.5 61%",
+   "btts": "BTTS OUI 63%",
+   "analyse": "Resultat 1-2 | 1X2 OK | DC OK | O/U OK | BTTS OK | Score OK | pronostic fige avant match",
+   "contexte": "Face-à-face (8 confrontations) : Newcastle United 1V · 2N · Manchester City 5V (scores : 3-3, 0-2, 0-1)  ||  Newcastle United : 10e/20 (20 pts en 13 m.) | repos 7 j | prochains : Nottingham Forest (Premier League, 4 j), Chelsea (Premier League, 8 j), Manchester United (Premier League, 12 j)  ||  Manchester City : 6e/20 (22 pts en 13 m.) | repos 7 j | prochains : Everton (Premier League, 3 j), Tottenham Hotspur (Premier League, 8 j), Leeds United (Premier League, 11 j)",
+   "day": "2026-12-26",
+   "kickoff": "2026-12-26T20:00Z",
+   "prio": 3,
+   "live_score": "1-2",
+   "minute": "FT"
   },
   {
    "league": "Pro League",
@@ -3493,26 +3493,6 @@
    "kickoff": "2026-12-26T15:00Z",
    "prio": 9,
    "live_score": "0-2",
-   "minute": "FT"
-  },
-  {
-   "league": "League Two",
-   "home": "Oldham Athletic",
-   "away": "York City",
-   "status": "finished",
-   "conf": 74,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "1-2 (9%) · 2-1 (7%)",
-   "double_chance": "12 74%",
-   "corner": "N/D",
-   "over": "Under 2.5 51%",
-   "btts": "BTTS OUI 53%",
-   "analyse": "Resultat 5-1 | 1X2 OK | DC OK | O/U RATE | BTTS OK | Score RATE | pronostic fige avant match",
-   "contexte": "Oldham Athletic : 21e/24 (14 pts en 15 m.) | enjeu fort (proche d'une zone cle) | repos 7 j | prochains : Grimsby Town (League Two, 3 j), Crewe Alexandra (League Two, 6 j)  ||  York City : 10e/24 (22 pts en 15 m.) | repos 7 j | prochains : Fleetwood Town (League Two, 3 j), Salford City (League Two, 6 j), Barnet (FA Cup, 14 j)",
-   "day": "2026-12-26",
-   "kickoff": "2026-12-26T15:00Z",
-   "prio": 9,
-   "live_score": "5-1",
    "minute": "FT"
   }
  ]
