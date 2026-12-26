@@ -1,7 +1,7 @@
 {
- "date": "2026-12-26 16:15 UTC",
+ "date": "2026-12-26 16:23 UTC",
  "version": "V17",
- "ts": "2026-12-26T16:15:24.487478+00:00",
+ "ts": "2026-12-26T16:23:49.222469+00:00",
  "stats": {
   "n": 491,
   "n_avant": 441,
@@ -30,7 +30,7 @@
   "Matchs sans données masqués (remplacés par d'autres) : 27",
   "Matchs africains affichés (à venir / live) : 0",
   "Matchs ajoutés par le filet « tous les matchs ESPN » : 23",
-  "Cartes à venir affichées : 34 (jours : 2026-12-26, 2026-12-27, 2026-12-28)",
+  "Cartes à venir affichées : 33 (jours : 2026-12-26, 2026-12-27, 2026-12-28)",
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:700~e:401878737\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
@@ -2227,7 +2227,7 @@
    "kickoff": "2026-12-26T15:00Z",
    "prio": 3,
    "live_score": "0-1",
-   "minute": "56'"
+   "minute": "64'"
   },
   {
    "league": "Premier League",
@@ -2246,8 +2246,8 @@
    "day": "2026-12-26",
    "kickoff": "2026-12-26T15:00Z",
    "prio": 3,
-   "live_score": "0-2",
-   "minute": "56'"
+   "live_score": "0-3",
+   "minute": "65'"
   },
   {
    "league": "Premier League",
@@ -2267,7 +2267,7 @@
    "kickoff": "2026-12-26T15:00Z",
    "prio": 3,
    "live_score": "0-0",
-   "minute": "57'"
+   "minute": "65'"
   },
   {
    "league": "Premier League",
@@ -2287,7 +2287,7 @@
    "kickoff": "2026-12-26T15:00Z",
    "prio": 3,
    "live_score": "1-0",
-   "minute": "58'"
+   "minute": "66'"
   },
   {
    "league": "Championship",
@@ -2307,7 +2307,7 @@
    "kickoff": "2026-12-26T15:00Z",
    "prio": 9,
    "live_score": "0-1",
-   "minute": "56'"
+   "minute": "65'"
   },
   {
    "league": "Championship",
@@ -2327,7 +2327,7 @@
    "kickoff": "2026-12-26T15:00Z",
    "prio": 9,
    "live_score": "0-1",
-   "minute": "58'"
+   "minute": "66'"
   },
   {
    "league": "Championship",
@@ -2347,7 +2347,7 @@
    "kickoff": "2026-12-26T15:00Z",
    "prio": 9,
    "live_score": "1-1",
-   "minute": "54'"
+   "minute": "63'"
   },
   {
    "league": "Championship",
@@ -2367,7 +2367,7 @@
    "kickoff": "2026-12-26T15:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "57'"
+   "minute": "66'"
   },
   {
    "league": "Championship",
@@ -2387,7 +2387,7 @@
    "kickoff": "2026-12-26T15:00Z",
    "prio": 9,
    "live_score": "3-2",
-   "minute": "56'"
+   "minute": "65'"
   },
   {
    "league": "Championship",
@@ -2407,7 +2407,7 @@
    "kickoff": "2026-12-26T15:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "55'"
+   "minute": "63'"
   },
   {
    "league": "Championship",
@@ -2427,7 +2427,7 @@
    "kickoff": "2026-12-26T15:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "59'"
+   "minute": "68'"
   },
   {
    "league": "Championship",
@@ -2446,8 +2446,8 @@
    "day": "2026-12-26",
    "kickoff": "2026-12-26T15:00Z",
    "prio": 9,
-   "live_score": "0-2",
-   "minute": "56'"
+   "live_score": "1-2",
+   "minute": "64'"
   },
   {
    "league": "Championship",
@@ -2467,7 +2467,7 @@
    "kickoff": "2026-12-26T15:00Z",
    "prio": 9,
    "live_score": "1-1",
-   "minute": "53'"
+   "minute": "62'"
   },
   {
    "league": "Championship",
@@ -2487,7 +2487,7 @@
    "kickoff": "2026-12-26T15:00Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "57'"
+   "minute": "66'"
   },
   {
    "league": "League One",
@@ -2507,7 +2507,7 @@
    "kickoff": "2026-12-26T15:00Z",
    "prio": 9,
    "live_score": "0-2",
-   "minute": "57'"
+   "minute": "66'"
   },
   {
    "league": "League One",
@@ -2527,7 +2527,7 @@
    "kickoff": "2026-12-26T15:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "58'"
+   "minute": "66'"
   },
   {
    "league": "League One",
@@ -2547,7 +2547,7 @@
    "kickoff": "2026-12-26T15:00Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "52'"
+   "minute": "61'"
   },
   {
    "league": "League One",
@@ -2567,7 +2567,7 @@
    "kickoff": "2026-12-26T15:00Z",
    "prio": 9,
    "live_score": "0-1",
-   "minute": "56'"
+   "minute": "65'"
   },
   {
    "league": "League One",
@@ -2586,8 +2586,8 @@
    "day": "2026-12-26",
    "kickoff": "2026-12-26T15:00Z",
    "prio": 9,
-   "live_score": "0-1",
-   "minute": "58'"
+   "live_score": "1-1",
+   "minute": "67'"
   },
   {
    "league": "League One",
@@ -2607,7 +2607,7 @@
    "kickoff": "2026-12-26T15:00Z",
    "prio": 9,
    "live_score": "4-0",
-   "minute": "56'"
+   "minute": "64'"
   },
   {
    "league": "League One",
@@ -2627,7 +2627,7 @@
    "kickoff": "2026-12-26T15:00Z",
    "prio": 9,
    "live_score": "0-1",
-   "minute": "58'"
+   "minute": "66'"
   },
   {
    "league": "League One",
@@ -2647,7 +2647,7 @@
    "kickoff": "2026-12-26T15:00Z",
    "prio": 9,
    "live_score": "2-1",
-   "minute": "52'"
+   "minute": "61'"
   },
   {
    "league": "League One",
@@ -2667,7 +2667,7 @@
    "kickoff": "2026-12-26T15:00Z",
    "prio": 9,
    "live_score": "2-0",
-   "minute": "59'"
+   "minute": "67'"
   },
   {
    "league": "League One",
@@ -2687,7 +2687,7 @@
    "kickoff": "2026-12-26T15:00Z",
    "prio": 9,
    "live_score": "0-1",
-   "minute": "58'"
+   "minute": "66'"
   },
   {
    "league": "League One",
@@ -2706,8 +2706,8 @@
    "day": "2026-12-26",
    "kickoff": "2026-12-26T15:00Z",
    "prio": 9,
-   "live_score": "2-0",
-   "minute": "56'"
+   "live_score": "2-1",
+   "minute": "65'"
   },
   {
    "league": "League One",
@@ -2727,7 +2727,7 @@
    "kickoff": "2026-12-26T15:00Z",
    "prio": 9,
    "live_score": "0-1",
-   "minute": "58'"
+   "minute": "66'"
   },
   {
    "league": "League Two",
@@ -2747,7 +2747,7 @@
    "kickoff": "2026-12-26T15:00Z",
    "prio": 9,
    "live_score": "2-0",
-   "minute": "59'"
+   "minute": "67'"
   },
   {
    "league": "League Two",
@@ -2767,7 +2767,7 @@
    "kickoff": "2026-12-26T15:00Z",
    "prio": 9,
    "live_score": "1-2",
-   "minute": "55'"
+   "minute": "63'"
   },
   {
    "league": "League Two",
@@ -2786,8 +2786,8 @@
    "day": "2026-12-26",
    "kickoff": "2026-12-26T15:00Z",
    "prio": 9,
-   "live_score": "0-1",
-   "minute": "58'"
+   "live_score": "1-1",
+   "minute": "66'"
   },
   {
    "league": "League Two",
@@ -2807,7 +2807,7 @@
    "kickoff": "2026-12-26T15:00Z",
    "prio": 9,
    "live_score": "3-0",
-   "minute": "58'"
+   "minute": "66'"
   },
   {
    "league": "League Two",
@@ -2827,7 +2827,7 @@
    "kickoff": "2026-12-26T15:00Z",
    "prio": 9,
    "live_score": "2-1",
-   "minute": "57'"
+   "minute": "65'"
   },
   {
    "league": "League Two",
@@ -2847,7 +2847,7 @@
    "kickoff": "2026-12-26T15:00Z",
    "prio": 9,
    "live_score": "0-1",
-   "minute": "58'"
+   "minute": "66'"
   },
   {
    "league": "League Two",
@@ -2866,8 +2866,8 @@
    "day": "2026-12-26",
    "kickoff": "2026-12-26T15:00Z",
    "prio": 9,
-   "live_score": "3-1",
-   "minute": "55'"
+   "live_score": "4-1",
+   "minute": "63'"
   },
   {
    "league": "League Two",
@@ -2887,7 +2887,7 @@
    "kickoff": "2026-12-26T15:00Z",
    "prio": 9,
    "live_score": "1-1",
-   "minute": "37'"
+   "minute": "45'"
   },
   {
    "league": "League Two",
@@ -2907,7 +2907,7 @@
    "kickoff": "2026-12-26T15:00Z",
    "prio": 9,
    "live_score": "1-1",
-   "minute": "58'"
+   "minute": "66'"
   },
   {
    "league": "League Two",
@@ -2927,7 +2927,7 @@
    "kickoff": "2026-12-26T15:00Z",
    "prio": 9,
    "live_score": "0-1",
-   "minute": "56'"
+   "minute": "64'"
   },
   {
    "league": "League Two",
@@ -2947,7 +2947,7 @@
    "kickoff": "2026-12-26T15:00Z",
    "prio": 9,
    "live_score": "3-0",
-   "minute": "57'"
+   "minute": "66'"
   },
   {
    "league": "League Two",
@@ -2967,7 +2967,27 @@
    "kickoff": "2026-12-26T15:30Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "45'+1'"
+   "minute": "HT"
+  },
+  {
+   "league": "Serie B",
+   "home": "US Avellino",
+   "away": "Juve Stabia",
+   "status": "live",
+   "conf": 55,
+   "victoire": "Victoire US Avellino",
+   "score_exact": "2-1 (10%) · 3-1 (6%)",
+   "double_chance": "1X 78%",
+   "corner": "N/D",
+   "over": "Over 2.5 55%",
+   "btts": "BTTS OUI 54%",
+   "analyse": "2026-12-26 | Buts attendus US Avellino 1.8 - Juve Stabia 1.0 | 1/N/2 : 55/23/22% | base sur 15 et 15 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (2 confrontations) : US Avellino 0V · 1N · Juve Stabia 1V (scores : 0-2, 0-0) - trop peu pour influer  ||  US Avellino : 7e/20 (21 pts en 15 m.) | repos 7 j  ||  Juve Stabia : 10e/20 (20 pts en 15 m.) | repos 7 j | prochains : Sampdoria (Serie B, 14 j)",
+   "day": "2026-12-26",
+   "kickoff": "2026-12-26T16:15Z",
+   "prio": 9,
+   "live_score": "0-0",
+   "minute": "7'"
   },
   {
    "league": "Pro League",
@@ -2987,7 +3007,7 @@
    "kickoff": "2026-12-26T15:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "51'"
+   "minute": "59'"
   },
   {
    "league": "Scottish Premiership",
@@ -3006,8 +3026,8 @@
    "day": "2026-12-26",
    "kickoff": "2026-12-26T15:00Z",
    "prio": 9,
-   "live_score": "1-0",
-   "minute": "59'"
+   "live_score": "0-0",
+   "minute": "68'"
   },
   {
    "league": "Scottish Premiership",
@@ -3026,8 +3046,8 @@
    "day": "2026-12-26",
    "kickoff": "2026-12-26T15:00Z",
    "prio": 9,
-   "live_score": "1-1",
-   "minute": "57'"
+   "live_score": "2-1",
+   "minute": "65'"
   },
   {
    "league": "Scottish Premiership",
@@ -3047,7 +3067,7 @@
    "kickoff": "2026-12-26T15:00Z",
    "prio": 9,
    "live_score": "0-1",
-   "minute": "57'"
+   "minute": "66'"
   },
   {
    "league": "Scottish Premiership",
@@ -3066,8 +3086,8 @@
    "day": "2026-12-26",
    "kickoff": "2026-12-26T15:00Z",
    "prio": 9,
-   "live_score": "2-1",
-   "minute": "55'"
+   "live_score": "2-2",
+   "minute": "64'"
   },
   {
    "league": "Scottish Championship",
@@ -3087,7 +3107,7 @@
    "kickoff": "2026-12-26T15:00Z",
    "prio": 10,
    "live_score": "0-0",
-   "minute": "HT"
+   "minute": "53'"
   },
   {
    "league": "Scottish Championship",
@@ -3107,7 +3127,7 @@
    "kickoff": "2026-12-26T15:00Z",
    "prio": 10,
    "live_score": "2-2",
-   "minute": "55'"
+   "minute": "64'"
   },
   {
    "league": "Scottish Championship",
@@ -3127,7 +3147,7 @@
    "kickoff": "2026-12-26T15:00Z",
    "prio": 10,
    "live_score": "2-1",
-   "minute": "59'"
+   "minute": "68'"
   },
   {
    "league": "Premier League",
@@ -3164,24 +3184,6 @@
    "day": "2026-12-26",
    "kickoff": "2026-12-26T20:00Z",
    "prio": 3
-  },
-  {
-   "league": "Serie B",
-   "home": "US Avellino",
-   "away": "Juve Stabia",
-   "status": "today",
-   "conf": 55,
-   "victoire": "Victoire US Avellino",
-   "score_exact": "2-1 (10%) · 3-1 (6%)",
-   "double_chance": "1X 78%",
-   "corner": "N/D",
-   "over": "Over 2.5 55%",
-   "btts": "BTTS OUI 54%",
-   "analyse": "2026-12-26 | Buts attendus US Avellino 1.8 - Juve Stabia 1.0 | 1/N/2 : 55/23/22% | base sur 15 et 15 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (2 confrontations) : US Avellino 0V · 1N · Juve Stabia 1V (scores : 0-2, 0-0) - trop peu pour influer  ||  US Avellino : 7e/20 (21 pts en 15 m.) | repos 7 j  ||  Juve Stabia : 10e/20 (20 pts en 15 m.) | repos 7 j | prochains : Sampdoria (Serie B, 14 j)",
-   "day": "2026-12-26",
-   "kickoff": "2026-12-26T16:15Z",
-   "prio": 9
   },
   {
    "league": "Pro League",
