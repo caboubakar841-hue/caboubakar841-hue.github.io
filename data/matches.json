@@ -1,7 +1,7 @@
 {
- "date": "2026-12-26 15:24 UTC",
+ "date": "2026-12-26 15:33 UTC",
  "version": "V17",
- "ts": "2026-12-26T15:24:43.691547+00:00",
+ "ts": "2026-12-26T15:33:02.912238+00:00",
  "stats": {
   "n": 491,
   "n_avant": 441,
@@ -30,11 +30,11 @@
   "Matchs sans données masqués (remplacés par d'autres) : 27",
   "Matchs africains affichés (à venir / live) : 0",
   "Matchs ajoutés par le filet « tous les matchs ESPN » : 23",
-  "Cartes à venir affichées : 35 (jours : 2026-12-26, 2026-12-27, 2026-12-28)",
+  "Cartes à venir affichées : 34 (jours : 2026-12-26, 2026-12-27, 2026-12-28)",
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:700~e:401878737\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 4 s"
+  "Durée du run : 7 s"
  ],
  "tickets": [
   {
@@ -2227,7 +2227,7 @@
    "kickoff": "2026-12-26T15:00Z",
    "prio": 3,
    "live_score": "0-0",
-   "minute": "25'"
+   "minute": "33'"
   },
   {
    "league": "Premier League",
@@ -2247,7 +2247,7 @@
    "kickoff": "2026-12-26T15:00Z",
    "prio": 3,
    "live_score": "0-1",
-   "minute": "24'"
+   "minute": "33'"
   },
   {
    "league": "Premier League",
@@ -2267,7 +2267,7 @@
    "kickoff": "2026-12-26T15:00Z",
    "prio": 3,
    "live_score": "0-0",
-   "minute": "24'"
+   "minute": "33'"
   },
   {
    "league": "Premier League",
@@ -2287,7 +2287,7 @@
    "kickoff": "2026-12-26T15:00Z",
    "prio": 3,
    "live_score": "1-0",
-   "minute": "24'"
+   "minute": "32'"
   },
   {
    "league": "Championship",
@@ -2307,7 +2307,7 @@
    "kickoff": "2026-12-26T15:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "24'"
+   "minute": "32'"
   },
   {
    "league": "Championship",
@@ -2327,7 +2327,7 @@
    "kickoff": "2026-12-26T15:00Z",
    "prio": 9,
    "live_score": "0-1",
-   "minute": "25'"
+   "minute": "33'"
   },
   {
    "league": "Championship",
@@ -2346,8 +2346,8 @@
    "day": "2026-12-26",
    "kickoff": "2026-12-26T15:00Z",
    "prio": 9,
-   "live_score": "0-0",
-   "minute": "24'"
+   "live_score": "1-0",
+   "minute": "32'"
   },
   {
    "league": "Championship",
@@ -2367,7 +2367,7 @@
    "kickoff": "2026-12-26T15:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "24'"
+   "minute": "32'"
   },
   {
    "league": "Championship",
@@ -2387,7 +2387,7 @@
    "kickoff": "2026-12-26T15:00Z",
    "prio": 9,
    "live_score": "2-0",
-   "minute": "25'"
+   "minute": "33'"
   },
   {
    "league": "Championship",
@@ -2407,7 +2407,7 @@
    "kickoff": "2026-12-26T15:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "23'"
+   "minute": "31'"
   },
   {
    "league": "Championship",
@@ -2427,7 +2427,7 @@
    "kickoff": "2026-12-26T15:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "25'"
+   "minute": "33'"
   },
   {
    "league": "Championship",
@@ -2447,7 +2447,7 @@
    "kickoff": "2026-12-26T15:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "24'"
+   "minute": "32'"
   },
   {
    "league": "Championship",
@@ -2467,7 +2467,7 @@
    "kickoff": "2026-12-26T15:00Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "22'"
+   "minute": "31'"
   },
   {
    "league": "Championship",
@@ -2487,7 +2487,7 @@
    "kickoff": "2026-12-26T15:00Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "25'"
+   "minute": "33'"
   },
   {
    "league": "League One",
@@ -2506,8 +2506,8 @@
    "day": "2026-12-26",
    "kickoff": "2026-12-26T15:00Z",
    "prio": 9,
-   "live_score": "0-1",
-   "minute": "25'"
+   "live_score": "0-2",
+   "minute": "33'"
   },
   {
    "league": "League One",
@@ -2527,7 +2527,7 @@
    "kickoff": "2026-12-26T15:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "25'"
+   "minute": "33'"
   },
   {
    "league": "League One",
@@ -2546,8 +2546,8 @@
    "day": "2026-12-26",
    "kickoff": "2026-12-26T15:00Z",
    "prio": 9,
-   "live_score": "0-0",
-   "minute": "23'"
+   "live_score": "1-0",
+   "minute": "31'"
   },
   {
    "league": "League One",
@@ -2567,7 +2567,7 @@
    "kickoff": "2026-12-26T15:00Z",
    "prio": 9,
    "live_score": "0-1",
-   "minute": "24'"
+   "minute": "32'"
   },
   {
    "league": "League One",
@@ -2587,7 +2587,7 @@
    "kickoff": "2026-12-26T15:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "24'"
+   "minute": "32'"
   },
   {
    "league": "League One",
@@ -2606,8 +2606,8 @@
    "day": "2026-12-26",
    "kickoff": "2026-12-26T15:00Z",
    "prio": 9,
-   "live_score": "1-0",
-   "minute": "24'"
+   "live_score": "2-0",
+   "minute": "32'"
   },
   {
    "league": "League One",
@@ -2627,7 +2627,7 @@
    "kickoff": "2026-12-26T15:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "24'"
+   "minute": "32'"
   },
   {
    "league": "League One",
@@ -2646,8 +2646,8 @@
    "day": "2026-12-26",
    "kickoff": "2026-12-26T15:00Z",
    "prio": 9,
-   "live_score": "0-0",
-   "minute": "24'"
+   "live_score": "0-1",
+   "minute": "32'"
   },
   {
    "league": "League One",
@@ -2667,7 +2667,7 @@
    "kickoff": "2026-12-26T15:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "25'"
+   "minute": "33'"
   },
   {
    "league": "League One",
@@ -2687,7 +2687,7 @@
    "kickoff": "2026-12-26T15:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "24'"
+   "minute": "32'"
   },
   {
    "league": "League One",
@@ -2706,8 +2706,8 @@
    "day": "2026-12-26",
    "kickoff": "2026-12-26T15:00Z",
    "prio": 9,
-   "live_score": "1-0",
-   "minute": "25'"
+   "live_score": "2-0",
+   "minute": "33'"
   },
   {
    "league": "League One",
@@ -2727,7 +2727,7 @@
    "kickoff": "2026-12-26T15:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "25'"
+   "minute": "33'"
   },
   {
    "league": "League Two",
@@ -2746,8 +2746,8 @@
    "day": "2026-12-26",
    "kickoff": "2026-12-26T15:00Z",
    "prio": 9,
-   "live_score": "0-0",
-   "minute": "25'"
+   "live_score": "1-0",
+   "minute": "33'"
   },
   {
    "league": "League Two",
@@ -2766,8 +2766,8 @@
    "day": "2026-12-26",
    "kickoff": "2026-12-26T15:00Z",
    "prio": 9,
-   "live_score": "0-1",
-   "minute": "24'"
+   "live_score": "0-2",
+   "minute": "33'"
   },
   {
    "league": "League Two",
@@ -2787,7 +2787,7 @@
    "kickoff": "2026-12-26T15:00Z",
    "prio": 9,
    "live_score": "0-1",
-   "minute": "25'"
+   "minute": "33'"
   },
   {
    "league": "League Two",
@@ -2807,7 +2807,7 @@
    "kickoff": "2026-12-26T15:00Z",
    "prio": 9,
    "live_score": "2-0",
-   "minute": "25'"
+   "minute": "33'"
   },
   {
    "league": "League Two",
@@ -2827,7 +2827,7 @@
    "kickoff": "2026-12-26T15:00Z",
    "prio": 9,
    "live_score": "1-1",
-   "minute": "24'"
+   "minute": "32'"
   },
   {
    "league": "League Two",
@@ -2847,7 +2847,7 @@
    "kickoff": "2026-12-26T15:00Z",
    "prio": 9,
    "live_score": "0-1",
-   "minute": "24'"
+   "minute": "33'"
   },
   {
    "league": "League Two",
@@ -2866,8 +2866,8 @@
    "day": "2026-12-26",
    "kickoff": "2026-12-26T15:00Z",
    "prio": 9,
-   "live_score": "0-1",
-   "minute": "25'"
+   "live_score": "1-1",
+   "minute": "33'"
   },
   {
    "league": "League Two",
@@ -2887,7 +2887,7 @@
    "kickoff": "2026-12-26T15:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "25'"
+   "minute": "33'"
   },
   {
    "league": "League Two",
@@ -2907,7 +2907,7 @@
    "kickoff": "2026-12-26T15:00Z",
    "prio": 9,
    "live_score": "0-1",
-   "minute": "24'"
+   "minute": "33'"
   },
   {
    "league": "League Two",
@@ -2927,7 +2927,27 @@
    "kickoff": "2026-12-26T15:00Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "25'"
+   "minute": "33'"
+  },
+  {
+   "league": "League Two",
+   "home": "Fleetwood Town",
+   "away": "Crewe Alexandra",
+   "status": "live",
+   "conf": 52,
+   "victoire": "Victoire Fleetwood Town",
+   "score_exact": "2-1 (10%) · 3-1 (6%)",
+   "double_chance": "12 81%",
+   "corner": "N/D",
+   "over": "Over 2.5 62%",
+   "btts": "BTTS OUI 60%",
+   "analyse": "2026-12-26 | Buts attendus Fleetwood Town 1.9 - Crewe Alexandra 1.3 | 1/N/2 : 52/19/29% | base sur 15 et 15 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (4 confrontations) : Fleetwood Town 2V · 0N · Crewe Alexandra 2V (scores : 0-1, 4-1, 1-4)  ||  Fleetwood Town : 13e/24 (21 pts en 15 m.) | repos 6 j | prochains : York City (League Two, 3 j), Port Vale (League Two, 6 j), Colchester United (League Two, 14 j)  ||  Crewe Alexandra : 16e/24 (19 pts en 15 m.) | repos 9 j | prochains : Tranmere Rovers (League Two, 3 j), Oldham Athletic (League Two, 6 j), Notts County (FA Cup, 14 j)",
+   "day": "2026-12-26",
+   "kickoff": "2026-12-26T15:30Z",
+   "prio": 9,
+   "live_score": "0-0",
+   "minute": "3'"
   },
   {
    "league": "Pro League",
@@ -2947,7 +2967,7 @@
    "kickoff": "2026-12-26T15:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "22'"
+   "minute": "30'"
   },
   {
    "league": "Scottish Premiership",
@@ -2967,7 +2987,7 @@
    "kickoff": "2026-12-26T15:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "26'"
+   "minute": "34'"
   },
   {
    "league": "Scottish Premiership",
@@ -2987,7 +3007,7 @@
    "kickoff": "2026-12-26T15:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "22'"
+   "minute": "30'"
   },
   {
    "league": "Scottish Premiership",
@@ -3006,8 +3026,8 @@
    "day": "2026-12-26",
    "kickoff": "2026-12-26T15:00Z",
    "prio": 9,
-   "live_score": "0-0",
-   "minute": "24'"
+   "live_score": "0-1",
+   "minute": "32'"
   },
   {
    "league": "Scottish Premiership",
@@ -3027,7 +3047,7 @@
    "kickoff": "2026-12-26T15:00Z",
    "prio": 9,
    "live_score": "1-1",
-   "minute": "23'"
+   "minute": "31'"
   },
   {
    "league": "Scottish Championship",
@@ -3047,7 +3067,7 @@
    "kickoff": "2026-12-26T15:00Z",
    "prio": 10,
    "live_score": "0-0",
-   "minute": "24'"
+   "minute": "32'"
   },
   {
    "league": "Scottish Championship",
@@ -3067,7 +3087,7 @@
    "kickoff": "2026-12-26T15:00Z",
    "prio": 10,
    "live_score": "1-1",
-   "minute": "25'"
+   "minute": "33'"
   },
   {
    "league": "Scottish Championship",
@@ -3086,8 +3106,8 @@
    "day": "2026-12-26",
    "kickoff": "2026-12-26T15:00Z",
    "prio": 10,
-   "live_score": "1-0",
-   "minute": "25'"
+   "live_score": "1-1",
+   "minute": "34'"
   },
   {
    "league": "Premier League",
@@ -3124,24 +3144,6 @@
    "day": "2026-12-26",
    "kickoff": "2026-12-26T20:00Z",
    "prio": 3
-  },
-  {
-   "league": "League Two",
-   "home": "Fleetwood Town",
-   "away": "Crewe Alexandra",
-   "status": "today",
-   "conf": 52,
-   "victoire": "Victoire Fleetwood Town",
-   "score_exact": "2-1 (10%) · 3-1 (6%)",
-   "double_chance": "12 81%",
-   "corner": "N/D",
-   "over": "Over 2.5 62%",
-   "btts": "BTTS OUI 60%",
-   "analyse": "2026-12-26 | Buts attendus Fleetwood Town 1.9 - Crewe Alexandra 1.3 | 1/N/2 : 52/19/29% | base sur 15 et 15 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (4 confrontations) : Fleetwood Town 2V · 0N · Crewe Alexandra 2V (scores : 0-1, 4-1, 1-4)  ||  Fleetwood Town : 13e/24 (21 pts en 15 m.) | repos 6 j | prochains : York City (League Two, 3 j), Port Vale (League Two, 6 j), Colchester United (League Two, 14 j)  ||  Crewe Alexandra : 16e/24 (19 pts en 15 m.) | repos 9 j | prochains : Tranmere Rovers (League Two, 3 j), Oldham Athletic (League Two, 6 j), Notts County (FA Cup, 14 j)",
-   "day": "2026-12-26",
-   "kickoff": "2026-12-26T15:30Z",
-   "prio": 9
   },
   {
    "league": "Serie B",
