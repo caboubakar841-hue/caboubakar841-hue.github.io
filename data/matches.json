@@ -1,7 +1,7 @@
 {
- "date": "2026-12-26 20:27 UTC",
+ "date": "2026-12-26 20:35 UTC",
  "version": "V17",
- "ts": "2026-12-26T20:27:22.689085+00:00",
+ "ts": "2026-12-26T20:35:46.590566+00:00",
  "stats": {
   "n": 541,
   "n_avant": 491,
@@ -2227,7 +2227,7 @@
    "kickoff": "2026-12-26T20:00Z",
    "prio": 3,
    "live_score": "0-1",
-   "minute": "27'"
+   "minute": "35'"
   },
   {
    "league": "Pro League",
@@ -2247,7 +2247,7 @@
    "kickoff": "2026-12-26T19:45Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "42'"
+   "minute": "HT"
   },
   {
    "league": "Pro League",
@@ -2267,7 +2267,7 @@
    "kickoff": "2026-12-26T19:45Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "42'"
+   "minute": "HT"
   },
   {
    "league": "Premier League",
