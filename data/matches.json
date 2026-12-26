@@ -1,7 +1,7 @@
 {
- "date": "2026-12-26 00:56 UTC",
+ "date": "2026-12-26 01:05 UTC",
  "version": "V17",
- "ts": "2026-12-26T00:56:53.223356+00:00",
+ "ts": "2026-12-26T01:05:24.891832+00:00",
  "stats": {
   "n": 486,
   "n_avant": 436,
@@ -27,14 +27,14 @@
   "Compétitions suivies : 92 dont 16 découvertes automatiquement",
   "Matchs trouvés aujourd'hui par compétition : eng.2 12, eng.3 12, eng.4 12, eng.1 7, bel.1 5, sco.1 5, sco.2 3, ita.2 1, aus.1 1",
   "Matchs ignorés car illisibles : 0",
-  "Matchs sans données masqués (remplacés par d'autres) : 4",
+  "Matchs sans données masqués (remplacés par d'autres) : 28",
   "Matchs africains affichés (à venir / live) : 0",
-  "Matchs ajoutés par le filet « tous les matchs ESPN » : 0",
+  "Matchs ajoutés par le filet « tous les matchs ESPN » : 26",
   "Cartes à venir affichées : 40 (jours : 2026-12-26, 2026-12-27, 2026-12-28)",
-  "Filet ESPN - format reçu : {}",
+  "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:700~e:401878737\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 10 s"
+  "Durée du run : 3 s"
  ],
  "tickets": [
   {
@@ -2945,7 +2945,7 @@
    "contexte": "Venados FC : repos 46 j  ||  América : repos 25 j",
    "day": "2026-12-24",
    "kickoff": "2026-12-24T01:00Z",
-   "prio": 9,
+   "prio": 13,
    "live_score": "1-2",
    "minute": "FT"
   },
@@ -2965,7 +2965,7 @@
    "contexte": "Puebla : repos 33 j  ||  Necaxa : repos 31 j",
    "day": "2026-12-23",
    "kickoff": "2026-12-23T21:30Z",
-   "prio": 9,
+   "prio": 13,
    "live_score": "4-5",
    "minute": "FT"
   },
@@ -2985,7 +2985,7 @@
    "contexte": "Atlético de San Luis : repos 33 j  ||  Club Jaiba Brava : repos 53 j",
    "day": "2026-12-23",
    "kickoff": "2026-12-23T21:00Z",
-   "prio": 9,
+   "prio": 13,
    "live_score": "1-1",
    "minute": "FT"
   },
@@ -3005,7 +3005,7 @@
    "contexte": "Santos : repos 21 j  ||  Cruz Azul Hidalgo : repos 53 j",
    "day": "2026-12-23",
    "kickoff": "2026-12-23T20:00Z",
-   "prio": 9,
+   "prio": 13,
    "live_score": "2-2",
    "minute": "FT"
   },
@@ -3285,7 +3285,7 @@
    "contexte": "Tigres UANL : repos 30 j  ||  FC Juárez : repos 31 j",
    "day": "2026-12-22",
    "kickoff": "2026-12-22T14:00Z",
-   "prio": 9,
+   "prio": 13,
    "live_score": "3-2",
    "minute": "FT"
   },
