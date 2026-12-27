@@ -1,7 +1,7 @@
 {
- "date": "2026-12-27 17:32 UTC",
+ "date": "2026-12-27 17:41 UTC",
  "version": "V17",
- "ts": "2026-12-27T17:32:55.920262+00:00",
+ "ts": "2026-12-27T17:41:22.288562+00:00",
  "stats": {
   "n": 466,
   "n_avant": 466,
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:700~e:401878737\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 6 s"
+  "Durée du run : 10 s"
  ],
  "tickets": [
   {
@@ -2226,8 +2226,8 @@
    "day": "2026-12-27",
    "kickoff": "2026-12-27T16:30Z",
    "prio": 3,
-   "live_score": "0-0",
-   "minute": "HT"
+   "live_score": "2-0",
+   "minute": "53'"
   },
   {
    "league": "Serie B",
@@ -2247,7 +2247,27 @@
    "kickoff": "2026-12-27T16:15Z",
    "prio": 9,
    "live_score": "2-0",
-   "minute": "59'"
+   "minute": "68'"
+  },
+  {
+   "league": "Pro League",
+   "home": "KAA Gent",
+   "away": "Antwerp",
+   "status": "live",
+   "conf": 51,
+   "victoire": "Victoire KAA Gent",
+   "score_exact": "2-1 (9%) · 3-1 (6%)",
+   "double_chance": "1X 77%",
+   "corner": "N/D",
+   "over": "Over 2.5 56%",
+   "btts": "BTTS OUI 58%",
+   "analyse": "2026-12-27 | Buts attendus KAA Gent 1.9 - Antwerp 1.1 | 1/N/2 : 51/27/23% | base sur 10 et 10 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (8 confrontations) : KAA Gent 3V · 3N · Antwerp 2V (scores : 1-0 x2, 0-0, 2-2)  ||  KAA Gent : 8e/18 (14 pts en 10 m.) | repos 7 j  ||  Antwerp : 16e/18 (9 pts en 10 m.) | repos 9 j",
+   "day": "2026-12-27",
+   "kickoff": "2026-12-27T17:30Z",
+   "prio": 9,
+   "live_score": "0-0",
+   "minute": "9'"
   },
   {
    "league": "AFC Champions League",
@@ -2267,7 +2287,7 @@
    "kickoff": "2026-12-27T16:00Z",
    "prio": 12,
    "live_score": "0-2",
-   "minute": "71'"
+   "minute": "79'"
   },
   {
    "league": "Premier League",
@@ -2286,24 +2306,6 @@
    "day": "2026-12-27",
    "kickoff": "2026-12-27T19:00Z",
    "prio": 3
-  },
-  {
-   "league": "Pro League",
-   "home": "KAA Gent",
-   "away": "Antwerp",
-   "status": "today",
-   "conf": 51,
-   "victoire": "Victoire KAA Gent",
-   "score_exact": "2-1 (9%) · 3-1 (6%)",
-   "double_chance": "1X 77%",
-   "corner": "N/D",
-   "over": "Over 2.5 56%",
-   "btts": "BTTS OUI 58%",
-   "analyse": "2026-12-27 | Buts attendus KAA Gent 1.9 - Antwerp 1.1 | 1/N/2 : 51/27/23% | base sur 10 et 10 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (8 confrontations) : KAA Gent 3V · 3N · Antwerp 2V (scores : 1-0 x2, 0-0, 2-2)  ||  KAA Gent : 8e/18 (14 pts en 10 m.) | repos 7 j  ||  Antwerp : 16e/18 (9 pts en 10 m.) | repos 9 j",
-   "day": "2026-12-27",
-   "kickoff": "2026-12-27T17:30Z",
-   "prio": 9
   },
   {
    "league": "Pro League",
@@ -2985,6 +2987,24 @@
    "btts": "BTTS OUI 52%",
    "analyse": "2026-12-29 | Buts attendus Grimsby Town 2.0 - Oldham Athletic 0.9 | 1/N/2 : 62/21/17% | base sur 15 et 15 matchs joues | modele Poisson, aucun aleatoire",
    "contexte": "Face-à-face (2 confrontations) : Grimsby Town 0V · 1N · Oldham Athletic 1V (scores : 0-0, 0-1) - trop peu pour influer  ||  Grimsby Town : 10e/24 (22 pts en 15 m.) | repos 3 j | prochains : Tranmere Rovers (League Two, 3 j), Reading (FA Cup, 12 j)  ||  Oldham Athletic : 17e/24 (17 pts en 15 m.) | repos 3 j | prochains : Crewe Alexandra (League Two, 3 j)",
+   "day": "2026-12-29",
+   "kickoff": "2026-12-29T19:45Z",
+   "prio": 9
+  },
+  {
+   "league": "League Two",
+   "home": "Newport County",
+   "away": "Shrewsbury Town",
+   "status": "today",
+   "conf": 66,
+   "victoire": "Victoire Newport County",
+   "score_exact": "2-1 (10%) · 3-1 (7%)",
+   "double_chance": "1X 85%",
+   "corner": "N/D",
+   "over": "Over 2.5 61%",
+   "btts": "BTTS OUI 55%",
+   "analyse": "2026-12-29 | Buts attendus Newport County 2.2 - Shrewsbury Town 1.0 | 1/N/2 : 66/19/15% | base sur 15 et 15 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (2 confrontations) : Newport County 1V · 0N · Shrewsbury Town 1V (scores : 0-1, 1-0) - trop peu pour influer  ||  Newport County : 7e/24 (23 pts en 15 m.) | repos 3 j | prochains : Barnet (League Two, 3 j), Swansea City (FA Cup, 11 j)  ||  Shrewsbury Town : 16e/24 (18 pts en 15 m.) | repos 3 j | prochains : Accrington Stanley (League Two, 3 j), Birmingham City (FA Cup, 11 j)",
    "day": "2026-12-29",
    "kickoff": "2026-12-29T19:45Z",
    "prio": 9
