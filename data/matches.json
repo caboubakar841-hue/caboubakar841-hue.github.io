@@ -1,7 +1,7 @@
 {
- "date": "2026-12-27 12:29 UTC",
+ "date": "2026-12-27 12:38 UTC",
  "version": "V17",
- "ts": "2026-12-27T12:29:49.705409+00:00",
+ "ts": "2026-12-27T12:38:13.700930+00:00",
  "stats": {
   "n": 454,
   "n_avant": 454,
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:700~e:401878737\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 3 s"
+  "Durée du run : 6 s"
  ],
  "tickets": [
   {
@@ -2227,7 +2227,27 @@
    "kickoff": "2026-12-27T11:30Z",
    "prio": 9,
    "live_score": "0-1",
-   "minute": "HT"
+   "minute": "49'"
+  },
+  {
+   "league": "Pro League",
+   "home": "Anderlecht",
+   "away": "Sint-Truidense",
+   "status": "live",
+   "conf": 69,
+   "victoire": "Victoire Anderlecht",
+   "score_exact": "2-1 (9%) · 3-1 (8%)",
+   "double_chance": "1X 85%",
+   "corner": "N/D",
+   "over": "Over 2.5 73%",
+   "btts": "BTTS OUI 64%",
+   "analyse": "2026-12-27 | Buts attendus Anderlecht 2.6 - Sint-Truidense 1.2 | 1/N/2 : 69/16/15% | base sur 9 et 9 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (8 confrontations) : Anderlecht 6V · 1N · Sint-Truidense 1V (scores : 1-0 x2, 4-1, 2-0)  ||  Anderlecht : 3e/18 (22 pts en 9 m.) | repos 7 j  ||  Sint-Truidense : 15e/18 (9 pts en 9 m.) | repos 7 j",
+   "day": "2026-12-27",
+   "kickoff": "2026-12-27T12:30Z",
+   "prio": 9,
+   "live_score": "0-0",
+   "minute": "7'"
   },
   {
    "league": "Scottish Premiership",
@@ -2247,7 +2267,7 @@
    "kickoff": "2026-12-27T12:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "30'"
+   "minute": "38'"
   },
   {
    "league": "Premier League",
@@ -2302,24 +2322,6 @@
    "day": "2026-12-27",
    "kickoff": "2026-12-27T19:00Z",
    "prio": 3
-  },
-  {
-   "league": "Pro League",
-   "home": "Anderlecht",
-   "away": "Sint-Truidense",
-   "status": "today",
-   "conf": 69,
-   "victoire": "Victoire Anderlecht",
-   "score_exact": "2-1 (9%) · 3-1 (8%)",
-   "double_chance": "1X 85%",
-   "corner": "N/D",
-   "over": "Over 2.5 73%",
-   "btts": "BTTS OUI 64%",
-   "analyse": "2026-12-27 | Buts attendus Anderlecht 2.6 - Sint-Truidense 1.2 | 1/N/2 : 69/16/15% | base sur 9 et 9 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (8 confrontations) : Anderlecht 6V · 1N · Sint-Truidense 1V (scores : 1-0 x2, 4-1, 2-0)  ||  Anderlecht : 3e/18 (22 pts en 9 m.) | repos 7 j  ||  Sint-Truidense : 15e/18 (9 pts en 9 m.) | repos 7 j",
-   "day": "2026-12-27",
-   "kickoff": "2026-12-27T12:30Z",
-   "prio": 9
   },
   {
    "league": "Serie B",
@@ -2965,6 +2967,24 @@
    "btts": "BTTS NON 65%",
    "analyse": "2026-12-29 | Buts attendus Blackpool 0.7 - Bradford City 1.2 | 1/N/2 : 20/30/50% | base sur 14 et 14 matchs joues | modele Poisson, aucun aleatoire",
    "contexte": "Face-à-face (2 confrontations) : Blackpool 0V · 0N · Bradford City 2V (scores : 0-1, 1-2) - trop peu pour influer  ||  Blackpool : 24e/24 (7 pts en 14 m.) | repos 3 j | prochains : Doncaster Rovers (League One, 3 j), Queens Park Rangers (FA Cup, 11 j)  ||  Bradford City : 9e/24 (22 pts en 14 m.) | repos 3 j | prochains : Wigan Athletic (League One, 3 j), Arsenal (FA Cup, 10 j)",
+   "day": "2026-12-29",
+   "kickoff": "2026-12-29T19:45Z",
+   "prio": 9
+  },
+  {
+   "league": "League One",
+   "home": "Bromley",
+   "away": "Oxford United",
+   "status": "today",
+   "conf": 58,
+   "victoire": "Victoire Oxford United",
+   "score_exact": "0-1 (13%) · 0-2 (11%)",
+   "double_chance": "X2 82%",
+   "corner": "N/D",
+   "over": "Under 2.5 51%",
+   "btts": "BTTS NON 51%",
+   "analyse": "2026-12-29 | Buts attendus Bromley 0.9 - Oxford United 1.8 | 1/N/2 : 18/23/58% | base sur 14 et 16 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Bromley : 22e/24 (10 pts en 14 m.) | repos 3 j | prochains : Stevenage (League One, 3 j)  ||  Oxford United : 3e/24 (30 pts en 16 m.) | enjeu fort (proche d'une zone cle) | repos 3 j | prochains : Leyton Orient (League One, 3 j), AFC Wimbledon (League One, 11 j)",
    "day": "2026-12-29",
    "kickoff": "2026-12-29T19:45Z",
    "prio": 9
