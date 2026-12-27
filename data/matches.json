@@ -1,7 +1,7 @@
 {
- "date": "2026-12-27 11:56 UTC",
+ "date": "2026-12-27 12:04 UTC",
  "version": "V17",
- "ts": "2026-12-27T11:56:12.576665+00:00",
+ "ts": "2026-12-27T12:04:35.545580+00:00",
  "stats": {
   "n": 454,
   "n_avant": 454,
@@ -2227,7 +2227,27 @@
    "kickoff": "2026-12-27T11:30Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "24'"
+   "minute": "32'"
+  },
+  {
+   "league": "Scottish Premiership",
+   "home": "Heart of Midlothian",
+   "away": "Hibernian",
+   "status": "live",
+   "conf": 61,
+   "victoire": "Victoire Heart of Midlothian",
+   "score_exact": "2-1 (8%) · 3-1 (7%)",
+   "double_chance": "12 84%",
+   "corner": "N/D",
+   "over": "Over 2.5 77%",
+   "btts": "BTTS OUI 70%",
+   "analyse": "2026-12-27 | Buts attendus Heart of Midlothian 2.7 - Hibernian 1.4 | 1/N/2 : 61/16/23% | base sur 13 et 13 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (8 confrontations) : Heart of Midlothian 4V · 1N · Hibernian 3V (scores : 1-2 x2, 1-0 x2, 1-1)  ||  Heart of Midlothian : 5e/12 (23 pts en 13 m.) | repos 7 j | prochains : St Johnstone (Scottish Premiership, 3 j), Kilmarnock (Scottish Premiership, 6 j), Aberdeen (Scottish Premiership, 13 j)  ||  Hibernian : 11e/12 (12 pts en 13 m.) | repos 8 j | prochains : St Mirren (Scottish Premiership, 3 j), Falkirk (Scottish Premiership, 6 j), Motherwell (Scottish Premiership, 13 j)",
+   "day": "2026-12-27",
+   "kickoff": "2026-12-27T12:00Z",
+   "prio": 9,
+   "live_score": "0-0",
+   "minute": "5'"
   },
   {
    "league": "Premier League",
@@ -2282,24 +2302,6 @@
    "day": "2026-12-27",
    "kickoff": "2026-12-27T19:00Z",
    "prio": 3
-  },
-  {
-   "league": "Scottish Premiership",
-   "home": "Heart of Midlothian",
-   "away": "Hibernian",
-   "status": "today",
-   "conf": 61,
-   "victoire": "Victoire Heart of Midlothian",
-   "score_exact": "2-1 (8%) · 3-1 (7%)",
-   "double_chance": "12 84%",
-   "corner": "N/D",
-   "over": "Over 2.5 77%",
-   "btts": "BTTS OUI 70%",
-   "analyse": "2026-12-27 | Buts attendus Heart of Midlothian 2.7 - Hibernian 1.4 | 1/N/2 : 61/16/23% | base sur 13 et 13 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (8 confrontations) : Heart of Midlothian 4V · 1N · Hibernian 3V (scores : 1-2 x2, 1-0 x2, 1-1)  ||  Heart of Midlothian : 5e/12 (23 pts en 13 m.) | repos 7 j | prochains : St Johnstone (Scottish Premiership, 3 j), Kilmarnock (Scottish Premiership, 6 j), Aberdeen (Scottish Premiership, 13 j)  ||  Hibernian : 11e/12 (12 pts en 13 m.) | repos 8 j | prochains : St Mirren (Scottish Premiership, 3 j), Falkirk (Scottish Premiership, 6 j), Motherwell (Scottish Premiership, 13 j)",
-   "day": "2026-12-27",
-   "kickoff": "2026-12-27T12:00Z",
-   "prio": 9
   },
   {
    "league": "Pro League",
@@ -2945,6 +2947,24 @@
    "btts": "BTTS OUI 61%",
    "analyse": "2026-12-29 | Buts attendus Barnsley 1.6 - Burton Albion 1.4 | 1/N/2 : 48/24/28% | base sur 15 et 15 matchs joues | modele Poisson, aucun aleatoire",
    "contexte": "Face-à-face (8 confrontations) : Barnsley 5V · 2N · Burton Albion 1V (scores : 2-0 x2, 1-2, 3-1)  ||  Barnsley : 23e/24 (8 pts en 15 m.) | enjeu fort (proche d'une zone cle) | repos 3 j | prochains : Notts County (League One, 3 j), Huddersfield Town (League One, 11 j)  ||  Burton Albion : 16e/24 (17 pts en 15 m.) | repos 3 j | prochains : Stockport County (League One, 4 j)",
+   "day": "2026-12-29",
+   "kickoff": "2026-12-29T19:45Z",
+   "prio": 9
+  },
+  {
+   "league": "League One",
+   "home": "Blackpool",
+   "away": "Bradford City",
+   "status": "today",
+   "conf": 80,
+   "victoire": "Serré : Nul ou Bradford City",
+   "score_exact": "0-1 (18%) · 0-0 (15%)",
+   "double_chance": "X2 80%",
+   "corner": "N/D",
+   "over": "Under 2.5 70%",
+   "btts": "BTTS NON 65%",
+   "analyse": "2026-12-29 | Buts attendus Blackpool 0.7 - Bradford City 1.2 | 1/N/2 : 20/30/50% | base sur 14 et 14 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (2 confrontations) : Blackpool 0V · 0N · Bradford City 2V (scores : 0-1, 1-2) - trop peu pour influer  ||  Blackpool : 24e/24 (7 pts en 14 m.) | repos 3 j | prochains : Doncaster Rovers (League One, 3 j), Queens Park Rangers (FA Cup, 11 j)  ||  Bradford City : 9e/24 (22 pts en 14 m.) | repos 3 j | prochains : Wigan Athletic (League One, 3 j), Arsenal (FA Cup, 10 j)",
    "day": "2026-12-29",
    "kickoff": "2026-12-29T19:45Z",
    "prio": 9
