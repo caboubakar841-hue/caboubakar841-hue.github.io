@@ -1,7 +1,7 @@
 {
- "date": "2026-12-27 04:03 UTC",
+ "date": "2026-12-27 04:11 UTC",
  "version": "V17",
- "ts": "2026-12-27T04:03:12.200313+00:00",
+ "ts": "2026-12-27T04:11:34.720832+00:00",
  "stats": {
   "n": 452,
   "n_avant": 452,
@@ -25,16 +25,16 @@
  },
  "diag": [
   "Compétitions suivies : 92 dont 16 découvertes automatiquement",
-  "Matchs trouvés aujourd'hui par compétition : ita.2 9, bel.1 4, eng.1 3, aus.1 2, por.1 1, sco.1 1, afc.champions 1, crc.1 1",
+  "Matchs trouvés aujourd'hui par compétition : ita.2 9, bel.1 4, eng.1 3, aus.1 2, por.1 1, sco.1 1, afc.champions 1",
   "Matchs ignorés car illisibles : 0",
-  "Matchs sans données masqués (remplacés par d'autres) : 31",
+  "Matchs sans données masqués (remplacés par d'autres) : 30",
   "Matchs africains affichés (à venir / live) : 0",
   "Matchs ajoutés par le filet « tous les matchs ESPN » : 20",
   "Cartes à venir affichées : 40 (jours : 2026-12-27, 2026-12-28, 2026-12-29)",
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:700~e:401878737\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 6 s"
+  "Durée du run : 35 s"
  ],
  "tickets": [
   {
@@ -2348,7 +2348,7 @@
    "over": "Over 2.5 69%",
    "btts": "BTTS OUI 64%",
    "analyse": "2026-12-27 | Buts attendus Catanzaro 2.3 - Empoli 1.2 | 1/N/2 : 62/19/19% | base sur 14 et 14 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (2 confrontations) : Catanzaro 1V · 0N · Empoli 1V (scores : 0-1, 3-2) - trop peu pour influer  ||  Catanzaro : 14e/20 (17 pts en 14 m.) | repos 7 j  ||  Empoli : 19e/20 (8 pts en 14 m.) | repos 8 j | prochains : Palermo (Serie B, 13 j)",
+   "contexte": "Face-à-face (2 confrontations) : Catanzaro 1V · 0N · Empoli 1V (scores : 0-1, 3-2) - trop peu pour influer  ||  Catanzaro : 14e/20 (17 pts en 14 m.) | repos 7 j | prochains : Ascoli (Serie B, 14 j)  ||  Empoli : 19e/20 (8 pts en 14 m.) | repos 8 j | prochains : Palermo (Serie B, 13 j)",
    "day": "2026-12-27",
    "kickoff": "2026-12-27T14:00Z",
    "prio": 9
@@ -2366,7 +2366,7 @@
    "over": "Under 2.5 50%",
    "btts": "BTTS OUI 53%",
    "analyse": "2026-12-27 | Buts attendus Cremonese 1.6 - Ascoli 1.1 | 1/N/2 : 48/25/27% | base sur 14 et 14 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (2 confrontations) : Cremonese 0V · 2N · Ascoli 0V (scores : 2-2, 0-0) - trop peu pour influer  ||  Cremonese : 11e/20 (18 pts en 14 m.) | repos 9 j | prochains : Padova (Serie B, 13 j)  ||  Ascoli : 8e/20 (20 pts en 14 m.) | repos 8 j",
+   "contexte": "Face-à-face (2 confrontations) : Cremonese 0V · 2N · Ascoli 0V (scores : 2-2, 0-0) - trop peu pour influer  ||  Cremonese : 11e/20 (18 pts en 14 m.) | repos 9 j | prochains : Padova (Serie B, 13 j)  ||  Ascoli : 8e/20 (20 pts en 14 m.) | repos 8 j | prochains : Catanzaro (Serie B, 14 j)",
    "day": "2026-12-27",
    "kickoff": "2026-12-27T14:00Z",
    "prio": 9
@@ -2474,7 +2474,7 @@
    "over": "Under 2.5 55%",
    "btts": "BTTS OUI 51%",
    "analyse": "2026-12-27 | Buts attendus Cesena 1.3 - Pisa 1.2 | 1/N/2 : 40/27/33% | base sur 14 et 14 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (2 confrontations) : Cesena 0V · 1N · Pisa 1V (scores : 1-3, 1-1) - trop peu pour influer  ||  Cesena : 15e/20 (16 pts en 14 m.) | repos 8 j | prochains : Modena (Serie B, 13 j)  ||  Pisa : 13e/20 (18 pts en 14 m.) | repos 8 j",
+   "contexte": "Face-à-face (2 confrontations) : Cesena 0V · 1N · Pisa 1V (scores : 1-3, 1-1) - trop peu pour influer  ||  Cesena : 15e/20 (16 pts en 14 m.) | repos 8 j | prochains : Modena (Serie B, 13 j)  ||  Pisa : 13e/20 (18 pts en 14 m.) | repos 8 j | prochains : US Avellino (Serie B, 14 j)",
    "day": "2026-12-27",
    "kickoff": "2026-12-27T16:15Z",
    "prio": 9
@@ -2546,7 +2546,7 @@
    "over": "Under 2.5 52%",
    "btts": "BTTS OUI 54%",
    "analyse": "2026-12-27 | Buts attendus Melbourne City FC 1.3 - Auckland FC 1.3 | 1/N/2 : 32/28/40% | base sur 7 et 8 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (6 confrontations) : Melbourne City FC 1V · 2N · Auckland FC 3V (scores : 0-3 x2, 2-2, 2-1)  ||  Melbourne City FC : repos 8 j | prochains : Central Coast Mariners FC (A-League, 4 j)  ||  Auckland FC : repos 8 j | prochains : Adelaide United FC (A-League, 5 j), Newcastle Jets (A-League, 13 j)",
+   "contexte": "Face-à-face (6 confrontations) : Melbourne City FC 1V · 2N · Auckland FC 3V (scores : 0-3 x2, 2-2, 2-1)  ||  Melbourne City FC : repos 8 j | prochains : Central Coast Mariners FC (A-League, 4 j), Wellington Phoenix (A-League, 14 j)  ||  Auckland FC : repos 8 j | prochains : Adelaide United FC (A-League, 5 j), Newcastle Jets (A-League, 13 j)",
    "day": "2026-12-27",
    "kickoff": "2026-12-27T07:00Z",
    "prio": 12
@@ -2600,7 +2600,7 @@
    "over": "Over 2.5 59%",
    "btts": "BTTS OUI 56%",
    "analyse": "2026-12-28 | Buts attendus Maritimo 1.0 - Braga 2.1 | 1/N/2 : 18/21/61% | base sur 9 et 11 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (1 confrontation) : Maritimo 0V · 0N · Braga 1V (scores : 0-5) - trop peu pour influer  ||  Maritimo : 18e/18 (2 pts en 9 m.) | repos 8 j | prochains : Estoril (Liga Portugal, 7 j)  ||  Braga : 4e/18 (17 pts en 11 m.) | repos 6 j",
+   "contexte": "Face-à-face (1 confrontation) : Maritimo 0V · 0N · Braga 1V (scores : 0-5) - trop peu pour influer  ||  Maritimo : 18e/18 (2 pts en 9 m.) | repos 8 j | prochains : Estoril (Liga Portugal, 7 j), Alverca (Liga Portugal, 13 j)  ||  Braga : 4e/18 (17 pts en 11 m.) | repos 6 j | prochains : FC Porto (Liga Portugal, 13 j)",
    "day": "2026-12-28",
    "kickoff": "2026-12-28T18:00Z",
    "prio": 9
@@ -2618,7 +2618,7 @@
    "over": "Under 2.5 72%",
    "btts": "BTTS NON 59%",
    "analyse": "2026-12-28 | Buts attendus Gil Vicente 1.0 - Arouca 1.0 | 1/N/2 : 25/40/35% | base sur 11 et 10 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (8 confrontations) : Gil Vicente 0V · 5N · Arouca 3V (scores : 1-1 x3, 2-2 x2, 0-1)  ||  Gil Vicente : 5e/18 (17 pts en 11 m.) | repos 9 j  ||  Arouca : 10e/18 (13 pts en 10 m.) | repos 9 j",
+   "contexte": "Face-à-face (8 confrontations) : Gil Vicente 0V · 5N · Arouca 3V (scores : 1-1 x3, 2-2 x2, 0-1)  ||  Gil Vicente : 5e/18 (17 pts en 11 m.) | repos 9 j | prochains : C.D. Nacional (Liga Portugal, 13 j)  ||  Arouca : 10e/18 (13 pts en 10 m.) | repos 9 j | prochains : Benfica (Liga Portugal, 13 j)",
    "day": "2026-12-28",
    "kickoff": "2026-12-28T18:45Z",
    "prio": 9
@@ -2636,7 +2636,7 @@
    "over": "Over 2.5 61%",
    "btts": "BTTS OUI 51%",
    "analyse": "2026-12-28 | Buts attendus FC Porto 2.2 - C.D. Nacional 0.9 | 1/N/2 : 69/15/15% | base sur 9 et 9 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (4 confrontations) : FC Porto 3V · 0N · C.D. Nacional 1V (scores : 1-0 x2, 0-2, 3-0)  ||  FC Porto : 2e/18 (25 pts en 9 m.) | repos 7 j  ||  C.D. Nacional : 11e/18 (13 pts en 9 m.) | repos 8 j",
+   "contexte": "Face-à-face (4 confrontations) : FC Porto 3V · 0N · C.D. Nacional 1V (scores : 1-0 x2, 0-2, 3-0)  ||  FC Porto : 2e/18 (25 pts en 9 m.) | repos 7 j | prochains : Braga (Liga Portugal, 13 j)  ||  C.D. Nacional : 11e/18 (13 pts en 9 m.) | repos 8 j | prochains : Gil Vicente (Liga Portugal, 13 j)",
    "day": "2026-12-28",
    "kickoff": "2026-12-28T20:45Z",
    "prio": 9
@@ -2690,7 +2690,7 @@
    "over": "Over 2.5 56%",
    "btts": "BTTS OUI 55%",
    "analyse": "2026-12-28 | Buts attendus Tijuana 1.9 - Puebla 1.1 | 1/N/2 : 56/23/21% | base sur 10 et 10 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Tijuana : repos 38 j | prochains : Guadalajara (Liga MX, 12 j)  ||  Puebla : repos 38 j",
+   "contexte": "Tijuana : repos 38 j | prochains : Guadalajara (Liga MX, 12 j)  ||  Puebla : repos 38 j | prochains : Toluca (Liga MX, 13 j)",
    "day": "2026-12-28",
    "kickoff": "2026-12-28T20:00Z",
    "prio": 13
@@ -2708,7 +2708,7 @@
    "over": "Under 2.5 64%",
    "btts": "BTTS NON 57%",
    "analyse": "2026-12-29 | Buts attendus Hull City 1.1 - Leeds United 1.0 | 1/N/2 : 39/30/32% | base sur 13 et 14 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Hull City : 11e/20 (17 pts en 13 m.) | repos 3 j | prochains : Sunderland (Premier League, 4 j), Nottingham Forest (Premier League, 7 j)  ||  Leeds United : 6e/20 (22 pts en 14 m.) | repos 3 j | prochains : Everton (Premier League, 3 j), Manchester City (Premier League, 8 j), Crystal Palace (FA Cup, 11 j)",
+   "contexte": "Hull City : 11e/20 (17 pts en 13 m.) | repos 3 j | prochains : Sunderland (Premier League, 4 j), Nottingham Forest (Premier League, 7 j), Brentford (FA Cup, 12 j)  ||  Leeds United : 6e/20 (22 pts en 14 m.) | repos 3 j | prochains : Everton (Premier League, 3 j), Manchester City (Premier League, 8 j), Crystal Palace (FA Cup, 11 j)",
    "day": "2026-12-29",
    "kickoff": "2026-12-29T19:30Z",
    "prio": 3
@@ -2726,7 +2726,7 @@
    "over": "Under 2.5 69%",
    "btts": "BTTS NON 64%",
    "analyse": "2026-12-29 | Buts attendus Tottenham Hotspur 0.7 - Brighton & Hove Albion 1.2 | 1/N/2 : 26/28/45% | base sur 13 et 14 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (8 confrontations) : Tottenham Hotspur 3V · 2N · Brighton & Hove Albion 3V (scores : 2-1 x2, 2-2 x2, 1-0)  ||  Tottenham Hotspur : 7e/20 (21 pts en 13 m.) | repos 3 j | prochains : Manchester City (Premier League, 5 j), Fulham (Premier League, 8 j)  ||  Brighton & Hove Albion : 1e/20 (29 pts en 14 m.) | repos 3 j | prochains : Manchester United (Premier League, 4 j), AFC Bournemouth (Premier League, 7 j), Fulham (FA Cup, 11 j)",
+   "contexte": "Face-à-face (8 confrontations) : Tottenham Hotspur 3V · 2N · Brighton & Hove Albion 3V (scores : 2-1 x2, 2-2 x2, 1-0)  ||  Tottenham Hotspur : 7e/20 (21 pts en 13 m.) | repos 3 j | prochains : Manchester City (Premier League, 5 j), Fulham (Premier League, 8 j), Mansfield Town (FA Cup, 12 j)  ||  Brighton & Hove Albion : 1e/20 (29 pts en 14 m.) | repos 3 j | prochains : Manchester United (Premier League, 4 j), AFC Bournemouth (Premier League, 7 j), Fulham (FA Cup, 11 j)",
    "day": "2026-12-29",
    "kickoff": "2026-12-29T19:30Z",
    "prio": 3
@@ -2780,7 +2780,7 @@
    "over": "Over 2.5 56%",
    "btts": "BTTS OUI 59%",
    "analyse": "2026-12-29 | Buts attendus Casa Pia 1.3 - FC Famalicao 1.6 | 1/N/2 : 30/25/46% | base sur 9 et 10 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (8 confrontations) : Casa Pia 2V · 2N · FC Famalicao 4V (scores : 0-2 x2, 1-1 x2, 1-0)  ||  Casa Pia : 14e/18 (10 pts en 9 m.) | repos 10 j  ||  FC Famalicao : 7e/18 (14 pts en 10 m.) | repos 8 j",
+   "contexte": "Face-à-face (8 confrontations) : Casa Pia 2V · 2N · FC Famalicao 4V (scores : 0-2 x2, 1-1 x2, 1-0)  ||  Casa Pia : 14e/18 (10 pts en 9 m.) | repos 10 j | prochains : Académico de Viseu (Liga Portugal, 12 j)  ||  FC Famalicao : 7e/18 (14 pts en 10 m.) | repos 8 j",
    "day": "2026-12-29",
    "kickoff": "2026-12-29T18:45Z",
    "prio": 9
@@ -2798,7 +2798,7 @@
    "over": "Under 2.5 62%",
    "btts": "BTTS NON 60%",
    "analyse": "2026-12-29 | Buts attendus Bristol City 0.7 - Stoke City 1.5 | 1/N/2 : 23/25/52% | base sur 17 et 16 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (8 confrontations) : Bristol City 3V · 2N · Stoke City 3V (scores : 2-0 x2, 2-1, 2-3)  ||  Bristol City : 24e/24 (10 pts en 17 m.) | repos 3 j | prochains : West Ham United (Championship, 3 j), Aston Villa (FA Cup, 11 j)  ||  Stoke City : 3e/24 (32 pts en 16 m.) | enjeu fort (proche d'une zone cle) | repos 3 j | prochains : West Bromwich Albion (Championship, 3 j)",
+   "contexte": "Face-à-face (8 confrontations) : Bristol City 3V · 2N · Stoke City 3V (scores : 2-0 x2, 2-1, 2-3)  ||  Bristol City : 24e/24 (10 pts en 17 m.) | repos 3 j | prochains : West Ham United (Championship, 3 j), Aston Villa (FA Cup, 11 j)  ||  Stoke City : 3e/24 (32 pts en 16 m.) | enjeu fort (proche d'une zone cle) | repos 3 j | prochains : West Bromwich Albion (Championship, 3 j), West Bromwich Albion (FA Cup, 12 j)",
    "day": "2026-12-29",
    "kickoff": "2026-12-29T19:45Z",
    "prio": 9
@@ -2834,7 +2834,7 @@
    "over": "Under 2.5 55%",
    "btts": "BTTS NON 52%",
    "analyse": "2026-12-29 | Buts attendus Derby County 1.0 - Sheffield United 1.5 | 1/N/2 : 25/25/50% | base sur 16 et 17 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (5 confrontations) : Derby County 1V · 1N · Sheffield United 3V (scores : 0-1 x2, 3-1, 1-2)  ||  Derby County : 19e/24 (16 pts en 16 m.) | enjeu fort (proche d'une zone cle) | repos 3 j | prochains : Blackburn Rovers (Championship, 3 j)  ||  Sheffield United : 7e/24 (26 pts en 17 m.) | enjeu fort (proche d'une zone cle) | repos 3 j | prochains : Burnley (Championship, 3 j), Lincoln City (FA Cup, 11 j)",
+   "contexte": "Face-à-face (5 confrontations) : Derby County 1V · 1N · Sheffield United 3V (scores : 0-1 x2, 3-1, 1-2)  ||  Derby County : 19e/24 (16 pts en 16 m.) | enjeu fort (proche d'une zone cle) | repos 3 j | prochains : Blackburn Rovers (Championship, 3 j), Norwich City (FA Cup, 12 j)  ||  Sheffield United : 7e/24 (26 pts en 17 m.) | enjeu fort (proche d'une zone cle) | repos 3 j | prochains : Burnley (Championship, 3 j), Lincoln City (FA Cup, 11 j)",
    "day": "2026-12-29",
    "kickoff": "2026-12-29T19:45Z",
    "prio": 9
@@ -2888,7 +2888,7 @@
    "over": "Over 2.5 61%",
    "btts": "BTTS OUI 56%",
    "analyse": "2026-12-29 | Buts attendus Norwich City 2.0 - Charlton Athletic 1.0 | 1/N/2 : 66/18/16% | base sur 16 et 16 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (3 confrontations) : Norwich City 3V · 0N · Charlton Athletic 0V (scores : 1-0 x2, 3-1)  ||  Norwich City : 10e/24 (24 pts en 16 m.) | repos 3 j | prochains : Lincoln City (Championship, 3 j)  ||  Charlton Athletic : 18e/24 (16 pts en 16 m.) | enjeu fort (proche d'une zone cle) | repos 3 j | prochains : Swansea City (Championship, 3 j), Rotherham United (FA Cup, 11 j)",
+   "contexte": "Face-à-face (3 confrontations) : Norwich City 3V · 0N · Charlton Athletic 0V (scores : 1-0 x2, 3-1)  ||  Norwich City : 10e/24 (24 pts en 16 m.) | repos 3 j | prochains : Lincoln City (Championship, 3 j), Derby County (FA Cup, 12 j)  ||  Charlton Athletic : 18e/24 (16 pts en 16 m.) | enjeu fort (proche d'une zone cle) | repos 3 j | prochains : Swansea City (Championship, 3 j), Rotherham United (FA Cup, 11 j)",
    "day": "2026-12-29",
    "kickoff": "2026-12-29T19:45Z",
    "prio": 9
