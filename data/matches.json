@@ -1,7 +1,7 @@
 {
- "date": "2026-12-27 18:14 UTC",
+ "date": "2026-12-27 18:23 UTC",
  "version": "V17",
- "ts": "2026-12-27T18:14:58.115227+00:00",
+ "ts": "2026-12-27T18:23:24.311715+00:00",
  "stats": {
   "n": 468,
   "n_avant": 468,
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:700~e:401878737\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 9 s"
+  "Durée du run : 5 s"
  ],
  "tickets": [
   {
@@ -2227,7 +2227,7 @@
    "kickoff": "2026-12-27T16:30Z",
    "prio": 3,
    "live_score": "2-0",
-   "minute": "87'"
+   "minute": "90'+5'"
   },
   {
    "league": "Pro League",
@@ -2247,7 +2247,27 @@
    "kickoff": "2026-12-27T17:30Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "42'"
+   "minute": "HT"
+  },
+  {
+   "league": "Pro League",
+   "home": "KV Mechelen",
+   "away": "Zulte-Waregem",
+   "status": "live",
+   "conf": 74,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "2-1 (8%) · 1-2 (6%)",
+   "double_chance": "12 74%",
+   "corner": "N/D",
+   "over": "Over 2.5 66%",
+   "btts": "BTTS OUI 68%",
+   "analyse": "2026-12-27 | Buts attendus KV Mechelen 2.0 - Zulte-Waregem 1.4 | 1/N/2 : 47/26/27% | base sur 9 et 10 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (4 confrontations) : KV Mechelen 1V · 2N · Zulte-Waregem 1V (scores : 2-2, 0-2, 1-1)  ||  KV Mechelen : 13e/18 (11 pts en 9 m.) | repos 8 j  ||  Zulte-Waregem : 17e/18 (8 pts en 10 m.) | repos 8 j",
+   "day": "2026-12-27",
+   "kickoff": "2026-12-27T18:15Z",
+   "prio": 9,
+   "live_score": "0-0",
+   "minute": "7'"
   },
   {
    "league": "Premier League",
@@ -2266,24 +2286,6 @@
    "day": "2026-12-27",
    "kickoff": "2026-12-27T19:00Z",
    "prio": 3
-  },
-  {
-   "league": "Pro League",
-   "home": "KV Mechelen",
-   "away": "Zulte-Waregem",
-   "status": "today",
-   "conf": 74,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "2-1 (8%) · 1-2 (6%)",
-   "double_chance": "12 74%",
-   "corner": "N/D",
-   "over": "Over 2.5 66%",
-   "btts": "BTTS OUI 68%",
-   "analyse": "2026-12-27 | Buts attendus KV Mechelen 2.0 - Zulte-Waregem 1.4 | 1/N/2 : 47/26/27% | base sur 9 et 10 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (4 confrontations) : KV Mechelen 1V · 2N · Zulte-Waregem 1V (scores : 2-2, 0-2, 1-1)  ||  KV Mechelen : 13e/18 (11 pts en 9 m.) | repos 8 j  ||  Zulte-Waregem : 17e/18 (8 pts en 10 m.) | repos 8 j",
-   "day": "2026-12-27",
-   "kickoff": "2026-12-27T18:15Z",
-   "prio": 9
   },
   {
    "league": "Serie B",
@@ -2965,6 +2967,24 @@
    "btts": "BTTS OUI 55%",
    "analyse": "2026-12-29 | Buts attendus Newport County 2.2 - Shrewsbury Town 1.0 | 1/N/2 : 66/19/15% | base sur 15 et 15 matchs joues | modele Poisson, aucun aleatoire",
    "contexte": "Face-à-face (2 confrontations) : Newport County 1V · 0N · Shrewsbury Town 1V (scores : 0-1, 1-0) - trop peu pour influer  ||  Newport County : 7e/24 (23 pts en 15 m.) | repos 3 j | prochains : Barnet (League Two, 3 j), Swansea City (FA Cup, 11 j)  ||  Shrewsbury Town : 16e/24 (18 pts en 15 m.) | repos 3 j | prochains : Accrington Stanley (League Two, 3 j), Birmingham City (FA Cup, 11 j)",
+   "day": "2026-12-29",
+   "kickoff": "2026-12-29T19:45Z",
+   "prio": 9
+  },
+  {
+   "league": "League Two",
+   "home": "Northampton Town",
+   "away": "Cheltenham Town",
+   "status": "today",
+   "conf": 76,
+   "victoire": "Serré : Nul ou Northampton Town",
+   "score_exact": "1-0 (13%) · 0-0 (9%)",
+   "double_chance": "1X 76%",
+   "corner": "N/D",
+   "over": "Under 2.5 57%",
+   "btts": "BTTS NON 53%",
+   "analyse": "2026-12-29 | Buts attendus Northampton Town 1.5 - Cheltenham Town 0.9 | 1/N/2 : 49/27/24% | base sur 15 et 15 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Northampton Town : 20e/24 (14 pts en 15 m.) | enjeu fort (proche d'une zone cle) | repos 3 j | prochains : Bristol Rovers (League Two, 4 j)  ||  Cheltenham Town : 18e/24 (17 pts en 15 m.) | repos 3 j | prochains : Walsall (League Two, 3 j), Gillingham (League Two, 11 j)",
    "day": "2026-12-29",
    "kickoff": "2026-12-29T19:45Z",
    "prio": 9
