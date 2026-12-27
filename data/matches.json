@@ -1,31 +1,31 @@
 {
- "date": "2026-12-27 20:46 UTC",
+ "date": "2026-12-27 20:55 UTC",
  "version": "V17",
- "ts": "2026-12-27T20:46:45.651880+00:00",
+ "ts": "2026-12-27T20:55:06.774412+00:00",
  "stats": {
-  "n": 472,
-  "n_avant": 472,
+  "n": 473,
+  "n_avant": 473,
   "dc": 78,
   "over": 60,
   "btts": 55,
   "score": 16,
   "1x2": 58,
-  "n_fav": 219,
+  "n_fav": 220,
   "serre": 72,
   "n_serre": 253,
   "base_dom": 42,
   "n_euro": 3,
   "dc_euro": 33,
-  "n_ctx": 304,
-  "brier_ctx": 0.6,
-  "brier_base": 0.607,
-  "n_h2h": 258,
-  "brier_h2h": 0.595,
-  "brier_noh2h": 0.603
+  "n_ctx": 305,
+  "brier_ctx": 0.602,
+  "brier_base": 0.609,
+  "n_h2h": 259,
+  "brier_h2h": 0.597,
+  "brier_noh2h": 0.605
  },
  "diag": [
   "Compétitions suivies : 92 dont 16 découvertes automatiquement",
-  "Matchs trouvés aujourd'hui par compétition : eng.1 1",
+  "Matchs trouvés aujourd'hui par compétition : aucun",
   "Matchs ignorés car illisibles : 0",
   "Matchs sans données masqués (remplacés par d'autres) : 30",
   "Matchs africains affichés (à venir / live) : 0",
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:700~e:401878737\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 5 s"
+  "Durée du run : 4 s"
  ],
  "tickets": [
   {
@@ -313,8 +313,8 @@
        "pick": "Over 1.5 buts",
        "code": "O15",
        "p": 87,
-       "ok": null,
-       "score": null
+       "ok": true,
+       "score": "1-1"
       }
      ],
      "combined": 60.4,
@@ -2111,26 +2111,6 @@
  ],
  "matches": [
   {
-   "league": "Premier League",
-   "home": "Crystal Palace",
-   "away": "Arsenal",
-   "status": "live",
-   "conf": 65,
-   "victoire": "Victoire Arsenal",
-   "score_exact": "1-2 (11%) · 1-3 (8%)",
-   "double_chance": "X2 83%",
-   "corner": "N/D",
-   "over": "Over 2.5 67%",
-   "btts": "BTTS OUI 63%",
-   "analyse": "2026-12-27 | Buts attendus Crystal Palace 1.3 - Arsenal 2.1 | 1/N/2 : 17/19/65% | base sur 12 et 12 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (8 confrontations) : Crystal Palace 0V · 1N · Arsenal 7V (scores : 0-1 x2, 0-2, 1-4)  ||  Crystal Palace : 19e/20 (9 pts en 12 m.) | repos 7 j | prochains : AFC Bournemouth (Premier League, 3 j), Brentford (Premier League, 6 j), Chelsea (Premier League, 10 j)  ||  Arsenal : 3e/20 (25 pts en 12 m.) | repos 7 j | prochains : Fulham (Premier League, 3 j), Ipswich Town (Premier League, 6 j), Brentford (Premier League, 9 j)",
-   "day": "2026-12-27",
-   "kickoff": "2026-12-27T19:00Z",
-   "prio": 3,
-   "live_score": "1-1",
-   "minute": "89'"
-  },
-  {
    "league": "Liga Portugal",
    "home": "Maritimo",
    "away": "Braga",
@@ -2849,6 +2829,26 @@
    "day": "2026-12-29",
    "kickoff": "2026-12-29T19:45Z",
    "prio": 9
+  },
+  {
+   "league": "Premier League",
+   "home": "Crystal Palace",
+   "away": "Arsenal",
+   "status": "finished",
+   "conf": 65,
+   "victoire": "Victoire Arsenal",
+   "score_exact": "1-2 (11%) · 1-3 (8%)",
+   "double_chance": "X2 83%",
+   "corner": "N/D",
+   "over": "Over 2.5 67%",
+   "btts": "BTTS OUI 63%",
+   "analyse": "Resultat 1-1 | 1X2 RATE | DC OK | O/U RATE | BTTS OK | Score RATE | pronostic fige avant match",
+   "contexte": "Face-à-face (8 confrontations) : Crystal Palace 0V · 1N · Arsenal 7V (scores : 0-1 x2, 0-2, 1-4)  ||  Crystal Palace : 19e/20 (9 pts en 12 m.) | repos 7 j | prochains : AFC Bournemouth (Premier League, 3 j), Brentford (Premier League, 6 j), Chelsea (Premier League, 10 j)  ||  Arsenal : 3e/20 (25 pts en 12 m.) | repos 7 j | prochains : Fulham (Premier League, 3 j), Ipswich Town (Premier League, 6 j), Brentford (Premier League, 9 j)",
+   "day": "2026-12-27",
+   "kickoff": "2026-12-27T19:00Z",
+   "prio": 3,
+   "live_score": "1-1",
+   "minute": "FT"
   },
   {
    "league": "Serie B",
@@ -3628,26 +3628,6 @@
    "kickoff": "2026-12-26T15:00Z",
    "prio": 9,
    "live_score": "1-1",
-   "minute": "FT"
-  },
-  {
-   "league": "Championship",
-   "home": "Stoke City",
-   "away": "Wrexham",
-   "status": "finished",
-   "conf": 72,
-   "victoire": "Serré : Nul ou Stoke City",
-   "score_exact": "1-0 (15%) · 0-0 (13%)",
-   "double_chance": "1X 72%",
-   "corner": "N/D",
-   "over": "Under 2.5 67%",
-   "btts": "BTTS NON 60%",
-   "analyse": "Resultat 1-2 | 1X2 RATE | DC RATE | O/U RATE | BTTS RATE | Score RATE | pronostic fige avant match",
-   "contexte": "Face-à-face (2 confrontations) : Stoke City 1V · 0N · Wrexham 1V (scores : 1-0, 0-2) - trop peu pour influer  ||  Stoke City : 2e/24 (35 pts en 16 m.) | repos 7 j | prochains : Bristol City (Championship, 3 j), West Bromwich Albion (Championship, 6 j)  ||  Wrexham : 9e/24 (25 pts en 15 m.) | repos 7 j | prochains : Blackburn Rovers (Championship, 3 j), Bolton Wanderers (Championship, 6 j), Watford (FA Cup, 14 j)",
-   "day": "2026-12-26",
-   "kickoff": "2026-12-26T15:00Z",
-   "prio": 9,
-   "live_score": "1-2",
    "minute": "FT"
   }
  ]
