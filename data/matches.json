@@ -1,7 +1,7 @@
 {
- "date": "2026-12-27 15:01 UTC",
+ "date": "2026-12-27 15:10 UTC",
  "version": "V17",
- "ts": "2026-12-27T15:01:55.368972+00:00",
+ "ts": "2026-12-27T15:10:23.236048+00:00",
  "stats": {
   "n": 457,
   "n_avant": 457,
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:700~e:401878737\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 5 s"
+  "Durée du run : 3 s"
  ],
  "tickets": [
   {
@@ -2227,7 +2227,7 @@
    "kickoff": "2026-12-27T14:00Z",
    "prio": 3,
    "live_score": "0-1",
-   "minute": "HT"
+   "minute": "53'"
   },
   {
    "league": "Serie B",
@@ -2247,7 +2247,7 @@
    "kickoff": "2026-12-27T14:00Z",
    "prio": 9,
    "live_score": "1-1",
-   "minute": "HT"
+   "minute": "51'"
   },
   {
    "league": "Serie B",
@@ -2267,7 +2267,7 @@
    "kickoff": "2026-12-27T14:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "HT"
+   "minute": "48'"
   },
   {
    "league": "Serie B",
@@ -2287,7 +2287,7 @@
    "kickoff": "2026-12-27T14:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "HT"
+   "minute": "52'"
   },
   {
    "league": "Serie B",
@@ -2327,7 +2327,7 @@
    "kickoff": "2026-12-27T14:00Z",
    "prio": 9,
    "live_score": "0-2",
-   "minute": "HT"
+   "minute": "53'"
   },
   {
    "league": "Serie B",
@@ -2346,8 +2346,28 @@
    "day": "2026-12-27",
    "kickoff": "2026-12-27T14:00Z",
    "prio": 9,
-   "live_score": "1-0",
-   "minute": "47'"
+   "live_score": "2-0",
+   "minute": "55'"
+  },
+  {
+   "league": "Pro League",
+   "home": "Racing Genk",
+   "away": "Lommel SK",
+   "status": "live",
+   "conf": 51,
+   "victoire": "Victoire Racing Genk",
+   "score_exact": "2-1 (10%) · 3-1 (6%)",
+   "double_chance": "12 76%",
+   "corner": "N/D",
+   "over": "Over 2.5 55%",
+   "btts": "BTTS OUI 57%",
+   "analyse": "2026-12-27 | Buts attendus Racing Genk 1.7 - Lommel SK 1.2 | 1/N/2 : 51/24/25% | base sur 10 et 9 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Racing Genk : 8e/18 (14 pts en 10 m.) | repos 8 j  ||  Lommel SK : 10e/18 (11 pts en 9 m.) | repos 8 j",
+   "day": "2026-12-27",
+   "kickoff": "2026-12-27T15:00Z",
+   "prio": 9,
+   "live_score": "0-0",
+   "minute": "7'"
   },
   {
    "league": "Premier League",
@@ -2384,24 +2404,6 @@
    "day": "2026-12-27",
    "kickoff": "2026-12-27T19:00Z",
    "prio": 3
-  },
-  {
-   "league": "Pro League",
-   "home": "Racing Genk",
-   "away": "Lommel SK",
-   "status": "today",
-   "conf": 51,
-   "victoire": "Victoire Racing Genk",
-   "score_exact": "2-1 (10%) · 3-1 (6%)",
-   "double_chance": "12 76%",
-   "corner": "N/D",
-   "over": "Over 2.5 55%",
-   "btts": "BTTS OUI 57%",
-   "analyse": "2026-12-27 | Buts attendus Racing Genk 1.7 - Lommel SK 1.2 | 1/N/2 : 51/24/25% | base sur 10 et 9 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Racing Genk : 8e/18 (14 pts en 10 m.) | repos 8 j  ||  Lommel SK : 10e/18 (11 pts en 9 m.) | repos 8 j",
-   "day": "2026-12-27",
-   "kickoff": "2026-12-27T15:00Z",
-   "prio": 9
   },
   {
    "league": "Liga Portugal",
@@ -3065,6 +3067,24 @@
    "btts": "BTTS NON 61%",
    "analyse": "2026-12-29 | Buts attendus Wycombe Wanderers 1.2 - Stevenage 0.9 | 1/N/2 : 44/23/33% | base sur 14 et 13 matchs joues | modele Poisson, aucun aleatoire",
    "contexte": "Face-à-face (6 confrontations) : Wycombe Wanderers 3V · 0N · Stevenage 3V (scores : 0-1 x3, 3-0, 1-0)  ||  Wycombe Wanderers : 15e/24 (18 pts en 14 m.) | repos 3 j | prochains : Leicester City (League One, 3 j), Doncaster Rovers (League One, 11 j)  ||  Stevenage : 20e/24 (13 pts en 13 m.) | repos 3 j | prochains : Bromley (League One, 3 j), Cambridge United (League One, 11 j)",
+   "day": "2026-12-29",
+   "kickoff": "2026-12-29T19:45Z",
+   "prio": 9
+  },
+  {
+   "league": "League Two",
+   "home": "Accrington Stanley",
+   "away": "Rotherham United",
+   "status": "today",
+   "conf": 65,
+   "victoire": "Victoire Accrington Stanley",
+   "score_exact": "2-1 (10%) · 3-1 (7%)",
+   "double_chance": "1X 85%",
+   "corner": "N/D",
+   "over": "Over 2.5 57%",
+   "btts": "BTTS OUI 51%",
+   "analyse": "2026-12-29 | Buts attendus Accrington Stanley 2.1 - Rotherham United 0.9 | 1/N/2 : 65/20/15% | base sur 15 et 14 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Accrington Stanley : 11e/24 (22 pts en 15 m.) | repos 3 j | prochains : Shrewsbury Town (League Two, 3 j)  ||  Rotherham United : 23e/24 (10 pts en 14 m.) | repos 3 j | prochains : Colchester United (League Two, 3 j), Charlton Athletic (FA Cup, 11 j)",
    "day": "2026-12-29",
    "kickoff": "2026-12-29T19:45Z",
    "prio": 9
