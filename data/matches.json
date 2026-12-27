@@ -1,10 +1,10 @@
 {
- "date": "2026-12-27 17:16 UTC",
+ "date": "2026-12-27 17:24 UTC",
  "version": "V17",
- "ts": "2026-12-27T17:16:15.085579+00:00",
+ "ts": "2026-12-27T17:24:37.056928+00:00",
  "stats": {
-  "n": 465,
-  "n_avant": 465,
+  "n": 466,
+  "n_avant": 466,
   "dc": 77,
   "over": 60,
   "btts": 55,
@@ -12,20 +12,20 @@
   "1x2": 58,
   "n_fav": 217,
   "serre": 72,
-  "n_serre": 248,
+  "n_serre": 249,
   "base_dom": 42,
   "n_euro": 3,
   "dc_euro": 33,
-  "n_ctx": 300,
+  "n_ctx": 301,
   "brier_ctx": 0.602,
-  "brier_base": 0.61,
-  "n_h2h": 254,
+  "brier_base": 0.609,
+  "n_h2h": 255,
   "brier_h2h": 0.597,
-  "brier_noh2h": 0.606
+  "brier_noh2h": 0.605
  },
  "diag": [
   "Compétitions suivies : 92 dont 16 découvertes automatiquement",
-  "Matchs trouvés aujourd'hui par compétition : eng.1 2, ita.2 2, bel.1 2, por.1 1, afc.champions 1",
+  "Matchs trouvés aujourd'hui par compétition : eng.1 2, ita.2 2, bel.1 2, afc.champions 1",
   "Matchs ignorés car illisibles : 0",
   "Matchs sans données masqués (remplacés par d'autres) : 30",
   "Matchs africains affichés (à venir / live) : 0",
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:700~e:401878737\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 4 s"
+  "Durée du run : 3 s"
  ],
  "tickets": [
   {
@@ -133,8 +133,8 @@
        "pick": "Over 1.5 buts",
        "code": "O15",
        "p": 70,
-       "ok": null,
-       "score": null
+       "ok": true,
+       "score": "4-0"
       },
       {
        "id": "401899471",
@@ -2227,7 +2227,7 @@
    "kickoff": "2026-12-27T16:30Z",
    "prio": 3,
    "live_score": "0-0",
-   "minute": "45'+1'"
+   "minute": "HT"
   },
   {
    "league": "Serie B",
@@ -2246,28 +2246,8 @@
    "day": "2026-12-27",
    "kickoff": "2026-12-27T16:15Z",
    "prio": 9,
-   "live_score": "1-0",
-   "minute": "HT"
-  },
-  {
-   "league": "Liga Portugal",
-   "home": "Santa Clara",
-   "away": "Estrela",
-   "status": "live",
-   "conf": 76,
-   "victoire": "Serré : Nul ou Santa Clara",
-   "score_exact": "1-0 (12%) · 0-0 (10%)",
-   "double_chance": "1X 76%",
-   "corner": "N/D",
-   "over": "Under 2.5 56%",
-   "btts": "BTTS NON 51%",
-   "analyse": "2026-12-27 | Buts attendus Santa Clara 1.5 - Estrela 1.0 | 1/N/2 : 46/30/24% | base sur 10 et 10 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (4 confrontations) : Santa Clara 1V · 2N · Estrela 1V (scores : 0-0 x2, 1-0, 0-1)  ||  Santa Clara : 6e/18 (15 pts en 10 m.) | repos 7 j | prochains : Sporting CP (Liga Portugal, 6 j)  ||  Estrela : 16e/18 (6 pts en 10 m.) | repos 7 j",
-   "day": "2026-12-27",
-   "kickoff": "2026-12-27T15:30Z",
-   "prio": 9,
-   "live_score": "4-0",
-   "minute": "86'"
+   "live_score": "2-0",
+   "minute": "51'"
   },
   {
    "league": "AFC Champions League",
@@ -2287,7 +2267,7 @@
    "kickoff": "2026-12-27T16:00Z",
    "prio": 12,
    "live_score": "0-1",
-   "minute": "54'"
+   "minute": "62'"
   },
   {
    "league": "Premier League",
@@ -2374,7 +2354,7 @@
    "over": "Over 2.5 59%",
    "btts": "BTTS OUI 56%",
    "analyse": "2026-12-28 | Buts attendus Maritimo 1.0 - Braga 2.1 | 1/N/2 : 18/21/61% | base sur 9 et 11 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (1 confrontation) : Maritimo 0V · 0N · Braga 1V (scores : 0-5) - trop peu pour influer  ||  Maritimo : 18e/18 (2 pts en 9 m.) | repos 8 j | prochains : Estoril (Liga Portugal, 7 j), Alverca (Liga Portugal, 13 j)  ||  Braga : 4e/18 (17 pts en 11 m.) | repos 6 j | prochains : FC Porto (Liga Portugal, 13 j)",
+   "contexte": "Face-à-face (1 confrontation) : Maritimo 0V · 0N · Braga 1V (scores : 0-5) - trop peu pour influer  ||  Maritimo : 18e/18 (2 pts en 9 m.) | repos 8 j | prochains : Estoril (Liga Portugal, 7 j), Alverca (Liga Portugal, 13 j)  ||  Braga : 5e/18 (17 pts en 11 m.) | repos 6 j | prochains : FC Porto (Liga Portugal, 13 j)",
    "day": "2026-12-28",
    "kickoff": "2026-12-28T18:00Z",
    "prio": 9
@@ -2392,7 +2372,7 @@
    "over": "Under 2.5 72%",
    "btts": "BTTS NON 59%",
    "analyse": "2026-12-28 | Buts attendus Gil Vicente 1.0 - Arouca 1.0 | 1/N/2 : 25/40/35% | base sur 11 et 10 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (8 confrontations) : Gil Vicente 0V · 5N · Arouca 3V (scores : 1-1 x3, 2-2 x2, 0-1)  ||  Gil Vicente : 5e/18 (17 pts en 11 m.) | repos 9 j | prochains : C.D. Nacional (Liga Portugal, 13 j)  ||  Arouca : 10e/18 (13 pts en 10 m.) | repos 9 j | prochains : Benfica (Liga Portugal, 13 j)",
+   "contexte": "Face-à-face (8 confrontations) : Gil Vicente 0V · 5N · Arouca 3V (scores : 1-1 x3, 2-2 x2, 0-1)  ||  Gil Vicente : 6e/18 (17 pts en 11 m.) | repos 9 j | prochains : C.D. Nacional (Liga Portugal, 13 j)  ||  Arouca : 10e/18 (13 pts en 10 m.) | repos 9 j | prochains : Benfica (Liga Portugal, 13 j)",
    "day": "2026-12-28",
    "kickoff": "2026-12-28T18:45Z",
    "prio": 9
@@ -3008,6 +2988,26 @@
    "day": "2026-12-29",
    "kickoff": "2026-12-29T19:45Z",
    "prio": 9
+  },
+  {
+   "league": "Liga Portugal",
+   "home": "Santa Clara",
+   "away": "Estrela",
+   "status": "finished",
+   "conf": 76,
+   "victoire": "Serré : Nul ou Santa Clara",
+   "score_exact": "1-0 (12%) · 0-0 (10%)",
+   "double_chance": "1X 76%",
+   "corner": "N/D",
+   "over": "Under 2.5 56%",
+   "btts": "BTTS NON 51%",
+   "analyse": "Resultat 4-0 | 1X2 OK | DC OK | O/U RATE | BTTS OK | Score RATE | pronostic fige avant match",
+   "contexte": "Face-à-face (4 confrontations) : Santa Clara 1V · 2N · Estrela 1V (scores : 0-0 x2, 1-0, 0-1)  ||  Santa Clara : 6e/18 (15 pts en 10 m.) | repos 7 j | prochains : Sporting CP (Liga Portugal, 6 j)  ||  Estrela : 16e/18 (6 pts en 10 m.) | repos 7 j",
+   "day": "2026-12-27",
+   "kickoff": "2026-12-27T15:30Z",
+   "prio": 9,
+   "live_score": "4-0",
+   "minute": "FT"
   },
   {
    "league": "Pro League",
@@ -3787,26 +3787,6 @@
    "kickoff": "2026-12-26T15:00Z",
    "prio": 9,
    "live_score": "1-1",
-   "minute": "FT"
-  },
-  {
-   "league": "League One",
-   "home": "Leicester City",
-   "away": "AFC Wimbledon",
-   "status": "finished",
-   "conf": 64,
-   "victoire": "Victoire Leicester City",
-   "score_exact": "2-1 (10%) · 3-1 (7%)",
-   "double_chance": "1X 85%",
-   "corner": "N/D",
-   "over": "Over 2.5 55%",
-   "btts": "BTTS OUI 50%",
-   "analyse": "Resultat 4-1 | 1X2 OK | DC OK | O/U OK | BTTS OK | Score RATE | pronostic fige avant match",
-   "contexte": "Leicester City : 8e/24 (24 pts en 14 m.) | repos 7 j | prochains : Leyton Orient (League One, 3 j), Wycombe Wanderers (League One, 6 j), Wigan Athletic (FA Cup, 13 j)  ||  AFC Wimbledon : 20e/24 (13 pts en 14 m.) | repos 7 j | prochains : Luton Town (League One, 3 j), Peterborough United (League One, 6 j), Oxford United (League One, 14 j)",
-   "day": "2026-12-26",
-   "kickoff": "2026-12-26T15:00Z",
-   "prio": 9,
-   "live_score": "4-1",
    "minute": "FT"
   }
  ]
