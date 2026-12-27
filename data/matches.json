@@ -1,10 +1,10 @@
 {
- "date": "2026-12-27 20:04 UTC",
+ "date": "2026-12-27 20:13 UTC",
  "version": "V17",
- "ts": "2026-12-27T20:04:45.295321+00:00",
+ "ts": "2026-12-27T20:13:10.492336+00:00",
  "stats": {
-  "n": 470,
-  "n_avant": 470,
+  "n": 471,
+  "n_avant": 471,
   "dc": 77,
   "over": 60,
   "btts": 55,
@@ -12,20 +12,20 @@
   "1x2": 58,
   "n_fav": 219,
   "serre": 72,
-  "n_serre": 251,
+  "n_serre": 252,
   "base_dom": 42,
   "n_euro": 3,
   "dc_euro": 33,
-  "n_ctx": 303,
-  "brier_ctx": 0.601,
-  "brier_base": 0.608,
-  "n_h2h": 257,
-  "brier_h2h": 0.596,
-  "brier_noh2h": 0.604
+  "n_ctx": 304,
+  "brier_ctx": 0.6,
+  "brier_base": 0.607,
+  "n_h2h": 258,
+  "brier_h2h": 0.595,
+  "brier_noh2h": 0.603
  },
  "diag": [
   "Compétitions suivies : 92 dont 16 découvertes automatiquement",
-  "Matchs trouvés aujourd'hui par compétition : eng.1 1, ita.2 1, bel.1 1",
+  "Matchs trouvés aujourd'hui par compétition : eng.1 1, ita.2 1",
   "Matchs ignorés car illisibles : 0",
   "Matchs sans données masqués (remplacés par d'autres) : 30",
   "Matchs africains affichés (à venir / live) : 0",
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:700~e:401878737\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 5 s"
+  "Durée du run : 3 s"
  ],
  "tickets": [
   {
@@ -2128,7 +2128,7 @@
    "kickoff": "2026-12-27T19:00Z",
    "prio": 3,
    "live_score": "0-0",
-   "minute": "47'"
+   "minute": "56'"
   },
   {
    "league": "Serie B",
@@ -2148,27 +2148,7 @@
    "kickoff": "2026-12-27T18:30Z",
    "prio": 9,
    "live_score": "2-3",
-   "minute": "74'"
-  },
-  {
-   "league": "Pro League",
-   "home": "KV Mechelen",
-   "away": "Zulte-Waregem",
-   "status": "live",
-   "conf": 74,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "2-1 (8%) · 1-2 (6%)",
-   "double_chance": "12 74%",
-   "corner": "N/D",
-   "over": "Over 2.5 66%",
-   "btts": "BTTS OUI 68%",
-   "analyse": "2026-12-27 | Buts attendus KV Mechelen 2.0 - Zulte-Waregem 1.4 | 1/N/2 : 47/26/27% | base sur 9 et 10 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (4 confrontations) : KV Mechelen 1V · 2N · Zulte-Waregem 1V (scores : 2-2, 0-2, 1-1)  ||  KV Mechelen : 13e/18 (11 pts en 9 m.) | repos 8 j  ||  Zulte-Waregem : 17e/18 (8 pts en 10 m.) | repos 8 j",
-   "day": "2026-12-27",
-   "kickoff": "2026-12-27T18:15Z",
-   "prio": 9,
-   "live_score": "2-1",
-   "minute": "90'+2'"
+   "minute": "82'"
   },
   {
    "league": "Liga Portugal",
@@ -2889,6 +2869,26 @@
    "day": "2026-12-29",
    "kickoff": "2026-12-29T19:45Z",
    "prio": 9
+  },
+  {
+   "league": "Pro League",
+   "home": "KV Mechelen",
+   "away": "Zulte-Waregem",
+   "status": "finished",
+   "conf": 74,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "2-1 (8%) · 1-2 (6%)",
+   "double_chance": "12 74%",
+   "corner": "N/D",
+   "over": "Over 2.5 66%",
+   "btts": "BTTS OUI 68%",
+   "analyse": "Resultat 2-1 | 1X2 OK | DC OK | O/U OK | BTTS OK | Score OK | pronostic fige avant match",
+   "contexte": "Face-à-face (4 confrontations) : KV Mechelen 1V · 2N · Zulte-Waregem 1V (scores : 2-2, 0-2, 1-1)  ||  KV Mechelen : 13e/18 (11 pts en 9 m.) | repos 8 j  ||  Zulte-Waregem : 17e/18 (8 pts en 10 m.) | repos 8 j",
+   "day": "2026-12-27",
+   "kickoff": "2026-12-27T18:15Z",
+   "prio": 9,
+   "live_score": "2-1",
+   "minute": "FT"
   },
   {
    "league": "Pro League",
@@ -3668,26 +3668,6 @@
    "kickoff": "2026-12-26T15:00Z",
    "prio": 9,
    "live_score": "1-1",
-   "minute": "FT"
-  },
-  {
-   "league": "Championship",
-   "home": "Wolverhampton Wanderers",
-   "away": "Swansea City",
-   "status": "finished",
-   "conf": 54,
-   "victoire": "Victoire Wolverhampton Wanderers",
-   "score_exact": "1-0 (12%) · 2-0 (10%)",
-   "double_chance": "1X 78%",
-   "corner": "N/D",
-   "over": "Under 2.5 52%",
-   "btts": "BTTS NON 51%",
-   "analyse": "Resultat 2-2 | 1X2 RATE | DC OK | O/U RATE | BTTS RATE | Score RATE | pronostic fige avant match",
-   "contexte": "Wolverhampton Wanderers : 3e/24 (34 pts en 17 m.) | repos 7 j | prochains : Watford (Championship, 3 j), Millwall (Championship, 6 j), Everton (FA Cup, 13 j)  ||  Swansea City : 10e/24 (24 pts en 16 m.) | repos 7 j | prochains : Queens Park Rangers (Championship, 3 j), Charlton Athletic (Championship, 6 j), Newport County (FA Cup, 14 j)",
-   "day": "2026-12-26",
-   "kickoff": "2026-12-26T15:00Z",
-   "prio": 9,
-   "live_score": "2-2",
    "minute": "FT"
   }
  ]
