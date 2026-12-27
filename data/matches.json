@@ -1,7 +1,7 @@
 {
- "date": "2026-12-27 15:27 UTC",
+ "date": "2026-12-27 15:35 UTC",
  "version": "V17",
- "ts": "2026-12-27T15:27:05.247377+00:00",
+ "ts": "2026-12-27T15:35:28.934836+00:00",
  "stats": {
   "n": 457,
   "n_avant": 457,
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:700~e:401878737\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 7 s"
+  "Durée du run : 4 s"
  ],
  "tickets": [
   {
@@ -2227,7 +2227,7 @@
    "kickoff": "2026-12-27T14:00Z",
    "prio": 3,
    "live_score": "0-3",
-   "minute": "70'"
+   "minute": "78'"
   },
   {
    "league": "Serie B",
@@ -2247,7 +2247,7 @@
    "kickoff": "2026-12-27T14:00Z",
    "prio": 9,
    "live_score": "1-1",
-   "minute": "67'"
+   "minute": "75'"
   },
   {
    "league": "Serie B",
@@ -2267,7 +2267,7 @@
    "kickoff": "2026-12-27T14:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "65'"
+   "minute": "74'"
   },
   {
    "league": "Serie B",
@@ -2286,8 +2286,8 @@
    "day": "2026-12-27",
    "kickoff": "2026-12-27T14:00Z",
    "prio": 9,
-   "live_score": "1-0",
-   "minute": "69'"
+   "live_score": "1-1",
+   "minute": "77'"
   },
   {
    "league": "Serie B",
@@ -2307,7 +2307,7 @@
    "kickoff": "2026-12-27T14:00Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "66'"
+   "minute": "75'"
   },
   {
    "league": "Serie B",
@@ -2327,7 +2327,7 @@
    "kickoff": "2026-12-27T14:00Z",
    "prio": 9,
    "live_score": "0-3",
-   "minute": "69'"
+   "minute": "78'"
   },
   {
    "league": "Serie B",
@@ -2347,7 +2347,27 @@
    "kickoff": "2026-12-27T14:00Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "71'"
+   "minute": "80'"
+  },
+  {
+   "league": "Liga Portugal",
+   "home": "Santa Clara",
+   "away": "Estrela",
+   "status": "live",
+   "conf": 76,
+   "victoire": "Serré : Nul ou Santa Clara",
+   "score_exact": "1-0 (12%) · 0-0 (10%)",
+   "double_chance": "1X 76%",
+   "corner": "N/D",
+   "over": "Under 2.5 56%",
+   "btts": "BTTS NON 51%",
+   "analyse": "2026-12-27 | Buts attendus Santa Clara 1.5 - Estrela 1.0 | 1/N/2 : 46/30/24% | base sur 10 et 10 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (4 confrontations) : Santa Clara 1V · 2N · Estrela 1V (scores : 0-0 x2, 1-0, 0-1)  ||  Santa Clara : 6e/18 (15 pts en 10 m.) | repos 7 j | prochains : Sporting CP (Liga Portugal, 6 j)  ||  Estrela : 16e/18 (6 pts en 10 m.) | repos 7 j",
+   "day": "2026-12-27",
+   "kickoff": "2026-12-27T15:30Z",
+   "prio": 9,
+   "live_score": "0-0",
+   "minute": "1'"
   },
   {
    "league": "Pro League",
@@ -2367,7 +2387,7 @@
    "kickoff": "2026-12-27T15:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "24'"
+   "minute": "32'"
   },
   {
    "league": "Premier League",
@@ -2404,24 +2424,6 @@
    "day": "2026-12-27",
    "kickoff": "2026-12-27T19:00Z",
    "prio": 3
-  },
-  {
-   "league": "Liga Portugal",
-   "home": "Santa Clara",
-   "away": "Estrela",
-   "status": "today",
-   "conf": 76,
-   "victoire": "Serré : Nul ou Santa Clara",
-   "score_exact": "1-0 (12%) · 0-0 (10%)",
-   "double_chance": "1X 76%",
-   "corner": "N/D",
-   "over": "Under 2.5 56%",
-   "btts": "BTTS NON 51%",
-   "analyse": "2026-12-27 | Buts attendus Santa Clara 1.5 - Estrela 1.0 | 1/N/2 : 46/30/24% | base sur 10 et 10 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (4 confrontations) : Santa Clara 1V · 2N · Estrela 1V (scores : 0-0 x2, 1-0, 0-1)  ||  Santa Clara : 6e/18 (15 pts en 10 m.) | repos 7 j | prochains : Sporting CP (Liga Portugal, 6 j)  ||  Estrela : 16e/18 (6 pts en 10 m.) | repos 7 j",
-   "day": "2026-12-27",
-   "kickoff": "2026-12-27T15:30Z",
-   "prio": 9
   },
   {
    "league": "Serie B",
@@ -3085,6 +3087,24 @@
    "btts": "BTTS OUI 51%",
    "analyse": "2026-12-29 | Buts attendus Accrington Stanley 2.1 - Rotherham United 0.9 | 1/N/2 : 65/20/15% | base sur 15 et 14 matchs joues | modele Poisson, aucun aleatoire",
    "contexte": "Accrington Stanley : 11e/24 (22 pts en 15 m.) | repos 3 j | prochains : Shrewsbury Town (League Two, 3 j)  ||  Rotherham United : 23e/24 (10 pts en 14 m.) | repos 3 j | prochains : Colchester United (League Two, 3 j), Charlton Athletic (FA Cup, 11 j)",
+   "day": "2026-12-29",
+   "kickoff": "2026-12-29T19:45Z",
+   "prio": 9
+  },
+  {
+   "league": "League Two",
+   "home": "Colchester United",
+   "away": "Crawley Town",
+   "status": "today",
+   "conf": 75,
+   "victoire": "Serré : Nul ou Colchester United",
+   "score_exact": "0-0 (14%) · 1-0 (12%)",
+   "double_chance": "1X 75%",
+   "corner": "N/D",
+   "over": "Under 2.5 64%",
+   "btts": "BTTS NON 53%",
+   "analyse": "2026-12-29 | Buts attendus Colchester United 1.3 - Crawley Town 0.9 | 1/N/2 : 38/37/25% | base sur 15 et 14 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (6 confrontations) : Colchester United 1V · 4N · Crawley Town 1V (scores : 0-0 x2, 2-2, 1-2)  ||  Colchester United : 21e/24 (13 pts en 15 m.) | enjeu fort (proche d'une zone cle) | repos 3 j | prochains : Rotherham United (League Two, 3 j), Fleetwood Town (League Two, 11 j)  ||  Crawley Town : 19e/24 (15 pts en 14 m.) | repos 3 j | prochains : Swindon Town (League Two, 3 j)",
    "day": "2026-12-29",
    "kickoff": "2026-12-29T19:45Z",
    "prio": 9
