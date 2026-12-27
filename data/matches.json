@@ -1,16 +1,16 @@
 {
- "date": "2026-12-27 17:49 UTC",
+ "date": "2026-12-27 17:58 UTC",
  "version": "V17",
- "ts": "2026-12-27T17:49:51.878659+00:00",
+ "ts": "2026-12-27T17:58:14.968133+00:00",
  "stats": {
-  "n": 466,
-  "n_avant": 466,
+  "n": 467,
+  "n_avant": 467,
   "dc": 77,
   "over": 60,
   "btts": 55,
   "score": 16,
   "1x2": 58,
-  "n_fav": 217,
+  "n_fav": 218,
   "serre": 72,
   "n_serre": 249,
   "base_dom": 42,
@@ -25,7 +25,7 @@
  },
  "diag": [
   "Compétitions suivies : 92 dont 16 découvertes automatiquement",
-  "Matchs trouvés aujourd'hui par compétition : eng.1 2, ita.2 2, bel.1 2, afc.champions 1",
+  "Matchs trouvés aujourd'hui par compétition : eng.1 2, ita.2 2, bel.1 2",
   "Matchs ignorés car illisibles : 0",
   "Matchs sans données masqués (remplacés par d'autres) : 30",
   "Matchs africains affichés (à venir / live) : 0",
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:700~e:401878737\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 7 s"
+  "Durée du run : 3 s"
  ],
  "tickets": [
   {
@@ -176,8 +176,8 @@
        "pick": "Over 1.5 buts",
        "code": "O15",
        "p": 96,
-       "ok": null,
-       "score": null
+       "ok": true,
+       "score": "1-2"
       },
       {
        "id": "401878299",
@@ -2227,7 +2227,7 @@
    "kickoff": "2026-12-27T16:30Z",
    "prio": 3,
    "live_score": "2-0",
-   "minute": "62'"
+   "minute": "70'"
   },
   {
    "league": "Serie B",
@@ -2247,7 +2247,7 @@
    "kickoff": "2026-12-27T16:15Z",
    "prio": 9,
    "live_score": "2-0",
-   "minute": "76'"
+   "minute": "85'"
   },
   {
    "league": "Pro League",
@@ -2267,27 +2267,7 @@
    "kickoff": "2026-12-27T17:30Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "17'"
-  },
-  {
-   "league": "AFC Champions League",
-   "home": "Al Nassr",
-   "away": "Al Wasl",
-   "status": "live",
-   "conf": 62,
-   "victoire": "Victoire Al Nassr",
-   "score_exact": "3-1 (6%) · 3-2 (6%)",
-   "double_chance": "12 84%",
-   "corner": "N/D",
-   "over": "Over 2.5 88%",
-   "btts": "BTTS OUI 82%",
-   "analyse": "2026-12-27 | Buts attendus Al Nassr 3.1 - Al Wasl 1.9 | 1/N/2 : 62/16/22% | base sur 5 et 5 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (1 confrontation) : Al Nassr 1V · 0N · Al Wasl 0V (scores : 4-0) - trop peu pour influer  ||  Al Nassr : repos 19 j  ||  Al Wasl : repos 20 j",
-   "day": "2026-12-27",
-   "kickoff": "2026-12-27T16:00Z",
-   "prio": 12,
-   "live_score": "0-2",
-   "minute": "87'"
+   "minute": "26'"
   },
   {
    "league": "Premier League",
@@ -3008,6 +2988,26 @@
    "day": "2026-12-29",
    "kickoff": "2026-12-29T19:45Z",
    "prio": 9
+  },
+  {
+   "league": "AFC Champions League",
+   "home": "Al Nassr",
+   "away": "Al Wasl",
+   "status": "finished",
+   "conf": 62,
+   "victoire": "Victoire Al Nassr",
+   "score_exact": "3-1 (6%) · 3-2 (6%)",
+   "double_chance": "12 84%",
+   "corner": "N/D",
+   "over": "Over 2.5 88%",
+   "btts": "BTTS OUI 82%",
+   "analyse": "Resultat 1-2 | 1X2 RATE | DC OK | O/U OK | BTTS OK | Score RATE | pronostic fige avant match",
+   "contexte": "Face-à-face (1 confrontation) : Al Nassr 1V · 0N · Al Wasl 0V (scores : 4-0) - trop peu pour influer  ||  Al Nassr : repos 19 j  ||  Al Wasl : repos 20 j",
+   "day": "2026-12-27",
+   "kickoff": "2026-12-27T16:00Z",
+   "prio": 12,
+   "live_score": "1-2",
+   "minute": "FT"
   },
   {
    "league": "Liga Portugal",
@@ -3787,26 +3787,6 @@
    "kickoff": "2026-12-26T15:00Z",
    "prio": 9,
    "live_score": "2-0",
-   "minute": "FT"
-  },
-  {
-   "league": "League One",
-   "home": "Huddersfield Town",
-   "away": "Blackpool",
-   "status": "finished",
-   "conf": 62,
-   "victoire": "Victoire Huddersfield Town",
-   "score_exact": "3-0 (8%) · 4-0 (5%)",
-   "double_chance": "1X 84%",
-   "corner": "N/D",
-   "over": "Over 2.5 57%",
-   "btts": "BTTS NON 50%",
-   "analyse": "Resultat 1-1 | 1X2 RATE | DC OK | O/U RATE | BTTS RATE | Score RATE | pronostic fige avant match",
-   "contexte": "Face-à-face (4 confrontations) : Huddersfield Town 0V · 2N · Blackpool 2V (scores : 2-2 x2, 0-2, 2-3)  ||  Huddersfield Town : 2e/24 (30 pts en 14 m.) | repos 7 j | prochains : Stockport County (League One, 3 j), Sheffield Wednesday (League One, 6 j), Barnsley (League One, 14 j)  ||  Blackpool : 23e/24 (7 pts en 14 m.) | repos 7 j | prochains : Bradford City (League One, 3 j), Doncaster Rovers (League One, 6 j), Queens Park Rangers (FA Cup, 14 j)",
-   "day": "2026-12-26",
-   "kickoff": "2026-12-26T15:00Z",
-   "prio": 9,
-   "live_score": "1-1",
    "minute": "FT"
   }
  ]
