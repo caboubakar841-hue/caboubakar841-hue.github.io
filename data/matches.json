@@ -1,7 +1,7 @@
 {
- "date": "2026-12-27 15:10 UTC",
+ "date": "2026-12-27 15:18 UTC",
  "version": "V17",
- "ts": "2026-12-27T15:10:23.236048+00:00",
+ "ts": "2026-12-27T15:18:42.940526+00:00",
  "stats": {
   "n": 457,
   "n_avant": 457,
@@ -2226,8 +2226,8 @@
    "day": "2026-12-27",
    "kickoff": "2026-12-27T14:00Z",
    "prio": 3,
-   "live_score": "0-1",
-   "minute": "53'"
+   "live_score": "0-2",
+   "minute": "61'"
   },
   {
    "league": "Serie B",
@@ -2247,7 +2247,7 @@
    "kickoff": "2026-12-27T14:00Z",
    "prio": 9,
    "live_score": "1-1",
-   "minute": "51'"
+   "minute": "59'"
   },
   {
    "league": "Serie B",
@@ -2267,7 +2267,7 @@
    "kickoff": "2026-12-27T14:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "48'"
+   "minute": "57'"
   },
   {
    "league": "Serie B",
@@ -2286,8 +2286,8 @@
    "day": "2026-12-27",
    "kickoff": "2026-12-27T14:00Z",
    "prio": 9,
-   "live_score": "0-0",
-   "minute": "52'"
+   "live_score": "1-0",
+   "minute": "61'"
   },
   {
    "league": "Serie B",
@@ -2306,8 +2306,8 @@
    "day": "2026-12-27",
    "kickoff": "2026-12-27T14:00Z",
    "prio": 9,
-   "live_score": "0-0",
-   "minute": "HT"
+   "live_score": "1-0",
+   "minute": "58'"
   },
   {
    "league": "Serie B",
@@ -2327,7 +2327,7 @@
    "kickoff": "2026-12-27T14:00Z",
    "prio": 9,
    "live_score": "0-2",
-   "minute": "53'"
+   "minute": "61'"
   },
   {
    "league": "Serie B",
@@ -2346,8 +2346,8 @@
    "day": "2026-12-27",
    "kickoff": "2026-12-27T14:00Z",
    "prio": 9,
-   "live_score": "2-0",
-   "minute": "55'"
+   "live_score": "1-0",
+   "minute": "63'"
   },
   {
    "league": "Pro League",
@@ -2367,7 +2367,7 @@
    "kickoff": "2026-12-27T15:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "7'"
+   "minute": "15'"
   },
   {
    "league": "Premier League",
