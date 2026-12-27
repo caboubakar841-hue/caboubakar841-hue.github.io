@@ -1,7 +1,7 @@
 {
- "date": "2026-12-27 19:39 UTC",
+ "date": "2026-12-27 19:47 UTC",
  "version": "V17",
- "ts": "2026-12-27T19:39:19.163458+00:00",
+ "ts": "2026-12-27T19:47:48.654735+00:00",
  "stats": {
   "n": 470,
   "n_avant": 470,
@@ -2128,7 +2128,7 @@
    "kickoff": "2026-12-27T19:00Z",
    "prio": 3,
    "live_score": "0-0",
-   "minute": "39'"
+   "minute": "HT"
   },
   {
    "league": "Serie B",
@@ -2147,8 +2147,8 @@
    "day": "2026-12-27",
    "kickoff": "2026-12-27T18:30Z",
    "prio": 9,
-   "live_score": "1-0",
-   "minute": "49'"
+   "live_score": "1-1",
+   "minute": "57'"
   },
   {
    "league": "Pro League",
@@ -2168,7 +2168,7 @@
    "kickoff": "2026-12-27T18:15Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "67'"
+   "minute": "75'"
   },
   {
    "league": "Liga Portugal",
