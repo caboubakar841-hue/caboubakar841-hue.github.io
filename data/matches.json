@@ -1,7 +1,7 @@
 {
- "date": "2026-12-28 16:53 UTC",
+ "date": "2026-12-28 17:01 UTC",
  "version": "V17",
- "ts": "2026-12-28T16:53:08.113812+00:00",
+ "ts": "2026-12-28T17:01:34.972993+00:00",
  "stats": {
   "n": 453,
   "n_avant": 453,
@@ -29,7 +29,7 @@
   "Matchs ignorés car illisibles : 0",
   "Matchs sans données masqués (remplacés par d'autres) : 30",
   "Matchs africains affichés (à venir / live) : 0",
-  "Matchs ajoutés par le filet « tous les matchs ESPN » : 34",
+  "Matchs ajoutés par le filet « tous les matchs ESPN » : 26",
   "Cartes à venir affichées : 40 (jours : 2026-12-28, 2026-12-29, 2026-12-30)",
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:700~e:401878736\"}",
   "Compétitions sans nom : aucune",
