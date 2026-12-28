@@ -1,7 +1,7 @@
 {
- "date": "2026-12-28 08:19 UTC",
+ "date": "2026-12-28 08:27 UTC",
  "version": "V17",
- "ts": "2026-12-28T08:19:00.651102+00:00",
+ "ts": "2026-12-28T08:27:19.532013+00:00",
  "stats": {
   "n": 452,
   "n_avant": 452,
@@ -2128,7 +2128,7 @@
    "kickoff": "2026-12-28T08:00Z",
    "prio": 12,
    "live_score": "0-0",
-   "minute": "19'"
+   "minute": "27'"
   },
   {
    "league": "Liga Portugal",
@@ -2186,6 +2186,24 @@
   },
   {
    "league": "Club Friendly",
+   "home": "Tijuana",
+   "away": "Puebla",
+   "status": "today",
+   "conf": 56,
+   "victoire": "Victoire Tijuana",
+   "score_exact": "2-1 (10%) · 3-1 (6%)",
+   "double_chance": "1X 79%",
+   "corner": "N/D",
+   "over": "Over 2.5 55%",
+   "btts": "BTTS OUI 55%",
+   "analyse": "2026-12-28 | Buts attendus Tijuana 1.8 - Puebla 1.1 | 1/N/2 : 56/23/21% | base sur 10 et 10 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Tijuana : repos 37 j | prochains : Guadalajara (Liga MX, 13 j)  ||  Puebla : repos 37 j | prochains : Toluca (Liga MX, 14 j)",
+   "day": "2026-12-28",
+   "kickoff": "2026-12-28T09:00Z",
+   "prio": 13
+  },
+  {
+   "league": "Club Friendly",
    "home": "Necaxa",
    "away": "Club Atlético Morelia",
    "status": "today",
@@ -2199,25 +2217,7 @@
    "analyse": "2026-12-28 | Buts attendus Necaxa 1.2 - Club Atlético Morelia 1.8 | 1/N/2 : 25/24/51% | base sur 9 et 13 matchs joues | modele Poisson, aucun aleatoire",
    "contexte": "Necaxa : repos 36 j | prochains : América (Liga MX, 12 j)  ||  Club Atlético Morelia : repos 30 j",
    "day": "2026-12-28",
-   "kickoff": "2026-12-28T20:00Z",
-   "prio": 13
-  },
-  {
-   "league": "Club Friendly",
-   "home": "Tijuana",
-   "away": "Puebla",
-   "status": "today",
-   "conf": 56,
-   "victoire": "Victoire Tijuana",
-   "score_exact": "2-1 (10%) · 3-1 (6%)",
-   "double_chance": "1X 79%",
-   "corner": "N/D",
-   "over": "Over 2.5 55%",
-   "btts": "BTTS OUI 55%",
-   "analyse": "2026-12-28 | Buts attendus Tijuana 1.8 - Puebla 1.1 | 1/N/2 : 56/23/21% | base sur 10 et 10 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Tijuana : repos 38 j | prochains : Guadalajara (Liga MX, 12 j)  ||  Puebla : repos 38 j | prochains : Toluca (Liga MX, 13 j)",
-   "day": "2026-12-28",
-   "kickoff": "2026-12-28T20:00Z",
+   "kickoff": "2026-12-28T16:00Z",
    "prio": 13
   },
   {
