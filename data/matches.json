@@ -1,7 +1,7 @@
 {
- "date": "2026-12-28 22:22 UTC",
+ "date": "2026-12-28 22:30 UTC",
  "version": "V17",
- "ts": "2026-12-28T22:22:30.738741+00:00",
+ "ts": "2026-12-28T22:30:51.836908+00:00",
  "stats": {
   "n": 456,
   "n_avant": 456,
@@ -27,16 +27,208 @@
   "Compétitions suivies : 92 dont 16 découvertes automatiquement",
   "Matchs trouvés aujourd'hui par compétition : por.1 1",
   "Matchs ignorés car illisibles : 0",
-  "Matchs sans données masqués (remplacés par d'autres) : 30",
+  "Matchs sans données masqués (remplacés par d'autres) : 3",
   "Matchs africains affichés (à venir / live) : 0",
-  "Matchs ajoutés par le filet « tous les matchs ESPN » : 25",
-  "Cartes à venir affichées : 40 (jours : 2026-12-28, 2026-12-29, 2026-12-30)",
-  "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:700~e:401878736\"}",
+  "Matchs ajoutés par le filet « tous les matchs ESPN » : 0",
+  "Cartes à venir affichées : 40 (jours : 2026-12-29, 2026-12-30)",
+  "Filet ESPN - format reçu : {}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 6 s"
+  "Durée du run : 11 s"
  ],
  "tickets": [
+  {
+   "v": 2,
+   "day": "2026-12-29",
+   "eligible": 29,
+   "tickets": [
+    {
+     "name": "Ticket 10 matchs (risqué)",
+     "rule": "60 à 79 %",
+     "target": 10,
+     "n": 10,
+     "legs": [
+      {
+       "id": "401879675",
+       "match": "Burnley vs Lincoln City",
+       "league": "Championship",
+       "time": "19:45",
+       "pick": "Double chance 1X (Burnley ou nul)",
+       "code": "1X",
+       "p": 77,
+       "ok": null,
+       "score": null
+      },
+      {
+       "id": "401879676",
+       "match": "Bristol City vs Stoke City",
+       "league": "Championship",
+       "time": "19:45",
+       "pick": "Double chance 12 (pas de nul)",
+       "code": "12",
+       "p": 74,
+       "ok": null,
+       "score": null
+      },
+      {
+       "id": "401880678",
+       "match": "Walsall vs Chesterfield",
+       "league": "League Two",
+       "time": "19:45",
+       "pick": "Double chance 12 (pas de nul)",
+       "code": "12",
+       "p": 74,
+       "ok": null,
+       "score": null
+      },
+      {
+       "id": "401879192",
+       "match": "Everton vs Manchester City",
+       "league": "Premier League",
+       "time": "20:15",
+       "pick": "Double chance 12 (pas de nul)",
+       "code": "12",
+       "p": 73,
+       "ok": null,
+       "score": null
+      },
+      {
+       "id": "401880034",
+       "match": "Bromley vs Oxford United",
+       "league": "League One",
+       "time": "19:45",
+       "pick": "Under 3.5 buts",
+       "code": "U35",
+       "p": 73,
+       "ok": null,
+       "score": null
+      },
+      {
+       "id": "401880036",
+       "match": "Barnsley vs Burton Albion",
+       "league": "League One",
+       "time": "19:45",
+       "pick": "Double chance 1X (Barnsley ou nul)",
+       "code": "1X",
+       "p": 72,
+       "ok": null,
+       "score": null
+      },
+      {
+       "id": "401879666",
+       "match": "Wrexham vs Blackburn Rovers",
+       "league": "Championship",
+       "time": "18:00",
+       "pick": "Over 1.5 buts",
+       "code": "O15",
+       "p": 72,
+       "ok": null,
+       "score": null
+      },
+      {
+       "id": "401880677",
+       "match": "York City vs Fleetwood Town",
+       "league": "League Two",
+       "time": "19:45",
+       "pick": "Double chance 1X (York City ou nul)",
+       "code": "1X",
+       "p": 72,
+       "ok": null,
+       "score": null
+      },
+      {
+       "id": "401879674",
+       "match": "Derby County vs Sheffield United",
+       "league": "Championship",
+       "time": "19:45",
+       "pick": "Over 1.5 buts",
+       "code": "O15",
+       "p": 72,
+       "ok": null,
+       "score": null
+      },
+      {
+       "id": "401879668",
+       "match": "Watford vs Wolverhampton Wanderers",
+       "league": "Championship",
+       "time": "19:45",
+       "pick": "Under 3.5 buts",
+       "code": "U35",
+       "p": 71,
+       "ok": null,
+       "score": null
+      }
+     ],
+     "combined": 4.3,
+     "status": "en cours"
+    },
+    {
+     "name": "Ticket 5 matchs (sûr)",
+     "rule": "80 % ou plus",
+     "target": 5,
+     "n": 5,
+     "legs": [
+      {
+       "id": "401880679",
+       "match": "Swindon Town vs Exeter City",
+       "league": "League Two",
+       "time": "19:45",
+       "pick": "Under 3.5 buts",
+       "code": "U35",
+       "p": 94,
+       "ok": null,
+       "score": null
+      },
+      {
+       "id": "401880681",
+       "match": "Port Vale vs Bristol Rovers",
+       "league": "League Two",
+       "time": "19:45",
+       "pick": "Double chance 1X (Port Vale ou nul)",
+       "code": "1X",
+       "p": 91,
+       "ok": null,
+       "score": null
+      },
+      {
+       "id": "401879667",
+       "match": "West Bromwich Albion vs Preston North End",
+       "league": "Championship",
+       "time": "19:45",
+       "pick": "Double chance 1X (West Bromwich Albion ou nul)",
+       "code": "1X",
+       "p": 90,
+       "ok": null,
+       "score": null
+      },
+      {
+       "id": "401879677",
+       "match": "Birmingham City vs Cardiff City",
+       "league": "Championship",
+       "time": "20:00",
+       "pick": "Over 1.5 buts",
+       "code": "O15",
+       "p": 89,
+       "ok": null,
+       "score": null
+      },
+      {
+       "id": "401879186",
+       "match": "Tottenham Hotspur vs Brighton & Hove Albion",
+       "league": "Premier League",
+       "time": "19:30",
+       "pick": "Under 3.5 buts",
+       "code": "U35",
+       "p": 88,
+       "ok": null,
+       "score": null
+      }
+     ],
+     "combined": 59.4,
+     "status": "en cours"
+    }
+   ]
+  },
   {
    "v": 2,
    "day": "2026-12-28",
@@ -1926,187 +2118,6 @@
      "status": "perdu"
     }
    ]
-  },
-  {
-   "v": 2,
-   "day": "2026-12-14",
-   "eligible": 11,
-   "tickets": [
-    {
-     "name": "Ticket 10 matchs (risqué)",
-     "rule": "60 à 79 %",
-     "target": 10,
-     "n": 9,
-     "legs": [
-      {
-       "id": "401875032",
-       "match": "Atalanta vs Genoa",
-       "league": "Serie A",
-       "time": "17:30",
-       "pick": "Double chance 1X (Atalanta ou nul)",
-       "code": "1X",
-       "p": 76,
-       "ok": true,
-       "score": "3-0"
-      },
-      {
-       "id": "401930673",
-       "match": "Rajasthan United FC vs Bengaluru United FC",
-       "league": "Indian Football League",
-       "time": "09:30",
-       "pick": "Double chance X2 (nul ou Bengaluru United FC)",
-       "code": "X2",
-       "p": 75,
-       "ok": false,
-       "score": "2-1"
-      },
-      {
-       "id": "401876665",
-       "match": "Sochaux vs Montpellier",
-       "league": "Ligue 2",
-       "time": "19:45",
-       "pick": "Double chance 12 (pas de nul)",
-       "code": "12",
-       "p": 73,
-       "ok": false,
-       "score": "0-0"
-      },
-      {
-       "id": "401885368",
-       "match": "Benfica vs Braga",
-       "league": "Liga Portugal",
-       "time": "20:15",
-       "pick": "Under 3.5 buts",
-       "code": "U35",
-       "p": 71,
-       "ok": false,
-       "score": "3-2"
-      },
-      {
-       "id": "401938816",
-       "match": "Antigua GFC vs Xelajú MC",
-       "league": "Guatemalan Liga Nacional",
-       "time": "00:00",
-       "pick": "Double chance 1X (Antigua GFC ou nul)",
-       "code": "1X",
-       "p": 71,
-       "ok": true,
-       "score": "2-1"
-      },
-      {
-       "id": "401882289",
-       "match": "Eldense vs FC Andorra",
-       "league": "La Liga 2",
-       "time": "19:30",
-       "pick": "Under 3.5 buts",
-       "code": "U35",
-       "p": 71,
-       "ok": true,
-       "score": "1-2"
-      },
-      {
-       "id": "401938872",
-       "match": "Guadalajara vs Cruz Azul",
-       "league": "Liga MX",
-       "time": "02:07",
-       "pick": "Double chance X2 (nul ou Cruz Azul)",
-       "code": "X2",
-       "p": 70,
-       "ok": false,
-       "score": "2-1"
-      },
-      {
-       "id": "401896711",
-       "match": "Kifisia vs OFI Crete",
-       "league": "Super League (GRE)",
-       "time": "17:00",
-       "pick": "Double chance 12 (pas de nul)",
-       "code": "12",
-       "p": 70,
-       "ok": false,
-       "score": "2-2"
-      },
-      {
-       "id": "401888228",
-       "match": "Gaziantep FK vs Besiktas",
-       "league": "Super Lig",
-       "time": "17:00",
-       "pick": "Over 2.5 buts",
-       "code": "O25",
-       "p": 65,
-       "ok": true,
-       "score": "1-3"
-      }
-     ],
-     "combined": 4.6,
-     "status": "perdu"
-    },
-    {
-     "name": "Ticket 5 matchs (sûr)",
-     "rule": "80 % ou plus",
-     "target": 5,
-     "n": 5,
-     "legs": [
-      {
-       "id": "401875828",
-       "match": "FC Emmen vs Helmond Sport",
-       "league": "Dutch Keuken Kampioen Divisie",
-       "time": "19:00",
-       "pick": "Over 1.5 buts",
-       "code": "O15",
-       "p": 94,
-       "ok": true,
-       "score": "2-3"
-      },
-      {
-       "id": "401882772",
-       "match": "Espanyol vs Celta Vigo",
-       "league": "La Liga",
-       "time": "20:00",
-       "pick": "Under 3.5 buts",
-       "code": "U35",
-       "p": 90,
-       "ok": true,
-       "score": "1-1"
-      },
-      {
-       "id": "401879205",
-       "match": "Hull City vs Tottenham Hotspur",
-       "league": "Premier League",
-       "time": "20:00",
-       "pick": "Under 3.5 buts",
-       "code": "U35",
-       "p": 87,
-       "ok": true,
-       "score": "2-0"
-      },
-      {
-       "id": "401876062",
-       "match": "FC Volendam vs FC Eindhoven",
-       "league": "Dutch Keuken Kampioen Divisie",
-       "time": "19:00",
-       "pick": "Over 1.5 buts",
-       "code": "O15",
-       "p": 86,
-       "ok": true,
-       "score": "4-0"
-      },
-      {
-       "id": "401874783",
-       "match": "Juventus vs Monza",
-       "league": "Serie A",
-       "time": "19:45",
-       "pick": "Over 1.5 buts",
-       "code": "O15",
-       "p": 85,
-       "ok": true,
-       "score": "1-2"
-      }
-     ],
-     "combined": 54.0,
-     "status": "gagné"
-    }
-   ]
   }
  ],
  "matches": [
@@ -2128,25 +2139,7 @@
    "kickoff": "2026-12-28T20:45Z",
    "prio": 9,
    "live_score": "3-1",
-   "minute": "77'"
-  },
-  {
-   "league": "Club Friendly",
-   "home": "Tijuana",
-   "away": "Puebla",
-   "status": "today",
-   "conf": 56,
-   "victoire": "Victoire Tijuana",
-   "score_exact": "2-1 (10%) · 3-1 (6%)",
-   "double_chance": "1X 79%",
-   "corner": "N/D",
-   "over": "Over 2.5 55%",
-   "btts": "BTTS OUI 55%",
-   "analyse": "2026-12-28 | Buts attendus Tijuana 1.8 - Puebla 1.1 | 1/N/2 : 56/23/21% | base sur 10 et 10 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Tijuana : repos 38 j | prochains : Guadalajara (Liga MX, 12 j)  ||  Puebla : repos 38 j | prochains : Toluca (Liga MX, 13 j)",
-   "day": "2026-12-28",
-   "kickoff": "2026-12-28T21:00Z",
-   "prio": 13
+   "minute": "85'"
   },
   {
    "league": "Premier League",
@@ -2851,6 +2844,24 @@
    "prio": 9
   },
   {
+   "league": "Championship",
+   "home": "Southampton",
+   "away": "West Ham United",
+   "status": "today",
+   "conf": 75,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "2-1 (9%) · 1-2 (8%)",
+   "double_chance": "12 75%",
+   "corner": "N/D",
+   "over": "Over 2.5 51%",
+   "btts": "BTTS OUI 55%",
+   "analyse": "2026-12-29 | Buts attendus Southampton 1.5 - West Ham United 1.3 | 1/N/2 : 42/25/32% | base sur 16 et 16 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (1 confrontation) : Southampton 1V · 0N · West Ham United 0V (scores : 3-2) - trop peu pour influer  ||  Southampton : 9e/24 (25 pts en 16 m.) | repos 3 j | prochains : Cardiff City (Championship, 3 j), Millwall (FA Cup, 10 j)  ||  West Ham United : 14e/24 (21 pts en 16 m.) | repos 3 j | prochains : Bristol City (Championship, 3 j), Preston North End (FA Cup, 12 j)",
+   "day": "2026-12-29",
+   "kickoff": "2026-12-29T20:15Z",
+   "prio": 9
+  },
+  {
    "league": "Liga Portugal",
    "home": "Gil Vicente",
    "away": "Arouca",
@@ -2906,7 +2917,7 @@
    "contexte": "Necaxa : repos 36 j | prochains : América (Liga MX, 12 j)  ||  Club Atlético Morelia : repos 30 j",
    "day": "2026-12-28",
    "kickoff": "2026-12-28T16:00Z",
-   "prio": 13,
+   "prio": 9,
    "live_score": "0-0",
    "minute": "FT"
   },
