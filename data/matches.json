@@ -1,7 +1,7 @@
 {
- "date": "2026-12-28 04:13 UTC",
+ "date": "2026-12-28 04:22 UTC",
  "version": "V17",
- "ts": "2026-12-28T04:13:44.443512+00:00",
+ "ts": "2026-12-28T04:22:07.976502+00:00",
  "stats": {
   "n": 452,
   "n_avant": 452,
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:700~e:401878736\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 5 s"
+  "Durée du run : 34 s"
  ],
  "tickets": [
   {
@@ -2285,7 +2285,7 @@
    "over": "Under 2.5 53%",
    "btts": "BTTS NON 53%",
    "analyse": "2026-12-29 | Buts attendus Wrexham 1.7 - Blackburn Rovers 0.8 | 1/N/2 : 56/25/20% | base sur 16 et 16 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (3 confrontations) : Wrexham 1V · 1N · Blackburn Rovers 1V (scores : 1-1, 2-0, 0-2)  ||  Wrexham : 6e/24 (28 pts en 16 m.) | enjeu fort (proche d'une zone cle) | repos 3 j | prochains : Bolton Wanderers (Championship, 3 j), Watford (FA Cup, 11 j)  ||  Blackburn Rovers : 16e/24 (21 pts en 16 m.) | repos 3 j | prochains : Derby County (Championship, 3 j)",
+   "contexte": "Face-à-face (3 confrontations) : Wrexham 1V · 1N · Blackburn Rovers 1V (scores : 1-1, 2-0, 0-2)  ||  Wrexham : 6e/24 (28 pts en 16 m.) | enjeu fort (proche d'une zone cle) | repos 3 j | prochains : Bolton Wanderers (Championship, 3 j), Watford (FA Cup, 11 j)  ||  Blackburn Rovers : 16e/24 (21 pts en 16 m.) | repos 3 j | prochains : Derby County (Championship, 3 j), Newcastle United (FA Cup, 13 j)",
    "day": "2026-12-29",
    "kickoff": "2026-12-29T18:00Z",
    "prio": 9
@@ -2303,7 +2303,7 @@
    "over": "Over 2.5 58%",
    "btts": "BTTS OUI 61%",
    "analyse": "2026-12-29 | Buts attendus Casa Pia 1.4 - FC Famalicao 1.6 | 1/N/2 : 31/24/45% | base sur 9 et 9 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (8 confrontations) : Casa Pia 2V · 2N · FC Famalicao 4V (scores : 0-2 x2, 1-1 x2, 1-0)  ||  Casa Pia : 14e/18 (10 pts en 9 m.) | repos 10 j | prochains : Académico de Viseu (Liga Portugal, 12 j)  ||  FC Famalicao : 10e/18 (13 pts en 9 m.) | repos 8 j",
+   "contexte": "Face-à-face (8 confrontations) : Casa Pia 2V · 2N · FC Famalicao 4V (scores : 0-2 x2, 1-1 x2, 1-0)  ||  Casa Pia : 14e/18 (10 pts en 9 m.) | repos 10 j | prochains : Académico de Viseu (Liga Portugal, 12 j)  ||  FC Famalicao : 10e/18 (13 pts en 9 m.) | repos 8 j | prochains : Vitória de Guimaraes (Liga Portugal, 13 j)",
    "day": "2026-12-29",
    "kickoff": "2026-12-29T18:45Z",
    "prio": 9
