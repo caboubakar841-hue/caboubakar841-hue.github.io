@@ -1,10 +1,10 @@
 {
- "date": "2026-12-28 20:32 UTC",
+ "date": "2026-12-28 20:41 UTC",
  "version": "V17",
- "ts": "2026-12-28T20:32:58.979296+00:00",
+ "ts": "2026-12-28T20:41:40.342008+00:00",
  "stats": {
-  "n": 455,
-  "n_avant": 455,
+  "n": 456,
+  "n_avant": 456,
   "dc": 78,
   "over": 60,
   "btts": 55,
@@ -12,20 +12,20 @@
   "1x2": 58,
   "n_fav": 211,
   "serre": 73,
-  "n_serre": 244,
+  "n_serre": 245,
   "base_dom": 42,
   "n_euro": 3,
   "dc_euro": 33,
-  "n_ctx": 293,
+  "n_ctx": 294,
   "brier_ctx": 0.599,
-  "brier_base": 0.607,
-  "n_h2h": 248,
-  "brier_h2h": 0.596,
-  "brier_noh2h": 0.604
+  "brier_base": 0.608,
+  "n_h2h": 249,
+  "brier_h2h": 0.595,
+  "brier_noh2h": 0.605
  },
  "diag": [
   "Compétitions suivies : 92 dont 16 découvertes automatiquement",
-  "Matchs trouvés aujourd'hui par compétition : por.1 2",
+  "Matchs trouvés aujourd'hui par compétition : por.1 1",
   "Matchs ignorés car illisibles : 0",
   "Matchs sans données masqués (remplacés par d'autres) : 30",
   "Matchs africains affichés (à venir / live) : 0",
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:700~e:401878736\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 10 s"
+  "Durée du run : 4 s"
  ],
  "tickets": [
   {
@@ -88,8 +88,8 @@
        "pick": "Under 3.5 buts",
        "code": "U35",
        "p": 87,
-       "ok": null,
-       "score": null
+       "ok": true,
+       "score": "1-1"
       },
       {
        "id": "401885352",
@@ -2112,26 +2112,6 @@
  "matches": [
   {
    "league": "Liga Portugal",
-   "home": "Gil Vicente",
-   "away": "Arouca",
-   "status": "live",
-   "conf": 75,
-   "victoire": "Serré : Nul ou Arouca",
-   "score_exact": "0-0 (21%) · 0-1 (15%)",
-   "double_chance": "X2 75%",
-   "corner": "N/D",
-   "over": "Under 2.5 75%",
-   "btts": "BTTS NON 63%",
-   "analyse": "2026-12-28 | Buts attendus Gil Vicente 0.9 - Arouca 0.9 | 1/N/2 : 25/41/34% | base sur 10 et 9 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (8 confrontations) : Gil Vicente 0V · 5N · Arouca 3V (scores : 1-1 x3, 2-2 x2, 0-1)  ||  Gil Vicente : 5e/18 (17 pts en 10 m.) | repos 9 j | prochains : C.D. Nacional (Liga Portugal, 13 j)  ||  Arouca : 8e/18 (13 pts en 9 m.) | repos 9 j | prochains : Benfica (Liga Portugal, 13 j)",
-   "day": "2026-12-28",
-   "kickoff": "2026-12-28T18:45Z",
-   "prio": 9,
-   "live_score": "1-1",
-   "minute": "88'"
-  },
-  {
-   "league": "Liga Portugal",
    "home": "FC Porto",
    "away": "C.D. Nacional",
    "status": "today",
@@ -2849,6 +2829,26 @@
    "day": "2026-12-29",
    "kickoff": "2026-12-29T20:00Z",
    "prio": 9
+  },
+  {
+   "league": "Liga Portugal",
+   "home": "Gil Vicente",
+   "away": "Arouca",
+   "status": "finished",
+   "conf": 75,
+   "victoire": "Serré : Nul ou Arouca",
+   "score_exact": "0-0 (21%) · 0-1 (15%)",
+   "double_chance": "X2 75%",
+   "corner": "N/D",
+   "over": "Under 2.5 75%",
+   "btts": "BTTS NON 63%",
+   "analyse": "Resultat 1-1 | 1X2 OK | DC OK | O/U OK | BTTS RATE | Score RATE | pronostic fige avant match",
+   "contexte": "Face-à-face (8 confrontations) : Gil Vicente 0V · 5N · Arouca 3V (scores : 1-1 x3, 2-2 x2, 0-1)  ||  Gil Vicente : 5e/18 (17 pts en 10 m.) | repos 9 j | prochains : C.D. Nacional (Liga Portugal, 13 j)  ||  Arouca : 8e/18 (13 pts en 9 m.) | repos 9 j | prochains : Benfica (Liga Portugal, 13 j)",
+   "day": "2026-12-28",
+   "kickoff": "2026-12-28T18:45Z",
+   "prio": 9,
+   "live_score": "1-1",
+   "minute": "FT"
   },
   {
    "league": "Liga Portugal",
@@ -3628,26 +3628,6 @@
    "kickoff": "2026-12-26T15:00Z",
    "prio": 9,
    "live_score": "2-1",
-   "minute": "FT"
-  },
-  {
-   "league": "Championship",
-   "home": "Lincoln City",
-   "away": "West Bromwich Albion",
-   "status": "finished",
-   "conf": 56,
-   "victoire": "Victoire West Bromwich Albion",
-   "score_exact": "0-1 (13%) · 0-2 (11%)",
-   "double_chance": "X2 80%",
-   "corner": "N/D",
-   "over": "Under 2.5 52%",
-   "btts": "BTTS NON 52%",
-   "analyse": "Resultat 0-0 | 1X2 RATE | DC OK | O/U OK | BTTS OK | Score RATE | pronostic fige avant match",
-   "contexte": "Lincoln City : 17e/24 (16 pts en 17 m.) | enjeu fort (proche d'une zone cle) | repos 7 j | prochains : Burnley (Championship, 3 j), Norwich City (Championship, 6 j), Sheffield United (FA Cup, 14 j)  ||  West Bromwich Albion : 5e/24 (29 pts en 16 m.) | enjeu fort (proche d'une zone cle) | repos 8 j | prochains : Preston North End (Championship, 3 j), Stoke City (Championship, 6 j)",
-   "day": "2026-12-26",
-   "kickoff": "2026-12-26T15:00Z",
-   "prio": 9,
-   "live_score": "0-0",
    "minute": "FT"
   }
  ]
