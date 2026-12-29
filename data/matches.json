@@ -1,10 +1,10 @@
 {
- "date": "2026-12-29 22:42 UTC",
+ "date": "2026-12-29 22:51 UTC",
  "version": "V17",
- "ts": "2026-12-29T22:42:57.253767+00:00",
+ "ts": "2026-12-29T22:51:37.455774+00:00",
  "stats": {
-  "n": 493,
-  "n_avant": 493,
+  "n": 494,
+  "n_avant": 494,
   "dc": 78,
   "over": 59,
   "btts": 56,
@@ -12,20 +12,20 @@
   "1x2": 57,
   "n_fav": 231,
   "serre": 73,
-  "n_serre": 262,
+  "n_serre": 263,
   "base_dom": 41,
   "n_euro": 3,
   "dc_euro": 33,
-  "n_ctx": 316,
+  "n_ctx": 317,
   "brier_ctx": 0.604,
   "brier_base": 0.612,
-  "n_h2h": 263,
-  "brier_h2h": 0.605,
-  "brier_noh2h": 0.615
+  "n_h2h": 264,
+  "brier_h2h": 0.604,
+  "brier_noh2h": 0.614
  },
  "diag": [
   "Compétitions suivies : 92 dont 16 découvertes automatiquement",
-  "Matchs trouvés aujourd'hui par compétition : por.1 1",
+  "Matchs trouvés aujourd'hui par compétition : aucun",
   "Matchs ignorés car illisibles : 1 (ex. crc.1 Cartaginés vs Saprissa : ZeroDivisionError float division by zero)",
   "Matchs sans données masqués (remplacés par d'autres) : 32",
   "Matchs africains affichés (à venir / live) : 0",
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:3906~e:401892113\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 22 s"
+  "Durée du run : 7 s"
  ],
  "tickets": [
   {
@@ -2199,26 +2199,6 @@
  ],
  "matches": [
   {
-   "league": "Liga Portugal",
-   "home": "Benfica",
-   "away": "Sporting CP",
-   "status": "live",
-   "conf": 72,
-   "victoire": "Serré : Nul ou Benfica",
-   "score_exact": "2-2 (10%) · 2-1 (8%)",
-   "double_chance": "1X 72%",
-   "corner": "N/D",
-   "over": "Over 2.5 68%",
-   "btts": "BTTS OUI 71%",
-   "analyse": "2026-12-29 | Buts attendus Benfica 2.1 - Sporting CP 1.6 | 1/N/2 : 42/29/28% | base sur 9 et 9 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (8 confrontations) : Benfica 2V · 4N · Sporting CP 2V (scores : 2-2 x2, 2-1 x2, 1-1 x2)  ||  Benfica : 2e/18 (24 pts en 9 m.) | repos 8 j | prochains : Arouca (Liga Portugal, 12 j)  ||  Sporting CP : 3e/18 (19 pts en 9 m.) | repos 7 j | prochains : Santa Clara (Liga Portugal, 4 j)",
-   "day": "2026-12-29",
-   "kickoff": "2026-12-29T20:45Z",
-   "prio": 9,
-   "live_score": "3-1",
-   "minute": "90'+2'"
-  },
-  {
    "league": "Premier League",
    "home": "Coventry City",
    "away": "Brentford",
@@ -2721,6 +2701,26 @@
    "day": "2026-12-31",
    "kickoff": "2026-12-31T11:00Z",
    "prio": 13
+  },
+  {
+   "league": "Liga Portugal",
+   "home": "Benfica",
+   "away": "Sporting CP",
+   "status": "finished",
+   "conf": 72,
+   "victoire": "Serré : Nul ou Benfica",
+   "score_exact": "2-2 (10%) · 2-1 (8%)",
+   "double_chance": "1X 72%",
+   "corner": "N/D",
+   "over": "Over 2.5 68%",
+   "btts": "BTTS OUI 71%",
+   "analyse": "Resultat 3-1 | 1X2 OK | DC OK | O/U OK | BTTS OK | Score RATE | pronostic fige avant match",
+   "contexte": "Face-à-face (8 confrontations) : Benfica 2V · 4N · Sporting CP 2V (scores : 2-2 x2, 2-1 x2, 1-1 x2)  ||  Benfica : 2e/18 (24 pts en 9 m.) | repos 8 j | prochains : Arouca (Liga Portugal, 12 j)  ||  Sporting CP : 3e/18 (19 pts en 9 m.) | repos 7 j | prochains : Santa Clara (Liga Portugal, 4 j)",
+   "day": "2026-12-29",
+   "kickoff": "2026-12-29T20:45Z",
+   "prio": 9,
+   "live_score": "3-1",
+   "minute": "FT"
   },
   {
    "league": "Premier League",
@@ -3500,26 +3500,6 @@
    "kickoff": "2026-12-29T18:45Z",
    "prio": 9,
    "live_score": "2-2",
-   "minute": "FT"
-  },
-  {
-   "league": "Championship",
-   "home": "Wrexham",
-   "away": "Blackburn Rovers",
-   "status": "finished",
-   "conf": 56,
-   "victoire": "Victoire Wrexham",
-   "score_exact": "1-0 (13%) · 2-0 (11%)",
-   "double_chance": "1X 80%",
-   "corner": "N/D",
-   "over": "Under 2.5 53%",
-   "btts": "BTTS NON 53%",
-   "analyse": "Resultat 0-1 | 1X2 RATE | DC RATE | O/U OK | BTTS OK | Score RATE | pronostic fige avant match",
-   "contexte": "Face-à-face (3 confrontations) : Wrexham 1V · 1N · Blackburn Rovers 1V (scores : 1-1, 2-0, 0-2)  ||  Wrexham : 6e/24 (28 pts en 16 m.) | enjeu fort (proche d'une zone cle) | repos 3 j | prochains : Bolton Wanderers (Championship, 3 j), Watford (FA Cup, 11 j)  ||  Blackburn Rovers : 16e/24 (21 pts en 16 m.) | repos 3 j | prochains : Derby County (Championship, 3 j), Newcastle United (FA Cup, 13 j)",
-   "day": "2026-12-29",
-   "kickoff": "2026-12-29T18:00Z",
-   "prio": 9,
-   "live_score": "0-1",
    "minute": "FT"
   }
  ]
