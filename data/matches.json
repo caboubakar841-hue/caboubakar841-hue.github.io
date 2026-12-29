@@ -1,16 +1,16 @@
 {
- "date": "2026-12-29 21:27 UTC",
+ "date": "2026-12-29 21:35 UTC",
  "version": "V17",
- "ts": "2026-12-29T21:27:33.025917+00:00",
+ "ts": "2026-12-29T21:35:53.521708+00:00",
  "stats": {
-  "n": 457,
-  "n_avant": 457,
+  "n": 458,
+  "n_avant": 458,
   "dc": 78,
   "over": 60,
   "btts": 56,
-  "score": 16,
+  "score": 17,
   "1x2": 58,
-  "n_fav": 213,
+  "n_fav": 214,
   "serre": 72,
   "n_serre": 244,
   "base_dom": 41,
@@ -25,7 +25,7 @@
  },
  "diag": [
   "Compétitions suivies : 92 dont 16 découvertes automatiquement",
-  "Matchs trouvés aujourd'hui par compétition : eng.3 12, eng.4 12, eng.2 11, eng.1 1, por.1 1",
+  "Matchs trouvés aujourd'hui par compétition : eng.3 12, eng.2 11, eng.4 11, eng.1 1, por.1 1",
   "Matchs ignorés car illisibles : 1 (ex. crc.1 Cartaginés vs Saprissa : ZeroDivisionError float division by zero)",
   "Matchs sans données masqués (remplacés par d'autres) : 32",
   "Matchs africains affichés (à venir / live) : 0",
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:3906~e:401892113\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 3 s"
+  "Durée du run : 6 s"
  ],
  "tickets": [
   {
@@ -2216,7 +2216,7 @@
    "kickoff": "2026-12-29T20:15Z",
    "prio": 3,
    "live_score": "0-0",
-   "minute": "53'"
+   "minute": "61'"
   },
   {
    "league": "Championship",
@@ -2236,7 +2236,7 @@
    "kickoff": "2026-12-29T19:45Z",
    "prio": 9,
    "live_score": "0-3",
-   "minute": "81'"
+   "minute": "89'"
   },
   {
    "league": "Championship",
@@ -2256,7 +2256,7 @@
    "kickoff": "2026-12-29T19:45Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "84'"
+   "minute": "90'+2'"
   },
   {
    "league": "Championship",
@@ -2276,7 +2276,7 @@
    "kickoff": "2026-12-29T19:45Z",
    "prio": 9,
    "live_score": "2-2",
-   "minute": "82'"
+   "minute": "90'+1'"
   },
   {
    "league": "Championship",
@@ -2296,7 +2296,7 @@
    "kickoff": "2026-12-29T19:45Z",
    "prio": 9,
    "live_score": "3-2",
-   "minute": "86'"
+   "minute": "90'+4'"
   },
   {
    "league": "Championship",
@@ -2315,8 +2315,8 @@
    "day": "2026-12-29",
    "kickoff": "2026-12-29T19:45Z",
    "prio": 9,
-   "live_score": "2-2",
-   "minute": "81'"
+   "live_score": "3-2",
+   "minute": "90'"
   },
   {
    "league": "Championship",
@@ -2336,7 +2336,7 @@
    "kickoff": "2026-12-29T19:45Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "84'"
+   "minute": "90'+3'"
   },
   {
    "league": "Championship",
@@ -2355,8 +2355,8 @@
    "day": "2026-12-29",
    "kickoff": "2026-12-29T19:45Z",
    "prio": 9,
-   "live_score": "1-1",
-   "minute": "82'"
+   "live_score": "2-1",
+   "minute": "90'"
   },
   {
    "league": "Championship",
@@ -2376,7 +2376,7 @@
    "kickoff": "2026-12-29T19:45Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "83'"
+   "minute": "90'+2'"
   },
   {
    "league": "Championship",
@@ -2396,7 +2396,7 @@
    "kickoff": "2026-12-29T19:45Z",
    "prio": 9,
    "live_score": "0-6",
-   "minute": "84'"
+   "minute": "90'+2'"
   },
   {
    "league": "Championship",
@@ -2415,8 +2415,8 @@
    "day": "2026-12-29",
    "kickoff": "2026-12-29T20:00Z",
    "prio": 9,
-   "live_score": "2-3",
-   "minute": "67'"
+   "live_score": "2-4",
+   "minute": "75'"
   },
   {
    "league": "Championship",
@@ -2435,8 +2435,8 @@
    "day": "2026-12-29",
    "kickoff": "2026-12-29T20:15Z",
    "prio": 9,
-   "live_score": "0-0",
-   "minute": "55'"
+   "live_score": "0-1",
+   "minute": "63'"
   },
   {
    "league": "League One",
@@ -2456,7 +2456,7 @@
    "kickoff": "2026-12-29T19:45Z",
    "prio": 9,
    "live_score": "1-3",
-   "minute": "84'"
+   "minute": "90'+2'"
   },
   {
    "league": "League One",
@@ -2476,7 +2476,7 @@
    "kickoff": "2026-12-29T19:45Z",
    "prio": 9,
    "live_score": "3-1",
-   "minute": "81'"
+   "minute": "90'"
   },
   {
    "league": "League One",
@@ -2496,7 +2496,7 @@
    "kickoff": "2026-12-29T19:45Z",
    "prio": 9,
    "live_score": "0-3",
-   "minute": "82'"
+   "minute": "90'+1'"
   },
   {
    "league": "League One",
@@ -2516,7 +2516,7 @@
    "kickoff": "2026-12-29T19:45Z",
    "prio": 9,
    "live_score": "1-1",
-   "minute": "83'"
+   "minute": "90'+2'"
   },
   {
    "league": "League One",
@@ -2536,7 +2536,7 @@
    "kickoff": "2026-12-29T19:45Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "86'"
+   "minute": "90'+4'"
   },
   {
    "league": "League One",
@@ -2556,7 +2556,7 @@
    "kickoff": "2026-12-29T19:45Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "80'"
+   "minute": "88'"
   },
   {
    "league": "League One",
@@ -2575,8 +2575,8 @@
    "day": "2026-12-29",
    "kickoff": "2026-12-29T19:45Z",
    "prio": 9,
-   "live_score": "0-2",
-   "minute": "86'"
+   "live_score": "1-2",
+   "minute": "90'+5'"
   },
   {
    "league": "League One",
@@ -2596,7 +2596,7 @@
    "kickoff": "2026-12-29T19:45Z",
    "prio": 9,
    "live_score": "5-0",
-   "minute": "80'"
+   "minute": "88'"
   },
   {
    "league": "League One",
@@ -2616,7 +2616,7 @@
    "kickoff": "2026-12-29T19:45Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "82'"
+   "minute": "90'"
   },
   {
    "league": "League One",
@@ -2636,7 +2636,7 @@
    "kickoff": "2026-12-29T19:45Z",
    "prio": 9,
    "live_score": "0-1",
-   "minute": "86'"
+   "minute": "90'+4'"
   },
   {
    "league": "League One",
@@ -2656,7 +2656,7 @@
    "kickoff": "2026-12-29T19:45Z",
    "prio": 9,
    "live_score": "4-0",
-   "minute": "85'"
+   "minute": "90'+3'"
   },
   {
    "league": "League One",
@@ -2676,7 +2676,7 @@
    "kickoff": "2026-12-29T20:00Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "67'"
+   "minute": "75'"
   },
   {
    "league": "League Two",
@@ -2696,7 +2696,7 @@
    "kickoff": "2026-12-29T19:45Z",
    "prio": 9,
    "live_score": "3-2",
-   "minute": "84'"
+   "minute": "90'+3'"
   },
   {
    "league": "League Two",
@@ -2716,7 +2716,7 @@
    "kickoff": "2026-12-29T19:45Z",
    "prio": 9,
    "live_score": "3-0",
-   "minute": "84'"
+   "minute": "90'+2'"
   },
   {
    "league": "League Two",
@@ -2736,7 +2736,7 @@
    "kickoff": "2026-12-29T19:45Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "86'"
+   "minute": "90'+4'"
   },
   {
    "league": "League Two",
@@ -2756,27 +2756,7 @@
    "kickoff": "2026-12-29T19:45Z",
    "prio": 9,
    "live_score": "3-1",
-   "minute": "85'"
-  },
-  {
-   "league": "League Two",
-   "home": "Grimsby Town",
-   "away": "Oldham Athletic",
-   "status": "live",
-   "conf": 62,
-   "victoire": "Victoire Grimsby Town",
-   "score_exact": "2-1 (10%) · 3-1 (7%)",
-   "double_chance": "1X 83%",
-   "corner": "N/D",
-   "over": "Over 2.5 55%",
-   "btts": "BTTS OUI 52%",
-   "analyse": "2026-12-29 | Buts attendus Grimsby Town 2.0 - Oldham Athletic 0.9 | 1/N/2 : 62/21/17% | base sur 15 et 15 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (2 confrontations) : Grimsby Town 0V · 1N · Oldham Athletic 1V (scores : 0-0, 0-1) - trop peu pour influer  ||  Grimsby Town : 10e/24 (22 pts en 15 m.) | repos 3 j | prochains : Tranmere Rovers (League Two, 3 j), Reading (FA Cup, 12 j)  ||  Oldham Athletic : 17e/24 (17 pts en 15 m.) | repos 3 j | prochains : Crewe Alexandra (League Two, 3 j)",
-   "day": "2026-12-29",
-   "kickoff": "2026-12-29T19:45Z",
-   "prio": 9,
-   "live_score": "2-1",
-   "minute": "87'"
+   "minute": "90'+3'"
   },
   {
    "league": "League Two",
@@ -2796,7 +2776,7 @@
    "kickoff": "2026-12-29T19:45Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "85'"
+   "minute": "90'+3'"
   },
   {
    "league": "League Two",
@@ -2816,7 +2796,7 @@
    "kickoff": "2026-12-29T19:45Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "85'"
+   "minute": "90'+3'"
   },
   {
    "league": "League Two",
@@ -2835,8 +2815,8 @@
    "day": "2026-12-29",
    "kickoff": "2026-12-29T19:45Z",
    "prio": 9,
-   "live_score": "0-0",
-   "minute": "85'"
+   "live_score": "1-0",
+   "minute": "90'+3'"
   },
   {
    "league": "League Two",
@@ -2856,7 +2836,7 @@
    "kickoff": "2026-12-29T19:45Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "83'"
+   "minute": "90'+2'"
   },
   {
    "league": "League Two",
@@ -2876,7 +2856,7 @@
    "kickoff": "2026-12-29T19:45Z",
    "prio": 9,
    "live_score": "0-1",
-   "minute": "84'"
+   "minute": "90'+2'"
   },
   {
    "league": "League Two",
@@ -2895,8 +2875,8 @@
    "day": "2026-12-29",
    "kickoff": "2026-12-29T19:45Z",
    "prio": 9,
-   "live_score": "0-1",
-   "minute": "84'"
+   "live_score": "1-1",
+   "minute": "90'+3'"
   },
   {
    "league": "League Two",
@@ -2916,7 +2896,7 @@
    "kickoff": "2026-12-29T19:45Z",
    "prio": 9,
    "live_score": "2-2",
-   "minute": "82'"
+   "minute": "90'+1'"
   },
   {
    "league": "Liga Portugal",
@@ -2936,7 +2916,7 @@
    "kickoff": "2026-12-29T20:45Z",
    "prio": 9,
    "live_score": "2-1",
-   "minute": "38'"
+   "minute": "45'+1'"
   },
   {
    "league": "Premier League",
@@ -3441,6 +3421,26 @@
    "day": "2026-12-31",
    "kickoff": "2026-12-31T11:00Z",
    "prio": 13
+  },
+  {
+   "league": "League Two",
+   "home": "Grimsby Town",
+   "away": "Oldham Athletic",
+   "status": "finished",
+   "conf": 62,
+   "victoire": "Victoire Grimsby Town",
+   "score_exact": "2-1 (10%) · 3-1 (7%)",
+   "double_chance": "1X 83%",
+   "corner": "N/D",
+   "over": "Over 2.5 55%",
+   "btts": "BTTS OUI 52%",
+   "analyse": "Resultat 2-1 | 1X2 OK | DC OK | O/U OK | BTTS OK | Score OK | pronostic fige avant match",
+   "contexte": "Face-à-face (2 confrontations) : Grimsby Town 0V · 1N · Oldham Athletic 1V (scores : 0-0, 0-1) - trop peu pour influer  ||  Grimsby Town : 10e/24 (22 pts en 15 m.) | repos 3 j | prochains : Tranmere Rovers (League Two, 3 j), Reading (FA Cup, 12 j)  ||  Oldham Athletic : 17e/24 (17 pts en 15 m.) | repos 3 j | prochains : Crewe Alexandra (League Two, 3 j)",
+   "day": "2026-12-29",
+   "kickoff": "2026-12-29T19:45Z",
+   "prio": 9,
+   "live_score": "2-1",
+   "minute": "FT"
   },
   {
    "league": "Premier League",
@@ -4220,26 +4220,6 @@
    "kickoff": "2026-12-26T17:15Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "FT"
-  },
-  {
-   "league": "Serie B",
-   "home": "US Avellino",
-   "away": "Juve Stabia",
-   "status": "finished",
-   "conf": 55,
-   "victoire": "Victoire US Avellino",
-   "score_exact": "2-1 (10%) · 3-1 (6%)",
-   "double_chance": "1X 78%",
-   "corner": "N/D",
-   "over": "Over 2.5 55%",
-   "btts": "BTTS OUI 54%",
-   "analyse": "Resultat 6-0 | 1X2 OK | DC OK | O/U OK | BTTS RATE | Score RATE | pronostic fige avant match",
-   "contexte": "Face-à-face (2 confrontations) : US Avellino 0V · 1N · Juve Stabia 1V (scores : 0-2, 0-0) - trop peu pour influer  ||  US Avellino : 7e/20 (21 pts en 15 m.) | repos 7 j  ||  Juve Stabia : 10e/20 (20 pts en 15 m.) | repos 7 j | prochains : Sampdoria (Serie B, 14 j)",
-   "day": "2026-12-26",
-   "kickoff": "2026-12-26T16:15Z",
-   "prio": 9,
-   "live_score": "6-0",
    "minute": "FT"
   }
  ]
