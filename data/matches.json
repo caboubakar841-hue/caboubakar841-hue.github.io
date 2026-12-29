@@ -1,7 +1,7 @@
 {
- "date": "2026-12-29 20:03 UTC",
+ "date": "2026-12-29 20:11 UTC",
  "version": "V17",
- "ts": "2026-12-29T20:03:19.822789+00:00",
+ "ts": "2026-12-29T20:11:53.601354+00:00",
  "stats": {
   "n": 454,
   "n_avant": 454,
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:3906~e:401892113\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 3 s"
+  "Durée du run : 4 s"
  ],
  "tickets": [
   {
@@ -2138,8 +2138,8 @@
    "day": "2026-12-29",
    "kickoff": "2026-12-29T19:30Z",
    "prio": 3,
-   "live_score": "0-1",
-   "minute": "33'"
+   "live_score": "0-3",
+   "minute": "41'"
   },
   {
    "league": "Premier League",
@@ -2158,8 +2158,8 @@
    "day": "2026-12-29",
    "kickoff": "2026-12-29T19:30Z",
    "prio": 3,
-   "live_score": "1-0",
-   "minute": "33'"
+   "live_score": "1-1",
+   "minute": "42'"
   },
   {
    "league": "Championship",
@@ -2179,7 +2179,7 @@
    "kickoff": "2026-12-29T19:45Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "18'"
+   "minute": "27'"
   },
   {
    "league": "Championship",
@@ -2199,7 +2199,7 @@
    "kickoff": "2026-12-29T19:45Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "18'"
+   "minute": "26'"
   },
   {
    "league": "Championship",
@@ -2219,7 +2219,7 @@
    "kickoff": "2026-12-29T19:45Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "18'"
+   "minute": "26'"
   },
   {
    "league": "Championship",
@@ -2239,7 +2239,7 @@
    "kickoff": "2026-12-29T19:45Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "18'"
+   "minute": "27'"
   },
   {
    "league": "Championship",
@@ -2259,7 +2259,7 @@
    "kickoff": "2026-12-29T19:45Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "18'"
+   "minute": "27'"
   },
   {
    "league": "Championship",
@@ -2279,7 +2279,7 @@
    "kickoff": "2026-12-29T19:45Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "18'"
+   "minute": "27'"
   },
   {
    "league": "Championship",
@@ -2299,7 +2299,7 @@
    "kickoff": "2026-12-29T19:45Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "18'"
+   "minute": "26'"
   },
   {
    "league": "Championship",
@@ -2319,7 +2319,7 @@
    "kickoff": "2026-12-29T19:45Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "18'"
+   "minute": "27'"
   },
   {
    "league": "Championship",
@@ -2338,8 +2338,8 @@
    "day": "2026-12-29",
    "kickoff": "2026-12-29T19:45Z",
    "prio": 9,
-   "live_score": "0-0",
-   "minute": "17'"
+   "live_score": "0-1",
+   "minute": "26'"
   },
   {
    "league": "Championship",
@@ -2359,7 +2359,7 @@
    "kickoff": "2026-12-29T20:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "2'"
+   "minute": "11'"
   },
   {
    "league": "League One",
@@ -2379,7 +2379,7 @@
    "kickoff": "2026-12-29T19:45Z",
    "prio": 9,
    "live_score": "0-1",
-   "minute": "18'"
+   "minute": "26'"
   },
   {
    "league": "League One",
@@ -2399,7 +2399,7 @@
    "kickoff": "2026-12-29T19:45Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "18'"
+   "minute": "26'"
   },
   {
    "league": "League One",
@@ -2418,8 +2418,8 @@
    "day": "2026-12-29",
    "kickoff": "2026-12-29T19:45Z",
    "prio": 9,
-   "live_score": "0-0",
-   "minute": "18'"
+   "live_score": "0-1",
+   "minute": "26'"
   },
   {
    "league": "League One",
@@ -2439,7 +2439,7 @@
    "kickoff": "2026-12-29T19:45Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "18'"
+   "minute": "27'"
   },
   {
    "league": "League One",
@@ -2459,7 +2459,7 @@
    "kickoff": "2026-12-29T19:45Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "18'"
+   "minute": "27'"
   },
   {
    "league": "League One",
@@ -2479,7 +2479,7 @@
    "kickoff": "2026-12-29T19:45Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "17'"
+   "minute": "26'"
   },
   {
    "league": "League One",
@@ -2499,7 +2499,7 @@
    "kickoff": "2026-12-29T19:45Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "18'"
+   "minute": "27'"
   },
   {
    "league": "League One",
@@ -2519,7 +2519,7 @@
    "kickoff": "2026-12-29T19:45Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "17'"
+   "minute": "25'"
   },
   {
    "league": "League One",
@@ -2539,7 +2539,7 @@
    "kickoff": "2026-12-29T19:45Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "18'"
+   "minute": "27'"
   },
   {
    "league": "League One",
@@ -2559,7 +2559,7 @@
    "kickoff": "2026-12-29T19:45Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "18'"
+   "minute": "27'"
   },
   {
    "league": "League One",
@@ -2579,7 +2579,7 @@
    "kickoff": "2026-12-29T19:45Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "18'"
+   "minute": "27'"
   },
   {
    "league": "League One",
@@ -2599,7 +2599,7 @@
    "kickoff": "2026-12-29T20:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "3'"
+   "minute": "11'"
   },
   {
    "league": "League Two",
@@ -2619,7 +2619,7 @@
    "kickoff": "2026-12-29T19:45Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "16'"
+   "minute": "25'"
   },
   {
    "league": "League Two",
@@ -2639,7 +2639,7 @@
    "kickoff": "2026-12-29T19:45Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "18'"
+   "minute": "27'"
   },
   {
    "league": "League Two",
@@ -2659,7 +2659,7 @@
    "kickoff": "2026-12-29T19:45Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "18'"
+   "minute": "27'"
   },
   {
    "league": "League Two",
@@ -2679,7 +2679,7 @@
    "kickoff": "2026-12-29T19:45Z",
    "prio": 9,
    "live_score": "1-1",
-   "minute": "18'"
+   "minute": "27'"
   },
   {
    "league": "League Two",
@@ -2698,8 +2698,8 @@
    "day": "2026-12-29",
    "kickoff": "2026-12-29T19:45Z",
    "prio": 9,
-   "live_score": "0-0",
-   "minute": "18'"
+   "live_score": "1-0",
+   "minute": "27'"
   },
   {
    "league": "League Two",
@@ -2719,7 +2719,7 @@
    "kickoff": "2026-12-29T19:45Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "18'"
+   "minute": "26'"
   },
   {
    "league": "League Two",
@@ -2739,7 +2739,7 @@
    "kickoff": "2026-12-29T19:45Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "18'"
+   "minute": "27'"
   },
   {
    "league": "League Two",
@@ -2759,7 +2759,7 @@
    "kickoff": "2026-12-29T19:45Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "18'"
+   "minute": "27'"
   },
   {
    "league": "League Two",
@@ -2779,7 +2779,7 @@
    "kickoff": "2026-12-29T19:45Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "17'"
+   "minute": "26'"
   },
   {
    "league": "League Two",
@@ -2799,7 +2799,7 @@
    "kickoff": "2026-12-29T19:45Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "17'"
+   "minute": "26'"
   },
   {
    "league": "League Two",
@@ -2819,7 +2819,7 @@
    "kickoff": "2026-12-29T19:45Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "18'"
+   "minute": "27'"
   },
   {
    "league": "League Two",
@@ -2839,7 +2839,7 @@
    "kickoff": "2026-12-29T19:45Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "16'"
+   "minute": "25'"
   },
   {
    "league": "Liga Portugal",
@@ -2859,7 +2859,7 @@
    "kickoff": "2026-12-29T18:45Z",
    "prio": 9,
    "live_score": "1-2",
-   "minute": "60'"
+   "minute": "68'"
   },
   {
    "league": "Premier League",
