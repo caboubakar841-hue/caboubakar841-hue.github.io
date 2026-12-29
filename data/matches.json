@@ -1,7 +1,7 @@
 {
- "date": "2026-12-29 16:15 UTC",
+ "date": "2026-12-29 16:24 UTC",
  "version": "V17",
- "ts": "2026-12-29T16:15:52.974663+00:00",
+ "ts": "2026-12-29T16:24:14.047376+00:00",
  "stats": {
   "n": 453,
   "n_avant": 453,
@@ -29,12 +29,12 @@
   "Matchs ignorés car illisibles : 1 (ex. crc.1 Cartaginés vs Saprissa : ZeroDivisionError float division by zero)",
   "Matchs sans données masqués (remplacés par d'autres) : 32",
   "Matchs africains affichés (à venir / live) : 0",
-  "Matchs ajoutés par le filet « tous les matchs ESPN » : 32",
+  "Matchs ajoutés par le filet « tous les matchs ESPN » : 31",
   "Cartes à venir affichées : 40 (jours : 2026-12-29, 2026-12-30, 2026-12-31)",
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:3906~e:401892113\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 3 s"
+  "Durée du run : 4 s"
  ],
  "tickets": [
   {
@@ -2842,6 +2842,26 @@
    "prio": 9
   },
   {
+   "league": "Club Friendly",
+   "home": "Londrina",
+   "away": "Operário MS",
+   "status": "finished",
+   "conf": 80,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "2-1 (8%) · 1-2 (7%)",
+   "double_chance": "12 80%",
+   "corner": "N/D",
+   "over": "Over 2.5 76%",
+   "btts": "BTTS OUI 75%",
+   "analyse": "Resultat 1-1 | 1X2 RATE | DC RATE | O/U RATE | BTTS OK | Score RATE | pronostic fige avant match",
+   "contexte": "⚠️ Peu ou pas de données pour : Operário MS (estimation neutre, très incertaine). Londrina : repos 48 j  ||  Operário MS",
+   "day": "2026-12-29",
+   "kickoff": "2026-12-29T13:00Z",
+   "prio": 13,
+   "live_score": "1-1",
+   "minute": "FT"
+  },
+  {
    "league": "A-League",
    "home": "Melbourne Victory",
    "away": "Wellington Phoenix",
@@ -3619,26 +3639,6 @@
    "kickoff": "2026-12-26T15:00Z",
    "prio": 3,
    "live_score": "0-0",
-   "minute": "FT"
-  },
-  {
-   "league": "Premier League",
-   "home": "Tottenham Hotspur",
-   "away": "AFC Bournemouth",
-   "status": "finished",
-   "conf": 77,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "1-0 (13%) · 0-1 (12%)",
-   "double_chance": "12 77%",
-   "corner": "N/D",
-   "over": "Under 2.5 58%",
-   "btts": "BTTS NON 55%",
-   "analyse": "Resultat 1-0 | 1X2 OK | DC OK | O/U OK | BTTS OK | Score OK | pronostic fige avant match",
-   "contexte": "Face-à-face (8 confrontations) : Tottenham Hotspur 3V · 1N · AFC Bournemouth 4V (scores : 2-3 x2, 0-1 x2, 3-2)  ||  Tottenham Hotspur : 10e/20 (19 pts en 13 m.) | repos 7 j | prochains : Brighton & Hove Albion (Premier League, 3 j), Manchester City (Premier League, 8 j), Fulham (Premier League, 11 j)  ||  AFC Bournemouth : 7e/20 (21 pts en 13 m.) | repos 7 j | prochains : Crystal Palace (Premier League, 4 j), Aston Villa (Premier League, 7 j), Brighton & Hove Albion (Premier League, 10 j)",
-   "day": "2026-12-26",
-   "kickoff": "2026-12-26T15:00Z",
-   "prio": 3,
-   "live_score": "1-0",
    "minute": "FT"
   }
  ]
