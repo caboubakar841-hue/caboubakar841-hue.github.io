@@ -1,31 +1,31 @@
 {
- "date": "2026-12-29 21:52 UTC",
+ "date": "2026-12-29 22:01 UTC",
  "version": "V17",
- "ts": "2026-12-29T21:52:42.198683+00:00",
+ "ts": "2026-12-29T22:01:03.207985+00:00",
  "stats": {
-  "n": 489,
-  "n_avant": 489,
+  "n": 491,
+  "n_avant": 491,
   "dc": 78,
   "over": 59,
   "btts": 56,
-  "score": 17,
+  "score": 16,
   "1x2": 57,
-  "n_fav": 228,
+  "n_fav": 230,
   "serre": 72,
   "n_serre": 261,
-  "base_dom": 42,
+  "base_dom": 41,
   "n_euro": 3,
   "dc_euro": 33,
-  "n_ctx": 313,
-  "brier_ctx": 0.601,
-  "brier_base": 0.608,
-  "n_h2h": 260,
-  "brier_h2h": 0.601,
-  "brier_noh2h": 0.609
+  "n_ctx": 315,
+  "brier_ctx": 0.603,
+  "brier_base": 0.611,
+  "n_h2h": 262,
+  "brier_h2h": 0.604,
+  "brier_noh2h": 0.613
  },
  "diag": [
   "Compétitions suivies : 92 dont 16 découvertes automatiquement",
-  "Matchs trouvés aujourd'hui par compétition : eng.2 2, eng.1 1, eng.3 1, por.1 1",
+  "Matchs trouvés aujourd'hui par compétition : eng.1 1, eng.2 1, por.1 1",
   "Matchs ignorés car illisibles : 1 (ex. crc.1 Cartaginés vs Saprissa : ZeroDivisionError float division by zero)",
   "Matchs sans données masqués (remplacés par d'autres) : 32",
   "Matchs africains affichés (à venir / live) : 0",
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:3906~e:401892113\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 3 s"
+  "Durée du run : 6 s"
  ],
  "tickets": [
   {
@@ -401,8 +401,8 @@
        "pick": "Over 1.5 buts",
        "code": "O15",
        "p": 89,
-       "ok": null,
-       "score": null
+       "ok": true,
+       "score": "3-4"
       },
       {
        "id": "401879186",
@@ -2216,27 +2216,7 @@
    "kickoff": "2026-12-29T20:15Z",
    "prio": 3,
    "live_score": "0-0",
-   "minute": "78'"
-  },
-  {
-   "league": "Championship",
-   "home": "Birmingham City",
-   "away": "Cardiff City",
-   "status": "live",
-   "conf": 57,
-   "victoire": "Victoire Birmingham City",
-   "score_exact": "2-1 (8%) · 3-1 (7%)",
-   "double_chance": "12 85%",
-   "corner": "N/D",
-   "over": "Over 2.5 74%",
-   "btts": "BTTS OUI 67%",
-   "analyse": "2026-12-29 | Buts attendus Birmingham City 2.5 - Cardiff City 1.3 | 1/N/2 : 57/15/28% | base sur 16 et 16 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (4 confrontations) : Birmingham City 1V · 0N · Cardiff City 3V (scores : 0-1 x3, 1-0)  ||  Birmingham City : 4e/24 (29 pts en 16 m.) | enjeu fort (proche d'une zone cle) | repos 3 j | prochains : Portsmouth (Championship, 3 j), Shrewsbury Town (FA Cup, 11 j)  ||  Cardiff City : 11e/24 (24 pts en 16 m.) | repos 3 j | prochains : Southampton (Championship, 3 j), Milton Keynes Dons (FA Cup, 11 j)",
-   "day": "2026-12-29",
-   "kickoff": "2026-12-29T20:00Z",
-   "prio": 9,
-   "live_score": "2-4",
-   "minute": "90'+3'"
+   "minute": "86'"
   },
   {
    "league": "Championship",
@@ -2255,28 +2235,8 @@
    "day": "2026-12-29",
    "kickoff": "2026-12-29T20:15Z",
    "prio": 9,
-   "live_score": "0-1",
-   "minute": "80'"
-  },
-  {
-   "league": "League One",
-   "home": "Reading",
-   "away": "Peterborough United",
-   "status": "live",
-   "conf": 59,
-   "victoire": "Victoire Reading",
-   "score_exact": "2-1 (9%) · 3-1 (6%)",
-   "double_chance": "1X 81%",
-   "corner": "N/D",
-   "over": "Over 2.5 58%",
-   "btts": "BTTS OUI 55%",
-   "analyse": "2026-12-29 | Buts attendus Reading 2.2 - Peterborough United 0.9 | 1/N/2 : 59/22/19% | base sur 16 et 15 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (6 confrontations) : Reading 2V · 2N · Peterborough United 2V (scores : 0-1, 2-2, 2-1)  ||  Reading : 5e/24 (27 pts en 16 m.) | enjeu fort (proche d'une zone cle) | repos 3 j | prochains : Milton Keynes Dons (League One, 3 j), Grimsby Town (FA Cup, 12 j)  ||  Peterborough United : 19e/24 (14 pts en 15 m.) | repos 3 j | prochains : AFC Wimbledon (League One, 3 j)",
-   "day": "2026-12-29",
-   "kickoff": "2026-12-29T20:00Z",
-   "prio": 9,
-   "live_score": "1-2",
-   "minute": "90'+2'"
+   "live_score": "0-3",
+   "minute": "88'"
   },
   {
    "league": "Liga Portugal",
@@ -2296,7 +2256,7 @@
    "kickoff": "2026-12-29T20:45Z",
    "prio": 9,
    "live_score": "2-1",
-   "minute": "HT"
+   "minute": "50'"
   },
   {
    "league": "Premier League",
@@ -2801,6 +2761,46 @@
    "day": "2026-12-31",
    "kickoff": "2026-12-31T11:00Z",
    "prio": 13
+  },
+  {
+   "league": "Championship",
+   "home": "Birmingham City",
+   "away": "Cardiff City",
+   "status": "finished",
+   "conf": 57,
+   "victoire": "Victoire Birmingham City",
+   "score_exact": "2-1 (8%) · 3-1 (7%)",
+   "double_chance": "12 85%",
+   "corner": "N/D",
+   "over": "Over 2.5 74%",
+   "btts": "BTTS OUI 67%",
+   "analyse": "Resultat 3-4 | 1X2 RATE | DC OK | O/U OK | BTTS OK | Score RATE | pronostic fige avant match",
+   "contexte": "Face-à-face (4 confrontations) : Birmingham City 1V · 0N · Cardiff City 3V (scores : 0-1 x3, 1-0)  ||  Birmingham City : 4e/24 (29 pts en 16 m.) | enjeu fort (proche d'une zone cle) | repos 3 j | prochains : Portsmouth (Championship, 3 j), Shrewsbury Town (FA Cup, 11 j)  ||  Cardiff City : 11e/24 (24 pts en 16 m.) | repos 3 j | prochains : Southampton (Championship, 3 j), Milton Keynes Dons (FA Cup, 11 j)",
+   "day": "2026-12-29",
+   "kickoff": "2026-12-29T20:00Z",
+   "prio": 9,
+   "live_score": "3-4",
+   "minute": "FT"
+  },
+  {
+   "league": "League One",
+   "home": "Reading",
+   "away": "Peterborough United",
+   "status": "finished",
+   "conf": 59,
+   "victoire": "Victoire Reading",
+   "score_exact": "2-1 (9%) · 3-1 (6%)",
+   "double_chance": "1X 81%",
+   "corner": "N/D",
+   "over": "Over 2.5 58%",
+   "btts": "BTTS OUI 55%",
+   "analyse": "Resultat 1-2 | 1X2 RATE | DC RATE | O/U OK | BTTS OK | Score RATE | pronostic fige avant match",
+   "contexte": "Face-à-face (6 confrontations) : Reading 2V · 2N · Peterborough United 2V (scores : 0-1, 2-2, 2-1)  ||  Reading : 5e/24 (27 pts en 16 m.) | enjeu fort (proche d'une zone cle) | repos 3 j | prochains : Milton Keynes Dons (League One, 3 j), Grimsby Town (FA Cup, 12 j)  ||  Peterborough United : 19e/24 (14 pts en 15 m.) | repos 3 j | prochains : AFC Wimbledon (League One, 3 j)",
+   "day": "2026-12-29",
+   "kickoff": "2026-12-29T20:00Z",
+   "prio": 9,
+   "live_score": "1-2",
+   "minute": "FT"
   },
   {
    "league": "Championship",
@@ -3560,46 +3560,6 @@
    "kickoff": "2026-12-29T08:45Z",
    "prio": 12,
    "live_score": "1-2",
-   "minute": "FT"
-  },
-  {
-   "league": "Club Friendly",
-   "home": "Tijuana",
-   "away": "Puebla",
-   "status": "finished",
-   "conf": 56,
-   "victoire": "Victoire Tijuana",
-   "score_exact": "2-1 (10%) · 3-1 (6%)",
-   "double_chance": "1X 79%",
-   "corner": "N/D",
-   "over": "Over 2.5 55%",
-   "btts": "BTTS OUI 55%",
-   "analyse": "Resultat 1-0 | 1X2 OK | DC OK | O/U RATE | BTTS RATE | Score RATE | pronostic fige avant match",
-   "contexte": "Tijuana : repos 38 j | prochains : Guadalajara (Liga MX, 12 j)  ||  Puebla : repos 38 j | prochains : Toluca (Liga MX, 13 j)",
-   "day": "2026-12-28",
-   "kickoff": "2026-12-28T21:00Z",
-   "prio": 13,
-   "live_score": "1-0",
-   "minute": "FT"
-  },
-  {
-   "league": "Liga Portugal",
-   "home": "FC Porto",
-   "away": "C.D. Nacional",
-   "status": "finished",
-   "conf": 70,
-   "victoire": "Victoire FC Porto",
-   "score_exact": "2-1 (10%) · 3-1 (7%)",
-   "double_chance": "1X 85%",
-   "corner": "N/D",
-   "over": "Over 2.5 61%",
-   "btts": "BTTS OUI 51%",
-   "analyse": "Resultat 3-1 | 1X2 OK | DC OK | O/U OK | BTTS OK | Score OK | pronostic fige avant match",
-   "contexte": "Face-à-face (4 confrontations) : FC Porto 3V · 0N · C.D. Nacional 1V (scores : 1-0 x2, 0-2, 3-0)  ||  FC Porto : 1e/18 (25 pts en 9 m.) | repos 7 j | prochains : Braga (Liga Portugal, 13 j)  ||  C.D. Nacional : 11e/18 (13 pts en 9 m.) | repos 8 j | prochains : Gil Vicente (Liga Portugal, 13 j)",
-   "day": "2026-12-28",
-   "kickoff": "2026-12-28T20:45Z",
-   "prio": 9,
-   "live_score": "3-1",
    "minute": "FT"
   }
  ]
