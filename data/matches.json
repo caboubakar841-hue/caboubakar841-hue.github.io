@@ -1,10 +1,10 @@
 {
- "date": "2026-12-29 21:44 UTC",
+ "date": "2026-12-29 21:52 UTC",
  "version": "V17",
- "ts": "2026-12-29T21:44:18.400429+00:00",
+ "ts": "2026-12-29T21:52:42.198683+00:00",
  "stats": {
-  "n": 488,
-  "n_avant": 488,
+  "n": 489,
+  "n_avant": 489,
   "dc": 78,
   "over": 59,
   "btts": 56,
@@ -12,8 +12,8 @@
   "1x2": 57,
   "n_fav": 228,
   "serre": 72,
-  "n_serre": 260,
-  "base_dom": 41,
+  "n_serre": 261,
+  "base_dom": 42,
   "n_euro": 3,
   "dc_euro": 33,
   "n_ctx": 313,
@@ -25,7 +25,7 @@
  },
  "diag": [
   "Compétitions suivies : 92 dont 16 découvertes automatiquement",
-  "Matchs trouvés aujourd'hui par compétition : eng.2 2, eng.3 2, eng.1 1, por.1 1",
+  "Matchs trouvés aujourd'hui par compétition : eng.2 2, eng.1 1, eng.3 1, por.1 1",
   "Matchs ignorés car illisibles : 1 (ex. crc.1 Cartaginés vs Saprissa : ZeroDivisionError float division by zero)",
   "Matchs sans données masqués (remplacés par d'autres) : 32",
   "Matchs africains affichés (à venir / live) : 0",
@@ -2216,7 +2216,7 @@
    "kickoff": "2026-12-29T20:15Z",
    "prio": 3,
    "live_score": "0-0",
-   "minute": "69'"
+   "minute": "78'"
   },
   {
    "league": "Championship",
@@ -2236,7 +2236,7 @@
    "kickoff": "2026-12-29T20:00Z",
    "prio": 9,
    "live_score": "2-4",
-   "minute": "84'"
+   "minute": "90'+3'"
   },
   {
    "league": "Championship",
@@ -2256,27 +2256,7 @@
    "kickoff": "2026-12-29T20:15Z",
    "prio": 9,
    "live_score": "0-1",
-   "minute": "72'"
-  },
-  {
-   "league": "League One",
-   "home": "Sheffield Wednesday",
-   "away": "Mansfield Town",
-   "status": "live",
-   "conf": 73,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "1-0 (12%) · 0-1 (9%)",
-   "double_chance": "12 73%",
-   "corner": "N/D",
-   "over": "Under 2.5 56%",
-   "btts": "BTTS NON 51%",
-   "analyse": "2026-12-29 | Buts attendus Sheffield Wednesday 1.4 - Mansfield Town 1.1 | 1/N/2 : 43/27/30% | base sur 15 et 14 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Sheffield Wednesday : 17e/24 (16 pts en 15 m.) | repos 3 j | prochains : Huddersfield Town (League One, 3 j)  ||  Mansfield Town : 18e/24 (15 pts en 14 m.) | repos 3 j | prochains : Cambridge United (League One, 4 j), Tottenham Hotspur (FA Cup, 12 j)",
-   "day": "2026-12-29",
-   "kickoff": "2026-12-29T19:45Z",
-   "prio": 9,
-   "live_score": "5-0",
-   "minute": "90'+6'"
+   "minute": "80'"
   },
   {
    "league": "League One",
@@ -2295,8 +2275,8 @@
    "day": "2026-12-29",
    "kickoff": "2026-12-29T20:00Z",
    "prio": 9,
-   "live_score": "1-0",
-   "minute": "84'"
+   "live_score": "1-2",
+   "minute": "90'+2'"
   },
   {
    "league": "Liga Portugal",
@@ -3144,6 +3124,26 @@
   },
   {
    "league": "League One",
+   "home": "Sheffield Wednesday",
+   "away": "Mansfield Town",
+   "status": "finished",
+   "conf": 73,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "1-0 (12%) · 0-1 (9%)",
+   "double_chance": "12 73%",
+   "corner": "N/D",
+   "over": "Under 2.5 56%",
+   "btts": "BTTS NON 51%",
+   "analyse": "Resultat 5-0 | 1X2 OK | DC OK | O/U RATE | BTTS OK | Score RATE | pronostic fige avant match",
+   "contexte": "Sheffield Wednesday : 17e/24 (16 pts en 15 m.) | repos 3 j | prochains : Huddersfield Town (League One, 3 j)  ||  Mansfield Town : 18e/24 (15 pts en 14 m.) | repos 3 j | prochains : Cambridge United (League One, 4 j), Tottenham Hotspur (FA Cup, 12 j)",
+   "day": "2026-12-29",
+   "kickoff": "2026-12-29T19:45Z",
+   "prio": 9,
+   "live_score": "5-0",
+   "minute": "FT"
+  },
+  {
+   "league": "League One",
    "home": "Stockport County",
    "away": "Huddersfield Town",
    "status": "finished",
@@ -3600,26 +3600,6 @@
    "kickoff": "2026-12-28T20:45Z",
    "prio": 9,
    "live_score": "3-1",
-   "minute": "FT"
-  },
-  {
-   "league": "Liga Portugal",
-   "home": "Gil Vicente",
-   "away": "Arouca",
-   "status": "finished",
-   "conf": 75,
-   "victoire": "Serré : Nul ou Arouca",
-   "score_exact": "0-0 (21%) · 0-1 (15%)",
-   "double_chance": "X2 75%",
-   "corner": "N/D",
-   "over": "Under 2.5 75%",
-   "btts": "BTTS NON 63%",
-   "analyse": "Resultat 1-1 | 1X2 OK | DC OK | O/U OK | BTTS RATE | Score RATE | pronostic fige avant match",
-   "contexte": "Face-à-face (8 confrontations) : Gil Vicente 0V · 5N · Arouca 3V (scores : 1-1 x3, 2-2 x2, 0-1)  ||  Gil Vicente : 5e/18 (17 pts en 10 m.) | repos 9 j | prochains : C.D. Nacional (Liga Portugal, 13 j)  ||  Arouca : 8e/18 (13 pts en 9 m.) | repos 9 j | prochains : Benfica (Liga Portugal, 13 j)",
-   "day": "2026-12-28",
-   "kickoff": "2026-12-28T18:45Z",
-   "prio": 9,
-   "live_score": "1-1",
    "minute": "FT"
   }
  ]
