@@ -1,31 +1,31 @@
 {
- "date": "2026-12-29 10:39 UTC",
+ "date": "2026-12-29 10:47 UTC",
  "version": "V17",
- "ts": "2026-12-29T10:39:01.800738+00:00",
+ "ts": "2026-12-29T10:47:32.240214+00:00",
  "stats": {
-  "n": 452,
-  "n_avant": 452,
+  "n": 453,
+  "n_avant": 453,
   "dc": 78,
   "over": 60,
   "btts": 56,
-  "score": 16,
+  "score": 17,
   "1x2": 58,
   "n_fav": 212,
-  "serre": 72,
-  "n_serre": 240,
+  "serre": 73,
+  "n_serre": 241,
   "base_dom": 41,
   "n_euro": 3,
   "dc_euro": 33,
-  "n_ctx": 289,
+  "n_ctx": 290,
   "brier_ctx": 0.6,
-  "brier_base": 0.608,
-  "n_h2h": 244,
+  "brier_base": 0.607,
+  "n_h2h": 245,
   "brier_h2h": 0.596,
   "brier_noh2h": 0.605
  },
  "diag": [
   "Compétitions suivies : 92 dont 16 découvertes automatiquement",
-  "Matchs trouvés aujourd'hui par compétition : eng.2 12, eng.3 12, eng.4 12, eng.1 3, por.1 2, aus.1 1",
+  "Matchs trouvés aujourd'hui par compétition : eng.2 12, eng.3 12, eng.4 12, eng.1 3, por.1 2",
   "Matchs ignorés car illisibles : 1 (ex. crc.1 Cartaginés vs Saprissa : ZeroDivisionError float division by zero)",
   "Matchs sans données masqués (remplacés par d'autres) : 32",
   "Matchs africains affichés (à venir / live) : 0",
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:3906~e:401892113\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 10 s"
+  "Durée du run : 3 s"
  ],
  "tickets": [
   {
@@ -2122,26 +2122,6 @@
  ],
  "matches": [
   {
-   "league": "A-League",
-   "home": "Melbourne Victory",
-   "away": "Wellington Phoenix",
-   "status": "live",
-   "conf": 81,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "2-1 (9%) · 1-2 (8%)",
-   "double_chance": "12 81%",
-   "corner": "N/D",
-   "over": "Over 2.5 50%",
-   "btts": "BTTS OUI 51%",
-   "analyse": "2026-12-29 | Buts attendus Melbourne Victory 1.2 - Wellington Phoenix 1.4 | 1/N/2 : 41/19/41% | base sur 8 et 8 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (8 confrontations) : Melbourne Victory 5V · 0N · Wellington Phoenix 3V (scores : 0-1 x2, 3-2 x2, 2-1)  ||  Melbourne Victory : repos 10 j | prochains : Perth Glory FC (A-League, 5 j), Brisbane Roar FC (A-League, 11 j)  ||  Wellington Phoenix : repos 10 j | prochains : Newcastle Jets (A-League, 4 j), Melbourne City FC (A-League, 12 j)",
-   "day": "2026-12-29",
-   "kickoff": "2026-12-29T08:45Z",
-   "prio": 12,
-   "live_score": "1-2",
-   "minute": "90'+3'"
-  },
-  {
    "league": "Premier League",
    "home": "Hull City",
    "away": "Leeds United",
@@ -2860,6 +2840,26 @@
    "day": "2026-12-29",
    "kickoff": "2026-12-29T20:15Z",
    "prio": 9
+  },
+  {
+   "league": "A-League",
+   "home": "Melbourne Victory",
+   "away": "Wellington Phoenix",
+   "status": "finished",
+   "conf": 81,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "2-1 (9%) · 1-2 (8%)",
+   "double_chance": "12 81%",
+   "corner": "N/D",
+   "over": "Over 2.5 50%",
+   "btts": "BTTS OUI 51%",
+   "analyse": "Resultat 1-2 | 1X2 OK | DC OK | O/U OK | BTTS OK | Score OK | pronostic fige avant match",
+   "contexte": "Face-à-face (8 confrontations) : Melbourne Victory 5V · 0N · Wellington Phoenix 3V (scores : 0-1 x2, 3-2 x2, 2-1)  ||  Melbourne Victory : repos 10 j | prochains : Perth Glory FC (A-League, 5 j), Brisbane Roar FC (A-League, 11 j)  ||  Wellington Phoenix : repos 10 j | prochains : Newcastle Jets (A-League, 4 j), Melbourne City FC (A-League, 12 j)",
+   "day": "2026-12-29",
+   "kickoff": "2026-12-29T08:45Z",
+   "prio": 12,
+   "live_score": "1-2",
+   "minute": "FT"
   },
   {
    "league": "Club Friendly",
@@ -3639,26 +3639,6 @@
    "kickoff": "2026-12-26T15:00Z",
    "prio": 3,
    "live_score": "1-0",
-   "minute": "FT"
-  },
-  {
-   "league": "Championship",
-   "home": "Blackburn Rovers",
-   "away": "Birmingham City",
-   "status": "finished",
-   "conf": 82,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "1-2 (9%) · 2-1 (9%)",
-   "double_chance": "12 82%",
-   "corner": "N/D",
-   "over": "Over 2.5 60%",
-   "btts": "BTTS OUI 59%",
-   "analyse": "Resultat 0-2 | 1X2 OK | DC OK | O/U RATE | BTTS RATE | Score RATE | pronostic fige avant match",
-   "contexte": "Face-à-face (6 confrontations) : Blackburn Rovers 3V · 0N · Birmingham City 3V (scores : 0-1 x2, 2-1, 4-2)  ||  Blackburn Rovers : 12e/24 (24 pts en 16 m.) | repos 7 j | prochains : Wrexham (Championship, 3 j), Derby County (Championship, 6 j)  ||  Birmingham City : 4e/24 (29 pts en 16 m.) | enjeu fort (proche d'une zone cle) | repos 7 j | prochains : Cardiff City (Championship, 3 j), Portsmouth (Championship, 6 j), Shrewsbury Town (FA Cup, 14 j)",
-   "day": "2026-12-26",
-   "kickoff": "2026-12-26T15:00Z",
-   "prio": 9,
-   "live_score": "0-2",
    "minute": "FT"
   }
  ]
