@@ -1,7 +1,7 @@
 {
- "date": "2026-12-29 08:40 UTC",
+ "date": "2026-12-29 08:49 UTC",
  "version": "V17",
- "ts": "2026-12-29T08:40:38.558380+00:00",
+ "ts": "2026-12-29T08:49:18.309314+00:00",
  "stats": {
   "n": 452,
   "n_avant": 452,
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:3906~e:401892113\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 2 s"
+  "Durée du run : 5 s"
  ],
  "tickets": [
   {
@@ -2121,6 +2121,26 @@
   }
  ],
  "matches": [
+  {
+   "league": "A-League",
+   "home": "Melbourne Victory",
+   "away": "Wellington Phoenix",
+   "status": "live",
+   "conf": 81,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "2-1 (9%) · 1-2 (8%)",
+   "double_chance": "12 81%",
+   "corner": "N/D",
+   "over": "Over 2.5 50%",
+   "btts": "BTTS OUI 51%",
+   "analyse": "2026-12-29 | Buts attendus Melbourne Victory 1.2 - Wellington Phoenix 1.4 | 1/N/2 : 41/19/41% | base sur 8 et 8 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (8 confrontations) : Melbourne Victory 5V · 0N · Wellington Phoenix 3V (scores : 0-1 x2, 3-2 x2, 2-1)  ||  Melbourne Victory : repos 10 j | prochains : Perth Glory FC (A-League, 5 j), Brisbane Roar FC (A-League, 11 j)  ||  Wellington Phoenix : repos 10 j | prochains : Newcastle Jets (A-League, 4 j), Melbourne City FC (A-League, 12 j)",
+   "day": "2026-12-29",
+   "kickoff": "2026-12-29T08:45Z",
+   "prio": 12,
+   "live_score": "0-0",
+   "minute": "3'"
+  },
   {
    "league": "Premier League",
    "home": "Hull City",
