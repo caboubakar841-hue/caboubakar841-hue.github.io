@@ -1,31 +1,31 @@
 {
- "date": "2026-12-29 20:37 UTC",
+ "date": "2026-12-29 20:45 UTC",
  "version": "V17",
- "ts": "2026-12-29T20:37:05.434974+00:00",
+ "ts": "2026-12-29T20:45:34.650668+00:00",
  "stats": {
-  "n": 454,
-  "n_avant": 454,
+  "n": 455,
+  "n_avant": 455,
   "dc": 78,
   "over": 60,
   "btts": 56,
-  "score": 17,
+  "score": 16,
   "1x2": 58,
   "n_fav": 213,
-  "serre": 73,
-  "n_serre": 241,
+  "serre": 72,
+  "n_serre": 242,
   "base_dom": 41,
   "n_euro": 3,
   "dc_euro": 33,
-  "n_ctx": 291,
-  "brier_ctx": 0.601,
-  "brier_base": 0.609,
-  "n_h2h": 246,
-  "brier_h2h": 0.598,
-  "brier_noh2h": 0.607
+  "n_ctx": 292,
+  "brier_ctx": 0.602,
+  "brier_base": 0.61,
+  "n_h2h": 247,
+  "brier_h2h": 0.599,
+  "brier_noh2h": 0.608
  },
  "diag": [
   "Compétitions suivies : 92 dont 16 découvertes automatiquement",
-  "Matchs trouvés aujourd'hui par compétition : eng.3 12, eng.4 12, eng.2 11, eng.1 3, por.1 2",
+  "Matchs trouvés aujourd'hui par compétition : eng.3 12, eng.4 12, eng.2 11, eng.1 3, por.1 1",
   "Matchs ignorés car illisibles : 1 (ex. crc.1 Cartaginés vs Saprissa : ZeroDivisionError float division by zero)",
   "Matchs sans données masqués (remplacés par d'autres) : 32",
   "Matchs africains affichés (à venir / live) : 0",
@@ -2139,7 +2139,7 @@
    "kickoff": "2026-12-29T19:30Z",
    "prio": 3,
    "live_score": "0-3",
-   "minute": "47'"
+   "minute": "56'"
   },
   {
    "league": "Premier League",
@@ -2159,7 +2159,7 @@
    "kickoff": "2026-12-29T19:30Z",
    "prio": 3,
    "live_score": "1-1",
-   "minute": "50'"
+   "minute": "59'"
   },
   {
    "league": "Premier League",
@@ -2179,7 +2179,7 @@
    "kickoff": "2026-12-29T20:15Z",
    "prio": 3,
    "live_score": "0-0",
-   "minute": "21'"
+   "minute": "30'"
   },
   {
    "league": "Championship",
@@ -2379,7 +2379,7 @@
    "kickoff": "2026-12-29T20:00Z",
    "prio": 9,
    "live_score": "1-1",
-   "minute": "36'"
+   "minute": "45'"
   },
   {
    "league": "Championship",
@@ -2399,7 +2399,7 @@
    "kickoff": "2026-12-29T20:15Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "22'"
+   "minute": "30'"
   },
   {
    "league": "League One",
@@ -2559,7 +2559,7 @@
    "kickoff": "2026-12-29T19:45Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "45'+5'"
+   "minute": "HT"
   },
   {
    "league": "League One",
@@ -2639,7 +2639,7 @@
    "kickoff": "2026-12-29T20:00Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "37'"
+   "minute": "45'"
   },
   {
    "league": "League Two",
@@ -2880,26 +2880,6 @@
    "prio": 9,
    "live_score": "1-0",
    "minute": "HT"
-  },
-  {
-   "league": "Liga Portugal",
-   "home": "Casa Pia",
-   "away": "FC Famalicao",
-   "status": "live",
-   "conf": 76,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "1-2 (9%) · 2-1 (7%)",
-   "double_chance": "12 76%",
-   "corner": "N/D",
-   "over": "Over 2.5 58%",
-   "btts": "BTTS OUI 61%",
-   "analyse": "2026-12-29 | Buts attendus Casa Pia 1.4 - FC Famalicao 1.6 | 1/N/2 : 30/24/45% | base sur 9 et 9 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (8 confrontations) : Casa Pia 2V · 2N · FC Famalicao 4V (scores : 0-2 x2, 1-1 x2, 1-0)  ||  Casa Pia : 13e/18 (10 pts en 9 m.) | repos 10 j | prochains : Académico de Viseu (Liga Portugal, 12 j)  ||  FC Famalicao : 10e/18 (13 pts en 9 m.) | repos 8 j | prochains : Vitória de Guimaraes (Liga Portugal, 13 j)",
-   "day": "2026-12-29",
-   "kickoff": "2026-12-29T18:45Z",
-   "prio": 9,
-   "live_score": "1-2",
-   "minute": "90'+3'"
   },
   {
    "league": "Liga Portugal",
@@ -3166,7 +3146,7 @@
    "over": "Over 2.5 57%",
    "btts": "BTTS OUI 54%",
    "analyse": "2026-12-30 | Buts attendus Estoril 1.0 - Alverca 1.9 | 1/N/2 : 19/22/59% | base sur 8 et 9 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (2 confrontations) : Estoril 1V · 1N · Alverca 0V (scores : 4-1, 1-1) - trop peu pour influer  ||  Estoril : 17e/18 (4 pts en 8 m.) | repos 8 j | prochains : Maritimo (Liga Portugal, 5 j), Estrela (Liga Portugal, 12 j)  ||  Alverca : 8e/18 (13 pts en 9 m.) | repos 11 j | prochains : Maritimo (Liga Portugal, 11 j)",
+   "contexte": "Face-à-face (2 confrontations) : Estoril 1V · 1N · Alverca 0V (scores : 4-1, 1-1) - trop peu pour influer  ||  Estoril : 17e/18 (4 pts en 8 m.) | repos 8 j | prochains : Maritimo (Liga Portugal, 5 j), Estrela (Liga Portugal, 12 j)  ||  Alverca : 9e/18 (13 pts en 9 m.) | repos 11 j | prochains : Maritimo (Liga Portugal, 11 j)",
    "day": "2026-12-30",
    "kickoff": "2026-12-30T20:15Z",
    "prio": 9
@@ -3422,6 +3402,26 @@
    "day": "2026-12-31",
    "kickoff": "2026-12-31T11:00Z",
    "prio": 13
+  },
+  {
+   "league": "Liga Portugal",
+   "home": "Casa Pia",
+   "away": "FC Famalicao",
+   "status": "finished",
+   "conf": 76,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "1-2 (9%) · 2-1 (7%)",
+   "double_chance": "12 76%",
+   "corner": "N/D",
+   "over": "Over 2.5 58%",
+   "btts": "BTTS OUI 61%",
+   "analyse": "Resultat 2-2 | 1X2 RATE | DC RATE | O/U OK | BTTS OK | Score RATE | pronostic fige avant match",
+   "contexte": "Face-à-face (8 confrontations) : Casa Pia 2V · 2N · FC Famalicao 4V (scores : 0-2 x2, 1-1 x2, 1-0)  ||  Casa Pia : 13e/18 (10 pts en 9 m.) | repos 10 j | prochains : Académico de Viseu (Liga Portugal, 12 j)  ||  FC Famalicao : 10e/18 (13 pts en 9 m.) | repos 8 j | prochains : Vitória de Guimaraes (Liga Portugal, 13 j)",
+   "day": "2026-12-29",
+   "kickoff": "2026-12-29T18:45Z",
+   "prio": 9,
+   "live_score": "2-2",
+   "minute": "FT"
   },
   {
    "league": "Championship",
@@ -4201,26 +4201,6 @@
    "kickoff": "2026-12-26T15:00Z",
    "prio": 3,
    "live_score": "0-2",
-   "minute": "FT"
-  },
-  {
-   "league": "Premier League",
-   "home": "Fulham",
-   "away": "Brighton & Hove Albion",
-   "status": "finished",
-   "conf": 72,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "1-0 (16%) · 0-1 (15%)",
-   "double_chance": "12 72%",
-   "corner": "N/D",
-   "over": "Under 2.5 71%",
-   "btts": "BTTS NON 68%",
-   "analyse": "Resultat 0-4 | 1X2 OK | DC OK | O/U RATE | BTTS OK | Score RATE | pronostic fige avant match",
-   "contexte": "Face-à-face (8 confrontations) : Fulham 5V · 2N · Brighton & Hove Albion 1V (scores : 2-1 x2, 1-1 x2, 1-0)  ||  Fulham : 15e/20 (13 pts en 13 m.) | repos 7 j | prochains : Arsenal (Premier League, 4 j), Nottingham Forest (Premier League, 7 j), Tottenham Hotspur (Premier League, 11 j)  ||  Brighton & Hove Albion : 3e/20 (26 pts en 13 m.) | repos 6 j | prochains : Tottenham Hotspur (Premier League, 3 j), Manchester United (Premier League, 7 j), AFC Bournemouth (Premier League, 10 j)",
-   "day": "2026-12-26",
-   "kickoff": "2026-12-26T15:00Z",
-   "prio": 3,
-   "live_score": "0-4",
    "minute": "FT"
   }
  ]
