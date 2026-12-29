@@ -1,16 +1,16 @@
 {
- "date": "2026-12-29 04:35 UTC",
+ "date": "2026-12-29 04:44 UTC",
  "version": "V17",
- "ts": "2026-12-29T04:35:46.041530+00:00",
+ "ts": "2026-12-29T04:44:37.962780+00:00",
  "stats": {
-  "n": 451,
-  "n_avant": 451,
+  "n": 452,
+  "n_avant": 452,
   "dc": 78,
   "over": 60,
   "btts": 56,
   "score": 16,
   "1x2": 58,
-  "n_fav": 211,
+  "n_fav": 212,
   "serre": 72,
   "n_serre": 240,
   "base_dom": 41,
@@ -29,12 +29,12 @@
   "Matchs ignorés car illisibles : 1 (ex. crc.1 Cartaginés vs Saprissa : ZeroDivisionError float division by zero)",
   "Matchs sans données masqués (remplacés par d'autres) : 32",
   "Matchs africains affichés (à venir / live) : 0",
-  "Matchs ajoutés par le filet « tous les matchs ESPN » : 33",
+  "Matchs ajoutés par le filet « tous les matchs ESPN » : 32",
   "Cartes à venir affichées : 40 (jours : 2026-12-29, 2026-12-30, 2026-12-31)",
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:3906~e:401892113\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 31 s"
+  "Durée du run : 6 s"
  ],
  "tickets": [
   {
@@ -2842,6 +2842,26 @@
    "prio": 9
   },
   {
+   "league": "Club Friendly",
+   "home": "Tijuana",
+   "away": "Puebla",
+   "status": "finished",
+   "conf": 56,
+   "victoire": "Victoire Tijuana",
+   "score_exact": "2-1 (10%) · 3-1 (6%)",
+   "double_chance": "1X 79%",
+   "corner": "N/D",
+   "over": "Over 2.5 55%",
+   "btts": "BTTS OUI 55%",
+   "analyse": "Resultat 1-0 | 1X2 OK | DC OK | O/U RATE | BTTS RATE | Score RATE | pronostic fige avant match",
+   "contexte": "Tijuana : repos 38 j | prochains : Guadalajara (Liga MX, 12 j)  ||  Puebla : repos 38 j | prochains : Toluca (Liga MX, 13 j)",
+   "day": "2026-12-28",
+   "kickoff": "2026-12-28T21:00Z",
+   "prio": 13,
+   "live_score": "1-0",
+   "minute": "FT"
+  },
+  {
    "league": "Liga Portugal",
    "home": "FC Porto",
    "away": "C.D. Nacional",
@@ -3619,26 +3639,6 @@
    "kickoff": "2026-12-26T15:00Z",
    "prio": 9,
    "live_score": "0-2",
-   "minute": "FT"
-  },
-  {
-   "league": "Championship",
-   "home": "Cardiff City",
-   "away": "Millwall",
-   "status": "finished",
-   "conf": 52,
-   "victoire": "Victoire Cardiff City",
-   "score_exact": "2-1 (8%) · 3-1 (6%)",
-   "double_chance": "12 81%",
-   "corner": "N/D",
-   "over": "Over 2.5 72%",
-   "btts": "BTTS OUI 69%",
-   "analyse": "Resultat 0-1 | 1X2 RATE | DC OK | O/U RATE | BTTS RATE | Score RATE | pronostic fige avant match",
-   "contexte": "Face-à-face (6 confrontations) : Cardiff City 2V · 1N · Millwall 3V (scores : 1-0 x2, 0-2, 0-1)  ||  Cardiff City : 11e/24 (24 pts en 16 m.) | repos 7 j | prochains : Birmingham City (Championship, 3 j), Southampton (Championship, 6 j), Milton Keynes Dons (FA Cup, 14 j)  ||  Millwall : 18e/24 (15 pts en 17 m.) | enjeu fort (proche d'une zone cle) | repos 7 j | prochains : Portsmouth (Championship, 3 j), Wolverhampton Wanderers (Championship, 6 j), Southampton (FA Cup, 13 j)",
-   "day": "2026-12-26",
-   "kickoff": "2026-12-26T15:00Z",
-   "prio": 9,
-   "live_score": "0-1",
    "minute": "FT"
   }
  ]
