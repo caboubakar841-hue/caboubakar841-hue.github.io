@@ -1,10 +1,10 @@
 {
- "date": "2026-12-29 21:19 UTC",
+ "date": "2026-12-29 21:27 UTC",
  "version": "V17",
- "ts": "2026-12-29T21:19:13.907614+00:00",
+ "ts": "2026-12-29T21:27:33.025917+00:00",
  "stats": {
-  "n": 455,
-  "n_avant": 455,
+  "n": 457,
+  "n_avant": 457,
   "dc": 78,
   "over": 60,
   "btts": 56,
@@ -12,20 +12,20 @@
   "1x2": 58,
   "n_fav": 213,
   "serre": 72,
-  "n_serre": 242,
+  "n_serre": 244,
   "base_dom": 41,
   "n_euro": 3,
   "dc_euro": 33,
-  "n_ctx": 292,
-  "brier_ctx": 0.602,
+  "n_ctx": 293,
+  "brier_ctx": 0.603,
   "brier_base": 0.61,
-  "n_h2h": 247,
-  "brier_h2h": 0.599,
+  "n_h2h": 248,
+  "brier_h2h": 0.6,
   "brier_noh2h": 0.608
  },
  "diag": [
   "Compétitions suivies : 92 dont 16 découvertes automatiquement",
-  "Matchs trouvés aujourd'hui par compétition : eng.3 12, eng.4 12, eng.2 11, eng.1 3, por.1 1",
+  "Matchs trouvés aujourd'hui par compétition : eng.3 12, eng.4 12, eng.2 11, eng.1 1, por.1 1",
   "Matchs ignorés car illisibles : 1 (ex. crc.1 Cartaginés vs Saprissa : ZeroDivisionError float division by zero)",
   "Matchs sans données masqués (remplacés par d'autres) : 32",
   "Matchs africains affichés (à venir / live) : 0",
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:3906~e:401892113\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 4 s"
+  "Durée du run : 3 s"
  ],
  "tickets": [
   {
@@ -412,8 +412,8 @@
        "pick": "Under 3.5 buts",
        "code": "U35",
        "p": 88,
-       "ok": null,
-       "score": null
+       "ok": true,
+       "score": "1-1"
       }
      ],
      "combined": 59.4,
@@ -2200,46 +2200,6 @@
  "matches": [
   {
    "league": "Premier League",
-   "home": "Hull City",
-   "away": "Leeds United",
-   "status": "live",
-   "conf": 71,
-   "victoire": "Serré : Nul ou Hull City",
-   "score_exact": "1-0 (15%) · 0-0 (13%)",
-   "double_chance": "1X 71%",
-   "corner": "N/D",
-   "over": "Under 2.5 67%",
-   "btts": "BTTS NON 60%",
-   "analyse": "2026-12-29 | Buts attendus Hull City 1.1 - Leeds United 0.9 | 1/N/2 : 41/30/29% | base sur 13 et 13 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Hull City : 12e/20 (17 pts en 13 m.) | repos 3 j | prochains : Sunderland (Premier League, 4 j), Nottingham Forest (Premier League, 7 j), Brentford (FA Cup, 12 j)  ||  Leeds United : 10e/20 (19 pts en 13 m.) | repos 3 j | prochains : Everton (Premier League, 3 j), Manchester City (Premier League, 8 j), Crystal Palace (FA Cup, 11 j)",
-   "day": "2026-12-29",
-   "kickoff": "2026-12-29T19:30Z",
-   "prio": 3,
-   "live_score": "0-5",
-   "minute": "89'"
-  },
-  {
-   "league": "Premier League",
-   "home": "Tottenham Hotspur",
-   "away": "Brighton & Hove Albion",
-   "status": "live",
-   "conf": 71,
-   "victoire": "Serré : Nul ou Brighton & Hove Albion",
-   "score_exact": "0-1 (16%) · 0-0 (14%)",
-   "double_chance": "X2 71%",
-   "corner": "N/D",
-   "over": "Under 2.5 70%",
-   "btts": "BTTS NON 64%",
-   "analyse": "2026-12-29 | Buts attendus Tottenham Hotspur 0.8 - Brighton & Hove Albion 1.1 | 1/N/2 : 29/29/42% | base sur 13 et 13 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (8 confrontations) : Tottenham Hotspur 3V · 2N · Brighton & Hove Albion 3V (scores : 2-1 x2, 2-2 x2, 1-0)  ||  Tottenham Hotspur : 6e/20 (21 pts en 13 m.) | repos 3 j | prochains : Manchester City (Premier League, 5 j), Fulham (Premier League, 8 j), Mansfield Town (FA Cup, 12 j)  ||  Brighton & Hove Albion : 2e/20 (26 pts en 13 m.) | repos 3 j | prochains : Manchester United (Premier League, 4 j), AFC Bournemouth (Premier League, 7 j), Fulham (FA Cup, 11 j)",
-   "day": "2026-12-29",
-   "kickoff": "2026-12-29T19:30Z",
-   "prio": 3,
-   "live_score": "1-1",
-   "minute": "90'+3'"
-  },
-  {
-   "league": "Premier League",
    "home": "Everton",
    "away": "Manchester City",
    "status": "live",
@@ -2256,7 +2216,7 @@
    "kickoff": "2026-12-29T20:15Z",
    "prio": 3,
    "live_score": "0-0",
-   "minute": "HT"
+   "minute": "53'"
   },
   {
    "league": "Championship",
@@ -2275,8 +2235,8 @@
    "day": "2026-12-29",
    "kickoff": "2026-12-29T19:45Z",
    "prio": 9,
-   "live_score": "0-2",
-   "minute": "72'"
+   "live_score": "0-3",
+   "minute": "81'"
   },
   {
    "league": "Championship",
@@ -2296,7 +2256,7 @@
    "kickoff": "2026-12-29T19:45Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "75'"
+   "minute": "84'"
   },
   {
    "league": "Championship",
@@ -2315,8 +2275,8 @@
    "day": "2026-12-29",
    "kickoff": "2026-12-29T19:45Z",
    "prio": 9,
-   "live_score": "2-1",
-   "minute": "74'"
+   "live_score": "2-2",
+   "minute": "82'"
   },
   {
    "league": "Championship",
@@ -2335,8 +2295,8 @@
    "day": "2026-12-29",
    "kickoff": "2026-12-29T19:45Z",
    "prio": 9,
-   "live_score": "3-1",
-   "minute": "78'"
+   "live_score": "3-2",
+   "minute": "86'"
   },
   {
    "league": "Championship",
@@ -2355,8 +2315,8 @@
    "day": "2026-12-29",
    "kickoff": "2026-12-29T19:45Z",
    "prio": 9,
-   "live_score": "1-2",
-   "minute": "73'"
+   "live_score": "2-2",
+   "minute": "81'"
   },
   {
    "league": "Championship",
@@ -2376,7 +2336,7 @@
    "kickoff": "2026-12-29T19:45Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "76'"
+   "minute": "84'"
   },
   {
    "league": "Championship",
@@ -2396,7 +2356,7 @@
    "kickoff": "2026-12-29T19:45Z",
    "prio": 9,
    "live_score": "1-1",
-   "minute": "73'"
+   "minute": "82'"
   },
   {
    "league": "Championship",
@@ -2416,7 +2376,7 @@
    "kickoff": "2026-12-29T19:45Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "75'"
+   "minute": "83'"
   },
   {
    "league": "Championship",
@@ -2436,7 +2396,7 @@
    "kickoff": "2026-12-29T19:45Z",
    "prio": 9,
    "live_score": "0-6",
-   "minute": "76'"
+   "minute": "84'"
   },
   {
    "league": "Championship",
@@ -2455,8 +2415,8 @@
    "day": "2026-12-29",
    "kickoff": "2026-12-29T20:00Z",
    "prio": 9,
-   "live_score": "2-2",
-   "minute": "59'"
+   "live_score": "2-3",
+   "minute": "67'"
   },
   {
    "league": "Championship",
@@ -2476,7 +2436,7 @@
    "kickoff": "2026-12-29T20:15Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "47'"
+   "minute": "55'"
   },
   {
    "league": "League One",
@@ -2496,7 +2456,7 @@
    "kickoff": "2026-12-29T19:45Z",
    "prio": 9,
    "live_score": "1-3",
-   "minute": "75'"
+   "minute": "84'"
   },
   {
    "league": "League One",
@@ -2516,7 +2476,7 @@
    "kickoff": "2026-12-29T19:45Z",
    "prio": 9,
    "live_score": "3-1",
-   "minute": "73'"
+   "minute": "81'"
   },
   {
    "league": "League One",
@@ -2536,7 +2496,7 @@
    "kickoff": "2026-12-29T19:45Z",
    "prio": 9,
    "live_score": "0-3",
-   "minute": "74'"
+   "minute": "82'"
   },
   {
    "league": "League One",
@@ -2555,8 +2515,8 @@
    "day": "2026-12-29",
    "kickoff": "2026-12-29T19:45Z",
    "prio": 9,
-   "live_score": "0-1",
-   "minute": "75'"
+   "live_score": "1-1",
+   "minute": "83'"
   },
   {
    "league": "League One",
@@ -2576,7 +2536,7 @@
    "kickoff": "2026-12-29T19:45Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "77'"
+   "minute": "86'"
   },
   {
    "league": "League One",
@@ -2596,7 +2556,7 @@
    "kickoff": "2026-12-29T19:45Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "72'"
+   "minute": "80'"
   },
   {
    "league": "League One",
@@ -2616,7 +2576,7 @@
    "kickoff": "2026-12-29T19:45Z",
    "prio": 9,
    "live_score": "0-2",
-   "minute": "78'"
+   "minute": "86'"
   },
   {
    "league": "League One",
@@ -2635,8 +2595,8 @@
    "day": "2026-12-29",
    "kickoff": "2026-12-29T19:45Z",
    "prio": 9,
-   "live_score": "4-0",
-   "minute": "71'"
+   "live_score": "5-0",
+   "minute": "80'"
   },
   {
    "league": "League One",
@@ -2656,7 +2616,7 @@
    "kickoff": "2026-12-29T19:45Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "73'"
+   "minute": "82'"
   },
   {
    "league": "League One",
@@ -2676,7 +2636,7 @@
    "kickoff": "2026-12-29T19:45Z",
    "prio": 9,
    "live_score": "0-1",
-   "minute": "78'"
+   "minute": "86'"
   },
   {
    "league": "League One",
@@ -2695,8 +2655,8 @@
    "day": "2026-12-29",
    "kickoff": "2026-12-29T19:45Z",
    "prio": 9,
-   "live_score": "3-0",
-   "minute": "77'"
+   "live_score": "4-0",
+   "minute": "85'"
   },
   {
    "league": "League One",
@@ -2716,7 +2676,7 @@
    "kickoff": "2026-12-29T20:00Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "59'"
+   "minute": "67'"
   },
   {
    "league": "League Two",
@@ -2736,7 +2696,7 @@
    "kickoff": "2026-12-29T19:45Z",
    "prio": 9,
    "live_score": "3-2",
-   "minute": "76'"
+   "minute": "84'"
   },
   {
    "league": "League Two",
@@ -2756,7 +2716,7 @@
    "kickoff": "2026-12-29T19:45Z",
    "prio": 9,
    "live_score": "3-0",
-   "minute": "76'"
+   "minute": "84'"
   },
   {
    "league": "League Two",
@@ -2776,7 +2736,7 @@
    "kickoff": "2026-12-29T19:45Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "77'"
+   "minute": "86'"
   },
   {
    "league": "League Two",
@@ -2796,7 +2756,7 @@
    "kickoff": "2026-12-29T19:45Z",
    "prio": 9,
    "live_score": "3-1",
-   "minute": "77'"
+   "minute": "85'"
   },
   {
    "league": "League Two",
@@ -2816,7 +2776,7 @@
    "kickoff": "2026-12-29T19:45Z",
    "prio": 9,
    "live_score": "2-1",
-   "minute": "79'"
+   "minute": "87'"
   },
   {
    "league": "League Two",
@@ -2836,7 +2796,7 @@
    "kickoff": "2026-12-29T19:45Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "76'"
+   "minute": "85'"
   },
   {
    "league": "League Two",
@@ -2856,7 +2816,7 @@
    "kickoff": "2026-12-29T19:45Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "76'"
+   "minute": "85'"
   },
   {
    "league": "League Two",
@@ -2876,7 +2836,7 @@
    "kickoff": "2026-12-29T19:45Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "76'"
+   "minute": "85'"
   },
   {
    "league": "League Two",
@@ -2896,7 +2856,7 @@
    "kickoff": "2026-12-29T19:45Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "75'"
+   "minute": "83'"
   },
   {
    "league": "League Two",
@@ -2916,7 +2876,7 @@
    "kickoff": "2026-12-29T19:45Z",
    "prio": 9,
    "live_score": "0-1",
-   "minute": "76'"
+   "minute": "84'"
   },
   {
    "league": "League Two",
@@ -2936,7 +2896,7 @@
    "kickoff": "2026-12-29T19:45Z",
    "prio": 9,
    "live_score": "0-1",
-   "minute": "76'"
+   "minute": "84'"
   },
   {
    "league": "League Two",
@@ -2956,7 +2916,7 @@
    "kickoff": "2026-12-29T19:45Z",
    "prio": 9,
    "live_score": "2-2",
-   "minute": "74'"
+   "minute": "82'"
   },
   {
    "league": "Liga Portugal",
@@ -2975,8 +2935,8 @@
    "day": "2026-12-29",
    "kickoff": "2026-12-29T20:45Z",
    "prio": 9,
-   "live_score": "1-1",
-   "minute": "29'"
+   "live_score": "2-1",
+   "minute": "38'"
   },
   {
    "league": "Premier League",
@@ -2991,7 +2951,7 @@
    "over": "Over 2.5 62%",
    "btts": "BTTS OUI 60%",
    "analyse": "2026-12-30 | Buts attendus Coventry City 1.2 - Brentford 2.0 | 1/N/2 : 21/21/57% | base sur 13 et 13 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Coventry City : 13e/20 (16 pts en 13 m.) | repos 3 j | prochains : Liverpool (Premier League, 3 j), Ipswich Town (Premier League, 7 j), Barrow (FA Cup, 11 j)  ||  Brentford : 7e/20 (20 pts en 13 m.) | repos 4 j | prochains : Crystal Palace (Premier League, 3 j), Arsenal (Premier League, 6 j), Hull City (FA Cup, 11 j)",
+   "contexte": "Coventry City : 13e/20 (16 pts en 13 m.) | repos 3 j | prochains : Liverpool (Premier League, 3 j), Ipswich Town (Premier League, 7 j), Barrow (FA Cup, 11 j)  ||  Brentford : 8e/20 (20 pts en 13 m.) | repos 4 j | prochains : Crystal Palace (Premier League, 3 j), Arsenal (Premier League, 6 j), Hull City (FA Cup, 11 j)",
    "day": "2026-12-30",
    "kickoff": "2026-12-30T19:30Z",
    "prio": 3
@@ -3009,7 +2969,7 @@
    "over": "Over 2.5 57%",
    "btts": "BTTS OUI 62%",
    "analyse": "2026-12-30 | Buts attendus Crystal Palace 1.5 - AFC Bournemouth 1.5 | 1/N/2 : 34/28/38% | base sur 13 et 13 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (8 confrontations) : Crystal Palace 2V · 3N · AFC Bournemouth 3V (scores : 2-0 x2, 0-0 x2, 0-2)  ||  Crystal Palace : 18e/20 (10 pts en 13 m.) | repos 3 j | prochains : Brentford (Premier League, 3 j), Chelsea (Premier League, 7 j), Leeds United (FA Cup, 10 j)  ||  AFC Bournemouth : 9e/20 (20 pts en 13 m.) | repos 4 j | prochains : Aston Villa (Premier League, 3 j), Brighton & Hove Albion (Premier League, 6 j), Ipswich Town (FA Cup, 10 j)",
+   "contexte": "Face-à-face (8 confrontations) : Crystal Palace 2V · 3N · AFC Bournemouth 3V (scores : 2-0 x2, 0-0 x2, 0-2)  ||  Crystal Palace : 18e/20 (10 pts en 13 m.) | repos 3 j | prochains : Brentford (Premier League, 3 j), Chelsea (Premier League, 7 j), Leeds United (FA Cup, 10 j)  ||  AFC Bournemouth : 10e/20 (20 pts en 13 m.) | repos 4 j | prochains : Aston Villa (Premier League, 3 j), Brighton & Hove Albion (Premier League, 6 j), Ipswich Town (FA Cup, 10 j)",
    "day": "2026-12-30",
    "kickoff": "2026-12-30T19:30Z",
    "prio": 3
@@ -3063,7 +3023,7 @@
    "over": "Under 2.5 56%",
    "btts": "BTTS NON 57%",
    "analyse": "2026-12-30 | Buts attendus Newcastle United 1.6 - Nottingham Forest 0.8 | 1/N/2 : 61/22/17% | base sur 13 et 13 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (8 confrontations) : Newcastle United 6V · 1N · Nottingham Forest 1V (scores : 2-0 x2, 2-1, 1-3)  ||  Newcastle United : 8e/20 (20 pts en 13 m.) | repos 4 j | prochains : Chelsea (Premier League, 4 j), Manchester United (Premier League, 8 j), Blackburn Rovers (FA Cup, 12 j)  ||  Nottingham Forest : 14e/20 (13 pts en 13 m.) | repos 3 j | prochains : Fulham (Premier League, 3 j), Hull City (Premier League, 6 j), Liverpool (FA Cup, 10 j)",
+   "contexte": "Face-à-face (8 confrontations) : Newcastle United 6V · 1N · Nottingham Forest 1V (scores : 2-0 x2, 2-1, 1-3)  ||  Newcastle United : 9e/20 (20 pts en 13 m.) | repos 4 j | prochains : Chelsea (Premier League, 4 j), Manchester United (Premier League, 8 j), Blackburn Rovers (FA Cup, 12 j)  ||  Nottingham Forest : 14e/20 (13 pts en 13 m.) | repos 3 j | prochains : Fulham (Premier League, 3 j), Hull City (Premier League, 6 j), Liverpool (FA Cup, 10 j)",
    "day": "2026-12-30",
    "kickoff": "2026-12-30T19:30Z",
    "prio": 3
@@ -3081,7 +3041,7 @@
    "over": "Over 2.5 54%",
    "btts": "BTTS OUI 58%",
    "analyse": "2026-12-30 | Buts attendus Aston Villa 1.7 - Liverpool 1.2 | 1/N/2 : 39/28/33% | base sur 13 et 13 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (8 confrontations) : Aston Villa 1V · 3N · Liverpool 4V (scores : 0-2 x2, 1-3, 1-1)  ||  Aston Villa : 1e/20 (27 pts en 13 m.) | repos 4 j | prochains : AFC Bournemouth (Premier League, 3 j), Everton (Premier League, 6 j), Bristol City (FA Cup, 10 j)  ||  Liverpool : repos 4 j | prochains : Coventry City (Premier League, 3 j), Sunderland (Premier League, 6 j), Nottingham Forest (FA Cup, 10 j)",
+   "contexte": "Face-à-face (8 confrontations) : Aston Villa 1V · 3N · Liverpool 4V (scores : 0-2 x2, 1-3, 1-1)  ||  Aston Villa : 2e/20 (27 pts en 13 m.) | repos 4 j | prochains : AFC Bournemouth (Premier League, 3 j), Everton (Premier League, 6 j), Bristol City (FA Cup, 10 j)  ||  Liverpool : repos 4 j | prochains : Coventry City (Premier League, 3 j), Sunderland (Premier League, 6 j), Nottingham Forest (FA Cup, 10 j)",
    "day": "2026-12-30",
    "kickoff": "2026-12-30T20:15Z",
    "prio": 3
@@ -3481,6 +3441,46 @@
    "day": "2026-12-31",
    "kickoff": "2026-12-31T11:00Z",
    "prio": 13
+  },
+  {
+   "league": "Premier League",
+   "home": "Hull City",
+   "away": "Leeds United",
+   "status": "finished",
+   "conf": 71,
+   "victoire": "Serré : Nul ou Hull City",
+   "score_exact": "1-0 (15%) · 0-0 (13%)",
+   "double_chance": "1X 71%",
+   "corner": "N/D",
+   "over": "Under 2.5 67%",
+   "btts": "BTTS NON 60%",
+   "analyse": "Resultat 0-5 | 1X2 RATE | DC RATE | O/U RATE | BTTS OK | Score RATE | pronostic fige avant match",
+   "contexte": "Hull City : 12e/20 (17 pts en 13 m.) | repos 3 j | prochains : Sunderland (Premier League, 4 j), Nottingham Forest (Premier League, 7 j), Brentford (FA Cup, 12 j)  ||  Leeds United : 10e/20 (19 pts en 13 m.) | repos 3 j | prochains : Everton (Premier League, 3 j), Manchester City (Premier League, 8 j), Crystal Palace (FA Cup, 11 j)",
+   "day": "2026-12-29",
+   "kickoff": "2026-12-29T19:30Z",
+   "prio": 3,
+   "live_score": "0-5",
+   "minute": "FT"
+  },
+  {
+   "league": "Premier League",
+   "home": "Tottenham Hotspur",
+   "away": "Brighton & Hove Albion",
+   "status": "finished",
+   "conf": 71,
+   "victoire": "Serré : Nul ou Brighton & Hove Albion",
+   "score_exact": "0-1 (16%) · 0-0 (14%)",
+   "double_chance": "X2 71%",
+   "corner": "N/D",
+   "over": "Under 2.5 70%",
+   "btts": "BTTS NON 64%",
+   "analyse": "Resultat 1-1 | 1X2 OK | DC OK | O/U OK | BTTS RATE | Score RATE | pronostic fige avant match",
+   "contexte": "Face-à-face (8 confrontations) : Tottenham Hotspur 3V · 2N · Brighton & Hove Albion 3V (scores : 2-1 x2, 2-2 x2, 1-0)  ||  Tottenham Hotspur : 6e/20 (21 pts en 13 m.) | repos 3 j | prochains : Manchester City (Premier League, 5 j), Fulham (Premier League, 8 j), Mansfield Town (FA Cup, 12 j)  ||  Brighton & Hove Albion : 2e/20 (26 pts en 13 m.) | repos 3 j | prochains : Manchester United (Premier League, 4 j), AFC Bournemouth (Premier League, 7 j), Fulham (FA Cup, 11 j)",
+   "day": "2026-12-29",
+   "kickoff": "2026-12-29T19:30Z",
+   "prio": 3,
+   "live_score": "1-1",
+   "minute": "FT"
   },
   {
    "league": "Liga Portugal",
@@ -4240,46 +4240,6 @@
    "kickoff": "2026-12-26T16:15Z",
    "prio": 9,
    "live_score": "6-0",
-   "minute": "FT"
-  },
-  {
-   "league": "League Two",
-   "home": "Fleetwood Town",
-   "away": "Crewe Alexandra",
-   "status": "finished",
-   "conf": 52,
-   "victoire": "Victoire Fleetwood Town",
-   "score_exact": "2-1 (10%) · 3-1 (6%)",
-   "double_chance": "12 81%",
-   "corner": "N/D",
-   "over": "Over 2.5 62%",
-   "btts": "BTTS OUI 60%",
-   "analyse": "Resultat 1-1 | 1X2 RATE | DC RATE | O/U RATE | BTTS OK | Score RATE | pronostic fige avant match",
-   "contexte": "Face-à-face (4 confrontations) : Fleetwood Town 2V · 0N · Crewe Alexandra 2V (scores : 0-1, 4-1, 1-4)  ||  Fleetwood Town : 13e/24 (21 pts en 15 m.) | repos 6 j | prochains : York City (League Two, 3 j), Port Vale (League Two, 6 j), Colchester United (League Two, 14 j)  ||  Crewe Alexandra : 16e/24 (19 pts en 15 m.) | repos 9 j | prochains : Tranmere Rovers (League Two, 3 j), Oldham Athletic (League Two, 6 j), Notts County (FA Cup, 14 j)",
-   "day": "2026-12-26",
-   "kickoff": "2026-12-26T15:30Z",
-   "prio": 9,
-   "live_score": "1-1",
-   "minute": "FT"
-  },
-  {
-   "league": "Premier League",
-   "home": "Everton",
-   "away": "Sunderland",
-   "status": "finished",
-   "conf": 76,
-   "victoire": "Serré : Nul ou Everton",
-   "score_exact": "1-0 (14%) · 0-0 (9%)",
-   "double_chance": "1X 76%",
-   "corner": "N/D",
-   "over": "Under 2.5 58%",
-   "btts": "BTTS NON 54%",
-   "analyse": "Resultat 0-2 | 1X2 RATE | DC RATE | O/U OK | BTTS OK | Score RATE | pronostic fige avant match",
-   "contexte": "Face-à-face (2 confrontations) : Everton 0V · 1N · Sunderland 1V (scores : 1-1, 1-3) - trop peu pour influer  ||  Everton : 16e/20 (13 pts en 13 m.) | repos 6 j | prochains : Manchester City (Premier League, 3 j), Leeds United (Premier League, 6 j), Aston Villa (Premier League, 10 j)  ||  Sunderland : 17e/20 (10 pts en 13 m.) | repos 6 j | prochains : Manchester United (Premier League, 4 j), Hull City (Premier League, 7 j), Liverpool (Premier League, 10 j)",
-   "day": "2026-12-26",
-   "kickoff": "2026-12-26T15:00Z",
-   "prio": 3,
-   "live_score": "0-2",
    "minute": "FT"
   }
  ]
