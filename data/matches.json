@@ -1,7 +1,7 @@
 {
- "date": "2026-12-29 19:04 UTC",
+ "date": "2026-12-29 19:12 UTC",
  "version": "V17",
- "ts": "2026-12-29T19:04:19.112176+00:00",
+ "ts": "2026-12-29T19:12:39.097486+00:00",
  "stats": {
   "n": 453,
   "n_avant": 453,
@@ -2139,7 +2139,7 @@
    "kickoff": "2026-12-29T18:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "47'"
+   "minute": "55'"
   },
   {
    "league": "Liga Portugal",
@@ -2159,7 +2159,7 @@
    "kickoff": "2026-12-29T18:45Z",
    "prio": 9,
    "live_score": "0-1",
-   "minute": "20'"
+   "minute": "28'"
   },
   {
    "league": "Premier League",
