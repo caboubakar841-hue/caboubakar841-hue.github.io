@@ -1,7 +1,7 @@
 {
- "date": "2026-12-30 14:51 UTC",
+ "date": "2026-12-30 14:59 UTC",
  "version": "V17",
- "ts": "2026-12-30T14:51:09.883809+00:00",
+ "ts": "2026-12-30T14:59:39.026196+00:00",
  "stats": {
   "n": 461,
   "n_avant": 461,
@@ -29,12 +29,12 @@
   "Matchs ignorés car illisibles : 1 (ex. crc.1 Cartaginés vs Saprissa : ZeroDivisionError float division by zero)",
   "Matchs sans données masqués (remplacés par d'autres) : 23",
   "Matchs africains affichés (à venir / live) : 0",
-  "Matchs ajoutés par le filet « tous les matchs ESPN » : 30",
+  "Matchs ajoutés par le filet « tous les matchs ESPN » : 31",
   "Cartes à venir affichées : 40 (jours : 2026-12-30, 2026-12-31, 2027-01-01)",
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:700~e:401879190\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 2 s"
+  "Durée du run : 6 s"
  ],
  "tickets": [
   {
@@ -2650,6 +2650,24 @@
   },
   {
    "league": "Club Friendly",
+   "home": "León",
+   "away": "Tapatío",
+   "status": "today",
+   "conf": 78,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "2-1 (8%) · 1-2 (7%)",
+   "double_chance": "12 78%",
+   "corner": "N/D",
+   "over": "Over 2.5 71%",
+   "btts": "BTTS OUI 70%",
+   "analyse": "2026-12-31 | Buts attendus León 1.9 - Tapatío 1.7 | 1/N/2 : 44/22/35% | base sur 11 et 7 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "León : repos 32 j | prochains : Atlas (Liga MX, 8 j)  ||  Tapatío : repos 61 j",
+   "day": "2026-12-31",
+   "kickoff": "2026-12-31T20:00Z",
+   "prio": 13
+  },
+  {
+   "league": "Club Friendly",
    "home": "Querétaro",
    "away": "Necaxa",
    "status": "today",
@@ -2896,24 +2914,6 @@
    "btts": "BTTS OUI 58%",
    "analyse": "2027-01-01 | Buts attendus Wrexham 1.8 - Bolton Wanderers 1.2 | 1/N/2 : 51/23/25% | base sur 17 et 17 matchs joues | modele Poisson, aucun aleatoire",
    "contexte": "Face-à-face (1 confrontation) : Wrexham 0V · 0N · Bolton Wanderers 1V (scores : 0-1) - trop peu pour influer  ||  Wrexham : 6e/24 (28 pts en 17 m.) | enjeu fort (proche d'une zone cle) | repos 3 j | prochains : Watford (FA Cup, 8 j)  ||  Bolton Wanderers : 10e/24 (26 pts en 17 m.) | enjeu fort (proche d'une zone cle) | repos 3 j | prochains : Burnley (FA Cup, 8 j)",
-   "day": "2027-01-01",
-   "kickoff": "2027-01-01T15:00Z",
-   "prio": 9
-  },
-  {
-   "league": "League One",
-   "home": "AFC Wimbledon",
-   "away": "Peterborough United",
-   "status": "today",
-   "conf": 74,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "1-2 (9%) · 2-1 (7%)",
-   "double_chance": "12 74%",
-   "corner": "N/D",
-   "over": "Under 2.5 53%",
-   "btts": "BTTS OUI 52%",
-   "analyse": "2027-01-01 | Buts attendus AFC Wimbledon 1.2 - Peterborough United 1.4 | 1/N/2 : 32/26/42% | base sur 15 et 16 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (2 confrontations) : AFC Wimbledon 0V · 1N · Peterborough United 1V (scores : 0-5, 1-1) - trop peu pour influer  ||  AFC Wimbledon : 23e/24 (10 pts en 15 m.) | enjeu fort (proche d'une zone cle) | repos 3 j | prochains : Oxford United (League One, 8 j)  ||  Peterborough United : 17e/24 (17 pts en 16 m.) | repos 3 j",
    "day": "2027-01-01",
    "kickoff": "2027-01-01T15:00Z",
    "prio": 9
