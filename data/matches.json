@@ -1,7 +1,7 @@
 {
- "date": "2026-12-30 20:54 UTC",
+ "date": "2026-12-30 21:03 UTC",
  "version": "V17",
- "ts": "2026-12-30T20:54:47.052330+00:00",
+ "ts": "2026-12-30T21:03:10.890322+00:00",
  "stats": {
   "n": 461,
   "n_avant": 461,
@@ -29,12 +29,12 @@
   "Matchs ignorés car illisibles : 1 (ex. crc.1 Cartaginés vs Saprissa : ZeroDivisionError float division by zero)",
   "Matchs sans données masqués (remplacés par d'autres) : 23",
   "Matchs africains affichés (à venir / live) : 0",
-  "Matchs ajoutés par le filet « tous les matchs ESPN » : 26",
+  "Matchs ajoutés par le filet « tous les matchs ESPN » : 25",
   "Cartes à venir affichées : 40 (jours : 2026-12-30, 2026-12-31, 2027-01-01)",
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:700~e:401879190\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 6 s"
+  "Durée du run : 5 s"
  ],
  "tickets": [
   {
@@ -2216,7 +2216,7 @@
    "kickoff": "2026-12-30T19:30Z",
    "prio": 3,
    "live_score": "1-2",
-   "minute": "65'"
+   "minute": "73'"
   },
   {
    "league": "Premier League",
@@ -2236,7 +2236,7 @@
    "kickoff": "2026-12-30T19:30Z",
    "prio": 3,
    "live_score": "0-0",
-   "minute": "61'"
+   "minute": "69'"
   },
   {
    "league": "Premier League",
@@ -2256,7 +2256,7 @@
    "kickoff": "2026-12-30T19:30Z",
    "prio": 3,
    "live_score": "1-2",
-   "minute": "67'"
+   "minute": "75'"
   },
   {
    "league": "Premier League",
@@ -2275,8 +2275,8 @@
    "day": "2026-12-30",
    "kickoff": "2026-12-30T19:30Z",
    "prio": 3,
-   "live_score": "1-0",
-   "minute": "66'"
+   "live_score": "2-0",
+   "minute": "74'"
   },
   {
    "league": "Premier League",
@@ -2296,7 +2296,7 @@
    "kickoff": "2026-12-30T19:30Z",
    "prio": 3,
    "live_score": "2-2",
-   "minute": "65'"
+   "minute": "74'"
   },
   {
    "league": "Premier League",
@@ -2316,7 +2316,7 @@
    "kickoff": "2026-12-30T20:15Z",
    "prio": 3,
    "live_score": "2-0",
-   "minute": "39'"
+   "minute": "45'+2'"
   },
   {
    "league": "Premier League",
@@ -2336,7 +2336,7 @@
    "kickoff": "2026-12-30T20:15Z",
    "prio": 3,
    "live_score": "0-1",
-   "minute": "40'"
+   "minute": "HT"
   },
   {
    "league": "Liga Portugal",
@@ -2356,7 +2356,7 @@
    "kickoff": "2026-12-30T20:15Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "37'"
+   "minute": "45'+1'"
   },
   {
    "league": "Scottish Premiership",
@@ -2376,7 +2376,7 @@
    "kickoff": "2026-12-30T19:45Z",
    "prio": 9,
    "live_score": "1-1",
-   "minute": "50'"
+   "minute": "59'"
   },
   {
    "league": "Scottish Premiership",
@@ -2396,7 +2396,7 @@
    "kickoff": "2026-12-30T19:45Z",
    "prio": 9,
    "live_score": "1-1",
-   "minute": "49'"
+   "minute": "58'"
   },
   {
    "league": "Scottish Premiership",
@@ -2416,7 +2416,7 @@
    "kickoff": "2026-12-30T19:45Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "53'"
+   "minute": "61'"
   },
   {
    "league": "Scottish Premiership",
@@ -2436,7 +2436,7 @@
    "kickoff": "2026-12-30T19:45Z",
    "prio": 9,
    "live_score": "2-0",
-   "minute": "49'"
+   "minute": "57'"
   },
   {
    "league": "Scottish Premiership",
@@ -2456,7 +2456,7 @@
    "kickoff": "2026-12-30T19:45Z",
    "prio": 9,
    "live_score": "2-0",
-   "minute": "48'"
+   "minute": "56'"
   },
   {
    "league": "Scottish Premiership",
@@ -2476,43 +2476,7 @@
    "kickoff": "2026-12-30T19:45Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "49'"
-  },
-  {
-   "league": "Club Friendly",
-   "home": "Tijuana",
-   "away": "FC Juárez",
-   "status": "today",
-   "conf": 51,
-   "victoire": "Victoire Tijuana",
-   "score_exact": "2-1 (10%) · 3-1 (6%)",
-   "double_chance": "12 77%",
-   "corner": "N/D",
-   "over": "Over 2.5 60%",
-   "btts": "BTTS OUI 60%",
-   "analyse": "2026-12-30 | Buts attendus Tijuana 1.8 - FC Juárez 1.2 | 1/N/2 : 51/23/26% | base sur 10 et 9 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Tijuana : repos 40 j | prochains : Guadalajara (Liga MX, 10 j)  ||  FC Juárez : repos 40 j | prochains : Cruz Azul (Liga MX, 9 j)",
-   "day": "2026-12-30",
-   "kickoff": "2026-12-30T18:00Z",
-   "prio": 13
-  },
-  {
-   "league": "Club Friendly",
-   "home": "América Mineiro",
-   "away": "Democrata SL",
-   "status": "today",
-   "conf": 73,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "1-0 (12%) · 0-1 (9%)",
-   "double_chance": "12 73%",
-   "corner": "N/D",
-   "over": "Under 2.5 55%",
-   "btts": "BTTS NON 50%",
-   "analyse": "2026-12-30 | Buts attendus América Mineiro 1.4 - Democrata SL 1.1 | 1/N/2 : 43/27/30% | base sur 10 et 0 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "⚠️ Peu ou pas de données pour : Democrata SL (estimation neutre, très incertaine). América Mineiro : repos 46 j  ||  Democrata SL",
-   "day": "2026-12-30",
-   "kickoff": "2026-12-30T18:00Z",
-   "prio": 13
+   "minute": "58'"
   },
   {
    "league": "Club Friendly",
@@ -3196,6 +3160,42 @@
    "contexte": "Face-à-face (4 confrontations) : Walsall 1V · 1N · Cheltenham Town 2V (scores : 2-1, 2-2, 0-1)  ||  Walsall : 5e/24 (26 pts en 15 m.) | enjeu fort (proche d'une zone cle) | repos 3 j  ||  Cheltenham Town : 19e/24 (17 pts en 16 m.) | enjeu fort (proche d'une zone cle) | repos 3 j | prochains : Gillingham (League Two, 8 j)",
    "day": "2027-01-01",
    "kickoff": "2027-01-01T15:00Z",
+   "prio": 9
+  },
+  {
+   "league": "League Two",
+   "home": "York City",
+   "away": "Salford City",
+   "status": "today",
+   "conf": 75,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "1-2 (9%) · 2-1 (8%)",
+   "double_chance": "12 75%",
+   "corner": "N/D",
+   "over": "Over 2.5 54%",
+   "btts": "BTTS OUI 57%",
+   "analyse": "2027-01-01 | Buts attendus York City 1.3 - Salford City 1.5 | 1/N/2 : 34/25/40% | base sur 16 et 16 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "York City : 15e/24 (20 pts en 16 m.) | repos 3 j | prochains : Barnet (FA Cup, 8 j)  ||  Salford City : 1e/24 (32 pts en 16 m.) | repos 3 j",
+   "day": "2027-01-01",
+   "kickoff": "2027-01-01T15:00Z",
+   "prio": 9
+  },
+  {
+   "league": "Championship",
+   "home": "Burnley",
+   "away": "Sheffield United",
+   "status": "today",
+   "conf": 81,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "1-2 (9%) · 2-1 (9%)",
+   "double_chance": "12 81%",
+   "corner": "N/D",
+   "over": "Over 2.5 60%",
+   "btts": "BTTS OUI 59%",
+   "analyse": "2027-01-01 | Buts attendus Burnley 1.3 - Sheffield United 1.7 | 1/N/2 : 36/19/45% | base sur 17 et 17 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (5 confrontations) : Burnley 3V · 0N · Sheffield United 2V (scores : 2-0 x2, 2-5, 2-1)  ||  Burnley : 18e/24 (17 pts en 17 m.) | enjeu fort (proche d'une zone cle) | repos 3 j | prochains : Bolton Wanderers (FA Cup, 8 j)  ||  Sheffield United : 8e/24 (27 pts en 17 m.) | enjeu fort (proche d'une zone cle) | repos 3 j | prochains : Lincoln City (FA Cup, 8 j)",
+   "day": "2027-01-01",
+   "kickoff": "2027-01-01T17:30Z",
    "prio": 9
   },
   {
