@@ -1,7 +1,7 @@
 {
- "date": "2026-12-30 20:12 UTC",
+ "date": "2026-12-30 20:20 UTC",
  "version": "V17",
- "ts": "2026-12-30T20:12:38.264039+00:00",
+ "ts": "2026-12-30T20:20:58.529503+00:00",
  "stats": {
   "n": 461,
   "n_avant": 461,
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:700~e:401879190\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 4 s"
+  "Durée du run : 8 s"
  ],
  "tickets": [
   {
@@ -2215,8 +2215,8 @@
    "day": "2026-12-30",
    "kickoff": "2026-12-30T19:30Z",
    "prio": 3,
-   "live_score": "1-1",
-   "minute": "42'"
+   "live_score": "1-2",
+   "minute": "HT"
   },
   {
    "league": "Premier League",
@@ -2236,7 +2236,7 @@
    "kickoff": "2026-12-30T19:30Z",
    "prio": 3,
    "live_score": "0-0",
-   "minute": "42'"
+   "minute": "45'+6'"
   },
   {
    "league": "Premier League",
@@ -2256,7 +2256,7 @@
    "kickoff": "2026-12-30T19:30Z",
    "prio": 3,
    "live_score": "1-2",
-   "minute": "42'"
+   "minute": "HT"
   },
   {
    "league": "Premier League",
@@ -2276,7 +2276,7 @@
    "kickoff": "2026-12-30T19:30Z",
    "prio": 3,
    "live_score": "1-0",
-   "minute": "42'"
+   "minute": "HT"
   },
   {
    "league": "Premier League",
@@ -2296,7 +2296,67 @@
    "kickoff": "2026-12-30T19:30Z",
    "prio": 3,
    "live_score": "2-0",
-   "minute": "42'"
+   "minute": "HT"
+  },
+  {
+   "league": "Premier League",
+   "home": "Aston Villa",
+   "away": "Liverpool",
+   "status": "live",
+   "conf": 72,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "1-2 (8%) · 2-1 (8%)",
+   "double_chance": "12 72%",
+   "corner": "N/D",
+   "over": "Over 2.5 54%",
+   "btts": "BTTS OUI 59%",
+   "analyse": "2026-12-30 | Buts attendus Aston Villa 1.7 - Liverpool 1.2 | 1/N/2 : 39/28/33% | base sur 13 et 13 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (8 confrontations) : Aston Villa 1V · 3N · Liverpool 4V (scores : 0-2 x2, 1-3, 1-1)  ||  Aston Villa : 2e/20 (27 pts en 13 m.) | repos 4 j | prochains : AFC Bournemouth (Premier League, 3 j), Everton (Premier League, 6 j), Bristol City (FA Cup, 10 j)  ||  Liverpool : repos 4 j | prochains : Coventry City (Premier League, 3 j), Sunderland (Premier League, 6 j), Nottingham Forest (FA Cup, 10 j)",
+   "day": "2026-12-30",
+   "kickoff": "2026-12-30T20:15Z",
+   "prio": 3,
+   "live_score": "0-0",
+   "minute": "5'"
+  },
+  {
+   "league": "Premier League",
+   "home": "Ipswich Town",
+   "away": "Chelsea",
+   "status": "live",
+   "conf": 77,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "1-2 (9%) · 2-1 (7%)",
+   "double_chance": "12 77%",
+   "corner": "N/D",
+   "over": "Over 2.5 61%",
+   "btts": "BTTS OUI 61%",
+   "analyse": "2026-12-30 | Buts attendus Ipswich Town 1.3 - Chelsea 1.8 | 1/N/2 : 27/23/50% | base sur 13 et 13 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (2 confrontations) : Ipswich Town 1V · 1N · Chelsea 0V (scores : 2-0, 2-2) - trop peu pour influer  ||  Ipswich Town : 20e/20 (7 pts en 13 m.) | repos 4 j | prochains : Arsenal (Premier League, 3 j), Coventry City (Premier League, 7 j), AFC Bournemouth (FA Cup, 10 j)  ||  Chelsea : 11e/20 (19 pts en 13 m.) | repos 3 j | prochains : Newcastle United (Premier League, 4 j), Crystal Palace (Premier League, 7 j), Manchester United (FA Cup, 11 j)",
+   "day": "2026-12-30",
+   "kickoff": "2026-12-30T20:15Z",
+   "prio": 3,
+   "live_score": "0-0",
+   "minute": "6'"
+  },
+  {
+   "league": "Liga Portugal",
+   "home": "Estoril",
+   "away": "Alverca",
+   "status": "live",
+   "conf": 59,
+   "victoire": "Victoire Alverca",
+   "score_exact": "1-2 (10%) · 1-3 (6%)",
+   "double_chance": "X2 81%",
+   "corner": "N/D",
+   "over": "Over 2.5 56%",
+   "btts": "BTTS OUI 54%",
+   "analyse": "2026-12-30 | Buts attendus Estoril 1.0 - Alverca 1.9 | 1/N/2 : 19/22/59% | base sur 8 et 9 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (2 confrontations) : Estoril 1V · 1N · Alverca 0V (scores : 4-1, 1-1) - trop peu pour influer  ||  Estoril : 17e/18 (4 pts en 8 m.) | repos 8 j | prochains : Maritimo (Liga Portugal, 5 j), Estrela (Liga Portugal, 12 j)  ||  Alverca : 9e/18 (13 pts en 9 m.) | repos 11 j | prochains : Maritimo (Liga Portugal, 11 j)",
+   "day": "2026-12-30",
+   "kickoff": "2026-12-30T20:15Z",
+   "prio": 9,
+   "live_score": "1-0",
+   "minute": "4'"
   },
   {
    "league": "Scottish Premiership",
@@ -2316,7 +2376,7 @@
    "kickoff": "2026-12-30T19:45Z",
    "prio": 9,
    "live_score": "1-1",
-   "minute": "27'"
+   "minute": "35'"
   },
   {
    "league": "Scottish Premiership",
@@ -2336,7 +2396,7 @@
    "kickoff": "2026-12-30T19:45Z",
    "prio": 9,
    "live_score": "0-1",
-   "minute": "25'"
+   "minute": "33'"
   },
   {
    "league": "Scottish Premiership",
@@ -2356,7 +2416,7 @@
    "kickoff": "2026-12-30T19:45Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "27'"
+   "minute": "36'"
   },
   {
    "league": "Scottish Premiership",
@@ -2376,7 +2436,7 @@
    "kickoff": "2026-12-30T19:45Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "27'"
+   "minute": "36'"
   },
   {
    "league": "Scottish Premiership",
@@ -2395,8 +2455,8 @@
    "day": "2026-12-30",
    "kickoff": "2026-12-30T19:45Z",
    "prio": 9,
-   "live_score": "1-0",
-   "minute": "26'"
+   "live_score": "2-0",
+   "minute": "34'"
   },
   {
    "league": "Scottish Premiership",
@@ -2416,61 +2476,7 @@
    "kickoff": "2026-12-30T19:45Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "26'"
-  },
-  {
-   "league": "Premier League",
-   "home": "Aston Villa",
-   "away": "Liverpool",
-   "status": "today",
-   "conf": 72,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "1-2 (8%) · 2-1 (8%)",
-   "double_chance": "12 72%",
-   "corner": "N/D",
-   "over": "Over 2.5 54%",
-   "btts": "BTTS OUI 59%",
-   "analyse": "2026-12-30 | Buts attendus Aston Villa 1.7 - Liverpool 1.2 | 1/N/2 : 39/28/33% | base sur 13 et 13 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (8 confrontations) : Aston Villa 1V · 3N · Liverpool 4V (scores : 0-2 x2, 1-3, 1-1)  ||  Aston Villa : 2e/20 (27 pts en 13 m.) | repos 4 j | prochains : AFC Bournemouth (Premier League, 3 j), Everton (Premier League, 6 j), Bristol City (FA Cup, 10 j)  ||  Liverpool : repos 4 j | prochains : Coventry City (Premier League, 3 j), Sunderland (Premier League, 6 j), Nottingham Forest (FA Cup, 10 j)",
-   "day": "2026-12-30",
-   "kickoff": "2026-12-30T20:15Z",
-   "prio": 3
-  },
-  {
-   "league": "Premier League",
-   "home": "Ipswich Town",
-   "away": "Chelsea",
-   "status": "today",
-   "conf": 77,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "1-2 (9%) · 2-1 (7%)",
-   "double_chance": "12 77%",
-   "corner": "N/D",
-   "over": "Over 2.5 61%",
-   "btts": "BTTS OUI 61%",
-   "analyse": "2026-12-30 | Buts attendus Ipswich Town 1.3 - Chelsea 1.8 | 1/N/2 : 27/23/50% | base sur 13 et 13 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (2 confrontations) : Ipswich Town 1V · 1N · Chelsea 0V (scores : 2-0, 2-2) - trop peu pour influer  ||  Ipswich Town : 20e/20 (7 pts en 13 m.) | repos 4 j | prochains : Arsenal (Premier League, 3 j), Coventry City (Premier League, 7 j), AFC Bournemouth (FA Cup, 10 j)  ||  Chelsea : 11e/20 (19 pts en 13 m.) | repos 3 j | prochains : Newcastle United (Premier League, 4 j), Crystal Palace (Premier League, 7 j), Manchester United (FA Cup, 11 j)",
-   "day": "2026-12-30",
-   "kickoff": "2026-12-30T20:15Z",
-   "prio": 3
-  },
-  {
-   "league": "Liga Portugal",
-   "home": "Estoril",
-   "away": "Alverca",
-   "status": "today",
-   "conf": 59,
-   "victoire": "Victoire Alverca",
-   "score_exact": "1-2 (10%) · 1-3 (6%)",
-   "double_chance": "X2 81%",
-   "corner": "N/D",
-   "over": "Over 2.5 56%",
-   "btts": "BTTS OUI 54%",
-   "analyse": "2026-12-30 | Buts attendus Estoril 1.0 - Alverca 1.9 | 1/N/2 : 19/22/59% | base sur 8 et 9 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (2 confrontations) : Estoril 1V · 1N · Alverca 0V (scores : 4-1, 1-1) - trop peu pour influer  ||  Estoril : 17e/18 (4 pts en 8 m.) | repos 8 j | prochains : Maritimo (Liga Portugal, 5 j), Estrela (Liga Portugal, 12 j)  ||  Alverca : 9e/18 (13 pts en 9 m.) | repos 11 j | prochains : Maritimo (Liga Portugal, 11 j)",
-   "day": "2026-12-30",
-   "kickoff": "2026-12-30T20:15Z",
-   "prio": 9
+   "minute": "35'"
   },
   {
    "league": "Club Friendly",
@@ -3134,6 +3140,60 @@
    "btts": "BTTS OUI 54%",
    "analyse": "2027-01-01 | Buts attendus Port Vale 1.9 - Fleetwood Town 1.0 | 1/N/2 : 58/22/20% | base sur 16 et 16 matchs joues | modele Poisson, aucun aleatoire",
    "contexte": "Face-à-face (2 confrontations) : Port Vale 1V · 1N · Fleetwood Town 0V (scores : 3-1, 1-1) - trop peu pour influer  ||  Port Vale : 2e/24 (30 pts en 16 m.) | enjeu fort (proche d'une zone cle) | repos 3 j  ||  Fleetwood Town : 13e/24 (22 pts en 16 m.) | repos 3 j | prochains : Colchester United (League Two, 8 j)",
+   "day": "2027-01-01",
+   "kickoff": "2027-01-01T15:00Z",
+   "prio": 9
+  },
+  {
+   "league": "League Two",
+   "home": "Rochdale",
+   "away": "Chesterfield",
+   "status": "today",
+   "conf": 78,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "1-2 (9%) · 2-1 (7%)",
+   "double_chance": "12 78%",
+   "corner": "N/D",
+   "over": "Over 2.5 68%",
+   "btts": "BTTS OUI 68%",
+   "analyse": "2027-01-01 | Buts attendus Rochdale 1.6 - Chesterfield 1.9 | 1/N/2 : 31/22/47% | base sur 16 et 16 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Rochdale : 11e/24 (24 pts en 16 m.) | repos 3 j | prochains : Bristol Rovers (League Two, 8 j)  ||  Chesterfield : 3e/24 (29 pts en 16 m.) | enjeu fort (proche d'une zone cle) | repos 3 j | prochains : Leyton Orient (FA Cup, 8 j)",
+   "day": "2027-01-01",
+   "kickoff": "2027-01-01T15:00Z",
+   "prio": 9
+  },
+  {
+   "league": "League Two",
+   "home": "Swindon Town",
+   "away": "Crawley Town",
+   "status": "today",
+   "conf": 72,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "1-0 (16%) · 0-1 (13%)",
+   "double_chance": "12 72%",
+   "corner": "N/D",
+   "over": "Under 2.5 68%",
+   "btts": "BTTS NON 62%",
+   "analyse": "2027-01-01 | Buts attendus Swindon Town 1.1 - Crawley Town 0.9 | 1/N/2 : 41/28/31% | base sur 16 et 15 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (6 confrontations) : Swindon Town 3V · 1N · Crawley Town 2V (scores : 0-2, 2-1, 6-0)  ||  Swindon Town : 22e/24 (13 pts en 16 m.) | enjeu fort (proche d'une zone cle) | repos 3 j | prochains : Tranmere Rovers (League Two, 8 j)  ||  Crawley Town : 21e/24 (15 pts en 15 m.) | enjeu fort (proche d'une zone cle) | repos 3 j",
+   "day": "2027-01-01",
+   "kickoff": "2027-01-01T15:00Z",
+   "prio": 9
+  },
+  {
+   "league": "League Two",
+   "home": "Walsall",
+   "away": "Cheltenham Town",
+   "status": "today",
+   "conf": 60,
+   "victoire": "Victoire Walsall",
+   "score_exact": "2-1 (9%) · 3-1 (7%)",
+   "double_chance": "12 80%",
+   "corner": "N/D",
+   "over": "Over 2.5 60%",
+   "btts": "BTTS OUI 54%",
+   "analyse": "2027-01-01 | Buts attendus Walsall 2.2 - Cheltenham Town 0.9 | 1/N/2 : 60/20/20% | base sur 15 et 16 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (4 confrontations) : Walsall 1V · 1N · Cheltenham Town 2V (scores : 2-1, 2-2, 0-1)  ||  Walsall : 5e/24 (26 pts en 15 m.) | enjeu fort (proche d'une zone cle) | repos 3 j  ||  Cheltenham Town : 19e/24 (17 pts en 16 m.) | enjeu fort (proche d'une zone cle) | repos 3 j | prochains : Gillingham (League Two, 8 j)",
    "day": "2027-01-01",
    "kickoff": "2027-01-01T15:00Z",
    "prio": 9
