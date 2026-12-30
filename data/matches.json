@@ -1,7 +1,7 @@
 {
- "date": "2026-12-30 20:04 UTC",
+ "date": "2026-12-30 20:12 UTC",
  "version": "V17",
- "ts": "2026-12-30T20:04:10.454708+00:00",
+ "ts": "2026-12-30T20:12:38.264039+00:00",
  "stats": {
   "n": 461,
   "n_avant": 461,
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:700~e:401879190\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 6 s"
+  "Durée du run : 4 s"
  ],
  "tickets": [
   {
@@ -2216,7 +2216,7 @@
    "kickoff": "2026-12-30T19:30Z",
    "prio": 3,
    "live_score": "1-1",
-   "minute": "34'"
+   "minute": "42'"
   },
   {
    "league": "Premier League",
@@ -2236,7 +2236,7 @@
    "kickoff": "2026-12-30T19:30Z",
    "prio": 3,
    "live_score": "0-0",
-   "minute": "34'"
+   "minute": "42'"
   },
   {
    "league": "Premier League",
@@ -2255,8 +2255,8 @@
    "day": "2026-12-30",
    "kickoff": "2026-12-30T19:30Z",
    "prio": 3,
-   "live_score": "1-1",
-   "minute": "34'"
+   "live_score": "1-2",
+   "minute": "42'"
   },
   {
    "league": "Premier League",
@@ -2276,7 +2276,7 @@
    "kickoff": "2026-12-30T19:30Z",
    "prio": 3,
    "live_score": "1-0",
-   "minute": "34'"
+   "minute": "42'"
   },
   {
    "league": "Premier League",
@@ -2296,7 +2296,7 @@
    "kickoff": "2026-12-30T19:30Z",
    "prio": 3,
    "live_score": "2-0",
-   "minute": "33'"
+   "minute": "42'"
   },
   {
    "league": "Scottish Premiership",
@@ -2315,8 +2315,8 @@
    "day": "2026-12-30",
    "kickoff": "2026-12-30T19:45Z",
    "prio": 9,
-   "live_score": "0-1",
-   "minute": "18'"
+   "live_score": "1-1",
+   "minute": "27'"
   },
   {
    "league": "Scottish Premiership",
@@ -2335,8 +2335,8 @@
    "day": "2026-12-30",
    "kickoff": "2026-12-30T19:45Z",
    "prio": 9,
-   "live_score": "0-0",
-   "minute": "17'"
+   "live_score": "0-1",
+   "minute": "25'"
   },
   {
    "league": "Scottish Premiership",
@@ -2356,7 +2356,7 @@
    "kickoff": "2026-12-30T19:45Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "19'"
+   "minute": "27'"
   },
   {
    "league": "Scottish Premiership",
@@ -2375,8 +2375,8 @@
    "day": "2026-12-30",
    "kickoff": "2026-12-30T19:45Z",
    "prio": 9,
-   "live_score": "0-0",
-   "minute": "19'"
+   "live_score": "1-0",
+   "minute": "27'"
   },
   {
    "league": "Scottish Premiership",
@@ -2396,7 +2396,7 @@
    "kickoff": "2026-12-30T19:45Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "17'"
+   "minute": "26'"
   },
   {
    "league": "Scottish Premiership",
@@ -2416,7 +2416,7 @@
    "kickoff": "2026-12-30T19:45Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "18'"
+   "minute": "26'"
   },
   {
    "league": "Premier League",
