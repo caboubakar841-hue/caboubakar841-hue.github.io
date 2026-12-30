@@ -1,7 +1,7 @@
 {
- "date": "2026-12-30 04:37 UTC",
+ "date": "2026-12-30 04:46 UTC",
  "version": "V17",
- "ts": "2026-12-30T04:37:42.531066+00:00",
+ "ts": "2026-12-30T04:46:06.402545+00:00",
  "stats": {
   "n": 460,
   "n_avant": 460,
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:700~e:401879190\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 3 s"
+  "Durée du run : 15 s"
  ],
  "tickets": [
   {
@@ -2355,7 +2355,7 @@
    "over": "Over 2.5 62%",
    "btts": "BTTS OUI 61%",
    "analyse": "2026-12-30 | Buts attendus Dundee United 1.2 - Celtic 2.0 | 1/N/2 : 23/22/55% | base sur 13 et 13 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (8 confrontations) : Dundee United 2V · 2N · Celtic 4V (scores : 0-0, 0-2, 0-3)  ||  Dundee United : 4e/12 (24 pts en 13 m.) | repos 4 j | prochains : Dundee (Scottish Premiership, 3 j), Rangers (Scottish Premiership, 10 j), Heart of Midlothian (Scottish Premiership, 13 j)  ||  Celtic : 2e/12 (26 pts en 13 m.) | repos 4 j | prochains : Rangers (Scottish Premiership, 4 j), Dundee (Scottish Premiership, 10 j)",
+   "contexte": "Face-à-face (8 confrontations) : Dundee United 2V · 2N · Celtic 4V (scores : 0-0, 0-2, 0-3)  ||  Dundee United : 4e/12 (24 pts en 13 m.) | repos 4 j | prochains : Dundee (Scottish Premiership, 3 j), Rangers (Scottish Premiership, 10 j), Heart of Midlothian (Scottish Premiership, 13 j)  ||  Celtic : 2e/12 (26 pts en 13 m.) | repos 4 j | prochains : Rangers (Scottish Premiership, 4 j), Dundee (Scottish Premiership, 10 j), Hibernian (Scottish Premiership, 14 j)",
    "day": "2026-12-30",
    "kickoff": "2026-12-30T19:45Z",
    "prio": 9
@@ -2373,7 +2373,7 @@
    "over": "Over 2.5 54%",
    "btts": "BTTS OUI 60%",
    "analyse": "2026-12-30 | Buts attendus Hibernian 1.7 - St Mirren 1.2 | 1/N/2 : 42/31/27% | base sur 13 et 14 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (8 confrontations) : Hibernian 2V · 4N · St Mirren 2V (scores : 1-1 x2, 0-3, 1-2)  ||  Hibernian : 11e/12 (12 pts en 13 m.) | repos 3 j | prochains : Falkirk (Scottish Premiership, 3 j), Motherwell (Scottish Premiership, 10 j)  ||  St Mirren : 12e/12 (11 pts en 14 m.) | repos 4 j | prochains : Aberdeen (Scottish Premiership, 4 j), Kilmarnock (Scottish Premiership, 10 j)",
+   "contexte": "Face-à-face (8 confrontations) : Hibernian 2V · 4N · St Mirren 2V (scores : 1-1 x2, 0-3, 1-2)  ||  Hibernian : 11e/12 (12 pts en 13 m.) | repos 3 j | prochains : Falkirk (Scottish Premiership, 3 j), Motherwell (Scottish Premiership, 10 j), Celtic (Scottish Premiership, 14 j)  ||  St Mirren : 12e/12 (11 pts en 14 m.) | repos 4 j | prochains : Aberdeen (Scottish Premiership, 4 j), Kilmarnock (Scottish Premiership, 10 j)",
    "day": "2026-12-30",
    "kickoff": "2026-12-30T19:45Z",
    "prio": 9
@@ -2409,7 +2409,7 @@
    "over": "Over 2.5 72%",
    "btts": "BTTS OUI 59%",
    "analyse": "2026-12-30 | Buts attendus Rangers 2.9 - Dundee 0.9 | 1/N/2 : 74/20/6% | base sur 13 et 14 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (8 confrontations) : Rangers 5V · 3N · Dundee 0V (scores : 1-1 x2, 3-0 x2, 5-2)  ||  Rangers : 1e/12 (35 pts en 13 m.) | repos 4 j | prochains : Celtic (Scottish Premiership, 4 j), Dundee United (Scottish Premiership, 10 j)  ||  Dundee : 6e/12 (16 pts en 14 m.) | repos 4 j | prochains : Dundee United (Scottish Premiership, 3 j), Celtic (Scottish Premiership, 10 j)",
+   "contexte": "Face-à-face (8 confrontations) : Rangers 5V · 3N · Dundee 0V (scores : 1-1 x2, 3-0 x2, 5-2)  ||  Rangers : 1e/12 (35 pts en 13 m.) | repos 4 j | prochains : Celtic (Scottish Premiership, 4 j), Dundee United (Scottish Premiership, 10 j), St Johnstone (Scottish Premiership, 14 j)  ||  Dundee : 6e/12 (16 pts en 14 m.) | repos 4 j | prochains : Dundee United (Scottish Premiership, 3 j), Celtic (Scottish Premiership, 10 j)",
    "day": "2026-12-30",
    "kickoff": "2026-12-30T19:45Z",
    "prio": 9
@@ -2427,7 +2427,7 @@
    "over": "Over 2.5 90%",
    "btts": "BTTS OUI 80%",
    "analyse": "2026-12-30 | Buts attendus St Johnstone 1.8 - Heart of Midlothian 3.5 | 1/N/2 : 12/10/78% | base sur 13 et 13 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (8 confrontations) : St Johnstone 0V · 0N · Heart of Midlothian 8V (scores : 1-2 x5, 0-1 x2, 0-3)  ||  St Johnstone : 7e/12 (14 pts en 13 m.) | repos 4 j | prochains : Motherwell (Scottish Premiership, 3 j), Falkirk (Scottish Premiership, 10 j)  ||  Heart of Midlothian : 3e/12 (26 pts en 13 m.) | repos 3 j | prochains : Kilmarnock (Scottish Premiership, 3 j), Aberdeen (Scottish Premiership, 10 j), Dundee United (Scottish Premiership, 13 j)",
+   "contexte": "Face-à-face (8 confrontations) : St Johnstone 0V · 0N · Heart of Midlothian 8V (scores : 1-2 x5, 0-1 x2, 0-3)  ||  St Johnstone : 7e/12 (14 pts en 13 m.) | repos 4 j | prochains : Motherwell (Scottish Premiership, 3 j), Falkirk (Scottish Premiership, 10 j), Rangers (Scottish Premiership, 14 j)  ||  Heart of Midlothian : 3e/12 (26 pts en 13 m.) | repos 3 j | prochains : Kilmarnock (Scottish Premiership, 3 j), Aberdeen (Scottish Premiership, 10 j), Dundee United (Scottish Premiership, 13 j)",
    "day": "2026-12-30",
    "kickoff": "2026-12-30T19:45Z",
    "prio": 9
