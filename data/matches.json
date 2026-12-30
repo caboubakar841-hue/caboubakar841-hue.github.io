@@ -1,10 +1,10 @@
 {
- "date": "2026-12-30 21:28 UTC",
+ "date": "2026-12-30 21:37 UTC",
  "version": "V17",
- "ts": "2026-12-30T21:28:31.996772+00:00",
+ "ts": "2026-12-30T21:37:14.866028+00:00",
  "stats": {
-  "n": 465,
-  "n_avant": 465,
+  "n": 467,
+  "n_avant": 467,
   "dc": 78,
   "over": 59,
   "btts": 56,
@@ -12,31 +12,124 @@
   "1x2": 57,
   "n_fav": 215,
   "serre": 73,
-  "n_serre": 250,
+  "n_serre": 252,
   "base_dom": 41,
   "n_euro": 3,
   "dc_euro": 33,
-  "n_ctx": 299,
-  "brier_ctx": 0.604,
-  "brier_base": 0.612,
-  "n_h2h": 248,
-  "brier_h2h": 0.601,
-  "brier_noh2h": 0.61
+  "n_ctx": 301,
+  "brier_ctx": 0.603,
+  "brier_base": 0.611,
+  "n_h2h": 250,
+  "brier_h2h": 0.6,
+  "brier_noh2h": 0.609
  },
  "diag": [
   "Compétitions suivies : 92 dont 16 découvertes automatiquement",
-  "Matchs trouvés aujourd'hui par compétition : sco.1 6, eng.1 3, por.1 1",
+  "Matchs trouvés aujourd'hui par compétition : sco.1 5, eng.1 2, por.1 1",
   "Matchs ignorés car illisibles : 1 (ex. crc.1 Cartaginés vs Saprissa : ZeroDivisionError float division by zero)",
   "Matchs sans données masqués (remplacés par d'autres) : 23",
   "Matchs africains affichés (à venir / live) : 0",
-  "Matchs ajoutés par le filet « tous les matchs ESPN » : 24",
-  "Cartes à venir affichées : 40 (jours : 2026-12-30, 2026-12-31, 2027-01-01)",
+  "Matchs ajoutés par le filet « tous les matchs ESPN » : 22",
+  "Cartes à venir affichées : 40 (jours : 2026-12-31, 2027-01-01)",
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:700~e:401879190\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 7 s"
+  "Durée du run : 2 s"
  ],
  "tickets": [
+  {
+   "v": 2,
+   "day": "2026-12-31",
+   "eligible": 4,
+   "tickets": [
+    {
+     "name": "Ticket 10 matchs (risqué)",
+     "rule": "60 à 79 %",
+     "target": 10,
+     "n": 2,
+     "legs": [
+      {
+       "id": "401942566",
+       "match": "Atlante vs Puebla",
+       "league": "Club Friendly",
+       "time": "15:00",
+       "pick": "Under 3.5 buts",
+       "code": "U35",
+       "p": 71,
+       "ok": null,
+       "score": null
+      },
+      {
+       "id": "401892110",
+       "match": "Central Coast Mariners FC vs Melbourne City FC",
+       "league": "A-League",
+       "time": "08:00",
+       "pick": "Double chance X2 (nul ou Melbourne City FC)",
+       "code": "X2",
+       "p": 71,
+       "ok": null,
+       "score": null
+      }
+     ],
+     "combined": 50.7,
+     "status": "en cours"
+    },
+    {
+     "name": "Ticket 5 matchs (sûr)",
+     "rule": "80 % ou plus",
+     "target": 5,
+     "n": 4,
+     "legs": [
+      {
+       "id": "401956652",
+       "match": "León vs Tapatío",
+       "league": "Club Friendly",
+       "time": "20:00",
+       "pick": "Over 1.5 buts",
+       "code": "O15",
+       "p": 88,
+       "ok": null,
+       "score": null
+      },
+      {
+       "id": "401942559",
+       "match": "Atlético de San Luis vs Correcaminos UAT",
+       "league": "Club Friendly",
+       "time": "20:00",
+       "pick": "Under 3.5 buts",
+       "code": "U35",
+       "p": 83,
+       "ok": null,
+       "score": null
+      },
+      {
+       "id": "401900843",
+       "match": "Al Ittihad vs Al Taawoun",
+       "league": "Saudi Pro League",
+       "time": "17:00",
+       "pick": "Over 1.5 buts",
+       "code": "O15",
+       "p": 81,
+       "ok": null,
+       "score": null
+      },
+      {
+       "id": "401942535",
+       "match": "Querétaro vs Necaxa",
+       "league": "Club Friendly",
+       "time": "15:00",
+       "pick": "Over 1.5 buts",
+       "code": "O15",
+       "p": 81,
+       "ok": null,
+       "score": null
+      }
+     ],
+     "combined": 47.7,
+     "status": "en cours"
+    }
+   ]
+  },
   {
    "v": 2,
    "day": "2026-12-30",
@@ -67,8 +160,8 @@
        "pick": "Double chance 12 (pas de nul)",
        "code": "12",
        "p": 72,
-       "ok": null,
-       "score": null
+       "ok": true,
+       "score": "0-2"
       },
       {
        "id": "401878293",
@@ -144,8 +237,8 @@
        "pick": "Under 3.5 buts",
        "code": "U35",
        "p": 69,
-       "ok": null,
-       "score": null
+       "ok": true,
+       "score": "1-0"
       },
       {
        "id": "401879194",
@@ -2003,221 +2096,9 @@
      "status": "perdu"
     }
    ]
-  },
-  {
-   "v": 2,
-   "day": "2026-12-16",
-   "eligible": 14,
-   "tickets": [
-    {
-     "name": "Ticket 10 matchs (risqué)",
-     "rule": "60 à 79 %",
-     "target": 10,
-     "n": 10,
-     "legs": [
-      {
-       "id": "401923302",
-       "match": "Southampton vs Brighton & Hove Albion",
-       "league": "English WSL Players Cup",
-       "time": "19:00",
-       "pick": "Under 3.5 buts",
-       "code": "U35",
-       "p": 73,
-       "ok": null,
-       "score": null
-      },
-      {
-       "id": "401942558",
-       "match": "Atlético de San Luis vs Atlante",
-       "league": "Club Friendly",
-       "time": "20:00",
-       "pick": "Under 3.5 buts",
-       "code": "U35",
-       "p": 72,
-       "ok": null,
-       "score": null
-      },
-      {
-       "id": "401882466",
-       "match": "Tenerife (F) vs Alavés (F)",
-       "league": "Liga F (F)",
-       "time": "19:00",
-       "pick": "Over 1.5 buts",
-       "code": "O15",
-       "p": 72,
-       "ok": false,
-       "score": "1-0"
-      },
-      {
-       "id": "401923388",
-       "match": "Watford vs West Ham United",
-       "league": "English WSL Players Cup",
-       "time": "19:00",
-       "pick": "Over 2.5 buts",
-       "code": "O25",
-       "p": 72,
-       "ok": null,
-       "score": null
-      },
-      {
-       "id": "401923277",
-       "match": "Sunderland vs Everton",
-       "league": "English WSL Players Cup",
-       "time": "19:00",
-       "pick": "Under 3.5 buts",
-       "code": "U35",
-       "p": 71,
-       "ok": null,
-       "score": null
-      },
-      {
-       "id": "401916968",
-       "match": "OH Leuven vs Chelsea",
-       "league": "UEFA Women's Champions League",
-       "time": "20:00",
-       "pick": "Double chance X2 (nul ou Chelsea)",
-       "code": "X2",
-       "p": 71,
-       "ok": null,
-       "score": null
-      },
-      {
-       "id": "401923384",
-       "match": "Ipswich Town vs Tottenham Hotspur",
-       "league": "English WSL Players Cup",
-       "time": "19:00",
-       "pick": "Under 3.5 buts",
-       "code": "U35",
-       "p": 71,
-       "ok": null,
-       "score": null
-      },
-      {
-       "id": "401931554",
-       "match": "Paris Saint-Germain vs Mamelodi Sundowns",
-       "league": "FIFA Intercontinental Cup",
-       "time": "16:00",
-       "pick": "Victoire Paris Saint-Germain",
-       "code": "H",
-       "p": 71,
-       "ok": null,
-       "score": null
-      },
-      {
-       "id": "401877526",
-       "match": "Gamba Osaka vs Kashiwa Reysol",
-       "league": "J1 League",
-       "time": "10:00",
-       "pick": "Double chance X2 (nul ou Kashiwa Reysol)",
-       "code": "X2",
-       "p": 70,
-       "ok": false,
-       "score": "1-0"
-      },
-      {
-       "id": "401940752",
-       "match": "América de Cali vs Once Caldas",
-       "league": "Copa Colombia",
-       "time": "00:30",
-       "pick": "Over 1.5 buts",
-       "code": "O15",
-       "p": 69,
-       "ok": null,
-       "score": null
-      }
-     ],
-     "combined": 3.3,
-     "status": "perdu"
-    },
-    {
-     "name": "Ticket 5 matchs (sûr)",
-     "rule": "80 % ou plus",
-     "target": 5,
-     "n": 5,
-     "legs": [
-      {
-       "id": "401932557",
-       "match": "PSV Eindhoven vs Vitesse",
-       "league": "Dutch KNVB Beker",
-       "time": "20:00",
-       "pick": "Double chance 1X (PSV Eindhoven ou nul)",
-       "code": "1X",
-       "p": 95,
-       "ok": null,
-       "score": null
-      },
-      {
-       "id": "401923257",
-       "match": "Aston Villa vs Sheffield United",
-       "league": "English WSL Players Cup",
-       "time": "19:00",
-       "pick": "Over 1.5 buts",
-       "code": "O15",
-       "p": 93,
-       "ok": null,
-       "score": null
-      },
-      {
-       "id": "401916971",
-       "match": "Internazionale vs Arsenal",
-       "league": "UEFA Women's Champions League",
-       "time": "20:00",
-       "pick": "Over 1.5 buts",
-       "code": "O15",
-       "p": 92,
-       "ok": null,
-       "score": null
-      },
-      {
-       "id": "401916972",
-       "match": "Bayern Munich vs Barcelona",
-       "league": "UEFA Women's Champions League",
-       "time": "20:00",
-       "pick": "Over 1.5 buts",
-       "code": "O15",
-       "p": 92,
-       "ok": null,
-       "score": null
-      },
-      {
-       "id": "401916969",
-       "match": "Manchester City vs Austria Vienna",
-       "league": "UEFA Women's Champions League",
-       "time": "20:00",
-       "pick": "Double chance 1X (Manchester City ou nul)",
-       "code": "1X",
-       "p": 91,
-       "ok": null,
-       "score": null
-      }
-     ],
-     "combined": 68.1,
-     "status": "en cours"
-    }
-   ]
   }
  ],
  "matches": [
-  {
-   "league": "Premier League",
-   "home": "Crystal Palace",
-   "away": "AFC Bournemouth",
-   "status": "live",
-   "conf": 72,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "1-2 (9%) · 2-1 (7%)",
-   "double_chance": "12 72%",
-   "corner": "N/D",
-   "over": "Over 2.5 56%",
-   "btts": "BTTS OUI 61%",
-   "analyse": "2026-12-30 | Buts attendus Crystal Palace 1.5 - AFC Bournemouth 1.5 | 1/N/2 : 33/28/39% | base sur 13 et 13 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (8 confrontations) : Crystal Palace 2V · 3N · AFC Bournemouth 3V (scores : 2-0 x2, 0-0 x2, 0-2)  ||  Crystal Palace : 18e/20 (10 pts en 13 m.) | repos 3 j | prochains : Brentford (Premier League, 3 j), Chelsea (Premier League, 7 j), Leeds United (FA Cup, 10 j)  ||  AFC Bournemouth : 10e/20 (20 pts en 13 m.) | repos 4 j | prochains : Aston Villa (Premier League, 3 j), Brighton & Hove Albion (Premier League, 6 j), Ipswich Town (FA Cup, 10 j)",
-   "day": "2026-12-30",
-   "kickoff": "2026-12-30T19:30Z",
-   "prio": 3,
-   "live_score": "0-2",
-   "minute": "90'+5'"
-  },
   {
    "league": "Premier League",
    "home": "Aston Villa",
@@ -2236,7 +2117,7 @@
    "kickoff": "2026-12-30T20:15Z",
    "prio": 3,
    "live_score": "2-1",
-   "minute": "48'"
+   "minute": "57'"
   },
   {
    "league": "Premier League",
@@ -2256,7 +2137,7 @@
    "kickoff": "2026-12-30T20:15Z",
    "prio": 3,
    "live_score": "0-2",
-   "minute": "56'"
+   "minute": "65'"
   },
   {
    "league": "Liga Portugal",
@@ -2275,8 +2156,8 @@
    "day": "2026-12-30",
    "kickoff": "2026-12-30T20:15Z",
    "prio": 9,
-   "live_score": "1-0",
-   "minute": "54'"
+   "live_score": "1-1",
+   "minute": "62'"
   },
   {
    "league": "Scottish Premiership",
@@ -2296,7 +2177,7 @@
    "kickoff": "2026-12-30T19:45Z",
    "prio": 9,
    "live_score": "1-1",
-   "minute": "84'"
+   "minute": "90'+3'"
   },
   {
    "league": "Scottish Premiership",
@@ -2316,27 +2197,7 @@
    "kickoff": "2026-12-30T19:45Z",
    "prio": 9,
    "live_score": "1-2",
-   "minute": "83'"
-  },
-  {
-   "league": "Scottish Premiership",
-   "home": "Hibernian",
-   "away": "St Mirren",
-   "status": "live",
-   "conf": 73,
-   "victoire": "Serré : Nul ou Hibernian",
-   "score_exact": "2-1 (8%) · 2-2 (8%)",
-   "double_chance": "1X 73%",
-   "corner": "N/D",
-   "over": "Over 2.5 54%",
-   "btts": "BTTS OUI 60%",
-   "analyse": "2026-12-30 | Buts attendus Hibernian 1.7 - St Mirren 1.2 | 1/N/2 : 42/31/27% | base sur 13 et 14 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (8 confrontations) : Hibernian 2V · 4N · St Mirren 2V (scores : 1-1 x2, 0-3, 1-2)  ||  Hibernian : 11e/12 (12 pts en 13 m.) | repos 3 j | prochains : Falkirk (Scottish Premiership, 3 j), Motherwell (Scottish Premiership, 10 j), Celtic (Scottish Premiership, 14 j)  ||  St Mirren : 12e/12 (11 pts en 14 m.) | repos 4 j | prochains : Aberdeen (Scottish Premiership, 4 j), Kilmarnock (Scottish Premiership, 10 j)",
-   "day": "2026-12-30",
-   "kickoff": "2026-12-30T19:45Z",
-   "prio": 9,
-   "live_score": "1-0",
-   "minute": "86'"
+   "minute": "90'+2'"
   },
   {
    "league": "Scottish Premiership",
@@ -2355,8 +2216,8 @@
    "day": "2026-12-30",
    "kickoff": "2026-12-30T19:45Z",
    "prio": 9,
-   "live_score": "2-0",
-   "minute": "83'"
+   "live_score": "2-1",
+   "minute": "90'+2'"
   },
   {
    "league": "Scottish Premiership",
@@ -2376,7 +2237,7 @@
    "kickoff": "2026-12-30T19:45Z",
    "prio": 9,
    "live_score": "3-0",
-   "minute": "82'"
+   "minute": "90'"
   },
   {
    "league": "Scottish Premiership",
@@ -2396,25 +2257,7 @@
    "kickoff": "2026-12-30T19:45Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "83'"
-  },
-  {
-   "league": "Club Friendly",
-   "home": "Goiás",
-   "away": "Aparecidense",
-   "status": "today",
-   "conf": 51,
-   "victoire": "Victoire Goiás",
-   "score_exact": "2-1 (10%) · 3-1 (6%)",
-   "double_chance": "12 77%",
-   "corner": "N/D",
-   "over": "Over 2.5 56%",
-   "btts": "BTTS OUI 57%",
-   "analyse": "2026-12-30 | Buts attendus Goiás 1.8 - Aparecidense 1.2 | 1/N/2 : 51/23/25% | base sur 10 et 0 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "⚠️ Peu ou pas de données pour : Aparecidense (estimation neutre, très incertaine). Goiás : repos 46 j  ||  Aparecidense",
-   "day": "2026-12-30",
-   "kickoff": "2026-12-30T20:00Z",
-   "prio": 13
+   "minute": "90'+2'"
   },
   {
    "league": "A-League",
@@ -2555,7 +2398,7 @@
    "over": "Under 2.5 64%",
    "btts": "BTTS NON 62%",
    "analyse": "2027-01-01 | Buts attendus Leeds United 1.6 - Everton 0.6 | 1/N/2 : 55/29/16% | base sur 14 et 14 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (4 confrontations) : Leeds United 1V · 2N · Everton 1V (scores : 1-1 x2, 0-1, 1-0)  ||  Leeds United : 7e/20 (22 pts en 14 m.) | repos 3 j | prochains : Manchester City (Premier League, 5 j), Crystal Palace (FA Cup, 8 j)  ||  Everton : 15e/20 (13 pts en 14 m.) | repos 3 j | prochains : Aston Villa (Premier League, 4 j), Wolverhampton Wanderers (FA Cup, 7 j), Manchester City (Coupe de la Ligue (ENG), 11 j)",
+   "contexte": "Face-à-face (4 confrontations) : Leeds United 1V · 2N · Everton 1V (scores : 1-1 x2, 0-1, 1-0)  ||  Leeds United : 8e/20 (22 pts en 14 m.) | repos 3 j | prochains : Manchester City (Premier League, 5 j), Crystal Palace (FA Cup, 8 j)  ||  Everton : 15e/20 (13 pts en 14 m.) | repos 3 j | prochains : Aston Villa (Premier League, 4 j), Wolverhampton Wanderers (FA Cup, 7 j), Manchester City (Coupe de la Ligue (ENG), 11 j)",
    "day": "2027-01-01",
    "kickoff": "2027-01-01T20:00Z",
    "prio": 3
@@ -3119,6 +2962,64 @@
    "prio": 9
   },
   {
+   "league": "A-League",
+   "home": "Auckland FC",
+   "away": "Adelaide United FC",
+   "status": "today",
+   "conf": 52,
+   "victoire": "Victoire Auckland FC",
+   "score_exact": "2-1 (9%) · 3-1 (6%)",
+   "double_chance": "1X 83%",
+   "corner": "N/D",
+   "over": "Over 2.5 60%",
+   "btts": "BTTS OUI 64%",
+   "analyse": "2027-01-01 | Buts attendus Auckland FC 2.1 - Adelaide United FC 1.2 | 1/N/2 : 52/32/17% | base sur 9 et 9 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (6 confrontations) : Auckland FC 2V · 4N · Adelaide United FC 0V (scores : 1-1 x2, 2-2, 4-4)  ||  Auckland FC : repos 5 j | prochains : Newcastle Jets (A-League, 8 j)  ||  Adelaide United FC : repos 5 j | prochains : Sydney FC (A-League, 8 j)",
+   "day": "2027-01-01",
+   "kickoff": "2027-01-01T04:00Z",
+   "prio": 12
+  },
+  {
+   "league": "Club Friendly",
+   "home": "Goiás",
+   "away": "Aparecidense",
+   "status": "finished",
+   "conf": 51,
+   "victoire": "Victoire Goiás",
+   "score_exact": "2-1 (10%) · 3-1 (6%)",
+   "double_chance": "12 77%",
+   "corner": "N/D",
+   "over": "Over 2.5 56%",
+   "btts": "BTTS OUI 57%",
+   "analyse": "Resultat 0-0 | 1X2 RATE | DC RATE | O/U RATE | BTTS RATE | Score RATE | pronostic fige avant match",
+   "contexte": "⚠️ Peu ou pas de données pour : Aparecidense (estimation neutre, très incertaine). Goiás : repos 46 j  ||  Aparecidense",
+   "day": "2026-12-30",
+   "kickoff": "2026-12-30T20:00Z",
+   "prio": 13,
+   "live_score": "0-0",
+   "minute": "FT"
+  },
+  {
+   "league": "Scottish Premiership",
+   "home": "Hibernian",
+   "away": "St Mirren",
+   "status": "finished",
+   "conf": 73,
+   "victoire": "Serré : Nul ou Hibernian",
+   "score_exact": "2-1 (8%) · 2-2 (8%)",
+   "double_chance": "1X 73%",
+   "corner": "N/D",
+   "over": "Over 2.5 54%",
+   "btts": "BTTS OUI 60%",
+   "analyse": "Resultat 1-0 | 1X2 OK | DC OK | O/U RATE | BTTS RATE | Score RATE | pronostic fige avant match",
+   "contexte": "Face-à-face (8 confrontations) : Hibernian 2V · 4N · St Mirren 2V (scores : 1-1 x2, 0-3, 1-2)  ||  Hibernian : 11e/12 (12 pts en 13 m.) | repos 3 j | prochains : Falkirk (Scottish Premiership, 3 j), Motherwell (Scottish Premiership, 10 j), Celtic (Scottish Premiership, 14 j)  ||  St Mirren : 12e/12 (11 pts en 14 m.) | repos 4 j | prochains : Aberdeen (Scottish Premiership, 4 j), Kilmarnock (Scottish Premiership, 10 j)",
+   "day": "2026-12-30",
+   "kickoff": "2026-12-30T19:45Z",
+   "prio": 9,
+   "live_score": "1-0",
+   "minute": "FT"
+  },
+  {
    "league": "Premier League",
    "home": "Coventry City",
    "away": "Brentford",
@@ -3136,6 +3037,26 @@
    "kickoff": "2026-12-30T19:30Z",
    "prio": 3,
    "live_score": "1-3",
+   "minute": "FT"
+  },
+  {
+   "league": "Premier League",
+   "home": "Crystal Palace",
+   "away": "AFC Bournemouth",
+   "status": "finished",
+   "conf": 72,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "1-2 (9%) · 2-1 (7%)",
+   "double_chance": "12 72%",
+   "corner": "N/D",
+   "over": "Over 2.5 56%",
+   "btts": "BTTS OUI 61%",
+   "analyse": "Resultat 0-2 | 1X2 OK | DC OK | O/U RATE | BTTS RATE | Score RATE | pronostic fige avant match",
+   "contexte": "Face-à-face (8 confrontations) : Crystal Palace 2V · 3N · AFC Bournemouth 3V (scores : 2-0 x2, 0-0 x2, 0-2)  ||  Crystal Palace : 18e/20 (10 pts en 13 m.) | repos 3 j | prochains : Brentford (Premier League, 3 j), Chelsea (Premier League, 7 j), Leeds United (FA Cup, 10 j)  ||  AFC Bournemouth : 10e/20 (20 pts en 13 m.) | repos 4 j | prochains : Aston Villa (Premier League, 3 j), Brighton & Hove Albion (Premier League, 6 j), Ipswich Town (FA Cup, 10 j)",
+   "day": "2026-12-30",
+   "kickoff": "2026-12-30T19:30Z",
+   "prio": 3,
+   "live_score": "0-2",
    "minute": "FT"
   },
   {
@@ -3856,66 +3777,6 @@
    "kickoff": "2026-12-29T19:45Z",
    "prio": 9,
    "live_score": "2-1",
-   "minute": "FT"
-  },
-  {
-   "league": "League Two",
-   "home": "Newport County",
-   "away": "Shrewsbury Town",
-   "status": "finished",
-   "conf": 66,
-   "victoire": "Victoire Newport County",
-   "score_exact": "2-1 (10%) · 3-1 (7%)",
-   "double_chance": "1X 85%",
-   "corner": "N/D",
-   "over": "Over 2.5 61%",
-   "btts": "BTTS OUI 55%",
-   "analyse": "Resultat 0-0 | 1X2 RATE | DC OK | O/U RATE | BTTS RATE | Score RATE | pronostic fige avant match",
-   "contexte": "Face-à-face (2 confrontations) : Newport County 1V · 0N · Shrewsbury Town 1V (scores : 0-1, 1-0) - trop peu pour influer  ||  Newport County : 7e/24 (23 pts en 15 m.) | repos 3 j | prochains : Barnet (League Two, 3 j), Swansea City (FA Cup, 11 j)  ||  Shrewsbury Town : 16e/24 (18 pts en 15 m.) | repos 3 j | prochains : Accrington Stanley (League Two, 3 j), Birmingham City (FA Cup, 11 j)",
-   "day": "2026-12-29",
-   "kickoff": "2026-12-29T19:45Z",
-   "prio": 9,
-   "live_score": "0-0",
-   "minute": "FT"
-  },
-  {
-   "league": "League Two",
-   "home": "Northampton Town",
-   "away": "Cheltenham Town",
-   "status": "finished",
-   "conf": 76,
-   "victoire": "Serré : Nul ou Northampton Town",
-   "score_exact": "1-0 (13%) · 0-0 (9%)",
-   "double_chance": "1X 76%",
-   "corner": "N/D",
-   "over": "Under 2.5 57%",
-   "btts": "BTTS NON 53%",
-   "analyse": "Resultat 1-0 | 1X2 OK | DC OK | O/U OK | BTTS OK | Score OK | pronostic fige avant match",
-   "contexte": "Northampton Town : 20e/24 (14 pts en 15 m.) | enjeu fort (proche d'une zone cle) | repos 3 j | prochains : Bristol Rovers (League Two, 4 j)  ||  Cheltenham Town : 18e/24 (17 pts en 15 m.) | repos 3 j | prochains : Walsall (League Two, 3 j), Gillingham (League Two, 11 j)",
-   "day": "2026-12-29",
-   "kickoff": "2026-12-29T19:45Z",
-   "prio": 9,
-   "live_score": "1-0",
-   "minute": "FT"
-  },
-  {
-   "league": "League Two",
-   "home": "Port Vale",
-   "away": "Bristol Rovers",
-   "status": "finished",
-   "conf": 74,
-   "victoire": "Victoire Port Vale",
-   "score_exact": "3-0 (10%) · 4-0 (6%)",
-   "double_chance": "1X 91%",
-   "corner": "N/D",
-   "over": "Over 2.5 57%",
-   "btts": "BTTS NON 56%",
-   "analyse": "Resultat 1-0 | 1X2 OK | DC OK | O/U RATE | BTTS OK | Score RATE | pronostic fige avant match",
-   "contexte": "Port Vale : 4e/24 (27 pts en 15 m.) | enjeu fort (proche d'une zone cle) | repos 3 j | prochains : Fleetwood Town (League Two, 3 j)  ||  Bristol Rovers : 24e/24 (8 pts en 15 m.) | repos 3 j | prochains : Northampton Town (League Two, 4 j), Rochdale (League Two, 11 j)",
-   "day": "2026-12-29",
-   "kickoff": "2026-12-29T19:45Z",
-   "prio": 9,
-   "live_score": "1-0",
    "minute": "FT"
   }
  ]
