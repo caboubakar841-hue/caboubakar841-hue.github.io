@@ -1,7 +1,7 @@
 {
- "date": "2026-12-31 01:58 UTC",
+ "date": "2026-12-31 02:07 UTC",
  "version": "V17",
- "ts": "2026-12-31T01:58:56.375913+00:00",
+ "ts": "2026-12-31T02:07:38.993440+00:00",
  "stats": {
   "n": 432,
   "n_avant": 432,
@@ -26,7 +26,7 @@
  "diag": [
   "Compétitions suivies : 92 dont 16 découvertes automatiquement",
   "Matchs trouvés aujourd'hui par compétition : aus.1 1, crc.1 1",
-  "Matchs ignorés car illisibles : 1 (ex. crc.1 Cartaginés vs Saprissa : ZeroDivisionError float division by zero)",
+  "Matchs ignorés car illisibles : 0",
   "Matchs sans données masqués (remplacés par d'autres) : 36",
   "Matchs africains affichés (à venir / live) : 0",
   "Matchs ajoutés par le filet « tous les matchs ESPN » : 33",
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:700~e:401878730\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 7 s"
+  "Durée du run : 4 s"
  ],
  "tickets": [
   {
@@ -2099,6 +2099,26 @@
   }
  ],
  "matches": [
+  {
+   "league": "Costa Rican Primera Division",
+   "home": "Cartaginés",
+   "away": "Saprissa",
+   "status": "live",
+   "conf": 75,
+   "victoire": "Victoire Cartaginés",
+   "score_exact": "1-0 (35%) · 2-0 (24%)",
+   "double_chance": "1X 100%",
+   "corner": "N/D",
+   "over": "Under 2.5 84%",
+   "btts": "BTTS NON 100%",
+   "analyse": "2026-12-31 | Buts attendus Cartaginés 1.4 - Saprissa 0.0 | 1/N/2 : 75/25/0% | base sur 3 et 1 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "⚠️ Peu ou pas de données pour : Saprissa (estimation neutre, très incertaine). Cartaginés : repos 4 j | prochains : Saprissa (Costa Rican Primera Division, 4 j)  ||  Saprissa : repos 18 j | prochains : Cartaginés (Costa Rican Primera Division, 4 j)",
+   "day": "2026-12-31",
+   "kickoff": "2026-12-31T02:00Z",
+   "prio": 9,
+   "live_score": "1-0",
+   "minute": "6'"
+  },
   {
    "league": "A-League",
    "home": "Central Coast Mariners FC",
