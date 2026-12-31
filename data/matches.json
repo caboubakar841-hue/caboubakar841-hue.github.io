@@ -1,7 +1,7 @@
 {
- "date": "2026-12-31 10:59 UTC",
+ "date": "2026-12-31 11:07 UTC",
  "version": "V17",
- "ts": "2026-12-31T10:59:05.205340+00:00",
+ "ts": "2026-12-31T11:07:48.539743+00:00",
  "stats": {
   "n": 432,
   "n_avant": 432,
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:700~e:401878730\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 19 s"
+  "Durée du run : 3 s"
  ],
  "tickets": [
   {
@@ -2100,6 +2100,26 @@
  ],
  "matches": [
   {
+   "league": "Taca de Portugal",
+   "home": "Felgueiras 1932",
+   "away": "Estrela",
+   "status": "live",
+   "conf": 76,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "1-2 (9%) · 2-1 (8%)",
+   "double_chance": "12 76%",
+   "corner": "N/D",
+   "over": "Over 2.5 60%",
+   "btts": "BTTS OUI 62%",
+   "analyse": "2026-12-31 | Buts attendus Felgueiras 1932 1.5 - Estrela 1.6 | 1/N/2 : 36/24/41% | base sur 0 et 10 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "⚠️ Peu ou pas de données pour : Felgueiras 1932 (estimation neutre, très incertaine). Felgueiras 1932  ||  Estrela : 17e/18 (5 pts en 10 m.) | repos 4 j | prochains : Estoril (Liga Portugal, 11 j)",
+   "day": "2026-12-31",
+   "kickoff": "2026-12-31T11:00Z",
+   "prio": 13,
+   "live_score": "0-0",
+   "minute": "7'"
+  },
+  {
    "league": "Club Friendly",
    "home": "Atlante",
    "away": "Puebla",
@@ -2187,24 +2207,6 @@
    "contexte": "Al Ittihad : repos 24 j  ||  Al Taawoun : repos 22 j",
    "day": "2026-12-31",
    "kickoff": "2026-12-31T17:00Z",
-   "prio": 13
-  },
-  {
-   "league": "Taca de Portugal",
-   "home": "Felgueiras 1932",
-   "away": "Estrela",
-   "status": "today",
-   "conf": 76,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "1-2 (9%) · 2-1 (8%)",
-   "double_chance": "12 76%",
-   "corner": "N/D",
-   "over": "Over 2.5 60%",
-   "btts": "BTTS OUI 62%",
-   "analyse": "2026-12-31 | Buts attendus Felgueiras 1932 1.5 - Estrela 1.6 | 1/N/2 : 36/24/41% | base sur 0 et 10 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "⚠️ Peu ou pas de données pour : Felgueiras 1932 (estimation neutre, très incertaine). Felgueiras 1932  ||  Estrela : 17e/18 (5 pts en 10 m.) | repos 4 j | prochains : Estoril (Liga Portugal, 11 j)",
-   "day": "2026-12-31",
-   "kickoff": "2026-12-31T11:00Z",
    "prio": 13
   },
   {
@@ -2818,6 +2820,24 @@
    "day": "2027-01-01",
    "kickoff": "2027-01-01T08:00Z",
    "prio": 12
+  },
+  {
+   "league": "Saudi Pro League",
+   "home": "Al Nassr",
+   "away": "Al Hilal",
+   "status": "today",
+   "conf": 78,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "2-1 (9%) · 1-2 (7%)",
+   "double_chance": "12 78%",
+   "corner": "N/D",
+   "over": "Over 2.5 65%",
+   "btts": "BTTS OUI 65%",
+   "analyse": "2027-01-01 | Buts attendus Al Nassr 1.9 - Al Hilal 1.5 | 1/N/2 : 47/22/31% | base sur 5 et 5 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Al Nassr : repos 5 j  ||  Al Hilal : repos 25 j",
+   "day": "2027-01-01",
+   "kickoff": "2027-01-01T16:30Z",
+   "prio": 13
   },
   {
    "league": "A-League",
