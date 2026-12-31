@@ -1,7 +1,7 @@
 {
- "date": "2026-12-31 03:56 UTC",
+ "date": "2026-12-31 04:05 UTC",
  "version": "V17",
- "ts": "2026-12-31T03:56:50.572303+00:00",
+ "ts": "2026-12-31T04:05:13.371878+00:00",
  "stats": {
   "n": 431,
   "n_avant": 431,
@@ -25,7 +25,7 @@
  },
  "diag": [
   "Compétitions suivies : 92 dont 16 découvertes automatiquement",
-  "Matchs trouvés aujourd'hui par compétition : aus.1 1, crc.1 1",
+  "Matchs trouvés aujourd'hui par compétition : aus.1 1",
   "Matchs ignorés car illisibles : 0",
   "Matchs sans données masqués (remplacés par d'autres) : 36",
   "Matchs africains affichés (à venir / live) : 0",
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:700~e:401878730\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 3 s"
+  "Durée du run : 5 s"
  ],
  "tickets": [
   {
@@ -2100,26 +2100,6 @@
  ],
  "matches": [
   {
-   "league": "Costa Rican Primera Division",
-   "home": "Cartaginés",
-   "away": "Saprissa",
-   "status": "live",
-   "conf": 75,
-   "victoire": "Victoire Cartaginés",
-   "score_exact": "1-0 (35%) · 2-0 (24%)",
-   "double_chance": "1X 100%",
-   "corner": "N/D",
-   "over": "Under 2.5 84%",
-   "btts": "BTTS NON 100%",
-   "analyse": "2026-12-31 | Buts attendus Cartaginés 1.4 - Saprissa 0.0 | 1/N/2 : 75/25/0% | base sur 3 et 1 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "⚠️ Peu ou pas de données pour : Saprissa (estimation neutre, très incertaine). Cartaginés : repos 4 j | prochains : Saprissa (Costa Rican Primera Division, 4 j)  ||  Saprissa : repos 18 j | prochains : Cartaginés (Costa Rican Primera Division, 4 j)",
-   "day": "2026-12-31",
-   "kickoff": "2026-12-31T02:00Z",
-   "prio": 9,
-   "live_score": "1-1",
-   "minute": "90'+6'"
-  },
-  {
    "league": "A-League",
    "home": "Central Coast Mariners FC",
    "away": "Melbourne City FC",
@@ -2838,6 +2818,26 @@
    "day": "2027-01-01",
    "kickoff": "2027-01-01T04:00Z",
    "prio": 12
+  },
+  {
+   "league": "Costa Rican Primera Division",
+   "home": "Cartaginés",
+   "away": "Saprissa",
+   "status": "finished",
+   "conf": 75,
+   "victoire": "Victoire Cartaginés",
+   "score_exact": "1-0 (35%) · 2-0 (24%)",
+   "double_chance": "1X 100%",
+   "corner": "N/D",
+   "over": "Under 2.5 84%",
+   "btts": "BTTS NON 100%",
+   "analyse": "Resultat 1-1 | 1X2 RATE | DC OK | O/U OK | BTTS RATE | Score RATE | calcule apres coup, sans voir le match",
+   "contexte": "⚠️ Peu ou pas de données pour : Saprissa (estimation neutre, très incertaine). Cartaginés : repos 4 j | prochains : Saprissa (Costa Rican Primera Division, 4 j)  ||  Saprissa : repos 18 j | prochains : Cartaginés (Costa Rican Primera Division, 4 j)",
+   "day": "2026-12-31",
+   "kickoff": "2026-12-31T02:00Z",
+   "prio": 9,
+   "live_score": "1-1",
+   "minute": "FT"
   },
   {
    "league": "Premier League",
@@ -3617,26 +3617,6 @@
    "kickoff": "2026-12-29T19:45Z",
    "prio": 9,
    "live_score": "1-2",
-   "minute": "FT"
-  },
-  {
-   "league": "League One",
-   "home": "Sheffield Wednesday",
-   "away": "Mansfield Town",
-   "status": "finished",
-   "conf": 73,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "1-0 (12%) · 0-1 (9%)",
-   "double_chance": "12 73%",
-   "corner": "N/D",
-   "over": "Under 2.5 56%",
-   "btts": "BTTS NON 51%",
-   "analyse": "Resultat 5-0 | 1X2 OK | DC OK | O/U RATE | BTTS OK | Score RATE | pronostic fige avant match",
-   "contexte": "Sheffield Wednesday : 17e/24 (16 pts en 15 m.) | repos 3 j | prochains : Huddersfield Town (League One, 3 j)  ||  Mansfield Town : 18e/24 (15 pts en 14 m.) | repos 3 j | prochains : Cambridge United (League One, 4 j), Tottenham Hotspur (FA Cup, 12 j)",
-   "day": "2026-12-29",
-   "kickoff": "2026-12-29T19:45Z",
-   "prio": 9,
-   "live_score": "5-0",
    "minute": "FT"
   }
  ]
