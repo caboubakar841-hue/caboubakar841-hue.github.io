@@ -1,7 +1,7 @@
 {
- "date": "2026-12-31 17:58 UTC",
+ "date": "2026-12-31 18:06 UTC",
  "version": "V17",
- "ts": "2026-12-31T17:58:32.859618+00:00",
+ "ts": "2026-12-31T18:06:51.501516+00:00",
  "stats": {
   "n": 432,
   "n_avant": 432,
@@ -30,13 +30,205 @@
   "Matchs sans données masqués (remplacés par d'autres) : 36",
   "Matchs africains affichés (à venir / live) : 0",
   "Matchs ajoutés par le filet « tous les matchs ESPN » : 28",
-  "Cartes à venir affichées : 40 (jours : 2026-12-31, 2027-01-01, 2027-01-02)",
+  "Cartes à venir affichées : 40 (jours : 2027-01-01, 2027-01-02)",
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:700~e:401878730\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
   "Durée du run : 5 s"
  ],
  "tickets": [
+  {
+   "v": 2,
+   "day": "2027-01-01",
+   "eligible": 22,
+   "tickets": [
+    {
+     "name": "Ticket 10 matchs (risqué)",
+     "rule": "60 à 79 %",
+     "target": 10,
+     "n": 10,
+     "legs": [
+      {
+       "id": "401880014",
+       "match": "Wycombe Wanderers vs Leicester City",
+       "league": "League One",
+       "time": "15:00",
+       "pick": "Double chance 12 (pas de nul)",
+       "code": "12",
+       "p": 76,
+       "ok": null,
+       "score": null
+      },
+      {
+       "id": "401880674",
+       "match": "Crewe Alexandra vs Oldham Athletic",
+       "league": "League Two",
+       "time": "15:00",
+       "pick": "Double chance 1X (Crewe Alexandra ou nul)",
+       "code": "1X",
+       "p": 75,
+       "ok": null,
+       "score": null
+      },
+      {
+       "id": "401880564",
+       "match": "Wrexham vs Bolton Wanderers",
+       "league": "Championship",
+       "time": "15:00",
+       "pick": "Double chance 1X (Wrexham ou nul)",
+       "code": "1X",
+       "p": 75,
+       "ok": null,
+       "score": null
+      },
+      {
+       "id": "401879664",
+       "match": "Bristol City vs West Ham United",
+       "league": "Championship",
+       "time": "15:00",
+       "pick": "Under 3.5 buts",
+       "code": "U35",
+       "p": 73,
+       "ok": null,
+       "score": null
+      },
+      {
+       "id": "401880671",
+       "match": "Newport County vs Barnet",
+       "league": "League Two",
+       "time": "15:00",
+       "pick": "Double chance 1X (Newport County ou nul)",
+       "code": "1X",
+       "p": 71,
+       "ok": null,
+       "score": null
+      },
+      {
+       "id": "401892108",
+       "match": "Western Sydney Wanderers FC vs Macarthur FC",
+       "league": "A-League",
+       "time": "08:00",
+       "pick": "Double chance 1X (Western Sydney Wanderers FC ou nul)",
+       "code": "1X",
+       "p": 71,
+       "ok": null,
+       "score": null
+      },
+      {
+       "id": "401880020",
+       "match": "Leyton Orient vs Oxford United",
+       "league": "League One",
+       "time": "15:00",
+       "pick": "Double chance 12 (pas de nul)",
+       "code": "12",
+       "p": 71,
+       "ok": null,
+       "score": null
+      },
+      {
+       "id": "401879657",
+       "match": "Swansea City vs Charlton Athletic",
+       "league": "Championship",
+       "time": "15:00",
+       "pick": "Double chance 12 (pas de nul)",
+       "code": "12",
+       "p": 71,
+       "ok": null,
+       "score": null
+      },
+      {
+       "id": "401879182",
+       "match": "Leeds United vs Everton",
+       "league": "Premier League",
+       "time": "20:00",
+       "pick": "Double chance 12 (pas de nul)",
+       "code": "12",
+       "p": 70,
+       "ok": null,
+       "score": null
+      },
+      {
+       "id": "401880675",
+       "match": "Colchester United vs Rotherham United",
+       "league": "League Two",
+       "time": "15:00",
+       "pick": "Under 3.5 buts",
+       "code": "U35",
+       "p": 70,
+       "ok": null,
+       "score": null
+      }
+     ],
+     "combined": 3.9,
+     "status": "en cours"
+    },
+    {
+     "name": "Ticket 5 matchs (sûr)",
+     "rule": "80 % ou plus",
+     "target": 5,
+     "n": 5,
+     "legs": [
+      {
+       "id": "401879658",
+       "match": "Southampton vs Cardiff City",
+       "league": "Championship",
+       "time": "15:00",
+       "pick": "Over 1.5 buts",
+       "code": "O15",
+       "p": 89,
+       "ok": null,
+       "score": null
+      },
+      {
+       "id": "401879659",
+       "match": "Norwich City vs Lincoln City",
+       "league": "Championship",
+       "time": "15:00",
+       "pick": "Double chance 1X (Norwich City ou nul)",
+       "code": "1X",
+       "p": 88,
+       "ok": null,
+       "score": null
+      },
+      {
+       "id": "401880015",
+       "match": "Wigan Athletic vs Bradford City",
+       "league": "League One",
+       "time": "15:00",
+       "pick": "Under 3.5 buts",
+       "code": "U35",
+       "p": 88,
+       "ok": null,
+       "score": null
+      },
+      {
+       "id": "401880022",
+       "match": "Bromley vs Stevenage",
+       "league": "League One",
+       "time": "15:00",
+       "pick": "Under 3.5 buts",
+       "code": "U35",
+       "p": 86,
+       "ok": null,
+       "score": null
+      },
+      {
+       "id": "401880668",
+       "match": "Rochdale vs Chesterfield",
+       "league": "League Two",
+       "time": "15:00",
+       "pick": "Over 1.5 buts",
+       "code": "O15",
+       "p": 86,
+       "ok": null,
+       "score": null
+      }
+     ],
+     "combined": 51.3,
+     "status": "en cours"
+    }
+   ]
+  },
   {
    "v": 2,
    "day": "2026-12-31",
@@ -1981,121 +2173,6 @@
      "status": "perdu"
     }
    ]
-  },
-  {
-   "v": 2,
-   "day": "2026-12-17",
-   "eligible": 7,
-   "tickets": [
-    {
-     "name": "Ticket 10 matchs (risqué)",
-     "rule": "60 à 79 %",
-     "target": 10,
-     "n": 3,
-     "legs": [
-      {
-       "id": "401940757",
-       "match": "Atlético Bucaramanga vs Independiente Santa Fe",
-       "league": "Liga Colombia",
-       "time": "00:30",
-       "pick": "Over 1.5 buts",
-       "code": "O15",
-       "p": 73,
-       "ok": true,
-       "score": "1-3"
-      },
-      {
-       "id": "401915616",
-       "match": "Panathinaikos vs Brighton & Hove Albion",
-       "league": "Conference League",
-       "time": "20:00",
-       "pick": "Double chance 12 (pas de nul)",
-       "code": "12",
-       "p": 71,
-       "ok": false,
-       "score": "1-1"
-      },
-      {
-       "id": "401925385",
-       "match": "Mumbai City FC vs Mohun Bagan Super Giant",
-       "league": "Indian Super League",
-       "time": "11:30",
-       "pick": "Double chance 12 (pas de nul)",
-       "code": "12",
-       "p": 70,
-       "ok": false,
-       "score": "2-2"
-      }
-     ],
-     "combined": 36.3,
-     "status": "perdu"
-    },
-    {
-     "name": "Ticket 5 matchs (sûr)",
-     "rule": "80 % ou plus",
-     "target": 5,
-     "n": 5,
-     "legs": [
-      {
-       "id": "401942479",
-       "match": "Club Deportivo Marathón vs Club Deportivo Olimpia",
-       "league": "Honduran Liga Nacional",
-       "time": "02:00",
-       "pick": "Over 1.5 buts",
-       "code": "O15",
-       "p": 93,
-       "ok": true,
-       "score": "1-1"
-      },
-      {
-       "id": "401915731",
-       "match": "Ajax Amsterdam vs Getafe",
-       "league": "Conference League",
-       "time": "20:00",
-       "pick": "Double chance 1X (Ajax Amsterdam ou nul)",
-       "code": "1X",
-       "p": 89,
-       "ok": false,
-       "score": "1-2"
-      },
-      {
-       "id": "401915618",
-       "match": "KAA Gent vs SK Brann",
-       "league": "Conference League",
-       "time": "20:00",
-       "pick": "Double chance 1X (KAA Gent ou nul)",
-       "code": "1X",
-       "p": 85,
-       "ok": true,
-       "score": "2-0"
-      },
-      {
-       "id": "401881214",
-       "match": "Crewe Alexandra vs Salford City",
-       "league": "League Two",
-       "time": "20:00",
-       "pick": "Over 1.5 buts",
-       "code": "O15",
-       "p": 84,
-       "ok": true,
-       "score": "1-1"
-      },
-      {
-       "id": "401942454",
-       "match": "Xelajú MC vs Municipal",
-       "league": "Guatemalan Liga Nacional",
-       "time": "21:00",
-       "pick": "Under 3.5 buts",
-       "code": "U35",
-       "p": 84,
-       "ok": true,
-       "score": "2-1"
-      }
-     ],
-     "combined": 49.6,
-     "status": "perdu"
-    }
-   ]
   }
  ],
  "matches": [
@@ -2118,78 +2195,6 @@
    "prio": 13,
    "live_score": "1-0",
    "minute": "HT"
-  },
-  {
-   "league": "Club Friendly",
-   "home": "Atlante",
-   "away": "Puebla",
-   "status": "today",
-   "conf": 75,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "2-1 (9%) · 1-2 (8%)",
-   "double_chance": "12 75%",
-   "corner": "N/D",
-   "over": "Over 2.5 54%",
-   "btts": "BTTS OUI 58%",
-   "analyse": "2026-12-31 | Buts attendus Atlante 1.5 - Puebla 1.4 | 1/N/2 : 41/25/34% | base sur 9 et 9 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Atlante : repos 40 j | prochains : Querétaro (Liga MX, 8 j)  ||  Puebla : repos 41 j | prochains : Toluca (Liga MX, 10 j)",
-   "day": "2026-12-31",
-   "kickoff": "2026-12-31T15:00Z",
-   "prio": 13
-  },
-  {
-   "league": "Club Friendly",
-   "home": "Atlético de San Luis",
-   "away": "Correcaminos UAT",
-   "status": "today",
-   "conf": 52,
-   "victoire": "Victoire Atlético de San Luis",
-   "score_exact": "1-0 (16%) · 2-0 (11%)",
-   "double_chance": "1X 79%",
-   "corner": "N/D",
-   "over": "Under 2.5 63%",
-   "btts": "BTTS NON 59%",
-   "analyse": "2026-12-31 | Buts attendus Atlético de San Luis 1.4 - Correcaminos UAT 0.8 | 1/N/2 : 52/28/21% | base sur 9 et 7 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Atlético de San Luis : repos 41 j | prochains : Pumas UNAM (Liga MX, 9 j)  ||  Correcaminos UAT : repos 62 j",
-   "day": "2026-12-31",
-   "kickoff": "2026-12-31T15:00Z",
-   "prio": 13
-  },
-  {
-   "league": "Club Friendly",
-   "home": "León",
-   "away": "Tapatío",
-   "status": "today",
-   "conf": 78,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "2-1 (8%) · 1-2 (7%)",
-   "double_chance": "12 78%",
-   "corner": "N/D",
-   "over": "Over 2.5 71%",
-   "btts": "BTTS OUI 70%",
-   "analyse": "2026-12-31 | Buts attendus León 2.0 - Tapatío 1.7 | 1/N/2 : 44/22/34% | base sur 11 et 7 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "León : repos 32 j | prochains : Atlas (Liga MX, 8 j)  ||  Tapatío : repos 61 j",
-   "day": "2026-12-31",
-   "kickoff": "2026-12-31T15:00Z",
-   "prio": 13
-  },
-  {
-   "league": "Club Friendly",
-   "home": "Querétaro",
-   "away": "Necaxa",
-   "status": "today",
-   "conf": 76,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "2-1 (9%) · 1-2 (8%)",
-   "double_chance": "12 76%",
-   "corner": "N/D",
-   "over": "Over 2.5 59%",
-   "btts": "BTTS OUI 62%",
-   "analyse": "2026-12-31 | Buts attendus Querétaro 1.6 - Necaxa 1.5 | 1/N/2 : 39/24/37% | base sur 10 et 9 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Querétaro : repos 39 j | prochains : Atlante (Liga MX, 8 j)  ||  Necaxa : repos 39 j | prochains : América (Liga MX, 9 j)",
-   "day": "2026-12-31",
-   "kickoff": "2026-12-31T15:00Z",
-   "prio": 13
   },
   {
    "league": "Premier League",
@@ -2838,6 +2843,78 @@
    "day": "2027-01-01",
    "kickoff": "2027-01-01T06:00Z",
    "prio": 13
+  },
+  {
+   "league": "Saudi Pro League",
+   "home": "Neom SC",
+   "away": "Al Ahli",
+   "status": "today",
+   "conf": 57,
+   "victoire": "Victoire Al Ahli",
+   "score_exact": "1-2 (10%) · 1-3 (7%)",
+   "double_chance": "12 79%",
+   "corner": "N/D",
+   "over": "Over 2.5 62%",
+   "btts": "BTTS OUI 60%",
+   "analyse": "2027-01-01 | Buts attendus Neom SC 1.2 - Al Ahli 2.0 | 1/N/2 : 22/21/57% | base sur 0 et 5 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "⚠️ Peu ou pas de données pour : Neom SC (estimation neutre, très incertaine). Neom SC  ||  Al Ahli : repos 24 j",
+   "day": "2027-01-01",
+   "kickoff": "2027-01-01T14:00Z",
+   "prio": 13
+  },
+  {
+   "league": "Matchs amicaux internationaux",
+   "home": "Saudi Arabia",
+   "away": "Jordan",
+   "status": "today",
+   "conf": 74,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "2-1 (9%) · 1-2 (8%)",
+   "double_chance": "12 74%",
+   "corner": "N/D",
+   "over": "Under 2.5 52%",
+   "btts": "BTTS OUI 53%",
+   "analyse": "2027-01-02 | Buts attendus Saudi Arabia 1.4 - Jordan 1.2 | 1/N/2 : 40/26/34% | base sur 2 et 3 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "⚠️ Peu ou pas de données pour : Saudi Arabia (estimation neutre, très incertaine). Face-à-face (1 confrontation) : Saudi Arabia 1V · 0N · Jordan 0V (scores : 2-0) - trop peu pour influer  ||  Saudi Arabia : repos 46 j  ||  Jordan : repos 46 j | prochains : Oman (Matchs amicaux internationaux, 7 j)",
+   "day": "2027-01-02",
+   "kickoff": "2027-01-02T15:00Z",
+   "prio": 2
+  },
+  {
+   "league": "Serie A",
+   "home": "Cagliari",
+   "away": "Genoa",
+   "status": "today",
+   "conf": 70,
+   "victoire": "Serré : Nul ou Genoa",
+   "score_exact": "0-0 (15%) · 0-1 (13%)",
+   "double_chance": "X2 70%",
+   "corner": "N/D",
+   "over": "Under 2.5 67%",
+   "btts": "BTTS NON 57%",
+   "analyse": "2027-01-02 | Buts attendus Cagliari 1.0 - Genoa 1.1 | 1/N/2 : 30/35/35% | base sur 12 et 12 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (6 confrontations) : Cagliari 1V · 3N · Genoa 2V (scores : 0-3 x2, 2-1, 2-2)  ||  Cagliari : 17e/20 (8 pts en 12 m.) | repos 13 j | prochains : Napoli (Serie A, 5 j), Sassuolo (Serie A, 9 j)  ||  Genoa : 12e/20 (16 pts en 12 m.) | repos 13 j | prochains : Monza (Serie A, 3 j), Bologna (Serie A, 7 j)",
+   "day": "2027-01-02",
+   "kickoff": "2027-01-02T11:30Z",
+   "prio": 3
+  },
+  {
+   "league": "Premier League",
+   "home": "Brighton & Hove Albion",
+   "away": "Manchester United",
+   "status": "today",
+   "conf": 71,
+   "victoire": "Victoire Brighton & Hove Albion",
+   "score_exact": "3-0 (10%) · 4-0 (6%)",
+   "double_chance": "12 88%",
+   "corner": "N/D",
+   "over": "Over 2.5 58%",
+   "btts": "BTTS NON 57%",
+   "analyse": "2027-01-02 | Buts attendus Brighton & Hove Albion 2.3 - Manchester United 0.7 | 1/N/2 : 71/12/17% | base sur 14 et 14 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (8 confrontations) : Brighton & Hove Albion 5V · 0N · Manchester United 3V (scores : 2-1 x2, 3-1 x2, 1-0)  ||  Brighton & Hove Albion : 2e/20 (27 pts en 14 m.) | repos 4 j | prochains : AFC Bournemouth (Premier League, 3 j), Fulham (FA Cup, 7 j)  ||  Manchester United : 17e/20 (13 pts en 14 m.) | repos 3 j | prochains : Newcastle United (Premier League, 5 j), Chelsea (FA Cup, 8 j)",
+   "day": "2027-01-02",
+   "kickoff": "2027-01-02T12:30Z",
+   "prio": 3
   },
   {
    "league": "Taca de Portugal",
