@@ -1,7 +1,7 @@
 {
- "date": "2027-01-01 12:28 UTC",
+ "date": "2027-01-01 12:37 UTC",
  "version": "V17",
- "ts": "2027-01-01T12:28:38.942050+00:00",
+ "ts": "2027-01-01T12:37:04.435479+00:00",
  "stats": {
   "n": 404,
   "n_avant": 404,
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:3906~e:401892110\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 5 s"
+  "Durée du run : 6 s"
  ],
  "tickets": [
   {
@@ -2177,6 +2177,26 @@
  ],
  "matches": [
   {
+   "league": "Championship",
+   "home": "Millwall",
+   "away": "Wolverhampton Wanderers",
+   "status": "live",
+   "conf": 72,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "0-1 (12%) · 1-0 (10%)",
+   "double_chance": "12 72%",
+   "corner": "N/D",
+   "over": "Under 2.5 59%",
+   "btts": "BTTS NON 53%",
+   "analyse": "2027-01-01 | Buts attendus Millwall 1.0 - Wolverhampton Wanderers 1.3 | 1/N/2 : 31/28/41% | base sur 17 et 18 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (1 confrontation) : Millwall 0V · 1N · Wolverhampton Wanderers 0V (scores : 1-1) - trop peu pour influer  ||  Millwall : 17e/24 (20 pts en 17 m.) | repos 3 j | prochains : Southampton (FA Cup, 7 j)  ||  Wolverhampton Wanderers : 3e/24 (33 pts en 18 m.) | repos 3 j | prochains : Everton (FA Cup, 7 j)",
+   "day": "2027-01-01",
+   "kickoff": "2027-01-01T12:30Z",
+   "prio": 9,
+   "live_score": "0-0",
+   "minute": "7'"
+  },
+  {
    "league": "Premier League",
    "home": "Leeds United",
    "away": "Everton",
@@ -2193,24 +2213,6 @@
    "day": "2027-01-01",
    "kickoff": "2027-01-01T20:00Z",
    "prio": 3
-  },
-  {
-   "league": "Championship",
-   "home": "Millwall",
-   "away": "Wolverhampton Wanderers",
-   "status": "today",
-   "conf": 72,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "0-1 (12%) · 1-0 (10%)",
-   "double_chance": "12 72%",
-   "corner": "N/D",
-   "over": "Under 2.5 59%",
-   "btts": "BTTS NON 53%",
-   "analyse": "2027-01-01 | Buts attendus Millwall 1.0 - Wolverhampton Wanderers 1.3 | 1/N/2 : 31/28/41% | base sur 17 et 18 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (1 confrontation) : Millwall 0V · 1N · Wolverhampton Wanderers 0V (scores : 1-1) - trop peu pour influer  ||  Millwall : 17e/24 (20 pts en 17 m.) | repos 3 j | prochains : Southampton (FA Cup, 7 j)  ||  Wolverhampton Wanderers : 3e/24 (33 pts en 18 m.) | repos 3 j | prochains : Everton (FA Cup, 7 j)",
-   "day": "2027-01-01",
-   "kickoff": "2027-01-01T12:30Z",
-   "prio": 9
   },
   {
    "league": "Championship",
@@ -2894,6 +2896,24 @@
    "contexte": "Face-à-face (2 confrontations) : Torino 1V · 1N · Venezia 0V (scores : 1-0, 1-1) - trop peu pour influer  ||  Torino : 11e/20 (16 pts en 12 m.) | repos 13 j | prochains : Juventus (Serie A, 4 j), Atalanta (Serie A, 8 j)  ||  Venezia : 14e/20 (11 pts en 12 m.) | repos 13 j | prochains : AS Roma (Serie A, 3 j), Parma (Serie A, 8 j)",
    "day": "2027-01-02",
    "kickoff": "2027-01-02T14:00Z",
+   "prio": 3
+  },
+  {
+   "league": "Premier League",
+   "home": "Arsenal",
+   "away": "Ipswich Town",
+   "status": "today",
+   "conf": 73,
+   "victoire": "Victoire Arsenal",
+   "score_exact": "3-0 (10%) · 4-0 (6%)",
+   "double_chance": "1X 90%",
+   "corner": "N/D",
+   "over": "Over 2.5 60%",
+   "btts": "BTTS NON 52%",
+   "analyse": "2027-01-02 | Buts attendus Arsenal 2.4 - Ipswich Town 0.8 | 1/N/2 : 73/17/10% | base sur 14 et 14 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (2 confrontations) : Arsenal 2V · 0N · Ipswich Town 0V (scores : 1-0, 4-0) - trop peu pour influer  ||  Arsenal : 1e/20 (29 pts en 14 m.) | repos 3 j | prochains : Brentford (Premier League, 3 j), Bradford City (FA Cup, 6 j)  ||  Ipswich Town : 20e/20 (7 pts en 14 m.) | repos 3 j | prochains : Coventry City (Premier League, 4 j), AFC Bournemouth (FA Cup, 7 j)",
+   "day": "2027-01-02",
+   "kickoff": "2027-01-02T15:00Z",
    "prio": 3
   },
   {
