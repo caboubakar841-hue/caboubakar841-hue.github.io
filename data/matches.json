@@ -1,7 +1,7 @@
 {
- "date": "2027-01-01 16:30 UTC",
+ "date": "2027-01-01 16:38 UTC",
  "version": "V17",
- "ts": "2027-01-01T16:30:37.029053+00:00",
+ "ts": "2027-01-01T16:38:56.341498+00:00",
  "stats": {
   "n": 405,
   "n_avant": 405,
@@ -2194,7 +2194,7 @@
    "kickoff": "2027-01-01T15:00Z",
    "prio": 9,
    "live_score": "1-1",
-   "minute": "68'"
+   "minute": "76'"
   },
   {
    "league": "Championship",
@@ -2214,7 +2214,7 @@
    "kickoff": "2027-01-01T15:00Z",
    "prio": 9,
    "live_score": "1-1",
-   "minute": "74'"
+   "minute": "82'"
   },
   {
    "league": "Championship",
@@ -2233,8 +2233,8 @@
    "day": "2027-01-01",
    "kickoff": "2027-01-01T15:00Z",
    "prio": 9,
-   "live_score": "0-1",
-   "minute": "67'"
+   "live_score": "1-1",
+   "minute": "75'"
   },
   {
    "league": "Championship",
@@ -2253,8 +2253,8 @@
    "day": "2027-01-01",
    "kickoff": "2027-01-01T15:00Z",
    "prio": 9,
-   "live_score": "6-0",
-   "minute": "72'"
+   "live_score": "7-0",
+   "minute": "81'"
   },
   {
    "league": "Championship",
@@ -2274,7 +2274,7 @@
    "kickoff": "2027-01-01T15:00Z",
    "prio": 9,
    "live_score": "3-0",
-   "minute": "74'"
+   "minute": "82'"
   },
   {
    "league": "Championship",
@@ -2294,7 +2294,7 @@
    "kickoff": "2027-01-01T15:00Z",
    "prio": 9,
    "live_score": "2-0",
-   "minute": "74'"
+   "minute": "82'"
   },
   {
    "league": "Championship",
@@ -2314,7 +2314,7 @@
    "kickoff": "2027-01-01T15:00Z",
    "prio": 9,
    "live_score": "3-1",
-   "minute": "70'"
+   "minute": "78'"
   },
   {
    "league": "Championship",
@@ -2334,7 +2334,7 @@
    "kickoff": "2027-01-01T15:00Z",
    "prio": 9,
    "live_score": "0-1",
-   "minute": "70'"
+   "minute": "78'"
   },
   {
    "league": "Championship",
@@ -2354,7 +2354,7 @@
    "kickoff": "2027-01-01T15:00Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "72'"
+   "minute": "81'"
   },
   {
    "league": "Championship",
@@ -2374,7 +2374,7 @@
    "kickoff": "2027-01-01T15:00Z",
    "prio": 9,
    "live_score": "1-2",
-   "minute": "69'"
+   "minute": "77'"
   },
   {
    "league": "League One",
@@ -2393,8 +2393,8 @@
    "day": "2027-01-01",
    "kickoff": "2027-01-01T15:00Z",
    "prio": 9,
-   "live_score": "0-1",
-   "minute": "74'"
+   "live_score": "0-2",
+   "minute": "82'"
   },
   {
    "league": "League One",
@@ -2414,7 +2414,7 @@
    "kickoff": "2027-01-01T15:00Z",
    "prio": 9,
    "live_score": "1-2",
-   "minute": "72'"
+   "minute": "80'"
   },
   {
    "league": "League One",
@@ -2434,7 +2434,7 @@
    "kickoff": "2027-01-01T15:00Z",
    "prio": 9,
    "live_score": "2-1",
-   "minute": "61'"
+   "minute": "69'"
   },
   {
    "league": "League One",
@@ -2454,7 +2454,7 @@
    "kickoff": "2027-01-01T15:00Z",
    "prio": 9,
    "live_score": "0-2",
-   "minute": "67'"
+   "minute": "75'"
   },
   {
    "league": "League One",
@@ -2474,7 +2474,7 @@
    "kickoff": "2027-01-01T15:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "72'"
+   "minute": "80'"
   },
   {
    "league": "League One",
@@ -2494,7 +2494,7 @@
    "kickoff": "2027-01-01T15:00Z",
    "prio": 9,
    "live_score": "0-1",
-   "minute": "72'"
+   "minute": "80'"
   },
   {
    "league": "League One",
@@ -2513,8 +2513,8 @@
    "day": "2027-01-01",
    "kickoff": "2027-01-01T15:00Z",
    "prio": 9,
-   "live_score": "1-0",
-   "minute": "76'"
+   "live_score": "1-1",
+   "minute": "84'"
   },
   {
    "league": "League One",
@@ -2534,7 +2534,7 @@
    "kickoff": "2027-01-01T15:00Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "69'"
+   "minute": "77'"
   },
   {
    "league": "League One",
@@ -2553,8 +2553,8 @@
    "day": "2027-01-01",
    "kickoff": "2027-01-01T15:00Z",
    "prio": 9,
-   "live_score": "0-1",
-   "minute": "71'"
+   "live_score": "0-2",
+   "minute": "79'"
   },
   {
    "league": "League Two",
@@ -2574,7 +2574,7 @@
    "kickoff": "2027-01-01T15:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "69'"
+   "minute": "77'"
   },
   {
    "league": "League Two",
@@ -2594,7 +2594,7 @@
    "kickoff": "2027-01-01T15:00Z",
    "prio": 9,
    "live_score": "1-2",
-   "minute": "72'"
+   "minute": "80'"
   },
   {
    "league": "League Two",
@@ -2614,7 +2614,7 @@
    "kickoff": "2027-01-01T15:00Z",
    "prio": 9,
    "live_score": "1-2",
-   "minute": "70'"
+   "minute": "79'"
   },
   {
    "league": "League Two",
@@ -2634,7 +2634,7 @@
    "kickoff": "2027-01-01T15:00Z",
    "prio": 9,
    "live_score": "2-0",
-   "minute": "71'"
+   "minute": "80'"
   },
   {
    "league": "League Two",
@@ -2654,7 +2654,7 @@
    "kickoff": "2027-01-01T15:00Z",
    "prio": 9,
    "live_score": "0-1",
-   "minute": "71'"
+   "minute": "80'"
   },
   {
    "league": "League Two",
@@ -2674,7 +2674,7 @@
    "kickoff": "2027-01-01T15:00Z",
    "prio": 9,
    "live_score": "0-2",
-   "minute": "73'"
+   "minute": "82'"
   },
   {
    "league": "League Two",
@@ -2693,8 +2693,8 @@
    "day": "2027-01-01",
    "kickoff": "2027-01-01T15:00Z",
    "prio": 9,
-   "live_score": "1-2",
-   "minute": "73'"
+   "live_score": "2-2",
+   "minute": "81'"
   },
   {
    "league": "League Two",
@@ -2713,8 +2713,28 @@
    "day": "2027-01-01",
    "kickoff": "2027-01-01T15:00Z",
    "prio": 9,
-   "live_score": "1-1",
-   "minute": "73'"
+   "live_score": "1-2",
+   "minute": "81'"
+  },
+  {
+   "league": "Saudi Pro League",
+   "home": "Al Nassr",
+   "away": "Al Hilal",
+   "status": "live",
+   "conf": 78,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "2-1 (9%) · 1-2 (7%)",
+   "double_chance": "12 78%",
+   "corner": "N/D",
+   "over": "Over 2.5 65%",
+   "btts": "BTTS OUI 65%",
+   "analyse": "2027-01-01 | Buts attendus Al Nassr 1.9 - Al Hilal 1.5 | 1/N/2 : 46/22/31% | base sur 5 et 5 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Al Nassr : repos 5 j  ||  Al Hilal : repos 25 j",
+   "day": "2027-01-01",
+   "kickoff": "2027-01-01T16:30Z",
+   "prio": 13,
+   "live_score": "0-0",
+   "minute": "8'"
   },
   {
    "league": "Premier League",
@@ -2751,24 +2771,6 @@
    "day": "2027-01-01",
    "kickoff": "2027-01-01T17:30Z",
    "prio": 9
-  },
-  {
-   "league": "Saudi Pro League",
-   "home": "Al Nassr",
-   "away": "Al Hilal",
-   "status": "today",
-   "conf": 78,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "2-1 (9%) · 1-2 (7%)",
-   "double_chance": "12 78%",
-   "corner": "N/D",
-   "over": "Over 2.5 65%",
-   "btts": "BTTS OUI 65%",
-   "analyse": "2027-01-01 | Buts attendus Al Nassr 1.9 - Al Hilal 1.5 | 1/N/2 : 46/22/31% | base sur 5 et 5 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Al Nassr : repos 5 j  ||  Al Hilal : repos 25 j",
-   "day": "2027-01-01",
-   "kickoff": "2027-01-01T16:30Z",
-   "prio": 13
   },
   {
    "league": "Matchs amicaux internationaux",
@@ -3432,6 +3434,24 @@
    "btts": "BTTS OUI 62%",
    "analyse": "2027-01-02 | Buts attendus Dunkerque 1.5 - Boulogne 1.6 | 1/N/2 : 38/24/39% | base sur 9 et 9 matchs joues | modele Poisson, aucun aleatoire",
    "contexte": "Face-à-face (2 confrontations) : Dunkerque 1V · 1N · Boulogne 0V (scores : 1-1, 6-2) - trop peu pour influer  ||  Dunkerque : 3e/18 (16 pts en 9 m.) | repos 22 j | prochains : Dijon FCO (Ligue 2, 13 j)  ||  Boulogne : 8e/18 (14 pts en 9 m.) | repos 22 j",
+   "day": "2027-01-02",
+   "kickoff": "2027-01-02T18:00Z",
+   "prio": 9
+  },
+  {
+   "league": "Ligue 2",
+   "home": "Grenoble",
+   "away": "Sochaux",
+   "status": "today",
+   "conf": 71,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "0-1 (13%) · 1-0 (11%)",
+   "double_chance": "12 71%",
+   "corner": "N/D",
+   "over": "Under 2.5 62%",
+   "btts": "BTTS NON 55%",
+   "analyse": "2027-01-02 | Buts attendus Grenoble 1.0 - Sochaux 1.2 | 1/N/2 : 32/29/40% | base sur 9 et 9 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (2 confrontations) : Grenoble 1V · 0N · Sochaux 1V (scores : 1-0, 0-1) - trop peu pour influer  ||  Grenoble : 18e/18 (4 pts en 9 m.) | repos 21 j | prochains : AS Nancy Lorraine (Ligue 2, 13 j)  ||  Sochaux : 17e/18 (4 pts en 9 m.) | repos 13 j | prochains : Saint-Pryvé Saint Hilaire (Coupe de France, 8 j), Rodez Aveyron (Ligue 2, 13 j)",
    "day": "2027-01-02",
    "kickoff": "2027-01-02T18:00Z",
    "prio": 9
