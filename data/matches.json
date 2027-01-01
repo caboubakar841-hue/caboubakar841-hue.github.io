@@ -1,7 +1,7 @@
 {
- "date": "2027-01-01 04:57 UTC",
+ "date": "2027-01-01 05:06 UTC",
  "version": "V17",
- "ts": "2027-01-01T04:57:44.641606+00:00",
+ "ts": "2027-01-01T05:06:03.935181+00:00",
  "stats": {
   "n": 402,
   "n_avant": 402,
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:3906~e:401892110\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 3 s"
+  "Durée du run : 38 s"
  ],
  "tickets": [
   {
@@ -2194,7 +2194,7 @@
    "kickoff": "2027-01-01T04:00Z",
    "prio": 12,
    "live_score": "0-1",
-   "minute": "HT"
+   "minute": "48'"
   },
   {
    "league": "Premier League",
@@ -2263,7 +2263,7 @@
    "over": "Under 2.5 52%",
    "btts": "BTTS NON 55%",
    "analyse": "2027-01-01 | Buts attendus Bristol City 0.8 - West Ham United 1.8 | 1/N/2 : 15/22/62% | base sur 17 et 17 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (1 confrontation) : Bristol City 0V · 0N · West Ham United 1V (scores : 0-2) - trop peu pour influer  ||  Bristol City : 24e/24 (10 pts en 17 m.) | repos 3 j | prochains : Aston Villa (FA Cup, 8 j)  ||  West Ham United : 12e/24 (24 pts en 17 m.) | repos 3 j | prochains : Preston North End (FA Cup, 9 j)",
+   "contexte": "Face-à-face (1 confrontation) : Bristol City 0V · 0N · West Ham United 1V (scores : 0-2) - trop peu pour influer  ||  Bristol City : 24e/24 (10 pts en 17 m.) | repos 3 j | prochains : Aston Villa (FA Cup, 8 j)  ||  West Ham United : 12e/24 (24 pts en 17 m.) | repos 3 j | prochains : Preston North End (FA Cup, 9 j), Swansea City (Championship, 14 j)",
    "day": "2027-01-01",
    "kickoff": "2027-01-01T15:00Z",
    "prio": 9
@@ -2353,7 +2353,7 @@
    "over": "Over 2.5 53%",
    "btts": "BTTS OUI 57%",
    "analyse": "2027-01-01 | Buts attendus Swansea City 1.7 - Charlton Athletic 1.1 | 1/N/2 : 49/29/21% | base sur 17 et 17 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (3 confrontations) : Swansea City 1V · 2N · Charlton Athletic 0V (scores : 1-1 x2, 3-1)  ||  Swansea City : 14e/24 (23 pts en 17 m.) | repos 3 j | prochains : Newport County (FA Cup, 8 j)  ||  Charlton Athletic : 21e/24 (16 pts en 17 m.) | enjeu fort (proche d'une zone cle) | repos 3 j | prochains : Rotherham United (FA Cup, 8 j)",
+   "contexte": "Face-à-face (3 confrontations) : Swansea City 1V · 2N · Charlton Athletic 0V (scores : 1-1 x2, 3-1)  ||  Swansea City : 14e/24 (23 pts en 17 m.) | repos 3 j | prochains : Newport County (FA Cup, 8 j), West Ham United (Championship, 14 j)  ||  Charlton Athletic : 21e/24 (16 pts en 17 m.) | enjeu fort (proche d'une zone cle) | repos 3 j | prochains : Rotherham United (FA Cup, 8 j)",
    "day": "2027-01-01",
    "kickoff": "2027-01-01T15:00Z",
    "prio": 9
