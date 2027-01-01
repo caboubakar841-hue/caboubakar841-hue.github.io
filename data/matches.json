@@ -1,7 +1,7 @@
 {
- "date": "2027-01-01 15:48 UTC",
+ "date": "2027-01-01 15:57 UTC",
  "version": "V17",
- "ts": "2027-01-01T15:48:51.586925+00:00",
+ "ts": "2027-01-01T15:57:09.749892+00:00",
  "stats": {
   "n": 405,
   "n_avant": 405,
@@ -29,12 +29,12 @@
   "Matchs ignorés car illisibles : 0",
   "Matchs sans données masqués (remplacés par d'autres) : 23",
   "Matchs africains affichés (à venir / live) : 0",
-  "Matchs ajoutés par le filet « tous les matchs ESPN » : 27",
+  "Matchs ajoutés par le filet « tous les matchs ESPN » : 26",
   "Cartes à venir affichées : 40 (jours : 2027-01-01, 2027-01-02, 2027-01-03)",
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:3906~e:401892110\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 5 s"
+  "Durée du run : 8 s"
  ],
  "tickets": [
   {
@@ -2194,7 +2194,7 @@
    "kickoff": "2027-01-01T15:00Z",
    "prio": 9,
    "live_score": "0-1",
-   "minute": "45'+3'"
+   "minute": "HT"
   },
   {
    "league": "Championship",
@@ -2234,7 +2234,7 @@
    "kickoff": "2027-01-01T15:00Z",
    "prio": 9,
    "live_score": "0-1",
-   "minute": "45'+3'"
+   "minute": "HT"
   },
   {
    "league": "Championship",
@@ -2254,7 +2254,7 @@
    "kickoff": "2027-01-01T15:00Z",
    "prio": 9,
    "live_score": "4-0",
-   "minute": "45'+2'"
+   "minute": "HT"
   },
   {
    "league": "Championship",
@@ -2313,8 +2313,8 @@
    "day": "2027-01-01",
    "kickoff": "2027-01-01T15:00Z",
    "prio": 9,
-   "live_score": "2-1",
-   "minute": "45'+3'"
+   "live_score": "3-1",
+   "minute": "HT"
   },
   {
    "league": "Championship",
@@ -2334,7 +2334,7 @@
    "kickoff": "2027-01-01T15:00Z",
    "prio": 9,
    "live_score": "0-1",
-   "minute": "45'+4'"
+   "minute": "HT"
   },
   {
    "league": "Championship",
@@ -2374,7 +2374,7 @@
    "kickoff": "2027-01-01T15:00Z",
    "prio": 9,
    "live_score": "0-1",
-   "minute": "45'+4'"
+   "minute": "HT"
   },
   {
    "league": "League One",
@@ -2414,7 +2414,7 @@
    "kickoff": "2027-01-01T15:00Z",
    "prio": 9,
    "live_score": "1-1",
-   "minute": "45'+3'"
+   "minute": "HT"
   },
   {
    "league": "League One",
@@ -2433,8 +2433,8 @@
    "day": "2027-01-01",
    "kickoff": "2027-01-01T15:00Z",
    "prio": 9,
-   "live_score": "1-1",
-   "minute": "39'"
+   "live_score": "2-1",
+   "minute": "45'+2'"
   },
   {
    "league": "League One",
@@ -2453,8 +2453,8 @@
    "day": "2027-01-01",
    "kickoff": "2027-01-01T15:00Z",
    "prio": 9,
-   "live_score": "0-1",
-   "minute": "45'+4'"
+   "live_score": "0-2",
+   "minute": "HT"
   },
   {
    "league": "League One",
@@ -2534,7 +2534,7 @@
    "kickoff": "2027-01-01T15:00Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "45'"
+   "minute": "HT"
   },
   {
    "league": "League One",
@@ -2554,7 +2554,7 @@
    "kickoff": "2027-01-01T15:00Z",
    "prio": 9,
    "live_score": "0-1",
-   "minute": "45'+3'"
+   "minute": "HT"
   },
   {
    "league": "League Two",
@@ -2574,7 +2574,7 @@
    "kickoff": "2027-01-01T15:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "45'+4'"
+   "minute": "HT"
   },
   {
    "league": "League Two",
@@ -2614,7 +2614,7 @@
    "kickoff": "2027-01-01T15:00Z",
    "prio": 9,
    "live_score": "1-2",
-   "minute": "45'+4'"
+   "minute": "HT"
   },
   {
    "league": "League Two",
@@ -2634,7 +2634,7 @@
    "kickoff": "2027-01-01T15:00Z",
    "prio": 9,
    "live_score": "1-0",
-   "minute": "45'+3'"
+   "minute": "HT"
   },
   {
    "league": "League Two",
@@ -2654,7 +2654,7 @@
    "kickoff": "2027-01-01T15:00Z",
    "prio": 9,
    "live_score": "0-1",
-   "minute": "45'+3'"
+   "minute": "HT"
   },
   {
    "league": "League Two",
@@ -2715,26 +2715,6 @@
    "prio": 9,
    "live_score": "1-0",
    "minute": "HT"
-  },
-  {
-   "league": "Saudi Pro League",
-   "home": "Neom SC",
-   "away": "Al Ahli",
-   "status": "live",
-   "conf": 57,
-   "victoire": "Victoire Al Ahli",
-   "score_exact": "1-2 (10%) · 1-3 (7%)",
-   "double_chance": "12 79%",
-   "corner": "N/D",
-   "over": "Over 2.5 62%",
-   "btts": "BTTS OUI 60%",
-   "analyse": "2027-01-01 | Buts attendus Neom SC 1.2 - Al Ahli 2.0 | 1/N/2 : 21/21/57% | base sur 0 et 5 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "⚠️ Peu ou pas de données pour : Neom SC (estimation neutre, très incertaine). Neom SC  ||  Al Ahli : repos 24 j",
-   "day": "2027-01-01",
-   "kickoff": "2027-01-01T14:00Z",
-   "prio": 13,
-   "live_score": "1-2",
-   "minute": "90'+1'"
   },
   {
    "league": "Premier League",
@@ -3455,6 +3435,26 @@
    "day": "2027-01-02",
    "kickoff": "2027-01-02T18:00Z",
    "prio": 9
+  },
+  {
+   "league": "Saudi Pro League",
+   "home": "Neom SC",
+   "away": "Al Ahli",
+   "status": "finished",
+   "conf": 57,
+   "victoire": "Victoire Al Ahli",
+   "score_exact": "1-2 (10%) · 1-3 (7%)",
+   "double_chance": "12 79%",
+   "corner": "N/D",
+   "over": "Over 2.5 62%",
+   "btts": "BTTS OUI 60%",
+   "analyse": "Resultat 2-2 | 1X2 RATE | DC RATE | O/U OK | BTTS OK | Score RATE | pronostic fige avant match",
+   "contexte": "⚠️ Peu ou pas de données pour : Neom SC (estimation neutre, très incertaine). Neom SC  ||  Al Ahli : repos 24 j",
+   "day": "2027-01-01",
+   "kickoff": "2027-01-01T14:00Z",
+   "prio": 13,
+   "live_score": "2-2",
+   "minute": "FT"
   },
   {
    "league": "Championship",
@@ -4234,26 +4234,6 @@
    "kickoff": "2026-12-29T19:45Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "FT"
-  },
-  {
-   "league": "Championship",
-   "home": "West Bromwich Albion",
-   "away": "Preston North End",
-   "status": "finished",
-   "conf": 66,
-   "victoire": "Victoire West Bromwich Albion",
-   "score_exact": "1-0 (16%) · 2-0 (14%)",
-   "double_chance": "1X 90%",
-   "corner": "N/D",
-   "over": "Under 2.5 54%",
-   "btts": "BTTS NON 58%",
-   "analyse": "Resultat 0-6 | 1X2 RATE | DC RATE | O/U RATE | BTTS OK | Score RATE | pronostic fige avant match",
-   "contexte": "Face-à-face (8 confrontations) : West Bromwich Albion 6V · 2N · Preston North End 0V (scores : 2-0 x2, 1-1 x2, 4-0)  ||  West Bromwich Albion : 5e/24 (29 pts en 16 m.) | enjeu fort (proche d'une zone cle) | repos 3 j | prochains : Stoke City (Championship, 3 j), Stoke City (FA Cup, 12 j)  ||  Preston North End : 22e/24 (13 pts en 16 m.) | enjeu fort (proche d'une zone cle) | repos 3 j | prochains : Middlesbrough (Championship, 3 j), West Ham United (FA Cup, 12 j)",
-   "day": "2026-12-29",
-   "kickoff": "2026-12-29T19:45Z",
-   "prio": 9,
-   "live_score": "0-6",
    "minute": "FT"
   }
  ]
