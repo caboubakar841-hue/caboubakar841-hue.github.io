@@ -1,31 +1,31 @@
 {
- "date": "2027-01-01 05:48 UTC",
+ "date": "2027-01-01 05:56 UTC",
  "version": "V17",
- "ts": "2027-01-01T05:48:16.473081+00:00",
+ "ts": "2027-01-01T05:56:33.226611+00:00",
  "stats": {
-  "n": 402,
-  "n_avant": 402,
+  "n": 403,
+  "n_avant": 403,
   "dc": 76,
-  "over": 57,
+  "over": 58,
   "btts": 56,
   "score": 15,
   "1x2": 55,
   "n_fav": 183,
-  "serre": 72,
-  "n_serre": 219,
+  "serre": 71,
+  "n_serre": 220,
   "base_dom": 40,
   "n_euro": 3,
   "dc_euro": 33,
-  "n_ctx": 255,
-  "brier_ctx": 0.614,
-  "brier_base": 0.621,
-  "n_h2h": 210,
-  "brier_h2h": 0.613,
-  "brier_noh2h": 0.621
+  "n_ctx": 256,
+  "brier_ctx": 0.616,
+  "brier_base": 0.623,
+  "n_h2h": 211,
+  "brier_h2h": 0.615,
+  "brier_noh2h": 0.622
  },
  "diag": [
   "Compétitions suivies : 92 dont 16 découvertes automatiquement",
-  "Matchs trouvés aujourd'hui par compétition : eng.2 12, eng.4 10, eng.3 9, aus.1 2, eng.1 1",
+  "Matchs trouvés aujourd'hui par compétition : eng.2 12, eng.4 10, eng.3 9, eng.1 1, aus.1 1",
   "Matchs ignorés car illisibles : 0",
   "Matchs sans données masqués (remplacés par d'autres) : 23",
   "Matchs africains affichés (à venir / live) : 0",
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:3906~e:401892110\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 6 s"
+  "Durée du run : 5 s"
  ],
  "tickets": [
   {
@@ -2177,26 +2177,6 @@
  ],
  "matches": [
   {
-   "league": "A-League",
-   "home": "Auckland FC",
-   "away": "Adelaide United FC",
-   "status": "live",
-   "conf": 82,
-   "victoire": "Serré : Nul ou Auckland FC",
-   "score_exact": "2-1 (9%) · 2-2 (9%)",
-   "double_chance": "1X 82%",
-   "corner": "N/D",
-   "over": "Over 2.5 58%",
-   "btts": "BTTS OUI 63%",
-   "analyse": "2027-01-01 | Buts attendus Auckland FC 1.9 - Adelaide United FC 1.2 | 1/N/2 : 49/32/18% | base sur 9 et 9 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (6 confrontations) : Auckland FC 2V · 4N · Adelaide United FC 0V (scores : 1-1 x2, 2-2, 4-4)  ||  Auckland FC : repos 5 j | prochains : Newcastle Jets (A-League, 8 j)  ||  Adelaide United FC : repos 5 j | prochains : Sydney FC (A-League, 8 j)",
-   "day": "2027-01-01",
-   "kickoff": "2027-01-01T04:00Z",
-   "prio": 12,
-   "live_score": "1-2",
-   "minute": "90'"
-  },
-  {
    "league": "Premier League",
    "home": "Leeds United",
    "away": "Everton",
@@ -2915,6 +2895,26 @@
    "day": "2027-01-02",
    "kickoff": "2027-01-02T13:00Z",
    "prio": 3
+  },
+  {
+   "league": "A-League",
+   "home": "Auckland FC",
+   "away": "Adelaide United FC",
+   "status": "finished",
+   "conf": 82,
+   "victoire": "Serré : Nul ou Auckland FC",
+   "score_exact": "2-1 (9%) · 2-2 (9%)",
+   "double_chance": "1X 82%",
+   "corner": "N/D",
+   "over": "Over 2.5 58%",
+   "btts": "BTTS OUI 63%",
+   "analyse": "Resultat 1-2 | 1X2 RATE | DC RATE | O/U OK | BTTS OK | Score RATE | pronostic fige avant match",
+   "contexte": "Face-à-face (6 confrontations) : Auckland FC 2V · 4N · Adelaide United FC 0V (scores : 1-1 x2, 2-2, 4-4)  ||  Auckland FC : repos 5 j | prochains : Newcastle Jets (A-League, 8 j)  ||  Adelaide United FC : repos 5 j | prochains : Sydney FC (A-League, 8 j)",
+   "day": "2027-01-01",
+   "kickoff": "2027-01-01T04:00Z",
+   "prio": 12,
+   "live_score": "1-2",
+   "minute": "FT"
   },
   {
    "league": "Saudi Pro League",
@@ -3694,26 +3694,6 @@
    "kickoff": "2026-12-29T19:45Z",
    "prio": 9,
    "live_score": "0-3",
-   "minute": "FT"
-  },
-  {
-   "league": "League One",
-   "home": "Bromley",
-   "away": "Oxford United",
-   "status": "finished",
-   "conf": 58,
-   "victoire": "Victoire Oxford United",
-   "score_exact": "0-1 (13%) · 0-2 (11%)",
-   "double_chance": "X2 82%",
-   "corner": "N/D",
-   "over": "Under 2.5 51%",
-   "btts": "BTTS NON 51%",
-   "analyse": "Resultat 2-1 | 1X2 RATE | DC RATE | O/U RATE | BTTS RATE | Score RATE | pronostic fige avant match",
-   "contexte": "Bromley : 22e/24 (10 pts en 14 m.) | repos 3 j | prochains : Stevenage (League One, 3 j)  ||  Oxford United : 3e/24 (30 pts en 16 m.) | enjeu fort (proche d'une zone cle) | repos 3 j | prochains : Leyton Orient (League One, 3 j), AFC Wimbledon (League One, 11 j)",
-   "day": "2026-12-29",
-   "kickoff": "2026-12-29T19:45Z",
-   "prio": 9,
-   "live_score": "2-1",
    "minute": "FT"
   }
  ]
