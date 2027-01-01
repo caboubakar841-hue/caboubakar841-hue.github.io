@@ -1,7 +1,7 @@
 {
- "date": "2027-01-01 07:53 UTC",
+ "date": "2027-01-01 08:01 UTC",
  "version": "V17",
- "ts": "2027-01-01T07:53:08.569451+00:00",
+ "ts": "2027-01-01T08:01:27.217817+00:00",
  "stats": {
   "n": 403,
   "n_avant": 403,
@@ -29,12 +29,12 @@
   "Matchs ignorés car illisibles : 0",
   "Matchs sans données masqués (remplacés par d'autres) : 23",
   "Matchs africains affichés (à venir / live) : 0",
-  "Matchs ajoutés par le filet « tous les matchs ESPN » : 29",
+  "Matchs ajoutés par le filet « tous les matchs ESPN » : 28",
   "Cartes à venir affichées : 40 (jours : 2027-01-01, 2027-01-02, 2027-01-03)",
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:3906~e:401892110\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 5 s"
+  "Durée du run : 3 s"
  ],
  "tickets": [
   {
@@ -2177,24 +2177,24 @@
  ],
  "matches": [
   {
-   "league": "Australian A-League Women",
-   "home": "Newcastle Jets ",
-   "away": "Wellington Phoenix",
+   "league": "A-League",
+   "home": "Western Sydney Wanderers FC",
+   "away": "Macarthur FC",
    "status": "live",
-   "conf": 59,
-   "victoire": "Victoire Wellington Phoenix",
-   "score_exact": "1-2 (10%) · 1-3 (7%)",
-   "double_chance": "12 80%",
+   "conf": 76,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "2-1 (9%) · 1-2 (7%)",
+   "double_chance": "12 76%",
    "corner": "N/D",
-   "over": "Over 2.5 66%",
-   "btts": "BTTS OUI 62%",
-   "analyse": "2027-01-01 | Buts attendus Newcastle Jets  1.2 - Wellington Phoenix 2.2 | 1/N/2 : 20/20/59% | base sur 0 et 9 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "⚠️ Peu ou pas de données pour : Newcastle Jets  (estimation neutre, très incertaine). Newcastle Jets   ||  Wellington Phoenix : repos 3 j | prochains : Newcastle Jets (A-League, 1 j), Melbourne City FC (A-League, 9 j), Macarthur FC (A-League, 13 j)",
+   "over": "Over 2.5 57%",
+   "btts": "BTTS OUI 60%",
+   "analyse": "2027-01-01 | Buts attendus Western Sydney Wanderers FC 1.6 - Macarthur FC 1.4 | 1/N/2 : 46/24/30% | base sur 9 et 9 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (8 confrontations) : Western Sydney Wanderers FC 4V · 2N · Macarthur FC 2V (scores : 3-1 x2, 2-3, 2-1)  ||  Western Sydney Wanderers FC : repos 6 j | prochains : Central Coast Mariners FC (A-League, 7 j)  ||  Macarthur FC : repos 4 j | prochains : Perth Glory FC (A-League, 7 j), Wellington Phoenix (A-League, 13 j)",
    "day": "2027-01-01",
-   "kickoff": "2027-01-01T06:00Z",
-   "prio": 13,
-   "live_score": "1-2",
-   "minute": "90'+4'"
+   "kickoff": "2027-01-01T08:00Z",
+   "prio": 12,
+   "live_score": "0-0",
+   "minute": "1'"
   },
   {
    "league": "Premier League",
@@ -2773,24 +2773,6 @@
    "prio": 9
   },
   {
-   "league": "A-League",
-   "home": "Western Sydney Wanderers FC",
-   "away": "Macarthur FC",
-   "status": "today",
-   "conf": 76,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "2-1 (9%) · 1-2 (7%)",
-   "double_chance": "12 76%",
-   "corner": "N/D",
-   "over": "Over 2.5 57%",
-   "btts": "BTTS OUI 60%",
-   "analyse": "2027-01-01 | Buts attendus Western Sydney Wanderers FC 1.6 - Macarthur FC 1.4 | 1/N/2 : 46/24/30% | base sur 9 et 9 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "Face-à-face (8 confrontations) : Western Sydney Wanderers FC 4V · 2N · Macarthur FC 2V (scores : 3-1 x2, 2-3, 2-1)  ||  Western Sydney Wanderers FC : repos 6 j | prochains : Central Coast Mariners FC (A-League, 7 j)  ||  Macarthur FC : repos 4 j | prochains : Perth Glory FC (A-League, 7 j), Wellington Phoenix (A-League, 13 j)",
-   "day": "2027-01-01",
-   "kickoff": "2027-01-01T08:00Z",
-   "prio": 12
-  },
-  {
    "league": "Saudi Pro League",
    "home": "Al Nassr",
    "away": "Al Hilal",
@@ -2915,6 +2897,44 @@
    "day": "2027-01-02",
    "kickoff": "2027-01-02T14:00Z",
    "prio": 3
+  },
+  {
+   "league": "Serie A",
+   "home": "Torino",
+   "away": "Venezia",
+   "status": "today",
+   "conf": 56,
+   "victoire": "Victoire Torino",
+   "score_exact": "1-0 (15%) · 2-0 (12%)",
+   "double_chance": "1X 82%",
+   "corner": "N/D",
+   "over": "Under 2.5 58%",
+   "btts": "BTTS NON 57%",
+   "analyse": "2027-01-02 | Buts attendus Torino 1.6 - Venezia 0.8 | 1/N/2 : 56/25/18% | base sur 12 et 12 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (2 confrontations) : Torino 1V · 1N · Venezia 0V (scores : 1-0, 1-1) - trop peu pour influer  ||  Torino : 11e/20 (16 pts en 12 m.) | repos 13 j | prochains : Juventus (Serie A, 4 j), Atalanta (Serie A, 8 j)  ||  Venezia : 14e/20 (11 pts en 12 m.) | repos 13 j | prochains : AS Roma (Serie A, 3 j), Parma (Serie A, 8 j)",
+   "day": "2027-01-02",
+   "kickoff": "2027-01-02T14:00Z",
+   "prio": 3
+  },
+  {
+   "league": "Australian A-League Women",
+   "home": "Newcastle Jets ",
+   "away": "Wellington Phoenix",
+   "status": "finished",
+   "conf": 59,
+   "victoire": "Victoire Wellington Phoenix",
+   "score_exact": "1-2 (10%) · 1-3 (7%)",
+   "double_chance": "12 80%",
+   "corner": "N/D",
+   "over": "Over 2.5 66%",
+   "btts": "BTTS OUI 62%",
+   "analyse": "Resultat 1-2 | 1X2 OK | DC OK | O/U OK | BTTS OK | Score OK | calcule apres coup, sans voir le match",
+   "contexte": "⚠️ Peu ou pas de données pour : Newcastle Jets  (estimation neutre, très incertaine). ",
+   "day": "2027-01-01",
+   "kickoff": "2027-01-01T06:00Z",
+   "prio": 13,
+   "live_score": "1-2",
+   "minute": "FT"
   },
   {
    "league": "A-League",
@@ -3694,26 +3714,6 @@
    "kickoff": "2026-12-29T19:45Z",
    "prio": 9,
    "live_score": "4-1",
-   "minute": "FT"
-  },
-  {
-   "league": "League One",
-   "home": "Blackpool",
-   "away": "Bradford City",
-   "status": "finished",
-   "conf": 80,
-   "victoire": "Serré : Nul ou Bradford City",
-   "score_exact": "0-1 (18%) · 0-0 (15%)",
-   "double_chance": "X2 80%",
-   "corner": "N/D",
-   "over": "Under 2.5 70%",
-   "btts": "BTTS NON 65%",
-   "analyse": "Resultat 0-3 | 1X2 OK | DC OK | O/U RATE | BTTS OK | Score RATE | pronostic fige avant match",
-   "contexte": "Face-à-face (2 confrontations) : Blackpool 0V · 0N · Bradford City 2V (scores : 0-1, 1-2) - trop peu pour influer  ||  Blackpool : 24e/24 (7 pts en 14 m.) | repos 3 j | prochains : Doncaster Rovers (League One, 3 j), Queens Park Rangers (FA Cup, 11 j)  ||  Bradford City : 9e/24 (22 pts en 14 m.) | repos 3 j | prochains : Wigan Athletic (League One, 3 j), Arsenal (FA Cup, 10 j)",
-   "day": "2026-12-29",
-   "kickoff": "2026-12-29T19:45Z",
-   "prio": 9,
-   "live_score": "0-3",
    "minute": "FT"
   }
  ]
