@@ -1,7 +1,7 @@
 {
- "date": "2027-01-02 06:21 UTC",
+ "date": "2027-01-02 06:29 UTC",
  "version": "V17",
- "ts": "2027-01-02T06:21:26.785373+00:00",
+ "ts": "2027-01-02T06:29:44.917463+00:00",
  "stats": {
   "n": 434,
   "n_avant": 434,
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:700~e:401879182\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 2 s"
+  "Durée du run : 5 s"
  ],
  "tickets": [
   {
@@ -2177,24 +2177,6 @@
  ],
  "matches": [
   {
-   "league": "Matchs amicaux internationaux",
-   "home": "Saudi Arabia",
-   "away": "Jordan",
-   "status": "today",
-   "conf": 74,
-   "victoire": "Serré : pas de nul (12)",
-   "score_exact": "2-1 (9%) · 1-2 (8%)",
-   "double_chance": "12 74%",
-   "corner": "N/D",
-   "over": "Under 2.5 52%",
-   "btts": "BTTS OUI 53%",
-   "analyse": "2027-01-02 | Buts attendus Saudi Arabia 1.4 - Jordan 1.2 | 1/N/2 : 40/26/34% | base sur 2 et 3 matchs joues | modele Poisson, aucun aleatoire",
-   "contexte": "⚠️ Peu ou pas de données pour : Saudi Arabia (estimation neutre, très incertaine). Face-à-face (1 confrontation) : Saudi Arabia 1V · 0N · Jordan 0V (scores : 2-0) - trop peu pour influer  ||  Saudi Arabia : repos 46 j  ||  Jordan : repos 46 j | prochains : Oman (Matchs amicaux internationaux, 7 j)",
-   "day": "2027-01-02",
-   "kickoff": "2027-01-02T15:00Z",
-   "prio": 2
-  },
-  {
    "league": "Serie A",
    "home": "Cagliari",
    "away": "Genoa",
@@ -2894,6 +2876,24 @@
    "contexte": "Face-à-face (4 confrontations) : Rodez Aveyron 0V · 3N · Red Star FC 93 1V (scores : 1-1 x3, 0-2)  ||  Rodez Aveyron : 14e/18 (9 pts en 8 m.) | repos 22 j | prochains : Sochaux (Ligue 2, 13 j)  ||  Red Star FC 93 : 11e/18 (12 pts en 9 m.) | repos 15 j | prochains : Annecy (Ligue 2, 14 j)",
    "day": "2027-01-02",
    "kickoff": "2027-01-02T18:00Z",
+   "prio": 9
+  },
+  {
+   "league": "La Liga 2",
+   "home": "Granada",
+   "away": "Almería",
+   "status": "today",
+   "conf": 78,
+   "victoire": "Serré : pas de nul (12)",
+   "score_exact": "1-2 (9%) · 2-1 (8%)",
+   "double_chance": "12 78%",
+   "corner": "N/D",
+   "over": "Under 2.5 51%",
+   "btts": "BTTS OUI 50%",
+   "analyse": "2027-01-02 | Buts attendus Granada 1.5 - Almería 1.1 | 1/N/2 : 42/22/36% | base sur 14 et 14 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (4 confrontations) : Granada 1V · 0N · Almería 3V (scores : 1-2, 3-1, 2-3)  ||  Granada : 7e/22 (24 pts en 14 m.) | repos 13 j | prochains : RC Celta Fortuna (La Liga 2, 7 j)  ||  Almería : 2e/22 (30 pts en 14 m.) | repos 14 j | prochains : Las Palmas (La Liga 2, 7 j)",
+   "day": "2027-01-02",
+   "kickoff": "2027-01-02T20:00Z",
    "prio": 9
   },
   {
