@@ -1,7 +1,7 @@
 {
- "date": "2027-01-02 14:08 UTC",
+ "date": "2027-01-02 14:16 UTC",
  "version": "V17",
- "ts": "2027-01-02T14:08:38.257532+00:00",
+ "ts": "2027-01-02T14:16:56.393165+00:00",
  "stats": {
   "n": 435,
   "n_avant": 435,
@@ -2193,8 +2193,8 @@
    "day": "2027-01-02",
    "kickoff": "2027-01-02T12:30Z",
    "prio": 3,
-   "live_score": "3-2",
-   "minute": "81'"
+   "live_score": "4-2",
+   "minute": "89'"
   },
   {
    "league": "La Liga",
@@ -2214,7 +2214,7 @@
    "kickoff": "2027-01-02T13:00Z",
    "prio": 3,
    "live_score": "1-1",
-   "minute": "48'"
+   "minute": "57'"
   },
   {
    "league": "Serie A",
@@ -2233,8 +2233,8 @@
    "day": "2027-01-02",
    "kickoff": "2027-01-02T14:00Z",
    "prio": 3,
-   "live_score": "1-0",
-   "minute": "7'"
+   "live_score": "2-0",
+   "minute": "15'"
   },
   {
    "league": "Serie A",
@@ -2254,7 +2254,7 @@
    "kickoff": "2027-01-02T14:00Z",
    "prio": 3,
    "live_score": "1-0",
-   "minute": "7'"
+   "minute": "15'"
   },
   {
    "league": "La Liga 2",
@@ -2274,7 +2274,7 @@
    "kickoff": "2027-01-02T13:00Z",
    "prio": 9,
    "live_score": "0-0",
-   "minute": "49'"
+   "minute": "57'"
   },
   {
    "league": "Scottish Premiership",
@@ -2294,7 +2294,7 @@
    "kickoff": "2027-01-02T12:30Z",
    "prio": 9,
    "live_score": "2-1",
-   "minute": "79'"
+   "minute": "87'"
   },
   {
    "league": "Indian Football League",
@@ -2314,7 +2314,7 @@
    "kickoff": "2027-01-02T13:00Z",
    "prio": 10,
    "live_score": "0-0",
-   "minute": "50'"
+   "minute": "59'"
   },
   {
    "league": "Premier League",
