@@ -1,7 +1,7 @@
 {
- "date": "2027-01-02 03:58 UTC",
+ "date": "2027-01-02 04:06 UTC",
  "version": "V17",
- "ts": "2027-01-02T03:58:11.133456+00:00",
+ "ts": "2027-01-02T04:06:40.785311+00:00",
  "stats": {
   "n": 433,
   "n_avant": 433,
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:700~e:401879182\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 3 s"
+  "Durée du run : 2 s"
  ],
  "tickets": [
   {
@@ -2176,6 +2176,26 @@
   }
  ],
  "matches": [
+  {
+   "league": "A-League",
+   "home": "Wellington Phoenix",
+   "away": "Newcastle Jets",
+   "status": "live",
+   "conf": 63,
+   "victoire": "Victoire Wellington Phoenix",
+   "score_exact": "2-1 (9%) · 3-1 (7%)",
+   "double_chance": "12 84%",
+   "corner": "N/D",
+   "over": "Over 2.5 64%",
+   "btts": "BTTS OUI 56%",
+   "analyse": "2027-01-02 | Buts attendus Wellington Phoenix 2.3 - Newcastle Jets 1.0 | 1/N/2 : 63/16/21% | base sur 9 et 7 matchs joues | modele Poisson, aucun aleatoire",
+   "contexte": "Face-à-face (8 confrontations) : Wellington Phoenix 4V · 1N · Newcastle Jets 3V (scores : 2-1 x3, 0-3, 1-1)  ||  Wellington Phoenix : repos 4 j | prochains : Melbourne City FC (A-League, 8 j), Macarthur FC (A-League, 12 j)  ||  Newcastle Jets : repos 7 j | prochains : Auckland FC (A-League, 7 j)",
+   "day": "2027-01-02",
+   "kickoff": "2027-01-02T04:00Z",
+   "prio": 12,
+   "live_score": "0-0",
+   "minute": "6'"
+  },
   {
    "league": "Matchs amicaux internationaux",
    "home": "Saudi Arabia",
