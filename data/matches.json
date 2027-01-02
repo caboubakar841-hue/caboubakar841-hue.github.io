@@ -1,7 +1,7 @@
 {
- "date": "2027-01-02 04:14 UTC",
+ "date": "2027-01-02 04:23 UTC",
  "version": "V17",
- "ts": "2027-01-02T04:14:57.501643+00:00",
+ "ts": "2027-01-02T04:23:41.323655+00:00",
  "stats": {
   "n": 433,
   "n_avant": 433,
@@ -2193,8 +2193,8 @@
    "day": "2027-01-02",
    "kickoff": "2027-01-02T04:00Z",
    "prio": 12,
-   "live_score": "0-0",
-   "minute": "14'"
+   "live_score": "1-0",
+   "minute": "23'"
   },
   {
    "league": "Matchs amicaux internationaux",
