@@ -1,10 +1,10 @@
 {
- "date": "2027-01-02 00:03 UTC",
+ "date": "2027-01-02 00:11 UTC",
  "version": "V17",
- "ts": "2027-01-02T00:03:04.485255+00:00",
+ "ts": "2027-01-02T00:11:29.246818+00:00",
  "stats": {
-  "n": 435,
-  "n_avant": 435,
+  "n": 433,
+  "n_avant": 433,
   "dc": 77,
   "over": 58,
   "btts": 56,
@@ -12,13 +12,13 @@
   "1x2": 55,
   "n_fav": 194,
   "serre": 73,
-  "n_serre": 241,
+  "n_serre": 239,
   "base_dom": 40,
   "n_euro": 3,
   "dc_euro": 33,
-  "n_ctx": 279,
-  "brier_ctx": 0.611,
-  "brier_base": 0.616,
+  "n_ctx": 277,
+  "brier_ctx": 0.61,
+  "brier_base": 0.615,
   "n_h2h": 223,
   "brier_h2h": 0.607,
   "brier_noh2h": 0.612
@@ -34,7 +34,7 @@
   "Filet ESPN - format reçu : {\"haut\": [\"events\", \"leagues\", \"provider\"], \"nb_leagues\": 1, \"event_cles\": [\"competitions\", \"date\", \"id\", \"links\", \"name\", \"season\", \"shortName\", \"status\", \"uid\", \"venue\"], \"uid\": \"s:600~l:700~e:401879182\"}",
   "Compétitions sans nom : aucune",
   "Codes sans réponse : afcon.qual, caf.nations.qual, fifa.worldq.playoffs, ger.w.1, ita.w.1, kor.1, sau.1, uefa.euro_qual, uefa.w.champions",
-  "Durée du run : 9 s"
+  "Durée du run : 6 s"
  ],
  "tickets": [
   {
